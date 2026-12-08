@@ -1,40 +1,70 @@
 {
  "front_page": [
   50807594,
-  50809071,
   50809372,
+  50809071,
   50809429,
   50805617,
   50807349,
   50807506,
   50779353,
   50798828,
+  50809692,
   50800677,
   50778436,
   50797973,
-  50802204,
-  50807128,
-  50805459,
   50775173,
+  50807128,
+  50802204,
+  50805459,
+  50729107,
   50803268,
   50782864,
   50803168,
-  50809692,
-  50783076,
   50796504,
   50797510,
   50800830,
+  50809016,
+  50783076,
   50773985,
   50799662,
-  50809016,
   50799160,
-  50803387,
-  50767286
+  50803387
  ],
  "spend_usd": {
-  "2026-12-08": 0.754541
+  "2026-12-08": 0.781002
  },
  "stories": {
+  "50729107": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "surprisetalk",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50729107",
+   "id": 50729107,
+   "image": "https://unsung.aresluna.org/_media/system-settings-and-its-last-mile-problem/ogimage.jpg",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 6,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger says macOS System Settings leaves users unsure where they are",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a designer argues that System Settings, the Mac's control panel app, does a poor job of showing users where they are among its options.",
+     "The author calls the app, redesigned in 2022, a contender for the worst software Apple released this century. He describes a bug in which a \"Software Update Available\" page took over the main pane while the menu on the left still highlighted the \"General\" section.",
+     "His main complaint concerns search. Searching for \"hide dock\" and clicking the result opens a page already scrolled down to that option. Users may not realize other settings sit above it, he writes, since scrollbars are hidden by default.",
+     "He suggests the app should instead point to the found item, as the Mac's Help menu already does with an on-screen pointer. Scrolling cannot work for items near the bottom of a page, he notes, because they cannot be pulled to the top."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796220016,
+   "title": "System Settings and its last mile problem",
+   "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/"
+  },
   "50767286": {
    "article_status": "full",
    "by": "haunter",
@@ -93,8 +123,9 @@
   },
   "50773985": {
    "article_status": "full",
+   "best_rank": 27,
    "by": "bucket2015",
-   "comments": 40,
+   "comments": 41,
    "discussion": {
     "additions": [
      "Commenters say Safari has a similar setting, \"Preload top hit in the background,\" which is on by default. One commenter who has written about it says it raises the same privacy concerns.",
@@ -118,8 +149,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50773985",
    "id": 50773985,
-   "last_seen": 1796745916.419266,
-   "score": 100,
+   "image": "https://tombennet.dev/og/blog/chrome-prerendering-is-weird.png",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 105,
    "summary": {
     "article_type": "opinion",
     "headline": "Chrome's background page loading caused a hidden sign-up bug",
@@ -156,13 +189,16 @@
   },
   "50775173": {
    "article_status": "full",
+   "best_rank": 14,
    "by": "dbspin",
-   "comments": 6,
+   "comments": 7,
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50775173",
    "id": 50775173,
-   "last_seen": 1796745916.419266,
-   "score": 37,
+   "image": "https://garethstack.wordpress.com/wp-content/uploads/2026/12/ladies.webp",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 46,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger reviews 1994 book on Dublin's Kasbah brothel",
@@ -189,8 +225,9 @@
   },
   "50778436": {
    "article_status": "full",
+   "best_rank": 12,
    "by": "mheilemann",
-   "comments": 22,
+   "comments": 25,
    "discussion": {
     "additions": [
      "A commenter says a tool called CryoFlux reads the raw magnetic signal from a disk and is a better choice for damaged floppies. Another says the Greaseweazle and Flashfloppy projects are still used to repair and archive old machinery and game disks.",
@@ -223,8 +260,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50778436",
    "id": 50778436,
-   "last_seen": 1796745916.419266,
-   "score": 42,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 48,
    "summary": {
     "article_type": "other",
     "headline": "Archivist repairs old Apple II floppy images by voting across repeated reads",
@@ -256,36 +294,41 @@
   },
   "50779353": {
    "article_status": "unavailable",
+   "best_rank": 8,
    "by": "rendx",
-   "comments": 1,
-   "fetch_attempts": 1,
+   "comments": 3,
+   "fetch_attempts": 2,
    "hn_url": "https://news.ycombinator.com/item?id=50779353",
    "id": 50779353,
-   "last_seen": 1796745916.419266,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
    "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 22,
+   "score": 28,
    "time": 1796515072,
    "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
    "url": "https://www.nature.com/articles/s43247-025-02904-y"
   },
   "50782864": {
    "article_status": "unavailable",
+   "best_rank": 20,
    "by": "_samt_",
-   "comments": 16,
-   "fetch_attempts": 1,
+   "comments": 18,
+   "fetch_attempts": 2,
    "hn_url": "https://news.ycombinator.com/item?id=50782864",
    "id": 50782864,
-   "last_seen": 1796745916.419266,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
    "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 64,
+   "score": 68,
    "time": 1796554902,
    "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
    "url": null
   },
   "50783076": {
    "article_status": "full",
+   "best_rank": 26,
    "by": "sph",
-   "comments": 21,
+   "comments": 25,
    "discussion": {
     "additions": [
      "A commenter says the default tune comes from Francisco Tárrega's piece \"Gran Vals\".",
@@ -310,8 +353,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50783076",
    "id": 50783076,
-   "last_seen": 1796745916.419266,
-   "score": 72,
+   "image": "https://zserge.com/logo.png",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 74,
    "summary": {
     "article_type": "tutorial",
     "headline": "Developer rebuilds Nokia ringtone composer in under 512 bytes of JavaScript",
@@ -358,8 +403,9 @@
   },
   "50796504": {
    "article_status": "full",
+   "best_rank": 22,
    "by": "nonethewiser",
-   "comments": 400,
+   "comments": 407,
    "discussion": {
     "additions": [
      "A commenter who says they are a priest with no coding background built an online liturgy missal with AI. They say their knowledge of the liturgy mattered more than their technical skill.",
@@ -388,8 +434,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50796504",
    "id": 50796504,
-   "last_seen": 1796745916.419266,
-   "score": 448,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 455,
    "summary": {
     "article_type": "opinion",
     "headline": "Hacker News user argues skill with AI tools barely matters",
@@ -416,8 +463,9 @@
   },
   "50797510": {
    "article_status": "full",
+   "best_rank": 23,
    "by": "nathanfig",
-   "comments": 342,
+   "comments": 347,
    "discussion": {
     "additions": [
      "A commenter who says they work on maritime surveillance for developing countries says local officials there now use AI to build their own tools from supplied data.",
@@ -448,8 +496,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50797510",
    "id": 50797510,
-   "last_seen": 1796745916.419266,
-   "score": 649,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 651,
    "summary": {
     "article_type": "opinion",
     "headline": "Reef conservationists are building their own software with AI agents",
@@ -486,8 +535,9 @@
   },
   "50797973": {
    "article_status": "full",
+   "best_rank": 13,
    "by": "dylanhouli",
-   "comments": 778,
+   "comments": 786,
    "discussion": {
     "additions": [
      "A commenter who says they build software professionally reports that they still review every line AI writes, and that their code is rated higher by peers than before.",
@@ -516,8 +566,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50797973",
    "id": 50797973,
-   "last_seen": 1796745916.419266,
-   "score": 900,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 910,
    "summary": {
     "article_type": "other",
     "headline": "Developer asks whether learning to code still pays as AI improves",
@@ -544,6 +595,7 @@
   },
   "50798828": {
    "article_status": "full",
+   "best_rank": 9,
    "by": "susam",
    "comments": 146,
    "discussion": {
@@ -578,8 +630,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50798828",
    "id": 50798828,
-   "last_seen": 1796745916.419266,
-   "score": 1197,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 1202,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News reader completes maths master's after six years of hobby study",
@@ -606,8 +659,9 @@
   },
   "50799160": {
    "article_status": "full",
+   "best_rank": 29,
    "by": "blnkhz",
-   "comments": 99,
+   "comments": 101,
    "discussion": {
     "additions": [
      "The original domain was used for Microsoft's 2007 Defy All Challenges campaign, which sold Visual Studio with machinima videos, a type of video made inside games. The campaign launched on an island in Second Life, an online virtual world.",
@@ -637,11 +691,14 @@
     "problems": [],
     "unchecked": false
    },
+   "embed_url": "https://defyallchallenges.com/",
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50799160",
    "id": 50799160,
-   "last_seen": 1796745916.419266,
-   "score": 476,
+   "image": "https://defyallchallenges.com/og.jpg",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 483,
    "summary": {
     "article_type": "other",
     "headline": "Thrift store shopper registers lapsed Microsoft campaign web address from old shirt",
@@ -673,6 +730,7 @@
   },
   "50799662": {
    "article_status": "full",
+   "best_rank": 28,
    "by": "handfuloflight",
    "comments": 118,
    "discussion": {
@@ -707,8 +765,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50799662",
    "id": 50799662,
-   "last_seen": 1796745916.419266,
-   "score": 408,
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 412,
    "summary": {
     "article_type": "release",
     "headline": "Cohere releases two open speech recognition models, Transcribe 2 and Nano",
@@ -755,8 +815,9 @@
   },
   "50800677": {
    "article_status": "full",
+   "best_rank": 11,
    "by": "acossta",
-   "comments": 164,
+   "comments": 167,
    "discussion": {
     "additions": [
      "Privileged ports below 1024 need root to bind, so an unprivileged attacker cannot take them over. A commenter notes that web servers like nginx bind to port 80 or 443 as root, then drop privileges, which keeps them safe.",
@@ -785,8 +846,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50800677",
    "id": 50800677,
-   "last_seen": 1796745916.419266,
-   "score": 712,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 719,
    "summary": {
     "article_type": "release",
     "headline": "Linux flaw lets ordinary users seize other programs' TCP ports",
@@ -825,8 +887,9 @@
   },
   "50800830": {
    "article_status": "full",
+   "best_rank": 24,
    "by": "talboren",
-   "comments": 110,
+   "comments": 113,
    "discussion": {
     "additions": [
      "A commenter says the bug lets a firewall see a different packet than the kernel sees, so an attacker could slip traffic past it by posing as an existing connection. The commenter describes this as a summary of the flaw, not a formal finding.",
@@ -855,8 +918,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50800830",
    "id": 50800830,
-   "last_seen": 1796745916.419266,
-   "score": 336,
+   "image": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 340,
    "summary": {
     "article_type": "news",
     "headline": "Linux kernel flaw lets crafted IPv6 packets slip past firewalls",
@@ -898,8 +963,9 @@
   },
   "50802204": {
    "article_status": "unavailable",
+   "best_rank": 16,
    "by": "magoghm",
-   "comments": 525,
+   "comments": 539,
    "discussion": {
     "additions": [
      "A commenter who says they follow the field notes that the result is a claim, with proofs still being checked. Another says a Lean proof file in the release contained no actual proofs.",
@@ -929,20 +995,22 @@
     "problems": [],
     "unchecked": false
    },
-   "fetch_attempts": 1,
+   "fetch_attempts": 2,
    "hn_url": "https://news.ycombinator.com/item?id=50802204",
    "id": 50802204,
-   "last_seen": 1796745916.419266,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
    "no_summary_reason": "Article not accessible (site blocks automated readers)",
-   "score": 549,
+   "score": 569,
    "time": 1796686446,
    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
    "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
   },
   "50803168": {
    "article_status": "full",
+   "best_rank": 21,
    "by": "mtlynch",
-   "comments": 47,
+   "comments": 48,
    "discussion": {
     "additions": [
      "A commenter who says they had to manage a shared Windows PC reports that a Zoom update task kept running for another user. That task later triggered a warning during an online proctored exam.",
@@ -975,8 +1043,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50803168",
    "id": 50803168,
-   "last_seen": 1796745916.419266,
-   "score": 291,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 295,
    "summary": {
     "article_type": "opinion",
     "headline": "Researcher reports unpatched Zoom video codec flaw, says fix refused",
@@ -1017,8 +1086,9 @@
   },
   "50803268": {
    "article_status": "full",
+   "best_rank": 19,
    "by": "wglb",
-   "comments": 181,
+   "comments": 192,
    "discussion": {
     "additions": [
      "A commenter who says they once worked at a large insurer says the company runs many old mainframe systems that date back decades. They say such systems are hard to update quickly.",
@@ -1038,8 +1108,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50803268",
    "id": 50803268,
-   "last_seen": 1796745916.419266,
-   "score": 327,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 329,
    "summary": {
     "article_type": "news",
     "headline": "Allstate CEO says week-long systems outage was a deliberate shutdown",
@@ -1071,8 +1143,9 @@
   },
   "50803387": {
    "article_status": "full",
+   "best_rank": 30,
    "by": "lnyan",
-   "comments": 21,
+   "comments": 22,
    "discussion": {
     "additions": [
      "A commenter says one of the paper's authors worked earlier on physics engine code that influenced the PhysX engine, a widely used game physics library.",
@@ -1101,8 +1174,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50803387",
    "id": 50803387,
-   "last_seen": 1796745916.419266,
-   "score": 154,
+   "image": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 156,
    "summary": {
     "article_type": "paper",
     "headline": "Researchers build a small neural network that solves cloth simulation iteratively",
@@ -1134,13 +1209,16 @@
   },
   "50805459": {
    "article_status": "full",
+   "best_rank": 17,
    "by": "Naracion",
-   "comments": 18,
+   "comments": 19,
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50805459",
    "id": 50805459,
-   "last_seen": 1796745916.419266,
-   "score": 124,
+   "image": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 126,
    "summary": {
     "article_type": "paper",
     "headline": "Researchers generate a 512-pixel image in one pass with a frozen model",
@@ -1167,8 +1245,9 @@
   },
   "50805617": {
    "article_status": "full",
+   "best_rank": 5,
    "by": "throwAwayXYZ69",
-   "comments": 167,
+   "comments": 172,
    "discussion": {
     "additions": [
      "A commenter who says they worked with a company hiring juniors says that new hires with no experience move faster, but often miss problems that experienced staff would catch.",
@@ -1197,8 +1276,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50805617",
    "id": 50805617,
-   "last_seen": 1796745916.419266,
-   "score": 1010,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 1047,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer who asked Hacker News for help in 2016 reports back",
@@ -1225,8 +1305,9 @@
   },
   "50807349": {
    "article_status": "full",
+   "best_rank": 6,
    "by": "DeepLogin",
-   "comments": 130,
+   "comments": 138,
    "discussion": {
     "additions": [
      "A commenter who says they moderated and ran early-2000s forums describes forums as hierarchical, with no feeds and no paid tiers. Posts could be followed by email.",
@@ -1255,8 +1336,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50807349",
    "id": 50807349,
-   "last_seen": 1796745916.419266,
-   "score": 175,
+   "image": "https://staticfiles.warthunder.com/upload/image/0_2026/12_December/Forum/forum_2aad712fc9d8ccdfd9b483820f66c4ed.jpg",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 193,
    "summary": {
     "article_type": "news",
     "headline": "War Thunder closes its official forum and moves players to Discord",
@@ -1288,22 +1371,27 @@
   },
   "50807506": {
    "article_status": "unavailable",
+   "best_rank": 7,
    "by": "danybittel",
-   "comments": 16,
-   "fetch_attempts": 1,
+   "comments": 18,
+   "embed_url": "https://superspl.at/scene/5a0f9818",
+   "fetch_attempts": 2,
    "hn_url": "https://news.ycombinator.com/item?id=50807506",
    "id": 50807506,
-   "last_seen": 1796745916.419266,
+   "image": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5a0f9818/v1/xl.webp",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
    "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 81,
+   "score": 89,
    "time": 1796734069,
    "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
    "url": "https://superspl.at/scene/5a0f9818"
   },
   "50807594": {
    "article_status": "full",
+   "best_rank": 1,
    "by": "Arqu",
-   "comments": 202,
+   "comments": 215,
    "discussion": {
     "additions": [
      "A commenter says the company took about three days to tell the public, and that outside security firms often spotted the problem first.",
@@ -1336,8 +1424,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50807594",
    "id": 50807594,
-   "last_seen": 1796745916.419266,
-   "score": 557,
+   "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 585,
    "summary": {
     "article_type": "news",
     "headline": "HashiCorp investigates suspected intrusion into its software build systems",
@@ -1374,27 +1464,30 @@
     "unchecked": false
    },
    "time": 1796734635,
-   "title": "HashiCorp Has Been Breached",
+   "title": "Security Update Regarding HashiCorp CI Systems",
    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
   },
   "50809016": {
    "article_status": "unavailable",
+   "best_rank": 25,
    "by": "mfrw",
-   "comments": 10,
-   "fetch_attempts": 1,
+   "comments": 17,
+   "fetch_attempts": 2,
    "hn_url": "https://news.ycombinator.com/item?id=50809016",
    "id": 50809016,
-   "last_seen": 1796745916.419266,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
    "no_summary_reason": "Article not accessible (paywall or access blocked)",
-   "score": 8,
+   "score": 11,
    "time": 1796741102,
    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"
   },
   "50809071": {
    "article_status": "full",
+   "best_rank": 3,
    "by": "encyclopedism",
-   "comments": 51,
+   "comments": 106,
    "discussion": {
     "additions": [
      "A commenter notes that Knuth's talk is about his use of Claude, an AI model, and that the talk does not discuss other AI tools such as GPT or Gemini. Another says that Knuth's talk last year mentioned only Copilot.",
@@ -1427,8 +1520,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "id": 50809071,
-   "last_seen": 1796745916.419266,
-   "score": 114,
+   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 173,
    "summary": {
     "article_type": "other",
     "headline": "Donald Knuth says AI now rivals his best graduate student",
@@ -1460,8 +1555,9 @@
   },
   "50809372": {
    "article_status": "full",
+   "best_rank": 2,
    "by": "esnard",
-   "comments": 29,
+   "comments": 35,
    "discussion": {
     "additions": [
      "A commenter who says they tested R2 earlier this year reports that the metadata layer slows requests well before the stated limits, at about 430 requests per second per bucket.",
@@ -1494,8 +1590,10 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50809372",
    "id": 50809372,
-   "last_seen": 1796745916.419266,
-   "score": 42,
+   "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/og.png?v=18f25958540ef033",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 69,
    "summary": {
     "article_type": "release",
     "headline": "Cloudflare raises R2 standard storage price to $0.0185 per gigabyte",
@@ -1516,13 +1614,31 @@
   },
   "50809429": {
    "article_status": "full",
+   "best_rank": 4,
    "by": "armcat",
-   "comments": 17,
+   "comments": 23,
+   "discussion": {
+    "additions": [
+     "A commenter says companies may be paying small bonuses to staff who report security flaws, which could explain the rise in public disclosures. This is a guess and no evidence is given.",
+     "One commenter notes that breach notices often use the same generic apology wording. That commenter suggests companies should stop writing fresh statements each time and simply reuse a template."
+    ],
+    "comment_count": 23,
+    "comments_read": 5,
+    "disagreement": "One commenter argues that the internet needs constant security work. The internet is always exposed to failure, so breaches are a natural result of that exposure rather than only a sign of neglect.",
+    "links": [],
+    "main_view": "Most commenters are tired of the steady stream of hacks and security flaws, and they say large data breaches no longer surprise anyone. One commenter says companies face no real penalty, so they have little reason to improve.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50809429",
    "id": 50809429,
-   "last_seen": 1796745916.419266,
-   "score": 38,
+   "image": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
+   "score": 58,
    "summary": {
     "article_type": "news",
     "headline": "Australia Post says hackers accessed data of about 5 million customers",
@@ -1544,19 +1660,46 @@
     "unchecked": false
    },
    "time": 1796742931,
-   "title": "Australia Post Hacked",
+   "title": "Australia Post hacked, data of 5M customers accessed",
    "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
   },
   "50809692": {
    "article_status": "unavailable",
+   "best_rank": 10,
    "by": "girish_r",
-   "comments": 0,
-   "fetch_attempts": 1,
+   "comments": 23,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have seen checks cashed by authors says the first payments were mailed last month. The money was held by the firm running the payout, not by Anthropic.",
+     "The settlement covers claims against listed works up to August 2025, according to a commenter who read the agreement. Courts have found training on copyrighted text to be fair use, but the case turned on piracy.",
+     "Commenters explain that US statutory damages add a set amount per registered work on top of actual losses, which is why the figure is large."
+    ],
+    "comment_count": 23,
+    "comments_read": 17,
+    "disagreement": "Several commenters argue that a simple purchase price would not be enough, since US law allows extra statutory damages for registered works. Others say Anthropic's later practice of buying and scanning used books is still untested and may not be settled.",
+    "links": [
+     {
+      "label": "Settlement agreement PDF",
+      "url": "https://assets-us-01.kc-usercontent.com/1eeb16db-4934-006e-40a6-38fa91285ebb/d8578720-9fd0-4c27-9c7f-041bac826869/Class%20Action%20Settlement%20Agreement.pdf"
+     },
+     {
+      "label": "Report on Nvidia contacting Anna's Archive for pirated books",
+      "url": "https://torrentfreak.com/nvidia-contacted-annas-archive-to-secure-access-to-millions-of-pirated-books/"
+     }
+    ],
+    "main_view": "Most commenters say the headline is misleading. They note this was a class action over pirated books, not a deal with Bloomsbury alone. They also say the money may have been released by the settlement administrator rather than paid by Anthropic today.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 2,
    "hn_url": "https://news.ycombinator.com/item?id=50809692",
    "id": 50809692,
-   "last_seen": 1796745916.419266,
+   "last_seen": 1796747431.2201145,
+   "media_checked": true,
    "no_summary_reason": "Article not accessible (page returned error 429)",
-   "score": 17,
+   "score": 40,
    "time": 1796744063,
    "title": "Anthropic makes first payment in record £1.1B settlement",
    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
