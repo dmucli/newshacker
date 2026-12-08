@@ -1,0 +1,1565 @@
+{
+ "front_page": [
+  50807594,
+  50809071,
+  50809372,
+  50809429,
+  50805617,
+  50807349,
+  50807506,
+  50779353,
+  50798828,
+  50800677,
+  50778436,
+  50797973,
+  50802204,
+  50807128,
+  50805459,
+  50775173,
+  50803268,
+  50782864,
+  50803168,
+  50809692,
+  50783076,
+  50796504,
+  50797510,
+  50800830,
+  50773985,
+  50799662,
+  50809016,
+  50799160,
+  50803387,
+  50767286
+ ],
+ "spend_usd": {
+  "2026-12-08": 0.754541
+ },
+ "stories": {
+  "50767286": {
+   "article_status": "full",
+   "by": "haunter",
+   "comments": 201,
+   "discussion": {
+    "additions": [
+     "A commenter who says they played the FIFA soccer game recalls that EA dropped the FIFA name after the governing body asked for much higher fees. The game was renamed EA Sports FC.",
+     "A commenter who says they are a game developer argues that licensed names bring a built-in fan base. They say original games often struggle to find players even when the gameplay is similar.",
+     "A commenter notes that sim racing players often use realistic tracks to learn a course before driving it in a real car, which raises the value of accurate layouts."
+    ],
+    "comment_count": 201,
+    "comments_read": 87,
+    "disagreement": "Some commenters argue real tracks are a big draw, so games that drop them would sell less. One commenter says the licensing is worth paying because iconic tracks help games sell and keep rivals out.",
+    "links": [
+     {
+      "label": "Spiegel article on how copyright law affected German industry in the 1800s",
+      "url": "https://www.spiegel.de/international/zeitgeist/no-copyright-law-the-real-reason-for-germany-s-industrial-expansion-a-710976.html"
+     },
+     {
+      "label": "GTA Base page showing a GTA 6 car that some say resembles a Porsche",
+      "url": "https://www.gtabase.com/gta-6/vehicles/comet-retro-custom"
+     },
+     {
+      "label": "Wikipedia article on how type design is protected by intellectual property law",
+      "url": "https://en.wikipedia.org/wiki/Intellectual_property_protection_of_typefaces"
+     }
+    ],
+    "main_view": "Most commenters say licensing fees for real tracks and car brands are driving up game costs, and many think game makers should use fictional tracks instead. Several argue that sim racing fans care most about accurate tracks, so the fees may be hard to avoid for serious racing games.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50767286",
+   "id": 50767286,
+   "last_seen": 1796745916.419266,
+   "score": 131,
+   "summary": {
+    "article_type": "news",
+    "headline": "Rising licensing fees push real race tracks out of video games",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Race track owners are sharply raising the fees they charge video game makers to include their circuits, according to a report in The Drive.",
+     "Tim Wheatley of RaceSimCentral, who has worked in game licensing, discussed the issue in a video. He says Motorsport Vision, owner of British circuits including Brands Hatch and Oulton Park, raised its price by 4,000% over three years. He says the company was probably charging too little before.",
+     "An anonymous racing game developer told The Drive that tracks began raising fees during the pandemic. The developer named Laguna Seca, Spa-Francorchamps and Silverstone as costly, and said Silverstone asked more than $200,000. Silverstone appeared in Gran Turismo 6 in 2013 but not in later games in Sony's series.",
+     "Some games instead use invented tracks modeled on real ones. Project Motor Racing has a course called Northampton that resembles Silverstone. Wheatley expects brands to be dropped, free content to become paid, and some games to be pulled from sale."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796420433,
+   "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+   "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games"
+  },
+  "50773985": {
+   "article_status": "full",
+   "by": "bucket2015",
+   "comments": 40,
+   "discussion": {
+    "additions": [
+     "Commenters say Safari has a similar setting, \"Preload top hit in the background,\" which is on by default. One commenter who has written about it says it raises the same privacy concerns.",
+     "A commenter notes that Chrome skips this prerendering when developer tools are open, which helps explain why the bug was hard to reproduce. Another says Firefox chose only to preconnect to sites, not fully load them."
+    ],
+    "comment_count": 40,
+    "comments_read": 32,
+    "disagreement": "A few commenters argue the author is confused about the setup, saying the problem is client-side JavaScript running during typing, not a simple web request. One commenter says the real fix is for the app to store sign-up status on its server rather than on the device.",
+    "links": [
+     {
+      "label": "Blog post on Safari's preload setting and its privacy effects",
+      "url": "https://lapcatsoftware.com/articles/preload-top-hit.html"
+     }
+    ],
+    "main_view": "Most commenters say the story shows a real design flaw. Chrome loads and runs a likely next page in the background before the user presses Enter, so that page can write data to local storage. Several say this hurts users through privacy and resource use, and is more than a bug for the author.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50773985",
+   "id": 50773985,
+   "last_seen": 1796745916.419266,
+   "score": 100,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Chrome's background page loading caused a hidden sign-up bug",
+    "links": [
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     },
+     {
+      "text": "localStorage",
+      "title": "Web storage",
+      "url": "https://en.wikipedia.org/wiki/Web_storage"
+     },
+     {
+      "text": "DevTools",
+      "title": "Web development tools",
+      "url": "https://en.wikipedia.org/wiki/Web_development_tools"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Tom Bennet describes how Google Chrome's habit of loading pages before users press Enter broke the sign-up process at his employer, Synthesia.",
+     "When a user types in the address bar, Chrome may fully prerender the top suggestion in the background, running its JavaScript code. Anything that code saves to localStorage, a browser feature that stores data for a website, stays saved even if the user never visits the page. Chrome documents this behaviour.",
+     "Synthesia's app saves the web address details of a user's first visit to pick an onboarding flow, and saves them only once. Colleagues testing in Incognito windows got the wrong flow because Chrome had already loaded a different app page invisibly and saved its details first.",
+     "Bennet says the bug took months to find. Chrome does not prerender when DevTools, its built-in debugging tools, are open, and fresh profiles have no history to suggest. The fix checks the document.prerendering property and waits until the user actually opens the page."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796481372,
+   "title": "Chrome Prerendering Is Weird",
+   "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird"
+  },
+  "50775173": {
+   "article_status": "full",
+   "by": "dbspin",
+   "comments": 6,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50775173",
+   "id": 50775173,
+   "last_seen": 1796745916.419266,
+   "score": 37,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger reviews 1994 book on Dublin's Kasbah brothel",
+    "links": [
+     {
+      "text": "Gardaí",
+      "title": "Garda Síochána",
+      "url": "https://en.wikipedia.org/wiki/Garda_S%C3%ADoch%C3%A1na"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Gareth Stack reviews \"Ladies of the Kasbah\", Dave Mullins' 1994 book about a Dublin brothel of the 1980s and the women who worked there. Stack says he found the forgotten book in a militaria shop in County Meath.",
+     "The Kasbah operated from two buildings on Belvedere Place and Mountjoy Square and served mainly clients with unusual sexual tastes. According to the book, changes in the law created a brief period of tolerance in the 1980s. Brothels run by women, posing as health studios and massage parlours, weakened the grip of pimps and made the work safer, the book says.",
+     "Stack calls Mullins' tabloid prose dated but often funny. The book describes politicians and clergy among the clients but names none of them.",
+     "The brothel closed after a former client, John Keegan, complained to the Gardaí, Ireland's police. Officers filmed 123 clients. Owner Marion Murphy received a fine and a suspended sentence at a 1993 trial. Stack writes that such closures pushed women back onto the streets."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796488553,
+   "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
+   "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/"
+  },
+  "50778436": {
+   "article_status": "full",
+   "by": "mheilemann",
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter says a tool called CryoFlux reads the raw magnetic signal from a disk and is a better choice for damaged floppies. Another says the Greaseweazle and Flashfloppy projects are still used to repair and archive old machinery and game disks.",
+     "A commenter notes that Greaseweazle does not work with Apple II drives on its own. The commenter says a port of it for the Raspberry Pi Pico board supports those drives directly.",
+     "A commenter points to cdparanoia, a CD-reading program that re-reads sectors until the results agree, as an earlier example of the same idea."
+    ],
+    "comment_count": 22,
+    "comments_read": 17,
+    "disagreement": "One commenter doubts the method works well, arguing that read errors may repeat across tries or hit neighboring positions, which would defeat a simple majority vote. Another says a 'majority' can tie, and suggests keeping vote counts so ties can be told apart from clear results.",
+    "links": [
+     {
+      "label": "Applesauce, an established floppy recovery tool that one commenter calls very good but expensive",
+      "url": "https://applesaucefdc.com/"
+     },
+     {
+      "label": "Adafruit Floppy project for connecting Apple II drives to a Raspberry Pi Pico",
+      "url": "https://github.com/adafruit/Adafruit_Floppy"
+     },
+     {
+      "label": "Greaseweazle, a floppy disk reading and imaging project",
+      "url": "https://github.com/keirf/greaseweazle"
+     }
+    ],
+    "main_view": "Most commenters praise the write-up as a useful record of a niche repair method. Several say the idea of reading each part of a disk several times and taking the majority answer is sound. Many also say the text reads like AI-generated writing, and a few complain about its length and styling.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50778436",
+   "id": 50778436,
+   "last_seen": 1796745916.419266,
+   "score": 42,
+   "summary": {
+    "article_type": "other",
+    "headline": "Archivist repairs old Apple II floppy images by voting across repeated reads",
+    "links": [
+     {
+      "text": "Apple II",
+      "title": "Apple II",
+      "url": "https://en.wikipedia.org/wiki/Apple_II"
+     },
+     {
+      "text": "sectors",
+      "title": "Disk sector",
+      "url": "https://en.wikipedia.org/wiki/Disk_sector"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Michael Heilemann describes a program that repairs digital copies of 40-year-old Apple II floppy disks by comparing several reads of each disk.",
+     "Each disk is captured several times. For each of its 560 sectors, the blocks of 256 bytes that make up a disk, the program drops failed reads and keeps the rest. Failed reads show up as filler, such as all zeros. Where clean reads disagree, a byte-by-byte majority vote decides, and the sector is flagged for a human to check.",
+     "The program also works out which files are re-reads of the same disk, using capture times, file names and shared content. Heilemann says one early mistake merged two different work disks into a corrupted image.",
+     "On his collection, the program found 61 disks with enough re-reads, from 560 captures. It recovered 1,936 sectors and settled 159 disputed ones by vote. A separate tool handled raw \"nibble\" captures of copy-protected disks, fully verifying an Ultima IV boot disk."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796508600,
+   "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+   "url": "https://norsewanderer.com/blog/BlogDSK7.html"
+  },
+  "50779353": {
+   "article_status": "unavailable",
+   "by": "rendx",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50779353",
+   "id": 50779353,
+   "last_seen": 1796745916.419266,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 22,
+   "time": 1796515072,
+   "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+   "url": "https://www.nature.com/articles/s43247-025-02904-y"
+  },
+  "50782864": {
+   "article_status": "unavailable",
+   "by": "_samt_",
+   "comments": 16,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50782864",
+   "id": 50782864,
+   "last_seen": 1796745916.419266,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 64,
+   "time": 1796554902,
+   "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+   "url": null
+  },
+  "50783076": {
+   "article_status": "full",
+   "by": "sph",
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter says the default tune comes from Francisco Tárrega's piece \"Gran Vals\".",
+     "A commenter says that European Nokia, Siemens and Ericsson phones into the early 2000s were often labeled Made in Europe, sometimes including the charger.",
+     "A commenter who says they know Nokia's history says the company's devices were designed mostly in Finland, with factories in Germany and Hungary. Chips came largely from Asian makers."
+    ],
+    "comment_count": 21,
+    "comments_read": 19,
+    "disagreement": "One commenter doubts that a modern iPhone could make a custom ringtone without an app, though another notes ringtones are now more complex than a series of beeps.",
+    "links": [
+     {
+      "label": "Wikipedia article on the Seikilos epitaph, an ancient Greek song",
+      "url": "https://en.wikipedia.org/wiki/Seikilos_epitaph"
+     }
+    ],
+    "main_view": "Most commenters enjoyed the nostalgia of writing ringtones on old Nokia phones. Several said they had written their own tunes as teenagers.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50783076",
+   "id": 50783076,
+   "last_seen": 1796745916.419266,
+   "score": 72,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Developer rebuilds Nokia ringtone composer in under 512 bytes of JavaScript",
+    "links": [
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     },
+     {
+      "text": "RTTTL",
+      "title": "Ring Tone Text Transfer Language",
+      "url": "https://en.wikipedia.org/wiki/Ring_Tone_Text_Transfer_Language"
+     },
+     {
+      "text": "regular expression",
+      "title": "Regular expression",
+      "url": "https://en.wikipedia.org/wiki/Regular_expression"
+     },
+     {
+      "text": "Web Audio API",
+      "title": "HTML audio",
+      "url": "https://en.wikipedia.org/wiki/HTML_audio"
+     },
+     {
+      "text": "Arduino",
+      "title": "Arduino",
+      "url": "https://en.wikipedia.org/wiki/Arduino"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer writing at zserge.com describes building a player for old Nokia phone ringtones. It takes about 445 bytes of JavaScript, the main programming language of web pages.",
+     "The player reads RTTTL, the text format Nokia phones such as the 3310 used for user-composed ringtones. The format allows only one note at a time, with no chords. The author says this makes it easy to write, read and play, and hobbyists still use it on Arduino boards.",
+     "The post walks through the code. It uses a regular expression, a pattern-matching rule for text, to pick out each note's length, pitch, sharp sign and octave. A small arithmetic trick converts note letters into positions on the 12-note musical scale. The Web Audio API, a browser feature for generating sound, then produces a square wave that mimics the old phones' buzzer.",
+     "The author also built a simple web editor. Songs and their tempo are stored in the page's web address, so they can be shared by copying the link. The post is dated October 13, 2020."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796557328,
+   "title": "Nokia Composer in 512 Bytes",
+   "url": "https://zserge.com/posts/nokia/"
+  },
+  "50796504": {
+   "article_status": "full",
+   "by": "nonethewiser",
+   "comments": 400,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are a priest with no coding background built an online liturgy missal with AI. They say their knowledge of the liturgy mattered more than their technical skill.",
+     "A commenter who says they work at a company with a large finance app says the CFO's AI-built code had strong business logic but weak architecture and security. They say production-ready code still needs an engineer.",
+     "A commenter who says they teach AI classes to office workers says a few hours of training made a large difference in what those workers could do."
+    ],
+    "comment_count": 400,
+    "comments_read": 106,
+    "disagreement": "Several commenters argue the skill is real and lasting, not a passing trick. One says that knowing when not to use AI, and how to scope tasks, is a real skill that many people lack, and that the gap between users is wide.",
+    "links": [
+     {
+      "label": "Rich Sutton's essay The Bitter Lesson, cited for the idea that general methods beat hand-built tricks over time",
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+     },
+     {
+      "label": "A commenter's essay on whether expert AI users will matter in the future",
+      "url": "https://kylekukshtel.com/will-there-be-expert-ai-users-future"
+     }
+    ],
+    "main_view": "Most commenters say AI skill exists but is shrinking in value. They argue that domain knowledge, clear communication and software engineering matter more, and that newer models absorb the tricks people learn today.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50796504",
+   "id": 50796504,
+   "last_seen": 1796745916.419266,
+   "score": 448,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Hacker News user argues skill with AI tools barely matters",
+    "links": [
+     {
+      "text": "graph databases",
+      "title": "Graph database",
+      "url": "https://en.wikipedia.org/wiki/Graph_database"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on Hacker News, a user argues that \"AI skill\", the ability to get good results from AI tools, is irrelevant or does not really exist.",
+     "The author says the idea came from sharing sessions at work, held the previous month, where colleagues described their AI workflows. The author's view is that two things almost fully determine the quality of the work: the user's knowledge of the subject and the ability of the AI model.",
+     "The author allows one exception. A person can still be totally incompetent with AI tools, for example by failing to give the model basic context.",
+     "Add-ons such as wikis, graph databases, which store data as linked points, and project management frameworks do not change the final output much, the author writes. Workflows still matter, the post says, but mostly as personal habits and shortcuts for repeated tasks."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796657946,
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": null
+  },
+  "50797510": {
+   "article_status": "full",
+   "by": "nathanfig",
+   "comments": 342,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on maritime surveillance for developing countries says local officials there now use AI to build their own tools from supplied data.",
+     "A commenter who says they work at Retool says a US Army Corps of Engineers staffer used a vibe-coded phone app to replace paper reports on sea turtle sightings during dredging. The staffer was not a software engineer.",
+     "A commenter who says they work at a software firm says a sales team built prototypes with AI that engineers then had to rebuild, which took weeks."
+    ],
+    "comment_count": 342,
+    "comments_read": 140,
+    "disagreement": "Several commenters warn that vibe-coded tools lack error handling, security and data safeguards, and that a non-engineer may not know these are missing. One says that when such tools hold data that matters in court or for regulators, they can fail badly.",
+    "links": [
+     {
+      "label": "US Army Corps of Engineers page on dredging operations",
+      "url": "https://www.sam.usace.army.mil/Missions/Civil-Works/Navigation/Dredging-Operations/"
+     },
+     {
+      "label": "earlier Hacker News discussion on a related topic",
+      "url": "https://news.ycombinator.com/item?id=40633029"
+     }
+    ],
+    "main_view": "Most commenters say vibe coding, building software by prompting an AI, lets non-programmers solve small local problems that no company would fund. Several point to spreadsheets and Visual Basic in the 1990s as earlier versions of the same trend.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 31 words (max 30): \"A commenter who says they work at Retool says a US Army Corps of Engineers staff...\". Split it."
+    ],
+    "unchecked": true
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50797510",
+   "id": 50797510,
+   "last_seen": 1796745916.419266,
+   "score": 649,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Reef conservationists are building their own software with AI agents",
+    "links": [
+     {
+      "text": "git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer who builds tools for ocean scientists writes that many coral reef field workers are now using AI agents to write their own software.",
+     "The author is attending Reef Futures, a conference for reef conservationists. Many attendees have never written code, have no support staff and some barely have electricity, the author says. Examples include custom systems for tagging and tracking coral health, fundraising sites, and setups that once needed experience with git, a tool for managing code versions.",
+     "According to the post, an ecologist on a beach with a laptop can now ask Claude, an AI chatbot, for help. Claude can run a disease classification model published on GitHub against that day's dive footage.",
+     "The author argues that software makers must listen more closely to users, who can otherwise build something good enough themselves. The author also says that offering data through a cheap, accessible API, a way for programs to request data, matters more, since agents will steer users toward such sources."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796662854,
+   "title": "They are vibecoding in the field",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
+  },
+  "50797973": {
+   "article_status": "full",
+   "by": "dylanhouli",
+   "comments": 778,
+   "discussion": {
+    "additions": [
+     "A commenter who says they build software professionally reports that they still review every line AI writes, and that their code is rated higher by peers than before.",
+     "A commenter who says they are a lawyer's spouse describes her firm using AI for drafts while she still handles clients, which they say is the part AI cannot do.",
+     "One commenter notes that the cost of AI models is expected to keep falling, while another says the labs are spending heavily and the cost could rise."
+    ],
+    "comment_count": 778,
+    "comments_read": 102,
+    "disagreement": "Several commenters say the fast AI clone shows little. They note that one-shot apps are often broken, that the last 10 percent of a project takes the most work, and that AI does not yet replace experienced engineers.",
+    "links": [
+     {
+      "label": "Essay arguing that the process of building changes the builder more than the product",
+      "url": "https://nekolucifer.substack.com/p/the-deliverable-is-you-programming"
+     },
+     {
+      "label": "Multiplayer game whose creator described a three-year build and a security breach after launch",
+      "url": "https://spacefightinggame.com"
+     }
+    ],
+    "main_view": "Most commenters say learning still matters, even though AI can now build simple apps quickly. Many argue the value lies in judgment, taste, and the skills gained along the way rather than in the finished product.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50797973",
+   "id": 50797973,
+   "last_seen": 1796745916.419266,
+   "score": 900,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developer asks whether learning to code still pays as AI improves",
+    "links": [
+     {
+      "text": "IndexedDB",
+      "title": "IndexedDB",
+      "url": "https://en.wikipedia.org/wiki/IndexedDB"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on Hacker News, a developer asks whether learning technical skills is still worth it as AI tools improve. The author spent about three years and 3,100 hours building a time-tracking app.",
+     "The author says they shared a timer design from the app on Reddit to get feedback. Another user scoffed that they could \"clone it with AI\" in 25 minutes and posted a copy five minutes later. The author says the copy was badly broken, but the exchange still bothered them.",
+     "The app took so long, the author writes, because they rebuilt parts many times. Along the way they learned about time zones, offline syncing across devices and IndexedDB, a database built into web browsers.",
+     "The author says AI may be able to build whole apps in a day within five to ten years. They ask how someone who enjoys learning but needs income should choose skills that will not become obsolete."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796665056,
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": null
+  },
+  "50798828": {
+   "article_status": "full",
+   "by": "susam",
+   "comments": 146,
+   "discussion": {
+    "additions": [
+     "The author, who goes by Susam, took modules in number theory, Galois theory, coding theory, and calculus of variations. A commenter who says they took the same program notes that the exams are three hours long and have changed format over time.",
+     "A commenter who says they took an Open University exam in person in the Netherlands describes the remote proctoring setup as very demanding, so they travelled to a venue instead.",
+     "A commenter who says they worked on a similar path notes that the Open University charges per module rather than a yearly fee, which the author confirmed."
+    ],
+    "comment_count": 146,
+    "comments_read": 116,
+    "disagreement": "One commenter argues that the fact that AI can now solve many problems makes learning mathematics feel empty for them, and that AI takes away the satisfaction of hard work. Another says that the joy of struggling through problems is the whole point, and that AI tools reduce that joy.",
+    "links": [
+     {
+      "label": "Open University Master's in Mathematics course page, listing available modules",
+      "url": "https://www.open.ac.uk/postgraduate/qualifications/f04/"
+     },
+     {
+      "label": "Blog post listing math textbooks recommended by a commenter",
+      "url": "https://www.susanrigetti.com/math"
+     },
+     {
+      "label": "Author's earlier Hacker News post on his math background",
+      "url": "https://news.ycombinator.com/item?id=50800277"
+     }
+    ],
+    "main_view": "Most commenters congratulate the author on finishing a part-time Master's in mathematics with the Open University, a distance-learning university in the UK, over six years while working full time. Many say the story encourages them to start their own study later in life.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50798828",
+   "id": 50798828,
+   "last_seen": 1796745916.419266,
+   "score": 1197,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News reader completes maths master's after six years of hobby study",
+    "links": [
+     {
+      "text": "Open University",
+      "title": "Open University",
+      "url": "https://en.wikipedia.org/wiki/Open_University"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A Hacker News user says he has completed a Master's in Mathematics with Distinction, six years after a comment on the site inspired him to start studying.",
+     "In a post on the forum, the author writes that he signed up for a mathematics module at the Open University in Milton Keynes. The Open University is a UK university that teaches mainly by distance learning. He had a full-time job and had been out of formal education for 15 years.",
+     "He says he took up mathematics as a hobby, with no plan to finish a degree. One module led to another, and he finished the master's earlier this year.",
+     "He has published a blog post describing the six years and giving a high-level overview of the topics he studied. He thanks the user @EliRivers, whose comment got him started."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796669169,
+   "title": "Thank You HN: Six Years of Mathematics",
+   "url": null
+  },
+  "50799160": {
+   "article_status": "full",
+   "by": "blnkhz",
+   "comments": 99,
+   "discussion": {
+    "additions": [
+     "The original domain was used for Microsoft's 2007 Defy All Challenges campaign, which sold Visual Studio with machinima videos, a type of video made inside games. The campaign launched on an island in Second Life, an online virtual world.",
+     "A commenter who says they collect old tech shirts notes that the address on the back of a shirt was dead. The site's author says about 45 sites still linked to it, and those links now point to the new page.",
+     "A commenter says the site worked well on an old 2009 iMac running Debian Linux, using the Ladybird web browser."
+    ],
+    "comment_count": 99,
+    "comments_read": 73,
+    "disagreement": "Several commenters say the text reads as written by an AI language model and feels fake or overly dramatic. One commenter says they checked it with an AI detection tool, which agreed. Another commenter says they could not tell.",
+    "links": [
+     {
+      "label": "Archived 2009 Microsoft Defy All Challenges page, showing a pirate message asking for Silverlight",
+      "url": "https://web.archive.org/web/20090214234806/http://www.microsoft.com/defyallchallenges/default.aspx?lang=en"
+     },
+     {
+      "label": "Old Microsoft Scroogled site, which now redirects to microsoft.com",
+      "url": "http://scroogled.com/"
+     },
+     {
+      "label": "Wikipedia article on Metro, the Windows tile design style",
+      "url": "https://en.wikipedia.org/wiki/Metro_(design_language)"
+     }
+    ],
+    "main_view": "Most commenters praise the site's look and scrolling effect, calling it fun, well made, and a good use of the web. Several say they would like the style used more widely, though others find it annoying.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50799160",
+   "id": 50799160,
+   "last_seen": 1796745916.419266,
+   "score": 476,
+   "summary": {
+    "article_type": "other",
+    "headline": "Thrift store shopper registers lapsed Microsoft campaign web address from old shirt",
+    "links": [
+     {
+      "text": "Visual Studio",
+      "title": "Visual Studio",
+      "url": "https://en.wikipedia.org/wiki/Visual_Studio"
+     },
+     {
+      "text": "Second Life",
+      "title": "Second Life",
+      "url": "https://en.wikipedia.org/wiki/Second_Life"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A person who bought a Microsoft T-shirt in a thrift store for $3 has registered the expired web address printed on its back. The story is told in a post on the revived site.",
+     "Microsoft launched www.defyallchallenges.com in 2007 as an ad campaign for Visual Studio, its software for writing programs. The campaign used video games to dramatize the challenges developers face. The address appeared on conference T-shirts and at a Visual Studio launch event in Second Life, an online virtual world.",
+     "After the campaign ended, the domain lapsed. The author, who goes by blnkhz and collects tech T-shirts made before 2010, typed in the address, found nothing loaded and registered it.",
+     "The new page tells owners of the shirt that the address works again. It says the site is not affiliated with Microsoft and counts visits without cookies or cross-site tracking."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796670684,
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/"
+  },
+  "50799662": {
+   "article_status": "full",
+   "by": "handfuloflight",
+   "comments": 118,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested it on a MacBook Air reports the nano model takes about 647 milliseconds on a 37-second clip. It is slower than Parakeet Ultra but more accurate on names and symbols like C plus plus and Gödel.",
+     "A commenter who says they tested several diarization models reports that Nemotron 3 Diarization makes fewer speaker errors than pyannote community-1 on a meeting test set.",
+     "A commenter who says they run a police scanner transcription service reports the model's word error rate is about twice that of Whisper large v3 on their radio recordings."
+    ],
+    "comment_count": 118,
+    "comments_read": 87,
+    "disagreement": "Several commenters say the model's scores look inflated, and that it still lags Mistral's and Microsoft's newer models in their own tests. One says it is slower than Qwen on their work, and another says a closed Microsoft model scores better.",
+    "links": [
+     {
+      "label": "Web interface for trying the model, shared by a commenter",
+      "url": "https://github.com/simonw/cohere-transcribe-ui"
+     },
+     {
+      "label": "Streaming version of the model, shared by a commenter",
+      "url": "https://github.com/pepinu/cohere-transcribe-stream"
+     },
+     {
+      "label": "Accuracy and speed chart for the nano model",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/main/assets/pareto.png"
+     }
+    ],
+    "main_view": "Most commenters praise the new open-weight Cohere speech recognition model as accurate and a step up from Whisper and Parakeet, especially the small nano version. Several say it runs well on laptops and phones.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50799662",
+   "id": 50799662,
+   "last_seen": 1796745916.419266,
+   "score": 408,
+   "summary": {
+    "article_type": "release",
+    "headline": "Cohere releases two open speech recognition models, Transcribe 2 and Nano",
+    "links": [
+     {
+      "text": "open-weight",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     },
+     {
+      "text": "speech recognition",
+      "title": "Speech recognition",
+      "url": "https://en.wikipedia.org/wiki/Speech_recognition"
+     },
+     {
+      "text": "word error rate",
+      "title": "Word error rate",
+      "url": "https://en.wikipedia.org/wiki/Word_error_rate"
+     },
+     {
+      "text": "parameters",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Apache 2.0",
+      "title": "Apache License",
+      "url": "https://en.wikipedia.org/wiki/Apache_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cohere, an artificial intelligence company, has released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models whose internal settings anyone can download and run. The company says Transcribe 2 has the lowest word error rate of any open model on English and multilingual tests.",
+     "On seven public English datasets, Transcribe 2 gets 4.39% of words wrong, according to Cohere, against 7.84% for OpenAI's Whisper large-v3. It ranks first among open models on the Hugging Face Open ASR Leaderboard, a public ranking of transcription systems. Cohere says it also does well on noisy recordings, accented English and speech that switches between languages mid-sentence.",
+     "The full model has 2 billion parameters, the adjustable values a model learns in training. Nano has 450 million and is meant for laptops and other small devices. Both add word-level timestamps, automatic language detection and a choice between verbatim and cleaned-up text.",
+     "The models are released under Apache 2.0, a permissive open-source license. Through the OpenRouter service, Transcribe 2 costs $0.000025 per second of audio."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796672994,
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2"
+  },
+  "50800677": {
+   "article_status": "full",
+   "by": "acossta",
+   "comments": 164,
+   "discussion": {
+    "additions": [
+     "Privileged ports below 1024 need root to bind, so an unprivileged attacker cannot take them over. A commenter notes that web servers like nginx bind to port 80 or 443 as root, then drop privileges, which keeps them safe.",
+     "A commenter says the bug can also hit ordinary software by accident. A client that connects to localhost can be sent to the wrong socket if another app holds the same port over IPv6.",
+     "A commenter who says they manage servers suggests audit rules that log bind and socket calls from non-system users, so administrators can spot abuse."
+    ],
+    "comment_count": 164,
+    "comments_read": 64,
+    "disagreement": "Some commenters say the bug is less alarming than its scanner rating suggests, since attackers need a local account and services on ports above 1024 are the only exposed ones. One says it is hard to see a real attack that would warrant worry.",
+    "links": [
+     {
+      "label": "Author's writeup explaining the bug",
+      "url": "https://agus.red/writeups/tcp-port-hijack/"
+     },
+     {
+      "label": "Article on why SO_REUSEPORT exists and how it is used",
+      "url": "https://vincent.bernat.ch/en/blog/2026-reuseport-ebpf-go#so_reuseport-option"
+     }
+    ],
+    "main_view": "Most commenters say the bug is serious mainly for shared machines and services that listen on all addresses (0.0.0.0) over IPv4. They note that binding only to a specific address, or listening on IPv6 too, blocks the attack. Several say the fix is to update the kernel.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50800677",
+   "id": 50800677,
+   "last_seen": 1796745916.419266,
+   "score": 712,
+   "summary": {
+    "article_type": "release",
+    "headline": "Linux flaw lets ordinary users seize other programs' TCP ports",
+    "links": [
+     {
+      "text": "Linux kernel",
+      "title": "Linux kernel",
+      "url": "https://en.wikipedia.org/wiki/Linux_kernel"
+     },
+     {
+      "text": "socket",
+      "title": "Network socket",
+      "url": "https://en.wikipedia.org/wiki/Network_socket"
+     },
+     {
+      "text": "CVSS",
+      "title": "Common Vulnerability Scoring System",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A flaw in the Linux kernel, the core software that runs Linux systems, lets unprivileged users hijack network ports used by other programs. Researcher Juan Agustin Niccolini disclosed it on December 7, 2026. The bug, tracked as CVE-2026-143532, was introduced in version 4.11 in 2017 by a performance change. It rates 7.8 on the CVSS severity scale.",
+     "An attacker can take over a port, or network channel, used by another service listening on all addresses, and receive all its incoming traffic. The targeted service keeps running and is never alerted. No special configuration makes a system vulnerable, Niccolini says.",
+     "The bug lies in a shortcut the kernel uses to speed up binding to ports. The kernel remembers one socket that already passed a conflict check and lets similar later sockets skip the check. That shortcut ignores two options, so an attacker can slip in a conflicting socket.",
+     "The fix is in kernel 7.4-rc4 and in stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8. Niccolini says updating the kernel is the recommended remedy, as no general mitigation exists."
+    ],
+    "problems": [
+     "Summary has 190 words (max 180). Cut background first."
+    ],
+    "unchecked": true
+   },
+   "time": 1796677586,
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+  },
+  "50800830": {
+   "article_status": "full",
+   "by": "talboren",
+   "comments": 110,
+   "discussion": {
+    "additions": [
+     "A commenter says the bug lets a firewall see a different packet than the kernel sees, so an attacker could slip traffic past it by posing as an existing connection. The commenter describes this as a summary of the flaw, not a formal finding.",
+     "A commenter who says they worked on an embedded network device says IP fragments caused packet-of-death and other bugs in both IPv4 and IPv6 there.",
+     "A commenter who says they ran into intermittent problems says a cloud provider's network path dropped IPv6 fragments, which made a VPN link fail only at certain times."
+    ],
+    "comment_count": 110,
+    "comments_read": 55,
+    "disagreement": "Several commenters argue that IPv6 is safe to run if it is set up with a proper firewall. They say disabling it only shifts risk, because IPv6 link-local traffic runs anyway. Others reply that IPv4 bugs are more common than IPv6 bugs.",
+    "links": [
+     {
+      "label": "Earlier Hacker News discussion of the same flaw, posted three days before",
+      "url": "https://news.ycombinator.com/item?id=50762116"
+     },
+     {
+      "label": "Another earlier Hacker News thread on a networking CVE, posted four days before",
+      "url": "https://news.ycombinator.com/item?id=50751730"
+     }
+    ],
+    "main_view": "Most commenters treat the flaw as another sign that IP fragments, small pieces of a large packet, keep causing security bugs. Several say the fix is to avoid IPv6 or disable it where possible.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50800830",
+   "id": 50800830,
+   "last_seen": 1796745916.419266,
+   "score": 336,
+   "summary": {
+    "article_type": "news",
+    "headline": "Linux kernel flaw lets crafted IPv6 packets slip past firewalls",
+    "links": [
+     {
+      "text": "Linux kernel",
+      "title": "Linux kernel",
+      "url": "https://en.wikipedia.org/wiki/Linux_kernel"
+     },
+     {
+      "text": "IPv6",
+      "title": "IPv6",
+      "url": "https://en.wikipedia.org/wiki/IPv6"
+     },
+     {
+      "text": "Netfilter",
+      "title": "Netfilter",
+      "url": "https://en.wikipedia.org/wiki/Netfilter"
+     },
+     {
+      "text": "ANSSI",
+      "title": "Agence nationale de la sécurité des systèmes d'information",
+      "url": "https://en.wikipedia.org/wiki/Agence_nationale_de_la_s%C3%A9curit%C3%A9_des_syst%C3%A8mes_d'information"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A flaw in the Linux kernel, present since January 2006, lets attackers bypass firewall rules using specially built IPv6 packets, according to the security firm Orca Security. The bug, CVE-2026-139281, is rated 9.1 out of 10 for severity and needs no login to exploit.",
+     "It sits in Netfilter, the kernel's built-in system for filtering network traffic, in code that tracks connections and reassembles fragmented IPv6 packets. A value meant to record a position inside a packet can hold only numbers up to 255. Long chains of IPv6 extension headers push it past that limit, and it wraps back to zero.",
+     "The firewall then sees a different destination than the one the packet reaches. A packet can look like allowed DNS traffic on port 53 while arriving at blocked port 9999. Researchers at ANSSI, France's national cybersecurity agency, found the bug.",
+     "Kernels 2.6.15 through 7.3.x are affected. Fixed versions include 6.12.119 and 7.3.6. Orca says no public exploit or attacks have been reported."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796678441,
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+  },
+  "50802204": {
+   "article_status": "unavailable",
+   "by": "magoghm",
+   "comments": 525,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow the field notes that the result is a claim, with proofs still being checked. Another says a Lean proof file in the release contained no actual proofs.",
+     "Several commenters say the work was done as paid work at Anthropic, not as a hobby, citing a published paper that thanks the company for support.",
+     "A commenter reports that a Mochizuki-style abc proof attempt has long been disputed at one specific corollary, and that a recent attempt faces similar gaps."
+    ],
+    "comment_count": 525,
+    "comments_read": 164,
+    "disagreement": "Several commenters say the credit belongs partly to the model and its makers, not one person. One commenter argues that other strong number theorists would reach similar results with the same access, so skill is less important than resources.",
+    "links": [
+     {
+      "label": "Granville article on how the abc conjecture would give a short proof of Fermat's Last Theorem",
+      "url": "https://www.ams.org/notices/200210/fea-granville.pdf"
+     },
+     {
+      "label": "Microsoft research project cited as evidence that heavy custom setups may not help AI models",
+      "url": "https://microsoft.github.io/FreeHand/"
+     },
+     {
+      "label": "Wikipedia page on Logic Theorist, an early program that proved theorems",
+      "url": "https://en.wikipedia.org/wiki/Logic_Theorist"
+     }
+    ],
+    "main_view": "Most commenters say the results are real and striking, but they focus on who gets access to the AI tools that produced them. Many argue that one researcher with unusual compute and model access is far ahead of peers.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50802204",
+   "id": 50802204,
+   "last_seen": 1796745916.419266,
+   "no_summary_reason": "Article not accessible (site blocks automated readers)",
+   "score": 549,
+   "time": 1796686446,
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
+  },
+  "50803168": {
+   "article_status": "full",
+   "by": "mtlynch",
+   "comments": 47,
+   "discussion": {
+    "additions": [
+     "A commenter who says they had to manage a shared Windows PC reports that a Zoom update task kept running for another user. That task later triggered a warning during an online proctored exam.",
+     "Online proctoring means remote supervision of tests through the test-taker's computer. The commenter says the exam software flagged the update task as an unauthorized program.",
+     "A commenter says Zoom wrote its own version of the H.264 video codec, a standard way of compressing video, and denied the bug existed when it was reported."
+    ],
+    "comment_count": 47,
+    "comments_read": 32,
+    "disagreement": "One commenter argues that Zoom's update mechanism is necessary and that the problem is software companies pushing too many updates. Another says the real issue is that Zoom's developers are paid little and that the company has little reason to keep the product secure.",
+    "links": [
+     {
+      "label": "2019 Hacker News thread on Apple removing Zoom's hidden web server",
+      "url": "https://news.ycombinator.com/item?id=20407233"
+     },
+     {
+      "label": "Wikipedia section on Zoom's security history",
+      "url": "https://en.wikipedia.org/wiki/Zoom_(software)#Security"
+     },
+     {
+      "label": "Open-source Go library for the Zoom API, not a full app",
+      "url": "https://github.com/RealKeyboardWarrior/zoomer"
+     }
+    ],
+    "main_view": "Most commenters say Zoom's history of security problems, including a hidden local web server and an installed update task, makes them wary of the desktop app. Many say they use Zoom only in a browser, which they see as a smaller risk.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50803168",
+   "id": 50803168,
+   "last_seen": 1796745916.419266,
+   "score": 291,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Researcher reports unpatched Zoom video codec flaw, says fix refused",
+    "links": [
+     {
+      "text": "remote code execution",
+      "title": "Arbitrary code execution",
+      "url": "https://en.wikipedia.org/wiki/Arbitrary_code_execution"
+     },
+     {
+      "text": "H.264",
+      "title": "Advanced Video Coding",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Video_Coding"
+     },
+     {
+      "text": "buffer overflow",
+      "title": "Buffer overflow",
+      "url": "https://en.wikipedia.org/wiki/Buffer_overflow"
+     },
+     {
+      "text": "large language model",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A security researcher says they found an unpatched remote code execution flaw in Zoom's custom video codec, the software that compresses and decompresses video. The researcher reported it to Zoom in August 2026. In a writeup, the author says the bug remains present in the latest Zoom for Android, Linux, macOS and Windows.",
+     "The flaw sits in zlt, Zoom's own implementation of the H.264 video standard, a common format for compressing video. The author found a buffer overflow, where data written past the end of a memory block can corrupt the program. A crafted video frame can overwrite internal pointers and run attacker-supplied code, the author says. The researcher used a Chinese large language model, GLM, to build a working proof of concept on Linux.",
+     "Triggering the bug remotely needs a feature called Scalable Video Coding, which Zoom's servers control, and the author could not force it on. Zoom closed the report as informative, arguing client-side checks block the overflow. The author counters that attackers can bypass such checks, and says Zoom later asked for permission before publication."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796693575,
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/"
+  },
+  "50803268": {
+   "article_status": "full",
+   "by": "wglb",
+   "comments": 181,
+   "discussion": {
+    "additions": [
+     "A commenter who says they once worked at a large insurer says the company runs many old mainframe systems that date back decades. They say such systems are hard to update quickly.",
+     "Commenters note that Public companies must report material cybersecurity incidents to the SEC, the U.S. securities regulator, within four business days. Allstate has not made such a filing, according to the article quoted in the thread.",
+     "Another company, Principal Financial, also had systems offline in early December. It said it took them down to protect customer data and found no impact on customers."
+    ],
+    "comment_count": 181,
+    "comments_read": 82,
+    "disagreement": "Several commenters argue that shutting systems down on purpose is a sound move when a breach is suspected. They say a company holding large amounts of customer data should accept downtime over risk. Others say a planned outage would have been announced in advance.",
+    "links": [],
+    "main_view": "Most commenters doubt Allstate's account that the week-long outage was planned. Many suspect a security breach or a hack, and say the company has not disclosed one.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50803268",
+   "id": 50803268,
+   "last_seen": 1796745916.419266,
+   "score": 327,
+   "summary": {
+    "article_type": "news",
+    "headline": "Allstate CEO says week-long systems outage was a deliberate shutdown",
+    "links": [
+     {
+      "text": "SEC",
+      "title": "United States Securities and Exchange Commission",
+      "url": "https://en.wikipedia.org/wiki/United_States_Securities_and_Exchange_Commission"
+     },
+     {
+      "text": "Form 8-K",
+      "title": "Form 8-K",
+      "url": "https://en.wikipedia.org/wiki/Form_8-K"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Allstate's chief executive, Tom Wilson, told agency owners that the insurer's outage of more than a week was a deliberate shutdown of its systems. TechCrunch obtained a video of the internal event.",
+     "\"It was necessary to do it really quickly, and we did it intentionally,\" Wilson said, adding that the company's operational resilience plans worked. He did not say what triggered the shutdown or whether Allstate had suffered a cyberattack, saying some details could help others get around its security.",
+     "The outage began on November 23. Most systems were back by November 30, but eAgent and other internal systems remained down as of December 7, sources told TechCrunch. Agents could not quote insurance, bind policies or access records, and some say they permanently lost customers.",
+     "Allstate offered agencies about $2,000 each on average. Public companies must report material cybersecurity incidents to the SEC, the US market regulator, on a Form 8-K. Allstate has made no such filing."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796694188,
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+  },
+  "50803387": {
+   "article_status": "full",
+   "by": "lnyan",
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter says one of the paper's authors worked earlier on physics engine code that influenced the PhysX engine, a widely used game physics library.",
+     "A commenter says the model appears to handle glass breaking by managing coordinate updates, while the simulation itself splits the mesh. Another says the plastic deformation examples are hard to follow.",
+     "A commenter says the project seems to build on a 2000s-era cloth method called large-step cloth simulation, which is a older technique for stable cloth motion."
+    ],
+    "comment_count": 21,
+    "comments_read": 18,
+    "disagreement": "One commenter argues that the claim that physics simulations avoid exponential growth in neural network size is not self-evident. They say it may be that approximating such simulations with a neural net is the only practical option.",
+    "links": [
+     {
+      "label": "Carnegie Mellon page on large-step cloth simulation, the method a commenter says this work resembles",
+      "url": "https://publications.ri.cmu.edu/large-steps-in-cloth-simulation"
+     },
+     {
+      "label": "GitHub page for the project, which includes a pretrained checkpoint",
+      "url": "https://github.com/zhojyu/nedo"
+     }
+    ],
+    "main_view": "Most commenters see the work as a hybrid. A learned model updates parts of a physics simulation, while the classic solver still does most of the work. Several doubt that neural networks will fully replace hand-written physics.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50803387",
+   "id": 50803387,
+   "last_seen": 1796745916.419266,
+   "score": 154,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers build a small neural network that solves cloth simulation iteratively",
+    "links": [
+     {
+      "text": "implicit Euler solvers",
+      "title": "Backward Euler method",
+      "url": "https://en.wikipedia.org/wiki/Backward_Euler_method"
+     },
+     {
+      "text": "GPU",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers led by Jingyu Zhou have built NeDO, a neural network that simulates cloth by repeatedly refining its answer, like a conventional numerical solver. The authors say it produces garments that never pass through themselves or the body underneath.",
+     "NeDO trains without any example simulations. It learns by minimizing the same energy equation that traditional implicit Euler solvers, a standard method for stable physics simulation, try to reduce. Because each step is an ordinary solver state, more iterations give more accuracy.",
+     "On a two-layer outfit of 45,400 triangles, NeDO ran at about 65 frames per second on one consumer GPU with zero intersections, according to the paper. Rival learned simulators produced hundreds to thousands of intersections. In a harder test, NeDO failed with 5 iterations but succeeded with 20.",
+     "The model has about 110,000 parameters and trained in 98 minutes. The authors say it also handles multi-layer garments, solid objects and robotic manipulation tasks."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796695403,
+   "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "url": "https://zhoujingyu.com/nedo/"
+  },
+  "50805459": {
+   "article_status": "full",
+   "by": "Naracion",
+   "comments": 18,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50805459",
+   "id": 50805459,
+   "last_seen": 1796745916.419266,
+   "score": 124,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers generate a 512-pixel image in one pass with a frozen model",
+    "links": [
+     {
+      "text": "vision-language model",
+      "title": "Vision-language model",
+      "url": "https://en.wikipedia.org/wiki/Vision-language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers have introduced Jeveration, a system that generates a 512×512 pixel image in a single pass through a neural network, taking 78 milliseconds, according to their paper.",
+     "The authors say this is up to 122 times faster than existing unified models, while keeping competitive image quality. Jeveration builds on a frozen vision-language model, an AI trained on pictures and text whose weights stay unchanged.",
+     "The system predicts all parts of an image at once. The main problem, the authors write, is keeping those parallel predictions consistent, since one text prompt fits many valid images. They link every position to a shared random state, so each run gives a different but coherent picture.",
+     "Because the model tended to ignore that state, the team first trained it on discrete image codes. One version handles text-to-image generation, image-to-image editing and dense prediction, which labels every pixel of an image."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796716460,
+   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+   "url": "https://carol-lyh.github.io/Jeveration/"
+  },
+  "50805617": {
+   "article_status": "full",
+   "by": "throwAwayXYZ69",
+   "comments": 167,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked with a company hiring juniors says that new hires with no experience move faster, but often miss problems that experienced staff would catch.",
+     "A commenter who says they are a dyslexia-diagnosed family member's relative says a late diagnosis changed that person's career from truck driving to engineering.",
+     "A commenter says the UK NHS has long waits for ADHD assessment. Many people pay privately instead. Some later move to shared care, where the NHS covers the prescription cost."
+    ],
+    "comment_count": 167,
+    "comments_read": 104,
+    "disagreement": "Several commenters push back on the idea that ADHD is overdiagnosed. They say many people go untreated, and that medication has helped them. One commenter argues the opposite view is harmful. Another says ADHD is better explained by poor sleep or trauma, not by a brain difference.",
+    "links": [
+     {
+      "label": "Wikipedia page on fluid and crystallized intelligence, the difference between quick reasoning and learned knowledge",
+      "url": "https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence"
+     },
+     {
+      "label": "Earlier Hacker News thread where a poster offered to reply to everyone, but a commenter says they received no reply",
+      "url": "https://news.ycombinator.com/item?id=47297419"
+     }
+    ],
+    "main_view": "Most commenters thank the author and say the story encouraged them. Many focus on mental health, saying that asking for help and getting diagnosed for ADHD or depression changed their lives. Others discuss whether junior software developers still have a place in the job market as AI tools spread.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50805617",
+   "id": 50805617,
+   "last_seen": 1796745916.419266,
+   "score": 1010,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer who asked Hacker News for help in 2016 reports back",
+    "links": [
+     {
+      "text": "ADHD",
+      "title": "Attention deficit hyperactivity disorder",
+      "url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on Hacker News, a software engineer who asked the forum for help ten years ago describes how his life has changed since. In 2016 he had graduated three months earlier, was living with his parents and was struggling to find work.",
+     "Most replies told him to take any job and see a doctor. He took the first advice, sending more than 250 applications, and reported in 2018 that he had a job and his own place. He sought medical help only last year and was diagnosed with ADHD, an attention and impulse-control disorder, and mild depression.",
+     "He is now a staff engineer, a senior technical role, and spends much of his time hiring and mentoring junior developers. He writes that companies avoided hiring juniors before AI, and argues that AI tools are a reason to hire more of them.",
+     "He urges people who feel stuck to reach out to someone, noting that some who answered him in 2016 stayed in touch for ten years."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796717854,
+   "title": "Ten years ago I asked HN for help",
+   "url": null
+  },
+  "50807349": {
+   "article_status": "full",
+   "by": "DeepLogin",
+   "comments": 130,
+   "discussion": {
+    "additions": [
+     "A commenter who says they moderated and ran early-2000s forums describes forums as hierarchical, with no feeds and no paid tiers. Posts could be followed by email.",
+     "A commenter says search engines began indexing some public Discord channels this month. Another says Discord's new web-search feature mainly helps its user numbers.",
+     "Several commenters note that Discord could sell user content to AI companies, so crawling restrictions would not stop reuse."
+    ],
+    "comment_count": 130,
+    "comments_read": 55,
+    "disagreement": "Several commenters say forums were never as thoughtful as nostalgia suggests, and that spam and noise were common. One commenter argues Discord's closed design protects communities from outside disruption and astroturfing.",
+    "links": [
+     {
+      "label": "Discord help page on discoverable content on the web",
+      "url": "https://support.discord.com/hc/en-us/articles/44302319454359-Discoverable-Content-on-the-Web"
+     },
+     {
+      "label": "Example XDA forum guide that a commenter cites as a useful forum post",
+      "url": "https://xdaforums.com/t/guide-rooting-your-pixel-9-pro-9-pro-xl-magisk-apatch-kernelsu.4689802/"
+     }
+    ],
+    "main_view": "Most commenters say the move from forums to Discord is a loss. They point to Discord's closed design, poor search and lack of public indexing, and say that old answers vanish with the server.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50807349",
+   "id": 50807349,
+   "last_seen": 1796745916.419266,
+   "score": 175,
+   "summary": {
+    "article_type": "news",
+    "headline": "War Thunder closes its official forum and moves players to Discord",
+    "links": [
+     {
+      "text": "War Thunder",
+      "title": "War Thunder",
+      "url": "https://en.wikipedia.org/wiki/War_Thunder"
+     },
+     {
+      "text": "Discord",
+      "title": "Discord",
+      "url": "https://en.wikipedia.org/wiki/Discord"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of War Thunder, an online combat game featuring tanks, aircraft and ships, are shutting down the game's official forum, according to an announcement on the game's website.",
+     "The forum will become read-only on December 28 and will be removed entirely after February 8. All posts, comments and messages will then be deleted. The developers say players' Gaijin accounts, game access, progress and in-game items will not be affected, and they advise users to save any content they want to keep.",
+     "The company says forums are being replaced by faster ways of communicating. It is moving discussions to a new Discord server, a chat platform, where it will set up sections structured like the old forum. It also cites its accounts on Facebook, X and Instagram.",
+     "Players who redeem a code before the forum closes will receive a commemorative decal and the in-game title \"Forum Survivor\"."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796732964,
+   "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+   "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
+  },
+  "50807506": {
+   "article_status": "unavailable",
+   "by": "danybittel",
+   "comments": 16,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50807506",
+   "id": 50807506,
+   "last_seen": 1796745916.419266,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 81,
+   "time": 1796734069,
+   "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+   "url": "https://superspl.at/scene/5a0f9818"
+  },
+  "50807594": {
+   "article_status": "full",
+   "by": "Arqu",
+   "comments": 202,
+   "discussion": {
+    "additions": [
+     "A commenter says the company took about three days to tell the public, and that outside security firms often spotted the problem first.",
+     "A commenter who says they work in the industry reports a surge in patching and upgrade work at many businesses, with old software now being forced up to date.",
+     "Commenters say the company is rotating its signing credentials slowly, and that the stolen release keys put users at risk."
+    ],
+    "comment_count": 202,
+    "comments_read": 71,
+    "disagreement": "One commenter argues that the AI-driven threat will not be matched by defenders soon, and that long-term gains for defenders will come only after a painful stretch. Another says hardware separation, not cloud services, is the safer path.",
+    "links": [
+     {
+      "label": "Security firm report on the stolen HashiCorp release keys",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+     },
+     {
+      "label": "Report on a Reuters survey of rising breaches in October",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/30/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/"
+     },
+     {
+      "label": "OpenTofu pull request noting a pause in upstream HashiCorp provider updates",
+      "url": "https://github.com/opentofu/registry/pull/6972"
+     }
+    ],
+    "main_view": "Most commenters say the HashiCorp breach is one of many recent hacks, and they expect more. Several link the rise to AI tools that help attackers find weaknesses faster.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50807594",
+   "id": 50807594,
+   "last_seen": 1796745916.419266,
+   "score": 557,
+   "summary": {
+    "article_type": "news",
+    "headline": "HashiCorp investigates suspected intrusion into its software build systems",
+    "links": [
+     {
+      "text": "continuous integration",
+      "title": "Continuous integration",
+      "url": "https://en.wikipedia.org/wiki/Continuous_integration"
+     },
+     {
+      "text": "Terraform",
+      "title": "Terraform (software)",
+      "url": "https://en.wikipedia.org/wiki/Terraform_(software)"
+     },
+     {
+      "text": "infrastructure as code",
+      "title": "Infrastructure as code",
+      "url": "https://en.wikipedia.org/wiki/Infrastructure_as_code"
+     },
+     {
+      "text": "indicators of compromise",
+      "title": "Indicator of compromise",
+      "url": "https://en.wikipedia.org/wiki/Indicator_of_compromise"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "HashiCorp, which makes tools for managing cloud infrastructure, says it found potentially malicious activity in its continuous integration systems on December 5, 2026. These are automated systems that build and test software. The company disclosed the incident in a security bulletin dated December 7.",
+     "HashiCorp says it is checking whether attackers gained access to credentials used to build, sign and distribute its software. It is rotating affected credentials. So far it has found no evidence that published community or enterprise releases were compromised, the company says. As a precaution, it is restricting new software releases.",
+     "The company advises users to review activity logs and to pin dependencies for Terraform, its tool for defining infrastructure as code, using lock files. It also asks users to get Terraform providers, which are plug-ins that connect to services, only from official channels. Users should avoid automated upgrades until signing credentials are replaced.",
+     "The bulletin lists three IP addresses and two domains, euploading[.]com and app.lhr[.]life, as indicators of compromise."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796734635,
+   "title": "HashiCorp Has Been Breached",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+  },
+  "50809016": {
+   "article_status": "unavailable",
+   "by": "mfrw",
+   "comments": 10,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50809016",
+   "id": 50809016,
+   "last_seen": 1796745916.419266,
+   "no_summary_reason": "Article not accessible (paywall or access blocked)",
+   "score": 8,
+   "time": 1796741102,
+   "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+   "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"
+  },
+  "50809071": {
+   "article_status": "full",
+   "by": "encyclopedism",
+   "comments": 51,
+   "discussion": {
+    "additions": [
+     "A commenter notes that Knuth's talk is about his use of Claude, an AI model, and that the talk does not discuss other AI tools such as GPT or Gemini. Another says that Knuth's talk last year mentioned only Copilot.",
+     "A commenter says that the live stream of the talk is now private, and that Stanford has not yet posted an edited version.",
+     "A commenter says some reporters may have asked an AI model to make error reports to Knuth without knowing who he was."
+    ],
+    "comment_count": 51,
+    "comments_read": 34,
+    "disagreement": "One commenter argues the post is simply accurate, since a 90-year-old is near the end of an ordinary life. Another says the post is a fan fiction or dream rather than a real exchange.",
+    "links": [
+     {
+      "label": "Video of Knuth's recent talk, posted earlier in the thread",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM"
+     },
+     {
+      "label": "Short story Lena by Sam Hughes, about a brain uploaded to a computer",
+      "url": "https://qntm.org/mmacevedo"
+     },
+     {
+      "label": "Original blog post",
+      "url": "https://www.oblomovka.com/wp/2026/12/03/donald-knuth-near-the-end/"
+     }
+    ],
+    "main_view": "Most commenters say the title overstates things, since Knuth is 90 but not dying. Several see the post as clickbait and say it reads more like a sentimental essay than a news report.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50809071",
+   "id": 50809071,
+   "last_seen": 1796745916.419266,
+   "score": 114,
+   "summary": {
+    "article_type": "other",
+    "headline": "Donald Knuth says AI now rivals his best graduate student",
+    "links": [
+     {
+      "text": "LessWrong",
+      "title": "LessWrong",
+      "url": "https://en.wikipedia.org/wiki/LessWrong"
+     },
+     {
+      "text": "Gemini",
+      "title": "Google Gemini",
+      "url": "https://en.wikipedia.org/wiki/Google_Gemini"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Donald Knuth, the computer scientist known for his multi-volume book series on programming, told an audience that AI now rivals his best graduate student. The account comes from notes an attendee posted on LessWrong, an online forum about rationality and AI.",
+     "\"After September 1, it became hard for me to distinguish the work from the best graduate student I've ever had,\" Knuth said, according to the notes. He described error reports for his books arriving \"even from the darker corners that nobody had bothered to read before.\" He said intelligence may be \"more a matter of scale\" than he had thought.",
+     "Knuth said he called a moratorium on error reports for his books on Thanksgiving because he could not keep up. Reports will now be accepted only in batches.",
+     "Asked whether he uses AI himself, he said he does not. \"I don't want my brain to rot,\" he said, adding that he understands things best by writing a program for them. He did show free chats with Gemini, Google's AI chatbot, on a projector during the talk."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796741333,
+   "title": "Donald Knuth, Near the End",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+  },
+  "50809372": {
+   "article_status": "full",
+   "by": "esnard",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested R2 earlier this year reports that the metadata layer slows requests well before the stated limits, at about 430 requests per second per bucket.",
+     "Commenters report that Hetzner's object storage has had long outages, and that Wasabi and Backblaze are often cheaper for storage.",
+     "Backblaze faces a recent privacy controversy that one commenter says has not been fully resolved. Existing R2 customers keep the old price until March 15, 2027."
+    ],
+    "comment_count": 29,
+    "comments_read": 24,
+    "disagreement": "One commenter argues the free data transfer, or egress, is not a loss for Cloudflare. They say the company mostly moves traffic over peering links, which cost a fixed fee, so charging by volume is almost pure profit.",
+    "links": [
+     {
+      "label": "Cloudflare post on bringing enterprise features to all plans",
+      "url": "https://blog.cloudflare.com/enterprise-grade-features-for-all"
+     },
+     {
+      "label": "Vultr page on whether its object storage is in the Cloudflare bandwidth alliance",
+      "url": "https://docs.vultr.com/support/products/storage/object-storage/is-vultr-object-storage-included-in-cloudflare-bandwidth-alliance"
+     },
+     {
+      "label": "Reddit post from Backblaze on its customer privacy update",
+      "url": "https://www.reddit.com/r/backblaze/comments/1ybmz4f/an_update_on_customer_privacy_from_gleb_backblaze/"
+     }
+    ],
+    "main_view": "Most commenters say the R2 storage price rise, from $0.015 to $0.0185 per GB-month, is modest but still unwelcome. Several say cheaper rivals already exist, and that R2's main draw is its free data transfer and tight link to Cloudflare's network.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50809372",
+   "id": 50809372,
+   "last_seen": 1796745916.419266,
+   "score": 42,
+   "summary": {
+    "article_type": "release",
+    "headline": "Cloudflare raises R2 standard storage price to $0.0185 per gigabyte",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cloudflare is raising the price of standard storage on R2, its cloud service for storing files and data, the company says in a notice to developers. The rate rises from $0.015 to $0.0185 per gigabyte per month.",
+     "New pay-as-you-go customers who subscribe on or after January 1, 2027, pay the new rate from the start. Existing pay-as-you-go customers keep the old rate until March 15, 2027. Customers on contracts keep their current rates until renewal.",
+     "Cloudflare says rising global hardware costs drove the change, which lets it keep offering R2 without egress fees, charges for moving data out of the service. Egress stays free, and all other R2 prices stay the same. These include cheaper \"Infrequent Access\" storage at $0.01 per gigabyte.",
+     "The company also offers new high-bandwidth options, including dedicated network links sold in 100 Gbps steps. The default limit stays at 100 Gbps for uploads and 100 Gbps for downloads."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796742718,
+   "title": "Updates to R2 Pricing in 2027",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
+  },
+  "50809429": {
+   "article_status": "full",
+   "by": "armcat",
+   "comments": 17,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50809429",
+   "id": 50809429,
+   "last_seen": 1796745916.419266,
+   "score": 38,
+   "summary": {
+    "article_type": "news",
+    "headline": "Australia Post says hackers accessed data of about 5 million customers",
+    "links": [
+     {
+      "text": "Superannuation",
+      "title": "Superannuation in Australia",
+      "url": "https://en.wikipedia.org/wiki/Superannuation_in_Australia"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Australia Post says the personal data of about 5 million customers and 335,000 current and former staff was accessed in a cybersecurity incident.",
+     "The government-owned postal operator disclosed the breach on Tuesday night. It says it identified the hack on Friday and has since contained it, with no impact on its operations or services.",
+     "Customer data accessed included names, addresses and email addresses. Staff data could include names, phone numbers, addresses, dates of birth and, in some cases, salary details and superannuation fund names. Superannuation is Australia's compulsory retirement savings system. The company says no banking or credit card details or identity documents were taken, and it warned people to watch for scams.",
+     "Liberal Senator Sarah Henderson called on the Albanese government to explain why it took four days for details to emerge. Separately, the retailer Woolworths took its website and app down on Tuesday afternoon after its own recent breach."
+    ],
+    "problems": [],
+    "unchecked": false
+   },
+   "time": 1796742931,
+   "title": "Australia Post Hacked",
+   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
+  },
+  "50809692": {
+   "article_status": "unavailable",
+   "by": "girish_r",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50809692",
+   "id": 50809692,
+   "last_seen": 1796745916.419266,
+   "no_summary_reason": "Article not accessible (page returned error 429)",
+   "score": 17,
+   "time": 1796744063,
+   "title": "Anthropic makes first payment in record £1.1B settlement",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+  }
+ }
+}
