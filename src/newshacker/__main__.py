@@ -20,6 +20,7 @@ from .budget import Budget
 from .summarize import NoSummary, OverBudget, Summarizer
 
 MAX_FETCH_ATTEMPTS = 2
+READER_VERSION = 2  # bump when the reader learns new ways in, to retry stories that failed
 
 
 def log(message: str) -> None:
@@ -45,20 +46,37 @@ def remember_media(entry: dict, article: extract.Article) -> None:
 
 
 def update_story(http: httpx.Client, summarizer, entry: dict, story: hn.Story,
-                 discussions: bool) -> None:
+                 discussions: bool, web_slots: dict | None = None) -> None:
     # --- Article -------------------------------------------------------------
     attempts = entry.get("fetch_attempts", 0)
+    if entry.get("reader_version", 1) < READER_VERSION and entry.get("article_status") == "unavailable":
+        attempts = 0  # the reader learned new routes since this story failed: try again
     article = None
     if "summary" not in entry and attempts < MAX_FETCH_ATTEMPTS:
         if not summarizer.budget.can_afford_call():
             raise OverBudget()
         article = extract.fetch_article(http, story)
         entry["fetch_attempts"] = attempts + 1
+        entry["reader_version"] = READER_VERSION
         entry["article_status"] = article.status
+        entry["read_via"], entry["read_via_url"] = article.via, article.via_url
         remember_media(entry, article)
+        result = None
         if article.status == "unavailable":
             entry["no_summary_reason"] = f"Article not accessible ({article.reason.lower()})"
             log(f"  article: unavailable, {article.reason}")
+            if article.retryable and web_slots is not None:
+                if web_slots["left"] <= 0:
+                    entry["fetch_attempts"] = attempts  # no turn left this run; doesn't count
+                else:
+                    web_slots["left"] -= 1
+                    try:
+                        result = summarizer.article_from_web(story)
+                    except NoSummary as error:
+                        entry["fetch_attempts"] = MAX_FETCH_ATTEMPTS
+                        log(f"  article: Claude could not get it either, {error}")
+                    except anthropic.APIError as error:
+                        log(f"  article: Claude API error ({type(error).__name__}), will retry next run")
         else:
             try:
                 result = summarizer.article(story, article)
@@ -66,24 +84,27 @@ def update_story(http: httpx.Client, summarizer, entry: dict, story: hn.Story,
                 entry["no_summary_reason"] = f"No summary ({error})"
                 entry["fetch_attempts"] = MAX_FETCH_ATTEMPTS  # don't pay for it twice
                 log(f"  article: no summary, {error}")
-            else:
-                try:
-                    links = wiki.verify(http, result.get("terms", []))
-                except httpx.HTTPError as error:
-                    log(f"  wikipedia check failed ({type(error).__name__}), no links this time")
-                    links = []
-                entry["summary"] = {
-                    "headline": result["headline"],
-                    "paragraphs": result["paragraphs"],
-                    "article_type": result["article_type"],
-                    "links": [asdict(link) for link in links],
-                    "unchecked": result["unchecked"],
-                    "problems": result["problems"],
-                    "model": result["model"],
-                }
-                entry.pop("no_summary_reason", None)
-                flag = " (UNCHECKED: " + "; ".join(result["problems"]) + ")" if result["unchecked"] else ""
-                log(f"  article: {result['headline']} [{len(links)} links]{flag}")
+        if result is not None:
+            try:
+                links = wiki.verify(http, result.get("terms", []))
+            except httpx.HTTPError as error:
+                log(f"  wikipedia check failed ({type(error).__name__}), no links this time")
+                links = []
+            entry["summary"] = {
+                "headline": result["headline"],
+                "paragraphs": result["paragraphs"],
+                "article_type": result["article_type"],
+                "links": [asdict(link) for link in links],
+                "unchecked": result["unchecked"],
+                "problems": result["problems"],
+                "model": result["model"],
+                "via": result.get("via"),
+                "sources": result.get("sources", []),
+            }
+            entry.pop("no_summary_reason", None)
+            flag = " (UNCHECKED: " + "; ".join(result["problems"]) + ")" if result["unchecked"] else ""
+            via = f" via {result['via']}" if result.get("via") else ""
+            log(f"  article{via}: {result['headline']} [{len(links)} links]{flag}")
 
     # --- Picture and live preview (also fills in stories summarized before this existed) ---
     if "media_checked" not in entry:
@@ -123,6 +144,7 @@ def run(http: httpx.Client, summarizer, data: dict, limit: int | None = None,
     data["front_page"] = ids
     over_budget = False
     now = time.time()
+    web_slots = {"left": config.WEB_FALLBACK_PER_RUN}
     for rank, story_id in enumerate(ids, start=1):
         try:
             story = hn.fetch_story(http, story_id)
@@ -139,7 +161,7 @@ def run(http: httpx.Client, summarizer, data: dict, limit: int | None = None,
         if over_budget:
             continue
         try:
-            update_story(http, summarizer, entry, story, discussions)
+            update_story(http, summarizer, entry, story, discussions, web_slots)
         except OverBudget:
             over_budget = True
             log("  daily budget reached, no more summaries today")
@@ -205,6 +227,9 @@ class DryRunSummarizer:
         first = article.text[:400].rsplit(" ", 1)[0]
         return {"headline": story.title, "paragraphs": [f"[Dry run, no API call] {first}..."],
                 "article_type": "other", "terms": [], "unchecked": False, "problems": [], "model": "dry-run"}
+
+    def article_from_web(self, story):
+        raise NoSummary("dry run: no web fetch")
 
     def trending(self, article, day):
         return {"headline": f"[Dry run] {article['title']}", "why": "No search in a dry run.",

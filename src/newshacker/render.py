@@ -15,6 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
+from markupsafe import Markup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from . import archive, config
@@ -61,6 +62,7 @@ def story_view(story: dict, now: float) -> dict:
         "comments": story.get("comments", 0),
         "age": age(story.get("time", now), now),
         "summary_html": None,
+        "read_note_html": None,
         "partial": story.get("article_status") == "partial",
         "unchecked": False,
         "show_hn_title": False,
@@ -76,7 +78,21 @@ def story_view(story: dict, now: float) -> dict:
         view["summary_html"] = linkify(summary["paragraphs"], links)
         view["unchecked"] = summary.get("unchecked", False)
         view["show_hn_title"] = summary["headline"].strip().lower() != story["title"].strip().lower()
+        view["read_note_html"] = read_note(summary, story)
     return view
+
+
+def read_note(summary: dict, story: dict) -> Markup | None:
+    """Say where the text came from when the site itself refused us."""
+    if summary.get("via") == "coverage":
+        sources = [Markup('<a href="{}">{}</a>').format(src["url"], src["label"])
+                   for src in summary.get("sources", []) if src.get("url", "").startswith("http")]
+        note = Markup("The site blocked our reader, so this is based on other reporting")
+        return note + (Markup(": ") + Markup(", ").join(sources) + Markup(".") if sources else Markup("."))
+    if story.get("read_via") == "archive" and story.get("read_via_url"):
+        return Markup('Read from the <a href="{}">Internet Archive\'s copy</a> of the page.').format(
+            story["read_via_url"])
+    return None
 
 
 def wiki_view(article: dict) -> dict:
