@@ -1,0 +1,187 @@
+"""Run one update: fetch the front page, summarize what's new, rebuild the page.
+
+    python -m newshacker               normal run (needs ANTHROPIC_API_KEY)
+    python -m newshacker --dry-run     no API calls, placeholder summaries, nothing saved
+    python -m newshacker --limit 5     only the top 5 stories
+"""
+
+from __future__ import annotations
+
+import argparse
+import sys
+import time
+from dataclasses import asdict
+
+import httpx
+
+from . import config, extract, hn, render, state as state_store, wiki
+from .budget import Budget
+from .summarize import NoSummary, OverBudget, Summarizer
+
+MAX_FETCH_ATTEMPTS = 2
+
+
+def log(message: str) -> None:
+    print(message, flush=True)
+
+
+def needs_discussion(entry: dict, comments: int) -> bool:
+    if comments <= config.COMMENT_THRESHOLD:
+        return False
+    previous = entry.get("discussion")
+    if not previous:
+        return True
+    return (previous.get("passes", 1) < config.DISCUSSION_MAX_PASSES
+            and comments >= previous["comment_count"] * config.DISCUSSION_REFRESH_FACTOR)
+
+
+def update_story(http: httpx.Client, summarizer, entry: dict, story: hn.Story,
+                 discussions: bool) -> None:
+    # --- Article -------------------------------------------------------------
+    attempts = entry.get("fetch_attempts", 0)
+    if "summary" not in entry and attempts < MAX_FETCH_ATTEMPTS:
+        if not summarizer.budget.can_afford_call():
+            raise OverBudget()
+        article = extract.fetch_article(http, story)
+        entry["fetch_attempts"] = attempts + 1
+        entry["article_status"] = article.status
+        if article.status == "unavailable":
+            entry["no_summary_reason"] = f"Article not accessible ({article.reason.lower()})"
+            log(f"  article: unavailable, {article.reason}")
+        else:
+            try:
+                result = summarizer.article(story, article)
+            except NoSummary as error:
+                entry["no_summary_reason"] = f"No summary ({error})"
+                entry["fetch_attempts"] = MAX_FETCH_ATTEMPTS  # don't pay for it twice
+                log(f"  article: no summary, {error}")
+            else:
+                try:
+                    links = wiki.verify(http, result.get("terms", []))
+                except httpx.HTTPError as error:
+                    log(f"  wikipedia check failed ({type(error).__name__}), no links this time")
+                    links = []
+                entry["summary"] = {
+                    "headline": result["headline"],
+                    "paragraphs": result["paragraphs"],
+                    "article_type": result["article_type"],
+                    "links": [asdict(link) for link in links],
+                    "unchecked": result["unchecked"],
+                    "problems": result["problems"],
+                    "model": result["model"],
+                }
+                entry.pop("no_summary_reason", None)
+                flag = " (UNCHECKED: " + "; ".join(result["problems"]) + ")" if result["unchecked"] else ""
+                log(f"  article: {result['headline']} [{len(links)} links]{flag}")
+
+    # --- Discussion ----------------------------------------------------------
+    if discussions and needs_discussion(entry, story.comments):
+        tree = hn.fetch_comment_tree(http, story.id)
+        comments_text, included = hn.select_comments(tree, story.kids)
+        if included == 0:
+            return
+        try:
+            result = summarizer.discussion(story, comments_text)
+        except NoSummary as error:
+            log(f"  discussion: no summary, {error}")
+            return
+        passes = entry.get("discussion", {}).get("passes", 0) + 1
+        entry["discussion"] = {
+            "main_view": result["main_view"],
+            "disagreement": result["disagreement"],
+            "additions": result["additions"],
+            "links": result["links"],
+            "unchecked": result["unchecked"],
+            "problems": result["problems"],
+            "model": result["model"],
+            "comment_count": story.comments,
+            "comments_read": included,
+            "passes": passes,
+        }
+        log(f"  discussion: pass {passes}, {included} comments read")
+
+
+def run(http: httpx.Client, summarizer, data: dict, limit: int | None = None,
+        discussions: bool = True) -> bool:
+    """Update `data` in place. Returns True if the daily budget ran out."""
+    ids = hn.top_story_ids(http)[: limit or config.TOP_N]
+    data["front_page"] = ids
+    over_budget = False
+    now = time.time()
+    for rank, story_id in enumerate(ids, start=1):
+        try:
+            story = hn.fetch_story(http, story_id)
+        except httpx.HTTPError as error:
+            log(f"{rank:>2}. #{story_id}: could not load ({type(error).__name__})")
+            continue
+        if story is None:
+            continue
+        entry = data["stories"].setdefault(str(story.id), {})
+        entry.update(id=story.id, title=story.title, url=story.url, hn_url=story.hn_url, by=story.by,
+                     score=story.score, comments=story.comments, time=story.time, last_seen=now)
+        log(f"{rank:>2}. {story.title} ({story.comments} comments)")
+        if over_budget:
+            continue
+        try:
+            update_story(http, summarizer, entry, story, discussions)
+        except OverBudget:
+            over_budget = True
+            log("  daily budget reached, no more summaries today")
+        except httpx.HTTPError as error:
+            log(f"  network error ({type(error).__name__}), will retry next run")
+    return over_budget
+
+
+class DryRunSummarizer:
+    """Stands in for Claude so the whole pipeline can be tested for free."""
+
+    def __init__(self):
+        self.budget = Budget({})
+
+    def article(self, story, article):
+        first = article.text[:400].rsplit(" ", 1)[0]
+        return {"headline": story.title, "paragraphs": [f"[Dry run, no API call] {first}..."],
+                "article_type": "other", "terms": [], "unchecked": False, "problems": [], "model": "dry-run"}
+
+    def discussion(self, story, comments_text):
+        return {"main_view": f"[Dry run] {len(comments_text)} characters of comments selected.",
+                "disagreement": "", "additions": [], "links": [], "unchecked": False,
+                "problems": [], "model": "dry-run"}
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="newshacker", description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--dry-run", action="store_true", help="no API calls, nothing saved")
+    parser.add_argument("--limit", type=int, help="only the top N stories")
+    parser.add_argument("--no-discussions", action="store_true", help="skip comment summaries")
+    args = parser.parse_args(argv)
+
+    data = state_store.load()
+    if args.dry_run:
+        data["stories"] = {}  # start fresh so every story goes through the pipeline
+        summarizer = DryRunSummarizer()
+    else:
+        import anthropic
+        summarizer = Summarizer(anthropic.Anthropic(), Budget(data["spend_usd"]))
+
+    headers = {"User-Agent": config.USER_AGENT}
+    with httpx.Client(timeout=config.HTTP_TIMEOUT, headers=headers, follow_redirects=True) as http:
+        try:
+            over_budget = run(http, summarizer, data, limit=args.limit, discussions=not args.no_discussions)
+        except httpx.HTTPError as error:
+            log(f"Could not reach Hacker News ({error}). Nothing was changed.")
+            return 1
+
+    render.write_site(data, over_budget)
+    spent = summarizer.budget.spent_today_usd
+    log(f"\nPage written to {config.SITE_DIR / 'index.html'}")
+    log(f"Spent today: ${spent:.2f} (about €{spent * config.EUR_PER_USD:.2f}) "
+        f"of a €{config.DAILY_CAP_EUR:.0f} cap")
+    if not args.dry_run:
+        state_store.save(data)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

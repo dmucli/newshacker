@@ -1,10 +1,10 @@
-# newshacker: spec v0.1
+# newshacker: spec v0.2
 
 A web page that lists the Hacker News front page and, for each story, gives a short news-agency-style summary of the linked article. Technical terms get a plain explanation at first mention and a link to Wikipedia. Once a thread passes 20 comments, it also gets a summary of the discussion.
 
 ## 1. What the reader sees
 
-One page, refreshed every 30 minutes. For each of the top 30 stories:
+One page, refreshed every 2 hours. For each of the top 30 stories:
 
 ```
 OpenSSL flaw lets attackers read server memory                news.ycombinator.com · 812 points · 4 h
@@ -56,7 +56,7 @@ If the linter finds violations, the summary is regenerated once with the violati
 ## 3. How it works
 
 ```
- every 30 min (GitHub Actions cron)
+ every 2 hours (GitHub Actions cron)
         │
         ▼
  1. Fetch top 30 IDs  ──── HN Firebase API (free)
@@ -114,29 +114,36 @@ Each Claude call returns JSON validated against a schema:
 |---|---|---|
 | Language | Python 3.12 | readable for a beginner; best article-extraction library (trafilatura) |
 | LLM | Claude API, official `anthropic` SDK | structured outputs, prompt caching |
-| Scheduler | GitHub Actions cron, every 30 min | free on public repos, no server to run |
+| Scheduler | GitHub Actions cron, every 2 hours | free on public repos, no server to run |
 | Hosting | GitHub Pages | free, deploys from the same repo |
 | Secrets | `ANTHROPIC_API_KEY` in GitHub repository secrets | never in code |
 
-Suggested layout:
+Layout:
 
 ```
 newshacker/
-  src/
-    hn.py           fetch stories and comment trees
-    extract.py      article text extraction
-    summarize.py    Claude calls
-    lint.py         banned-word and style checks
-    wiki.py         Wikipedia title verification
-    render.py       HTML generation
-    budget.py       daily spend tracking and hard stop
+  run.py              start here: `python run.py`
+  src/newshacker/
+    __main__.py       one update run, start to finish
+    config.py         every setting (models, limits, budget, prices)
+    hn.py             fetch stories and comment trees
+    extract.py        article text extraction
+    summarize.py      Claude calls, lint retry
+    lint.py           banned-word and style checks
+    wiki.py           Wikipedia title verification and linking
+    budget.py         daily spend tracking and hard stop
+    state.py          state.json load/save
+    render.py         HTML generation
   prompts/
-    article.md      system prompt + 3 hand-written examples
-    comments.md
+    article.md        system prompt + 3 hand-written examples
+    discussion.md
     banned.txt
   templates/index.html
-  state.json        what has been summarized, token spend per day
-  .github/workflows/update.yml
+  tests/              run with `pytest`
+  state.json          created on first run: what's been summarized, spend per day
+  .github/workflows/
+    update.yml        every 2 hours: summarize, commit state.json, publish the page
+    tests.yml         runs the tests on every pull request
 ```
 
 ## 5. Cost
@@ -187,12 +194,13 @@ Generate summaries only when someone clicks a story, then cache them. Cost then 
 
 Steps 2 and 3 matter most. The prompts get tuned against your judgment of real output.
 
-## 7. Open questions
+## 7. Decisions (8 December 2026)
 
-1. Output language: English, French, or a toggle? A toggle doubles the cost.
-2. Public repo? It makes GitHub Actions and Pages free. The API key stays secret either way.
-3. Top 30 only, or also "Show HN" and "Ask HN" lists?
-4. Is a 30-minute refresh fast enough?
+1. Models: Claude Opus 5.5 for articles, Claude Haiku 5.5 for discussions.
+2. Language: English. Wikipedia links point to en.wikipedia.org.
+3. Repository: public, so GitHub Actions and Pages cost nothing.
+4. Scope: the top 30 only.
+5. Refresh: every 2 hours. A story that enters and leaves the top 30 between two runs is never summarized, so the real daily volume, and cost, should come in below the estimate in section 5.
 
 ## Appendix: sample output
 
@@ -202,7 +210,7 @@ Written by hand to show the target style, using a real 2014 event.
 >
 > A bug in [OpenSSL](https://en.wikipedia.org/wiki/OpenSSL), the free software library that encrypts traffic for a large share of websites, lets attackers read chunks of a server's memory, researchers disclosed on Monday.
 >
-> The flaw sits in the "heartbeat" feature of [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security), the protocol behind the padlock in a browser's address bar. A heartbeat is a small message one computer sends another to check the connection is still open. By lying about the size of that message, an attacker can make a server send back up to 64 kilobytes of whatever sits next to it in memory: passwords, session cookies, or the [private keys](https://en.wikipedia.org/wiki/Public-key_cryptography) a site uses to prove its identity.
+> The flaw sits in the "heartbeat" feature of [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security), the protocol behind the padlock in a browser's address bar. A heartbeat is a small message one computer sends another to check the connection is still open. By lying about the size of that message, an attacker can make a server send back up to 64 kilobytes of its memory. That memory can hold passwords, session cookies, or the [private keys](https://en.wikipedia.org/wiki/Public-key_cryptography) a site uses to prove its identity.
 >
 > The attack leaves no trace in server logs. Researchers at Google and the Finnish security firm Codenomicon found the bug independently. It has been in released versions of OpenSSL since March 2012.
 >

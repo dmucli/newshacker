@@ -1,1 +1,76 @@
 # newshacker
+
+The Hacker News front page, summarized in plain English. Each story gets a short news-agency-style summary of the linked article. Technical terms are explained at first mention and linked to Wikipedia. Threads with more than 20 comments also get a summary of the discussion.
+
+The page rebuilds itself every 2 hours on GitHub, for about €5 a day in Claude API costs, with a hard stop at €8. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
+
+## Put it online (one-time setup, about 15 minutes)
+
+You do all of this in your web browser. No terminal needed.
+
+### 1. Get a Claude API key
+
+1. Go to https://platform.claude.com and sign in (or create an account).
+2. Add a payment method under **Billing** if you haven't.
+3. Set a monthly spending limit in the billing settings, for example 300 a month. The code stops itself at €8 a day, and this limit is a second safety net.
+4. Go to **API keys**, click **Create key**, name it `newshacker`, and copy the key (it starts with `sk-ant-`). You only see it once.
+
+### 2. Make the repository public
+
+1. On GitHub, open this repository and click **Settings**.
+2. Scroll to the bottom, **Danger Zone → Change visibility → Make public**.
+
+The code becomes visible to anyone. Your API key does not, because it goes in the next step, which GitHub keeps secret.
+
+### 3. Give GitHub the key
+
+1. **Settings → Secrets and variables → Actions → New repository secret**.
+2. Name: `ANTHROPIC_API_KEY`. Secret: paste the key. Click **Add secret**.
+
+### 4. Turn on GitHub Pages
+
+1. **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+
+### 5. Run it once by hand
+
+1. Merge the pull request that added this code, so it's on the `main` branch.
+2. Open the **Actions** tab, click **Update page** in the left column, then **Run workflow → Run workflow**.
+3. Wait 3 to 5 minutes. A green tick means it worked. Click the run, then the link under **deploy**. That's your page.
+
+After that it runs by itself every 2 hours. Your page address is `https://<your-github-username>.github.io/newshacker/`.
+
+### If something goes wrong
+
+- **Red cross in Actions**: click the run, then the step with the red cross, and read the last lines. "authentication_error" means the secret is missing or mistyped (step 3). "Pages" errors usually mean step 4 wasn't done.
+- **Stories say "No summary yet"**: the daily budget may be used up. The last line of the run's log shows what was spent today.
+
+## Run it on your own computer (optional)
+
+Useful for trying prompt changes before they go live. You need Python 3.12 or newer (https://www.python.org/downloads/).
+
+Open a terminal in the project folder, then:
+
+```bash
+python -m venv .venv                     # a private Python install for this project
+source .venv/bin/activate                # on Windows: .venv\Scripts\activate
+pip install -r requirements-dev.txt      # install the libraries
+
+pytest                                   # run the tests (no internet or API key needed)
+python run.py --dry-run --limit 5        # whole pipeline, no API calls, nothing saved
+
+export ANTHROPIC_API_KEY=sk-ant-...      # on Windows: set ANTHROPIC_API_KEY=sk-ant-...
+python run.py --limit 3                  # real summaries of the top 3 stories (a few cents)
+```
+
+Open `site/index.html` in your browser to see the result. A real run also writes `state.json`, which records what has been summarized. Delete it to start over.
+
+## Changing things
+
+| To change | Edit |
+|---|---|
+| Models, limits, daily budget | `src/newshacker/config.py` |
+| How summaries are written | `prompts/article.md`, `prompts/discussion.md` |
+| Words that are never allowed | `prompts/banned.txt` |
+| How the page looks | `templates/index.html` |
+| How often it runs | the `cron` line in `.github/workflows/update.yml` |
