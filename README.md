@@ -67,6 +67,8 @@ export ANTHROPIC_API_KEY=sk-ant-...      # on Windows: set ANTHROPIC_API_KEY=sk-
 python run.py --limit 3 --no-wikipedia   # real summaries of the top 3 stories (a few cents)
 ```
 
+If the Wikipedia step says it was refused (403), Wikimedia wants to know who is asking: run `export NEWSHACKER_CONTACT=you@example.com` first. On GitHub the repository's address is sent instead, so there's nothing to do there.
+
 Open `site/index.html` in your browser to see the result. A real run also writes `state.json`, which records what has been summarized. Delete it to start over.
 
 ## Changing things

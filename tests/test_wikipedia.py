@@ -212,3 +212,34 @@ def test_api_error_stops_wikipedia_without_crashing(monkeypatch):
     assert app.run_wikipedia(wiki_http(), Summarizer(claude, Budget({})), data) is False
     assert len(claude.requests) == 1  # stopped after the first error
     assert all("summary" not in a and "failed" not in a for a in data["wikipedia"][DAY]["articles"])
+
+
+def test_busy_server_is_retried(monkeypatch):
+    monkeypatch.setattr(wikitop.time, "sleep", lambda s: None)
+    calls = []
+
+    def handler(request):
+        calls.append(request)
+        return httpx.Response(429 if len(calls) < 3 else 200, json={"ok": True})
+    http = httpx.Client(transport=httpx.MockTransport(handler))
+    assert wikitop._get(http, "https://wikimedia.org/x").status_code == 200 and len(calls) == 3
+
+
+def test_one_failing_article_is_skipped():
+    inner = wiki_http()
+
+    def handler(request):
+        if "Comet_X" in str(request.url) and "/per-article/" in str(request.url):
+            return httpx.Response(500)
+        return inner.send(request)
+    picked = wikitop.pick(httpx.Client(transport=httpx.MockTransport(handler)), DAY)
+    assert [a["title"] for a in picked] == ["Jane Doe (actress)"]
+
+
+def test_refused_list_is_logged_with_code(monkeypatch, capsys):
+    monkeypatch.setattr(wikitop, "latest_day", lambda now=None: DAY)
+    http = httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(403)))
+    data = {"stories": {}, "front_page": [], "spend_usd": {}}
+    assert app.run_wikipedia(http, Summarizer(FakeResearcher([]), Budget({})), data) is False
+    out = capsys.readouterr()
+    assert "403 from https://wikimedia.org/" in out.out + out.err and data["wikipedia"] == {}
