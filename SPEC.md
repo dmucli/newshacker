@@ -1,4 +1,4 @@
-# newshacker: spec v0.5
+# newshacker: spec v0.6
 
 A web page that lists the Hacker News front page and, for each story, gives a short news-agency-style summary of the linked article. Technical terms get a plain explanation at first mention and a link to Wikipedia. Once a thread passes 20 comments, it also gets a summary of the discussion.
 
@@ -174,7 +174,7 @@ Recommended starting point: Opus 5.5 for articles, since the explanatory writing
 
 ### Keeping it under €10
 
-1. `budget.py` adds up `usage` tokens from every API response and stops calling the API once the day's spend reaches €8. Remaining stories show the title and link only.
+1. `budget.py` adds up `usage` tokens from every API response and stops calling the API once the day's spend reaches €10 (€8 before the French edition). Remaining stories show the title and link only.
 2. Set a monthly spend limit in the Claude Console as a second safety net.
 3. Prompt caching on the system prompt and examples (~1.5k tokens) trims input cost on every call.
 4. Reasoning effort set to `low` for summaries. They don't need deep reasoning, and reasoning tokens are billed as output.
@@ -236,7 +236,7 @@ Writing the entry. Each article gets one call to Opus with web search (up to 3 s
 
 The text goes through the same style check as Hacker News summaries, with one rewrite if it fails. The list runs once a day, on the first run after the day's data appears. Seven days are kept in `state.json`.
 
-Cost. About 25,000 input tokens per article once search results are counted, plus 3 searches at $0.01 each. Ten articles come to roughly $1.50 to $2.50 a day, inside the same €8 cap as the rest. If the cap is hit, Wikipedia is skipped for that run and tried again on the next one.
+Cost. About 25,000 input tokens per article once search results are counted, plus 3 searches at $0.01 each. Ten articles come to roughly $1.50 to $2.50 a day, inside the same daily cap as the rest. If the cap is hit, Wikipedia is skipped for that run and tried again on the next one.
 
 Pages and polish for sharing:
 
@@ -260,6 +260,18 @@ About one story in six could not be read: sites that block automated readers, ra
 Not done on purpose: pretending to be Google's crawler, or paywall-removal services. Paywalled articles get a summary only when the publisher's feed, the Internet Archive or other outlets make the content public.
 
 Cost. Routes 1 to 4 are free. Route 5 costs about $0.20 per article (the fetched page, the search results and the summary) and is limited to 5 articles per run. Stories that failed before this change are tried once more.
+
+## 11. French edition (v0.6)
+
+The whole site exists in French under `/fr/`, with a FR/EN button in the header. Decided on 8 December 2026: Opus 5.5 translates, and the French Wikipedia tab uses French Wikipedia's own list.
+
+Hacker News. The English summaries stay the source. After each run, every summary or discussion summary on the front page that has no French version, or whose English changed since, is translated by Opus 5.5 (`prompts/translate.md`). One call per text. The French goes through the same style check with a French banned-word list (`prompts/banned_fr.txt`) and slightly looser limits (French runs about 15% longer: 35-word sentences, 14-word headlines). Wikipedia links point to the French article when one exists, found through Wikipedia's own language links, otherwise to the English one. Until a story is translated, the French page shows the English with a short note.
+
+Wikipedia. French Wikipedia's most-read list is a different list (French politics, French television, French sport), so it runs as its own pipeline: same bot filter, French site pages excluded (Accueil, Spécial:, Décès en...), and entries written directly in French by Opus 5.5 with web search, preferring French-language sources (`prompts/wikipedia_fr.md`). Seven days are kept, as for English.
+
+Interface. All interface text is in `src/newshacker/i18n.py`. French typography (« », spaces before colons, "1,2 M"), French dates ("lundi 7 décembre 2026"), and a French About page.
+
+Cost. About 140 texts a day to translate at roughly $0.015 each with Opus: about €2. French Wikipedia: about €2, like the English one. The daily cap moves from €8 to €10, the ceiling set at the start of the project. Order within a run: Hacker News, French translations, English Wikipedia, French Wikipedia. If the cap is reached, the later steps wait for the next day.
 
 ## Appendix: sample output
 

@@ -11,16 +11,17 @@ from functools import lru_cache
 
 from . import config
 
-QUOTED = re.compile(r'"[^"]*"|“[^”]*”')
-SENTENCE_END = re.compile(r'(?<=[.!?])["”)]?\s+(?=["“(]?[A-Z0-9])')
+QUOTED = re.compile(r'"[^"]*"|“[^”]*”|«[^»]*»')
+SENTENCE_END = re.compile(r'(?<=[.!?])["”»)]?\s+(?=["“«(]?[A-ZÀ-ÖØ-Þ0-9])')
 # Common abbreviations that end with a period but don't end a sentence.
-ABBREVIATIONS = re.compile(r"\b(e\.g|i\.e|etc|vs|Mr|Ms|Dr|Inc|Ltd|Corp|U\.S|U\.K|No|approx)\.$", re.I)
+ABBREVIATIONS = re.compile(r"\b(e\.g|i\.e|etc|vs|Mr|Ms|Dr|Inc|Ltd|Corp|U\.S|U\.K|No|approx|M|p\. ex|av|J\.-C)\.$")
+BANNED_FILES = {"en": "banned.txt", "fr": "banned_fr.txt"}
 
 
-@lru_cache(maxsize=1)
-def banned_patterns() -> list[tuple[str, re.Pattern]]:
+@lru_cache(maxsize=None)
+def banned_patterns(lang: str = "en") -> list[tuple[str, re.Pattern]]:
     patterns = []
-    for line in (config.PROMPTS_DIR / "banned.txt").read_text().splitlines():
+    for line in (config.PROMPTS_DIR / BANNED_FILES[lang]).read_text().splitlines():
         phrase = line.strip()
         if not phrase or phrase.startswith("#"):
             continue
@@ -48,10 +49,11 @@ def sentences(text: str) -> list[str]:
     return result
 
 
-def check_text(text: str) -> list[str]:
+def check_text(text: str, lang: str = "en") -> list[str]:
     """Checks that apply to any prose we publish."""
     problems = []
-    for phrase, pattern in banned_patterns():
+    limit = config.LIMITS[lang]["sentence"]
+    for phrase, pattern in banned_patterns(lang):
         match = pattern.search(text)
         if match:
             problems.append(f'Banned phrase "{match.group(0)}". Rewrite the sentence in plain words.')
@@ -66,18 +68,21 @@ def check_text(text: str) -> list[str]:
         problems.append("Question mark outside a quote. State facts, don't ask questions.")
     for sentence in sentences(text):
         count = len(words(sentence))
-        if count > config.SENTENCE_MAX_WORDS:
-            problems.append(f"Sentence of {count} words (max {config.SENTENCE_MAX_WORDS}): "
+        if count > limit:
+            problems.append(f"Sentence of {count} words (max {limit}): "
                             f'"{sentence[:80]}...". Split it.')
     return problems
 
 
-def check_article(summary: dict, min_words: int = config.SUMMARY_MIN_WORDS) -> list[str]:
+def check_article(summary: dict, min_words: int | None = None, lang: str = "en") -> list[str]:
     problems = []
+    limits = config.LIMITS[lang]
+    low, high = limits["summary"]
+    min_words = low if min_words is None else min_words
     headline = summary.get("headline", "")
     headline_words = len(words(headline))
-    if headline_words > config.HEADLINE_MAX_WORDS:
-        problems.append(f"Headline has {headline_words} words (max {config.HEADLINE_MAX_WORDS}).")
+    if headline_words > limits["headline"]:
+        problems.append(f"Headline has {headline_words} words (max {limits['headline']}).")
     if ":" in headline:
         problems.append("Headline uses a colon. Write one plain statement.")
     if "?" in headline:
@@ -85,37 +90,40 @@ def check_article(summary: dict, min_words: int = config.SUMMARY_MIN_WORDS) -> l
 
     body = "\n\n".join(summary.get("paragraphs", []))
     total = len(words(body))
-    if total > config.SUMMARY_MAX_WORDS:
-        problems.append(f"Summary has {total} words (max {config.SUMMARY_MAX_WORDS}). Cut background first.")
+    if total > high:
+        problems.append(f"Summary has {total} words (max {high}). Cut background first.")
     if total < min_words:
         problems.append(f"Summary has {total} words (min {min_words}).")
-    problems += check_text(headline + "\n\n" + body)
+    problems += check_text(headline + "\n\n" + body, lang)
     return _dedupe(problems)
 
 
-def check_discussion(summary: dict) -> list[str]:
+def check_discussion(summary: dict, lang: str = "en") -> list[str]:
     parts = [summary.get("main_view", ""), summary.get("disagreement", "")]
     parts += summary.get("additions", [])
     parts += [link.get("label", "") for link in summary.get("links", [])]
-    return _dedupe(check_text("\n\n".join(p for p in parts if p)))
+    parts += summary.get("link_labels", [])
+    return _dedupe(check_text("\n\n".join(p for p in parts if p), lang))
 
 
 def _dedupe(items: list[str]) -> list[str]:
     return list(dict.fromkeys(items))
 
 
-def check_trending(summary: dict) -> list[str]:
+def check_trending(summary: dict, lang: str = "en") -> list[str]:
     problems = []
+    limits = config.LIMITS[lang]
+    low, high = limits["wiki"]
     headline = summary.get("headline", "")
-    if len(words(headline)) > config.HEADLINE_MAX_WORDS:
-        problems.append(f"Headline has {len(words(headline))} words (max {config.HEADLINE_MAX_WORDS}).")
+    if len(words(headline)) > limits["headline"]:
+        problems.append(f"Headline has {len(words(headline))} words (max {limits['headline']}).")
     if ":" in headline or "?" in headline:
         problems.append("Headline uses a colon or a question. Write one plain statement.")
     body = summary.get("why", "") + "\n\n" + summary.get("about", "")
     total = len(words(body))
-    if total > config.WIKI_SUMMARY_MAX_WORDS:
-        problems.append(f"why and about have {total} words together (max {config.WIKI_SUMMARY_MAX_WORDS}).")
-    if total < config.WIKI_SUMMARY_MIN_WORDS:
-        problems.append(f"why and about have {total} words together (min {config.WIKI_SUMMARY_MIN_WORDS}).")
-    problems += check_text(headline + "\n\n" + body)
+    if total > high:
+        problems.append(f"why and about have {total} words together (max {high}).")
+    if total < low:
+        problems.append(f"why and about have {total} words together (min {low}).")
+    problems += check_text(headline + "\n\n" + body, lang)
     return _dedupe(problems)

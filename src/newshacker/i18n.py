@@ -1,0 +1,150 @@
+"""Every piece of interface text, in English and French. Summaries themselves live in state.json."""
+
+from __future__ import annotations
+
+from datetime import datetime
+
+LANGS = ("en", "fr")
+
+DAYS_FR = ("lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche")
+MONTHS_FR = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+             "septembre", "octobre", "novembre", "décembre")
+MONTHS_FR_SHORT = ("janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août",
+                   "sept.", "oct.", "nov.", "déc.")
+
+STRINGS = {
+    "en": {
+        "lang": "en",
+        "tagline": "Tech and world news, explained in plain English.",
+        "tab_hn": "Hacker News", "tab_wiki": "Wikipedia", "tab_about": "About",
+        "sections": "Sections",
+        "updated": "Updated",
+        "switch_label": "Lire en français", "switch_short": "FR", "switch_lang": "fr",
+        "footer": "Summaries are written by Claude and checked automatically. Nobody reviews them before "
+                  "they go up, so check the original before relying on a detail.",
+        "how": "How this works",
+        "over_budget": "Today's budget was reached, so some items have no summary until tomorrow.",
+        "js": {"just_now": "just now", "min": "{n} min ago", "h": "{n} h ago",
+               "to_dark": "Switch to dark mode", "to_light": "Switch to light mode"},
+        # Hacker News
+        "hn_title": "newshacker: Hacker News in plain English",
+        "hn_description": "The Hacker News front page, summarized in plain English, with technical terms explained.",
+        "hn_intro": "The Hacker News front page right now.",
+        "hn_day_title": "newshacker: Hacker News, {day}",
+        "hn_day_intro": "Every story on the front page on {day} (UTC), best-ranked first.",
+        "hn_days_title": "newshacker: Hacker News, past days",
+        "hn_days_intro": "The last {n} days of the Hacker News front page.",
+        "all_days": "All days", "past_days": "Past 7 days", "front_now": "Front page now",
+        "stories": "stories", "no_days": "No past days yet.", "other_days": "Other days",
+        "new": "New", "points": "points", "comments_on_hn": "{n} comments on HN",
+        "original_title": "Original title: “{title}”", "read_more": "Read more",
+        "partial": "Summary of the first part of a long article.",
+        "unchecked": "This summary failed an automatic style check.",
+        "discussion_below": "The discussion summary is below.",
+        "watch_here": "Watch here", "try_here": "Try it here", "preview_of": "Preview of {title}",
+        "open_tab": "Open in a new tab", "if_blank": "if the preview stays blank.",
+        "commenters": "What commenters say ({n} comments)", "disagreement": "Disagreement",
+        "added": "Added by commenters", "links_shared": "Links shared",
+        "untranslated": "",
+        "no_summary_yet": "No summary yet",
+        "blocked_note": "The site blocked our reader, so this is based on other reporting",
+        "archive_note": "Read from the <a href=\"{url}\">Internet Archive's copy</a> of the page.",
+        "ago_min": "{n} min ago", "ago_h": "{n} h ago", "ago_d": "{n} days ago",
+        # Wikipedia
+        "wiki_title": "newshacker: Wikipedia's most read",
+        "wiki_description": "Why people read these Wikipedia articles yesterday, explained in plain English.",
+        "wiki_intro": "Wikipedia's most-read articles on {day}, and why people looked them up.",
+        "wiki_intro_none": "Wikipedia's most-read articles of the previous day, and why people looked them up.",
+        "views": "views", "likely": "Likely reason", "unclear": "No clear reason", "sources": "Sources",
+        "no_explanation": "No explanation", "coming": "Explanation coming in the next update.",
+        "not_ready": "The list for the latest day isn't ready yet. Wikipedia publishes it a few hours "
+                     "after midnight UTC.",
+        "about_title": "newshacker: how it works",
+    },
+    "fr": {
+        "lang": "fr",
+        "tagline": "L'actualité tech et du monde, expliquée simplement.",
+        "tab_hn": "Hacker News", "tab_wiki": "Wikipédia", "tab_about": "À propos",
+        "sections": "Rubriques",
+        "updated": "Mis à jour",
+        "switch_label": "Read in English", "switch_short": "EN", "switch_lang": "en",
+        "footer": "Les résumés sont écrits par Claude, en anglais puis traduits, et vérifiés automatiquement. "
+                  "Personne ne les relit avant publication : vérifiez l'original avant de vous fier à un détail.",
+        "how": "Comment ça marche",
+        "over_budget": "Le budget du jour est atteint : certains articles n'auront pas de résumé avant demain.",
+        "js": {"just_now": "à l'instant", "min": "il y a {n} min", "h": "il y a {n} h",
+               "to_dark": "Passer en mode sombre", "to_light": "Passer en mode clair"},
+        # Hacker News
+        "hn_title": "newshacker : Hacker News expliqué simplement",
+        "hn_description": "La une de Hacker News résumée en français, avec les termes techniques expliqués.",
+        "hn_intro": "La une de Hacker News en ce moment.",
+        "hn_day_title": "newshacker : Hacker News, {day}",
+        "hn_day_intro": "Tous les articles passés en une le {day} (UTC), les mieux classés d'abord.",
+        "hn_days_title": "newshacker : Hacker News, jours précédents",
+        "hn_days_intro": "Les {n} derniers jours de la une de Hacker News.",
+        "all_days": "Tous les jours", "past_days": "7 derniers jours", "front_now": "La une maintenant",
+        "stories": "articles", "no_days": "Pas encore de jours précédents.", "other_days": "Autres jours",
+        "new": "Nouveau", "points": "points", "comments_on_hn": "{n} commentaires sur HN",
+        "original_title": "Titre original : « {title} »", "read_more": "Lire la suite",
+        "partial": "Résumé de la première partie d'un long article.",
+        "unchecked": "Ce résumé n'a pas passé la vérification de style automatique.",
+        "discussion_below": "Le résumé de la discussion figure plus bas.",
+        "watch_here": "Regarder ici", "try_here": "Essayer ici", "preview_of": "Aperçu de {title}",
+        "open_tab": "Ouvrir dans un nouvel onglet", "if_blank": "si l'aperçu reste vide.",
+        "commenters": "Ce que disent les commentateurs ({n} commentaires)", "disagreement": "Désaccord",
+        "added": "Apports des commentateurs", "links_shared": "Liens partagés",
+        "untranslated": "Pas encore traduit : version anglaise en attendant la prochaine mise à jour.",
+        "no_summary_yet": "Pas encore de résumé",
+        "blocked_note": "Le site a bloqué notre lecteur : ce résumé s'appuie sur d'autres médias",
+        "archive_note": "Lu dans la <a href=\"{url}\">copie de l'Internet Archive</a>.",
+        "ago_min": "il y a {n} min", "ago_h": "il y a {n} h", "ago_d": "il y a {n} jours",
+        # Wikipedia
+        "wiki_title": "newshacker : les articles les plus lus de Wikipédia",
+        "wiki_description": "Pourquoi ces articles de Wikipédia en français ont été lus hier, expliqué simplement.",
+        "wiki_intro": "Les articles les plus lus de Wikipédia en français le {day}, et pourquoi.",
+        "wiki_intro_none": "Les articles les plus lus de Wikipédia en français la veille, et pourquoi.",
+        "views": "vues", "likely": "Raison probable", "unclear": "Pas de raison claire", "sources": "Sources",
+        "no_explanation": "Pas d'explication", "coming": "Explication à la prochaine mise à jour.",
+        "not_ready": "La liste de la veille n'est pas encore prête. Wikipédia la publie quelques heures "
+                     "après minuit UTC.",
+        "about_title": "newshacker : comment ça marche",
+    },
+}
+
+# Reasons an article has no summary, as __main__ writes them, in French.
+REASONS_FR = {
+    "paywall or access blocked": "paywall ou accès bloqué",
+    "paywall or sign-in page": "paywall ou page de connexion",
+    "site blocks automated readers": "le site bloque les lecteurs automatiques",
+    "video": "vidéo",
+    "too little text on the page": "trop peu de texte sur la page",
+    "no link and no text": "ni lien ni texte",
+}
+
+
+def day_label(day: str, lang: str = "en") -> str:
+    date = datetime.strptime(day, "%Y-%m-%d")
+    if lang == "fr":
+        return f"{DAYS_FR[date.weekday()]} {date.day} {MONTHS_FR[date.month - 1]} {date.year}"
+    return f"{date:%A} {date.day} {date:%B %Y}"
+
+
+def updated_label(moment: datetime, lang: str = "en") -> str:
+    if lang == "fr":
+        return f"{moment.day} {MONTHS_FR_SHORT[moment.month - 1]}, {moment:%H:%M} UTC"
+    return moment.strftime("%d %b, %H:%M UTC")
+
+
+def reason(text: str, lang: str = "en") -> str:
+    """Translate a stored "no summary" reason. Unknown details are left out rather than shown in English."""
+    if lang == "en":
+        return text
+    if text.startswith("Article not accessible"):
+        detail = text[len("Article not accessible"):].strip(" ()").lower()
+        if detail.startswith("page returned error"):
+            return f"Article non accessible (erreur {detail.rsplit(' ', 1)[-1]})"
+        french = REASONS_FR.get(detail)
+        return f"Article non accessible ({french})" if french else "Article non accessible"
+    if text.startswith("No summary"):
+        return "Pas de résumé"
+    return STRINGS["fr"]["no_summary_yet"]

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="prose">
+<p>newshacker lit deux listes toutes les deux heures et explique ce qu'elles contiennent, en phrases courtes et en mots simples, à la manière d'une agence de presse.</p>
+
+<h2>Hacker News</h2>
+<p><a href="https://news.ycombinator.com">Hacker News</a> est un site où programmeurs et professionnels de la tech publient des liens et votent pour eux. Sa une donne une bonne idée de ce dont parle le secteur. Pour chacun des 30 articles en une, newshacker lit la page liée et en écrit un résumé. Les termes techniques sont expliqués à leur première apparition, avec un lien vers Wikipédia. Quand un article dépasse 20 commentaires, newshacker résume aussi ce qu'en disent les commentateurs.</p>
+<p>Les résumés sont écrits en anglais, puis traduits en français. En attendant la traduction, la version anglaise s'affiche avec une mention.</p>
+<p>Quand un site bloque notre lecteur, newshacker essaie son flux RSS, puis la copie de l'Internet Archive, puis demande à Claude de lire la page ou de s'appuyer sur d'autres médias, ce qui est alors indiqué sous le résumé. Les vidéos et les pages vraiment inaccessibles n'ont pas de résumé, plutôt qu'un résumé deviné.</p>
+
+<h2>Wikipédia</h2>
+<p>Chaque jour, Wikipédia publie la liste de ses articles les plus lus. Derrière la plupart des pics, il y a une raison : un décès, une élection, un film, un match. Pour les {{ wiki_top_n }} premiers articles de la veille sur Wikipédia en français, newshacker cherche cette raison dans l'actualité, puis l'explique avec quelques mots sur le sujet de l'article. Quand rien de précis n'explique l'intérêt, il le dit. Les pages qui semblent visitées par des robots sont écartées. L'onglet Wikipedia de la version anglaise suit, lui, la liste de Wikipédia en anglais.</p>
+
+<h2>Comment les textes sont vérifiés</h2>
+<ul>
+  <li>Chaque résumé passe une vérification de style automatique : pas de mots creux ou promotionnels, pas de phrases trop longues, ni question ni point d'exclamation. Un résumé qui échoue est réécrit une fois, puis signalé s'il échoue encore.</li>
+  <li>Les liens vers Wikipédia sont vérifiés auprès de Wikipédia avant d'être ajoutés : ils ne pointent jamais vers une page qui n'existe pas. Quand l'article n'existe pas en français, le lien mène à l'article en anglais.</li>
+  <li>Les liens cités dans les résumés de discussion et les sources des explications Wikipédia ne sont gardés que s'ils figuraient vraiment dans les commentaires ou les résultats de recherche.</li>
+</ul>
+<p>Personne ne relit les résumés avant publication. Ils peuvent contenir des erreurs : vérifiez l'original avant de vous fier à un détail.</p>
+
+<h2>Sous le capot</h2>
+<p>Les résumés sont écrits par les modèles Claude d'Anthropic ({{ article_model }} pour les articles, les traductions et Wikipédia, {{ discussion_model }} pour les discussions). Le site est reconstruit toutes les deux heures par une tâche planifiée et garde 7 jours d'historique. Les badges « Nouveau » viennent de votre propre navigateur, qui se souvient de ce que vous avez déjà vu ; rien n'est envoyé nulle part. Il en va de même pour le choix du mode clair ou sombre.</p>
+</div>
+{% endblock %}

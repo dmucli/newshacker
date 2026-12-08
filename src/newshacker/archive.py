@@ -15,7 +15,7 @@ from pathlib import Path
 from . import config
 
 FIELDS = ("id", "title", "url", "hn_url", "by", "score", "comments", "time", "summary", "discussion",
-          "no_summary_reason", "article_status", "image", "embed_url", "read_via", "read_via_url")
+          "no_summary_reason", "article_status", "image", "embed_url", "read_via", "read_via_url", "fr")
 
 
 def day_of(timestamp: float) -> str:

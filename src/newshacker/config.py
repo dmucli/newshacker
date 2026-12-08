@@ -55,8 +55,22 @@ WIKI_EXCLUDE = ("Main_Page", "Deaths_in_", "Wikipedia", "Special:", "Portal:", "
 WIKI_SUMMARY_MIN_WORDS = 50
 WIKI_SUMMARY_MAX_WORDS = 160
 
+# French edition (site/fr/). Hacker News summaries are translated from the English;
+# the Wikipedia tab is French Wikipedia's own most-read list, written in French.
+TRANSLATE_MODEL = ARTICLE_MODEL
+WIKI_FR_EXCLUDE = ("Wikipédia:Accueil_principal", "Accueil", "Spécial:", "Special:", "Wikipédia",
+                   "Portail:", "Fichier:", "Aide:", "Discussion:", "Catégorie:", "Modèle:",
+                   "Utilisateur:", "Projet:", "Décès_en_", "Décès_", "-", "Undefined")
+# French runs about 15% longer than English, so its limits are a little looser.
+LIMITS = {
+    "en": {"headline": HEADLINE_MAX_WORDS, "sentence": SENTENCE_MAX_WORDS,
+           "summary": (SUMMARY_MIN_WORDS, SUMMARY_MAX_WORDS),
+           "wiki": (WIKI_SUMMARY_MIN_WORDS, WIKI_SUMMARY_MAX_WORDS)},
+    "fr": {"headline": 14, "sentence": 35, "summary": (90, 215), "wiki": (55, 190)},
+}
+
 # Budget. The script stops calling the API once today's spend reaches the cap.
-DAILY_CAP_EUR = 8.0
+DAILY_CAP_EUR = 10.0
 EUR_PER_USD = 0.90              # update now and then
 # USD per million tokens: (input, output). Cache writes cost 1.25x input, cache reads 0.1x.
 PRICES_USD_PER_MTOK = {

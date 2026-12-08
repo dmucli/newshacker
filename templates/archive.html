@@ -1,17 +1,17 @@
 {% extends "base.html" %}
 
 {% block subnav %}
-<div class="subnav"><p>{{ intro }}</p><p><a href="../index.html">Front page now</a></p></div>
+<div class="subnav"><p>{{ intro }}</p><p><a href="../index.html">{{ t.front_now }}</a></p></div>
 {% endblock %}
 
 {% block content %}
 {% if days %}
 <ul class="days">
 {% for d in days %}
-  <li><a href="{{ d.day }}.html">{{ d.label }}</a> <span class="count">· {{ d.count }} stories</span></li>
+  <li><a href="{{ d.day }}.html">{{ d.label }}</a> <span class="count">· {{ d.count }} {{ t.stories }}</span></li>
 {% endfor %}
 </ul>
 {% else %}
-<p class="note">No past days yet.</p>
+<p class="note">{{ t.no_days }}</p>
 {% endif %}
 {% endblock %}
