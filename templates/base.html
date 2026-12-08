@@ -11,6 +11,9 @@
 <meta property="og:description" content="{{ description }}">
 <meta name="theme-color" content="#fdfdfb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
+<script>
+  try { var t = localStorage.getItem("newshacker-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1a1a'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%23fdfdfb' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
 <style>
   :root {
@@ -19,9 +22,18 @@
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
     --serif: Charter, "Iowan Old Style", Georgia, "Times New Roman", serif;
   }
+  :root { color-scheme: light; }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --text: #e8e6e3; --muted: #a3a09b; --faint: #77746f; --line: #2e2d2b; --bg: #151515; --panel: #1f1e1c;
+    --link: #8ab4f8; --accent: #ff8a80; --flag: #d4a72c;
+  }
   @media (prefers-color-scheme: dark) {
-    :root { --text: #e8e6e3; --muted: #a3a09b; --faint: #77746f; --line: #2e2d2b; --bg: #151515; --panel: #1f1e1c;
-            --link: #8ab4f8; --accent: #ff8a80; --flag: #d4a72c; }
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --text: #e8e6e3; --muted: #a3a09b; --faint: #77746f; --line: #2e2d2b; --bg: #151515; --panel: #1f1e1c;
+      --link: #8ab4f8; --accent: #ff8a80; --flag: #d4a72c;
+    }
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -35,6 +47,15 @@
   .brand h1 { font-size: 1.7rem; margin: 0; letter-spacing: -.02em; }
   .brand h1 a { color: inherit; text-decoration: none; }
   .brand .updated { font: .8rem var(--sans); color: var(--muted); }
+  .brand .tools { display: flex; align-items: center; gap: .75rem; }
+  .theme-toggle { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem;
+                  padding: 0; border: 1px solid var(--line); border-radius: 50%; background: transparent;
+                  color: var(--muted); cursor: pointer; align-self: center; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--muted); }
+  .theme-toggle svg { width: 1rem; height: 1rem; }
+  .theme-toggle .sun { display: none; }
+  .is-dark .theme-toggle .sun { display: block; }
+  .is-dark .theme-toggle .moon { display: none; }
   .tagline { font: .9rem/1.4 var(--sans); color: var(--muted); margin: .2rem 0 .9rem; }
   nav.tabs { display: flex; gap: 1.4rem; border-bottom: 2px solid var(--text); font: 600 .9rem var(--sans); }
   nav.tabs a { color: var(--muted); text-decoration: none; padding: .45rem 0; margin-bottom: -2px; border-bottom: 3px solid transparent; }
@@ -101,7 +122,13 @@
 <header class="site">
   <div class="brand">
     <h1><a href="{{ root }}index.html">newshacker</a></h1>
-    <span class="updated">Updated <time datetime="{{ updated_iso }}">{{ updated }}</time></span>
+    <div class="tools">
+      <span class="updated">Updated <time datetime="{{ updated_iso }}">{{ updated }}</time></span>
+      <button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
   </div>
   <p class="tagline">Tech and world news, explained in plain English.</p>
   <nav class="tabs" aria-label="Sections">
@@ -128,6 +155,34 @@
     if (minutes < 1) t.textContent = "just now";
     else if (minutes < 60) t.textContent = minutes + " min ago";
     else if (minutes < 48 * 60) t.textContent = Math.round(minutes / 60) + " h ago";
+  })();
+
+  // Light/dark switch. Follows the system setting until the reader picks one; the choice is kept in this browser.
+  (function () {
+    var root = document.documentElement, button = document.querySelector(".theme-toggle");
+    var system = window.matchMedia("(prefers-color-scheme: dark)");
+    function isDark() { return root.dataset.theme ? root.dataset.theme === "dark" : system.matches; }
+    function show() {
+      var dark = isDark(), label = dark ? "Switch to light mode" : "Switch to dark mode";
+      root.classList.toggle("is-dark", dark);
+      button.setAttribute("aria-label", label);
+      button.title = label;
+      document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+        m.setAttribute("content", dark ? "#151515" : "#fdfdfb");
+      });
+    }
+    button.addEventListener("click", function () {
+      var next = isDark() ? "light" : "dark";
+      // Picking what the system already shows means "follow the system" again.
+      if ((next === "dark") === system.matches) delete root.dataset.theme; else root.dataset.theme = next;
+      try {
+        if (root.dataset.theme) localStorage.setItem("newshacker-theme", root.dataset.theme);
+        else localStorage.removeItem("newshacker-theme");
+      } catch (e) {}
+      show();
+    });
+    system.addEventListener("change", show);
+    show();
   })();
 
   // Previews load only when opened.

@@ -243,7 +243,7 @@ Pages and polish for sharing:
 - tabs for Hacker News, Wikipedia and About; the About page explains in plain words where the content comes from and how it is checked
 - "New" badges on stories you have not seen before, remembered in your browser only
 - "Updated 12 min ago" instead of a timestamp
-- dark mode follows the reader's system setting
+- dark mode follows the reader's system setting, and a sun/moon button in the header switches it by hand (remembered in that browser; picking what the system already shows goes back to following it)
 - link previews (title, description) when the page is pasted in chat apps
 - each summary's first paragraph is shown, the rest is behind "Read more"
 

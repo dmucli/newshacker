@@ -243,3 +243,11 @@ def test_refused_list_is_logged_with_code(monkeypatch, capsys):
     assert app.run_wikipedia(http, Summarizer(FakeResearcher([]), Budget({})), data) is False
     out = capsys.readouterr()
     assert "403 from https://wikimedia.org/" in out.out + out.err and data["wikipedia"] == {}
+
+
+def test_pages_have_the_theme_switch(tmp_path):
+    data = {"stories": {}, "front_page": [], "spend_usd": {}}
+    render.write_site(data, now=NOW.timestamp(), site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
+    for page in ("index.html", "about.html"):
+        html = (tmp_path / "site" / page).read_text()
+        assert 'class="theme-toggle"' in html and "newshacker-theme" in html
