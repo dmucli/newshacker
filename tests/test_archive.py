@@ -41,3 +41,12 @@ def test_site_has_day_pages_and_links(tmp_path):
     assert 'href="2025-12-09.html"' in older and "Monday 8 December 2025" in older
     assert 'href="../index.html"' in older
     assert 'href="archive/index.html"' in (site / "index.html").read_text()
+
+
+def test_only_last_seven_days_are_kept(tmp_path):
+    for offset in range(10):
+        when = DAY + offset * 86400
+        archive.update({"front_page": [1], "stories": {"1": story(1, when)}}, when, tmp_path)
+    kept = archive.days(tmp_path)
+    assert len(kept) == 7
+    assert kept[0] == "2025-12-17" and kept[-1] == "2025-12-11"

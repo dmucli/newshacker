@@ -14,6 +14,7 @@ TOP_N = 30
 COMMENT_THRESHOLD = 20          # summarize the discussion once a thread has more comments than this
 DISCUSSION_MAX_PASSES = 2       # first pass, then one refresh
 DISCUSSION_REFRESH_FACTOR = 3   # refresh when the comment count has tripled since the last pass
+HISTORY_DAYS = 7               # days kept in archive/, today included
 FORGET_AFTER_DAYS = 3           # drop stories from state.json this long after they leave the top 30
 
 # Models (see SPEC.md section 5)

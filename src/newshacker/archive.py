@@ -1,4 +1,5 @@
-"""History: one JSON file per day (UTC) in archive/, kept forever and committed to the repo.
+"""History: one JSON file per day (UTC) in archive/, committed to the repo.
+Only the last HISTORY_DAYS days are kept; older files are deleted.
 
 Each run adds or updates every story seen on the front page that day, with the
 best rank it reached that day. Summaries are copied in, so a day's page keeps
@@ -8,7 +9,7 @@ working after state.json has forgotten the story.
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import config
@@ -54,7 +55,16 @@ def update(data: dict, now: float, directory: Path = config.ARCHIVE_DIR) -> str:
         record["stories"][key] = entry
     directory.mkdir(exist_ok=True)
     path_for(day, directory).write_text(json.dumps(record, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+    prune(day, directory)
     return day
+
+
+def prune(today: str, directory: Path = config.ARCHIVE_DIR, keep: int = config.HISTORY_DAYS) -> None:
+    """Delete day files older than the last `keep` days (today included)."""
+    oldest = (datetime.strptime(today, "%Y-%m-%d") - timedelta(days=keep - 1)).strftime("%Y-%m-%d")
+    for day in days(directory):
+        if day < oldest:
+            path_for(day, directory).unlink()
 
 
 def ordered(record: dict) -> list[dict]:

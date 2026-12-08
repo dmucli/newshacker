@@ -142,7 +142,7 @@ newshacker/
   templates/          base.html (layout), index.html (story list), archive.html (list of days)
   tests/              run with `pytest`
   state.json          created on first run: what's been summarized, spend per day
-  archive/            one JSON file per day, the history
+  archive/            one JSON file per day, last 7 days
   .github/workflows/
     update.yml        every 2 hours: summarize, commit state.json, publish the page
     tests.yml         runs the tests on every pull request
@@ -210,7 +210,7 @@ Pictures. Each story shows the page's own preview picture (its `og:image` tag), 
 
 Live previews. "Show HN" projects get a "Try it here" button that opens the site in a frame inside our page. YouTube links get "Watch here". The frame only loads when the reader clicks. Before offering a preview, the script checks the site's headers (`X-Frame-Options`, `Content-Security-Policy: frame-ancestors`); many sites forbid being framed, and those get no button.
 
-History. Every run writes the day's stories to `archive/YYYY-MM-DD.json` (UTC), with summaries and the best rank each story reached that day. The files are committed to the repo and kept forever, about 300 KB a day. The site gets a "Past days" list and one page per day, with links to the previous and next day. History starts on 8 December 2026, the first day the app ran.
+History. Every run writes the day's stories to `archive/YYYY-MM-DD.json` (UTC), with summaries and the best rank each story reached that day. The files are committed to the repo. Only the last 7 days are kept (today included); older files are deleted on the next run. The site gets a "Past days" list and one page per day, with links to the previous and next day. History starts with the first run after this change.
 
 None of this costs API money: pictures and preview checks come from the article fetch the app already does.
 

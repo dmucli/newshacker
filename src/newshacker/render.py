@@ -109,7 +109,7 @@ def render_archive_index(day_list: list[dict], now: float) -> str:
     return _env().get_template("archive.html").render(
         **_common(now),
         page_title="newshacker, past days",
-        subtitle="Every day since the first run. Each page lists the stories that reached the front page that day.",
+        subtitle=f"The last {config.HISTORY_DAYS} days. Each page lists the stories that reached the front page that day.",
         section="archive", root="../",
         days=day_list,
     )
