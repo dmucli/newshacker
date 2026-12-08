@@ -1,18 +1,32 @@
 {% extends "base.html" %}
+
+{% block subnav %}
+<div class="subnav">
+  <p>{{ intro }}</p>
+  <p>{% if is_day_page %}<a href="index.html">All days</a>{% else %}<a href="archive/index.html">Past 7 days</a>{% endif %}</p>
+</div>
+{% endblock %}
+
 {% block content %}
 {% for s in stories %}
-<article id="s{{ s.id }}">
+<article class="card" id="s{{ s.id }}" data-track="hn-{{ s.id }}">
   {% if s.image %}<a href="{{ s.link }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ s.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>{% endif %}
-  <h2><span class="rank">{{ loop.index }}.</span><a href="{{ s.link }}">{{ s.headline }}</a></h2>
+  <h2><span class="badge new-badge">New</span><span class="rank">{{ loop.index }}</span><a href="{{ s.link }}">{{ s.headline }}</a></h2>
   <p class="meta">
     {% if s.domain %}{{ s.domain }} · {% endif %}{{ s.score }} points ·
-    <a href="{{ s.hn_url }}">{{ s.comments }} comments</a> · {{ s.age }}
+    <a href="{{ s.hn_url }}">{{ s.comments }} comments on HN</a> · {{ s.age }}
   </p>
-  {% if s.show_hn_title %}<p class="hn-title">On HN: “{{ s.title }}”</p>{% endif %}
+  {% if s.show_hn_title %}<p class="original">Original title: “{{ s.title }}”</p>{% endif %}
 
   {% if s.summary_html %}
-    {% for p in s.summary_html %}<p>{{ p | safe }}</p>{% endfor %}
-    {% if s.partial %}<p class="note">Summary of the first part of a long article.</p>{% endif %}
+    <p>{{ s.summary_html[0] | safe }}</p>
+    {% if s.summary_html | length > 1 %}
+    <details class="more">
+      <summary>Read more</summary>
+      {% for p in s.summary_html[1:] %}<p>{{ p | safe }}</p>{% endfor %}
+      {% if s.partial %}<p class="note">Summary of the first part of a long article.</p>{% endif %}
+    </details>
+    {% endif %}
     {% if s.unchecked %}<p class="note flag">This summary failed an automatic style check.</p>{% endif %}
   {% else %}
     <p class="note">{{ s.no_summary_reason }}.{% if s.discussion %} The discussion summary is below.{% endif %}</p>
@@ -31,7 +45,7 @@
 
   {% if s.discussion %}
   <details{% if not s.summary_html %} open{% endif %}>
-    <summary>Discussion summary ({{ s.discussion.comment_count }} comments at the time)</summary>
+    <summary>What commenters say ({{ s.discussion.comment_count }} comments)</summary>
     <div class="discussion">
       <p>{{ s.discussion.main_view }}</p>
       {% if s.discussion.disagreement %}<h3>Disagreement</h3><p>{{ s.discussion.disagreement }}</p>{% endif %}
@@ -51,9 +65,9 @@
 {% endfor %}
 
 {% if previous_day or next_day %}
-<p class="pager">
+<nav class="pager" aria-label="Other days">
   <span>{% if previous_day %}<a href="{{ previous_day }}.html">← {{ previous_day_label }}</a>{% endif %}</span>
   <span>{% if next_day %}<a href="{{ next_day }}.html">{{ next_day_label }} →</a>{% endif %}</span>
-</p>
+</nav>
 {% endif %}
 {% endblock %}

@@ -1,0 +1,214 @@
+"""Wikipedia most-read: list filtering, the research call, the run step and the page."""
+
+import json
+from datetime import datetime, timezone
+from types import SimpleNamespace
+
+import httpx
+
+from newshacker import __main__ as app
+from newshacker import config, render, wikitop
+from newshacker.budget import Budget, call_cost_usd
+from newshacker.summarize import Summarizer
+
+DAY = "2026-12-07"
+NOW = datetime(2026, 12, 8, 10, 0, tzinfo=timezone.utc)
+
+TOP = [
+    ("Main_Page", 5_000_000), ("Special:Search", 900_000), ("Jane_Doe_(actress)", 800_000),
+    ("Bot_Target", 700_000), ("Mercury", 650_000), ("Deaths_in_2026", 600_000), ("Comet_X", 500_000),
+]
+DESKTOP = {"Jane_Doe_(actress)": (100_000, 650_000, 50_000), "Bot_Target": (690_000, 5_000, 5_000),
+           "Mercury": (100_000, 500_000, 50_000), "Comet_X": (150_000, 300_000, 50_000)}
+SUMMARIES = {
+    "Jane_Doe_(actress)": {"type": "standard", "title": "Jane Doe (actress)", "description": "American actress",
+                           "extract": "Jane Doe is an American actress known for stage and film roles.",
+                           "thumbnail": {"source": "https://upload.wikimedia.org/jane.jpg"},
+                           "content_urls": {"desktop": {"page": "https://en.wikipedia.org/wiki/Jane_Doe_(actress)"}}},
+    "Mercury": {"type": "disambiguation", "title": "Mercury", "extract": "Mercury may refer to:"},
+    "Comet_X": {"type": "standard", "title": "Comet X", "description": "Comet",
+                "extract": "Comet X is a long-period comet discovered in 2025."},
+}
+
+
+def wiki_http():
+    def handler(request: httpx.Request) -> httpx.Response:
+        url = str(request.url)
+        if "/top/en.wikipedia/all-access/2026/12/07" in url:
+            articles = [{"article": t, "views": v, "rank": i} for i, (t, v) in enumerate(TOP, 1)]
+            return httpx.Response(200, json={"items": [{"articles": articles}]})
+        if "/top/" in url:
+            return httpx.Response(404, json={})
+        if "/per-article/" in url:
+            title = request.url.path.split("/user/")[1].split("/")[0]
+            title = httpx.URL("https://x/" + title).path[1:]
+            access = request.url.path.split("/en.wikipedia/")[1].split("/")[0]
+            views = DESKTOP.get(title, (1, 1, 1))[("desktop", "mobile-web", "mobile-app").index(access)]
+            return httpx.Response(200, json={"items": [{"views": views}]})
+        if "/page/summary/" in url:
+            title = httpx.URL(url).path.split("/page/summary/")[1]
+            data = SUMMARIES.get(httpx.URL("https://x/" + title).path[1:])
+            return httpx.Response(200, json=data) if data else httpx.Response(404, json={})
+        if "w/api.php" in url:
+            titles = request.url.params["titles"].split("|")
+            return httpx.Response(200, json={"query": {"pages": [{"title": t} for t in titles]}})
+        return httpx.Response(404)
+    return httpx.Client(transport=httpx.MockTransport(handler))
+
+
+def test_pick_filters_noise_bots_and_disambiguation():
+    picked = wikitop.pick(wiki_http(), DAY, n=10)
+    assert [a["title"] for a in picked] == ["Jane Doe (actress)", "Comet X"]
+    jane = picked[0]
+    assert jane["views"] == 800_000 and jane["image"].endswith("jane.jpg")
+    assert jane["url"] == "https://en.wikipedia.org/wiki/Jane_Doe_(actress)"
+
+
+def test_list_not_published_yet():
+    assert wikitop.pick(wiki_http(), "2026-12-09") is None
+
+
+def test_latest_day_is_yesterday():
+    assert wikitop.latest_day(NOW) == DAY
+
+
+GOOD = {
+    "headline": "Actress dies at 84 in Los Angeles",
+    "why": "Jane Doe died on Sunday at her home in Los Angeles, her family told the Associated Press. "
+           "She was 84. Tributes from other actors spread on social media the same day.",
+    "about": "Jane Doe was an American actress. She worked on stage in New York before moving to film, "
+             "where she appeared in more than 40 productions over five decades.",
+    "confidence": "clear",
+    "terms": [],
+    "sources": [{"url": "https://apnews.com/jane-doe", "label": "Associated Press"},
+                {"url": "https://made-up.example.com", "label": "Not searched"}],
+}
+
+
+def response(blocks, stop="tool_use", searches=1):
+    usage = SimpleNamespace(input_tokens=20_000, output_tokens=1_000, cache_creation_input_tokens=0,
+                            cache_read_input_tokens=0, iterations=None,
+                            server_tool_use=SimpleNamespace(web_search_requests=searches))
+    return SimpleNamespace(content=blocks, stop_reason=stop, usage=usage, container=None)
+
+
+def search_block(*urls):
+    return SimpleNamespace(type="web_search_tool_result", content=[SimpleNamespace(url=u) for u in urls])
+
+
+def publish_block(data):
+    return SimpleNamespace(type="tool_use", name="publish", input=data)
+
+
+class FakeResearcher:
+    def __init__(self, responses):
+        self.responses = list(responses)
+        self.requests = []
+        self.beta = SimpleNamespace(messages=SimpleNamespace(create=self._create))
+        self.messages = SimpleNamespace(create=self._create)
+
+    def _create(self, **request):
+        self.requests.append(json.loads(json.dumps(request, default=lambda o: "<block>")))
+        item = self.responses.pop(0)
+        if isinstance(item, dict):  # a plain structured-output answer (the rewrite call)
+            return SimpleNamespace(content=[SimpleNamespace(type="text", text=json.dumps(item))],
+                                   stop_reason="end_turn", usage=response([]).usage)
+        return item
+
+
+ARTICLE = {"title": "Jane Doe (actress)", "description": "American actress", "views": 800_000,
+           "extract": "Jane Doe is an American actress known for stage and film roles."}
+
+
+def test_research_keeps_only_searched_sources_and_counts_search_cost():
+    claude = FakeResearcher([response([search_block("https://apnews.com/jane-doe"), publish_block(dict(GOOD))])])
+    spend = {}
+    result = Summarizer(claude, Budget(spend)).trending(dict(ARTICLE), DAY)
+    assert [s["url"] for s in result["sources"]] == ["https://apnews.com/jane-doe"]
+    assert result["unchecked"] is False
+    request = claude.requests[0]
+    assert request["model"] == config.ARTICLE_MODEL and request["fallbacks"] == "default"
+    assert {t.get("name") for t in request["tools"]} == {"web_search", "publish"}
+    assert list(spend.values())[0] > 0.01  # tokens plus one search
+
+
+def test_research_resumes_after_pause_and_nudges_once():
+    claude = FakeResearcher([
+        response([search_block("https://apnews.com/jane-doe")], stop="pause_turn"),
+        response([SimpleNamespace(type="text", text="I found it.")], stop="end_turn", searches=0),
+        response([publish_block(dict(GOOD))], searches=0),
+    ])
+    result = Summarizer(claude, Budget({})).trending(dict(ARTICLE), DAY)
+    assert result["headline"] == GOOD["headline"]
+    assert len(claude.requests) == 3
+    last_messages = claude.requests[2]["messages"]
+    assert last_messages[-1]["content"].startswith("Call the publish tool")
+
+
+def test_sloppy_result_is_rewritten_without_searching_again():
+    sloppy = dict(GOOD, why=GOOD["why"] + " Her iconic career was a testament to hard work!")
+    claude = FakeResearcher([response([search_block("https://apnews.com/jane-doe"), publish_block(sloppy)]),
+                             dict(GOOD)])
+    result = Summarizer(claude, Budget({})).trending(dict(ARTICLE), DAY)
+    assert result["unchecked"] is False and "testament" not in result["why"]
+    assert "tools" not in claude.requests[1]
+
+
+def test_web_search_cost():
+    usage = response([], searches=3).usage
+    expected = 20_000 * 4 / 1e6 + 1_000 * 20 / 1e6 + 0.03
+    assert abs(call_cost_usd(config.ARTICLE_MODEL, usage) - expected) < 1e-9
+
+
+def test_run_step_once_per_day_and_page(tmp_path, monkeypatch):
+    monkeypatch.setattr(wikitop, "latest_day", lambda now=None: DAY)
+    http = wiki_http()
+    data = {"stories": {}, "front_page": [], "spend_usd": {}}
+    claude = FakeResearcher([response([search_block("https://apnews.com/jane-doe"), publish_block(dict(GOOD))]),
+                             response([publish_block(dict(GOOD, headline="Comet passes closest to Earth",
+                                                          confidence="likely", sources=[]))], searches=0)])
+    assert app.run_wikipedia(http, Summarizer(claude, Budget(data["spend_usd"])), data) is False
+    record = data["wikipedia"][DAY]
+    assert [a["summary"]["confidence"] for a in record["articles"]] == ["clear", "likely"]
+
+    again = FakeResearcher([])
+    app.run_wikipedia(http, Summarizer(again, Budget(data["spend_usd"])), data)
+    assert again.requests == []
+
+    render.write_site(data, now=NOW.timestamp(), site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
+    page = (tmp_path / "site" / "wikipedia" / "index.html").read_text()
+    assert "Actress dies at 84 in Los Angeles" in page and "800k views" in page
+    assert 'href="https://apnews.com/jane-doe"' in page and "Likely reason" in page
+    assert (tmp_path / "site" / "wikipedia" / f"{DAY}.html").exists()
+    assert "How the writing is checked" in (tmp_path / "site" / "about.html").read_text()
+
+
+def test_wikipedia_history_keeps_seven_days(monkeypatch):
+    data = {"stories": {}, "front_page": [], "spend_usd": {},
+            "wikipedia": {f"2026-11-{d:02d}": {"day": f"2026-11-{d:02d}", "articles": []} for d in range(1, 11)}}
+    monkeypatch.setattr(wikitop, "latest_day", lambda now=None: "2026-11-10")
+    app.run_wikipedia(wiki_http(), Summarizer(FakeResearcher([]), Budget({})), data)
+    assert sorted(data["wikipedia"]) == [f"2026-11-{d:02d}" for d in range(4, 11)]
+
+
+def test_short_number():
+    assert render.short_number(1_234_567) == "1.2M" and render.short_number(800_000) == "800k"
+    assert render.short_number(2_000_000) == "2M" and render.short_number(950) == "950"
+
+
+def test_api_error_stops_wikipedia_without_crashing(monkeypatch):
+    import anthropic
+    monkeypatch.setattr(wikitop, "latest_day", lambda now=None: DAY)
+    request = httpx.Request("POST", "https://api.anthropic.com/v1/messages")
+    error = anthropic.BadRequestError("tool not allowed", response=httpx.Response(400, request=request), body=None)
+
+    class Broken(FakeResearcher):
+        def _create(self, **request):
+            self.requests.append(request)
+            raise error
+
+    claude = Broken([])
+    data = {"stories": {}, "front_page": [], "spend_usd": {}}
+    assert app.run_wikipedia(wiki_http(), Summarizer(claude, Budget({})), data) is False
+    assert len(claude.requests) == 1  # stopped after the first error
+    assert all("summary" not in a and "failed" not in a for a in data["wikipedia"][DAY]["articles"])

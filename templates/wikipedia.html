@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block subnav %}
+<div class="subnav"><p>{{ intro }}</p></div>
+{% endblock %}
+
+{% block content %}
+{% if not articles %}
+<p class="note">The list for the latest day isn't ready yet. Wikipedia publishes it a few hours after midnight UTC.</p>
+{% endif %}
+{% for a in articles %}
+<article class="card" id="w{{ loop.index }}" data-track="wp-{{ day }}-{{ a.key }}">
+  {% if a.image %}<a href="{{ a.url }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ a.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>{% endif %}
+  <h2><span class="rank">{{ loop.index }}</span><a href="{{ a.url }}">{{ a.title }}</a></h2>
+  <p class="meta">{{ a.views_label }} views{% if a.description %} · {{ a.description }}{% endif %}</p>
+  {% if a.summary %}
+    <p><strong>{{ a.summary.headline }}.</strong>{% if a.summary.confidence == "likely" %} <span class="badge soft">Likely reason</span>{% elif a.summary.confidence == "unclear" %} <span class="badge soft">No clear reason</span>{% endif %}
+       {{ a.why_html | safe }}</p>
+    <p class="about-line">{{ a.about_html | safe }}</p>
+    {% if a.summary.sources %}
+    <p class="sources">Sources: {% for s in a.summary.sources %}<a href="{{ s.url }}" rel="nofollow">{{ s.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    {% endif %}
+    {% if a.summary.unchecked %}<p class="note flag">This summary failed an automatic style check.</p>{% endif %}
+  {% elif a.failed %}
+    <p class="note">No explanation ({{ a.failed | lower }}).</p>
+  {% else %}
+    <p class="note">Explanation coming in the next update.</p>
+  {% endif %}
+</article>
+{% endfor %}
+
+{% if previous_day or next_day %}
+<nav class="pager" aria-label="Other days">
+  <span>{% if previous_day %}<a href="{{ previous_day }}.html">← {{ previous_day_label }}</a>{% endif %}</span>
+  <span>{% if next_day %}<a href="{{ next_day }}.html">{{ next_day_label }} →</a>{% endif %}</span>
+</nav>
+{% endif %}
+{% endblock %}

@@ -21,6 +21,7 @@ def load(path: Path = config.STATE_FILE) -> dict:
     data.setdefault("stories", {})
     data.setdefault("spend_usd", {})
     data.setdefault("front_page", [])
+    data.setdefault("wikipedia", {})
     return data
 
 

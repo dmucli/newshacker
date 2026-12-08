@@ -1,0 +1,113 @@
+"""Wikipedia's most-read articles of the previous day (UTC), cleaned up.
+
+Free Wikimedia APIs:
+- pageviews "top": the 1,000 most-read articles of a day, available a few hours after midnight UTC
+- pageviews "per-article": views split by desktop and mobile, used to spot automated traffic
+- REST "page/summary": the article's lead paragraph, short description and picture
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from datetime import datetime, timedelta, timezone
+from urllib.parse import quote
+
+import httpx
+
+from . import config
+
+PAGEVIEWS = "https://wikimedia.org/api/rest_v1/metrics/pageviews"
+REST = "https://en.wikipedia.org/api/rest_v1"
+
+
+@dataclass
+class Candidate:
+    title: str      # with underscores, as the API gives it
+    views: int
+    rank: int       # rank in Wikipedia's raw list, before our filtering
+
+
+def _path_title(title: str) -> str:
+    return quote(title, safe="")
+
+
+def latest_day(now: datetime | None = None) -> str:
+    """The most recent complete day: yesterday, UTC."""
+    now = now or datetime.now(timezone.utc)
+    return (now - timedelta(days=1)).strftime("%Y-%m-%d")
+
+
+def excluded(title: str) -> bool:
+    return title == "-" or any(title.startswith(prefix) for prefix in config.WIKI_EXCLUDE if prefix != "-")
+
+
+def top_candidates(http: httpx.Client, day: str) -> list[Candidate] | None:
+    """The day's raw top list minus pages that are never news. None if not published yet."""
+    y, m, d = day.split("-")
+    response = http.get(f"{PAGEVIEWS}/top/en.wikipedia/all-access/{y}/{m}/{d}")
+    if response.status_code == 404:
+        return None
+    response.raise_for_status()
+    articles = response.json()["items"][0]["articles"]
+    return [Candidate(a["article"], a["views"], a["rank"]) for a in articles
+            if not excluded(a["article"])][: config.WIKI_CANDIDATES]
+
+
+def desktop_share(http: httpx.Client, title: str, day: str) -> float | None:
+    """Share of a day's human views that came from desktop computers.
+
+    Real news spikes come mostly from phones. A spike that is almost all desktop
+    is usually a bot that the filters missed.
+    """
+    stamp = day.replace("-", "")
+    views = {}
+    for access in ("desktop", "mobile-web", "mobile-app"):
+        response = http.get(f"{PAGEVIEWS}/per-article/en.wikipedia/{access}/user/"
+                            f"{_path_title(title)}/daily/{stamp}/{stamp}")
+        if response.status_code == 404:
+            views[access] = 0
+            continue
+        response.raise_for_status()
+        items = response.json().get("items", [])
+        views[access] = items[0]["views"] if items else 0
+    total = sum(views.values())
+    return views["desktop"] / total if total else None
+
+
+def page_summary(http: httpx.Client, title: str) -> dict | None:
+    """Lead paragraph, description and picture. None for disambiguation or missing pages."""
+    response = http.get(f"{REST}/page/summary/{_path_title(title)}")
+    if response.status_code == 404:
+        return None
+    response.raise_for_status()
+    data = response.json()
+    if data.get("type") != "standard" or not data.get("extract"):
+        return None
+    return {
+        "title": data.get("title", title.replace("_", " ")),
+        "description": data.get("description", ""),
+        "extract": data["extract"],
+        "image": (data.get("thumbnail") or {}).get("source"),
+        "url": data.get("content_urls", {}).get("desktop", {}).get("page")
+               or f"https://en.wikipedia.org/wiki/{_path_title(title)}",
+    }
+
+
+def pick(http: httpx.Client, day: str, n: int = config.WIKI_TOP_N) -> list[dict] | None:
+    """The day's n most-read articles that look like real human interest. None if not published yet."""
+    candidates = top_candidates(http, day)
+    if candidates is None:
+        return None
+    chosen = []
+    for candidate in candidates:
+        share = desktop_share(http, candidate.title, day)
+        if share is not None and share > config.WIKI_DESKTOP_MAX_SHARE:
+            continue
+        summary = page_summary(http, candidate.title)
+        if summary is None:
+            continue
+        chosen.append({**summary, "key": candidate.title, "views": candidate.views,
+                       "raw_rank": candidate.rank, "desktop_share": share})
+        if len(chosen) >= n:
+            break
+    return chosen

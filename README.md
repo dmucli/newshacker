@@ -1,8 +1,11 @@
 # newshacker
 
-The Hacker News front page, summarized in plain English. Each story gets a short news-agency-style summary of the linked article. Technical terms are explained at first mention and linked to Wikipedia. Threads with more than 20 comments also get a summary of the discussion.
+Tech and world news, explained in plain English. Two tabs:
 
-The page rebuilds itself every 2 hours on GitHub, for about €5 a day in Claude API costs, with a hard stop at €8. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
+- Hacker News: the front page, with a short news-agency-style summary of each linked article. Technical terms are explained at first mention and linked to Wikipedia. Threads with more than 20 comments also get a summary of the discussion.
+- Wikipedia: the 10 most-read English Wikipedia articles of the previous day, and why people looked them up.
+
+The page rebuilds itself every 2 hours on GitHub. Real runs have cost €1 to €4 a day in Claude API fees, with a hard stop at €8. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
 
 ## Put it online (one-time setup, about 15 minutes)
 
@@ -43,6 +46,7 @@ After that it runs by itself every 2 hours. Your page address is `https://<your-
 ### If something goes wrong
 
 - **Red cross in Actions**: click the run, then the step with the red cross, and read the last lines. "authentication_error" means the secret is missing or mistyped (step 3). "Pages" errors usually mean step 4 wasn't done.
+- **Only the `deploy` job failed** ("No artifacts named github-pages" or similar): that's GitHub Pages having a hiccup. Open the run and click **Re-run failed jobs**. It republishes the page without summarizing again.
 - **Stories say "No summary yet"**: the daily budget may be used up. The last line of the run's log shows what was spent today.
 
 ## Run it on your own computer (optional)
@@ -60,7 +64,7 @@ pytest                                   # run the tests (no internet or API key
 python run.py --dry-run --limit 5        # whole pipeline, no API calls, nothing saved
 
 export ANTHROPIC_API_KEY=sk-ant-...      # on Windows: set ANTHROPIC_API_KEY=sk-ant-...
-python run.py --limit 3                  # real summaries of the top 3 stories (a few cents)
+python run.py --limit 3 --no-wikipedia   # real summaries of the top 3 stories (a few cents)
 ```
 
 Open `site/index.html` in your browser to see the result. A real run also writes `state.json`, which records what has been summarized. Delete it to start over.
@@ -70,7 +74,8 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | To change | Edit |
 |---|---|
 | Models, limits, daily budget | `src/newshacker/config.py` |
-| How summaries are written | `prompts/article.md`, `prompts/discussion.md` |
+| How summaries are written | `prompts/article.md`, `prompts/discussion.md`, `prompts/wikipedia.md` |
+| How many Wikipedia articles, which pages are skipped | `WIKI_TOP_N` and `WIKI_EXCLUDE` in `src/newshacker/config.py` |
 | Words that are never allowed | `prompts/banned.txt` |
-| How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories) |
+| How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories), `templates/wikipedia.html`, `templates/about.html` |
 | How often it runs | the `cron` line in `.github/workflows/update.yml` |
