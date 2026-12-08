@@ -124,3 +124,10 @@ class FakeClaude:
         usage = SimpleNamespace(input_tokens=6000, output_tokens=1500,
                                 cache_creation_input_tokens=0, cache_read_input_tokens=0, iterations=None)
         return SimpleNamespace(content=content, stop_reason=stop, usage=usage)
+
+
+@pytest.fixture(autouse=True)
+def no_web_fallback(monkeypatch):
+    """Tests opt in to the Claude web fallback explicitly (tests/test_routes.py)."""
+    from newshacker import config
+    monkeypatch.setattr(config, "WEB_FALLBACK_PER_RUN", 0)

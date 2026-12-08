@@ -78,6 +78,7 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Models, limits, daily budget | `src/newshacker/config.py` |
 | How summaries are written | `prompts/article.md`, `prompts/discussion.md`, `prompts/wikipedia.md` |
 | How many Wikipedia articles, which pages are skipped | `WIKI_TOP_N` and `WIKI_EXCLUDE` in `src/newshacker/config.py` |
+| What Claude does when a site blocks our reader | `prompts/article_web.md`, and `WEB_FALLBACK_PER_RUN` in `src/newshacker/config.py` (set to 0 to turn it off) |
 | Words that are never allowed | `prompts/banned.txt` |
 | How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories), `templates/wikipedia.html`, `templates/about.html` |
 | How often it runs | the `cron` line in `.github/workflows/update.yml` |

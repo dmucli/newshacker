@@ -1,4 +1,4 @@
-# newshacker: spec v0.4
+# newshacker: spec v0.5
 
 A web page that lists the Hacker News front page and, for each story, gives a short news-agency-style summary of the linked article. Technical terms get a plain explanation at first mention and a link to Wikipedia. Once a thread passes 20 comments, it also gets a summary of the discussion.
 
@@ -246,6 +246,20 @@ Pages and polish for sharing:
 - dark mode follows the reader's system setting
 - link previews (title, description) when the page is pasted in chat apps
 - each summary's first paragraph is shown, the rest is behind "Read more"
+
+## 10. Getting past blocked pages (v0.5)
+
+About one story in six could not be read: sites that block automated readers, rate limits ("error 429"), paywalls, and posts on X. The reader now tries other honest routes, cheapest first, and stops at the first that works:
+
+1. Busy sites (429, 503): wait a few seconds and try once more.
+2. Posts on X: X's public embed service (the one websites use to show a post) gives the text. If the post links to a page, that page is read too.
+3. The site's RSS feed at `/feed`. Medium, WordPress and Substack blogs often put the full article there.
+4. The Internet Archive's latest saved copy. The page then says "Read from the Internet Archive's copy", with a link.
+5. Claude, as a last resort: it fetches the page from Anthropic's servers, which sites block less often than GitHub's. If that fails too, it searches for other reporting on the same story, attributes what it uses ("according to Reuters"), and the page says "The site blocked our reader, so this is based on other reporting", followed by links to those sources. Only links the tools actually returned are shown. If nothing reliable turns up, there is no summary.
+
+Not done on purpose: pretending to be Google's crawler, or paywall-removal services. Paywalled articles get a summary only when the publisher's feed, the Internet Archive or other outlets make the content public.
+
+Cost. Routes 1 to 4 are free. Route 5 costs about $0.20 per article (the fetched page, the search results and the summary) and is limited to 5 articles per run. Stories that failed before this change are tried once more.
 
 ## Appendix: sample output
 

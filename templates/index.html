@@ -27,6 +27,7 @@
       {% if s.partial %}<p class="note">Summary of the first part of a long article.</p>{% endif %}
     </details>
     {% endif %}
+    {% if s.read_note_html %}<p class="note">{{ s.read_note_html }}</p>{% endif %}
     {% if s.unchecked %}<p class="note flag">This summary failed an automatic style check.</p>{% endif %}
   {% else %}
     <p class="note">{{ s.no_summary_reason }}.{% if s.discussion %} The discussion summary is below.{% endif %}</p>

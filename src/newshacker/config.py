@@ -27,6 +27,12 @@ MAX_OUTPUT_TOKENS = 8000
 # Input limits, in characters (about 4 characters per token)
 ARTICLE_MAX_CHARS = 80_000      # ~20k tokens; longer articles are cut and marked "partial"
 ARTICLE_MIN_CHARS = 400         # less than this is treated as "not accessible"
+BUSY_WAIT_MAX = 8.0             # seconds to wait before retrying a site that answers "too many requests"
+FEED_MAX_BYTES = 5_000_000      # ignore RSS feeds bigger than this
+# When a site refuses us and its feed and the Internet Archive don't help, Claude fetches
+# the page from Anthropic's servers, or summarizes other reporting on the story.
+WEB_FALLBACK_PER_RUN = 5        # about $0.20 each
+WEB_FETCH_MAX_TOKENS = 20_000
 COMMENTS_MAX_CHARS = 60_000     # ~15k tokens of comments per discussion summary
 COMMENT_MAX_CHARS = 1_500       # a single comment is cut after this
 REPLIES_PER_COMMENT = 3

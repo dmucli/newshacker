@@ -79,6 +79,27 @@ PUBLISH_TOOL = {
 }
 
 
+ARTICLE_WEB_SCHEMA = {
+    "type": "object",
+    "properties": {
+        **ARTICLE_SCHEMA["properties"],
+        "based_on": {"type": "string", "enum": ["original", "other_reporting"]},
+        "sources": DISCUSSION_SCHEMA["properties"]["links"],
+    },
+    "required": ARTICLE_SCHEMA["required"] + ["based_on", "sources"],
+    "additionalProperties": False,
+}
+
+
+def publish_tool(schema: dict, what: str) -> dict:
+    return {"name": "publish", "strict": True, "input_schema": schema,
+            "description": f"Publish the finished {what}. Call this exactly once, at the end."}
+
+
+def web_search_tool(max_uses: int) -> dict:
+    return {"type": "web_search_20260318", "name": "web_search", "max_uses": max_uses}
+
+
 class OverBudget(Exception):
     """Today's spending cap is reached. No more API calls until tomorrow (UTC)."""
 
@@ -189,20 +210,10 @@ class Summarizer:
                 f"Views on {day}: {article['views']:,}\n"
                 f"Day to explain: {day} (UTC)\n\n"
                 f"<article>\n{article['extract']}\n</article>")
-        result, found_urls = self._research(prompt("wikipedia"), user)
-        problems = lint.check_trending(result)
-        if problems:
-            # Rewrite without searching again: cheap, and the facts stay the same.
-            retry = (f"{user}\n\n<draft>\n{json.dumps(result, ensure_ascii=False, indent=1)}\n</draft>\n\n"
-                     "The draft above breaks these rules:\n- " + "\n- ".join(problems) +
-                     "\n\nWrite a corrected version. Keep the facts and sources, fix only the problems.")
-            try:
-                second = self._call(config.ARTICLE_MODEL, prompt("wikipedia"), retry, TRENDING_SCHEMA)
-                second_problems = lint.check_trending(second)
-                if len(second_problems) <= len(problems):
-                    result, problems = second, second_problems
-            except NoSummary:
-                pass
+        tools = [web_search_tool(config.WIKI_MAX_SEARCHES), PUBLISH_TOOL]
+        result, found_urls, _ = self._research(prompt("wikipedia"), user, tools)
+        result, problems = self._rewrite_if_needed(prompt("wikipedia"), user, result, TRENDING_SCHEMA,
+                                                   lint.check_trending)
         # Keep only sources that really came out of the searches.
         result["sources"] = [src for src in result.get("sources", [])
                              if src.get("url") in found_urls][:3]
@@ -211,12 +222,60 @@ class Summarizer:
         result["model"] = config.ARTICLE_MODEL
         return result
 
-    def _research(self, system: str, user: str, max_rounds: int = 6) -> tuple[dict, set[str]]:
-        """Let the model search the web, then read what it passes to the publish tool."""
+    # --- Blocked articles: Claude fetches the page, or reads other reporting ---
+
+    def article_from_web(self, story: Story) -> dict:
+        """For pages our reader can't get. Returns an article result plus "via" and "sources"."""
+        user = (f"Hacker News title: {story.title}\n"
+                f"Link: {story.url}\n"
+                f"Today's date: {datetime.now(timezone.utc):%B %d, %Y}\n\n"
+                "Our own reader could not load this page.")
+        system = prompt("article") + "\n\n" + prompt("article_web")
+        tools = [{"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 2,
+                  "max_content_tokens": config.WEB_FETCH_MAX_TOKENS},
+                 web_search_tool(2), publish_tool(ARTICLE_WEB_SCHEMA, "summary")]
+        result, found_urls, fetched_urls = self._research(system, user, tools)
+        if result.get("insufficient_source"):
+            raise NoSummary("Nothing reliable found about this page")
+        sources = [src for src in result.get("sources", []) if src.get("url") in found_urls][:3]
+        story_host = (urlparse(story.url).hostname or "").removeprefix("www.")
+        read_original = any((urlparse(u).hostname or "").removeprefix("www.") == story_host
+                            for u in fetched_urls)
+        via = "web" if result.get("based_on") == "original" and read_original else "coverage"
+        min_words = config.SUMMARY_MIN_WORDS if via == "web" else 20
+        result, problems = self._rewrite_if_needed(system, user, result, ARTICLE_SCHEMA,
+                                                   lambda r: lint.check_article(r, min_words))
+        result.update(via=via, sources=sources if via == "coverage" else [],
+                      unchecked=bool(problems), problems=problems, model=config.ARTICLE_MODEL)
+        return result
+
+    def _rewrite_if_needed(self, system: str, user: str, result: dict, schema: dict, check) -> tuple[dict, list]:
+        """One rewrite without tools when the style check fails: cheap, and the facts stay the same."""
+        problems = check(result)
+        if not problems:
+            return result, problems
+        draft = {key: result[key] for key in schema["properties"] if key in result}
+        retry = (f"{user}\n\n<draft>\n{json.dumps(draft, ensure_ascii=False, indent=1)}\n</draft>\n\n"
+                 "The draft above breaks these rules:\n- " + "\n- ".join(problems) +
+                 "\n\nWrite a corrected version. Keep the facts and sources, fix only the problems.")
+        try:
+            second = self._call(config.ARTICLE_MODEL, system, retry, schema)
+        except NoSummary:
+            return result, problems
+        second_problems = check(second)
+        if len(second_problems) <= len(problems):
+            return {**result, **{k: v for k, v in second.items() if k in schema["properties"]}}, second_problems
+        return result, problems
+
+    def _research(self, system: str, user: str, tools: list[dict],
+                  max_rounds: int = 6) -> tuple[dict, set[str], set[str]]:
+        """Let the model search and fetch, then read what it passes to the publish tool.
+
+        Returns the result, every address the tools returned, and the pages fetched successfully.
+        """
         messages = [{"role": "user", "content": user}]
-        tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": config.WIKI_MAX_SEARCHES},
-                 PUBLISH_TOOL]
         found_urls: set[str] = set()
+        fetched_urls: set[str] = set()
         container = None
         for _ in range(max_rounds):
             if not self.budget.can_afford_call():
@@ -239,9 +298,12 @@ class Summarizer:
             for block in response.content:
                 if block.type == "web_search_tool_result" and isinstance(block.content, list):
                     found_urls.update(r.url for r in block.content if getattr(r, "url", None))
+                if block.type == "web_fetch_tool_result" and getattr(block.content, "type", "") == "web_fetch_result":
+                    found_urls.add(block.content.url)
+                    fetched_urls.add(block.content.url)
                 if block.type == "tool_use" and block.name == "publish":
                     data = block.input if isinstance(block.input, dict) else json.loads(block.input)
-                    return data, found_urls
+                    return data, found_urls, fetched_urls
             if response.stop_reason == "refusal":
                 raise NoSummary("The model declined to explain this one")
             messages.append({"role": "assistant", "content": response.content})
