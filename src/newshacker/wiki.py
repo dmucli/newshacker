@@ -15,7 +15,8 @@ import httpx
 
 from . import config
 
-API = "https://en.wikipedia.org/w/api.php"
+def api(lang: str = "en") -> str:
+    return f"https://{lang}.wikipedia.org/w/api.php"
 
 
 @dataclass
@@ -25,26 +26,26 @@ class Link:
     url: str
 
 
-def page_url(title: str) -> str:
-    return "https://en.wikipedia.org/wiki/" + quote(title.replace(" ", "_"), safe="()_,'-:")
+def page_url(title: str, lang: str = "en") -> str:
+    return f"https://{lang}.wikipedia.org/wiki/" + quote(title.replace(" ", "_"), safe="()_,'-:")
 
 
-def verify(client: httpx.Client, terms: list[dict]) -> list[Link]:
+def verify(client: httpx.Client, terms: list[dict], lang: str = "en") -> list[Link]:
     """terms: [{"text": ..., "wikipedia_title": ...}] -> verified links, at most MAX_WIKI_LINKS."""
     wanted = [t for t in terms if t.get("text") and t.get("wikipedia_title")]
     if not wanted:
         return []
     titles = list(dict.fromkeys(t["wikipedia_title"].strip() for t in wanted))[:50]
-    response = client.get(API, params={
+    response = client.get(api(lang), params={
         "action": "query", "format": "json", "formatversion": "2",
         "titles": "|".join(titles), "redirects": "1",
         "prop": "pageprops", "ppprop": "disambiguation",
     })
     response.raise_for_status()
-    return links_from_response(response.json(), wanted)
+    return links_from_response(response.json(), wanted, lang)
 
 
-def links_from_response(data: dict, terms: list[dict]) -> list[Link]:
+def links_from_response(data: dict, terms: list[dict], lang: str = "en") -> list[Link]:
     query = data.get("query", {})
     # Follow normalization ("python" -> "Python") and redirects ("RSA" -> "RSA cryptosystem").
     renamed = {n["from"]: n["to"] for n in query.get("normalized", [])}
@@ -60,10 +61,27 @@ def links_from_response(data: dict, terms: list[dict]) -> list[Link]:
         title = renamed.get(title, title)
         title = redirects.get(title, title)
         if title in good and all(link.title != title for link in links):
-            links.append(Link(term["text"], title, page_url(title)))
+            links.append(Link(term["text"], title, page_url(title, lang)))
         if len(links) >= config.MAX_WIKI_LINKS:
             break
     return links
+
+
+def french_titles(client: httpx.Client, titles: list[str]) -> dict[str, str]:
+    """English Wikipedia titles -> titles of the matching French articles, where one exists."""
+    if not titles:
+        return {}
+    response = client.get(api("en"), params={
+        "action": "query", "format": "json", "formatversion": "2",
+        "titles": "|".join(titles[:50]), "prop": "langlinks", "lllang": "fr", "lllimit": "max",
+    })
+    response.raise_for_status()
+    found = {}
+    for page in response.json().get("query", {}).get("pages", []):
+        for link in page.get("langlinks", []):
+            if link.get("lang") == "fr" and link.get("title"):
+                found[page["title"]] = link["title"]
+    return found
 
 
 def linkify(paragraphs: list[str], links: list[Link]) -> list[str]:

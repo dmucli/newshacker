@@ -8,6 +8,8 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
+import json
 import sys
 import time
 from dataclasses import asdict
@@ -170,29 +172,97 @@ def run(http: httpx.Client, summarizer, data: dict, limit: int | None = None,
     return over_budget
 
 
-def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None) -> bool:
+def fingerprint(source: dict) -> str:
+    return hashlib.sha1(json.dumps(source, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+
+
+def run_french(http: httpx.Client, summarizer, data: dict) -> bool:
+    """Translate the front page's summaries. Returns True if the budget ran out."""
+    entries = [data["stories"][str(i)] for i in data["front_page"] if str(i) in data["stories"]]
+    todo = []
+    for entry in entries:
+        fr = entry.setdefault("fr", {})
+        for kind in ("summary", "discussion"):
+            source = entry.get(kind)
+            if not source:
+                continue
+            mark = fingerprint(source)
+            if fr.get(kind, {}).get("source") != mark and fr.get(f"{kind}_failed") != mark:
+                todo.append((entry, kind, source, mark))
+    if todo:
+        log(f"\nFrench: {len(todo)} texts to translate")
+    for entry, kind, source, mark in todo:
+        fr = entry["fr"]
+        try:
+            if kind == "summary":
+                result = summarizer.translate_article(source)
+                links = french_links(http, source.get("links", []), result.get("terms", []))
+                fr[kind] = {"headline": result["headline"], "paragraphs": result["paragraphs"],
+                            "links": [asdict(link) for link in links]}
+            else:
+                result = summarizer.translate_discussion(source)
+                fr[kind] = {"main_view": result["main_view"], "disagreement": result["disagreement"],
+                            "additions": result["additions"],
+                            "links": [{"url": link["url"], "label": label} for link, label
+                                      in zip(source.get("links", []), result["link_labels"])]}
+        except OverBudget:
+            log("  daily budget reached, no more translations today")
+            return True
+        except NoSummary as error:
+            fr[f"{kind}_failed"] = mark
+            log(f"  {entry['title']}: no translation, {error}")
+            continue
+        except anthropic.APIError as error:
+            log(f"  French stopped for this run, Claude API error: {error}")
+            return False
+        fr[kind].update(source=mark, unchecked=result["unchecked"], problems=result["problems"],
+                        model=result["model"])
+        log(f"  {kind}: {fr[kind].get('headline') or entry['title']}")
+    return False
+
+
+def french_links(http: httpx.Client, english: list[dict], terms: list[dict]) -> list[wiki.Link]:
+    """Point the French text's terms at French Wikipedia, or keep the English article if there's none."""
+    french_words = {t["en_text"]: t["fr_text"] for t in terms if t.get("en_text") and t.get("fr_text")}
+    try:
+        titles = wiki.french_titles(http, [link["title"] for link in english])
+    except httpx.HTTPError:
+        titles = {}
+    links = []
+    for link in english:
+        text = french_words.get(link["text"])
+        if not text:
+            continue
+        title = titles.get(link["title"])
+        links.append(wiki.Link(text, title, wiki.page_url(title, "fr")) if title
+                     else wiki.Link(text, link["title"], link["url"]))
+    return links
+
+
+def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: str = "en") -> bool:
     """Explain yesterday's most-read Wikipedia articles, once. Returns True if the budget ran out."""
-    days = data.setdefault("wikipedia", {})
+    days = data.setdefault("wikipedia" if lang == "en" else f"wikipedia_{lang}", {})
+    name = "Wikipedia" if lang == "en" else f"Wikipedia ({lang})"
     day = wikitop.latest_day(now)
     record = days.get(day)
     if record is None:
         try:
-            picked = wikitop.pick(http, day)
+            picked = wikitop.pick(http, day, lang=lang)
         except httpx.HTTPError as error:
             detail = (f"{error.response.status_code} from {error.request.url}"
                       if isinstance(error, httpx.HTTPStatusError) else type(error).__name__)
-            log(f"Wikipedia: could not load the list ({detail}), will retry next run")
+            log(f"{name}: could not load the list ({detail}), will retry next run")
             return False
         if picked is None:
-            log(f"Wikipedia: the list for {day} is not published yet")
+            log(f"{name}: the list for {day} is not published yet")
             return False
         record = days[day] = {"day": day, "articles": picked}
     todo = [a for a in record["articles"] if "summary" not in a and not a.get("failed")]
     if todo:
-        log(f"\nWikipedia, {day}: {len(todo)} articles to explain")
+        log(f"\n{name}, {day}: {len(todo)} articles to explain")
     for article in todo:
         try:
-            result = summarizer.trending(article, day)
+            result = summarizer.trending(article, day, lang)
         except OverBudget:
             log("  daily budget reached, no more Wikipedia summaries today")
             return True
@@ -202,10 +272,10 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None) -> bool:
             continue
         except anthropic.APIError as error:
             # Never let this step break the Hacker News page. Retried on the next run.
-            log(f"  Wikipedia stopped for this run, Claude API error: {error}")
+            log(f"  {name} stopped for this run, Claude API error: {error}")
             return False
         try:
-            links = wiki.verify(http, result.get("terms", []))
+            links = wiki.verify(http, result.get("terms", []), lang)
         except httpx.HTTPError:
             links = []
         article["summary"] = {key: result[key] for key in
@@ -231,7 +301,17 @@ class DryRunSummarizer:
     def article_from_web(self, story):
         raise NoSummary("dry run: no web fetch")
 
-    def trending(self, article, day):
+    def translate_article(self, summary):
+        return {"headline": f"[FR] {summary['headline']}", "paragraphs": summary["paragraphs"], "terms": [],
+                "unchecked": False, "problems": [], "model": "dry-run"}
+
+    def translate_discussion(self, discussion):
+        return {"main_view": f"[FR] {discussion['main_view']}", "disagreement": discussion.get("disagreement", ""),
+                "additions": discussion.get("additions", []),
+                "link_labels": [link["label"] for link in discussion.get("links", [])],
+                "unchecked": False, "problems": [], "model": "dry-run"}
+
+    def trending(self, article, day, lang="en"):
         return {"headline": f"[Dry run] {article['title']}", "why": "No search in a dry run.",
                 "about": article["extract"][:300], "confidence": "unclear", "terms": [], "sources": [],
                 "unchecked": False, "problems": [], "model": "dry-run"}
@@ -249,6 +329,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--limit", type=int, help="only the top N stories")
     parser.add_argument("--no-discussions", action="store_true", help="skip comment summaries")
     parser.add_argument("--no-wikipedia", action="store_true", help="skip Wikipedia's most-read articles")
+    parser.add_argument("--no-french", action="store_true", help="skip the French edition")
     args = parser.parse_args(argv)
 
     data = state_store.load()
@@ -262,8 +343,12 @@ def main(argv: list[str] | None = None) -> int:
     with httpx.Client(timeout=config.HTTP_TIMEOUT, headers=headers, follow_redirects=True) as http:
         try:
             over_budget = run(http, summarizer, data, limit=args.limit, discussions=not args.no_discussions)
+            if not over_budget and not args.no_french:
+                over_budget = run_french(http, summarizer, data)
             if not over_budget and not args.no_wikipedia:
                 over_budget = run_wikipedia(http, summarizer, data)
+            if not over_budget and not args.no_wikipedia and not args.no_french:
+                over_budget = run_wikipedia(http, summarizer, data, lang="fr")
         except httpx.HTTPError as error:
             log(f"Could not reach Hacker News ({error}). Nothing was changed.")
             return 1

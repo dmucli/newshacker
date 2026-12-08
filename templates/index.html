@@ -3,7 +3,7 @@
 {% block subnav %}
 <div class="subnav">
   <p>{{ intro }}</p>
-  <p>{% if is_day_page %}<a href="index.html">All days</a>{% else %}<a href="archive/index.html">Past 7 days</a>{% endif %}</p>
+  <p>{% if is_day_page %}<a href="index.html">{{ t.all_days }}</a>{% else %}<a href="archive/index.html">{{ t.past_days }}</a>{% endif %}</p>
 </div>
 {% endblock %}
 
@@ -11,54 +11,55 @@
 {% for s in stories %}
 <article class="card" id="s{{ s.id }}" data-track="hn-{{ s.id }}">
   {% if s.image %}<a href="{{ s.link }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ s.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>{% endif %}
-  <h2><span class="badge new-badge">New</span><span class="rank">{{ loop.index }}</span><a href="{{ s.link }}">{{ s.headline }}</a></h2>
+  <h2><span class="badge new-badge">{{ t.new }}</span><span class="rank">{{ loop.index }}</span><a href="{{ s.link }}">{{ s.headline }}</a></h2>
   <p class="meta">
-    {% if s.domain %}{{ s.domain }} · {% endif %}{{ s.score }} points ·
-    <a href="{{ s.hn_url }}">{{ s.comments }} comments on HN</a> · {{ s.age }}
+    {% if s.domain %}{{ s.domain }} · {% endif %}{{ s.score }} {{ t.points }} ·
+    <a href="{{ s.hn_url }}">{{ t.comments_on_hn.format(n=s.comments) }}</a> · {{ s.age }}
   </p>
-  {% if s.show_hn_title %}<p class="original">Original title: “{{ s.title }}”</p>{% endif %}
+  {% if s.show_hn_title %}<p class="original">{{ t.original_title.format(title=s.title) }}</p>{% endif %}
 
   {% if s.summary_html %}
     <p>{{ s.summary_html[0] | safe }}</p>
     {% if s.summary_html | length > 1 %}
     <details class="more">
-      <summary>Read more</summary>
+      <summary>{{ t.read_more }}</summary>
       {% for p in s.summary_html[1:] %}<p>{{ p | safe }}</p>{% endfor %}
-      {% if s.partial %}<p class="note">Summary of the first part of a long article.</p>{% endif %}
+      {% if s.partial %}<p class="note">{{ t.partial }}</p>{% endif %}
     </details>
     {% endif %}
     {% if s.read_note_html %}<p class="note">{{ s.read_note_html }}</p>{% endif %}
-    {% if s.unchecked %}<p class="note flag">This summary failed an automatic style check.</p>{% endif %}
+    {% if s.unchecked %}<p class="note flag">{{ t.unchecked }}</p>{% endif %}
   {% else %}
-    <p class="note">{{ s.no_summary_reason }}.{% if s.discussion %} The discussion summary is below.{% endif %}</p>
+    <p class="note">{{ s.no_summary_reason }}.{% if s.discussion %} {{ t.discussion_below }}{% endif %}</p>
   {% endif %}
+  {% if s.untranslated %}<p class="note">{{ t.untranslated }}</p>{% endif %}
 
   {% if s.embed_url %}
   <details class="preview">
-    <summary>{% if s.is_video %}Watch here{% else %}Try it here{% endif %}</summary>
-    <iframe data-src="{{ s.embed_url }}" title="Preview of {{ s.title }}" loading="lazy"
+    <summary>{% if s.is_video %}{{ t.watch_here }}{% else %}{{ t.try_here }}{% endif %}</summary>
+    <iframe data-src="{{ s.embed_url }}" title="{{ t.preview_of.format(title=s.title) }}" loading="lazy"
             sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-presentation"
             allow="fullscreen; accelerometer; gyroscope; encrypted-media; picture-in-picture"
             referrerpolicy="no-referrer"></iframe>
-    <p class="open"><a href="{{ s.link }}">Open in a new tab</a> if the preview stays blank.</p>
+    <p class="open"><a href="{{ s.link }}">{{ t.open_tab }}</a> {{ t.if_blank }}</p>
   </details>
   {% endif %}
 
   {% if s.discussion %}
   <details{% if not s.summary_html %} open{% endif %}>
-    <summary>What commenters say ({{ s.discussion.comment_count }} comments)</summary>
+    <summary>{{ t.commenters.format(n=s.discussion.comment_count) }}</summary>
     <div class="discussion">
       <p>{{ s.discussion.main_view }}</p>
-      {% if s.discussion.disagreement %}<h3>Disagreement</h3><p>{{ s.discussion.disagreement }}</p>{% endif %}
+      {% if s.discussion.disagreement %}<h3>{{ t.disagreement }}</h3><p>{{ s.discussion.disagreement }}</p>{% endif %}
       {% if s.discussion.additions %}
-        <h3>Added by commenters</h3>
+        <h3>{{ t.added }}</h3>
         <ul>{% for a in s.discussion.additions %}<li>{{ a }}</li>{% endfor %}</ul>
       {% endif %}
       {% if s.discussion.links %}
-        <h3>Links shared</h3>
+        <h3>{{ t.links_shared }}</h3>
         <ul>{% for l in s.discussion.links %}<li><a href="{{ l.url }}" rel="nofollow">{{ l.label }}</a></li>{% endfor %}</ul>
       {% endif %}
-      {% if s.discussion.unchecked %}<p class="note flag">This summary failed an automatic style check.</p>{% endif %}
+      {% if s.discussion.unchecked %}<p class="note flag">{{ t.unchecked }}</p>{% endif %}
     </div>
   </details>
   {% endif %}
@@ -66,7 +67,7 @@
 {% endfor %}
 
 {% if previous_day or next_day %}
-<nav class="pager" aria-label="Other days">
+<nav class="pager" aria-label="{{ t.other_days }}">
   <span>{% if previous_day %}<a href="{{ previous_day }}.html">← {{ previous_day_label }}</a>{% endif %}</span>
   <span>{% if next_day %}<a href="{{ next_day }}.html">{{ next_day_label }} →</a>{% endif %}</span>
 </nav>

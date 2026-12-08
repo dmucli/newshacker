@@ -91,6 +91,38 @@ ARTICLE_WEB_SCHEMA = {
 }
 
 
+TRANSLATED_ARTICLE_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "headline": {"type": "string"},
+        "paragraphs": {"type": "array", "items": {"type": "string"}},
+        "terms": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {"en_text": {"type": "string"}, "fr_text": {"type": "string"}},
+                "required": ["en_text", "fr_text"],
+                "additionalProperties": False,
+            },
+        },
+    },
+    "required": ["headline", "paragraphs", "terms"],
+    "additionalProperties": False,
+}
+
+TRANSLATED_DISCUSSION_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "main_view": {"type": "string"},
+        "disagreement": {"type": "string"},
+        "additions": {"type": "array", "items": {"type": "string"}},
+        "link_labels": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["main_view", "disagreement", "additions", "link_labels"],
+    "additionalProperties": False,
+}
+
+
 def publish_tool(schema: dict, what: str) -> dict:
     return {"name": "publish", "strict": True, "input_schema": schema,
             "description": f"Publish the finished {what}. Call this exactly once, at the end."}
@@ -204,16 +236,17 @@ class Summarizer:
 
     # --- Wikipedia most-read: web search, then a "publish" tool call ---------
 
-    def trending(self, article: dict, day: str) -> dict:
+    def trending(self, article: dict, day: str, lang: str = "en") -> dict:
         user = (f"Wikipedia article: {article['title']}\n"
                 f"Short description: {article.get('description') or 'none'}\n"
                 f"Views on {day}: {article['views']:,}\n"
                 f"Day to explain: {day} (UTC)\n\n"
                 f"<article>\n{article['extract']}\n</article>")
+        system = prompt("wikipedia_fr" if lang == "fr" else "wikipedia")
         tools = [web_search_tool(config.WIKI_MAX_SEARCHES), PUBLISH_TOOL]
-        result, found_urls, _ = self._research(prompt("wikipedia"), user, tools)
-        result, problems = self._rewrite_if_needed(prompt("wikipedia"), user, result, TRENDING_SCHEMA,
-                                                   lint.check_trending)
+        result, found_urls, _ = self._research(system, user, tools)
+        result, problems = self._rewrite_if_needed(system, user, result, TRENDING_SCHEMA,
+                                                   lambda r: lint.check_trending(r, lang))
         # Keep only sources that really came out of the searches.
         result["sources"] = [src for src in result.get("sources", [])
                              if src.get("url") in found_urls][:3]
@@ -221,6 +254,33 @@ class Summarizer:
         result["problems"] = problems
         result["model"] = config.ARTICLE_MODEL
         return result
+
+    # --- French edition: translations of the English summaries ----------------
+
+    def translate_article(self, summary: dict) -> dict:
+        source = {"headline": summary["headline"], "paragraphs": summary["paragraphs"],
+                  "terms": [link["text"] for link in summary.get("links", [])]}
+        result = self._call_checked(
+            config.TRANSLATE_MODEL, prompt("translate"), self._source(source),
+            TRANSLATED_ARTICLE_SCHEMA, lambda r: lint.check_article(r, min_words=0, lang="fr"))
+        if not result.get("paragraphs"):
+            raise NoSummary("Empty translation")
+        return result
+
+    def translate_discussion(self, discussion: dict) -> dict:
+        source = {"main_view": discussion["main_view"], "disagreement": discussion.get("disagreement", ""),
+                  "additions": discussion.get("additions", []),
+                  "link_labels": [link["label"] for link in discussion.get("links", [])]}
+        result = self._call_checked(
+            config.TRANSLATE_MODEL, prompt("translate"), self._source(source),
+            TRANSLATED_DISCUSSION_SCHEMA, lambda r: lint.check_discussion(r, lang="fr"))
+        if len(result.get("link_labels", [])) != len(source["link_labels"]):
+            result["link_labels"] = source["link_labels"]  # keep the English labels rather than mismatch them
+        return result
+
+    @staticmethod
+    def _source(source: dict) -> str:
+        return f"<source>\n{json.dumps(source, ensure_ascii=False, indent=1)}\n</source>"
 
     # --- Blocked articles: Claude fetches the page, or reads other reporting ---
 

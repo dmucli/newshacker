@@ -18,7 +18,14 @@ import httpx
 from . import config
 
 PAGEVIEWS = "https://wikimedia.org/api/rest_v1/metrics/pageviews"
-REST = "https://en.wikipedia.org/api/rest_v1"
+
+
+def rest(lang: str) -> str:
+    return f"https://{lang}.wikipedia.org/api/rest_v1"
+
+
+def exclusions(lang: str) -> tuple[str, ...]:
+    return config.WIKI_FR_EXCLUDE if lang == "fr" else config.WIKI_EXCLUDE
 
 
 @dataclass
@@ -48,23 +55,23 @@ def latest_day(now: datetime | None = None) -> str:
     return (now - timedelta(days=1)).strftime("%Y-%m-%d")
 
 
-def excluded(title: str) -> bool:
-    return title == "-" or any(title.startswith(prefix) for prefix in config.WIKI_EXCLUDE if prefix != "-")
+def excluded(title: str, lang: str = "en") -> bool:
+    return title == "-" or any(title.startswith(prefix) for prefix in exclusions(lang) if prefix != "-")
 
 
-def top_candidates(http: httpx.Client, day: str) -> list[Candidate] | None:
+def top_candidates(http: httpx.Client, day: str, lang: str = "en") -> list[Candidate] | None:
     """The day's raw top list minus pages that are never news. None if not published yet."""
     y, m, d = day.split("-")
-    response = _get(http, f"{PAGEVIEWS}/top/en.wikipedia/all-access/{y}/{m}/{d}")
+    response = _get(http, f"{PAGEVIEWS}/top/{lang}.wikipedia/all-access/{y}/{m}/{d}")
     if response.status_code == 404:
         return None
     response.raise_for_status()
     articles = response.json()["items"][0]["articles"]
     return [Candidate(a["article"], a["views"], a["rank"]) for a in articles
-            if not excluded(a["article"])][: config.WIKI_CANDIDATES]
+            if not excluded(a["article"], lang)][: config.WIKI_CANDIDATES]
 
 
-def desktop_share(http: httpx.Client, title: str, day: str) -> float | None:
+def desktop_share(http: httpx.Client, title: str, day: str, lang: str = "en") -> float | None:
     """Share of a day's human views that came from desktop computers.
 
     Real news spikes come mostly from phones. A spike that is almost all desktop
@@ -73,7 +80,7 @@ def desktop_share(http: httpx.Client, title: str, day: str) -> float | None:
     stamp = day.replace("-", "")
     views = {}
     for access in ("desktop", "mobile-web", "mobile-app"):
-        response = _get(http, f"{PAGEVIEWS}/per-article/en.wikipedia/{access}/user/"
+        response = _get(http, f"{PAGEVIEWS}/per-article/{lang}.wikipedia/{access}/user/"
                             f"{_path_title(title)}/daily/{stamp}/{stamp}")
         if response.status_code == 404:
             views[access] = 0
@@ -85,9 +92,9 @@ def desktop_share(http: httpx.Client, title: str, day: str) -> float | None:
     return views["desktop"] / total if total else None
 
 
-def page_summary(http: httpx.Client, title: str) -> dict | None:
+def page_summary(http: httpx.Client, title: str, lang: str = "en") -> dict | None:
     """Lead paragraph, description and picture. None for disambiguation or missing pages."""
-    response = _get(http, f"{REST}/page/summary/{_path_title(title)}")
+    response = _get(http, f"{rest(lang)}/page/summary/{_path_title(title)}")
     if response.status_code == 404:
         return None
     response.raise_for_status()
@@ -100,22 +107,22 @@ def page_summary(http: httpx.Client, title: str) -> dict | None:
         "extract": data["extract"],
         "image": (data.get("thumbnail") or {}).get("source"),
         "url": data.get("content_urls", {}).get("desktop", {}).get("page")
-               or f"https://en.wikipedia.org/wiki/{_path_title(title)}",
+               or f"https://{lang}.wikipedia.org/wiki/{_path_title(title)}",
     }
 
 
-def pick(http: httpx.Client, day: str, n: int = config.WIKI_TOP_N) -> list[dict] | None:
+def pick(http: httpx.Client, day: str, n: int = config.WIKI_TOP_N, lang: str = "en") -> list[dict] | None:
     """The day's n most-read articles that look like real human interest. None if not published yet."""
-    candidates = top_candidates(http, day)
+    candidates = top_candidates(http, day, lang)
     if candidates is None:
         return None
     chosen, errors = [], []
     for candidate in candidates:
         try:
-            share = desktop_share(http, candidate.title, day)
+            share = desktop_share(http, candidate.title, day, lang)
             if share is not None and share > config.WIKI_DESKTOP_MAX_SHARE:
                 continue
-            summary = page_summary(http, candidate.title)
+            summary = page_summary(http, candidate.title, lang)
         except httpx.HTTPStatusError as error:
             errors.append(error)  # one odd page shouldn't sink the whole list
             continue

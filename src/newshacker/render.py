@@ -6,6 +6,7 @@
     site/wikipedia/index.html       Wikipedia's most-read articles, latest day
     site/wikipedia/2026-12-07.html  same, for each of the last 7 days
     site/about.html                 how it works
+    site/fr/...                     the same pages in French (Wikipedia: French Wikipedia's own list)
 """
 
 from __future__ import annotations
@@ -18,39 +19,46 @@ from urllib.parse import urlparse
 from markupsafe import Markup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import archive, config
+from . import archive, config, i18n
+from .i18n import STRINGS, day_label
 from .wiki import Link, linkify
 
-HN_DESCRIPTION = "The Hacker News front page, summarized in plain English, with technical terms explained."
-WIKI_DESCRIPTION = "Why people read these Wikipedia articles yesterday, explained in plain English."
 
-
-def age(timestamp: int, now: float) -> str:
+def age(timestamp: int, now: float, lang: str = "en") -> str:
+    t = STRINGS[lang]
     minutes = max(0, int((now - timestamp) / 60))
     if minutes < 60:
-        return f"{minutes} min ago"
+        return t["ago_min"].format(n=minutes)
     hours = minutes // 60
-    return f"{hours} h ago" if hours < 48 else f"{hours // 24} days ago"
+    return t["ago_h"].format(n=hours) if hours < 48 else t["ago_d"].format(n=hours // 24)
 
 
-def day_label(day: str) -> str:
-    date = datetime.strptime(day, "%Y-%m-%d")
-    return f"{date:%A} {date.day} {date:%B %Y}"
-
-
-def short_number(n: int) -> str:
+def short_number(n: int, lang: str = "en") -> str:
     if n >= 1_000_000:
-        return f"{n / 1_000_000:.1f}".rstrip("0").rstrip(".") + "M"
+        text = f"{n / 1_000_000:.1f}".rstrip("0").rstrip(".")
+        return (text.replace(".", ",") + " M") if lang == "fr" else text + "M"
     if n >= 1_000:
-        return f"{n / 1_000:.0f}k"
+        return f"{n / 1_000:.0f}" + (" k" if lang == "fr" else "k")
     return str(n)
 
 
-def story_view(story: dict, now: float) -> dict:
-    summary = story.get("summary")
+def story_view(story: dict, now: float, lang: str = "en") -> dict:
+    t = STRINGS[lang]
     url = story.get("url")
     domain = (urlparse(url).hostname or "").removeprefix("www.") if url else ""
     embed_url = story.get("embed_url")
+    summary, discussion = story.get("summary"), story.get("discussion")
+    untranslated = False
+    if lang != "en":
+        translated = story.get(lang) or {}
+        if summary and translated.get("summary"):
+            summary = {**summary, **translated["summary"]}
+        elif summary:
+            untranslated = True
+        if discussion and translated.get("discussion"):
+            discussion = {**discussion, **translated["discussion"]}
+        elif discussion:
+            untranslated = True
     view = {
         "id": story["id"],
         "title": story["title"],
@@ -60,14 +68,15 @@ def story_view(story: dict, now: float) -> dict:
         "domain": domain,
         "score": story.get("score", 0),
         "comments": story.get("comments", 0),
-        "age": age(story.get("time", now), now),
+        "age": age(story.get("time", now), now, lang),
         "summary_html": None,
         "read_note_html": None,
         "partial": story.get("article_status") == "partial",
         "unchecked": False,
         "show_hn_title": False,
-        "no_summary_reason": story.get("no_summary_reason") or "No summary yet",
-        "discussion": story.get("discussion"),
+        "no_summary_reason": i18n.reason(story.get("no_summary_reason") or t["no_summary_yet"], lang),
+        "discussion": discussion,
+        "untranslated": untranslated,
         "image": story.get("image"),
         "embed_url": embed_url,
         "is_video": bool(embed_url and "youtube" in embed_url),
@@ -78,26 +87,27 @@ def story_view(story: dict, now: float) -> dict:
         view["summary_html"] = linkify(summary["paragraphs"], links)
         view["unchecked"] = summary.get("unchecked", False)
         view["show_hn_title"] = summary["headline"].strip().lower() != story["title"].strip().lower()
-        view["read_note_html"] = read_note(summary, story)
+        view["read_note_html"] = read_note(summary, story, lang)
     return view
 
 
-def read_note(summary: dict, story: dict) -> Markup | None:
+def read_note(summary: dict, story: dict, lang: str = "en") -> Markup | None:
     """Say where the text came from when the site itself refused us."""
+    t = STRINGS[lang]
     if summary.get("via") == "coverage":
         sources = [Markup('<a href="{}">{}</a>').format(src["url"], src["label"])
                    for src in summary.get("sources", []) if src.get("url", "").startswith("http")]
-        note = Markup("The site blocked our reader, so this is based on other reporting")
-        return note + (Markup(": ") + Markup(", ").join(sources) + Markup(".") if sources else Markup("."))
+        note = Markup.escape(t["blocked_note"])
+        separator = Markup(" : ") if lang == "fr" else Markup(": ")
+        return note + (separator + Markup(", ").join(sources) + Markup(".") if sources else Markup("."))
     if story.get("read_via") == "archive" and story.get("read_via_url"):
-        return Markup('Read from the <a href="{}">Internet Archive\'s copy</a> of the page.').format(
-            story["read_via_url"])
+        return Markup(t["archive_note"].replace("{url}", "{}")).format(story["read_via_url"])
     return None
 
 
-def wiki_view(article: dict) -> dict:
+def wiki_view(article: dict, lang: str = "en") -> dict:
     view = dict(article)
-    view["views_label"] = short_number(article.get("views", 0))
+    view["views_label"] = short_number(article.get("views", 0), lang)
     summary = article.get("summary")
     if summary:
         links = [Link(**link) for link in summary.get("links", [])]
@@ -107,14 +117,16 @@ def wiki_view(article: dict) -> dict:
 
 
 class Site:
-    def __init__(self, now: float, over_budget: bool = False):
+    def __init__(self, now: float, over_budget: bool = False, lang: str = "en"):
         self.now = now
-        self.over_budget = over_budget
+        self.lang = lang
+        self.t = STRINGS[lang]
         self.env = Environment(loader=FileSystemLoader(config.TEMPLATES_DIR),
                                autoescape=select_autoescape(["html"]))
         updated = datetime.fromtimestamp(now, timezone.utc)
         self.common = {
-            "updated": updated.strftime("%d %b, %H:%M UTC"),
+            "t": self.t,
+            "updated": i18n.updated_label(updated, lang),
             "updated_iso": updated.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "article_model": config.ARTICLE_MODEL,
             "discussion_model": config.DISCUSSION_MODEL,
@@ -122,82 +134,94 @@ class Site:
             "over_budget": over_budget,
         }
 
-    def page(self, template: str, **values) -> str:
-        return self.env.get_template(template).render(**self.common, **values)
+    def label(self, day: str | None) -> str | None:
+        return day and day_label(day, self.lang)
+
+    def page(self, template: str, path: str, switch_path: str | None = None, **values) -> str:
+        """path: where the page sits inside its language's folder, e.g. "archive/2026-12-08.html"."""
+        root = "../" * path.count("/")
+        other = switch_path or path
+        switch_url = root + ("fr/" if self.lang == "en" else "../") + other
+        return self.env.get_template(template).render(**self.common, root=root, switch_url=switch_url,
+                                                      **values)
 
     # --- Hacker News ----------------------------------------------------------
 
     def front_page(self, state: dict) -> str:
         stories = [state["stories"][str(i)] for i in state["front_page"] if str(i) in state["stories"]]
-        return self.page("index.html", page_title="newshacker: Hacker News in plain English",
-                         description=HN_DESCRIPTION, section="hn", root="",
-                         intro="The Hacker News front page right now.",
-                         stories=[story_view(s, self.now) for s in stories])
+        return self.page("index.html", "index.html", page_title=self.t["hn_title"],
+                         description=self.t["hn_description"], section="hn", intro=self.t["hn_intro"],
+                         stories=[story_view(s, self.now, self.lang) for s in stories])
 
     def hn_day(self, record: dict, older: str | None, newer: str | None) -> str:
         day = record["day"]
-        return self.page("index.html", page_title=f"newshacker: Hacker News, {day_label(day)}",
-                         description=HN_DESCRIPTION, section="hn", root="../", is_day_page=True,
-                         intro=f"Every story on the front page on {day_label(day)} (UTC), best-ranked first.",
-                         stories=[story_view(s, self.now) for s in archive.ordered(record)],
-                         previous_day=older, previous_day_label=older and day_label(older),
-                         next_day=newer, next_day_label=newer and day_label(newer))
+        return self.page("index.html", f"archive/{day}.html",
+                         page_title=self.t["hn_day_title"].format(day=self.label(day)),
+                         description=self.t["hn_description"], section="hn", is_day_page=True,
+                         intro=self.t["hn_day_intro"].format(day=self.label(day)),
+                         stories=[story_view(s, self.now, self.lang) for s in archive.ordered(record)],
+                         previous_day=older, previous_day_label=self.label(older),
+                         next_day=newer, next_day_label=self.label(newer))
 
     def hn_days(self, listing: list[dict]) -> str:
-        return self.page("archive.html", page_title="newshacker: Hacker News, past days",
-                         description=HN_DESCRIPTION, section="hn", root="../",
-                         intro=f"The last {config.HISTORY_DAYS} days of the Hacker News front page.",
-                         days=listing)
+        return self.page("archive.html", "archive/index.html", page_title=self.t["hn_days_title"],
+                         description=self.t["hn_description"], section="hn",
+                         intro=self.t["hn_days_intro"].format(n=config.HISTORY_DAYS), days=listing)
 
     # --- Wikipedia ------------------------------------------------------------
 
-    def wiki_day(self, record: dict | None, older: str | None, newer: str | None, root: str) -> str:
+    def wiki_day(self, record: dict | None, older: str | None, newer: str | None, path: str) -> str:
         day = record["day"] if record else None
-        intro = (f"Wikipedia's most-read articles on {day_label(day)}, and why people looked them up."
-                 if day else "Wikipedia's most-read articles of the previous day, and why people looked them up.")
-        return self.page("wikipedia.html", page_title="newshacker: Wikipedia's most read" +
-                         (f", {day_label(day)}" if day else ""),
-                         description=WIKI_DESCRIPTION, section="wikipedia", root=root, intro=intro,
-                         day=day, articles=[wiki_view(a) for a in (record or {}).get("articles", [])],
-                         previous_day=older, previous_day_label=older and day_label(older),
-                         next_day=newer, next_day_label=newer and day_label(newer))
+        intro = self.t["wiki_intro"].format(day=self.label(day)) if day else self.t["wiki_intro_none"]
+        # The two languages list different articles, so the switch always goes to the other latest list.
+        return self.page("wikipedia.html", path, switch_path="wikipedia/index.html",
+                         page_title=self.t["wiki_title"] + (f", {self.label(day)}" if day else ""),
+                         description=self.t["wiki_description"], section="wikipedia", intro=intro,
+                         day=day, articles=[wiki_view(a, self.lang) for a in (record or {}).get("articles", [])],
+                         previous_day=older, previous_day_label=self.label(older),
+                         next_day=newer, next_day_label=self.label(newer))
 
     def about(self) -> str:
-        return self.page("about.html", page_title="newshacker: how it works", description=HN_DESCRIPTION,
-                         section="about", root="")
+        template = "about.html" if self.lang == "en" else f"about_{self.lang}.html"
+        return self.page(template, "about.html", page_title=self.t["about_title"],
+                         description=self.t["hn_description"], section="about")
 
 
-def render(state: dict, over_budget: bool = False, now: float | None = None) -> str:
+def render(state: dict, over_budget: bool = False, now: float | None = None, lang: str = "en") -> str:
     """The Hacker News front page alone (used by tests)."""
-    return Site(now or time.time(), over_budget).front_page(state)
+    return Site(now or time.time(), over_budget, lang).front_page(state)
 
 
 def write_site(state: dict, over_budget: bool = False, now: float | None = None,
                site_dir: Path = config.SITE_DIR, archive_dir: Path = config.ARCHIVE_DIR) -> None:
-    site = Site(now or time.time(), over_budget)
-    for sub in ("archive", "wikipedia"):
-        (site_dir / sub).mkdir(parents=True, exist_ok=True)
-    (site_dir / "index.html").write_text(site.front_page(state))
-    (site_dir / "about.html").write_text(site.about())
-
-    # Hacker News history, newest first.
+    now = now or time.time()
     hn_days = archive.days(archive_dir)
-    listing = []
-    for i, day in enumerate(hn_days):
-        record = archive.load_day(day, archive_dir)
-        newer = hn_days[i - 1] if i > 0 else None
-        older = hn_days[i + 1] if i + 1 < len(hn_days) else None
-        (site_dir / "archive" / f"{day}.html").write_text(site.hn_day(record, older, newer))
-        listing.append({"day": day, "label": day_label(day), "count": len(record["stories"])})
-    (site_dir / "archive" / "index.html").write_text(site.hn_days(listing))
+    records = {day: archive.load_day(day, archive_dir) for day in hn_days}
+    for lang in i18n.LANGS:
+        site = Site(now, over_budget, lang)
+        out = site_dir if lang == "en" else site_dir / lang
+        for sub in ("archive", "wikipedia"):
+            (out / sub).mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(site.front_page(state))
+        (out / "about.html").write_text(site.about())
 
-    # Wikipedia, newest first. index.html shows the latest day.
-    wiki = state.get("wikipedia", {})
-    wiki_days = sorted(wiki, reverse=True)
-    for i, day in enumerate(wiki_days):
-        newer = wiki_days[i - 1] if i > 0 else None
-        older = wiki_days[i + 1] if i + 1 < len(wiki_days) else None
-        (site_dir / "wikipedia" / f"{day}.html").write_text(site.wiki_day(wiki[day], older, newer, "../"))
-    latest = wiki[wiki_days[0]] if wiki_days else None
-    older = wiki_days[1] if len(wiki_days) > 1 else None
-    (site_dir / "wikipedia" / "index.html").write_text(site.wiki_day(latest, older, None, "../"))
+        # Hacker News history, newest first.
+        listing = []
+        for i, day in enumerate(hn_days):
+            newer = hn_days[i - 1] if i > 0 else None
+            older = hn_days[i + 1] if i + 1 < len(hn_days) else None
+            (out / "archive" / f"{day}.html").write_text(site.hn_day(records[day], older, newer))
+            listing.append({"day": day, "label": day_label(day, lang), "count": len(records[day]["stories"])})
+        (out / "archive" / "index.html").write_text(site.hn_days(listing))
+
+        # Wikipedia, newest first. index.html shows the latest day.
+        wiki = state.get("wikipedia" if lang == "en" else f"wikipedia_{lang}", {})
+        wiki_days = sorted(wiki, reverse=True)
+        for i, day in enumerate(wiki_days):
+            newer = wiki_days[i - 1] if i > 0 else None
+            older = wiki_days[i + 1] if i + 1 < len(wiki_days) else None
+            (out / "wikipedia" / f"{day}.html").write_text(
+                site.wiki_day(wiki[day], older, newer, f"wikipedia/{day}.html"))
+        latest = wiki[wiki_days[0]] if wiki_days else None
+        older = wiki_days[1] if len(wiki_days) > 1 else None
+        (out / "wikipedia" / "index.html").write_text(site.wiki_day(latest, older, None, "wikipedia/index.html"))

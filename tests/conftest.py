@@ -48,6 +48,11 @@ def hn_routes():
 
 def wikipedia_response(request: httpx.Request) -> httpx.Response:
     titles = request.url.params["titles"].split("|")
+    if request.url.params.get("prop") == "langlinks":
+        french = {"Rust (programming language)": "Rust (langage)"}
+        return httpx.Response(200, json={"query": {"pages": [
+            {"title": t, "langlinks": [{"lang": "fr", "title": french[t]}] if t in french else []}
+            for t in titles]}})
     pages = []
     for title in titles:
         if title == "Nonexistent page":
@@ -65,7 +70,7 @@ def http():
     def handler(request: httpx.Request) -> httpx.Response:
         url = str(request.url).split("?")[0]
         seen.append(url)
-        if url == "https://en.wikipedia.org/w/api.php":
+        if url in ("https://en.wikipedia.org/w/api.php", "https://fr.wikipedia.org/w/api.php"):
             return wikipedia_response(request)
         if url not in routes:
             return httpx.Response(404, text="not found")

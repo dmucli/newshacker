@@ -5,7 +5,9 @@ Tech and world news, explained in plain English. Two tabs:
 - Hacker News: the front page, with a short news-agency-style summary of each linked article. Technical terms are explained at first mention and linked to Wikipedia. Threads with more than 20 comments also get a summary of the discussion.
 - Wikipedia: the 10 most-read English Wikipedia articles of the previous day, and why people looked them up.
 
-The page rebuilds itself every 2 hours on GitHub. Real runs have cost €1 to €4 a day in Claude API fees, with a hard stop at €8. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
+There is also a French edition at `/fr/`: the Hacker News summaries translated, and French Wikipedia's own most-read list written in French. The FR/EN button in the header switches between them.
+
+The page rebuilds itself every 2 hours on GitHub. Expect €5 to €9 a day in Claude API fees with both languages, with a hard stop at €10. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
 
 ## Put it online (one-time setup, about 15 minutes)
 
@@ -15,7 +17,7 @@ You do all of this in your web browser. No terminal needed.
 
 1. Go to https://platform.claude.com and sign in (or create an account).
 2. Add a payment method under **Billing** if you haven't.
-3. Set a monthly spending limit in the billing settings, for example 300 a month. The code stops itself at €8 a day, and this limit is a second safety net.
+3. Set a monthly spending limit in the billing settings, for example 300 a month. The code stops itself at €10 a day, and this limit is a second safety net.
 4. Go to **API keys**, click **Create key**, name it `newshacker`, and copy the key (it starts with `sk-ant-`). You only see it once.
 
 ### 2. Make the repository public
@@ -64,7 +66,7 @@ pytest                                   # run the tests (no internet or API key
 python run.py --dry-run --limit 5        # whole pipeline, no API calls, nothing saved
 
 export ANTHROPIC_API_KEY=sk-ant-...      # on Windows: set ANTHROPIC_API_KEY=sk-ant-...
-python run.py --limit 3 --no-wikipedia   # real summaries of the top 3 stories (a few cents)
+python run.py --limit 3 --no-wikipedia --no-french   # real summaries of the top 3 stories (a few cents)
 ```
 
 If the Wikipedia step says it was refused (403), Wikimedia wants to know who is asking: run `export NEWSHACKER_CONTACT=you@example.com` first. On GitHub the repository's address is sent instead, so there's nothing to do there.
@@ -78,6 +80,9 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Models, limits, daily budget | `src/newshacker/config.py` |
 | How summaries are written | `prompts/article.md`, `prompts/discussion.md`, `prompts/wikipedia.md` |
 | How many Wikipedia articles, which pages are skipped | `WIKI_TOP_N` and `WIKI_EXCLUDE` in `src/newshacker/config.py` |
+| French translations, French Wikipedia entries | `prompts/translate.md`, `prompts/wikipedia_fr.md`, `prompts/banned_fr.txt` |
+| Interface text in both languages | `src/newshacker/i18n.py` |
+| Turn the French edition off for a run | `python run.py --no-french` |
 | What Claude does when a site blocks our reader | `prompts/article_web.md`, and `WEB_FALLBACK_PER_RUN` in `src/newshacker/config.py` (set to 0 to turn it off) |
 | Words that are never allowed | `prompts/banned.txt` |
 | How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories), `templates/wikipedia.html`, `templates/about.html` |
