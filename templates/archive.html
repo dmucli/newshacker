@@ -1,4 +1,9 @@
 {% extends "base.html" %}
+
+{% block subnav %}
+<div class="subnav"><p>{{ intro }}</p><p><a href="../index.html">Front page now</a></p></div>
+{% endblock %}
+
 {% block content %}
 {% if days %}
 <ul class="days">
@@ -7,6 +12,6 @@
 {% endfor %}
 </ul>
 {% else %}
-<p class="note">No past days yet. The history starts with the first run that saves one.</p>
+<p class="note">No past days yet.</p>
 {% endif %}
 {% endblock %}

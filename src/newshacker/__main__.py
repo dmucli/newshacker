@@ -12,9 +12,10 @@ import sys
 import time
 from dataclasses import asdict
 
+import anthropic
 import httpx
 
-from . import archive, config, extract, hn, render, state as state_store, wiki
+from . import archive, config, extract, hn, render, state as state_store, wiki, wikitop
 from .budget import Budget
 from .summarize import NoSummary, OverBudget, Summarizer
 
@@ -147,6 +148,51 @@ def run(http: httpx.Client, summarizer, data: dict, limit: int | None = None,
     return over_budget
 
 
+def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None) -> bool:
+    """Explain yesterday's most-read Wikipedia articles, once. Returns True if the budget ran out."""
+    days = data.setdefault("wikipedia", {})
+    day = wikitop.latest_day(now)
+    record = days.get(day)
+    if record is None:
+        try:
+            picked = wikitop.pick(http, day)
+        except httpx.HTTPError as error:
+            log(f"Wikipedia: could not load the list ({type(error).__name__}), will retry next run")
+            return False
+        if picked is None:
+            log(f"Wikipedia: the list for {day} is not published yet")
+            return False
+        record = days[day] = {"day": day, "articles": picked}
+    todo = [a for a in record["articles"] if "summary" not in a and not a.get("failed")]
+    if todo:
+        log(f"\nWikipedia, {day}: {len(todo)} articles to explain")
+    for article in todo:
+        try:
+            result = summarizer.trending(article, day)
+        except OverBudget:
+            log("  daily budget reached, no more Wikipedia summaries today")
+            return True
+        except NoSummary as error:
+            article["failed"] = str(error)
+            log(f"  {article['title']}: no summary, {error}")
+            continue
+        except anthropic.APIError as error:
+            # Never let this step break the Hacker News page. Retried on the next run.
+            log(f"  Wikipedia stopped for this run, Claude API error: {error}")
+            return False
+        try:
+            links = wiki.verify(http, result.get("terms", []))
+        except httpx.HTTPError:
+            links = []
+        article["summary"] = {key: result[key] for key in
+                              ("headline", "why", "about", "confidence", "sources", "unchecked", "problems", "model")}
+        article["summary"]["links"] = [asdict(link) for link in links]
+        log(f"  {article['title']}: {result['headline']} ({result['confidence']})")
+    for old_day in sorted(days)[:-config.HISTORY_DAYS]:
+        del days[old_day]
+    return False
+
+
 class DryRunSummarizer:
     """Stands in for Claude so the whole pipeline can be tested for free."""
 
@@ -157,6 +203,11 @@ class DryRunSummarizer:
         first = article.text[:400].rsplit(" ", 1)[0]
         return {"headline": story.title, "paragraphs": [f"[Dry run, no API call] {first}..."],
                 "article_type": "other", "terms": [], "unchecked": False, "problems": [], "model": "dry-run"}
+
+    def trending(self, article, day):
+        return {"headline": f"[Dry run] {article['title']}", "why": "No search in a dry run.",
+                "about": article["extract"][:300], "confidence": "unclear", "terms": [], "sources": [],
+                "unchecked": False, "problems": [], "model": "dry-run"}
 
     def discussion(self, story, comments_text):
         return {"main_view": f"[Dry run] {len(comments_text)} characters of comments selected.",
@@ -170,6 +221,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="no API calls, nothing saved")
     parser.add_argument("--limit", type=int, help="only the top N stories")
     parser.add_argument("--no-discussions", action="store_true", help="skip comment summaries")
+    parser.add_argument("--no-wikipedia", action="store_true", help="skip Wikipedia's most-read articles")
     args = parser.parse_args(argv)
 
     data = state_store.load()
@@ -177,13 +229,14 @@ def main(argv: list[str] | None = None) -> int:
         data["stories"] = {}  # start fresh so every story goes through the pipeline
         summarizer = DryRunSummarizer()
     else:
-        import anthropic
         summarizer = Summarizer(anthropic.Anthropic(), Budget(data["spend_usd"]))
 
     headers = {"User-Agent": config.USER_AGENT}
     with httpx.Client(timeout=config.HTTP_TIMEOUT, headers=headers, follow_redirects=True) as http:
         try:
             over_budget = run(http, summarizer, data, limit=args.limit, discussions=not args.no_discussions)
+            if not over_budget and not args.no_wikipedia:
+                over_budget = run_wikipedia(http, summarizer, data)
         except httpx.HTTPError as error:
             log(f"Could not reach Hacker News ({error}). Nothing was changed.")
             return 1

@@ -4,87 +4,155 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page_title }}</title>
-<meta name="description" content="The Hacker News front page, summarized in plain English.">
+<meta name="description" content="{{ description }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="newshacker">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ description }}">
+<meta name="theme-color" content="#fdfdfb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1a1a'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%23fdfdfb' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
 <style>
   :root {
-    --text: #1a1a1a; --muted: #6b6b6b; --line: #e4e4e4; --bg: #fdfdfb; --link: #1f4fa3; --flag: #9a6700;
+    --text: #1a1a1a; --muted: #6b6b6b; --faint: #9a9a9a; --line: #e6e4df; --bg: #fdfdfb; --panel: #f4f2ed;
+    --link: #1f4fa3; --accent: #b3261e; --flag: #9a6700;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    --serif: Charter, "Iowan Old Style", Georgia, "Times New Roman", serif;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --text: #e8e6e3; --muted: #9a9894; --line: #333; --bg: #161616; --link: #8ab4f8; --flag: #d4a72c; }
+    :root { --text: #e8e6e3; --muted: #a3a09b; --faint: #77746f; --line: #2e2d2b; --bg: #151515; --panel: #1f1e1c;
+            --link: #8ab4f8; --accent: #ff8a80; --flag: #d4a72c; }
   }
   * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font: 17px/1.6 Georgia, "Times New Roman", serif;
-  }
-  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-  header.site { border-bottom: 2px solid var(--text); margin-bottom: 1.5rem; padding-bottom: .5rem; }
-  header.site h1 { font-size: 1.6rem; margin: 0; letter-spacing: -.01em; }
-  header.site p, .meta, .hn-title, footer, details summary, .note {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .8rem; color: var(--muted);
-  }
-  header.site p { margin: .25rem 0 0; }
-  article { border-bottom: 1px solid var(--line); padding: 1.25rem 0; }
-  article h2 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 .25rem; }
-  article h2 a { color: inherit; text-decoration: none; }
-  article h2 a:hover { text-decoration: underline; }
-  .rank { color: var(--muted); font-weight: normal; margin-right: .35rem; }
-  .meta { margin: 0 0 .75rem; }
-  .meta a { color: var(--muted); }
-  .hn-title { margin: -.5rem 0 .75rem; font-style: italic; }
-  article p { margin: 0 0 .75rem; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--serif); }
   a { color: var(--link); }
-  a.wiki { text-decoration: underline dotted; text-underline-offset: 3px; }
-  .note { font-style: italic; }
+  main { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+
+  /* Header and tabs */
+  header.site { margin-bottom: 1.25rem; }
+  .brand { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .brand h1 { font-size: 1.7rem; margin: 0; letter-spacing: -.02em; }
+  .brand h1 a { color: inherit; text-decoration: none; }
+  .brand .updated { font: .8rem var(--sans); color: var(--muted); }
+  .tagline { font: .9rem/1.4 var(--sans); color: var(--muted); margin: .2rem 0 .9rem; }
+  nav.tabs { display: flex; gap: 1.4rem; border-bottom: 2px solid var(--text); font: 600 .9rem var(--sans); }
+  nav.tabs a { color: var(--muted); text-decoration: none; padding: .45rem 0; margin-bottom: -2px; border-bottom: 3px solid transparent; }
+  nav.tabs a:hover { color: var(--text); }
+  nav.tabs a.current { color: var(--text); border-bottom-color: var(--accent); }
+  .subnav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font: .85rem var(--sans); color: var(--muted); margin: .9rem 0 .25rem; }
+  .subnav p { margin: 0; }
+
+  /* Story cards */
+  article.card { border-bottom: 1px solid var(--line); padding: 1.3rem 0; }
+  article.card::after { content: ""; display: block; clear: both; }
+  .thumb { float: right; width: 132px; height: 88px; object-fit: cover; margin: .3rem 0 .6rem 1.1rem;
+           border-radius: 6px; background: var(--panel); }
+  @media (max-width: 560px) { .thumb { width: 92px; height: 64px; margin-left: .8rem; } }
+  .card h2 { font-size: 1.28rem; line-height: 1.3; margin: 0 0 .3rem; letter-spacing: -.005em; }
+  .card h2 a { color: inherit; text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .rank { color: var(--faint); font-weight: 400; margin-right: .35rem; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; font: 700 .62rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase;
+           color: var(--bg); background: var(--accent); border-radius: 3px; padding: .25em .45em; vertical-align: .25em; margin-right: .4rem; }
+  .badge.soft { color: var(--muted); background: var(--panel); }
+  .new-badge { display: none; }
+  .is-new .new-badge { display: inline-block; }
+  .meta { font: .8rem/1.5 var(--sans); color: var(--muted); margin: 0 0 .7rem; }
+  .meta a { color: var(--muted); }
+  .meta a:hover { color: var(--text); }
+  .original { font: italic .8rem/1.4 var(--sans); color: var(--muted); margin: -.45rem 0 .7rem; }
+  .card p { margin: 0 0 .7rem; }
+  a.wiki { color: inherit; text-decoration: underline dotted var(--link); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+  a.wiki:hover { color: var(--link); }
+  .note { font: italic .85rem/1.5 var(--sans); color: var(--muted); }
   .flag { color: var(--flag); }
-  details { margin-top: .5rem; }
-  details summary { cursor: pointer; font-size: .85rem; }
-  details .discussion { margin-top: .75rem; padding-left: 1rem; border-left: 3px solid var(--line); font-size: .95rem; }
-  details h3 { font: 600 .75rem/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-               text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: .75rem 0 .25rem; }
-  details ul { margin: 0 0 .5rem; padding-left: 1.1rem; }
-  footer { margin-top: 2rem; }
-  .thumb { float: right; width: 128px; height: 86px; object-fit: cover; margin: .25rem 0 .5rem 1rem;
-           border-radius: 4px; background: var(--line); }
-  @media (max-width: 520px) { .thumb { width: 96px; height: 64px; } }
-  article::after { content: ""; display: block; clear: both; }
-  .preview iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 4px; margin-top: .5rem; background: #fff; }
-  .preview .open { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .8rem; }
-  nav.site { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .85rem; margin-top: .4rem; }
-  nav.site a { margin-right: 1rem; }
-  nav.site .current { font-weight: 600; color: var(--text); text-decoration: none; }
-  ul.days { list-style: none; padding: 0; }
-  ul.days li { padding: .4rem 0; border-bottom: 1px solid var(--line); }
-  ul.days .count { color: var(--muted); font-size: .85rem; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  .pager { display: flex; justify-content: space-between; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .85rem; margin-top: 1.5rem; }
+  .about-line { color: var(--muted); }
+  .sources { font: .8rem/1.5 var(--sans); color: var(--muted); }
+
+  /* Toggles: read more, discussion, preview */
+  details { margin-top: .35rem; }
+  details > summary { cursor: pointer; list-style: none; display: inline-block; font: 600 .8rem var(--sans); color: var(--link);
+                      padding: .15rem 0; user-select: none; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::before { content: "▸"; display: inline-block; width: 1em; transition: transform .15s; }
+  details[open] > summary::before { transform: rotate(90deg); }
+  details.more[open] > summary { display: none; }
+  .discussion { margin: .6rem 0 .2rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--line); font-size: .95rem; }
+  .discussion h3 { font: 700 .7rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: .8rem 0 .25rem; }
+  .discussion ul { margin: 0 0 .5rem; padding-left: 1.1rem; }
+  .preview iframe { display: block; width: 100%; height: 540px; border: 1px solid var(--line); border-radius: 6px; margin-top: .5rem; background: #fff; }
+  .preview .open { font: .8rem var(--sans); margin-top: .3rem; }
+
+  /* Lists of days, pager, about page, footer */
+  ul.days { list-style: none; padding: 0; margin: 0; }
+  ul.days li { padding: .6rem 0; border-bottom: 1px solid var(--line); }
+  .count { color: var(--muted); font: .85rem var(--sans); }
+  .pager { display: flex; justify-content: space-between; font: .9rem var(--sans); margin-top: 1.5rem; }
+  .prose h2 { font-size: 1.2rem; margin: 1.6rem 0 .4rem; }
+  .prose ul { padding-left: 1.2rem; }
+  footer { margin-top: 2.5rem; font: .8rem/1.5 var(--sans); color: var(--muted); }
+  footer a { color: var(--muted); }
+  :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
 </style>
 </head>
 <body>
 <main>
 <header class="site">
-  <h1>newshacker</h1>
-  <p>{{ subtitle }}</p>
-  <nav class="site">
-    <a href="{{ root }}index.html"{% if section == "front" %} class="current"{% endif %}>Front page</a>
-    <a href="{{ root }}archive/index.html"{% if section == "archive" %} class="current"{% endif %}>Past days</a>
+  <div class="brand">
+    <h1><a href="{{ root }}index.html">newshacker</a></h1>
+    <span class="updated">Updated <time datetime="{{ updated_iso }}">{{ updated }}</time></span>
+  </div>
+  <p class="tagline">Tech and world news, explained in plain English.</p>
+  <nav class="tabs" aria-label="Sections">
+    <a href="{{ root }}index.html"{% if section == "hn" %} class="current" aria-current="page"{% endif %}>Hacker News</a>
+    <a href="{{ root }}wikipedia/index.html"{% if section == "wikipedia" %} class="current" aria-current="page"{% endif %}>Wikipedia</a>
+    <a href="{{ root }}about.html"{% if section == "about" %} class="current" aria-current="page"{% endif %}>About</a>
   </nav>
+  {% block subnav %}{% endblock %}
 </header>
 
 {% block content %}{% endblock %}
 
 <footer>
-  <p>Summaries are written by Claude ({{ article_model }} for articles, {{ discussion_model }} for discussions) and can contain mistakes. Check the original before relying on a detail.</p>
-  {% block footer_extra %}{% endblock %}
-  {% if over_budget %}<p>The daily budget was reached, so some stories have no summary until tomorrow.</p>{% endif %}
+  <p>Summaries are written by Claude and checked automatically. Nobody reviews them before they go up, so check the original before relying on a detail. <a href="{{ root }}about.html">How this works</a>.</p>
+  {% if over_budget %}<p>Today's budget was reached, so some items have no summary until tomorrow.</p>{% endif %}
 </footer>
 </main>
 <script>
+  // "Updated 25 min ago" instead of a fixed time.
+  (function () {
+    var t = document.querySelector("time[datetime]");
+    if (!t) return;
+    var minutes = Math.round((Date.now() - new Date(t.getAttribute("datetime"))) / 60000);
+    if (minutes < 1) t.textContent = "just now";
+    else if (minutes < 60) t.textContent = minutes + " min ago";
+    else if (minutes < 48 * 60) t.textContent = Math.round(minutes / 60) + " h ago";
+  })();
+
+  // Previews load only when opened.
   document.querySelectorAll("details.preview").forEach(function (d) {
     d.addEventListener("toggle", function () {
       var frame = d.querySelector("iframe");
       if (d.open && !frame.src) frame.src = frame.dataset.src;
     });
   });
+
+  // "New" badge on stories you haven't seen before. Stored in this browser only.
+  (function () {
+    var cards = document.querySelectorAll("[data-track]");
+    if (!cards.length) return;
+    var key = "newshacker-seen", seen = {};
+    try { seen = JSON.parse(localStorage.getItem(key)) || {}; } catch (e) {}
+    var firstVisit = Object.keys(seen).length === 0, now = Date.now();
+    cards.forEach(function (card) {
+      var id = card.getAttribute("data-track");
+      if (!firstVisit && !seen[id]) card.classList.add("is-new");
+      if (!seen[id]) seen[id] = now;
+    });
+    Object.keys(seen).forEach(function (id) { if (now - seen[id] > 14 * 864e5) delete seen[id]; });
+    try { localStorage.setItem(key, JSON.stringify(seen)); } catch (e) {}
+  })();
 </script>
 </body>
 </html>

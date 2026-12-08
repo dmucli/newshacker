@@ -102,3 +102,20 @@ def check_discussion(summary: dict) -> list[str]:
 
 def _dedupe(items: list[str]) -> list[str]:
     return list(dict.fromkeys(items))
+
+
+def check_trending(summary: dict) -> list[str]:
+    problems = []
+    headline = summary.get("headline", "")
+    if len(words(headline)) > config.HEADLINE_MAX_WORDS:
+        problems.append(f"Headline has {len(words(headline))} words (max {config.HEADLINE_MAX_WORDS}).")
+    if ":" in headline or "?" in headline:
+        problems.append("Headline uses a colon or a question. Write one plain statement.")
+    body = summary.get("why", "") + "\n\n" + summary.get("about", "")
+    total = len(words(body))
+    if total > config.WIKI_SUMMARY_MAX_WORDS:
+        problems.append(f"why and about have {total} words together (max {config.WIKI_SUMMARY_MAX_WORDS}).")
+    if total < config.WIKI_SUMMARY_MIN_WORDS:
+        problems.append(f"why and about have {total} words together (min {config.WIKI_SUMMARY_MIN_WORDS}).")
+    problems += check_text(headline + "\n\n" + body)
+    return _dedupe(problems)

@@ -26,7 +26,9 @@ def call_cost_usd(model: str, usage) -> float:
         read = getattr(part, "cache_read_input_tokens", 0) or 0
         out = getattr(part, "output_tokens", 0) or 0
         total += (fresh + 1.25 * written + 0.1 * read) * price_in / 1e6 + out * price_out / 1e6
-    return total
+    server_tools = getattr(usage, "server_tool_use", None)
+    searches = getattr(server_tools, "web_search_requests", 0) or 0
+    return total + searches * config.WEB_SEARCH_USD_PER_SEARCH
 
 
 class Budget:

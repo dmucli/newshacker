@@ -38,6 +38,16 @@ SUMMARY_MIN_WORDS = 80
 SUMMARY_MAX_WORDS = 180
 MAX_WIKI_LINKS = 5
 
+# Wikipedia most-read (see SPEC.md section 9)
+WIKI_TOP_N = 10                 # articles summarized per day
+WIKI_CANDIDATES = 40            # how far down the raw list to look for 10 good ones
+WIKI_MAX_SEARCHES = 3           # web searches allowed per article
+WIKI_DESKTOP_MAX_SHARE = 0.9    # above this share of desktop views, the spike is probably automated
+WIKI_EXCLUDE = ("Main_Page", "Deaths_in_", "Wikipedia", "Special:", "Portal:", "File:", "Help:",
+                "Talk:", "Category:", "Template:", "User:", "Draft:", "-", "Undefined")
+WIKI_SUMMARY_MIN_WORDS = 50
+WIKI_SUMMARY_MAX_WORDS = 160
+
 # Budget. The script stops calling the API once today's spend reaches the cap.
 DAILY_CAP_EUR = 8.0
 EUR_PER_USD = 0.90              # update now and then
@@ -49,6 +59,7 @@ PRICES_USD_PER_MTOK = {
     "claude-opus-5": (5.00, 25.00),
     "claude-opus-4-8": (5.00, 25.00),
 }
+WEB_SEARCH_USD_PER_SEARCH = 0.01   # $10 per 1,000 searches
 # Worst case for a single call, used to decide whether there's room for one more.
 WORST_CASE_CALL_USD = 0.60
 

@@ -1,4 +1,4 @@
-# newshacker: spec v0.3
+# newshacker: spec v0.4
 
 A web page that lists the Hacker News front page and, for each story, gives a short news-agency-style summary of the linked article. Technical terms get a plain explanation at first mention and a link to Wikipedia. Once a thread passes 20 comments, it also gets a summary of the discussion.
 
@@ -213,6 +213,39 @@ Live previews. "Show HN" projects get a "Try it here" button that opens the site
 History. Every run writes the day's stories to `archive/YYYY-MM-DD.json` (UTC), with summaries and the best rank each story reached that day. The files are committed to the repo. Only the last 7 days are kept (today included); older files are deleted on the next run. The site gets a "Past days" list and one page per day, with links to the previous and next day. History starts with the first run after this change.
 
 None of this costs API money: pictures and preview checks come from the article fetch the app already does.
+
+## 9. Wikipedia most-read (v0.4)
+
+A second tab lists the 10 English Wikipedia articles people read most the previous day (UTC), and says why each one was popular.
+
+Picking the list. Wikimedia publishes the top 1,000 articles for each day, usually a few hours after midnight UTC. The script reads the top 40, then drops:
+
+- site pages (Main Page, Special:, Portal:, File: and the like) and the standing "Deaths in" list
+- pages where more than 90% of views came from desktop computers. Real readers are mostly on phones, so a page read almost only on desktop is usually a bot or a script
+- disambiguation pages, which list several meanings and are not about anything in particular
+
+It keeps the first 10 that remain, with their view counts, short description and picture.
+
+Writing the entry. Each article gets one call to Opus with web search (up to 3 searches). It returns:
+
+- a headline under 12 words, no colon, no question
+- "why": what happened that day to send people to the page, with the source named
+- "about": who or what the article is about, for a reader who has never heard of it
+- a confidence level: clear (a news event explains it), likely (a plausible reason, not confirmed) or unclear (nothing found). The page shows "Likely reason" or "No clear reason" next to the headline when it is not clear, rather than guessing
+- up to 3 sources. Only links the search actually returned are kept, so the model cannot invent a source
+
+The text goes through the same style check as Hacker News summaries, with one rewrite if it fails. The list runs once a day, on the first run after the day's data appears. Seven days are kept in `state.json`.
+
+Cost. About 25,000 input tokens per article once search results are counted, plus 3 searches at $0.01 each. Ten articles come to roughly $1.50 to $2.50 a day, inside the same €8 cap as the rest. If the cap is hit, Wikipedia is skipped for that run and tried again on the next one.
+
+Pages and polish for sharing:
+
+- tabs for Hacker News, Wikipedia and About; the About page explains in plain words where the content comes from and how it is checked
+- "New" badges on stories you have not seen before, remembered in your browser only
+- "Updated 12 min ago" instead of a timestamp
+- dark mode follows the reader's system setting
+- link previews (title, description) when the page is pasted in chat apps
+- each summary's first paragraph is shown, the rest is behind "Read more"
 
 ## Appendix: sample output
 
