@@ -1,0 +1,57 @@
+"""Settings in one place. Change values here, not in the code."""
+
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+PROMPTS_DIR = ROOT / "prompts"
+TEMPLATES_DIR = ROOT / "templates"
+STATE_FILE = ROOT / "state.json"
+SITE_DIR = ROOT / "site"
+
+# Hacker News
+TOP_N = 30
+COMMENT_THRESHOLD = 20          # summarize the discussion once a thread has more comments than this
+DISCUSSION_MAX_PASSES = 2       # first pass, then one refresh
+DISCUSSION_REFRESH_FACTOR = 3   # refresh when the comment count has tripled since the last pass
+FORGET_AFTER_DAYS = 3           # drop stories from state.json this long after they leave the top 30
+
+# Models (see SPEC.md section 5)
+ARTICLE_MODEL = "claude-opus-5-5"
+DISCUSSION_MODEL = "claude-haiku-5-5"
+EFFORT = "low"
+MAX_OUTPUT_TOKENS = 8000
+
+# Input limits, in characters (about 4 characters per token)
+ARTICLE_MAX_CHARS = 80_000      # ~20k tokens; longer articles are cut and marked "partial"
+ARTICLE_MIN_CHARS = 400         # less than this is treated as "not accessible"
+COMMENTS_MAX_CHARS = 60_000     # ~15k tokens of comments per discussion summary
+COMMENT_MAX_CHARS = 1_500       # a single comment is cut after this
+REPLIES_PER_COMMENT = 3
+REPLY_DEPTH = 2
+
+# Writing limits (checked by lint.py)
+HEADLINE_MAX_WORDS = 12
+SENTENCE_MAX_WORDS = 30
+SUMMARY_MIN_WORDS = 80
+SUMMARY_MAX_WORDS = 180
+MAX_WIKI_LINKS = 5
+
+# Budget. The script stops calling the API once today's spend reaches the cap.
+DAILY_CAP_EUR = 8.0
+EUR_PER_USD = 0.90              # update now and then
+# USD per million tokens: (input, output). Cache writes cost 1.25x input, cache reads 0.1x.
+PRICES_USD_PER_MTOK = {
+    "claude-opus-5-5": (4.00, 20.00),
+    "claude-haiku-5-5": (0.10, 0.50),
+    # Refusal fallbacks may run on these; priced here so the budget stays honest.
+    "claude-opus-5": (5.00, 25.00),
+    "claude-opus-4-8": (5.00, 25.00),
+}
+# Worst case for a single call, used to decide whether there's room for one more.
+WORST_CASE_CALL_USD = 0.60
+
+# Network
+HTTP_TIMEOUT = 20.0
+# Wikipedia asks API clients to identify themselves. Add your own contact (an email
+# or a URL) between the brackets if you want, e.g. "newshacker/0.1 (you@example.com)".
+USER_AGENT = "newshacker/0.1 (personal news summarizer)"

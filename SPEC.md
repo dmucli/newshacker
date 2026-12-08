@@ -1,0 +1,217 @@
+# newshacker: spec v0.2
+
+A web page that lists the Hacker News front page and, for each story, gives a short news-agency-style summary of the linked article. Technical terms get a plain explanation at first mention and a link to Wikipedia. Once a thread passes 20 comments, it also gets a summary of the discussion.
+
+## 1. What the reader sees
+
+One page, refreshed every 2 hours. For each of the top 30 stories:
+
+```
+OpenSSL flaw lets attackers read server memory                news.ycombinator.com · 812 points · 4 h
+───────────────────────────────────────────────────────────────────────────────────────────────────
+A bug in [OpenSSL], the free software library that encrypts traffic for a large share of websites,
+lets attackers read chunks of a server's memory, researchers disclosed on Monday.
+
+The flaw sits in the "heartbeat" feature of [TLS], the protocol behind the padlock in a browser's
+address bar. ...
+
+▸ Discussion (412 comments)          ▸ Original article          ▸ HN thread
+```
+
+The discussion block stays folded until clicked. Links in square brackets go to Wikipedia.
+
+## 2. Writing rules (the product)
+
+The writing is the whole product, so the rules are enforced in code as well as in the prompt.
+
+### Article summary
+
+- Inverted pyramid, AFP style. The first sentence says who did what, and when. Background goes last.
+- 80 to 180 words. Short sentences, average under 20 words, none over 30.
+- Facts only. No adjectives of value ("major", "groundbreaking", "impressive"). No speculation about what something "could mean for the industry".
+- Attribute claims: "the company says", "according to the paper". If the article is an opinion piece, the summary says so in the first sentence.
+- Explain each technical term once, at first mention, in an apposition of 12 words or fewer: "Rust, a programming language designed to prevent memory bugs, ...". Skip words a general reader already knows (email, app, browser).
+- Up to 5 Wikipedia links per summary, first mention only.
+- Headline: factual, 12 words maximum, sentence case, no question marks, no colon-subtitle tricks.
+
+### Discussion summary
+
+Only for threads with more than 20 comments. Four short parts, each optional:
+
+1. Main view: what most commenters argue, in one or two sentences.
+2. Disagreement: the strongest counter-position.
+3. Corrections and additions: factual fixes to the article, or first-hand accounts ("a commenter who says they worked on X reports...").
+4. Useful links shared in the thread (max 3).
+
+Proportions stay vague ("most", "several", "one commenter") because counting is unreliable. No usernames.
+
+### Banned output (checked by a linter after generation)
+
+Words: delve, crucial, pivotal, landscape (abstract), tapestry, testament, underscore, showcase, vibrant, groundbreaking, game-changer, seamless, robust (outside engineering), leverage (as a verb), "it's worth noting", "in today's", "not just X but Y", "serves as", "stands as", plus the rest of the list in `prompts/banned.txt` (taken from Wikipedia's "Signs of AI writing" page).
+
+Punctuation and form: no em dashes, no exclamation marks, no rhetorical questions, no closing sentence that sums up or looks ahead.
+
+If the linter finds violations, the summary is regenerated once with the violations listed. If it still fails, it is published with a small "unchecked" flag and logged for review.
+
+## 3. How it works
+
+```
+ every 2 hours (GitHub Actions cron)
+        │
+        ▼
+ 1. Fetch top 30 IDs  ──── HN Firebase API (free)
+ 2. Skip stories already summarized (state.json)
+ 3. For each new story:
+      a. Fetch article  ──── direct HTTP + trafilatura (text extraction)
+      b. Summarize      ──── Claude API, structured JSON output
+      c. Lint           ──── local regex checks, 1 retry
+      d. Verify links   ──── Wikipedia API (free): keep only titles that exist
+                              and are not disambiguation pages
+ 4. For stories with > 20 comments and no discussion summary yet
+    (or comment count tripled since the last one, max 2 passes):
+      a. Fetch thread   ──── Algolia HN API (whole tree in one call)
+      b. Select comments in HN rank order, up to ~15k tokens
+      c. Summarize      ──── Claude API
+ 5. Render static HTML (Jinja template), commit state.json, deploy
+```
+
+No server and no database. The site is static files, rebuilt by a scheduled job.
+
+### Article fetching edge cases
+
+| Case | Handling |
+|---|---|
+| Normal web page | trafilatura extracts the main text |
+| PDF (arXiv papers etc.) | pypdf extracts text; first 20k tokens |
+| Ask HN / Show HN without link | summarize the post text |
+| GitHub repo | fetch the README |
+| Paywall, blocked, JS-only page, video | no article summary; show "Article not accessible" and rely on the discussion summary |
+| Article over 20k tokens | summarize the first 20k tokens and mark "partial" |
+
+The model never sees an article it could not read, so it cannot invent one.
+
+### Wikipedia links
+
+The model returns a list of `{text, wikipedia_title}` pairs alongside the summary. The script checks each title against the Wikipedia API (`action=query&redirects=1&prop=pageprops`). Titles that don't exist or land on a disambiguation page are dropped. The rest become links on the first matching phrase. This costs nothing and removes the risk of made-up URLs.
+
+### Structured output
+
+Each Claude call returns JSON validated against a schema:
+
+```json
+{
+  "headline": "string",
+  "summary_paragraphs": ["string"],
+  "article_type": "news | opinion | paper | release | tutorial | other",
+  "terms": [{"text": "OpenSSL", "wikipedia_title": "OpenSSL"}],
+  "source_status": "full | partial"
+}
+```
+
+## 4. Stack
+
+| Part | Choice | Why |
+|---|---|---|
+| Language | Python 3.12 | readable for a beginner; best article-extraction library (trafilatura) |
+| LLM | Claude API, official `anthropic` SDK | structured outputs, prompt caching |
+| Scheduler | GitHub Actions cron, every 2 hours | free on public repos, no server to run |
+| Hosting | GitHub Pages | free, deploys from the same repo |
+| Secrets | `ANTHROPIC_API_KEY` in GitHub repository secrets | never in code |
+
+Layout:
+
+```
+newshacker/
+  run.py              start here: `python run.py`
+  src/newshacker/
+    __main__.py       one update run, start to finish
+    config.py         every setting (models, limits, budget, prices)
+    hn.py             fetch stories and comment trees
+    extract.py        article text extraction
+    summarize.py      Claude calls, lint retry
+    lint.py           banned-word and style checks
+    wiki.py           Wikipedia title verification and linking
+    budget.py         daily spend tracking and hard stop
+    state.py          state.json load/save
+    render.py         HTML generation
+  prompts/
+    article.md        system prompt + 3 hand-written examples
+    discussion.md
+    banned.txt
+  templates/index.html
+  tests/              run with `pytest`
+  state.json          created on first run: what's been summarized, spend per day
+  .github/workflows/
+    update.yml        every 2 hours: summarize, commit state.json, publish the page
+    tests.yml         runs the tests on every pull request
+```
+
+## 5. Cost
+
+### Assumptions (estimates, to be measured in week 1)
+
+- About 100 stories enter the top 30 each day.
+- About 80 of them pass 20 comments.
+- Article call: ~6.5k input tokens (5k article + 1.5k prompt), ~1.5k output tokens including the model's reasoning.
+- Discussion call: ~12k input, ~1.2k output, about 2 passes per story.
+
+### Per day, by model (Claude API list prices, December 2026)
+
+| Setup | Articles | Discussions | Total $/day | ≈ €/day |
+|---|---|---|---|---|
+| Opus 5.5 for everything ($4 / $20 per M tokens) | $5.60 | $11.52 | $17.10 | €15.40 |
+| Sonnet 5.5 for everything ($2 / $10) | $2.80 | $5.76 | $8.60 | €7.70 |
+| Opus 5.5 articles + Sonnet 5.5 discussions, 1 pass | $5.60 | $2.90 | $8.50 | €7.60 |
+| **Opus 5.5 articles + Haiku 5.5 discussions** | $5.60 | $0.30 | $5.90 | **€5.30** |
+| Sonnet 5.5 articles + Haiku 5.5 discussions | $2.80 | $0.30 | $3.10 | €2.80 |
+| Haiku 5.5 for everything ($0.10 / $0.50) | $0.15 | $0.30 | $0.45 | €0.40 |
+
+Euro figures assume about €0.90 per dollar. Hosting, GitHub Actions, the HN API and the Wikipedia API are free.
+
+Recommended starting point: Opus 5.5 for articles, since the explanatory writing is the product, and Haiku 5.5 for discussions. About €5 a day, half the budget. Week 1 includes a blind comparison on 20 stories to check whether a cheaper model is good enough for either job.
+
+### Keeping it under €10
+
+1. `budget.py` adds up `usage` tokens from every API response and stops calling the API once the day's spend reaches €8. Remaining stories show the title and link only.
+2. Set a monthly spend limit in the Claude Console as a second safety net.
+3. Prompt caching on the system prompt and examples (~1.5k tokens) trims input cost on every call.
+4. Reasoning effort set to `low` for summaries. They don't need deep reasoning, and reasoning tokens are billed as output.
+
+### Cheaper alternative (v2)
+
+Generate summaries only when someone clicks a story, then cache them. Cost then follows reading, not publishing: 30 clicks a day on Opus 5.5 for everything is about $4. This needs a small server (a Cloudflare Worker, free tier) instead of a static site, so it's a second step.
+
+## 6. Build plan
+
+| Step | What | Time for me | What you do |
+|---|---|---|---|
+| 1 | Fetch HN + extract articles, print text to terminal | 1 session | run one command |
+| 2 | Article summaries + linter + Wikipedia check, output to terminal | 1 session | create an API key, read 20 summaries, mark the bad ones |
+| 3 | Prompt tuning from your feedback | 1–2 sessions | more reading |
+| 4 | Discussion summaries | 1 session | same |
+| 5 | HTML page + GitHub Actions + Pages | 1 session | add the API key to GitHub secrets, enable Pages (I'll write step-by-step instructions) |
+| 6 | Week of running, cost check, model comparison | — | read the page daily, note problems |
+
+Steps 2 and 3 matter most. The prompts get tuned against your judgment of real output.
+
+## 7. Decisions (8 December 2026)
+
+1. Models: Claude Opus 5.5 for articles, Claude Haiku 5.5 for discussions.
+2. Language: English. Wikipedia links point to en.wikipedia.org.
+3. Repository: public, so GitHub Actions and Pages cost nothing.
+4. Scope: the top 30 only.
+5. Refresh: every 2 hours. A story that enters and leaves the top 30 between two runs is never summarized, so the real daily volume, and cost, should come in below the estimate in section 5.
+
+## Appendix: sample output
+
+Written by hand to show the target style, using a real 2014 event.
+
+> **OpenSSL flaw lets attackers read server memory**
+>
+> A bug in [OpenSSL](https://en.wikipedia.org/wiki/OpenSSL), the free software library that encrypts traffic for a large share of websites, lets attackers read chunks of a server's memory, researchers disclosed on Monday.
+>
+> The flaw sits in the "heartbeat" feature of [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security), the protocol behind the padlock in a browser's address bar. A heartbeat is a small message one computer sends another to check the connection is still open. By lying about the size of that message, an attacker can make a server send back up to 64 kilobytes of its memory. That memory can hold passwords, session cookies, or the [private keys](https://en.wikipedia.org/wiki/Public-key_cryptography) a site uses to prove its identity.
+>
+> The attack leaves no trace in server logs. Researchers at Google and the Finnish security firm Codenomicon found the bug independently. It has been in released versions of OpenSSL since March 2012.
+>
+> A fixed version, 1.0.1g, is available. Administrators need to install it and also replace their keys and certificates, which may already have leaked.
