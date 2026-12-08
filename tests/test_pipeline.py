@@ -84,3 +84,21 @@ def test_discussion_refresh_rule():
     assert not app.needs_discussion(done, 80)
     assert app.needs_discussion(done, 90)
     assert not app.needs_discussion({"discussion": {"comment_count": 30, "passes": 2}}, 500)
+
+
+def test_images_and_backfill(http):
+    data = fresh_state()
+    app.run(http, Summarizer(FakeClaude([GOOD_ARTICLE, GOOD_DISCUSSION]), Budget(data["spend_usd"])), data)
+    assert data["stories"]["1"]["image"] == "https://blog.example.com/img/rust2.png"
+    # A story summarized before images existed gets its picture on the next run, at no API cost.
+    del data["stories"]["1"]["image"], data["stories"]["1"]["media_checked"]
+    again = FakeClaude([])
+    app.run(http, Summarizer(again, Budget(data["spend_usd"])), data)
+    assert again.requests == [] and data["stories"]["1"]["image"].endswith("rust2.png")
+    assert 'class="thumb" src="https://blog.example.com/img/rust2.png"' in render.render(data)
+
+
+def test_best_rank_tracked(http):
+    data = fresh_state()
+    app.run(http, Summarizer(FakeClaude([GOOD_ARTICLE, GOOD_DISCUSSION]), Budget(data["spend_usd"])), data)
+    assert [data["stories"][k]["best_rank"] for k in ("1", "2", "3")] == [1, 2, 3]

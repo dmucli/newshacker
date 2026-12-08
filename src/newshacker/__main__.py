@@ -14,7 +14,7 @@ from dataclasses import asdict
 
 import httpx
 
-from . import config, extract, hn, render, state as state_store, wiki
+from . import archive, config, extract, hn, render, state as state_store, wiki
 from .budget import Budget
 from .summarize import NoSummary, OverBudget, Summarizer
 
@@ -35,16 +35,26 @@ def needs_discussion(entry: dict, comments: int) -> bool:
             and comments >= previous["comment_count"] * config.DISCUSSION_REFRESH_FACTOR)
 
 
+def remember_media(entry: dict, article: extract.Article) -> None:
+    if article.image:
+        entry["image"] = article.image
+    if article.embed_url:
+        entry["embed_url"] = article.embed_url
+    entry["media_checked"] = True
+
+
 def update_story(http: httpx.Client, summarizer, entry: dict, story: hn.Story,
                  discussions: bool) -> None:
     # --- Article -------------------------------------------------------------
     attempts = entry.get("fetch_attempts", 0)
+    article = None
     if "summary" not in entry and attempts < MAX_FETCH_ATTEMPTS:
         if not summarizer.budget.can_afford_call():
             raise OverBudget()
         article = extract.fetch_article(http, story)
         entry["fetch_attempts"] = attempts + 1
         entry["article_status"] = article.status
+        remember_media(entry, article)
         if article.status == "unavailable":
             entry["no_summary_reason"] = f"Article not accessible ({article.reason.lower()})"
             log(f"  article: unavailable, {article.reason}")
@@ -73,6 +83,10 @@ def update_story(http: httpx.Client, summarizer, entry: dict, story: hn.Story,
                 entry.pop("no_summary_reason", None)
                 flag = " (UNCHECKED: " + "; ".join(result["problems"]) + ")" if result["unchecked"] else ""
                 log(f"  article: {result['headline']} [{len(links)} links]{flag}")
+
+    # --- Picture and live preview (also fills in stories summarized before this existed) ---
+    if "media_checked" not in entry:
+        remember_media(entry, article or extract.fetch_article(http, story))
 
     # --- Discussion ----------------------------------------------------------
     if discussions and needs_discussion(entry, story.comments):
@@ -118,7 +132,8 @@ def run(http: httpx.Client, summarizer, data: dict, limit: int | None = None,
             continue
         entry = data["stories"].setdefault(str(story.id), {})
         entry.update(id=story.id, title=story.title, url=story.url, hn_url=story.hn_url, by=story.by,
-                     score=story.score, comments=story.comments, time=story.time, last_seen=now)
+                     score=story.score, comments=story.comments, time=story.time, last_seen=now,
+                     best_rank=min(entry.get("best_rank", rank), rank))
         log(f"{rank:>2}. {story.title} ({story.comments} comments)")
         if over_budget:
             continue
@@ -173,6 +188,8 @@ def main(argv: list[str] | None = None) -> int:
             log(f"Could not reach Hacker News ({error}). Nothing was changed.")
             return 1
 
+    if not args.dry_run:
+        archive.update(data, time.time())
     render.write_site(data, over_budget)
     spent = summarizer.budget.spent_today_usd
     log(f"\nPage written to {config.SITE_DIR / 'index.html'}")

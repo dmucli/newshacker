@@ -8,7 +8,8 @@ from types import SimpleNamespace
 import httpx
 import pytest
 
-ARTICLE_HTML = """<html><head><title>Rust 2.0 released</title></head><body>
+ARTICLE_HTML = """<html><head><title>Rust 2.0 released</title>
+<meta property="og:image" content="/img/rust2.png"></head><body>
 <nav>Home | About</nav>
 <article><h1>Rust 2.0 released</h1>
 """ + "".join(
@@ -68,8 +69,9 @@ def http():
             return wikipedia_response(request)
         if url not in routes:
             return httpx.Response(404, text="not found")
-        status, ctype, body = routes[url]
-        return httpx.Response(status, headers={"content-type": ctype}, text=body)
+        status, ctype, body, *extra = routes[url]
+        headers = {"content-type": ctype, **(extra[0] if extra else {})}
+        return httpx.Response(status, headers=headers, text=body, request=request)
 
     client = httpx.Client(transport=httpx.MockTransport(handler))
     client.seen = seen

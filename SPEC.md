@@ -1,4 +1,4 @@
-# newshacker: spec v0.2
+# newshacker: spec v0.3
 
 A web page that lists the Hacker News front page and, for each story, gives a short news-agency-style summary of the linked article. Technical terms get a plain explanation at first mention and a link to Wikipedia. Once a thread passes 20 comments, it also gets a summary of the discussion.
 
@@ -133,14 +133,16 @@ newshacker/
     wiki.py           Wikipedia title verification and linking
     budget.py         daily spend tracking and hard stop
     state.py          state.json load/save
-    render.py         HTML generation
+    render.py         HTML generation (front page, day pages, list of days)
+    archive.py        history files
   prompts/
     article.md        system prompt + 3 hand-written examples
     discussion.md
     banned.txt
-  templates/index.html
+  templates/          base.html (layout), index.html (story list), archive.html (list of days)
   tests/              run with `pytest`
   state.json          created on first run: what's been summarized, spend per day
+  archive/            one JSON file per day, last 7 days
   .github/workflows/
     update.yml        every 2 hours: summarize, commit state.json, publish the page
     tests.yml         runs the tests on every pull request
@@ -201,6 +203,16 @@ Steps 2 and 3 matter most. The prompts get tuned against your judgment of real o
 3. Repository: public, so GitHub Actions and Pages cost nothing.
 4. Scope: the top 30 only.
 5. Refresh: every 2 hours. A story that enters and leaves the top 30 between two runs is never summarized, so the real daily volume, and cost, should come in below the estimate in section 5.
+
+## 8. Pictures, live previews and history (v0.3)
+
+Pictures. Each story shows the page's own preview picture (its `og:image` tag), a YouTube thumbnail for videos, or GitHub's card for repositories. The picture is loaded from the original site, never copied, and disappears if it fails to load.
+
+Live previews. "Show HN" projects get a "Try it here" button that opens the site in a frame inside our page. YouTube links get "Watch here". The frame only loads when the reader clicks. Before offering a preview, the script checks the site's headers (`X-Frame-Options`, `Content-Security-Policy: frame-ancestors`); many sites forbid being framed, and those get no button.
+
+History. Every run writes the day's stories to `archive/YYYY-MM-DD.json` (UTC), with summaries and the best rank each story reached that day. The files are committed to the repo. Only the last 7 days are kept (today included); older files are deleted on the next run. The site gets a "Past days" list and one page per day, with links to the previous and next day. History starts with the first run after this change.
+
+None of this costs API money: pictures and preview checks come from the article fetch the app already does.
 
 ## Appendix: sample output
 
