@@ -43,6 +43,7 @@ After that it runs by itself every 2 hours. Your page address is `https://<your-
 ### If something goes wrong
 
 - **Red cross in Actions**: click the run, then the step with the red cross, and read the last lines. "authentication_error" means the secret is missing or mistyped (step 3). "Pages" errors usually mean step 4 wasn't done.
+- **Only the `deploy` job failed** ("No artifacts named github-pages" or similar): that's GitHub Pages having a hiccup. Open the run and click **Re-run failed jobs**. It republishes the page without summarizing again.
 - **Stories say "No summary yet"**: the daily budget may be used up. The last line of the run's log shows what was spent today.
 
 ## Run it on your own computer (optional)
