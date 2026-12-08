@@ -11,7 +11,7 @@ from __future__ import annotations
 import io
 import re
 from dataclasses import dataclass
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urljoin, urlparse
 
 import httpx
 import trafilatura
@@ -31,6 +31,8 @@ class Article:
     text: str = ""
     kind: str = "web"         # "web" | "pdf" | "readme" | "post" | "video" | "none"
     reason: str = ""          # why it's unavailable, shown to the reader
+    image: str | None = None  # preview picture (the page's og:image), https only
+    embed_url: str | None = None  # address that may be shown in a frame on our page
 
 
 def _host(url: str) -> str:
@@ -61,6 +63,41 @@ def github_readme_url(url: str) -> str | None:
     return f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/README.md"
 
 
+def youtube_id(url: str) -> str | None:
+    parsed = urlparse(url)
+    host = _host(url)
+    if host == "youtu.be":
+        return parsed.path.strip("/") or None
+    if _matches(host, ("youtube.com",)):
+        if parsed.path == "/watch":
+            return (parse_qs(parsed.query).get("v") or [None])[0]
+        for prefix in ("/shorts/", "/embed/", "/live/"):
+            if parsed.path.startswith(prefix):
+                return parsed.path[len(prefix):].split("/")[0] or None
+    return None
+
+
+def allows_framing(headers: httpx.Headers) -> bool:
+    """True if the site lets other pages show it in a frame (no X-Frame-Options, no restrictive CSP)."""
+    if headers.get("x-frame-options"):
+        return False
+    for policy in headers.get_list("content-security-policy"):
+        for directive in policy.split(";"):
+            parts = directive.split()
+            if parts and parts[0].lower() == "frame-ancestors":
+                return "*" in parts[1:]
+    return True
+
+
+def page_image(html: str, url: str) -> str | None:
+    metadata = trafilatura.extract_metadata(html, default_url=url)
+    image = metadata.image if metadata else None
+    if not image:
+        return None
+    image = urljoin(url, image)
+    return image if image.startswith("https://") else None
+
+
 def fetch_article(client: httpx.Client, story: Story) -> Article:
     if not story.url:
         if story.text:
@@ -68,6 +105,11 @@ def fetch_article(client: httpx.Client, story: Story) -> Article:
         return Article("unavailable", kind="none", reason="No link and no text")
 
     host = _host(story.url)
+    video = youtube_id(story.url)
+    if video:
+        return Article("unavailable", kind="video", reason="Video",
+                       image=f"https://i.ytimg.com/vi/{video}/hqdefault.jpg",
+                       embed_url=f"https://www.youtube-nocookie.com/embed/{video}")
     if _matches(host, VIDEO_HOSTS):
         return Article("unavailable", kind="video", reason="Video")
     if _matches(host, BLOCKED_HOSTS):
@@ -78,7 +120,10 @@ def fetch_article(client: httpx.Client, story: Story) -> Article:
         if readme:
             response = client.get(readme)
             if response.status_code == 200:
-                return _finish(response.text, "readme")
+                article = _finish(response.text, "readme")
+                owner_repo = urlparse(readme).path.split("/")[1:3]
+                article.image = "https://opengraph.githubassets.com/1/" + "/".join(owner_repo)
+                return article
         response = client.get(story.url)
     except httpx.HTTPError as error:
         return Article("unavailable", reason=f"Could not load the page ({type(error).__name__})")
@@ -98,7 +143,13 @@ def fetch_article(client: httpx.Client, story: Story) -> Article:
                                include_tables=True, favor_precision=True) or ""
     if _looks_like_wall(text):
         return Article("unavailable", reason="Paywall or sign-in page")
-    return _finish(text, "web")
+    article = _finish(text, "web")
+    article.image = page_image(response.text, str(response.url))
+    # A live preview is only offered for "Show HN" projects: that's where trying the thing beats reading about it.
+    if story.title.startswith("Show HN") and allows_framing(response.headers) \
+            and str(response.url).startswith("https://"):
+        article.embed_url = str(response.url)
+    return article
 
 
 def _from_pdf(data: bytes) -> Article:

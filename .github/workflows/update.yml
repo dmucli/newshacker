@@ -38,15 +38,15 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python run.py
 
-      - name: Save state.json
+      - name: Save state.json and history
         run: |
           git config user.name "newshacker bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state.json
+          git add state.json archive
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Update state"
+            git commit -m "Update state and history"
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
           fi

@@ -11,7 +11,7 @@ def story(url=None, text=None):
 def client_for(routes):
     def handler(request):
         status, ctype, body = routes.get(str(request.url), (404, "text/plain", ""))
-        return httpx.Response(status, headers={"content-type": ctype}, text=body)
+        return httpx.Response(status, headers={"content-type": ctype}, text=body, request=request)
     return httpx.Client(transport=httpx.MockTransport(handler))
 
 
@@ -46,3 +46,35 @@ def test_github_repo_uses_readme():
 def test_text_post():
     article = extract.fetch_article(httpx.Client(), story(text="Ask HN: what do you use for backups?"))
     assert article.status == "full" and article.kind == "post"
+
+
+def test_page_image_is_kept(http):
+    article = extract.fetch_article(http, story("https://blog.example.com/rust"))
+    assert article.image == "https://blog.example.com/img/rust2.png"
+    assert article.embed_url is None  # not a Show HN post
+
+
+def show_hn(url):
+    s = story(url)
+    s.title = "Show HN: A synth in the browser"
+    return s
+
+
+def test_show_hn_gets_live_preview_when_site_allows_frames():
+    page = "<html><body><main>" + "<p>Play notes with your keyboard and record loops.</p>" * 20 + "</main></body></html>"
+    ok = client_for({"https://synth.example.com/": (200, "text/html", page)})
+    assert extract.fetch_article(ok, show_hn("https://synth.example.com/")).embed_url == "https://synth.example.com/"
+
+
+def test_frame_blocking_headers():
+    assert not extract.allows_framing(httpx.Headers({"x-frame-options": "DENY"}))
+    assert not extract.allows_framing(httpx.Headers({"content-security-policy": "default-src 'self'; frame-ancestors 'self'"}))
+    assert extract.allows_framing(httpx.Headers({"content-security-policy": "frame-ancestors *"}))
+    assert extract.allows_framing(httpx.Headers({"content-security-policy": "default-src 'self'"}))
+
+
+def test_youtube_gets_thumbnail_and_player():
+    article = extract.fetch_article(httpx.Client(), story("https://www.youtube.com/watch?v=abc123&t=10"))
+    assert article.image == "https://i.ytimg.com/vi/abc123/hqdefault.jpg"
+    assert article.embed_url == "https://www.youtube-nocookie.com/embed/abc123"
+    assert extract.youtube_id("https://youtu.be/xyz") == "xyz"

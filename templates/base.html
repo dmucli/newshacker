@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="The Hacker News front page, summarized in plain English.">
+<style>
+  :root {
+    --text: #1a1a1a; --muted: #6b6b6b; --line: #e4e4e4; --bg: #fdfdfb; --link: #1f4fa3; --flag: #9a6700;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #e8e6e3; --muted: #9a9894; --line: #333; --bg: #161616; --link: #8ab4f8; --flag: #d4a72c; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 Georgia, "Times New Roman", serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  header.site { border-bottom: 2px solid var(--text); margin-bottom: 1.5rem; padding-bottom: .5rem; }
+  header.site h1 { font-size: 1.6rem; margin: 0; letter-spacing: -.01em; }
+  header.site p, .meta, .hn-title, footer, details summary, .note {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .8rem; color: var(--muted);
+  }
+  header.site p { margin: .25rem 0 0; }
+  article { border-bottom: 1px solid var(--line); padding: 1.25rem 0; }
+  article h2 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 .25rem; }
+  article h2 a { color: inherit; text-decoration: none; }
+  article h2 a:hover { text-decoration: underline; }
+  .rank { color: var(--muted); font-weight: normal; margin-right: .35rem; }
+  .meta { margin: 0 0 .75rem; }
+  .meta a { color: var(--muted); }
+  .hn-title { margin: -.5rem 0 .75rem; font-style: italic; }
+  article p { margin: 0 0 .75rem; }
+  a { color: var(--link); }
+  a.wiki { text-decoration: underline dotted; text-underline-offset: 3px; }
+  .note { font-style: italic; }
+  .flag { color: var(--flag); }
+  details { margin-top: .5rem; }
+  details summary { cursor: pointer; font-size: .85rem; }
+  details .discussion { margin-top: .75rem; padding-left: 1rem; border-left: 3px solid var(--line); font-size: .95rem; }
+  details h3 { font: 600 .75rem/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+               text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: .75rem 0 .25rem; }
+  details ul { margin: 0 0 .5rem; padding-left: 1.1rem; }
+  footer { margin-top: 2rem; }
+  .thumb { float: right; width: 128px; height: 86px; object-fit: cover; margin: .25rem 0 .5rem 1rem;
+           border-radius: 4px; background: var(--line); }
+  @media (max-width: 520px) { .thumb { width: 96px; height: 64px; } }
+  article::after { content: ""; display: block; clear: both; }
+  .preview iframe { width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 4px; margin-top: .5rem; background: #fff; }
+  .preview .open { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .8rem; }
+  nav.site { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .85rem; margin-top: .4rem; }
+  nav.site a { margin-right: 1rem; }
+  nav.site .current { font-weight: 600; color: var(--text); text-decoration: none; }
+  ul.days { list-style: none; padding: 0; }
+  ul.days li { padding: .4rem 0; border-bottom: 1px solid var(--line); }
+  ul.days .count { color: var(--muted); font-size: .85rem; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .pager { display: flex; justify-content: space-between; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: .85rem; margin-top: 1.5rem; }
+</style>
+</head>
+<body>
+<main>
+<header class="site">
+  <h1>newshacker</h1>
+  <p>{{ subtitle }}</p>
+  <nav class="site">
+    <a href="{{ root }}index.html"{% if section == "front" %} class="current"{% endif %}>Front page</a>
+    <a href="{{ root }}archive/index.html"{% if section == "archive" %} class="current"{% endif %}>Past days</a>
+  </nav>
+</header>
+
+{% block content %}{% endblock %}
+
+<footer>
+  <p>Summaries are written by Claude ({{ article_model }} for articles, {{ discussion_model }} for discussions) and can contain mistakes. Check the original before relying on a detail.</p>
+  {% block footer_extra %}{% endblock %}
+  {% if over_budget %}<p>The daily budget was reached, so some stories have no summary until tomorrow.</p>{% endif %}
+</footer>
+</main>
+<script>
+  document.querySelectorAll("details.preview").forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      var frame = d.querySelector("iframe");
+      if (d.open && !frame.src) frame.src = frame.dataset.src;
+    });
+  });
+</script>
+</body>
+</html>

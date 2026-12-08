@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+{% if days %}
+<ul class="days">
+{% for d in days %}
+  <li><a href="{{ d.day }}.html">{{ d.label }}</a> <span class="count">· {{ d.count }} stories</span></li>
+{% endfor %}
+</ul>
+{% else %}
+<p class="note">No past days yet. The history starts with the first run that saves one.</p>
+{% endif %}
+{% endblock %}

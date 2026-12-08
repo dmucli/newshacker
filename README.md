@@ -72,5 +72,5 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Models, limits, daily budget | `src/newshacker/config.py` |
 | How summaries are written | `prompts/article.md`, `prompts/discussion.md` |
 | Words that are never allowed | `prompts/banned.txt` |
-| How the page looks | `templates/index.html` |
+| How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories) |
 | How often it runs | the `cron` line in `.github/workflows/update.yml` |

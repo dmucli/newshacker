@@ -6,6 +6,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PROMPTS_DIR = ROOT / "prompts"
 TEMPLATES_DIR = ROOT / "templates"
 STATE_FILE = ROOT / "state.json"
+ARCHIVE_DIR = ROOT / "archive"
 SITE_DIR = ROOT / "site"
 
 # Hacker News
