@@ -1,5 +1,6 @@
 """Settings in one place. Change values here, not in the code."""
 
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -65,6 +66,9 @@ WORST_CASE_CALL_USD = 0.60
 
 # Network
 HTTP_TIMEOUT = 20.0
-# Wikipedia asks API clients to identify themselves. Add your own contact (an email
-# or a URL) between the brackets if you want, e.g. "newshacker/0.1 (you@example.com)".
-USER_AGENT = "newshacker/0.1 (personal news summarizer)"
+# Wikimedia refuses automated requests that don't say who is asking and how to reach
+# them. On GitHub the repository's public address is used; on your own computer, set
+# NEWSHACKER_CONTACT to an email or a URL if Wikipedia refuses your requests.
+_CONTACT = os.environ.get("NEWSHACKER_CONTACT") or (
+    f"https://github.com/{os.environ['GITHUB_REPOSITORY']}" if os.environ.get("GITHUB_REPOSITORY") else "")
+USER_AGENT = f"newshacker/0.2 ({_CONTACT or 'personal news summarizer'})"

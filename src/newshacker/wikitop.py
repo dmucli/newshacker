@@ -8,6 +8,7 @@ Free Wikimedia APIs:
 
 from __future__ import annotations
 
+import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote
@@ -31,6 +32,16 @@ def _path_title(title: str) -> str:
     return quote(title, safe="")
 
 
+def _get(http: httpx.Client, url: str, retries: int = 2) -> httpx.Response:
+    """GET, waiting and retrying when Wikimedia says it is busy."""
+    for attempt in range(retries + 1):
+        response = http.get(url)
+        if response.status_code not in (429, 503) or attempt == retries:
+            return response
+        time.sleep(float(response.headers.get("retry-after", 0) or 0) or 2 * (attempt + 1))
+    return response
+
+
 def latest_day(now: datetime | None = None) -> str:
     """The most recent complete day: yesterday, UTC."""
     now = now or datetime.now(timezone.utc)
@@ -44,7 +55,7 @@ def excluded(title: str) -> bool:
 def top_candidates(http: httpx.Client, day: str) -> list[Candidate] | None:
     """The day's raw top list minus pages that are never news. None if not published yet."""
     y, m, d = day.split("-")
-    response = http.get(f"{PAGEVIEWS}/top/en.wikipedia/all-access/{y}/{m}/{d}")
+    response = _get(http, f"{PAGEVIEWS}/top/en.wikipedia/all-access/{y}/{m}/{d}")
     if response.status_code == 404:
         return None
     response.raise_for_status()
@@ -62,7 +73,7 @@ def desktop_share(http: httpx.Client, title: str, day: str) -> float | None:
     stamp = day.replace("-", "")
     views = {}
     for access in ("desktop", "mobile-web", "mobile-app"):
-        response = http.get(f"{PAGEVIEWS}/per-article/en.wikipedia/{access}/user/"
+        response = _get(http, f"{PAGEVIEWS}/per-article/en.wikipedia/{access}/user/"
                             f"{_path_title(title)}/daily/{stamp}/{stamp}")
         if response.status_code == 404:
             views[access] = 0
@@ -76,7 +87,7 @@ def desktop_share(http: httpx.Client, title: str, day: str) -> float | None:
 
 def page_summary(http: httpx.Client, title: str) -> dict | None:
     """Lead paragraph, description and picture. None for disambiguation or missing pages."""
-    response = http.get(f"{REST}/page/summary/{_path_title(title)}")
+    response = _get(http, f"{REST}/page/summary/{_path_title(title)}")
     if response.status_code == 404:
         return None
     response.raise_for_status()
@@ -98,16 +109,22 @@ def pick(http: httpx.Client, day: str, n: int = config.WIKI_TOP_N) -> list[dict]
     candidates = top_candidates(http, day)
     if candidates is None:
         return None
-    chosen = []
+    chosen, errors = [], []
     for candidate in candidates:
-        share = desktop_share(http, candidate.title, day)
-        if share is not None and share > config.WIKI_DESKTOP_MAX_SHARE:
+        try:
+            share = desktop_share(http, candidate.title, day)
+            if share is not None and share > config.WIKI_DESKTOP_MAX_SHARE:
+                continue
+            summary = page_summary(http, candidate.title)
+        except httpx.HTTPStatusError as error:
+            errors.append(error)  # one odd page shouldn't sink the whole list
             continue
-        summary = page_summary(http, candidate.title)
         if summary is None:
             continue
         chosen.append({**summary, "key": candidate.title, "views": candidate.views,
                        "raw_rank": candidate.rank, "desktop_share": share})
         if len(chosen) >= n:
             break
+    if not chosen and errors:
+        raise errors[0]
     return chosen

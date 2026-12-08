@@ -157,7 +157,9 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None) -> bool:
         try:
             picked = wikitop.pick(http, day)
         except httpx.HTTPError as error:
-            log(f"Wikipedia: could not load the list ({type(error).__name__}), will retry next run")
+            detail = (f"{error.response.status_code} from {error.request.url}"
+                      if isinstance(error, httpx.HTTPStatusError) else type(error).__name__)
+            log(f"Wikipedia: could not load the list ({detail}), will retry next run")
             return False
         if picked is None:
             log(f"Wikipedia: the list for {day} is not published yet")
