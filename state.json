@@ -1,52 +1,52 @@
 {
  "front_page": [
-  50810194,
+  50810966,
   50807594,
-  50809071,
   50809372,
   50809429,
-  50810265,
+  50809071,
   50805617,
   50807349,
-  50807506,
-  50779353,
+  50808749,
   50810109,
-  50809692,
-  50798828,
-  50800677,
+  50807506,
   50729107,
+  50779353,
+  50798828,
+  50810882,
+  50810194,
+  50800677,
   50807128,
-  50778436,
-  50797973,
   50802204,
-  50775173,
-  50809016,
+  50810573,
+  50765356,
+  50810537,
+  50778436,
   50805459,
   50803268,
+  50775173,
   50782864,
-  50808749,
+  50809692,
   50803168,
-  50796504,
-  50797510,
-  50800830,
-  50783076
+  50809016,
+  50796504
  ],
  "spend_usd": {
-  "2026-12-08": 0.923373
+  "2026-12-08": 1.963853
  },
  "stories": {
   "50729107": {
    "article_status": "full",
-   "best_rank": 15,
+   "best_rank": 11,
    "by": "surprisetalk",
-   "comments": 5,
+   "comments": 6,
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50729107",
    "id": 50729107,
    "image": "https://unsung.aresluna.org/_media/system-settings-and-its-last-mile-problem/ogimage.jpg",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 17,
+   "score": 30,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger says macOS System Settings leaves users unsure where they are",
@@ -64,6 +64,61 @@
    "time": 1796220016,
    "title": "System Settings and its last mile problem",
    "url": "https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/"
+  },
+  "50765356": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "birdculture",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50765356",
+   "id": 50765356,
+   "image": "https://kyle.cascade.family/uploads/2026-11-28-solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/grafana-one-billion-connections.thumb.png",
+   "last_seen": 1796751338.1275897,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 12,
+   "summary": {
+    "article_type": "other",
+    "headline": "Programmer holds one billion open connections on a 16 GB laptop",
+    "links": [
+     {
+      "text": "TCP",
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+     },
+     {
+      "text": "hash table",
+      "title": "Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+     },
+     {
+      "text": "SYN cookies",
+      "title": "SYN cookies",
+      "url": "https://en.wikipedia.org/wiki/SYN_cookies"
+     },
+     {
+      "text": "Server-Sent Events",
+      "title": "Server-sent events",
+      "url": "https://en.wikipedia.org/wiki/Server-sent_events"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, programmer Kyle describes how he kept about one billion network connections open at once on a laptop. The machine has 16 GB of memory and a gigabit network card.",
+     "The standard Linux kernel uses about 4 KB per idle connection, which would need about 4 TB of memory, he writes. He bypassed the kernel and wrote his own TCP handling, storing about 13.4 bytes per connection. TCP is the protocol that carries most internet traffic. He used a hash table, a structure for fast lookups, where a record's position encodes most of the client's address. SYN cookies, which encode connection setup data in a number the client sends back, removed the need to store handshake state.",
+     "In a test over a real gigabit link, 1,018,637,006 simulated clients connected, using 12.54 GiB of server memory. After 17 hours, 70,205 connections had been dropped by mistake. The server pushes weather alerts by county using Server-Sent Events, a way for servers to stream updates to clients. It does not support encryption."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796411287,
+   "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+   "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/"
   },
   "50767286": {
    "article_status": "full",
@@ -191,14 +246,14 @@
    "article_status": "full",
    "best_rank": 14,
    "by": "dbspin",
-   "comments": 9,
+   "comments": 10,
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50775173",
    "id": 50775173,
    "image": "https://garethstack.wordpress.com/wp-content/uploads/2026/12/ladies.webp",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 51,
+   "score": 54,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger reviews 1994 book on Dublin's Kasbah brothel",
@@ -227,7 +282,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "mheilemann",
-   "comments": 25,
+   "comments": 27,
    "discussion": {
     "additions": [
      "A commenter says a tool called CryoFlux reads the raw magnetic signal from a disk and is a better choice for damaged floppies. Another says the Greaseweazle and Flashfloppy projects are still used to repair and archive old machinery and game disks.",
@@ -260,9 +315,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50778436",
    "id": 50778436,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 50,
+   "score": 53,
    "summary": {
     "article_type": "other",
     "headline": "Archivist repairs old Apple II floppy images by voting across repeated reads",
@@ -296,14 +351,47 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "rendx",
-   "comments": 3,
-   "fetch_attempts": 2,
+   "comments": 5,
+   "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50779353",
    "id": 50779353,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 44,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 47,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers use unused telecom fiber to track rats in a Chinese tunnel",
+    "links": [
+     {
+      "text": "distributed acoustic sensing",
+      "title": "Distributed acoustic sensing",
+      "url": "https://en.wikipedia.org/wiki/Distributed_acoustic_sensing"
+     },
+     {
+      "text": "dark fiber",
+      "title": "Dark fibre",
+      "url": "https://en.wikipedia.org/wiki/Dark_fibre"
+     },
+     {
+      "text": "Norway rats",
+      "title": "Brown rat",
+      "url": "https://en.wikipedia.org/wiki/Brown_rat"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers in China turned an unused strand of a working telecommunications cable into thousands of vibration sensors and used it to track Norway rats. The work appeared in Communications Earth & Environment on November 24, 2025.",
+     "The team, including Bin Shi of Nanjing University's institute in Suzhou, used distributed acoustic sensing, which detects vibrations along an optical fiber. The strand was \"dark fiber\", a fiber laid but not carrying data. The study covered a 20-kilometer section of cable, split into 1,998 sensing channels. It focused on an 810-meter stretch inside an inaccessible urban tunnel over 39 days in 2021. Video of rats entering through a drainage pipe confirmed the source of the signals.",
+     "The authors report that the rats were active at night with two peaks. High wind, cloud cover and temperatures above the range rats find comfortable reduced that activity. The system also recorded individual rats' strides and chases between two animals, including moments when the pursuer and the pursued swapped roles."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
    "time": 1796515072,
    "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
    "url": "https://www.nature.com/articles/s43247-025-02904-y"
@@ -312,14 +400,46 @@
    "article_status": "unavailable",
    "best_rank": 20,
    "by": "_samt_",
-   "comments": 20,
-   "fetch_attempts": 2,
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used Lua as a World of Warcraft add-on reports past speed problems with the language. They say they once wished Lua could run as fast as C.",
+     "The developer says the compiler targets C++ and plans a way to call C++ code directly, so no separate interface layer is needed.",
+     "The developer says a Mandelbrot fractal demo builds to a desktop app of about 450 kilobytes with no extra libraries or interpreter. They say unused standard modules can be left out to shrink programs further."
+    ],
+    "comment_count": 22,
+    "comments_read": 21,
+    "disagreement": "One commenter notes that LuaJIT is still much faster in some cases. They suggest this is because LuaJIT can use runtime information, which ahead-of-time compilers cannot.",
+    "links": [
+     {
+      "label": "Project benchmarks comparing the compiler with Lua 5.5 and LuaJIT",
+      "url": "https://github.com/samyeyo/clx/blob/main/doc/benchmarks.md"
+     },
+     {
+      "label": "Luau, a Lua variant from Roblox, suggested for comparison",
+      "url": "https://github.com/luau-lang/luau"
+     },
+     {
+      "label": "Mech benchmark page that includes the compiler and Luau",
+      "url": "https://mech-lang.org/benchmarks/#s=2.N4IgjCBcIDYK4EMA08EFoDGMAeLECsBLAFzwTjLjSOJCRACYpZEzMcya7wBOKUJtFRssuVF3oBWZgBZuGZgAZuAE2YR6AW2apuAO3XcA9jsQgAvvQXRl5oA"
+     }
+    ],
+    "main_view": "Most commenters are interested in the project as a way to make Lua faster and easier to ship as standalone programs. Several say they wish they had this earlier, and some compare its speed with LuaJIT, a faster Lua runtime.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50782864",
    "id": 50782864,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
    "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 71,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 76,
    "time": 1796554902,
    "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
    "url": null
@@ -405,7 +525,7 @@
    "article_status": "full",
    "best_rank": 22,
    "by": "nonethewiser",
-   "comments": 412,
+   "comments": 416,
    "discussion": {
     "additions": [
      "A commenter who says they are a priest with no coding background built an online liturgy missal with AI. They say their knowledge of the liturgy mattered more than their technical skill.",
@@ -434,9 +554,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50796504",
    "id": 50796504,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 456,
+   "score": 464,
    "summary": {
     "article_type": "opinion",
     "headline": "Hacker News user argues skill with AI tools barely matters",
@@ -630,9 +750,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50798828",
    "id": 50798828,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 1216,
+   "score": 1224,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News reader completes maths master's after six years of hobby study",
@@ -846,9 +966,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50800677",
    "id": 50800677,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 724,
+   "score": 730,
    "summary": {
     "article_type": "release",
     "headline": "Linux flaw lets ordinary users seize other programs' TCP ports",
@@ -962,10 +1082,10 @@
    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
   },
   "50802204": {
-   "article_status": "unavailable",
+   "article_status": "full",
    "best_rank": 16,
    "by": "magoghm",
-   "comments": 558,
+   "comments": 572,
    "discussion": {
     "additions": [
      "A commenter who says they follow the field notes that the result is a claim, with proofs still being checked. Another says a Lean proof file in the release contained no actual proofs.",
@@ -995,13 +1115,57 @@
     "problems": [],
     "unchecked": false
    },
-   "fetch_attempts": 2,
+   "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50802204",
    "id": 50802204,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "no_summary_reason": "Article not accessible (site blocks automated readers)",
-   "score": 577,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "reader_version": 2,
+   "score": 600,
+   "summary": {
+    "article_type": "other",
+    "headline": "Mathematician Levent Alpöge says he proved the abc conjecture using Claude",
+    "links": [
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     },
+     {
+      "text": "abc conjecture",
+      "title": "Abc conjecture",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+     },
+     {
+      "text": "Roth's theorem",
+      "title": "Roth's theorem",
+      "url": "https://en.wikipedia.org/wiki/Roth's_theorem"
+     },
+     {
+      "text": "Mordell's conjecture",
+      "title": "Faltings' theorem",
+      "url": "https://en.wikipedia.org/wiki/Faltings'_theorem"
+     },
+     {
+      "text": "Vojta's conjecture",
+      "title": "Vojta's conjecture",
+      "url": "https://en.wikipedia.org/wiki/Vojta's_conjecture"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mathematician Levent Alpöge says he and an unnamed colleague have obtained proofs of several long-standing conjectures in number theory, relying \"heavily heavily\" on Claude, an AI model.",
+     "In a short post on X dated December 7, 2026, Alpöge lists the abc conjecture, a claim linking the prime factors of sums of whole numbers. He says his version holds over number fields, is uniform and is \"optimal to first order\", and also covers Szpiro's conjecture.",
+     "He also claims effective versions of Roth's theorem, about how closely fractions can approximate irrational numbers, and of Mordell's conjecture, about rational points on curves. The list includes Vojta's conjecture, a broad framework that implies many such results.",
+     "Alpöge writes that the work came \"a couple days after grh\", an apparent reference to the generalized Riemann hypothesis. The post does not include a paper or details of the proofs, and the colleague's name has not been released."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
    "time": 1796686446,
    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
    "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
@@ -1010,7 +1174,7 @@
    "article_status": "full",
    "best_rank": 21,
    "by": "mtlynch",
-   "comments": 49,
+   "comments": 50,
    "discussion": {
     "additions": [
      "A commenter who says they had to manage a shared Windows PC reports that a Zoom update task kept running for another user. That task later triggered a warning during an online proctored exam.",
@@ -1043,9 +1207,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50803168",
    "id": 50803168,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 295,
+   "score": 302,
    "summary": {
     "article_type": "opinion",
     "headline": "Researcher reports unpatched Zoom video codec flaw, says fix refused",
@@ -1088,7 +1252,7 @@
    "article_status": "full",
    "best_rank": 19,
    "by": "wglb",
-   "comments": 195,
+   "comments": 203,
    "discussion": {
     "additions": [
      "A commenter who says they once worked at a large insurer says the company runs many old mainframe systems that date back decades. They say such systems are hard to update quickly.",
@@ -1109,9 +1273,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50803268",
    "id": 50803268,
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 333,
+   "score": 337,
    "summary": {
     "article_type": "news",
     "headline": "Allstate CEO says week-long systems outage was a deliberate shutdown",
@@ -1211,14 +1375,35 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "Naracion",
-   "comments": 19,
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter explains that frozen means the model's internal settings are fixed and not retrained, and that the project downloaded an existing Qwen model from Hugging Face without changing it.",
+     "A commenter who says they tried the demo found it produced only a few free images before asking for payment. They said the results were far from the project's sample images.",
+     "Commenters note the model handles 512 by 512 pixel images and English-only prompts, a size that early Stable Diffusion also used in 2022."
+    ],
+    "comment_count": 21,
+    "comments_read": 21,
+    "disagreement": "One commenter says the images are coherent and that the demo is simply limited, not broken. Another says the speed, about 78 milliseconds on a top-end Nvidia H200 chip, is a real step forward.",
+    "links": [
+     {
+      "label": "SDXL Turbo, a fast image generator from 2023 that a commenter compares against",
+      "url": "https://huggingface.co/stabilityai/sdxl-turbo"
+     }
+    ],
+    "main_view": "Most commenters doubt the model's speed and quality claims hold up in practice. Several say the free demo output looks worse than older fast image tools, and one says the published benchmark scores trail a rival model it was compared against.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50805459",
    "id": 50805459,
    "image": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 131,
+   "score": 134,
    "summary": {
     "article_type": "paper",
     "headline": "Researchers generate a 512-pixel image in one pass with a frozen model",
@@ -1247,7 +1432,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "throwAwayXYZ69",
-   "comments": 179,
+   "comments": 183,
    "discussion": {
     "additions": [
      "A commenter who says they worked with a company hiring juniors says that new hires with no experience move faster, but often miss problems that experienced staff would catch.",
@@ -1276,9 +1461,9 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50805617",
    "id": 50805617,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 1086,
+   "score": 1139,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer who asked Hacker News for help in 2016 reports back",
@@ -1307,7 +1492,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "DeepLogin",
-   "comments": 150,
+   "comments": 163,
    "discussion": {
     "additions": [
      "A commenter who says they moderated and ran early-2000s forums describes forums as hierarchical, with no feeds and no paid tiers. Posts could be followed by email.",
@@ -1337,9 +1522,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807349",
    "id": 50807349,
    "image": "https://staticfiles.warthunder.com/upload/image/0_2026/12_December/Forum/forum_2aad712fc9d8ccdfd9b483820f66c4ed.jpg",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 211,
+   "score": 231,
    "summary": {
     "article_type": "news",
     "headline": "War Thunder closes its official forum and moves players to Discord",
@@ -1375,14 +1560,48 @@
    "by": "danybittel",
    "comments": 19,
    "embed_url": "https://superspl.at/scene/5a0f9818",
-   "fetch_attempts": 2,
+   "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50807506",
    "id": 50807506,
    "image": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5a0f9818/v1/xl.webp",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 101,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 111,
+   "summary": {
+    "article_type": "other",
+    "headline": "Photographer posts 3D Gaussian splat model of a blue morpho butterfly",
+    "links": [
+     {
+      "text": "Gaussian splat",
+      "title": "Gaussian splatting",
+      "url": "https://en.wikipedia.org/wiki/Gaussian_splatting"
+     },
+     {
+      "text": "focus stacking",
+      "title": "Focus stacking",
+      "url": "https://en.wikipedia.org/wiki/Focus_stacking"
+     },
+     {
+      "text": "Morpho didius",
+      "title": "Morpho didius",
+      "url": "https://en.wikipedia.org/wiki/Morpho_didius"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A user named danylyon has published a 3D model of a blue morpho butterfly, Morpho didius, on SuperSplat, a website for viewing and sharing 3D scans.",
+     "The model is a Gaussian splat, a 3D scene built from millions of small, blurry colored blobs. The page lists it at 290.93 MB and 4.9 million points.",
+     "According to the description, the butterfly was photographed from 178 angles. Each angle used around 60 images combined by focus stacking, which merges shots focused at different depths into one sharp picture. The stacking was done in OpenFocus, and the model was built in Postshot.",
+     "The creator thanks Chris Bennett for paying for the specimen. Asked in the comments whether the wings' shine had been boosted artificially, the creator said they did some color correction, mainly to lighten the dark areas."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
    "time": 1796734069,
    "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
    "url": "https://superspl.at/scene/5a0f9818"
@@ -1391,7 +1610,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "Arqu",
-   "comments": 232,
+   "comments": 244,
    "discussion": {
     "additions": [
      "A commenter says the company took about three days to tell the public, and that outside security firms often spotted the problem first.",
@@ -1425,9 +1644,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807594",
    "id": 50807594,
    "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 609,
+   "score": 641,
    "summary": {
     "article_type": "news",
     "headline": "HashiCorp investigates suspected intrusion into its software build systems",
@@ -1469,15 +1688,36 @@
   },
   "50808749": {
    "article_status": "full",
-   "best_rank": 25,
+   "best_rank": 8,
    "by": "allanmacgregor",
-   "comments": 16,
+   "comments": 48,
+   "discussion": {
+    "additions": [
+     "A commenter who says they burned out six years ago says separating their identity from their job helped them recover.",
+     "A commenter who says they work in retail describes a manual process at a neighbor's job, and says building tools for local people has renewed their interest in work.",
+     "A commenter who says they have worked in software for twenty years says the pressure to keep up with trends is a personal habit, not a fact of the industry."
+    ],
+    "comment_count": 48,
+    "comments_read": 47,
+    "disagreement": "One commenter argues the burnout is not about the technology at all, but about personal expectations, and says developers should stop chasing trends even if it hurts their careers. Another says the fear about AI is partly inflated by companies selling products.",
+    "links": [
+     {
+      "label": "Link a commenter cited as an example of AI hype from companies",
+      "url": "https://news.ycombinator.com/item?id=50772169"
+     }
+    ],
+    "main_view": "Most commenters advise stepping back from work and screens, with exercise, time outdoors, and offline hobbies suggested again and again. Several say the sense of being replaced by AI and the flood of AI-made apps are the real source of the strain.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50808749",
    "id": 50808749,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 32,
+   "score": 115,
    "summary": {
     "article_type": "other",
     "headline": "Developer says AI coding tools have left them burned out",
@@ -1508,10 +1748,10 @@
    "url": null
   },
   "50809016": {
-   "article_status": "unavailable",
+   "article_status": "full",
    "best_rank": 21,
    "by": "mfrw",
-   "comments": 21,
+   "comments": 28,
    "discussion": {
     "additions": [
      "A commenter who says they have a Netflix plan with ads, bundled with their internet provider, says they tune out during frequent ad breaks. They then miss part of the show.",
@@ -1527,13 +1767,31 @@
     "problems": [],
     "unchecked": false
    },
-   "fetch_attempts": 2,
+   "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50809016",
    "id": 50809016,
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "no_summary_reason": "Article not accessible (paywall or access blocked)",
-   "score": 14,
+   "read_via": "feed",
+   "read_via_url": "https://netflixtechblog.com/feed",
+   "reader_version": 2,
+   "score": 17,
+   "summary": {
+    "article_type": "other",
+    "headline": "Netflix explains how it measures whether its ads change viewer behavior",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Netflix uses a \"ghost ads\" system to measure how much its ads change what viewers think and do, three of its engineers write in a company blog post.",
+     "The method splits viewers into two groups. For the control group, the ad still competes in the live auction, the automated process that picks which ad to show. If it wins, Netflix withholds it, shows the runner-up ad, and records a \"ghost impression\". This identifies people who would have seen the ad, so they can be compared fairly with people who actually saw it.",
+     "Netflix uses the results in two products. Brand Lift surveys viewers about their awareness and opinion of a brand, then reweights the answers to correct for who chose to respond. Conversion Lift tracks actions such as purchases or app downloads, using data advertisers send to Netflix.",
+     "According to the post, the ads tier reaches over 250 million monthly active viewers as of mid-2026. Ghost ads launched in the fourth quarter of 2025."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
    "time": 1796741102,
    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
    "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"
@@ -1542,33 +1800,33 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "encyclopedism",
-   "comments": 135,
+   "comments": 188,
    "discussion": {
     "additions": [
-     "A commenter notes that Knuth's talk is about his use of Claude, an AI model, and that the talk does not discuss other AI tools such as GPT or Gemini. Another says that Knuth's talk last year mentioned only Copilot.",
-     "A commenter says that the live stream of the talk is now private, and that Stanford has not yet posted an edited version.",
-     "A commenter says some reporters may have asked an AI model to make error reports to Knuth without knowing who he was."
+     "A commenter reports that the talk was about Claude, the AI model from Anthropic, rather than other AI systems, and that Knuth mentioned Copilot in a previous year's talk.",
+     "According to a secondhand account in the article, an AI agent found a deeper error in one of Knuth's proofs. A scholar replied with a fix that could save the argument.",
+     "A commenter says the video was taken down after it accidentally showed private personal information, and an edited version is expected later."
     ],
-    "comment_count": 51,
-    "comments_read": 34,
-    "disagreement": "One commenter argues the post is simply accurate, since a 90-year-old is near the end of an ordinary life. Another says the post is a fan fiction or dream rather than a real exchange.",
+    "comment_count": 188,
+    "comments_read": 73,
+    "disagreement": "Several commenters argue that AI is not the real threat. They say the bigger problem is a few people with great wealth controlling powerful AI, and that AI tools could wipe out human benefit altogether.",
     "links": [
      {
-      "label": "Video of Knuth's recent talk, posted earlier in the thread",
-      "url": "https://www.youtube.com/watch?v=-1AajkwngqM"
+      "label": "Essay Real Programmers Don't Use Pascal, a humorous piece on programmer culture",
+      "url": "https://www.pbm.com/~lindahl/real.programmers.html"
      },
      {
-      "label": "Short story Lena by Sam Hughes, about a brain uploaded to a computer",
+      "label": "Short story Lena by Sam Hughes, about a human brain copied into a computer",
       "url": "https://qntm.org/mmacevedo"
      },
      {
-      "label": "Original blog post",
-      "url": "https://www.oblomovka.com/wp/2026/12/03/donald-knuth-near-the-end/"
+      "label": "Stanford page for Knuth lectures, where a recording may be posted",
+      "url": "https://online.stanford.edu/donald-e-knuth-lectures"
      }
     ],
-    "main_view": "Most commenters say the title overstates things, since Knuth is 90 but not dying. Several see the post as clickbait and say it reads more like a sentimental essay than a news report.",
+    "main_view": "Most commenters say the title is clickbait, since Knuth is 90 and not dying. Many read the story as a mournful tribute to a programmer whose work is being overtaken by AI tools.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -1576,9 +1834,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "id": 50809071,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 218,
+   "score": 270,
    "summary": {
     "article_type": "other",
     "headline": "Donald Knuth says AI now rivals his best graduate student",
@@ -1612,7 +1870,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "esnard",
-   "comments": 44,
+   "comments": 60,
    "discussion": {
     "additions": [
      "A commenter who says they tested R2 earlier this year reports that the metadata layer slows requests well before the stated limits, at about 430 requests per second per bucket.",
@@ -1646,9 +1904,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50809372",
    "id": 50809372,
    "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/og.png?v=18f25958540ef033",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 85,
+   "score": 109,
    "summary": {
     "article_type": "release",
     "headline": "Cloudflare raises R2 standard storage price to $0.0185 per gigabyte",
@@ -1671,7 +1929,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "armcat",
-   "comments": 30,
+   "comments": 37,
    "discussion": {
     "additions": [
      "A commenter says companies may be paying small bonuses to staff who report security flaws, which could explain the rise in public disclosures. This is a guess and no evidence is given.",
@@ -1691,9 +1949,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50809429",
    "id": 50809429,
    "image": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 70,
+   "score": 92,
    "summary": {
     "article_type": "news",
     "headline": "Australia Post says hackers accessed data of about 5 million customers",
@@ -1719,10 +1977,10 @@
    "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html"
   },
   "50809692": {
-   "article_status": "unavailable",
+   "article_status": "full",
    "best_rank": 10,
    "by": "girish_r",
-   "comments": 40,
+   "comments": 62,
    "discussion": {
     "additions": [
      "A commenter who says they have seen checks cashed by authors says the first payments were mailed last month. The money was held by the firm running the payout, not by Anthropic.",
@@ -1748,29 +2006,55 @@
     "problems": [],
     "unchecked": false
    },
-   "fetch_attempts": 2,
+   "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50809692",
    "id": 50809692,
-   "last_seen": 1796748934.3597682,
+   "image": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "no_summary_reason": "Article not accessible (page returned error 429)",
-   "score": 58,
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261208153534/https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "reader_version": 2,
+   "score": 77,
+   "summary": {
+    "article_type": "news",
+    "headline": "Bloomsbury receives first £7.2 million from Anthropic copyright settlement",
+    "links": [
+     {
+      "text": "class action lawsuit",
+      "title": "Class action",
+      "url": "https://en.wikipedia.org/wiki/Class_action"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Bloomsbury, the publisher of Harry Potter, has received an initial £7.2 million payment from its copyright settlement with Anthropic. The artificial intelligence firm agreed to pay $1.5 billion (£1.1 billion) in the United States.",
+     "The class action lawsuit, a case brought on behalf of a large group, was started by novelist Andrea Bartz and other authors. It alleged that Anthropic unlawfully downloaded pirated books to train Claude, its AI chatbot.",
+     "Bloomsbury says it will share the money with its authors and expects further payments in the second half of its financial year.",
+     "The settlement is the largest known copyright payout in US history and the first major resolution among dozens of pending lawsuits against AI companies. More than 91 per cent of the 482,000 covered works have been claimed.",
+     "Bloomsbury also said it has fully repaid the $10 million (£7.5 million) debt from buying academic publisher Rowman & Littlefield. Its shares rose three per cent."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
    "time": 1796744063,
    "title": "Anthropic makes first payment in record £1.1B settlement",
    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
   },
   "50810109": {
    "article_status": "full",
-   "best_rank": 11,
+   "best_rank": 9,
    "by": "sam",
-   "comments": 1,
+   "comments": 10,
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50810109",
    "id": 50810109,
    "image": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria/cover.jpg",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 12,
+   "score": 20,
    "summary": {
     "article_type": "tutorial",
     "headline": "Interactive guide explains how fusion experiments are measured against the Lawson criteria",
@@ -1814,14 +2098,43 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "speckx",
-   "comments": 16,
+   "comments": 63,
+   "discussion": {
+    "additions": [
+     "A commenter who says they use AI coding tools daily reports that such tools often run LibreOffice in the background, headless, meaning without a visible window.",
+     "Another commenter says the original LibreOffice post contains growth data that the news article they read left out.",
+     "One commenter says a mail merge in Writer, the word processor, crashed repeatedly on a standard Linux setup."
+    ],
+    "comment_count": 63,
+    "comments_read": 50,
+    "disagreement": "One commenter says the agent theory does not explain donations, since agents do not give money. Another says the rise may reflect a European push away from US tech, which the commenter doubts will last because European investors back data-heavy companies.",
+    "links": [
+     {
+      "label": "Original LibreOffice announcement with the download and donation figures",
+      "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/"
+     },
+     {
+      "label": "EuroOffice, a European fork of OnlyOffice that a commenter recommends",
+      "url": "https://github.com/Euro-Office"
+     },
+     {
+      "label": "Official LibreOffice version that runs in a web browser",
+      "url": "https://wasm-test.libreoffice.org"
+     }
+    ],
+    "main_view": "Most commenters say the download and donation records are real but may be inflated by AI agents that install LibreOffice to edit documents. Several others say the news mainly reflects people leaving US-based software.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=50810194",
    "id": 50810194,
    "image": "https://gadgeteer.co.za/wp-content/uploads/2026/12/LibreOffice.webp",
-   "last_seen": 1796748934.3597682,
+   "last_seen": 1796751338.1275897,
    "media_checked": true,
-   "score": 89,
+   "score": 221,
    "summary": {
     "article_type": "opinion",
     "headline": "LibreOffice reports record downloads and donations as users leave US tech",
@@ -1848,8 +2161,8 @@
     "unchecked": false
    },
    "time": 1796746291,
-   "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
-   "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/"
+   "title": "Record number of downloads and donations for LibreOffice",
+   "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/"
   },
   "50810265": {
    "article_status": "full",
@@ -1896,7 +2209,651 @@
    "time": 1796746609,
    "title": "The Singularity",
    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16037"
+  },
+  "50810537": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "usrusr",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50810537",
+   "id": 50810537,
+   "last_seen": 1796751338.1275897,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 9,
+   "summary": {
+    "article_type": "other",
+    "headline": "Oceanergy proposes kite-pulled ships that make hydrogen from ocean wind",
+    "links": [
+     {
+      "text": "electrolysis",
+      "title": "Electrolysis of water",
+      "url": "https://en.wikipedia.org/wiki/Electrolysis_of_water"
+     },
+     {
+      "text": "e-fuels",
+      "title": "Electrofuel",
+      "url": "https://en.wikipedia.org/wiki/Electrofuel"
+     },
+     {
+      "text": "capacity factor",
+      "title": "Capacity factor",
+      "url": "https://en.wikipedia.org/wiki/Capacity_factor"
+     },
+     {
+      "text": "exclusive economic zones",
+      "title": "Exclusive economic zone",
+      "url": "https://en.wikipedia.org/wiki/Exclusive_economic_zone"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Oceanergy, a technology company, is developing a ship pulled by a large kite that would produce hydrogen from wind on the open ocean, according to its website.",
+     "The company calls the design the KITE H2 SHIP. A kite flying at altitude, where winds are stronger, pulls the ship and also generates electricity. Underwater turbines turned by the ship's motion produce more power. On board, electrolysis, which splits water into hydrogen and oxygen using electricity, turns that power into hydrogen. The ship stores it as gas or as e-fuels, synthetic fuels made with renewable electricity, and carries it to harbour terminals.",
+     "Oceanergy says the ship would run at a capacity factor, the share of maximum possible output actually produced, of 80 to 90% a year. It says this would let the electrolysers run non-stop at efficiencies above 75%.",
+     "The company says the ships could operate outside exclusive economic zones, the waters national governments control, to avoid depending on other countries' politics."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796747639,
+   "title": "Kite Gas/Fuel Ship",
+   "url": "https://www.oceanergy.com/kite-gas-fuel-ship/"
+  },
+  "50810573": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "rafaelc",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50810573",
+   "id": 50810573,
+   "image": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
+   "last_seen": 1796751338.1275897,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 7,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essayist argues people seek stories to relearn life's deepest lessons",
+    "links": [
+     {
+      "text": "overfitted",
+      "title": "Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay on his blog Experimental History, the author argues that life's deepest lessons are easy to learn but hard to keep. People consume stories to find them again, he writes.",
+     "He describes witnessing a car crash in June and vowing to cherish every moment, then forgetting the vow. He says he has made and broken the same resolution after at least six earlier accidents.",
+     "The author cites neuroscientist Erik Hoel, who argues that dreams and stories stop the mind from becoming \"overfitted\", too tuned to routine experiences to handle surprise. The author goes further, saying people choose stories selectively because they are searching for what he calls the Secrets of Life.",
+     "He argues that endless low-quality entertainment works like ultraprocessed food. He notes that American adults watch 2.5 hours of television a day. His own rules include one screen at a time, news and short videos only on Saturday mornings, and YouTube only for research."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796747772,
+   "title": "Life has seven secrets but I can only remember one at a time",
+   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can"
+  },
+  "50810882": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "iamnothere",
+   "comments": 12,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50810882",
+   "id": 50810882,
+   "image": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp",
+   "last_seen": 1796751338.1275897,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 30,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Thomas Fazi says EU is pushing to make Chat Control permanent",
+    "links": [
+     {
+      "text": "End-to-end encryption",
+      "title": "End-to-end encryption",
+      "url": "https://en.wikipedia.org/wiki/End-to-end_encryption"
+     },
+     {
+      "text": "trilogue",
+      "title": "Trilogue",
+      "url": "https://en.wikipedia.org/wiki/Trilogue"
+     },
+     {
+      "text": "Chat Control",
+      "title": "Regulation to Prevent and Combat Child Sexual Abuse",
+      "url": "https://en.wikipedia.org/wiki/Regulation_to_Prevent_and_Combat_Child_Sexual_Abuse"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an opinion article, writer Thomas Fazi argues that the European Commission and Council want to make Chat Control permanent and broader. Chat Control is an EU rule allowing mass scanning of private messages.",
+     "The rule, adopted as a temporary measure in 2021 and extended several times, lets providers voluntarily scan communications for child sexual abuse material. According to a leaked draft deal cited by Fazi, an independent authority could order scanning of all users' messages without a court order. End-to-end encryption, which lets only sender and recipient read messages, would be excluded. Client-side scanning, which checks messages on the device before encryption, would not be ruled out.",
+     "Fazi says the European Parliament rejected such scanning in 2023, and the Council's own lawyers called it indiscriminate surveillance. He cites Swiss federal police estimates that about 80 per cent of machine-flagged content is not illegal.",
+     "He writes that a trilogue, a closed-door negotiation among the three EU institutions, was set for December 8."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796749181,
+   "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+  },
+  "50810966": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "ollin",
+   "comments": 40,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested it on a zipper merge traffic diagram reports the result made sense, unlike earlier models that drew cars crashing and driving into ditches.",
+     "A commenter says local open-weight image models can produce photo-like results, but need a strong graphics card, with about 10 gigabytes of graphics memory recommended.",
+     "Commenters note that the model does not reliably make true pixel art, which uses a fixed grid and small color palette, without extra post-processing tools."
+    ],
+    "comment_count": 40,
+    "comments_read": 39,
+    "disagreement": "One commenter argues that the layer feature is misleading, because the model only guesses what was hidden behind each object rather than revealing it. Another says the new model is hard to tell apart from the previous version for photo realism.",
+    "links": [
+     {
+      "label": "Krea 2 open-source image model, cited as a local photorealism option",
+      "url": "https://www.krea.ai/krea-2-open-source"
+     },
+     {
+      "label": "MOSS-Image open-weight model code on GitHub",
+      "url": "https://github.com/OpenMOSS/MOSS-Image"
+     },
+     {
+      "label": "Gist with the zipper merge test image and prompt",
+      "url": "https://gist.github.com/scottlamb/69c5b19562966f28f980cb8b4126b181"
+     }
+    ],
+    "main_view": "Most commenters say the new model is a clear step up, especially for diagrams and technical images that used to come out garbled. Several praise its handling of layers and 3D side-by-side images, while others worry that realistic fakes are getting harder to spot.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=50810966",
+   "id": 50810966,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "last_seen": 1796751338.1275897,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 112,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google releases Nano Banana 3 image model with layer-based editing",
+    "links": [
+     {
+      "text": "hex codes",
+      "title": "Web colors",
+      "url": "https://en.wikipedia.org/wiki/Web_colors"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     },
+     {
+      "text": "SVG",
+      "title": "SVG",
+      "url": "https://en.wikipedia.org/wiki/SVG"
+     },
+     {
+      "text": "SynthID",
+      "title": "AI watermarking",
+      "url": "https://en.wikipedia.org/wiki/AI_watermarking"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has released Nano Banana 3, a new version of its AI image model, which the company says gives users more precise control over editing pictures.",
+     "The model can pick out individual objects in an image from a tap, a doodle or a text description, and edit one while leaving the rest untouched. It can also split a flat image into separate layers for background, objects and text, filling in what was hidden behind each piece. Users can recolor objects with exact hex codes, a numeric way of naming colors, and make backgrounds transparent.",
+     "Through its API, the interface developers use to connect software, the model can produce SVG files, a vector format where text stays editable. Google says images come out at 1K and 2K resolution and can be upscaled to 8K.",
+     "Every image carries SynthID, Google's invisible watermark marking AI-made content. Integrations are rolling out in Adobe, Figma Weave, Comfy and Unreal Engine, and the model is available in the Gemini app and Google Search."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796749435,
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
   }
  },
- "wikipedia": {}
+ "wikipedia": {
+  "2026-12-07": {
+   "articles": [
+    {
+     "description": "2026 killing in Brooklyn, New York",
+     "desktop_share": 0.2644298479918411,
+     "extract": "On the night of November 25, 2026, Jacky Jie Cai Liang, a 42-year-old Chinese citizen and chef who moved to New York City in 2022 was murdered by three Black adolescents while riding the New York City Subway. He suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, nine days after the attack.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Killing_of_Jacky_Jie_Cai_Liang",
+     "raw_rank": 4,
+     "summary": {
+      "about": "Liang was a 42-year-old Chinese citizen and chef who moved to New York City in 2022. He was attacked on the night of November 25, 2026, while riding the New York City Subway. He suffered severe blunt force injuries to the head and died at Maimonides Medical Center in Brooklyn.",
+      "confidence": "clear",
+      "headline": "Brooklyn chef dies nine days after subway attack by teens",
+      "links": [
+       {
+        "text": "New York City Subway",
+        "title": "New York City Subway",
+        "url": "https://en.wikipedia.org/wiki/New_York_City_Subway"
+       },
+       {
+        "text": "Maimonides Medical Center",
+        "title": "Maimonides Medical Center",
+        "url": "https://en.wikipedia.org/wiki/Maimonides_Medical_Center"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "WABC-TV (ABC7 New York)",
+        "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/"
+       }
+      ],
+      "unchecked": false,
+      "why": "Jacky Jie Cai Liang died on Friday, December 4, nine days after a confrontation with a group of teenagers. The encounter took place on a D train and subway platform, the Brooklyn district attorney's office said, according to WABC-TV. Prosecutors said they would seek upgraded charges against one defendant once the death is ruled a homicide. Images of the beating also circulated in the days after his death."
+     },
+     "title": "Killing of Jacky Jie Cai Liang",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+     "views": 164728
+    },
+    {
+     "description": "2026 Indian film by Laxman Utekar",
+     "desktop_share": 0.099457786596285,
+     "extract": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha Kapoor in the titular role as the Tamasha and Lavani artist Vithabai Bhau Mang Narayangaonkar, alongside Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan and Anant Joshi.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Eetha",
+     "raw_rank": 5,
+     "summary": {
+      "about": "Eetha is a Hindi-language musical biopic directed by Laxman Utekar and produced by Maddock Films and Kathputli Creations. Shraddha Kapoor plays Vithabai Bhau Mang Narayangaonkar, a performer of Tamasha and Lavani. Tamasha is a form of Marathi folk theatre, and Lavani is the song and dance style often performed within it. Randeep Hooda and Mohammed Zeeshan Ayyub also star.",
+      "confidence": "clear",
+      "headline": "Shraddha Kapoor biopic posts strong first weekend at Indian box office",
+      "links": [
+       {
+        "text": "Tamasha",
+        "title": "Tamasha",
+        "url": "https://en.wikipedia.org/wiki/Tamasha"
+       },
+       {
+        "text": "Lavani",
+        "title": "Lavani",
+        "url": "https://en.wikipedia.org/wiki/Lavani"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Outlook India",
+        "url": "https://www.outlookindia.com/art-entertainment/eetha-box-office-day-3-shraddha-kapoors-film-earns-28-crore-net-outpaces-salman-khans-maatrubhumi"
+       }
+      ],
+      "unchecked": false,
+      "why": "Eetha opened in Indian cinemas on Friday, December 4, the same day as Salman Khan's war drama Maatrubhumi. Outlook India reported on December 7 that the film earned 13 crore rupees net on Sunday, citing the tracker Sacnilk. That brought its domestic gross to 34.55 crore rupees and kept it ahead of Maatrubhumi over the opening weekend."
+     },
+     "title": "Eetha",
+     "url": "https://en.wikipedia.org/wiki/Eetha",
+     "views": 160269
+    },
+    {
+     "description": "Indian film by Nitesh Tiwari",
+     "desktop_share": 0.10223351226993865,
+     "extract": "\n\nRamayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Ramayana_(2026_film)",
+     "raw_rank": 6,
+     "summary": {
+      "about": "Ramayana is a 2026 Hindi-language mythological film directed by Nitesh Tiwari and produced by Namit Malhotra and Yash. It is based on Valmiki's Hindu epic and is the first of two parts. It follows Prince Rama from childhood to his 14-year exile. Ranbir Kapoor, Yash and Sai Pallavi lead the cast.",
+      "confidence": "likely",
+      "headline": "Ramayana nears ₹2,000 crore worldwide in fifth week in cinemas",
+      "links": [
+       {
+        "text": "crore",
+        "title": "Crore",
+        "url": "https://en.wikipedia.org/wiki/Crore"
+       },
+       {
+        "text": "Valmiki's Hindu epic",
+        "title": "Ramayana",
+        "url": "https://en.wikipedia.org/wiki/Ramayana"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Business Today",
+        "url": "https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-collection-day-33-ranbir-kapoors-film-nears-rs2000-crore-worldwide-as-eetha-wins-monday-test-over-maatrubhumi-571766-2026-12-08"
+       }
+      ],
+      "unchecked": false,
+      "why": "Interest followed reports on the film's box office takings. On Monday, 7 December, its 33rd day in cinemas, Business Today reported that it was close to ₹2,000 crore (about 20 billion rupees) worldwide. According to the report, its net takings from the Hindi version had reached ₹806.05 crore. No single new event explains the views that day, but readers were following the film's box office run."
+     },
+     "title": "Ramayana (2026 film)",
+     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+     "views": 146048
+    },
+    {
+     "description": "2026 Indian film by Apoorva Lakhia",
+     "desktop_share": 0.10592636067289403,
+     "extract": "Maatrubhumi: May War Rest in Peace,, is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw and Prashant Tamang in his final film appearance following his death in January 2026.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/f/f0/Maatrubhumi_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Maatrubhumi:_May_War_Rest_in_Peace",
+     "raw_rank": 8,
+     "summary": {
+      "about": "Maatrubhumi: May War Rest in Peace is a Hindi-language war film from 2026. Apoorva Lakhia directed it, and Salman Khan produced it through his company, Salman Khan Films. Khan plays the lead, with Chitrangada Singh and Anoop Bikram Shahi in the cast. It is the last film appearance of singer and actor Prashant Tamang, who died in January 2026.",
+      "confidence": "likely",
+      "headline": "Salman Khan war film opens in cinemas on December 4",
+      "links": [
+       {
+        "text": "Salman Khan",
+        "title": "Salman Khan",
+        "url": "https://en.wikipedia.org/wiki/Salman_Khan"
+       },
+       {
+        "text": "Prashant Tamang",
+        "title": "Prashant Tamang",
+        "url": "https://en.wikipedia.org/wiki/Prashant_Tamang"
+       },
+       {
+        "text": "war film",
+        "title": "War film",
+        "url": "https://en.wikipedia.org/wiki/War_film"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
+       }
+      ],
+      "unchecked": false,
+      "why": "The film came out in cinemas on 4 December 2026, according to its Wikipedia article. December 7 was the first Monday after its opening weekend, and readers usually look up new releases then. I found no news report that explains the spike on that exact day."
+     },
+     "title": "Maatrubhumi: May War Rest in Peace",
+     "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+     "views": 141419
+    },
+    {
+     "description": "American mass murderer and Army officer (1970–2026)",
+     "desktop_share": 0.23946872686491677,
+     "extract": "Nidal Malik Hasan was an American mass murderer and U.S. Army officer who perpetrated the 2009 Fort Hood shooting, where he killed 13 people and wounded 32 others. At the time of the shooting, he was a psychiatrist in the U.S. Army Medical Corps with the rank of major.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/330px-Nidal_Hasan%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Nidal_Hasan",
+     "raw_rank": 9,
+     "summary": {
+      "about": "Hasan was a U.S. Army officer who carried out the 2009 Fort Hood shooting. He killed 13 people and wounded 32 others. At the time he was a psychiatrist in the Army Medical Corps with the rank of major. Fort Hood is a large Army base in Texas.",
+      "confidence": "clear",
+      "headline": "Army executes Fort Hood gunman by firing squad",
+      "links": [
+       {
+        "text": "2009 Fort Hood shooting",
+        "title": "2009 Fort Hood shooting",
+        "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+       },
+       {
+        "text": "firing squad",
+        "title": "Execution by firing squad",
+        "url": "https://en.wikipedia.org/wiki/Execution_by_firing_squad"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+       }
+      ],
+      "unchecked": false,
+      "why": "The U.S. Army executed Nidal Hasan, 56, by firing squad at Fort Hood, Texas, on Saturday, December 5, CNBC reported. The U.S. Supreme Court had denied his request to halt the execution. According to CNBC, it was the U.S. military's first execution by firing squad since 1945. A military court sentenced him to death in 2013."
+     },
+     "title": "Nidal Hasan",
+     "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+     "views": 136427
+    },
+    {
+     "description": "Internet top-level domain",
+     "desktop_share": 0.016508979996742622,
+     "extract": ".xxx is a sponsored top-level domain (sTLD) intended as a voluntary option for pornographic websites on the Internet. This option enables website operators to establish a web address like example.xxx instead of example.com. The sponsoring organization for .xxx is the International Foundation for Online Responsibility (IFFOR). The domain name registry for .xxx was initially operated by ICM Registry. The board of the Internet Corporation for Assigned Names and Numbers (ICANN), the nonprofit that manages several technical aspects of the Internet including the list of top-level domains, approved the .xxx registry agreement with ICM Registry in March 2011. The first .xxx websites went into operation in April 2011.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dotxxx.png/330px-Dotxxx.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": ".xxx",
+     "raw_rank": 10,
+     "summary": {
+      "about": ".xxx is a sponsored top-level domain, the ending of a web address, meant as a voluntary option for pornographic websites. The International Foundation for Online Responsibility sponsors it. ICM Registry first ran the registry. ICANN, the nonprofit that manages the list of top-level domains, approved it in March 2011, and the first sites went live in April 2011.",
+      "confidence": "unclear",
+      "headline": "No clear news event behind the spike in readers",
+      "links": [
+       {
+        "text": "sponsored top-level domain",
+        "title": "Sponsored top-level domain",
+        "url": "https://en.wikipedia.org/wiki/Sponsored_top-level_domain"
+       },
+       {
+        "text": "ICANN",
+        "title": "ICANN",
+        "url": "https://en.wikipedia.org/wiki/ICANN"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [],
+      "unchecked": false,
+      "why": "No single news event explains the interest on December 7, 2026. A search of domain industry news from that week found no report involving the .xxx domain. The cause of the 135,078 views is unclear."
+     },
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "views": 135078
+    },
+    {
+     "description": "American football player (born 1998)",
+     "desktop_share": 0.15858560997620805,
+     "extract": "Thomas Nicholas DeVito Jr. is an American professional football quarterback for the New England Patriots of the National Football League (NFL). He played his first five seasons of college football with the Syracuse Orange and his last with the Illinois Fighting Illini. DeVito signed with the New York Giants as an undrafted free agent in 2023. He joined the Patriots in 2025. He is known for embracing his Italian heritage and for his nicknames \"Tommy Cutlets\" and \"Tommy Two Chains\".",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tommy_DeVito_Jun_2024.png/330px-Tommy_DeVito_Jun_2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Tommy_DeVito_(American_football)",
+     "raw_rank": 11,
+     "summary": {
+      "about": "Tommy DeVito is a quarterback for the New England Patriots of the National Football League. He played college football at Syracuse and Illinois. He signed with the New York Giants in 2023 as an undrafted free agent, meaning no team picked him in the NFL draft. He joined the Patriots in 2025 and is known by the nickname \"Tommy Cutlets\".",
+      "confidence": "clear",
+      "headline": "DeVito leads Patriots to 26-24 win over Bills",
+      "links": [
+       {
+        "text": "undrafted free agent",
+        "title": "Free agent",
+        "url": "https://en.wikipedia.org/wiki/Free_agent"
+       },
+       {
+        "text": "Drake Maye",
+        "title": "Drake Maye",
+        "url": "https://en.wikipedia.org/wiki/Drake_Maye"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Associated Press via ABC News",
+        "url": "https://abcnews.com/Sports/wireStory/devito-throws-2-td-passes-patriots-stuff-allen-138711860"
+       },
+       {
+        "label": "The Boston Globe",
+        "url": "https://www.bostonglobe.com/2026/12/06/sports/patriots-bills-tommy-devito/"
+       },
+       {
+        "label": "Bleacher Report",
+        "url": "https://bleacherreport.com/articles/25542303-patriots-beat-bills-after-failed-allen-sneak-box-score-stats-highlights-devito-top-players"
+       }
+      ],
+      "unchecked": false,
+      "why": "DeVito threw two touchdown passes as the New England Patriots beat the Buffalo Bills 26-24 on Sunday, December 6, the Associated Press reported. The Boston Globe said he went 19 for 25 for a career-high 265 yards and committed no turnovers. It was his second start in place of the injured Drake Maye. New England held on after its defense stopped Bills quarterback Josh Allen on a fourth-down sneak at the goal line."
+     },
+     "title": "Tommy DeVito (American football)",
+     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+     "views": 134079
+    },
+    {
+     "description": "English singer, songwriter and musician (1945–2026)",
+     "desktop_share": 0.23427007576717432,
+     "extract": "Kevin Michael Godley was an English singer-songwriter, drummer and music video director. He was a singer and drummer of the art rock band 10cc and later was part of collaboration duo Godley & Creme with Lol Creme.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kevin_Godley_%285%C3%976_cropped%29.jpg/330px-Kevin_Godley_%285%C3%976_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Kevin_Godley",
+     "raw_rank": 12,
+     "summary": {
+      "about": "Godley was an English singer, drummer and songwriter. 10cc was formed in Stockport in 1972 and recorded hits such as \"I'm Not in Love\" and \"Rubber Bullets\". He left in 1976 with Lol Creme to work as the duo Godley & Creme. He also directed music videos for acts including The Police, Duran Duran and U2.",
+      "confidence": "clear",
+      "headline": "10cc co-founder Kevin Godley dies aged 81",
+      "links": [
+       {
+        "text": "10cc",
+        "title": "10cc",
+        "url": "https://en.wikipedia.org/wiki/10cc"
+       },
+       {
+        "text": "Godley & Creme",
+        "title": "Godley & Creme",
+        "url": "https://en.wikipedia.org/wiki/Godley_%26_Creme"
+       },
+       {
+        "text": "Lol Creme",
+        "title": "Lol Creme",
+        "url": "https://en.wikipedia.org/wiki/Lol_Creme"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Hot Press",
+        "url": "https://www.hotpress.com/music/founding-member-of-10cc-kevin-godley-dies-aged-81-23172089"
+       }
+      ],
+      "unchecked": false,
+      "why": "Kevin Godley, a founding member of 10cc, has died aged 81, Hot Press reported. He died in Dublin after a brief illness, according to the Irish music magazine. He had lived in County Wicklow since 2008 and is survived by his wife, Sue."
+     },
+     "title": "Kevin Godley",
+     "url": "https://en.wikipedia.org/wiki/Kevin_Godley",
+     "views": 118389
+    },
+    {
+     "description": "",
+     "desktop_share": 0.13372545542320613,
+     "extract": "This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjusted for inflation. However, there is no official tracking of figures and sources publishing data are frequently pressured to increase their estimates.",
+     "image": null,
+     "key": "List_of_highest-grossing_Indian_films",
+     "raw_rank": 13,
+     "summary": {
+      "about": "The Wikipedia list ranks the highest-grossing films made in India by their estimated worldwide box office takings. The figures are not adjusted for inflation. India has no official box office tracking. The article says sources publishing the data often face pressure to raise their estimates. A crore is 10 million rupees.",
+      "confidence": "likely",
+      "headline": "Ramayana passes ₹1,900 crore worldwide, second only to Dangal",
+      "links": [
+       {
+        "text": "crore",
+        "title": "Crore",
+        "url": "https://en.wikipedia.org/wiki/Crore"
+       },
+       {
+        "text": "Dangal",
+        "title": "Dangal (2016 film)",
+        "url": "https://en.wikipedia.org/wiki/Dangal_(2016_film)"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Outlook India",
+        "url": "https://www.outlookindia.com/art-entertainment/ramayana-box-office-day-32-ranbir-kapoors-epic-powers-past-1072-crore-net"
+       },
+       {
+        "label": "Sacnilk",
+        "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_31"
+       },
+       {
+        "label": "The Week",
+        "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html"
+       }
+      ],
+      "unchecked": false,
+      "why": "Nitesh Tiwari's Ramayana: Part 1 became the second Indian film to gross more than ₹1,900 crore worldwide, Outlook India reported on 8 December. Sacnilk put its worldwide gross at ₹1,898.30 crore after 31 days. The film trails only Dangal, which has a lifetime worldwide total of ₹2,070.30 crore, according to The Week. The Week also reported on a planned release in China."
+     },
+     "title": "List of highest-grossing Indian films",
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+     "views": 101499
+    },
+    {
+     "description": "Israeli general and politician (born 1960)",
+     "desktop_share": 0.309443964275425,
+     "extract": "Gadi Eisenkot is an Israeli military officer and politician serving as a member of the Knesset for Yashar. He has also served as the party's leader since its September 2025 founding. He led Yashar in the 2026 Israeli legislative election as the main challenger to Prime Minister Benjamin Netanyahu. From 2023 to 2024, he served as a minister without portfolio in Israel's unity government. As a military officer, he served as the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Gadi_Eisenkot",
+     "raw_rank": 14,
+     "summary": {
+      "about": "Gadi Eisenkot is an Israeli general and politician. He has led the Yashar party since founding it in September 2025. He led the party in the 2026 election as the main challenger to Prime Minister Benjamin Netanyahu. He was chief of staff of the Israel Defense Forces from 2015 to 2019. From 2023 to 2024 he was a minister without portfolio, meaning a cabinet member with no ministry to run.",
+      "confidence": "clear",
+      "headline": "Eisenkot says he has formed a government to replace Netanyahu",
+      "links": [
+       {
+        "text": "Knesset",
+        "title": "Knesset",
+        "url": "https://en.wikipedia.org/wiki/Knesset"
+       },
+       {
+        "text": "confidence vote",
+        "title": "Motion of no confidence",
+        "url": "https://en.wikipedia.org/wiki/Motion_of_no_confidence"
+       },
+       {
+        "text": "minister without portfolio",
+        "title": "Minister without portfolio",
+        "url": "https://en.wikipedia.org/wiki/Minister_without_portfolio"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+       }
+      ],
+      "unchecked": false,
+      "why": "Late on Sunday, December 6, 2026, Eisenkot announced that he had told President Isaac Herzog he had formed a new emergency government, Al Jazeera reported. He had been asked to form a government after the October election. Netanyahu's bloc won 53 of the Knesset's 120 seats in that election, and Eisenkot's opposition bloc won 48. According to Al Jazeera, 46 members had confirmed their support. The seven members of United Torah Judaism had not yet said where they stood. A Knesset confidence vote was still to come."
+     },
+     "title": "Gadi Eisenkot",
+     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+     "views": 86775
+    }
+   ],
+   "day": "2026-12-07"
+  }
+ }
 }
