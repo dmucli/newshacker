@@ -1,39 +1,39 @@
 {
  "front_page": [
   50826306,
+  50828982,
+  50829167,
+  50828791,
   50825254,
   50823377,
-  50828791,
-  50826406,
-  50827884,
   50827147,
+  50827884,
+  50826406,
   50826766,
+  50828804,
   50828344,
+  50829555,
+  50828924,
+  50820868,
   50822639,
   50826435,
-  50828826,
-  50818064,
-  50820868,
-  50818663,
-  50828924,
   50828392,
+  50829799,
+  50829695,
   50774622,
-  50826852,
   50821821,
   50780575,
-  50823019,
-  50828710,
-  50810026,
-  50825328,
-  50813672,
-  50783705,
   50822260,
-  50771154,
-  50825765
+  50830140,
+  50810026,
+  50783705,
+  50820041,
+  50818064,
+  50829150
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
-  "2026-12-09": 7.23601
+  "2026-12-09": 7.834678
  },
  "stories": {
   "50729107": {
@@ -846,7 +846,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "lowdanie",
-   "comments": 27,
+   "comments": 30,
    "discussion": {
     "additions": [
      "A commenter explains that VNP sums a simple checking function over exponentially many hidden inputs, so it counts witnesses instead of only testing whether one exists.",
@@ -932,12 +932,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50774622",
    "id": 50774622,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 99,
+   "score": 111,
    "summary": {
     "article_type": "opinion",
     "headline": "Blog post explains new proof that VP differs from VNP",
@@ -1342,7 +1342,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "azhenley",
-   "comments": 74,
+   "comments": 77,
    "discussion": {
     "additions": [
      "A commenter who says they worked on a shader-based app explains that the GPU runs the same function once for each pixel, all at the same time.",
@@ -1435,12 +1435,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50780575",
    "id": 50780575,
    "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 330,
+   "score": 348,
    "summary": {
     "article_type": "tutorial",
     "headline": "Tutorial ranks shader math in ten levels of difficulty",
@@ -1753,7 +1753,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "Bluestein",
-   "comments": 30,
+   "comments": 32,
    "discussion": {
     "additions": [
      "A commenter says the Arecibo radio telescope in Puerto Rico was built with help from a defense research agency. The commenter says it was used for signals intelligence, the interception of foreign communications, from early on.",
@@ -1845,12 +1845,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50783705",
    "id": 50783705,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 92,
+   "score": 93,
    "summary": {
     "article_type": "other",
     "headline": "Declassified CIA paper describes spying on Soviet radars via the moon",
@@ -4417,9 +4417,65 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "g0xA52A2A",
-   "comments": 20,
+   "comments": 24,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked on HashiCorp Nomad for nearly a decade confirms the author's design choices. Those choices, such as in-memory state and one disk sync per batch, are also used there.",
+     "A commenter describes working around slow pod startup by running many jobs inside each pod, which they say was the only practical fix in their past jobs.",
+     "A commenter says Kubernetes is best understood as a web API in front of a simple database of named records. Running containers is only one built-in use of that API."
+    ],
+    "comment_count": 24,
+    "comments_read": 21,
+    "disagreement": "One commenter argues the write load is small. They say 100,000 writes per second is within reach of a single fast solid-state drive, so disk speed is not the real limit. Another says the gains come from specializing the system, not from swapping the database, and that FoundationDB would not by itself deliver them.",
+    "links": [
+     {
+      "label": "Original article section on cloud quota limits",
+      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/#:~:text=I%20couldn%E2%80%99t%20convince%20GCP%20to%20up%20my%20quota%20on%20a%20new%20account"
+     },
+     {
+      "label": "Karavel project repository, stating no Kubernetes component is forked",
+      "url": "https://github.com/solarkennedy/karavel#:~:text=No%20Kubernetes%20component%20is%20forked"
+     },
+     {
+      "label": "Write-up on replacing ClickHouse Keeper with a faster store",
+      "url": "https://github.com/danthegoodman1/BigHouse/blob/40fd35bde6a649aced8054cf54e1b95c5f15a19a/KEEPER.md"
+     }
+    ],
+    "main_view": "Most commenters praise the author's design for scaling Kubernetes to one million nodes, mainly because it keeps objects in memory and avoids repeated conversion of data formats. Several say the same ideas appear in HashiCorp's Nomad scheduler.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé près de dix ans sur Nomad de HashiCorp, confirme les choix de conception de l'auteur. Ces choix, comme l'état conservé en mémoire et une seule synchronisation disque par lot, y sont aussi appliqués.",
+      "Un commentateur explique avoir contourné la lenteur de démarrage des pods en exécutant de nombreuses tâches dans chaque pod. C'était selon lui la seule solution pratique dans ses emplois précédents.",
+      "Un commentateur estime que Kubernetes se comprend mieux comme une API web placée devant une simple base de données d'enregistrements nommés. L'exécution de conteneurs n'est qu'un des usages intégrés de cette API."
+     ],
+     "disagreement": "Un commentateur juge la charge d'écriture modeste. Selon lui, 100 000 écritures par seconde sont à la portée d'un seul SSD rapide, et la vitesse du disque n'est donc pas la vraie limite. Un autre affirme que les gains viennent de la spécialisation du système, non du changement de base de données. FoundationDB ne les apporterait pas à elle seule, selon lui.",
+     "links": [
+      {
+       "label": "Section de l'article original sur les limites de quotas dans le cloud",
+       "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/#:~:text=I%20couldn%E2%80%99t%20convince%20GCP%20to%20up%20my%20quota%20on%20a%20new%20account"
+      },
+      {
+       "label": "Dépôt du projet Karavel, qui précise qu'aucun composant de Kubernetes n'est dérivé",
+       "url": "https://github.com/solarkennedy/karavel#:~:text=No%20Kubernetes%20component%20is%20forked"
+      },
+      {
+       "label": "Article sur le remplacement de ClickHouse Keeper par un stockage plus rapide",
+       "url": "https://github.com/danthegoodman1/BigHouse/blob/40fd35bde6a649aced8054cf54e1b95c5f15a19a/KEEPER.md"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent la conception proposée par l'auteur pour faire fonctionner Kubernetes sur un million de nœuds. Ils citent surtout le maintien des objets en mémoire et l'absence de conversions répétées entre formats de données. Plusieurs estiment que les mêmes idées se retrouvent dans Nomad, l'ordonnanceur de HashiCorp.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "6b013f7fb6d6",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un développeur réécrit le cœur de Kubernetes pour lancer 16 000 conteneurs par seconde",
      "links": [
@@ -4453,12 +4509,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50810026",
    "id": 50810026,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 66,
+   "score": 75,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer rebuilds Kubernetes core to launch 16,000 software containers per second",
@@ -7064,7 +7120,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "droidjj",
-   "comments": 205,
+   "comments": 206,
    "discussion": {
     "additions": [
      "A commenter who says they are building a similar tool for C notes that C is easier to model formally than some expect. Hardware and assembly links make full proofs hard, though.",
@@ -7157,12 +7213,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818064",
    "id": 50818064,
    "image": "https://opengraph.githubassets.com/1/google/anneal",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 723,
+   "score": 740,
    "summary": {
     "article_type": "release",
     "headline": "Google project Anneal aims to prove unsafe Rust code correct",
@@ -7714,28 +7770,33 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "theanonymousone",
-   "comments": 62,
+   "comments": 82,
    "discussion": {
     "additions": [
-     "A commenter says Main Character Syndrome is a lack of empathy, meaning a failure to see other people as fully real. Another replies that people with the trait still see others as background figures in their own story.",
-     "A commenter notes that main characters in many games are blank slates, so players can easily put themselves into them."
+     "A commenter who recommends Tony Tulathimutte's short story collection Rejection says the story 'The Feminist' from it is available online and reads as a critique of both sides.",
+     "A commenter notes that 'Main Character Syndrome' is not the same as narcissism. The Wikipedia article on the term says it lacks consistent grandiosity and does not require manipulation.",
+     "A commenter says calling oneself a 'main character' is sometimes praise on social media, and is not always an insult."
     ],
-    "comment_count": 24,
-    "comments_read": 20,
-    "disagreement": "One commenter defends the idea that stories and labels help people decide how to live, and says the article's point about archetypes is reasonable. Another says a book review should be readable, so the article falls short.",
+    "comment_count": 82,
+    "comments_read": 47,
+    "disagreement": "One commenter argues that the game framing misfits real role play and performance, and that the essay should draw on theorists who study those subjects directly. Another says the 'NPC' meme is backward, since the non-player characters are the rules of the game, not the people who lack power.",
     "links": [
      {
-      "label": "Wikipedia entry on Main Character Syndrome",
+      "label": "'The Feminist' short story, online",
+      "url": "https://www.nplusonemag.com/issue-35/fiction-drama/the-feminist/"
+     },
+     {
+      "label": "Wikipedia article on main character syndrome",
       "url": "https://en.wikipedia.org/wiki/Main_character_syndrome"
      },
      {
-      "label": "Wikipedia entry on narcissism",
-      "url": "https://en.wikipedia.org/wiki/Narcissism"
+      "label": "Archived literary dictionary entry on the term 'narrative'",
+      "url": "https://archive.org/details/oxforddictionary0000bald/"
      }
     ],
-    "main_view": "Most commenters find the article hard to follow and too heavy on jargon. Several say its link between games, Plato and everyday identity labels is weak.",
+    "main_view": "Most commenters say the essay is hard to follow and leans on trendy jargon. Several say the 'main character' and 'NPC' labels are old wine in new bottles, since people have always cast others as background figures.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -7743,24 +7804,29 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur affirme que le « syndrome du personnage principal » relève d'un manque d'empathie, c'est-à-dire d'une incapacité à percevoir les autres comme pleinement réels. Un autre répond que les personnes concernées voient malgré tout les autres comme des figurants de leur propre histoire.",
-      "Un commentateur relève que, dans de nombreux jeux vidéo, le personnage principal est une page blanche. Les joueurs peuvent ainsi facilement s'y projeter."
+      "Un commentateur recommande Rejection, recueil de nouvelles de Tony Tulathimutte. Il précise que l'une d'elles, « The Feminist », est disponible en ligne et se lit comme une critique des deux camps.",
+      "Un commentateur souligne que le « syndrome du personnage principal » ne se confond pas avec le narcissisme. L'article de Wikipédia consacré à ce terme indique qu'il ne s'accompagne pas d'une mégalomanie constante et n'implique pas de manipulation.",
+      "Un commentateur affirme que se dire « personnage principal » est parfois un compliment sur les réseaux sociaux, et pas toujours une insulte."
      ],
-     "disagreement": "Un commentateur défend l'idée que les récits et les étiquettes aident les gens à choisir leur façon de vivre. Selon lui, le propos de l'article sur les archétypes est raisonnable. Un autre estime qu'une critique de livre doit être lisible et que l'article n'y parvient pas.",
+     "disagreement": "Un commentateur estime que la métaphore du jeu vidéo rend mal compte des jeux de rôle et de la représentation dans la vie réelle. L'essai aurait dû, selon lui, s'appuyer sur les théoriciens qui étudient directement ces sujets. Un autre juge le mème « PNJ » mal construit. D'après lui, les personnages non joueurs incarnent les règles du jeu, et non les personnes privées de pouvoir.",
      "links": [
       {
-       "label": "Article Wikipédia sur le syndrome du personnage principal",
+       "label": "La nouvelle « The Feminist », en ligne",
+       "url": "https://www.nplusonemag.com/issue-35/fiction-drama/the-feminist/"
+      },
+      {
+       "label": "Article de Wikipédia sur le syndrome du personnage principal",
        "url": "https://en.wikipedia.org/wiki/Main_character_syndrome"
       },
       {
-       "label": "Article Wikipédia sur le narcissisme",
-       "url": "https://en.wikipedia.org/wiki/Narcissism"
+       "label": "Entrée archivée d'un dictionnaire littéraire sur le terme « narratif »",
+       "url": "https://archive.org/details/oxforddictionary0000bald/"
       }
      ],
-     "main_view": "La plupart des commentateurs jugent l'article difficile à suivre et trop chargé en jargon. Plusieurs estiment que le lien qu'il établit entre les jeux vidéo, Platon et les étiquettes identitaires du quotidien est fragile.",
+     "main_view": "La plupart des commentateurs jugent l'essai difficile à suivre et trop dépendant d'un jargon à la mode. Plusieurs estiment que les étiquettes « personnage principal » et « PNJ » recyclent une idée ancienne. Selon eux, les gens ont toujours relégué les autres au rang de figurants.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "616378a7131b",
+     "source": "bda15298e340",
      "unchecked": false
     },
     "summary": {
@@ -7792,12 +7858,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50820041",
    "id": 50820041,
    "image": "https://asteriskmag.com/media/pages/issues/16/we-are-all-playable-characters/4a9364cfab-1794508811/playable-characters-hannah-kim-1200px-1600x900-crop-sharpen50.png",
-   "last_seen": 1796845388.9433336,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 78,
+   "score": 100,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay argues game thinking is reshaping how people describe themselves",
@@ -7836,7 +7902,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "mobiuscog",
-   "comments": 152,
+   "comments": 169,
    "discussion": {
     "additions": [
      "A commenter who has written in public for over thirty years advises setting a regular writing schedule, such as a blog. That commenter also suggests reading every reply to see whether readers engage.",
@@ -7924,12 +7990,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50820868",
    "id": 50820868,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 192,
+   "score": 230,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News user asks where to learn writing without AI examples",
@@ -7968,7 +8034,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "fbrusch",
-   "comments": 103,
+   "comments": 162,
    "discussion": {
     "additions": [
      "A commenter who says they follow quantum hardware notes that today's machines have at most about 8 logical qubits. These are the error-corrected units the attack needs. The paper assumes about 1,500.",
@@ -8061,12 +8127,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50821821",
    "id": 50821821,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 117,
+   "score": 137,
    "summary": {
     "article_type": "paper",
     "headline": "Paper says networked quantum computers could crack crypto keys in seconds",
@@ -8109,7 +8175,7 @@
   },
   "50822260": {
    "article_status": "unavailable",
-   "best_rank": 28,
+   "best_rank": 24,
    "by": "johnbacus",
    "comments": 0,
    "embed_url": "https://commonplace-technologies.github.io/kernel/testbed/",
@@ -8158,12 +8224,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50822260",
    "id": 50822260,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 3,
+   "score": 12,
    "summary": {
     "article_type": "release",
     "headline": "Developer releases modeling kernel for buildings made from flat-cut sheets",
@@ -8217,7 +8283,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "frizlab",
-   "comments": 37,
+   "comments": 44,
    "discussion": {
     "additions": [
      "A commenter who says they work on Skip, a similar project, explains that SwiftCrossUI is built on Android's older View toolkit, while Skip uses Jetpack Compose, Google's newer toolkit.",
@@ -8305,12 +8371,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822639",
    "id": 50822639,
    "image": "https://swiftcrossui.dev/images/og.jpg",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 135,
+   "score": 157,
    "summary": {
     "article_type": "release",
     "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
@@ -8647,7 +8713,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "goatley",
-   "comments": 150,
+   "comments": 155,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -8736,12 +8802,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 414,
+   "score": 457,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -8887,29 +8953,33 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "jbrunclik",
-   "comments": 78,
+   "comments": 124,
    "discussion": {
     "additions": [
-     "A commenter who says their company uses HCP for Azure access says several highly privileged secrets were stored there. They say those secrets have been rotated, meaning replaced with new ones.",
-     "A commenter says a breach of HashiCorp's own signing keys and CI credentials was disclosed first. The outage that followed may be a second phase in which attackers use what they found.",
-     "A commenter notes that module installs from the Terraform registry have no lock file, so the breach report's silence on that registry is a gap."
+     "A commenter who says they run a large team's infrastructure has revoked cloud access links and OIDC trust connections as a precaution. OIDC trust connections let outside services log in without stored passwords.",
+     "A commenter says that a module registry has no lock file, so module versions cannot be pinned the way provider versions can be. Another says the company's CI credentials and signing keys were exposed in a separate disclosure published the day before.",
+     "A commenter says the service was pulled offline again after being reported as restored, and that the attack may be a follow-on that could last weeks."
     ],
-    "comment_count": 36,
-    "comments_read": 32,
-    "disagreement": "One commenter argues that HCP would have been safe if used as designed, with keys held in Vault, HashiCorp's secrets store, rather than passed into build systems. Another replies that Terraform state files almost always hold some secrets, so the safest course is to treat state as sensitive.",
+    "comment_count": 124,
+    "comments_read": 84,
+    "disagreement": "A few commenters say the product is not the problem and that a well-configured setup keeps secrets in a vault that Terraform reads only when needed. One commenter argues that the real failure was HashiCorp not using its own tools properly.",
     "links": [
      {
-      "label": "FBI advisory on an autonomous pentest framework called Artex, cited as a possible attacker tool",
-      "url": "https://www.ic3.gov/csa/2026/261113.pdf"
+      "label": "Pulumi Cloud docs on using it as a Terraform state backend; posted by a Pulumi engineer who disclosed their affiliation",
+      "url": "https://www.pulumi.com/docs/integrations/terraform/state-backend/"
      },
      {
-      "label": "Earlier Hacker News discussion of the same incident",
-      "url": "https://news.ycombinator.com/item?id=50824594"
+      "label": "OpenBao, a community fork of Vault",
+      "url": "https://openbao.org/"
+     },
+     {
+      "label": "OpenTofu, an open-source fork of Terraform",
+      "url": "https://opentofu.org/"
      }
     ],
-    "main_view": "Most commenters say the breach is serious for anyone who keeps secrets or infrastructure plans in HCP Terraform, HashiCorp's hosted service. Many say the company's updates have been vague and confusing, and the service has gone down more than once.",
+    "main_view": "Most commenters say the HCP Terraform breach is serious because the service holds cloud secrets and state files. Many say HashiCorp's communication has been slow and vague, and several say they are moving off the service.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -8917,25 +8987,29 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit que son entreprise utilise HCP pour accéder à Azure, indique que plusieurs secrets dotés de droits très étendus y étaient stockés. Ces secrets ont été renouvelés, c'est-à-dire remplacés par de nouveaux, précise-t-il.",
-      "Selon un commentateur, une faille touchant les clés de signature et les identifiants d'intégration continue de HashiCorp a d'abord été révélée. La panne qui a suivi pourrait marquer une seconde phase, où les attaquants exploitent ce qu'ils ont trouvé.",
-      "Un commentateur relève que les installations de modules depuis le registre Terraform ne s'appuient sur aucun fichier de verrouillage. Le silence du rapport sur ce registre constitue donc une lacune, selon lui."
+      "Un commentateur, qui dit gérer l'infrastructure d'une grande équipe, a révoqué par précaution les liens d'accès au cloud et les connexions de confiance OIDC. Ces connexions permettent à des services extérieurs de s'authentifier sans mot de passe enregistré.",
+      "Un commentateur explique qu'un registre de modules n'a pas de fichier de verrouillage. Les versions des modules ne peuvent donc pas être figées comme celles des fournisseurs. Un autre affirme que les identifiants d'intégration continue et les clés de signature de l'entreprise ont été exposés lors d'une autre divulgation, publiée la veille.",
+      "Un commentateur affirme que le service a de nouveau été mis hors ligne après avoir été annoncé comme rétabli. Selon lui, l'attaque pourrait être une offensive de suite susceptible de durer des semaines."
      ],
-     "disagreement": "Un commentateur affirme que HCP aurait été sûr s'il avait été utilisé comme prévu, avec des clés conservées dans Vault, le coffre à secrets de HashiCorp, plutôt que transmises aux systèmes de compilation. Un autre lui répond que les fichiers d'état de Terraform contiennent presque toujours des secrets. Selon lui, le plus prudent est donc de considérer ces fichiers comme sensibles.",
+     "disagreement": "Quelques commentateurs affirment que le produit n'est pas en cause. Selon eux, une configuration correcte garde les secrets dans un coffre-fort numérique que Terraform ne consulte qu'en cas de besoin. Un commentateur soutient que la vraie faute tient au mauvais usage par HashiCorp de ses propres outils.",
      "links": [
       {
-       "label": "Avis du FBI sur Artex, un outil autonome de test d'intrusion, cité comme possible outil des attaquants",
-       "url": "https://www.ic3.gov/csa/2026/261113.pdf"
+       "label": "Documentation de Pulumi Cloud sur son usage comme stockage d'état pour Terraform, publiée par un ingénieur de Pulumi qui a signalé son affiliation",
+       "url": "https://www.pulumi.com/docs/integrations/terraform/state-backend/"
       },
       {
-       "label": "Discussion antérieure sur Hacker News consacrée au même incident",
-       "url": "https://news.ycombinator.com/item?id=50824594"
+       "label": "OpenBao, un fork communautaire de Vault",
+       "url": "https://openbao.org/"
+      },
+      {
+       "label": "OpenTofu, un fork libre de Terraform",
+       "url": "https://opentofu.org/"
       }
      ],
-     "main_view": "La plupart des commentateurs jugent la faille grave pour quiconque conserve des secrets ou des plans d'infrastructure dans HCP Terraform, le service hébergé de HashiCorp. Beaucoup estiment que les communiqués de l'entreprise ont été vagues et confus. Le service a aussi subi plusieurs pannes.",
+     "main_view": "La plupart des commentateurs jugent grave l'intrusion visant HCP Terraform, car le service conserve des secrets d'accès au cloud et des fichiers d'état. Beaucoup estiment que HashiCorp a communiqué avec lenteur et de façon floue. Plusieurs disent quitter le service.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "9ec0dab7b046",
+     "source": "41d685e17306",
      "unchecked": false
     },
     "summary": {
@@ -8967,12 +9041,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50825254",
    "id": 50825254,
    "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 276,
+   "score": 362,
    "summary": {
     "article_type": "news",
     "headline": "HashiCorp suspends HCP Terraform after finding unauthorized access",
@@ -9256,7 +9330,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 124,
+   "comments": 189,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -9345,12 +9419,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 422,
+   "score": 622,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -9400,7 +9474,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "benrutter",
-   "comments": 33,
+   "comments": 41,
    "discussion": {
     "additions": [
      "A commenter who says they have used Elm since 2018 says the language community kept working after its apparent decline, and that there were two patch releases this year.",
@@ -9497,12 +9571,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826406",
    "id": 50826406,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 112,
+   "score": 145,
    "summary": {
     "article_type": "opinion",
     "headline": "Elm post says its language design rules out whole classes of bugs",
@@ -9560,7 +9634,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "giuliomagnifico",
-   "comments": 61,
+   "comments": 93,
    "discussion": {
     "additions": [
      "A commenter who says they have access to a restricted Anthropic program says the public models are being nerfed, meaning deliberately weakened.",
@@ -9627,12 +9701,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50826435",
    "id": 50826435,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 182,
+   "score": 259,
    "summary": {
     "article_type": "paper",
     "headline": "Open AI model matches June's closed frontier on UK hacking tests",
@@ -9667,7 +9741,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "bigwheels",
-   "comments": 89,
+   "comments": 227,
    "discussion": {
     "additions": [
      "A commenter notes the filing describes the events at OpenAI in June 2021, before Anthropic existed, so the title may be misleading. Others reply that the title identifies the person and is common in news reports.",
@@ -9760,12 +9834,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826766",
    "id": 50826766,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 209,
+   "score": 477,
    "summary": {
     "article_type": "news",
     "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
@@ -9809,7 +9883,7 @@
     "via": "coverage"
    },
    "time": 1796841830,
-   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
    "topics": [
     "ai",
     "policy"
@@ -9976,9 +10050,65 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 12,
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "GPUI's new documentation describes a bridge to macOS accessibility, called AccessKit, and includes an example to test with VoiceOver, Apple's screen reader.",
+     "A commenter who says they are building a cross-platform UI framework notes that GPUI was built for local, native software, not networked games or apps.",
+     "Commenters say Delta, a separate product that uses GPUI, is hard to place. One says its main selling point is collaboration on agent conversation history, and another says it lacks features that rival coding agent tools offer."
+    ],
+    "comment_count": 21,
+    "comments_read": 18,
+    "disagreement": "One commenter argues that GPUI's custom drawing may weaken accessibility on Mac, since it does not use the operating system's native controls. A reply points to new GPUI docs describing a bridge to the macOS accessibility system, though that reply adds that component authors still must handle keyboard behavior and focus.",
+    "links": [
+     {
+      "label": "Crux, a tool for sharing Rust business logic with native user interfaces",
+      "url": "https://redbadger.github.io/crux"
+     },
+     {
+      "label": "GPUI accessibility documentation",
+      "url": "https://gpui.rs/docs/app/accessibility/"
+     },
+     {
+      "label": "gpui-kit, an unofficial component library for GPUI",
+      "url": "https://gpui-kit.com"
+     }
+    ],
+    "main_view": "Most commenters focus on GPUI, the Rust user interface library that powers the Zed code editor, and whether it fits native Mac apps. Several say it suits cross-platform work or custom-drawn components, while Swift and SwiftUI remain the simpler choice for Mac-only software.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "La nouvelle documentation de GPUI décrit une passerelle vers l'accessibilité de macOS, appelée AccessKit. Elle comprend un exemple à tester avec VoiceOver, le lecteur d'écran d'Apple.",
+      "Un commentateur, qui dit développer un framework d'interface multiplateforme, note que GPUI a été conçu pour des logiciels locaux et natifs, et non pour des jeux ou des applications en réseau.",
+      "Selon des commentateurs, Delta, un produit distinct qui utilise GPUI, est difficile à situer. L'un d'eux juge que son principal argument est la collaboration autour de l'historique des conversations avec un agent. Un autre estime qu'il lui manque des fonctions proposées par les outils d'agents de programmation concurrents."
+     ],
+     "disagreement": "Un commentateur affirme que le dessin sur mesure de GPUI risque de nuire à l'accessibilité sur Mac, car la bibliothèque n'utilise pas les contrôles natifs du système d'exploitation. Une réponse renvoie à la nouvelle documentation de GPUI, qui décrit une passerelle vers le système d'accessibilité de macOS. Cette réponse ajoute toutefois que les auteurs de composants doivent encore gérer le comportement du clavier et le focus.",
+     "links": [
+      {
+       "label": "Crux, un outil pour partager la logique métier écrite en Rust avec des interfaces natives",
+       "url": "https://redbadger.github.io/crux"
+      },
+      {
+       "label": "Documentation de GPUI sur l'accessibilité",
+       "url": "https://gpui.rs/docs/app/accessibility/"
+      },
+      {
+       "label": "gpui-kit, une bibliothèque de composants non officielle pour GPUI",
+       "url": "https://gpui-kit.com"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent à GPUI, la bibliothèque d'interface utilisateur en Rust qui fait fonctionner l'éditeur de code Zed. Ils se demandent si elle convient aux applications Mac natives. Plusieurs estiment qu'elle se prête au développement multiplateforme ou aux composants dessinés sur mesure. Swift et SwiftUI restent selon eux le choix le plus simple pour les logiciels destinés au seul Mac.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "4cd9fe66964c",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Zed place son framework d'interface GPUI dans un dépôt séparé",
      "links": [
@@ -10023,12 +10153,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 58,
+   "score": 104,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -10082,7 +10212,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "gsky",
-   "comments": 43,
+   "comments": 96,
    "discussion": {
     "additions": [
      "A commenter who says they paid for CrossOver, a commercial version of Wine that runs Windows software on Linux, says Office ran better there than on Windows. They later moved to LibreOffice.",
@@ -10119,13 +10249,13 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827884",
    "id": 50827884,
    "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 175,
+   "score": 302,
    "time": 1796846107,
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
    "topics": [
@@ -10138,7 +10268,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "speckx",
-   "comments": 1,
+   "comments": 2,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -10175,12 +10305,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828344",
    "id": 50828344,
    "image": "https://www.mushroom-appreciation.com/wp-content/uploads/2026/12/common-conecap-fb.jpg",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 12,
+   "score": 40,
    "summary": {
     "article_type": "other",
     "headline": "Some plants without chlorophyll feed on trees through underground fungi",
@@ -10224,9 +10354,39 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "coryalthoff",
-   "comments": 7,
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "One commenter says the October update had about 1,400 fixes and the November update about 1,200. Another says a December release had about 1,541.",
+     "A commenter who says they moved their household fully off Windows says Linux gaming is good enough for them. Some online multiplayer games still do not run well on Linux.",
+     "One commenter notes that Exchange's web interface is mainly used by people who still run their own on-premises Exchange servers rather than Microsoft's cloud service."
+    ],
+    "comment_count": 21,
+    "comments_read": 19,
+    "disagreement": "One commenter argues that the flood of patches reflects poor software quality and that other operating systems are not free of bugs. A reply pushes back that open source developers take pride in quality.",
+    "links": [],
+    "main_view": "Most commenters focus on the sheer size of the patch batch, with several noting that Microsoft has released updates this large before. Others question whether the company can keep up with the number of flaws it finds.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que la mise à jour d'octobre comptait environ 1 400 correctifs, et celle de novembre environ 1 200. Un autre parle d'environ 1 541 pour une publication de décembre.",
+      "Un commentateur, qui dit avoir fait abandonner Windows à tout son foyer, juge le jeu vidéo sous Linux suffisant pour lui. Certains jeux multijoueurs en ligne fonctionnent encore mal sous Linux.",
+      "Un commentateur note que l'interface web d'Exchange sert surtout à ceux qui exploitent encore leurs propres serveurs Exchange sur site, plutôt que le service en nuage de Microsoft."
+     ],
+     "disagreement": "Un commentateur estime que cet afflux de correctifs traduit une qualité logicielle médiocre, et que les autres systèmes d'exploitation ne sont pas exempts de bugs. Une réponse objecte que les développeurs de logiciels libres mettent un point d'honneur à soigner la qualité.",
+     "links": [],
+     "main_view": "La plupart des commentateurs s'attardent sur l'ampleur de ce lot de correctifs. Plusieurs rappellent que Microsoft a déjà publié des mises à jour aussi volumineuses. D'autres se demandent si l'entreprise peut suivre le rythme des failles qu'elle découvre.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3da18fbc0b93",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Microsoft corrige 1 326 failles et signale une faille non corrigée dans Exchange",
      "links": [],
@@ -10244,12 +10404,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828392",
    "id": 50828392,
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 25,
+   "score": 61,
    "summary": {
     "article_type": "news",
     "headline": "Microsoft fixes 1,326 flaws and warns of unpatched Exchange email bug",
@@ -10318,9 +10478,65 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "tedsanders",
-   "comments": 13,
+   "comments": 132,
+   "discussion": {
+    "additions": [
+     "A commenter who says they read the full technical report says it includes pretraining, but amortizes it only up to the analysis date, and omits post-training and finetuning.",
+     "A commenter who says they work with AI model energy data says energy use varies widely between queries, with a small share of long, demanding jobs pulling the average up.",
+     "One commenter notes that water impact depends on location, since the same use can be harmless in a wet region and harmful in a dry one."
+    ],
+    "comment_count": 132,
+    "comments_read": 82,
+    "disagreement": "Several commenters argue the article understates the problem by leaving out training, manufacturing, and the total load of new data centers. Others argue that per-query figures are small and that local water concerns are overblown.",
+    "links": [
+     {
+      "label": "OpenAI's full technical report on inference energy and water use",
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+     },
+     {
+      "label": "Article on data center cooling water discharge",
+      "url": "https://commercialwaterlab.com/news/data-center-water-use-cooling-discharge/"
+     },
+     {
+      "label": "Wikipedia entry on embodied energy, the energy used to make a product",
+      "url": "https://en.wikipedia.org/wiki/Embodied_energy"
+     }
+    ],
+    "main_view": "Most commenters say the per-query numbers are small on their own. They argue the more useful question is total use across all data centers and the effect on local power and water supplies. Several say the article leaves out training, data center totals, and the effect on local power and water bills.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir lu l'intégralité du rapport technique, affirme que celui-ci inclut le pré-entraînement. Mais il ne l'amortit que jusqu'à la date de l'analyse et omet le post-entraînement et l'affinage.",
+      "Un commentateur, qui dit travailler sur les données énergétiques des modèles d'IA, affirme que la consommation varie fortement d'une requête à l'autre. Une petite part de tâches longues et exigeantes tire la moyenne vers le haut.",
+      "Un commentateur note que l'impact sur l'eau dépend du lieu. Une même consommation peut être sans conséquence dans une région humide et nuisible dans une région sèche."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que l'article minimise le problème en omettant l'entraînement, la fabrication et la charge totale des nouveaux centres de données. D'autres jugent faibles les chiffres par requête et exagérées les inquiétudes sur l'eau au niveau local.",
+     "links": [
+      {
+       "label": "Le rapport technique complet d'OpenAI sur la consommation d'énergie et d'eau liée à l'inférence",
+       "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+      },
+      {
+       "label": "Article sur les rejets d'eau de refroidissement des centres de données",
+       "url": "https://commercialwaterlab.com/news/data-center-water-use-cooling-discharge/"
+      },
+      {
+       "label": "Article de Wikipédia sur l'énergie grise, l'énergie nécessaire à la fabrication d'un produit",
+       "url": "https://en.wikipedia.org/wiki/Embodied_energy"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent faibles, prises isolément, les consommations par requête. Selon eux, la question utile porte sur la consommation totale de l'ensemble des centres de données et sur ses effets sur l'approvisionnement local en électricité et en eau. Plusieurs estiment que l'article passe sous silence l'entraînement des modèles, les totaux des centres de données et l'effet sur les factures locales d'électricité et d'eau.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e1dd1cb81b2b",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Une requête type sur ChatGPT consomme 0,33 wattheure d'électricité, selon OpenAI",
      "links": [
@@ -10350,12 +10566,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828791",
    "id": 50828791,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 28,
+   "score": 103,
    "summary": {
     "article_type": "release",
     "headline": "OpenAI says a typical ChatGPT query uses 0.33 watt-hours of electricity",
@@ -10390,6 +10606,111 @@
     "hardware"
    ],
    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+  },
+  "50828804": {
+   "article_status": "unavailable",
+   "best_rank": 11,
+   "by": "testemailfordg2",
+   "comments": 8,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Une faille du .NET Framework permet de prendre le contrôle de serveurs web IIS",
+     "links": [
+      {
+       "text": "ASP.NET",
+       "title": "ASP.NET",
+       "url": "https://fr.wikipedia.org/wiki/ASP.NET"
+      },
+      {
+       "text": "IIS",
+       "title": "Internet Information Services",
+       "url": "https://fr.wikipedia.org/wiki/Internet_Information_Services"
+      },
+      {
+       "text": "injection de code",
+       "title": "Injection de code",
+       "url": "https://fr.wikipedia.org/wiki/Injection_de_code"
+      },
+      {
+       "text": "pare-feu applicatifs web",
+       "title": "Web application firewall",
+       "url": "https://fr.wikipedia.org/wiki/Web_application_firewall"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Microsoft a révélé le 8 décembre 2026 une faille critique dans le .NET Framework. Elle permet à des attaquants d'exécuter du code sur des serveurs web sans s'authentifier, selon des bulletins de sécurité.",
+      "La faille, référencée CVE-2026-142748 et surnommée NemesIIS, touche le classique ASP.NET, l'ancien système de Microsoft pour créer des sites web, lorsqu'il fonctionne sur IIS, le logiciel de serveur web de Microsoft. Selon Beazley Security, cela inclut les serveurs hébergeant Exchange Server et SharePoint Server. Une requête spécialement conçue envoyée à une application vulnérable peut déclencher l'attaque, a écrit l'équipe de sécurité de l'université du Michigan.",
+      "Selon Beazley, une installation par défaut d'IIS avec ASP.NET est vulnérable et le code d'exploitation est public. La société Searchlight Cyber signale des attaques déjà en cours. L'attaquant obtient les droits de l'application web ou du processus de travail d'IIS.",
+      "Microsoft classe la faille comme une injection de code. Cloudflare et Akamai ont déployé des protections dans leurs pare-feu applicatifs web, qui filtrent le trafic malveillant. Les administrateurs sont invités à corriger en priorité les serveurs exposés à Internet."
+     ],
+     "problems": [],
+     "source": "8ff16c98a8fd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50828804",
+   "id": 50828804,
+   "last_seen": 1796859800.6710858,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 28,
+   "summary": {
+    "article_type": "news",
+    "headline": ".NET Framework flaw lets attackers take over IIS web servers",
+    "links": [
+     {
+      "text": "ASP.NET",
+      "title": "ASP.NET",
+      "url": "https://en.wikipedia.org/wiki/ASP.NET"
+     },
+     {
+      "text": "IIS",
+      "title": "Internet Information Services",
+      "url": "https://en.wikipedia.org/wiki/Internet_Information_Services"
+     },
+     {
+      "text": "code injection",
+      "title": "Code injection",
+      "url": "https://en.wikipedia.org/wiki/Code_injection"
+     },
+     {
+      "text": "web application firewalls",
+      "title": "Web application firewall",
+      "url": "https://en.wikipedia.org/wiki/Web_application_firewall"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Microsoft disclosed a critical flaw in the .NET Framework on December 8, 2026, that lets attackers run code on web servers without logging in, according to security advisories.",
+     "The bug, tracked as CVE-2026-142748 and nicknamed NemesIIS, affects classic ASP.NET, Microsoft's older system for building websites, running on IIS, Microsoft's web server software. Beazley Security says this includes servers hosting Exchange Server and SharePoint Server. A specially crafted request to an affected application can trigger the attack, the University of Michigan's security team wrote.",
+     "Beazley says a default installation of IIS with ASP.NET is vulnerable, exploit code is public, and the firm Searchlight Cyber reports attacks already under way. An attacker gains the permissions of the web application or IIS worker process.",
+     "Microsoft classifies the bug as code injection. Cloudflare and Akamai have deployed protections in their web application firewalls, which filter malicious traffic. Administrators are urged to patch internet-facing servers first."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Beazley Security",
+      "url": "https://labs.beazley.security/advisories/BSL-A1259"
+     },
+     {
+      "label": "University of Michigan Safe Computing",
+      "url": "https://safecomputing.umich.edu/security-alerts/patch-microsoft-iis-servers-and-applications-using-classic-aspnet-net-framework"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796850184,
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
   },
   "50828826": {
    "article_status": "full",
@@ -10518,11 +10839,41 @@
   },
   "50828924": {
    "article_status": "full",
-   "best_rank": 16,
+   "best_rank": 14,
    "by": "mikestew",
-   "comments": 2,
+   "comments": 26,
+   "discussion": {
+    "additions": [
+     "A commenter who says they use Backblaze only as plain storage with the restic backup tool says that setup avoids the consumer features where the problem appeared. Restic is a backup program that encrypts files before upload.",
+     "A commenter says many retail sites load tracking code from LinkedIn, Pinterest and Facebook during checkout. The commenter blocks these with a browser add-on and says purchases still work.",
+     "A commenter who says they are a hiring manager says LinkedIn helps them compare a candidate's resume with the public profile, and often finds mismatches."
+    ],
+    "comment_count": 26,
+    "comments_read": 20,
+    "disagreement": "One commenter says the pixel was probably used to measure LinkedIn ad performance, and that the data was sent by mistake rather than on purpose. This view treats the leak as negligence, not a deliberate scheme.",
+    "links": [],
+    "main_view": "Most commenters say the tracking pixel is a sign of sloppy or careless data handling, and they see LinkedIn as the main concern. Several suggest LinkedIn likely uses the data for ad targeting or sells it to data brokers.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser Backblaze uniquement comme simple espace de stockage avec l'outil de sauvegarde restic, affirme que cette configuration évite les fonctions grand public où le problème est apparu. Restic est un logiciel de sauvegarde qui chiffre les fichiers avant leur envoi.",
+      "Un commentateur indique que de nombreux sites de vente en ligne chargent du code de suivi de LinkedIn, Pinterest et Facebook au moment du paiement. Il bloque ce code avec une extension de navigateur et assure que ses achats fonctionnent toujours.",
+      "Un commentateur, qui se présente comme responsable du recrutement, dit que LinkedIn l'aide à comparer le CV d'un candidat avec son profil public. Il y trouve souvent des incohérences."
+     ],
+     "disagreement": "Un commentateur affirme que le pixel servait sans doute à mesurer l'efficacité des publicités sur LinkedIn, et que les données ont été envoyées par erreur et non volontairement. Ce point de vue attribue la fuite à une négligence, pas à une manœuvre délibérée.",
+     "links": [],
+     "main_view": "La plupart des commentateurs voient dans le pixel de suivi le signe d'une gestion des données négligente ou désinvolte. Ils considèrent LinkedIn comme le principal sujet d'inquiétude. Plusieurs estiment que LinkedIn utilise probablement ces données pour cibler ses publicités ou les vend à des courtiers en données.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d07a4b7acea9",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Backblaze retire un traceur LinkedIn qui transmettait les noms de fichiers de ses clients",
      "links": [
@@ -10557,12 +10908,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828924",
    "id": 50828924,
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
-   "last_seen": 1796852590.7544804,
+   "last_seen": 1796859800.6710858,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 23,
+   "score": 110,
    "summary": {
     "article_type": "news",
     "headline": "Backblaze removes LinkedIn tracker that sent customers' file names",
@@ -10602,6 +10953,512 @@
     "business"
    ],
    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+  },
+  "50828982": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "ceejayoz",
+   "comments": 96,
+   "discussion": {
+    "additions": [
+     "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
+     "A commenter who says they have studied air quality notes that carbon dioxide is a rough stand-in for the real cause of stuffy air, which is harder to measure.",
+     "A commenter who says they worked on school cleaning reports that the Oakland study's vendor, Protect/ED, sold the purifiers and evaluated them."
+    ],
+    "comment_count": 96,
+    "comments_read": 63,
+    "disagreement": "One commenter who reads the study slides says the treated and control schools were different to begin with, and that the claimed drop in absences compares different schools. Another says the sample is too small to support the claims, and notes that the company that sold the units also ran the evaluation.",
+    "links": [
+     {
+      "label": "Study on carbon dioxide and cognitive test scores, cited by several commenters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S036013232300358X"
+     },
+     {
+      "label": "Wikipedia page on the low-cost do-it-yourself air cleaner",
+      "url": "https://en.wikipedia.org/wiki/Corsi%E2%80%93Rosenthal_Box"
+     },
+     {
+      "label": "Oakland school district record on the purifier contract",
+      "url": "https://ousd.legistar.com/LegislationDetail.aspx?GUID=18BCAB50-D655-4B89-878C-B84E6DBE2F91&ID=7046831&Options&Search&utm_source=chatgpt.com"
+     }
+    ],
+    "main_view": "Most commenters say the idea of cleaner classroom air makes sense, and many say poor ventilation and germs spread illness in schools. Several doubt that the Oakland results prove the purifiers caused the drop in absences.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir lu les diapositives de l'étude affirme que la comparaison portait sur deux écoles dans chaque groupe. Selon lui, les deux écoles équipées ont donné des résultats mitigés.",
+      "Un commentateur qui dit avoir étudié la qualité de l'air note que le dioxyde de carbone n'est qu'un indicateur approximatif de l'air confiné. Selon lui, la cause réelle de cet air confiné est plus difficile à mesurer.",
+      "Un commentateur qui dit avoir travaillé sur le nettoyage des écoles rapporte que le prestataire de l'étude d'Oakland, Protect/ED, a vendu les purificateurs et les a évalués."
+     ],
+     "disagreement": "Un commentateur qui a lu les diapositives de l'étude affirme que les écoles équipées et les écoles témoins étaient différentes dès le départ. Selon lui, la baisse des absences annoncée compare des écoles différentes. Un autre juge l'échantillon trop petit pour étayer ces affirmations. Il note que l'entreprise qui a vendu les appareils a aussi mené l'évaluation.",
+     "links": [
+      {
+       "label": "Étude sur le dioxyde de carbone et les résultats aux tests cognitifs, citée par plusieurs commentateurs",
+       "url": "https://www.sciencedirect.com/science/article/pii/S036013232300358X"
+      },
+      {
+       "label": "Page Wikipédia sur le purificateur d'air artisanal à bas coût",
+       "url": "https://en.wikipedia.org/wiki/Corsi%E2%80%93Rosenthal_Box"
+      },
+      {
+       "label": "Document du district scolaire d'Oakland sur le contrat des purificateurs",
+       "url": "https://ousd.legistar.com/LegislationDetail.aspx?GUID=18BCAB50-D655-4B89-878C-B84E6DBE2F91&ID=7046831&Options&Search&utm_source=chatgpt.com"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent logique l'idée d'un air plus propre dans les salles de classe. Beaucoup estiment qu'une mauvaise ventilation et les microbes propagent les maladies à l'école. Plusieurs doutent que les résultats d'Oakland prouvent que les purificateurs ont fait baisser les absences.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "282404680a7c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "À Oakland, des purificateurs d'air réduisent les bactéries et les absences pour maladie",
+     "links": [
+      {
+       "text": "VRS, un virus respiratoire courant",
+       "title": "Virus respiratoire syncytial",
+       "url": "https://fr.wikipedia.org/wiki/Virus_respiratoire_syncytial"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Deux écoles élémentaires d'Oakland équipées de purificateurs d'air dans leurs classes ont enregistré moins de bactéries dans l'air et moins d'absences pour maladie que deux écoles de comparaison, selon une étude. Celle-ci a été présentée à la commission des équipements du district scolaire unifié d'Oakland.",
+      "L'étude s'est déroulée sur sept semaines en janvier et février 2025, lors d'une poussée de COVID-19, de grippe et de VRS, un virus respiratoire courant. Elle a été menée avec Protect/ED, une entreprise de l'Ohio qui vend aux districts scolaires des purificateurs d'air à plasma à brancher.",
+      "Hoover Elementary comptait en moyenne 41 % de bactéries en suspension de moins que Martin Luther King Jr. Elementary, dépourvue de purificateurs. Global Family Elementary en comptait 22 % de moins que Bridges Academy at Melrose. Par rapport à la même période de 2024, les absences pour maladie sont restées à peu près stables dans les deux écoles équipées et ont augmenté dans les écoles témoins. MLK a enregistré deux fois plus d'absences pour maladie que Hoover.",
+      "À la suite de ces résultats, le district a installé des purificateurs dans tous ses centres de la petite enfance pendant l'été. Il en équipe désormais les classes d'éducation spécialisée et de maternelle de transition, les infirmeries et les bureaux administratifs."
+     ],
+     "problems": [],
+     "source": "a38bdb46f1e8",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50828982",
+   "id": 50828982,
+   "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
+   "last_seen": 1796859800.6710858,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 191,
+   "summary": {
+    "article_type": "news",
+    "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
+    "links": [
+     {
+      "text": "RSV, a common respiratory virus",
+      "title": "Respiratory syncytial virus",
+      "url": "https://en.wikipedia.org/wiki/Respiratory_syncytial_virus"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Two Oakland elementary schools that installed classroom air purifiers had less bacteria in the air and fewer illness-related absences than two comparison schools, a study found. It was presented to Oakland Unified School District's facilities committee.",
+     "The study ran for seven weeks in January and February 2025, during a surge in COVID-19, influenza and RSV, a common respiratory virus. It was conducted with Protect/ED, an Ohio company that sells plug-in plasma air purifiers to school districts.",
+     "Hoover Elementary had on average 41% less airborne bacteria than Martin Luther King Jr. Elementary, which had no purifiers. Global Family Elementary had 22% less than Bridges Academy at Melrose. Compared with the same period in 2024, illness absences stayed roughly flat at the two treated schools and rose at the control schools. MLK had twice as many sickness absences as Hoover.",
+     "After the results, the district put purifiers in every early childhood center over the summer. It is now adding them to special education and transitional kindergarten classrooms, nurse's offices and main offices."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796851005,
+   "title": "After Oakland installed classroom air purifiers, kids missed less school",
+   "topics": [
+    "science",
+    "culture"
+   ],
+   "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+  },
+  "50829150": {
+   "article_status": "unavailable",
+   "best_rank": 30,
+   "by": "hackerbeat",
+   "comments": 8,
+   "embed_url": "https://www.youtube-nocookie.com/embed/ykEF7XkoZUY",
+   "fetch_attempts": 1,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50829150",
+   "id": 50829150,
+   "image": "https://i.ytimg.com/vi/ykEF7XkoZUY/hqdefault.jpg",
+   "last_seen": 1796859800.6710858,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (video)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 32,
+   "time": 1796851725,
+   "title": "Spaceballs: The New One – Teaser Trailer [video]",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY"
+  },
+  "50829167": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "akka47",
+   "comments": 75,
+   "discussion": {
+    "additions": [
+     "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
+     "A commenter notes that the icons are vector versions of the original BeOS icons, shared in a GitHub repository.",
+     "A commenter says Haiku, a free open-source system that continues BeOS, has a strong community and works well for everyday tasks. It lacks desktop compositing and has weak Wi-Fi support."
+    ],
+    "comment_count": 75,
+    "comments_read": 60,
+    "disagreement": "Several commenters defend the project. One says the author has used Linux for 25 years and uses Olo daily, so it will be maintained. Another says AI-assisted software is not worse in practice than hand-written code when a careful maintainer is involved.",
+    "links": [
+     {
+      "label": "Sekka, the Linux distribution the author uses",
+      "url": "https://sekka.computer"
+     },
+     {
+      "label": "Haiku, the open-source successor to BeOS",
+      "url": "https://www.haiku-os.org/"
+     },
+     {
+      "label": "Vector versions of the original BeOS icons",
+      "url": "https://github.com/jcherven/BeOS-r5-Icons"
+     }
+    ],
+    "main_view": "Most commenters like the look of Olo, a Linux desktop styled after BeOS, a 1990s system. Many say the marketing copy reads like AI text and is hard to follow, and they doubt the project can be maintained long term.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon l'auteur, la distribution Linux sur laquelle repose ce bureau s'appelle Sekka, et il l'utilise au quotidien. Il précise qu'un portage vers les processeurs ARM est en cours. Ce travail a été retardé par un événement familial.",
+      "Un commentateur signale que les icônes sont des versions vectorielles des icônes d'origine de BeOS, partagées dans un dépôt GitHub.",
+      "Un commentateur affirme que Haiku, un système libre et open source qui prolonge BeOS, dispose d'une communauté solide et fonctionne bien pour les tâches courantes. Il lui manque toutefois la composition de bureau, et sa prise en charge du Wi-Fi reste faible."
+     ],
+     "disagreement": "Plusieurs commentateurs défendent le projet. L'un d'eux affirme que l'auteur utilise Linux depuis 25 ans et se sert d'Olo tous les jours, ce qui garantit sa maintenance. Un autre estime qu'un logiciel conçu avec l'aide de l'IA n'est pas moins bon, en pratique, qu'un code écrit à la main, dès lors qu'un mainteneur rigoureux s'en occupe.",
+     "links": [
+      {
+       "label": "Sekka, la distribution Linux utilisée par l'auteur",
+       "url": "https://sekka.computer"
+      },
+      {
+       "label": "Haiku, le successeur open source de BeOS",
+       "url": "https://www.haiku-os.org/"
+      },
+      {
+       "label": "Versions vectorielles des icônes d'origine de BeOS",
+       "url": "https://github.com/jcherven/BeOS-r5-Icons"
+      }
+     ],
+     "main_view": "La plupart des commentateurs apprécient l'apparence d'Olo, un bureau Linux inspiré de BeOS, un système des années 1990. Beaucoup jugent que le texte de présentation semble rédigé par une IA et qu'il est difficile à suivre. Ils doutent aussi que le projet puisse être maintenu sur la durée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "18d32df35782",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Olo, un nouveau bureau Linux inspiré de BeOS et pensé pour les agents de programmation",
+     "links": [
+      {
+       "text": "BeOS",
+       "title": "BeOS",
+       "url": "https://fr.wikipedia.org/wiki/BeOS"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "GNOME",
+       "title": "GNOME",
+       "url": "https://fr.wikipedia.org/wiki/GNOME"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Olo est un nouvel environnement de bureau pour Linux inspiré de BeOS, un système d'exploitation des années 1990. Selon son site, il est conçu pour permettre à des agents de programmation dotés d'IA de travailler aux côtés des utilisateurs. Le projet est publié sur GitHub sous le nom benmyles et porte la mention de logiciel en version bêta.",
+      "Chaque fenêtre d'Olo est décrite comme une arborescence d'éléments nommés, comme des boutons et des champs de texte, avec leur position à l'écran. Les agents lisent cette arborescence et agissent sur les éléments par leur nom, au lieu de deviner des pixels. Chaque agent dispose d'un écran distinct. Il ne déplace donc jamais le pointeur ni le clavier de l'utilisateur, et ses actions peuvent être rejouées ou exportées en vidéo.",
+      "Le bureau comprend 24 applications propres, écrites en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. On y trouve un terminal, un agenda, un coffre-fort de mots de passe, un client Telegram et un outil de sauvegarde. Un outil baptisé Olo Agent Armada fait tourner des agents comme Claude Code et Codex sur des machines locales ou distantes.",
+      "Olo s'installe à côté de GNOME, un bureau Linux standard, sur Fedora 44 ou 45. Il est testé surtout sur un Lenovo ThinkPad P1 Gen 9."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14).",
+      "Summary has 216 words (max 215). Cut background first."
+     ],
+     "source": "21a90060b639",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50829167",
+   "id": 50829167,
+   "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
+   "last_seen": 1796859800.6710858,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 131,
+   "summary": {
+    "article_type": "release",
+    "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
+    "links": [
+     {
+      "text": "BeOS",
+      "title": "BeOS",
+      "url": "https://en.wikipedia.org/wiki/BeOS"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "GNOME",
+      "title": "GNOME",
+      "url": "https://en.wikipedia.org/wiki/GNOME"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Olo, a new desktop for Linux modeled on BeOS, a 1990s operating system, is built to let AI coding agents work alongside users, according to its website. The project is published on GitHub under the name benmyles and is labeled beta software.",
+     "Every Olo window is described as a tree of named items, such as buttons and text fields, with their positions on screen. Agents read this tree and act on items by name rather than guessing at pixels. Each agent gets a separate screen, so it never moves the user's pointer or keyboard, and its actions can be replayed or exported as video.",
+     "The desktop includes 24 apps of its own, written in Rust, a programming language designed to prevent memory bugs. They include a terminal, calendar, password vault, Telegram client and backup tool. A tool called Olo Agent Armada runs agents such as Claude Code and Codex on local or remote machines.",
+     "Olo installs alongside GNOME, a standard Linux desktop, on Fedora 44 or 45. It is tested mainly on a Lenovo ThinkPad P1 Gen 9."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796851784,
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://olo-desktop.com/"
+  },
+  "50829555": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "blue2factor",
+   "comments": 12,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "NearAuth vérifie l'identité des utilisateurs grâce à la proximité du téléphone et de l'ordinateur",
+     "links": [
+      {
+       "text": "authentification continue",
+       "title": "Authentification",
+       "url": "https://fr.wikipedia.org/wiki/Authentification"
+      },
+      {
+       "text": "Bluetooth",
+       "title": "Bluetooth",
+       "url": "https://fr.wikipedia.org/wiki/Bluetooth"
+      },
+      {
+       "text": "Tor",
+       "title": "Tor (réseau)",
+       "url": "https://fr.wikipedia.org/wiki/Tor_(r%C3%A9seau)"
+      },
+      {
+       "text": "adresse IP",
+       "title": "Adresse IP",
+       "url": "https://fr.wikipedia.org/wiki/Adresse_IP"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "NearAuth.ai, une start-up fondée par Christopher McLain, vend un service de sécurité qui considère le téléphone d'un employé posé près de son ordinateur comme une preuve d'identité. L'entreprise l'a présenté sur Hacker News.",
+      "Le service propose une authentification continue, qui vérifie l'identité de l'utilisateur pendant toute la session et non une seule fois à la connexion. Les employés installent une application sur leur téléphone et leur ordinateur, puis les associent. Les deux appareils utilisent une liaison Bluetooth chiffrée pour prouver en permanence au serveur de l'entreprise qu'ils sont ensemble. Quand le téléphone s'éloigne, l'accès à des applications comme Google Workspace et Microsoft 365 est coupé. Il est rétabli sans demande de connexion quand le téléphone revient.",
+      "Selon l'entreprise, le service ne collecte ni frappes au clavier, ni captures d'écran, ni données GPS, ni données biométriques, seulement l'adresse IP de l'ordinateur. Elle reconnaît que la présence indique où se trouve le téléphone, et non qui tape au clavier. Elle ajoute des contrôles pour les écrans verrouillés, les sessions Remote Desktop et les sauts de localisation impossibles. C'est le cas des connexions via Tor, un logiciel qui masque la localisation de l'utilisateur.",
+      "Le service est gratuit jusqu'à 12 utilisateurs. Les offres payantes coûtent 6 et 9 dollars par utilisateur et par mois."
+     ],
+     "problems": [],
+     "source": "d403d643be31",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50829555",
+   "id": 50829555,
+   "image": "https://nearauth.ai/static/imgFiles/killTheLogin.jpg",
+   "last_seen": 1796859800.6710858,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 16,
+   "summary": {
+    "article_type": "release",
+    "headline": "NearAuth uses a phone's nearness to a laptop to verify users",
+    "links": [
+     {
+      "text": "continuous authentication",
+      "title": "Authentication",
+      "url": "https://en.wikipedia.org/wiki/Authentication"
+     },
+     {
+      "text": "Bluetooth",
+      "title": "Bluetooth",
+      "url": "https://en.wikipedia.org/wiki/Bluetooth"
+     },
+     {
+      "text": "Tor",
+      "title": "Tor (network)",
+      "url": "https://en.wikipedia.org/wiki/Tor_(network)"
+     },
+     {
+      "text": "IP address",
+      "title": "IP address",
+      "url": "https://en.wikipedia.org/wiki/IP_address"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "NearAuth.ai, a startup founded by Christopher McLain, sells a security service that treats an employee's phone sitting next to their computer as proof of identity. The company presented it on Hacker News.",
+     "The service offers continuous authentication, which keeps checking a user's identity throughout a session instead of once at sign-in. Employees install an app on their phone and computer and pair them. The two devices use an encrypted Bluetooth link to keep proving to the company's server that they are together. When the phone leaves, access to apps such as Google Workspace and Microsoft 365 ends. It returns without a prompt when the phone comes back.",
+     "The company says it collects no keystrokes, screenshots, GPS data or biometrics, only the computer's IP address. It acknowledges that presence shows where the phone is, not who is typing. It adds checks for locked screens, Remote Desktop sessions and impossible location jumps, such as connections through Tor, software that hides a user's location.",
+     "The service is free for up to 12 users. Paid plans cost $6 and $9 per user per month."
+    ],
+    "problems": [
+     "Summary has 181 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1796853454,
+   "title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+   "topics": [
+    "security",
+    "business"
+   ],
+   "url": "https://nearauth.ai/continuous-authentication"
+  },
+  "50829695": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "irthomasthomas",
+   "comments": 16,
+   "fetch_attempts": 2,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50829695",
+   "id": 50829695,
+   "last_seen": 1796859800.6710858,
+   "media_checked": true,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261209220729/https://www.sec.gov/edgar/browse/?CIK=1045810",
+   "reader_version": 2,
+   "score": 39,
+   "time": 1796854022,
+   "title": "Nvidia 10Q",
+   "topics": [
+    "business"
+   ],
+   "url": "https://www.sec.gov/edgar/browse/?CIK=1045810"
+  },
+  "50829799": {
+   "article_status": "unavailable",
+   "best_rank": 19,
+   "by": "gidellav",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50829799",
+   "id": 50829799,
+   "last_seen": 1796859800.6710858,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (page returned error 404)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 12,
+   "time": 1796854510,
+   "title": "Zerostack Client SDK – the Unix-like library for building agents",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://crates.io/crates/zerostack-client-sdk"
+  },
+  "50830140": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "rbinv",
+   "comments": 13,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Google ouvre Gemini 4 aux outils de programmation tiers pour ses abonnés AI Ultra",
+     "links": [
+      {
+       "text": "clé d'API",
+       "title": "API key",
+       "url": "https://en.wikipedia.org/wiki/API_key"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a lancé un programme pilote qui permet aux abonnés de sa formule Google AI Ultra d'utiliser les modèles Gemini 4 dans des outils et agents de programmation tiers. L'entreprise l'a annoncé dans un billet de blog. Le programme court jusqu'au 9 janvier 2027.",
+      "Les premières applications concernées sont Amp, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode et Pi. Les abonnés disposent d'un quota mensuel distinct pour ces applications, sans effet sur leurs limites dans les produits de Google. Une fois ce quota épuisé, les utilisateurs peuvent connecter une clé d'API Gemini, un code qui donne aux logiciels accès aux modèles de Google, pour continuer.",
+      "Quatre modèles sont proposés : Gemini 4 Neon, Carbon et Hydrogen, ainsi que Gemini 3.5 Flash-Lite. Selon Google, les applications connectées peuvent seulement envoyer des requêtes aux modèles. Elles n'ont pas accès à Gmail, Google Drive ni aux autres données du compte.",
+      "Le programme est réservé aux abonnés individuels disposant d'un compte Gmail personnel. Les comptes professionnels, éducatifs et d'entreprise en sont exclus. Utiliser un identifiant Antigravity dans d'autres applications reste contraire aux conditions d'utilisation de Google."
+     ],
+     "problems": [],
+     "source": "6f675df40bff",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50830140",
+   "id": 50830140,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+   "last_seen": 1796859800.6710858,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 19,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google lets AI Ultra subscribers use Gemini 4 in outside coding tools",
+    "links": [
+     {
+      "text": "API key",
+      "title": "API key",
+      "url": "https://en.wikipedia.org/wiki/API_key"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has launched a pilot that lets subscribers to its Google AI Ultra plan use Gemini 4 models inside third-party coding tools and agents. The company announced the pilot in a blog post. It runs through January 9, 2027.",
+     "The first eligible apps are Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode and Pi. Subscribers get a separate monthly allowance for these apps, which does not affect their limits in Google's own products. Users who run out can connect a Gemini API key, a code that lets software access Google's models, to continue.",
+     "Four models are offered: Gemini 4 Neon, Carbon and Hydrogen, plus Gemini 3.5 Flash-Lite. Google says connected apps can only run model requests and cannot reach Gmail, Google Drive or other account data.",
+     "The pilot is open only to individual subscribers with personal Gmail accounts. Work, education and business accounts are excluded. Using an Antigravity login in other apps remains against Google's terms of service."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796855886,
+   "title": "Google AI Ultra plan in eligible coding agents",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
   }
  },
  "today": {
