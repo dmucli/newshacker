@@ -9,6 +9,7 @@ TEMPLATES_DIR = ROOT / "templates"
 STATE_FILE = ROOT / "state.json"
 ARCHIVE_DIR = ROOT / "archive"
 SITE_DIR = ROOT / "site"
+STATIC_DIR = ROOT / "static"     # fonts, icons and the offline script, copied into the site as is
 
 # Hacker News
 TOP_N = 30
@@ -109,3 +110,15 @@ HTTP_TIMEOUT = 20.0
 _CONTACT = os.environ.get("NEWSHACKER_CONTACT") or (
     f"https://github.com/{os.environ['GITHUB_REPOSITORY']}" if os.environ.get("GITHUB_REPOSITORY") else "")
 USER_AGENT = f"newshacker/0.2 ({_CONTACT or 'personal news summarizer'})"
+
+# The site's public address, for the RSS feed. On GitHub it's worked out from the
+# repository name (https://<owner>.github.io/<repo>/). Set NEWSHACKER_SITE_URL for a custom domain.
+def _site_url() -> str:
+    url = os.environ.get("NEWSHACKER_SITE_URL", "")
+    if not url and "/" in os.environ.get("GITHUB_REPOSITORY", ""):
+        owner, repo = os.environ["GITHUB_REPOSITORY"].split("/", 1)
+        url = f"https://{owner.lower()}.github.io/{repo}/"
+    return url if not url or url.endswith("/") else url + "/"
+
+
+SITE_URL = _site_url()

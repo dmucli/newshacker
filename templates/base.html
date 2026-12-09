@@ -16,13 +16,32 @@
 <script>
   try { var t = localStorage.getItem("newshacker-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1a1a'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%23fdfdfb' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="{{ static }}icon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ static }}favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{{ static }}apple-touch-icon.png">
+<link rel="manifest" href="{{ root }}manifest.webmanifest" data-static="{{ static }}">
+<meta name="apple-mobile-web-app-title" content="newshacker">
+<link rel="alternate" type="application/rss+xml" title="{{ t.hn_title }}" href="{{ root }}feed.xml">
+<link rel="preload" href="{{ static }}fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  /* Source Serif 4 (SIL Open Font License, fonts/OFL.txt), stored with the site: no outside requests. */
+  @font-face { font-family: "Source Serif"; font-style: normal; font-weight: 200 900; font-display: swap;
+    src: url("{{ static }}fonts/source-serif-4-latin-opsz-normal.woff2") format("woff2");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: "Source Serif"; font-style: normal; font-weight: 200 900; font-display: swap;
+    src: url("{{ static }}fonts/source-serif-4-latin-ext-opsz-normal.woff2") format("woff2");
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: "Source Serif"; font-style: italic; font-weight: 200 900; font-display: swap;
+    src: url("{{ static }}fonts/source-serif-4-latin-opsz-italic.woff2") format("woff2");
+    unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: "Source Serif"; font-style: italic; font-weight: 200 900; font-display: swap;
+    src: url("{{ static }}fonts/source-serif-4-latin-ext-opsz-italic.woff2") format("woff2");
+    unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
   :root {
     --text: #1a1a1a; --muted: #6b6b6b; --faint: #9a9a9a; --line: #e6e4df; --bg: #fdfdfb; --panel: #f4f2ed;
     --link: #1f4fa3; --accent: #b3261e; --flag: #9a6700;
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-    --serif: Charter, "Iowan Old Style", Georgia, "Times New Roman", serif;
+    --serif: "Source Serif", Charter, "Iowan Old Style", Georgia, "Times New Roman", serif;
   }
   :root { color-scheme: light; }
   :root[data-theme="dark"] {
@@ -39,14 +58,20 @@
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--serif); }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.62 var(--serif);
+         font-optical-sizing: auto; font-kerning: normal; text-rendering: optimizeLegibility;
+         -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  @media (min-width: 720px) { body { font-size: 18px; } }
+  p, li { text-wrap: pretty; hanging-punctuation: first; }
+  h1, h2, h3 { text-wrap: balance; }
   a { color: var(--link); }
   main { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
 
   /* Header and tabs */
   header.site { margin-bottom: 1.25rem; }
   .brand { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-  .brand h1 { font-size: 1.7rem; margin: 0; letter-spacing: -.02em; }
+  .brand h1 { font-size: 1.75rem; font-weight: 720; margin: 0; letter-spacing: -.03em; }
+  .brand h1 a::after { content: "."; color: var(--accent); }
   .brand h1 a { color: inherit; text-decoration: none; }
   .brand .updated { font: .8rem var(--sans); color: var(--muted); }
   .brand .tools { display: flex; align-items: center; gap: .75rem; }
@@ -93,16 +118,16 @@
   .thumb { float: right; width: 132px; height: 88px; object-fit: cover; margin: .3rem 0 .6rem 1.1rem;
            border-radius: 6px; background: var(--panel); }
   @media (max-width: 560px) { .thumb { width: 92px; height: 64px; margin-left: .8rem; } }
-  .card h2 { font-size: 1.28rem; line-height: 1.3; margin: 0 0 .3rem; letter-spacing: -.005em; }
+  .card h2 { font-size: 1.3rem; font-weight: 650; line-height: 1.28; margin: 0 0 .35rem; letter-spacing: -.012em; }
   .card h2 a { color: inherit; text-decoration: none; }
   .card h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  .rank { color: var(--faint); font-weight: 400; margin-right: .35rem; font-variant-numeric: tabular-nums; }
+  .rank { color: var(--faint); font: 500 .8em var(--sans); margin-right: .45rem; font-variant-numeric: tabular-nums; vertical-align: .08em; }
   .badge { display: inline-block; font: 700 .62rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase;
            color: var(--bg); background: var(--accent); border-radius: 3px; padding: .25em .45em; vertical-align: .25em; margin-right: .4rem; }
   .badge.soft { color: var(--muted); background: var(--panel); }
   .new-badge { display: none; }
   .is-new .new-badge { display: inline-block; }
-  .meta { font: .8rem/1.5 var(--sans); color: var(--muted); margin: 0 0 .7rem; }
+  .meta { font: .8rem/1.5 var(--sans); color: var(--muted); margin: 0 0 .7rem; font-variant-numeric: tabular-nums; }
   .meta a { color: var(--muted); }
   .meta a:hover { color: var(--text); }
   .original { font: italic .8rem/1.4 var(--sans); color: var(--muted); margin: -.45rem 0 .7rem; }
@@ -144,10 +169,39 @@
   footer { margin-top: 2.5rem; font: .8rem/1.5 var(--sans); color: var(--muted); }
   footer a { color: var(--muted); }
   :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+
+  /* Keyboard navigation, shortcuts list, language suggestion */
+  article.card { scroll-margin-top: 1rem; }
+  article.card.kb { box-shadow: -1.25rem 0 0 -1.05rem var(--accent); }
+  .keys-hint { display: none; }
+  @media (hover: hover) and (pointer: fine) { .keys-hint { display: inline; } }
+  dialog.keys { border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--text);
+                padding: 1.2rem 1.4rem; max-width: 24rem; font: .9rem/1.5 var(--sans); }
+  dialog.keys:focus-visible { outline: none; }
+  dialog.keys::backdrop { background: rgb(0 0 0 / .35); }
+  dialog.keys h2 { font: 700 1rem var(--sans); margin: 0 0 .6rem; }
+  dialog.keys table { border-collapse: collapse; width: 100%; }
+  dialog.keys td { padding: .25rem 0; vertical-align: top; }
+  dialog.keys td:first-child { padding-right: 1rem; white-space: nowrap; }
+  kbd { font: 600 .8rem var(--sans); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: .05rem .35rem; }
+  .lang-offer { display: flex; gap: .8rem; align-items: center; flex-wrap: wrap; margin: 0 0 1rem; padding: .6rem .9rem;
+                background: var(--panel); border-radius: 8px; font: .85rem var(--sans); }
+  .lang-offer[hidden] { display: none; }
+  .lang-offer p { margin: 0; flex: 1 1 12rem; }
+  .lang-offer button { font: 600 .8rem var(--sans); border-radius: 999px; padding: .35rem .8rem; cursor: pointer;
+                       border: 1px solid var(--line); background: transparent; color: var(--muted); }
+  .lang-offer button.yes { background: var(--text); color: var(--bg); border-color: var(--text); }
 </style>
 </head>
 <body>
 <main>
+{% if t.lang == "en" %}
+<div class="lang-offer" hidden lang="fr">
+  <p>newshacker existe aussi en français.</p>
+  <button type="button" class="yes">Lire en français</button>
+  <button type="button" class="no">Non merci</button>
+</div>
+{% endif %}
 <header class="site">
   <div class="brand">
     <h1><a href="{{ root }}index.html">newshacker</a></h1>
@@ -173,9 +227,14 @@
 
 <footer>
   <p>{{ t.footer }} <a href="{{ root }}about.html">{{ t.how }}</a>.</p>
+  <p><a href="{{ root }}feed.xml">{{ t.rss }}</a><span class="keys-hint"> · {{ t.keys_hint }}</span></p>
   {% if over_budget %}<p>{{ t.over_budget }}</p>{% endif %}
 </footer>
 </main>
+<dialog class="keys" aria-labelledby="keys-title">
+  <h2 id="keys-title">{{ t.keys_title }}</h2>
+  <table>{% for k, what in t["keys"] %}<tr><td><kbd>{{ k }}</kbd></td><td>{{ what }}</td></tr>{% endfor %}</table>
+</dialog>
 <script>
   var T = {{ t.js | tojson }};
   // "Updated 25 min ago" instead of a fixed time.
@@ -246,6 +305,66 @@
     });
     apply(new URLSearchParams(location.search).get("topic") || "");
   })();
+
+  // Keyboard shortcuts (press ? for the list). Off while typing or with Ctrl, Cmd or Alt held.
+  (function () {
+    var dialog = document.querySelector("dialog.keys"), current = -1;
+    function cards() { return Array.prototype.filter.call(document.querySelectorAll("article.card"), function (c) { return !c.hidden; }); }
+    function select(i) {
+      var list = cards();
+      if (!list.length) return;
+      current = Math.max(0, Math.min(list.length - 1, i));
+      list.forEach(function (c) { c.classList.remove("kb"); });
+      list[current].classList.add("kb");
+      list[current].scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }
+    function card() { var list = cards(); return current >= 0 ? list[current] : null; }
+    function toggle(d) { if (d) d.open = !d.open; }
+    document.addEventListener("keydown", function (e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      var tag = (e.target.tagName || "").toLowerCase();
+      if (tag === "input" || tag === "textarea" || tag === "select" || e.target.isContentEditable) return;
+      if (dialog.open) { if (e.key === "?") dialog.close(); return; }
+      var c = card(), link;
+      switch (e.key) {
+        case "j": select(current + 1); break;
+        case "k": select(current - 1); break;
+        case "o": if (c && (link = c.querySelector("h2 a"))) window.open(link.href, "_blank", "noopener"); break;
+        case "c": if (c && (link = c.querySelector('.meta a[href*="news.ycombinator.com"]'))) window.open(link.href, "_blank", "noopener"); break;
+        case "m": if (c) toggle(c.querySelector("details.more")); break;
+        case "d": if (c) toggle(c.querySelector("details:not(.more):not(.preview)")); break;
+        case "t": document.querySelector(".theme-toggle").click(); break;
+        case "l": document.querySelector(".lang-switch").click(); break;
+        case "?": dialog.showModal(); break;
+        default: return;
+      }
+      e.preventDefault();
+    });
+    dialog.addEventListener("click", function (e) { if (e.target === dialog) dialog.close(); });
+  })();
+
+  // Language: remember the reader's choice, and offer French to French-speaking browsers once.
+  (function () {
+    var key = "newshacker-lang", lang = document.documentElement.lang, choice = null;
+    var switcher = document.querySelector(".lang-switch");
+    try { choice = localStorage.getItem(key); } catch (e) {}
+    function remember(value) { try { localStorage.setItem(key, value); } catch (e) {} }
+    switcher.addEventListener("click", function () { remember(switcher.getAttribute("hreflang")); });
+    var cameFromSite = document.referrer && new URL(document.referrer).origin === location.origin;
+    if (choice && choice !== lang && !cameFromSite) { location.replace(switcher.href); return; }
+    var offer = document.querySelector(".lang-offer");
+    var wanted = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+    if (!offer || choice || wanted.slice(0, 2) !== "fr") return;
+    offer.hidden = false;
+    offer.querySelector(".yes").addEventListener("click", function () { remember("fr"); location.href = switcher.href; });
+    offer.querySelector(".no").addEventListener("click", function () { remember("en"); offer.hidden = true; });
+  })();
+
+  // Installable app and offline reading.
+  if ("serviceWorker" in navigator && location.protocol === "https:") {
+    var manifestLink = document.querySelector('link[rel="manifest"]');
+    navigator.serviceWorker.register(manifestLink.dataset.static + "sw.js").catch(function () {});
+  }
 
   // "New" badge on stories you haven't seen before. Stored in this browser only.
   (function () {
