@@ -219,6 +219,14 @@ None of this costs API money: pictures and preview checks come from the article 
 
 Each front-page story gets one or two topics (AI, Programming, Security, Science, Hardware, Business, Policy & law, Culture). One Haiku call per run tags every front-page story that has none yet, from its headline, site and first paragraph, so it costs about a cent a run. Chips above the list filter the page; the choice is kept in the address (`?topic=ai`) so a filtered page can be shared. The prompt is `prompts/topics.md`, the list `TOPICS` in `summarize.py`.
 
+## 8c. Reading it: app, feed, keyboard, language
+
+- Installable: `manifest.webmanifest` per language and a service worker (`static/sw.js`). Pages are fetched from the network first and saved, so the last pages read work offline; fonts and icons come from the saved copy.
+- RSS: `feed.xml` and `fr/feed.xml`, the summarized front-page stories with their Wikipedia links and topics. The feed needs the site's address: worked out from `GITHUB_REPOSITORY`, or `NEWSHACKER_SITE_URL`.
+- Keyboard: j/k next and previous story, o open, c comments, m read more, d discussion, t theme, l language, ? list.
+- Language: a click on FR/EN is remembered; arriving from elsewhere on the other language's page sends you to the one you chose. A browser set to French gets a one-time offer of the French edition.
+- Type: Source Serif 4 (variable, optical sizes), stored in `static/fonts/` under the SIL Open Font License, so no outside requests. Icon: a bold serif "n" with a red full stop (`static/icon.svg`, PNG sizes beside it).
+
 ## 9. Wikipedia most-read (v0.4)
 
 A second tab lists the 10 English Wikipedia articles people read most the previous day (UTC), and says why each one was popular.

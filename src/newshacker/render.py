@@ -11,6 +11,8 @@
 
 from __future__ import annotations
 
+import json
+import shutil
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -19,7 +21,7 @@ from urllib.parse import urlparse
 from markupsafe import Markup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import archive, config, i18n, wikitop
+from . import archive, config, feed, i18n, wikitop
 from .i18n import STRINGS, day_label
 from .wiki import Link, linkify
 
@@ -69,6 +71,7 @@ def story_view(story: dict, now: float, lang: str = "en") -> dict:
         "score": story.get("score", 0),
         "comments": story.get("comments", 0),
         "age": age(story.get("time", now), now, lang),
+        "time": story.get("time", now),
         "summary_html": None,
         "read_note_html": None,
         "partial": story.get("article_status") == "partial",
@@ -170,14 +173,18 @@ class Site:
         root = "../" * path.count("/")
         other = switch_path or path
         switch_url = root + ("fr/" if self.lang == "en" else "../") + other
-        return self.env.get_template(template).render(**self.common, root=root, switch_url=switch_url,
-                                                      **values)
+        static = root + ("" if self.lang == "en" else "../")   # icons, fonts, sw.js sit at the site's top
+        return self.env.get_template(template).render(**self.common, root=root, static=static,
+                                                      switch_url=switch_url, **values)
 
     # --- Hacker News ----------------------------------------------------------
 
-    def front_page(self, state: dict) -> str:
+    def front_views(self, state: dict) -> list[dict]:
         stories = [state["stories"][str(i)] for i in state["front_page"] if str(i) in state["stories"]]
-        views = [story_view(s, self.now, self.lang) for s in stories]
+        return [story_view(s, self.now, self.lang) for s in stories]
+
+    def front_page(self, state: dict) -> str:
+        views = self.front_views(state)
         return self.page("index.html", "index.html", page_title=self.t["hn_title"],
                          description=self.t["hn_description"], section="hn", intro=self.t["hn_intro"],
                          stories=views, chips=topic_chips(views, self.lang))
@@ -226,6 +233,24 @@ class Site:
                          description=self.t["hn_description"], section="about")
 
 
+def manifest(lang: str) -> str:
+    """Web app manifest: lets the site be installed on a phone's home screen."""
+    t = STRINGS[lang]
+    icons = "" if lang == "en" else "../"
+    return json.dumps({
+        "id": "./index.html", "name": "newshacker", "short_name": "newshacker", "lang": lang,
+        "description": t["hn_description"], "start_url": "./index.html",
+        "scope": "./" if lang == "en" else "../", "display": "standalone",
+        "background_color": "#fdfdfb", "theme_color": "#fdfdfb",
+        "icons": [
+            {"src": f"{icons}icon-192.png", "sizes": "192x192", "type": "image/png"},
+            {"src": f"{icons}icon-512.png", "sizes": "512x512", "type": "image/png"},
+            {"src": f"{icons}icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+            {"src": f"{icons}icon.svg", "sizes": "any", "type": "image/svg+xml"},
+        ],
+    }, ensure_ascii=False, indent=1)
+
+
 def render(state: dict, over_budget: bool = False, now: float | None = None, lang: str = "en") -> str:
     """The Hacker News front page alone (used by tests)."""
     return Site(now or time.time(), over_budget, lang).front_page(state)
@@ -236,12 +261,17 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
     now = now or time.time()
     hn_days = archive.days(archive_dir)
     records = {day: archive.load_day(day, archive_dir) for day in hn_days}
+    site_dir.mkdir(parents=True, exist_ok=True)
+    if config.STATIC_DIR.exists():
+        shutil.copytree(config.STATIC_DIR, site_dir, dirs_exist_ok=True)
     for lang in i18n.LANGS:
         site = Site(now, over_budget, lang)
         out = site_dir if lang == "en" else site_dir / lang
         for sub in ("archive", "wikipedia"):
             (out / sub).mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(site.front_page(state))
+        (out / "feed.xml").write_text(feed.build(site.front_views(state), now, lang))
+        (out / "manifest.webmanifest").write_text(manifest(lang))
         (out / "about.html").write_text(site.about())
 
         # Hacker News history, newest first.
