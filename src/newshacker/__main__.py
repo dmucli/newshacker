@@ -13,6 +13,7 @@ import json
 import sys
 import time
 from dataclasses import asdict
+from urllib.parse import urlparse
 from datetime import date, timedelta
 
 import anthropic
@@ -222,6 +223,34 @@ def run_french(http: httpx.Client, summarizer, data: dict) -> bool:
     return False
 
 
+def run_topics(summarizer, data: dict) -> bool:
+    """Tag front-page stories that have no topic yet, in one call. Returns True if the budget ran out."""
+    todo = []
+    for story_id in data["front_page"]:
+        story = data["stories"].get(str(story_id))
+        if not story or story.get("topics"):
+            continue
+        summary = story.get("summary") or {}
+        url = story.get("url") or ""
+        todo.append({"id": story["id"], "title": summary.get("headline") or story["title"],
+                     "domain": urlparse(url).hostname if url else "",
+                     "summary": (summary.get("paragraphs") or [""])[0]})
+    if not todo:
+        return False
+    try:
+        found = summarizer.topics(todo)
+    except OverBudget:
+        log("Topics: daily budget reached")
+        return True
+    except (NoSummary, anthropic.APIError) as error:
+        log(f"Topics: skipped this run ({error})")
+        return False
+    for story_id, topics in found.items():
+        data["stories"][str(story_id)]["topics"] = topics
+    log(f"Topics: {len(found)} of {len(todo)} stories tagged")
+    return False
+
+
 def french_links(http: httpx.Client, english: list[dict], terms: list[dict]) -> list[wiki.Link]:
     """Point the French text's terms at French Wikipedia, or keep the English article if there's none."""
     french_words = {t["en_text"]: t["fr_text"] for t in terms if t.get("en_text") and t.get("fr_text")}
@@ -326,6 +355,9 @@ class DryRunSummarizer:
                 "about": article["extract"][:300], "confidence": "unclear", "terms": [], "sources": [],
                 "unchecked": False, "problems": [], "model": "dry-run"}
 
+    def topics(self, stories):
+        return {story["id"]: ["programming"] for story in stories}
+
     def discussion(self, story, comments_text):
         return {"main_view": f"[Dry run] {len(comments_text)} characters of comments selected.",
                 "disagreement": "", "additions": [], "links": [], "unchecked": False,
@@ -353,6 +385,8 @@ def main(argv: list[str] | None = None) -> int:
     with httpx.Client(timeout=config.HTTP_TIMEOUT, headers=headers, follow_redirects=True) as http:
         try:
             over_budget = run(http, summarizer, data, limit=args.limit, discussions=not args.no_discussions)
+            if not over_budget:
+                over_budget = run_topics(summarizer, data)
             if not over_budget and not args.no_french:
                 over_budget = run_french(http, summarizer, data)
             if not over_budget and not args.no_wikipedia:

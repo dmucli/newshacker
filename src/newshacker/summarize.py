@@ -91,6 +91,29 @@ ARTICLE_WEB_SCHEMA = {
 }
 
 
+TOPICS = ("ai", "programming", "security", "science", "hardware", "business", "policy", "culture")
+
+TOPICS_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "stories": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {"type": "integer"},
+                    "topics": {"type": "array", "items": {"type": "string", "enum": list(TOPICS)}},
+                },
+                "required": ["id", "topics"],
+                "additionalProperties": False,
+            },
+        },
+    },
+    "required": ["stories"],
+    "additionalProperties": False,
+}
+
+
 TRANSLATED_ARTICLE_SCHEMA = {
     "type": "object",
     "properties": {
@@ -256,6 +279,25 @@ class Summarizer:
         return result
 
     # --- French edition: translations of the English summaries ----------------
+
+    def topics(self, stories: list[dict]) -> dict[int, list[str]]:
+        """One call for many stories: {id: ["ai", "security"]}. Stories missing from the answer are left out."""
+        lines = []
+        for story in stories:
+            line = f"id {story['id']}: {story['title']}"
+            if story.get("domain"):
+                line += f" ({story['domain']})"
+            if story.get("summary"):
+                line += f"\n  {story['summary'][:300]}"
+            lines.append(line)
+        result = self._call(config.TOPIC_MODEL, prompt("topics"), "\n".join(lines), TOPICS_SCHEMA)
+        wanted = {story["id"] for story in stories}
+        found = {}
+        for item in result.get("stories", []):
+            topics = [t for t in dict.fromkeys(item.get("topics", [])) if t in TOPICS][:2]
+            if item.get("id") in wanted and topics:
+                found[item["id"]] = topics
+        return found
 
     def translate_article(self, summary: dict) -> dict:
         source = {"headline": summary["headline"], "paragraphs": summary["paragraphs"],

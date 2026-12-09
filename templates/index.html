@@ -8,13 +8,21 @@
 {% endblock %}
 
 {% block content %}
+{% if chips | length > 1 %}
+<div class="chips" role="group" aria-label="{{ t.filter_label }}">
+  <button type="button" class="chip" data-topic="" aria-pressed="true">{{ t.all_topics }}</button>
+  {%- for c in chips %}
+  <button type="button" class="chip" data-topic="{{ c.key }}" aria-pressed="false">{{ c.label }} <span class="n">{{ c.count }}</span></button>
+  {%- endfor %}
+</div>
+{% endif %}
 {% for s in stories %}
-<article class="card" id="s{{ s.id }}" data-track="hn-{{ s.id }}">
+<article class="card" id="s{{ s.id }}" data-track="hn-{{ s.id }}" data-topics="{{ s.topics | map(attribute='key') | join(' ') }}">
   {% if s.image %}<a href="{{ s.link }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ s.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>{% endif %}
   <h2><span class="badge new-badge">{{ t.new }}</span><span class="rank">{{ loop.index }}</span><a href="{{ s.link }}">{{ s.headline }}</a></h2>
   <p class="meta">
     {% if s.domain %}{{ s.domain }} · {% endif %}{{ s.score }} {{ t.points }} ·
-    <a href="{{ s.hn_url }}">{{ t.comments_on_hn.format(n=s.comments) }}</a> · {{ s.age }}
+    <a href="{{ s.hn_url }}">{{ t.comments_on_hn.format(n=s.comments) }}</a> · {{ s.age }}{% for tp in s.topics %} · <span class="topic">{{ tp.label }}</span>{% endfor %}
   </p>
   {% if s.show_hn_title %}<p class="original">{{ t.original_title.format(title=s.title) }}</p>{% endif %}
 

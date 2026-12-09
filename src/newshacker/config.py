@@ -73,6 +73,7 @@ WIKI_SUMMARY_MAX_WORDS = 160
 # French edition (site/fr/). Hacker News summaries are translated from the English;
 # the Wikipedia tab is French Wikipedia's own most-read list, written in French.
 TRANSLATE_MODEL = ARTICLE_MODEL
+TOPIC_MODEL = DISCUSSION_MODEL   # one cheap call per run tags the new front-page stories
 WIKI_FR_EXCLUDE = ("Wikipédia:Accueil_principal", "Accueil", "Spécial:", "Special:", "Wikipédia",
                    "Portail:", "Fichier:", "Aide:", "Discussion:", "Catégorie:", "Modèle:",
                    "Utilisateur:", "Projet:", "Décès_en_", "Décès_", "-", "Undefined")
