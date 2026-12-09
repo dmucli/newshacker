@@ -1,39 +1,39 @@
 {
  "front_page": [
+  50823377,
   50822944,
   50818064,
-  50823377,
   50818663,
+  50774622,
+  50825328,
+  50822639,
   50810966,
   50780575,
-  50783705,
-  50814216,
   50809071,
+  50783705,
   50813672,
-  50819142,
+  50823972,
   50771154,
-  50818230,
-  50810899,
-  50813095,
+  50810026,
+  50819142,
   50812260,
-  50823054,
-  50813949,
-  50784426,
-  50773150,
+  50810899,
+  50818230,
+  50814216,
+  50813095,
   50806994,
-  50788503,
+  50773150,
   50808749,
-  50814250,
   50818260,
-  50782476,
-  50804628,
-  50810573,
-  50810109,
-  50753473
+  50788503,
+  50813949,
+  50814250,
+  50784426,
+  50804628
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
-  "2026-12-09": 5.133634
+  "2026-12-09": 5.58631
  },
  "stories": {
   "50729107": {
@@ -531,7 +531,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "tech234a",
-   "comments": 52,
+   "comments": 65,
    "discussion": {
     "additions": [
      "Chrome checks a signed configuration file, called a seed, that controls which experiments and features a browser gets. Until November 21, that check used a single P-256 key.",
@@ -623,12 +623,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50771154",
    "id": 50771154,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": "x",
    "read_via_url": "https://twitter.com/paulmillr/status/2129049156719427881",
    "reader_version": 2,
-   "score": 200,
+   "score": 221,
    "summary": {
     "article_type": "other",
     "headline": "Chrome update switched config signing to hybrid post-quantum scheme, developer says",
@@ -673,7 +673,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "Brajeshwar",
-   "comments": 217,
+   "comments": 235,
    "discussion": {
     "additions": [
      "A commenter who says they are a biologist explains that resistance genes can spread between bacteria by swapping small pieces of DNA. Such genes may have existed in nature long before modern use.",
@@ -740,12 +740,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50773150",
    "id": 50773150,
    "image": "https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 216,
+   "score": 225,
    "summary": {
     "article_type": "opinion",
     "headline": "Big drug companies left antibiotics over science, money and regulation, essay says",
@@ -841,6 +841,112 @@
    "time": 1796481372,
    "title": "Chrome Prerendering Is Weird",
    "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird"
+  },
+  "50774622": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "lowdanie",
+   "comments": 14,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un billet de blog explique une nouvelle preuve que VP diffère de VNP",
+     "links": [
+      {
+       "text": "P contre NP",
+       "title": "Problème P ≟ NP",
+       "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_P_%E2%89%9F_NP"
+      },
+      {
+       "text": "théorie de la complexité",
+       "title": "Théorie de la complexité (informatique théorique)",
+       "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_la_complexit%C3%A9_(informatique_th%C3%A9orique)"
+      },
+      {
+       "text": "circuit arithmétique",
+       "title": "Arithmetic circuit complexity",
+       "url": "https://en.wikipedia.org/wiki/Arithmetic_circuit_complexity"
+      },
+      {
+       "text": "rang tensoriel",
+       "title": "Tensor rank decomposition",
+       "url": "https://en.wikipedia.org/wiki/Tensor_rank_decomposition"
+      },
+      {
+       "text": "exposant de la multiplication matricielle",
+       "title": "Matrix multiplication algorithm",
+       "url": "https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le mathématicien Daniel Lowengrub présente une preuve récente que VP et VNP, deux classes de problèmes algébriques, sont différentes. Selon lui, Anthropic et OpenAI ont chacun publié une preuve de ce résultat la semaine précédant son billet du 29 novembre 2026.",
+      "La question VP contre VNP est la version algébrique de P contre NP, un problème ouvert central de la théorie de la complexité, qui étudie la difficulté de calcul des problèmes. VP et VNP classent les polynômes selon le nombre d'étapes nécessaires à un circuit arithmétique, un réseau d'opérations d'addition et de multiplication, pour les calculer.",
+      "Selon l'auteur, la preuve se ramène à un théorème qui relie la taille d'un circuit à la difficulté de couper un graphe en deux moitiés équilibrées. Appliqué aux graphes en grille carrée, il montre que certains polynômes exigent un nombre d'étapes plus que polynomial.",
+      "La démonstration de ce théorème fait appel à de nouvelles techniques qui relient le rang tensoriel à la géométrie euclidienne, écrit-il. Une prépublication associée a utilisé le même cadre pour montrer que l'exposant de la multiplication matricielle vaut 9/4."
+     ],
+     "problems": [],
+     "source": "005724add8ee",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50774622",
+   "id": 50774622,
+   "last_seen": 1796838146.971622,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 42,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blog post explains new proof that VP differs from VNP",
+    "links": [
+     {
+      "text": "P versus NP",
+      "title": "P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+     },
+     {
+      "text": "complexity theory",
+      "title": "Computational complexity theory",
+      "url": "https://en.wikipedia.org/wiki/Computational_complexity_theory"
+     },
+     {
+      "text": "arithmetic circuit",
+      "title": "Arithmetic circuit complexity",
+      "url": "https://en.wikipedia.org/wiki/Arithmetic_circuit_complexity"
+     },
+     {
+      "text": "tensor rank",
+      "title": "Tensor rank decomposition",
+      "url": "https://en.wikipedia.org/wiki/Tensor_rank_decomposition"
+     },
+     {
+      "text": "matrix multiplication exponent",
+      "title": "Matrix multiplication algorithm",
+      "url": "https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, mathematician Daniel Lowengrub walks through a recent proof that VP and VNP, two classes of algebraic problems, are different. He writes that Anthropic and OpenAI both released proofs of the result the week before his November 29, 2026 post.",
+     "The VP versus VNP question is the algebraic version of P versus NP, a central open problem in complexity theory, the study of how hard problems are to compute. VP and VNP sort polynomials by how many steps an arithmetic circuit, a network of addition and multiplication operations, needs to compute them.",
+     "According to the author, the proof reduces to a theorem linking circuit size to how hard a graph is to split into two balanced halves. Applied to square grid graphs, it shows certain polynomials need more than polynomially many steps.",
+     "Proving that theorem uses new techniques connecting tensor rank to Euclidean geometry, he writes. A companion preprint used the same framework to show that the matrix multiplication exponent is 9/4."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796485377,
+   "title": "Understanding the VP ≠ VNP Proof",
+   "topics": [
+    "science",
+    "programming"
+   ],
+   "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp"
   },
   "50775173": {
    "article_status": "full",
@@ -1196,7 +1302,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "azhenley",
-   "comments": 48,
+   "comments": 61,
    "discussion": {
     "additions": [
      "A commenter explains shaders with a line-drawing example. A normal drawing routine moves step by step along a line, while a shader asks, for each pixel, whether it lies on the line.",
@@ -1275,12 +1381,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50780575",
    "id": 50780575,
    "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 221,
+   "score": 273,
    "summary": {
     "article_type": "tutorial",
     "headline": "Tutorial ranks shader math in ten levels of difficulty",
@@ -1593,9 +1699,65 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "Bluestein",
-   "comments": 8,
+   "comments": 23,
+   "discussion": {
+    "additions": [
+     "A commenter says the Arecibo radio telescope in Puerto Rico was built with help from a defense research agency. The commenter says it was used for signals intelligence, the interception of foreign communications, from early on.",
+     "A commenter who says they worked for several defense contractors in Silicon Valley says those firms built advanced signal processing equipment during the Cold War.",
+     "A commenter notes that the Sugar Grove station in West Virginia once had a planned 600-foot steerable dish, which would have been far larger than today's largest such telescope."
+    ],
+    "comment_count": 23,
+    "comments_read": 20,
+    "disagreement": "One commenter warns readers not to assume that news about government secrets is what it seems, since hidden motives often surface only years later. This is a general caution rather than a direct rebuttal of the paper.",
+    "links": [
+     {
+      "label": "American Radio Relay League page on moonbounce, an amateur radio method of bouncing signals off the moon",
+      "url": "https://www.arrl.org/weak-signal-vhf-dx-meteor-scatter-eme-moonbounce"
+     },
+     {
+      "label": "Wikipedia page on the Sugar Grove listening station in West Virginia",
+      "url": "https://en.wikipedia.org/wiki/Sugar_Grove_Station"
+     },
+     {
+      "label": "Wikipedia page on the circular antenna arrays, nicknamed elephant cages, used for signal interception",
+      "url": "https://en.wikipedia.org/wiki/Circularly_disposed_antenna_array"
+     }
+    ],
+    "main_view": "Most commenters treat the story as a clever piece of Cold War spying that used the moon as a radio mirror. Several say the history of the NSA and Silicon Valley's military roots matters more than the technique itself.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le radiotélescope d'Arecibo, à Porto Rico, a été construit avec l'aide d'une agence de recherche du ministère de la Défense. Il affirme qu'il a servi dès ses débuts au renseignement d'origine électromagnétique, c'est-à-dire à l'interception des communications étrangères.",
+      "Un commentateur, qui dit avoir travaillé pour plusieurs sous-traitants de la défense dans la Silicon Valley, affirme que ces entreprises ont fabriqué du matériel avancé de traitement du signal pendant la guerre froide.",
+      "Un commentateur rappelle que la station de Sugar Grove, en Virginie-Occidentale, devait autrefois accueillir une antenne parabolique orientable de 600 pieds (environ 180 mètres). Elle aurait été bien plus grande que le plus grand télescope de ce type existant aujourd'hui."
+     ],
+     "disagreement": "Un commentateur invite les lecteurs à ne pas prendre pour argent comptant les informations sur les secrets d'État, car les motivations cachées n'apparaissent souvent que des années plus tard. Il s'agit d'une mise en garde générale, et non d'une réfutation directe de l'article.",
+     "links": [
+      {
+       "label": "Page de l'American Radio Relay League sur le moonbounce, une technique de radioamateur qui consiste à faire rebondir des signaux sur la Lune",
+       "url": "https://www.arrl.org/weak-signal-vhf-dx-meteor-scatter-eme-moonbounce"
+      },
+      {
+       "label": "Page Wikipédia sur la station d'écoute de Sugar Grove, en Virginie-Occidentale",
+       "url": "https://en.wikipedia.org/wiki/Sugar_Grove_Station"
+      },
+      {
+       "label": "Page Wikipédia sur les réseaux d'antennes circulaires, surnommés « cages à éléphants », utilisés pour l'interception de signaux",
+       "url": "https://en.wikipedia.org/wiki/Circularly_disposed_antenna_array"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette histoire une habile opération d'espionnage de la guerre froide, qui utilisait la Lune comme miroir radio. Plusieurs estiment que l'histoire de la NSA et les racines militaires de la Silicon Valley comptent davantage que la technique elle-même.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1163a4eed360",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un document déclassifié de la CIA décrit l'espionnage de radars soviétiques via la Lune",
      "links": [
@@ -1629,12 +1791,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50783705",
    "id": 50783705,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 46,
+   "score": 63,
    "summary": {
     "article_type": "other",
     "headline": "Declassified CIA paper describes spying on Soviet radars via the moon",
@@ -1679,7 +1841,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "jonotime",
-   "comments": 21,
+   "comments": 24,
    "discussion": {
     "additions": [
      "A commenter who says they work at an open source company reports more than 800 AI-assisted reports since October. They say about 98 percent were useless, though a few found real problems.",
@@ -1753,12 +1915,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50784426",
    "id": 50784426,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 33,
+   "score": 34,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer defends using AI to send bug reports to open source projects",
@@ -1803,7 +1965,7 @@
    "article_status": "full",
    "best_rank": 21,
    "by": "zdw",
-   "comments": 38,
+   "comments": 50,
    "discussion": {
     "additions": [
      "A commenter notes that the NSA guidance applies to National Security Systems, not all users, and that it does not mention secp256k1, the curve used by Bitcoin.",
@@ -1903,12 +2065,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50788503",
    "id": 50788503,
    "image": "https://www.johndcook.com/blog/wp-content/uploads/2022/05/twittercard.png",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 104,
+   "score": 121,
    "summary": {
     "article_type": "opinion",
     "headline": "Blog post weighs Ed448 as an alternative to the NSA's P-384 curve",
@@ -2931,7 +3093,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "samclemens",
-   "comments": 88,
+   "comments": 91,
    "discussion": {
     "additions": [
      "A commenter who says they are a heavy daily AI user argues that an AI tutor could drill students for exams. They say they would have welcomed such a tutor as a student.",
@@ -3000,12 +3162,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804628",
    "id": 50804628,
    "image": "https://d181q449nqu6en.cloudfront.net/content/craft/articles/Tyson-Web-Preview.jpg",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 210,
+   "score": 221,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist questions the boom in online learning for adults",
@@ -3150,7 +3312,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "mpweiher",
-   "comments": 388,
+   "comments": 402,
    "discussion": {
     "additions": [
      "A commenter who says they run a local model on a 128GB Strix Halo machine reports performance close to a 2025 frontier model for their own work.",
@@ -3240,12 +3402,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
    "id": 50806994,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 442,
+   "score": 461,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer finds local Qwen4 model nearly matches paid AI for coding",
@@ -3728,7 +3890,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "allanmacgregor",
-   "comments": 554,
+   "comments": 571,
    "discussion": {
     "additions": [
      "A commenter who says they have ADHD and recovered from burnout says creative work, such as making music, helps more than simply resting.",
@@ -3807,9 +3969,9 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50808749",
    "id": 50808749,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
-   "score": 1020,
+   "score": 1064,
    "summary": {
     "article_type": "other",
     "headline": "Developer says AI coding tools have left them burned out",
@@ -3896,7 +4058,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "encyclopedism",
-   "comments": 639,
+   "comments": 656,
    "discussion": {
     "additions": [
      "A commenter reports that the talk was about Claude, the AI model from Anthropic, rather than other AI systems, and that Knuth mentioned Copilot in a previous year's talk.",
@@ -3984,9 +4146,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "id": 50809071,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
-   "score": 986,
+   "score": 1023,
    "summary": {
     "article_type": "other",
     "headline": "Donald Knuth says AI now rivals his best graduate student",
@@ -4196,6 +4358,91 @@
    "time": 1796744063,
    "title": "Anthropic makes first payment in record £1.1B settlement",
    "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"
+  },
+  "50810026": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "g0xA52A2A",
+   "comments": 4,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur réécrit le cœur de Kubernetes pour lancer 16 000 conteneurs par seconde",
+     "links": [
+      {
+       "text": "Kubernetes",
+       "title": "Kubernetes",
+       "url": "https://fr.wikipedia.org/wiki/Kubernetes"
+      },
+      {
+       "text": "etcd",
+       "title": "Etcd",
+       "url": "https://en.wikipedia.org/wiki/Etcd"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Kyle présente Karavel, un projet personnel. Il réécrit une partie de Kubernetes, un logiciel qui exécute des programmes sur de nombreuses machines, afin de répartir le travail beaucoup plus vite. Selon lui, Karavel atteint 16 000 pods par seconde, contre environ 60 pour les premières versions de Kubernetes. Un pod est un petit groupe de programmes que Kubernetes exécute ensemble.",
+      "Karavel fusionne plusieurs composants de Kubernetes en un seul processus écrit en Rust. Parmi eux figurent la base de données etcd, qui conserve l'état du cluster, et l'ordonnanceur. Rust est un langage de programmation conçu pour éviter les erreurs de mémoire. L'interface standard de Kubernetes reste inchangée, si bien que les outils et réglages existants fonctionnent toujours, selon l'auteur.",
+      "Son plus grand test a porté sur 100 000 nœuds simulés et 100 000 pods, sur une seule machine à 32 cœurs. Selon lui, une expérience antérieure, baptisée k8s-1m, atteignait un débit de pods comparable, mais mobilisait 9 646 cœurs de processeur pour son système de contrôle.",
+      "Il n'a pas pu tester un million de nœuds, Google Cloud ayant refusé de relever son quota. Il précise que Karavel n'est pas destiné à un usage en production."
+     ],
+     "problems": [],
+     "source": "1b46422f39d6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50810026",
+   "id": 50810026,
+   "last_seen": 1796838146.971622,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 27,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer rebuilds Kubernetes core to launch 16,000 software containers per second",
+    "links": [
+     {
+      "text": "Kubernetes",
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes"
+     },
+     {
+      "text": "etcd",
+      "title": "Etcd",
+      "url": "https://en.wikipedia.org/wiki/Etcd"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Kyle describes Karavel, a personal project that rewrites part of Kubernetes, software that runs programs across many machines, to schedule work much faster. He says it reaches 16,000 pods per second, compared with about 60 in early Kubernetes. A pod is a small group of programs Kubernetes runs together.",
+     "Karavel merges several Kubernetes components, including the etcd database, which stores the cluster's state, and the scheduler, into a single process written in Rust. Rust is a programming language designed to prevent memory bugs. The standard Kubernetes front end stays unchanged, so the author says existing tools and settings still work.",
+     "His largest test used 100,000 simulated nodes and 100,000 pods on one 32-core machine. He says an earlier experiment called k8s-1m reached similar pod throughput but used 9,646 processor cores for its control system.",
+     "He could not test one million nodes because Google Cloud would not raise his quota. He says Karavel is not meant for production use."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796745554,
+   "title": "Solving the K8s-1M Problem",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/"
   },
   "50810109": {
    "article_status": "full",
@@ -4758,7 +5005,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "vinhnx",
-   "comments": 184,
+   "comments": 192,
    "discussion": {
     "additions": [
      "A commenter says prompt caching, which bills repeated text at a lower rate, likely explains why token counts rise while spending stays flat.",
@@ -4835,12 +5082,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810899",
    "id": 50810899,
    "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 548,
+   "score": 576,
    "summary": {
     "article_type": "other",
     "headline": "OpenRouter says AI agents now use most tokens on its platform",
@@ -4885,7 +5132,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "ollin",
-   "comments": 555,
+   "comments": 568,
    "discussion": {
     "additions": [
      "A commenter who runs a blind comparison site says Nano Banana 3 scored well against its earlier version, but Nano Banana Pro was rated lower on a separate test.",
@@ -4983,12 +5230,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810966",
    "id": 50810966,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 1206,
+   "score": 1243,
    "summary": {
     "article_type": "release",
     "headline": "Google releases Nano Banana 3 image model with layer-based editing",
@@ -5368,7 +5615,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "tosh",
-   "comments": 811,
+   "comments": 995,
    "discussion": {
     "additions": [
      "A commenter who says they worked for years automating IT tasks says AI adds unpredictable errors where automation was meant to remove them.",
@@ -5454,12 +5701,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50812260",
    "id": 50812260,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": "x",
    "read_via_url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
    "reader_version": 2,
-   "score": 335,
+   "score": 399,
    "summary": {
     "article_type": "opinion",
     "headline": "John Carmack says he is curious about anti-AI motivations",
@@ -5617,7 +5864,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "lnivlac",
-   "comments": 111,
+   "comments": 123,
    "discussion": {
     "additions": [
      "A commenter says Niantic sold off its games business more than a year ago, and that the buyer may hold the rights to the game data.",
@@ -5705,12 +5952,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50813095",
    "id": 50813095,
    "image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 462,
+   "score": 477,
    "summary": {
     "article_type": "release",
     "headline": "Niantic Spatial introduces Vega, an AI model for mapping real places",
@@ -5749,7 +5996,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "tptacek",
-   "comments": 177,
+   "comments": 184,
    "discussion": {
     "additions": [
      "The essay's author joined the thread and said the idea of limiting access to accredited researchers is among the parts he is least sure of. He said he does not want a rule that lets some people have crypto tools and others not.",
@@ -5823,12 +6070,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50813672",
    "id": 50813672,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 432,
+   "score": 454,
    "summary": {
     "article_type": "opinion",
     "headline": "Cryptographer warns AI restrictions could cripple public cryptography research",
@@ -5873,7 +6120,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "beatstop",
-   "comments": 9,
+   "comments": 10,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -5915,12 +6162,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50813949",
    "id": 50813949,
    "image": "https://newcriterion.com/wp-content/uploads/2024/07/ottowagnerlinkewienzeile40majolikahaus-18230813612-scaled.jpg",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 42,
+   "score": 49,
    "summary": {
     "article_type": "opinion",
     "headline": "Architect traces Czech Cubism's roots to Bohemian Gothic and Baroque buildings",
@@ -5969,7 +6216,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "marjancek",
-   "comments": 6,
+   "comments": 8,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -6000,12 +6247,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50814216",
    "id": 50814216,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 26,
+   "score": 33,
    "summary": {
     "article_type": "paper",
     "headline": "Trapped ion shows Unruh-like heat without accelerating",
@@ -6046,7 +6293,7 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "qainsights",
-   "comments": 72,
+   "comments": 78,
    "discussion": {
     "additions": [
      "A commenter who says they work at Cloudflare says the company built an internal tool called Forge that generates command line tools and other interfaces from API documentation.",
@@ -6141,12 +6388,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50814250",
    "id": 50814250,
    "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 234,
+   "score": 250,
    "summary": {
     "article_type": "release",
     "headline": "Cloudflare releases version 1.0 of its cf command-line tool",
@@ -6644,7 +6891,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "droidjj",
-   "comments": 171,
+   "comments": 191,
    "discussion": {
     "additions": [
      "A commenter who says they are building a similar tool for C notes that C is easier to model formally than some expect. Hardware and assembly links make full proofs hard, though.",
@@ -6737,12 +6984,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818064",
    "id": 50818064,
    "image": "https://opengraph.githubassets.com/1/google/anneal",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 582,
+   "score": 649,
    "summary": {
     "article_type": "release",
     "headline": "Google project Anneal aims to prove unsafe Rust code correct",
@@ -6787,9 +7034,57 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "TanZeng",
-   "comments": 17,
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter explains that Tiny Tapeout offers a small slice of a shared chip for about $500, while wafer.space makes a full custom chip starting near $10,000.",
+     "A commenter who says they have used open-source firmware on cheap 2.5G switches reports it works well as a managed switch replacement.",
+     "In reply to a question about the CPU, a commenter says the plan is to place the CPU on the same chip to handle control tasks."
+    ],
+    "comment_count": 22,
+    "comments_read": 21,
+    "disagreement": "One commenter says an FPGA, a reprogrammable chip, is a more reasonable purchase for most hobbyists than a custom chip. Another notes that a custom chip can be a better fit for hard real-time industrial work, where timing must be exact.",
+    "links": [
+     {
+      "label": "RTLPlayground firmware for cheap 2.5G switches",
+      "url": "https://github.com/RTLPlayground/firmware"
+     },
+     {
+      "label": "AMD evaluation board with FPGA, a reprogrammable chip",
+      "url": "https://www.amd.com/en/products/adaptive-socs-and-fpgas/evaluation-boards/vek385.html"
+     }
+    ],
+    "main_view": "Most commenters are impressed that a single person or small group can now design and fabricate a networking chip at modest cost. Several say the project shows open chip making is reachable for hobbyists.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur explique que Tiny Tapeout propose une petite part d'une puce partagée pour environ 500 dollars. Le service wafer.space fabrique de son côté une puce entièrement sur mesure à partir de 10 000 dollars environ.",
+      "Un commentateur, qui dit avoir utilisé un firmware libre sur des commutateurs 2.5G bon marché, affirme qu'il fonctionne bien pour remplacer un commutateur administrable.",
+      "En réponse à une question sur le processeur, un commentateur indique que le projet prévoit de placer le processeur sur la même puce pour gérer les tâches de contrôle."
+     ],
+     "disagreement": "Un commentateur juge qu'un FPGA, une puce reprogrammable, est un achat plus raisonnable qu'une puce sur mesure pour la plupart des amateurs. Un autre souligne qu'une puce sur mesure peut mieux convenir aux usages industriels en temps réel strict, où la synchronisation doit être exacte.",
+     "links": [
+      {
+       "label": "RTLPlayground, un firmware pour commutateurs 2.5G bon marché",
+       "url": "https://github.com/RTLPlayground/firmware"
+      },
+      {
+       "label": "Carte d'évaluation AMD avec FPGA, une puce reprogrammable",
+       "url": "https://www.amd.com/en/products/adaptive-socs-and-fpgas/evaluation-boards/vek385.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le fait qu'une seule personne ou un petit groupe puisse désormais concevoir et fabriquer une puce réseau pour un coût modeste. Plusieurs estiment que le projet montre que la fabrication ouverte de puces est à la portée des amateurs.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "8bc7e21a0c9f",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Une amatrice conçoit en quatre jours une puce de commutateur réseau à quatre ports",
      "links": [
@@ -6824,12 +7119,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818230",
    "id": 50818230,
    "image": "https://essenceia.github.io/projects/expresso/feature.gif",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 157,
+   "score": 180,
    "summary": {
     "article_type": "other",
     "headline": "Hobbyist designs a four-port network switch chip in four days",
@@ -6873,7 +7168,7 @@
    "article_status": "full",
    "best_rank": 21,
    "by": "mr_person",
-   "comments": 8,
+   "comments": 11,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -6920,12 +7215,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818260",
    "id": 50818260,
    "image": "https://daemonless.io/assets/images/social/index.png",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 91,
+   "score": 105,
    "summary": {
     "article_type": "release",
     "headline": "Daemonless offers more than 165 container images built natively for FreeBSD",
@@ -6979,7 +7274,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "datruck",
-   "comments": 145,
+   "comments": 177,
    "discussion": {
     "additions": [
      "A school employee says their district bought three microfiche readers 35 years ago and was down to one working machine. Some districts reportedly could no longer read their records at all.",
@@ -7067,12 +7362,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818663",
    "id": 50818663,
    "image": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 321,
+   "score": 392,
    "summary": {
     "article_type": "release",
     "headline": "Kodak returns to making microfilm for long-term record storage",
@@ -7112,7 +7407,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "signa11",
-   "comments": 27,
+   "comments": 29,
    "discussion": {
     "additions": [
      "A commenter says the Pentium moved from CORDIC, a method that builds math results one bit at a time, to polynomial approximations because it had a fast multiplier. Polynomials are formulas that estimate a function's values.",
@@ -7192,12 +7487,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50819142",
    "id": 50819142,
    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sL0t-yXBGHJ1x7VOanAQJfRUopINigrgW_cIxhlDO6zT8ACIHwCZp2V8qHZfIUkiP5-LB8eatwnvRSDu-o0sH3ZbcU9C6l6oQfNtLEaxSQI4yjH592xE2TeofuIf4WrXi_9sSRGor9IYDDWA=w1200-h630-p-k-no-nu",
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 126,
+   "score": 144,
    "summary": {
     "article_type": "other",
     "headline": "Engineer decodes how Intel's 1980 math chip computes logarithms",
@@ -7361,36 +7656,113 @@
    "title": "We Are All Playable Characters",
    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
   },
+  "50822639": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "frizlab",
+   "comments": 4,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "SwiftCrossUI permet de créer des applications Swift natives pour six plateformes",
+     "links": [
+      {
+       "text": "langage de programmation Swift",
+       "title": "Swift (langage d'Apple)",
+       "url": "https://fr.wikipedia.org/wiki/Swift_(langage_d'Apple)"
+      },
+      {
+       "text": "SwiftUI",
+       "title": "SwiftUI",
+       "url": "https://en.wikipedia.org/wiki/SwiftUI"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "SwiftCrossUI est un projet qui sert à créer des applications dans le langage de programmation Swift. Il permet aux développeurs d'écrire une interface une seule fois et de la faire fonctionner sous macOS, Linux, Windows, iOS, Android et tvOS, selon son site.",
+      "Ce framework reprend la structure de SwiftUI, l'outil d'Apple qui sert à décrire les écrans d'une application dans le code. Selon ses créateurs, les développeurs qui connaissent SwiftUI auront peu de choses nouvelles à apprendre. Il ne s'agit toutefois pas d'un remplaçant direct, et toutes les fonctions de SwiftUI ne sont pas reprises.",
+      "Les applications utilisent les boutons, menus et autres commandes propres à chaque plateforme, plutôt qu'une vue web ou des imitations, indique le site. Sur les téléphones, les vues divisées se réduisent à une seule colonne et les bords de l'écran sont gérés automatiquement.",
+      "Un outil associé, Swift Bundler, crée, compile et lance des projets à partir d'un modèle. Selon les développeurs, SwiftCrossUI est utilisé en production mais reste jeune, et certaines fonctions manquent encore. Ils cherchent des parrainages pour financer leur travail."
+     ],
+     "problems": [],
+     "source": "177fff6d2270",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50822639",
+   "id": 50822639,
+   "image": "https://swiftcrossui.dev/images/og.jpg",
+   "last_seen": 1796838146.971622,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 38,
+   "summary": {
+    "article_type": "release",
+    "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
+    "links": [
+     {
+      "text": "Swift programming language",
+      "title": "Swift (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
+     },
+     {
+      "text": "SwiftUI",
+      "title": "SwiftUI",
+      "url": "https://en.wikipedia.org/wiki/SwiftUI"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "SwiftCrossUI is a project for building apps in the Swift programming language. It lets developers write an interface once and run it on macOS, Linux, Windows, iOS, Android and tvOS, according to its website.",
+     "The framework copies the structure of SwiftUI, Apple's toolkit for describing app screens in code. Its makers say developers who know SwiftUI will have little new to learn, though it is not a drop-in replacement and not every SwiftUI feature carries over.",
+     "Apps use each platform's own buttons, menus and other controls rather than a web view or imitation controls, the site says. On phones, split views shrink to one column and screen edges are handled automatically.",
+     "A companion tool, Swift Bundler, creates, builds and runs projects from a template. The developers say SwiftCrossUI is used in production but is still young, with some features missing, and they are seeking sponsorships to fund the work."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796824677,
+   "title": "SwiftCrossUI",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://swiftcrossui.dev"
+  },
   "50822944": {
    "article_status": "full",
    "best_rank": 1,
    "by": "blackcatsec",
-   "comments": 37,
+   "comments": 437,
    "discussion": {
     "additions": [
-     "One commenter notes that regulatory capture needs a heavily regulated market to work, so the push for rules is itself the goal. Another says AI could let companies cut junior and mid-level staff, which would shift money toward shareholders.",
-     "A commenter who points to a 2025 Google document, which argued that open-source AI models were eroding the company's advantage, says the same logic explains a push for official barriers."
+     "A commenter says the Riemann hypothesis, a famous unsolved math problem, has been proved with AI help and checked with proof software called Lean. Another commenter disputes this and says the claim is unverified.",
+     "A commenter who says they have spent time with AI executives says they believe the leaders are earnest, but also that they want government rules for their own companies.",
+     "A commenter notes that the US telephone company AT&T publicly asked for regulation in the 1900s, which some say is a precedent for today's requests."
     ],
-    "comment_count": 37,
-    "comments_read": 19,
-    "disagreement": "One commenter argues the leaders may be sincere, pointing out that few business owners have publicly asked to be regulated before. Others reply that lobbying for favorable rules is common and often presented as serving the public good.",
+    "comment_count": 437,
+    "comments_read": 178,
+    "disagreement": "Several commenters argue that the executives are sincere and have first-hand experience with frontier models. They say that asking companies to slow down or be regulated would cost them money, so their calls for rules are hard to explain as pure marketing.",
     "links": [
      {
-      "label": "Leaked Google memo arguing it has no moat, meaning no lasting advantage over rivals",
+      "label": "Essay by Nikhil Suresh criticizing AI hype in decision-making",
+      "url": "https://ludic.mataroa.blog/blog/ai-mania-is-eviscerating-global-decision-making/"
+     },
+     {
+      "label": "Leaked memo arguing AI companies have no lasting competitive advantage",
       "url": "https://newsletter.semianalysis.com/p/google-we-have-no-moat-and-neither"
      },
      {
-      "label": "Wikipedia entry on regulatory capture, where regulators serve the industry they oversee",
-      "url": "https://en.wikipedia.org/wiki/Regulatory_capture"
-     },
-     {
-      "label": "Guardian report on the Musk v. OpenAI trial",
-      "url": "https://www.theguardian.com/us-news/2026/may/11/musk-v-openai-altman-trial"
+      "label": "Essay arguing AI safety concerns are not a corporate plot",
+      "url": "https://www.astralcodexten.com/p/ai-safety-is-not-a-corporate-plot"
      }
     ],
-    "main_view": "Most commenters doubt that AI company leaders are sincere about wanting regulation. Many see it as a way to lock out rivals, a pattern they call regulatory capture, where rules end up favoring the industry they cover.",
+    "main_view": "Most commenters doubt AI executives are simply sincere. Many say their warnings about danger serve regulatory capture, meaning rules that would shut out rivals, and marketing. Others say the executives likely believe their own warnings.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -7398,28 +7770,29 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur note que la capture réglementaire suppose un marché très réglementé pour fonctionner. Selon lui, la demande de règles est donc en elle-même l'objectif. Un autre affirme que l'IA pourrait permettre aux entreprises de réduire leurs effectifs juniors et intermédiaires, ce qui ferait basculer l'argent vers les actionnaires.",
-      "Un commentateur cite un document de Google datant de 2025, selon lequel les modèles d'IA open source érodaient l'avantage de l'entreprise. Selon lui, la même logique explique la volonté d'ériger des barrières officielles."
+      "Un commentateur affirme que l'hypothèse de Riemann, célèbre problème mathématique non résolu, a été démontrée avec l'aide de l'IA et vérifiée avec Lean, un logiciel de vérification de preuves. Un autre conteste cette affirmation, qu'il juge non vérifiée.",
+      "Un commentateur, qui dit avoir côtoyé des dirigeants du secteur de l'IA, les croit sincères. Il estime aussi qu'ils veulent des règles publiques pour leurs propres entreprises.",
+      "Un commentateur rappelle que la compagnie de téléphone américaine AT&T a publiquement réclamé une réglementation au début du XXe siècle. Certains y voient un précédent aux demandes actuelles."
      ],
-     "disagreement": "Un commentateur estime que ces dirigeants sont peut-être sincères. Il souligne que peu de chefs d'entreprise ont déjà demandé publiquement à être réglementés. D'autres lui répondent que faire pression pour obtenir des règles favorables est courant, et souvent présenté comme servant l'intérêt général.",
+     "disagreement": "Plusieurs commentateurs soutiennent que ces dirigeants sont sincères et connaissent de près les modèles les plus avancés. Selon eux, demander aux entreprises de ralentir ou d'accepter une réglementation leur coûterait de l'argent. Leurs appels à des règles s'expliquent donc mal par le seul marketing.",
      "links": [
       {
-       "label": "Note interne de Google ayant fuité, selon laquelle l'entreprise n'a pas de « moat », c'est-à-dire aucun avantage durable sur ses concurrents",
+       "label": "Essai de Nikhil Suresh critiquant l'engouement pour l'IA dans la prise de décision",
+       "url": "https://ludic.mataroa.blog/blog/ai-mania-is-eviscerating-global-decision-making/"
+      },
+      {
+       "label": "Note interne divulguée selon laquelle les entreprises d'IA n'ont aucun avantage concurrentiel durable",
        "url": "https://newsletter.semianalysis.com/p/google-we-have-no-moat-and-neither"
       },
       {
-       "label": "Article de Wikipédia sur la capture réglementaire, quand les régulateurs servent le secteur qu'ils surveillent",
-       "url": "https://en.wikipedia.org/wiki/Regulatory_capture"
-      },
-      {
-       "label": "Article du Guardian sur le procès Musk contre OpenAI",
-       "url": "https://www.theguardian.com/us-news/2026/may/11/musk-v-openai-altman-trial"
+       "label": "Essai soutenant que les inquiétudes sur la sécurité de l'IA ne sont pas un complot des entreprises",
+       "url": "https://www.astralcodexten.com/p/ai-safety-is-not-a-corporate-plot"
       }
      ],
-     "main_view": "La plupart des commentateurs doutent de la sincérité des dirigeants des entreprises d'IA quand ils disent vouloir une réglementation. Beaucoup y voient un moyen d'écarter leurs concurrents. Ils parlent de « capture réglementaire », un phénomène où les règles finissent par favoriser le secteur qu'elles encadrent.",
+     "main_view": "La plupart des commentateurs doutent de la simple sincérité des dirigeants du secteur de l'IA. Beaucoup estiment que leurs mises en garde servent la capture réglementaire, c'est-à-dire des règles qui écarteraient leurs concurrents, ainsi que leur marketing. D'autres jugent que ces dirigeants croient probablement à leurs propres avertissements.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "9d02379b8f96",
+     "source": "96b30bd68ce5",
      "unchecked": false
     },
     "summary": {
@@ -7444,12 +7817,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50822944",
    "id": 50822944,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 98,
+   "score": 548,
    "summary": {
     "article_type": "opinion",
     "headline": "Hacker News post questions why AI executives' calls for regulation are believed",
@@ -7603,11 +7976,59 @@
   },
   "50823377": {
    "article_status": "full",
-   "best_rank": 3,
+   "best_rank": 1,
    "by": "goatley",
-   "comments": 2,
+   "comments": 101,
+   "discussion": {
+    "additions": [
+     "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
+     "A commenter who says they worked on a related project notes that similar latent diffusion models were trained years ago, so the work is not entirely new.",
+     "A commenter says the approach could help detect poisoned models, meaning models secretly altered to behave badly, because edited parts may fail to rebuild cleanly."
+    ],
+    "comment_count": 101,
+    "comments_read": 77,
+    "disagreement": "Several commenters say the approach is a variational autoencoder, a model that compresses data into a smaller hidden form and rebuilds it. They argue sampling from it only yields a simplified version of real trained networks, so the claim that training becomes obsolete is overstated. One commenter who says they tested a related technique on larger models reports little effect beyond small models.",
+    "links": [
+     {
+      "label": "Project code on GitHub, which explains that Theta is a variational autoencoder",
+      "url": "https://github.com/weightspacelabs/theta"
+     },
+     {
+      "label": "Prior research on encoding innate ability through a compressed bottleneck",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2409160121"
+     }
+    ],
+    "main_view": "Most commenters see Theta as an interesting research prototype rather than a working tool. They question the 'foundation model' label and doubt that it can replace training soon.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que les chiffres du projet lui-même ne montrent qu'un faible gain sur une tâche d'image simplifiée, environ 3,5 % par rapport à une méthode d'entraînement classique.",
+      "Un commentateur, qui dit avoir travaillé sur un projet proche, note que des modèles de diffusion latente similaires ont été entraînés il y a des années. Le travail n'est donc pas entièrement nouveau.",
+      "Un commentateur estime que l'approche pourrait aider à détecter les modèles empoisonnés, c'est-à-dire modifiés en secret pour mal se comporter, car les parties retouchées pourraient mal se reconstruire."
+     ],
+     "disagreement": "Plusieurs commentateurs disent que l'approche repose sur un autoencodeur variationnel, un modèle qui compresse les données sous une forme cachée plus réduite, puis les reconstruit. Selon eux, l'échantillonnage de ce modèle ne produit qu'une version simplifiée de vrais réseaux entraînés. L'affirmation selon laquelle l'entraînement deviendrait obsolète serait donc exagérée. Un commentateur, qui dit avoir testé une technique proche sur des modèles plus grands, rapporte peu d'effet au-delà des petits modèles.",
+     "links": [
+      {
+       "label": "Le code du projet sur GitHub, qui explique que Theta est un autoencodeur variationnel",
+       "url": "https://github.com/weightspacelabs/theta"
+      },
+      {
+       "label": "Des travaux antérieurs sur l'encodage de capacités innées par un goulot d'étranglement compressé",
+       "url": "https://www.pnas.org/doi/10.1073/pnas.2409160121"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans Theta un prototype de recherche intéressant plutôt qu'un outil opérationnel. Ils contestent l'étiquette de « modèle de fondation » et doutent qu'il puisse remplacer l'entraînement à court terme.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c0daa99fb02e",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Weight Space Labs publie Theta, un modèle d'IA entraîné sur d'autres modèles d'IA",
      "links": [
@@ -7646,12 +8067,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "last_seen": 1796830919.238045,
+   "last_seen": 1796838146.971622,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 12,
+   "score": 237,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -7695,6 +8116,180 @@
     "ai"
    ],
    "url": "https://weightspacelabs.ai/theta/"
+  },
+  "50823972": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "Liriel",
+   "comments": 103,
+   "discussion": {
+    "additions": [
+     "A commenter who says they ran hundreds of Hetzner servers describes frequent hardware failures and says the team had to automate monitoring and spare servers.",
+     "A commenter notes that the scan involved a /24 block, which is 256 addresses, and says that is a small range that could still look like abuse to a provider.",
+     "A commenter who says they dealt with a data center fire at OVH says that fire suppression and separate sites matter more than the building's rating."
+    ],
+    "comment_count": 103,
+    "comments_read": 66,
+    "disagreement": "A few commenters defend Hetzner's approach. They say dedicated servers mean the customer must handle monitoring, and that the BetterStack messages were too aggressive to win sympathy. One says Hetzner has been reliable for over a decade with no problems.",
+    "links": [],
+    "main_view": "Most commenters say the story shows a real gap between cheap hosting and good support. Several say Hetzner's abuse rules are strict and opaque, and that BetterStack should have explained why it was scanning a whole block of addresses.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir exploité des centaines de serveurs Hetzner, décrit des pannes matérielles fréquentes. Selon lui, l'équipe a dû automatiser la surveillance et la gestion des serveurs de secours.",
+      "Un commentateur souligne que l'analyse portait sur un bloc /24, soit 256 adresses. Selon lui, cette plage est réduite mais peut tout de même passer pour un abus aux yeux d'un hébergeur.",
+      "Un commentateur, qui dit avoir vécu l'incendie d'un centre de données d'OVH, affirme que les systèmes d'extinction et la séparation des sites comptent davantage que la certification du bâtiment."
+     ],
+     "disagreement": "Quelques commentateurs défendent l'approche de Hetzner. Selon eux, avec un serveur dédié, la surveillance revient au client. Ils jugent aussi les messages de BetterStack trop agressifs pour susciter la sympathie. L'un d'eux affirme que Hetzner s'est montré fiable pendant plus de dix ans, sans aucun problème.",
+     "links": [],
+     "main_view": "La plupart des commentateurs estiment que cette histoire révèle un écart réel entre hébergement bon marché et assistance de qualité. Plusieurs jugent les règles de Hetzner contre les abus strictes et opaques. Selon eux, BetterStack aurait dû expliquer pourquoi elle analysait tout un bloc d'adresses.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "296fe4dc62fe",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Better Stack quitte Hetzner après le blocage de serveurs et lance son propre cloud",
+     "links": [
+      {
+       "text": "mémoire ECC",
+       "title": "Mémoire à code correcteur d'erreurs",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_%C3%A0_code_correcteur_d'erreurs"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le directeur général de Better Stack affirme que l'hébergeur Hetzner a bloqué certains de ses serveurs et menacé de bloquer les autres. Better Stack vend des outils de surveillance de sites web et de systèmes informatiques.",
+      "Selon ce billet, Hetzner a mis plusieurs serveurs hors ligne en février 2026. L'hébergeur a qualifié le trafic de surveillance de l'entreprise de « netscan », c'est-à-dire un sondage automatisé d'autres ordinateurs. Better Stack assure que son service respecte les conditions d'utilisation de Hetzner. Un employé de Hetzner a répondu qu'il leur avait « déjà fait une faveur en ne bloquant pas tous vos serveurs ». L'auteur affirme que personne ne répondait au téléphone chez Hetzner à 19 heures un vendredi.",
+      "Better Stack exploitait des milliers de serveurs chez Hetzner et y dépensait chaque année une somme à sept chiffres. Selon l'auteur, l'entreprise a subi des centaines de pannes matérielles. L'une d'elles, en mars, a mis hors service 66 serveurs cloud.",
+      "L'entreprise migre désormais ses activités et a lancé son propre service cloud sur du matériel Dell. L'auteur reproche aussi à Hetzner l'absence de système automatique d'extinction d'incendie et de composants de serveur redondants. Il lui reproche également de ne pas toujours utiliser de mémoire ECC, qui corrige les erreurs de données."
+     ],
+     "problems": [],
+     "source": "0966b9c1eefe",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50823972",
+   "id": 50823972,
+   "image": "https://imagedelivery.net/xZXo0QFi-1_4Zimer-T0XQ/f1783e50-daa8-4e7e-cd32-c0c84ff68e00/orig",
+   "last_seen": 1796838146.971622,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 147,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Better Stack leaves Hetzner after server lockouts and launches own cloud",
+    "links": [
+     {
+      "text": "ECC memory",
+      "title": "ECC memory",
+      "url": "https://en.wikipedia.org/wiki/ECC_memory"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the chief executive of Better Stack says the hosting provider Hetzner locked some of its servers and threatened to lock the rest. Better Stack sells website and system monitoring tools.",
+     "According to the post, Hetzner took several servers offline in February 2026, calling the company's monitoring traffic a \"netscan\", an automated probe of other computers. Better Stack says its service complies with Hetzner's terms. A Hetzner employee replied that he had \"already cut you a break by not locking all your servers.\" The author says no one answered Hetzner's phones at 7pm on a Friday.",
+     "Better Stack ran thousands of Hetzner servers and spent seven figures a year there. The author says it absorbed hundreds of hardware failures, including one in March that took down 66 cloud servers.",
+     "The company is now migrating away and has launched its own cloud service on Dell hardware. The author also criticizes Hetzner for lacking automatic fire suppression and redundant server parts, and for not always using ECC memory, which corrects data errors."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796830871,
+   "title": "Hetzner threatened to lock out BetterStack",
+   "topics": [
+    "business",
+    "programming"
+   ],
+   "url": "https://betterstack.com/blog/hetzner-locks-our-servers/"
+  },
+  "50825328": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "geox",
+   "comments": 12,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Anthropic renforce ses garde-fous pour empêcher Claude de casser le chiffrement",
+     "links": [
+      {
+       "text": "cryptographie",
+       "title": "Cryptographie",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie"
+      },
+      {
+       "text": "cryptographie post-quantique",
+       "title": "Cryptographie post-quantique",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_post-quantique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic, l'entreprise d'intelligence artificielle, a étendu ses garde-fous pour empêcher que ses modèles Claude servent à casser la cryptographie, rapporte la BBC. La cryptographie est la méthode mathématique qui protège les données contre les accès non autorisés.",
+      "Sam McCandlish, architecte en chef d'Anthropic, a écrit sur X que ces changements concernent Claude Fable 5.2, Claude Opus 5.5 et Claude Mythos 5.2. Selon lui, l'entreprise a aussi mis à jour sa politique d'utilisation. Les capacités de l'IA en mathématiques et en cryptographie « progressent rapidement » et les garde-fous « doivent suivre le rythme », a-t-il dit.",
+      "Ian Murray, ministre britannique chargé de l'administration numérique et des données, a salué la décision et appelé les autres entreprises d'IA à suivre. Selon lui, elle s'inscrira dans un accord international sur les normes de l'IA que le Premier ministre souhaite conclure au sommet du G20 l'an prochain.",
+      "Cette annonce fait suite à une mise en garde de la National Security Agency (NSA) américaine. Selon elle, des découvertes non divulguées des grandes entreprises d'IA pourraient représenter « une menace importante » pour les systèmes sensibles. L'agence a exhorté les opérateurs à adopter la cryptographie post-quantique, un chiffrement conçu pour résister aux attaques des futurs ordinateurs quantiques."
+     ],
+     "problems": [],
+     "source": "7e0c0f25c0e1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50825328",
+   "id": 50825328,
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+   "last_seen": 1796838146.971622,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 30,
+   "summary": {
+    "article_type": "news",
+    "headline": "Anthropic adds safeguards to stop Claude being used to break encryption",
+    "links": [
+     {
+      "text": "cryptography",
+      "title": "Cryptography",
+      "url": "https://en.wikipedia.org/wiki/Cryptography"
+     },
+     {
+      "text": "post-quantum cryptography",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic, the artificial intelligence company, has expanded safeguards to stop its Claude models from being used to break cryptography, the BBC reports. Cryptography is the maths-based method that protects data from unauthorised access.",
+     "Sam McCandlish, Anthropic's chief architect, wrote on X that the changes cover Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2. He said the firm has also updated its usage policy. AI's abilities in maths and cryptography were \"improving rapidly\" and safeguards \"need to keep pace\", he said.",
+     "Ian Murray, the UK minister for digital government and data, welcomed the move and urged other AI companies to follow. He said it would form part of an international AI standards agreement the prime minister wants at next year's G20 summit.",
+     "The announcement follows a warning from the US National Security Agency that undisclosed findings by leading AI firms could pose \"a significant threat\" to sensitive systems. The agency urged operators to adopt post-quantum cryptography, encryption designed to resist attacks by future quantum computers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796835981,
+   "title": "Anthropic tries to block Claude from being used to crack security systems",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
   }
  },
  "today": {
@@ -7702,16 +8297,16 @@
    "day": "2026-12-09",
    "fr": {
     "art.headline": {
-     "en": "An American croquet game painted by Winslow Homer in 1866",
-     "fr": "Une partie de croquet américaine peinte par Winslow Homer en 1866"
+     "en": "A Japanese stoneware storage jar made in the late 1300s or 1400s",
+     "fr": "Une jarre de stockage japonaise en grès, fabriquée à la fin des années 1300 ou dans les années 1400"
     },
     "art.text": {
-     "en": "Men and women play croquet in bright afternoon sun. A crouching man positions the ball of a woman in red, who is about to strike another ball. A woman in the left foreground shields her eyes. Winslow Homer, who began as a Civil War illustrator, painted it in oil on canvas in 1866. It is one of five works he made on the sport, then newly arrived from the British Isles. The museum cites its bold patterning, strong outlines and light effects.",
-     "fr": "Des hommes et des femmes jouent au croquet sous un vif soleil d'après-midi. Un homme accroupi place la boule d'une femme en rouge, qui s'apprête à frapper une autre boule. Au premier plan à gauche, une femme se protège les yeux. Winslow Homer, qui a débuté comme illustrateur pendant la guerre de Sécession, l'a peint à l'huile sur toile en 1866. C'est l'une des cinq œuvres qu'il a consacrées à ce sport, alors tout juste arrivé des îles Britanniques. Le musée souligne ses motifs audacieux, ses contours marqués et ses effets de lumière."
+     "en": "The jar is Shigaraki ware, a type of Japanese stoneware, made during the Muromachi period. Its red color comes from iron in the clay. Ash from the kiln settled on it during firing and formed a natural glaze. An incised pattern around the collar resembles cypress fences. The rim once had a slightly flared lip. Made to store grain, such jars were also prized by tea enthusiasts for their uneven glaze and asymmetry, the museum says.",
+     "fr": "Cette jarre est une céramique de Shigaraki, un type de grès japonais. Elle date de l'époque de Muromachi. Sa couleur rouge vient du fer contenu dans l'argile. Pendant la cuisson, des cendres du four se sont déposées sur elle et ont formé une glaçure naturelle. Un motif incisé autour du col rappelle des clôtures en cyprès. Le bord avait autrefois une lèvre légèrement évasée. Ces jarres servaient à conserver le grain. Selon le musée, les amateurs de thé les recherchaient aussi pour leur glaçure irrégulière et leur asymétrie."
     },
     "art.title": {
-     "en": "Croquet Scene",
-     "fr": "Partie de croquet"
+     "en": "Storage Jar",
+     "fr": "Jarre de stockage"
     },
     "chart.text.0": {
      "en": "In 1820, only about 1 in 10 people over the age of 15 could read. Today, the corresponding global literacy rate — the share of adults aged 15 and older who can read and write — is 88%. That means more than 5 billion people can read and write today, compared to fewer than 100 million two centuries ago.",
@@ -7774,22 +8369,23 @@
    },
    "sections": {
     "art": {
-     "about": "One of America’s foremost painters, Winslow Homer began his career as an illustrator during the Civil War. In the late 1860s, he turned his acute observational and technical skills toward oil painting, depicting figures bathed in sunlight out-of-doors. These early paintings, often executed in series, feature scenes of upper-class leisure pursuits—in this case, women and men competing with one another in the popular sport of croquet, which had recently been introduced to the United States from the British Isles. In Croquet Scene, one of five paintings Homer completed on the subject, progress on “the grand round” seems fairly advanced. The crouching male figure positions the ball belonging to the woman dressed in red. She is about to croquet (or “send up the country”) another ball, probably belonging to the woman in the left foreground, who shields her eyes against the bright afternoon sun. Notable for its bold patterning, strong contours, and brilliant light effects, the painting epitomizes the spirit of a breezy summer afternoon.",
-     "alt": "Painting of four figures in blue, red, brown dresses playing croquet.",
-     "artist": "Winslow Homer (American, 1836–1910)",
-     "date": "1866",
-     "id": 44018,
-     "image": "https://www.artic.edu/iiif/2/f7b2db45-f393-653c-07ef-84319b0cdb92/full/843,/0/default.jpg",
-     "medium": "Oil on canvas",
+     "about": "The red color of this jar comes from iron in the clay. Natural ash glaze settled on the vessel during firing. The rim would have been complete with a slightly flared lip. Around the collar is an incised pattern resembling cypress fences, a common scene in the Japanese landscape. Intended for grain storage, rustic vessels like this one were also prized by tea enthusiasts, who appreciated the uncalculated beauty of the glaze and the asymmetry of these humble vessels.",
+     "alt": "Storage Jar",
+     "artist": "Japan, Muromachi period (1392–1573)",
+     "date": "late 1300s–1400s",
+     "id": 147441,
+     "image": "https://openaccess-cdn.clevelandart.org/1973.18/1973.18_web.jpg",
+     "medium": "Stoneware with natural ash glaze (Shigaraki ware)",
+     "museum": "cleveland",
      "note": {
       "found": true,
-      "headline": "An American croquet game painted by Winslow Homer in 1866",
-      "text": "Men and women play croquet in bright afternoon sun. A crouching man positions the ball of a woman in red, who is about to strike another ball. A woman in the left foreground shields her eyes. Winslow Homer, who began as a Civil War illustrator, painted it in oil on canvas in 1866. It is one of five works he made on the sport, then newly arrived from the British Isles. The museum cites its bold patterning, strong outlines and light effects.",
+      "headline": "A Japanese stoneware storage jar made in the late 1300s or 1400s",
+      "text": "The jar is Shigaraki ware, a type of Japanese stoneware, made during the Muromachi period. Its red color comes from iron in the clay. Ash from the kiln settled on it during firing and formed a natural glaze. An incised pattern around the collar resembles cypress fences. The rim once had a slightly flared lip. Made to store grain, such jars were also prized by tea enthusiasts for their uneven glaze and asymmetry, the museum says.",
       "unchecked": false
      },
-     "place": "United States",
-     "title": "Croquet Scene",
-     "url": "https://www.artic.edu/artworks/44018"
+     "place": "",
+     "title": "Storage Jar",
+     "url": "https://clevelandart.org/art/1973.18"
     },
     "chart": {
      "alt": "Area chart of the global share of adults who can read and write a simple statement about their everyday life, where literacy rises from 12% in 1820 to 88% in 2024. Growth was slow until about 1900, then accelerated sharply after 1950, with a brief dip around 1950. Early estimates use looser definitions, such as signing one's name. Data source: van Zanden et al. (2014, OECD); UNESCO Institute for Statistics (2026). License: CC BY to Our World in Data.",
