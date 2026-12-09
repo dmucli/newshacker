@@ -148,7 +148,7 @@
    "article_status": "unavailable",
    "best_rank": 24,
    "by": "gmays",
-   "comments": 3,
+   "comments": 5,
    "fr": {
     "summary": {
      "headline": "De minuscules défauts rendent la coquille d'œuf solide à l'extérieur et fragile de l'intérieur",
@@ -167,7 +167,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50753473",
    "id": 50753473,
-   "score": 21,
+   "score": 23,
    "summary": {
     "article_type": "paper",
     "headline": "Tiny flaws let eggshells resist outside pressure but break from inside",
@@ -331,7 +331,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "tech234a",
-   "comments": 42,
+   "comments": 52,
    "discussion": {
     "additions": [
      "Chrome checks a signed configuration file, called a seed, that controls which experiments and features a browser gets. Until November 21, that check used a single P-256 key.",
@@ -424,7 +424,7 @@
    "id": 50771154,
    "read_via": "x",
    "read_via_url": "https://twitter.com/paulmillr/status/2129049156719427881",
-   "score": 192,
+   "score": 200,
    "summary": {
     "article_type": "other",
     "headline": "Chrome update switched config signing to hybrid post-quantum scheme, developer says",
@@ -469,7 +469,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "Brajeshwar",
-   "comments": 210,
+   "comments": 217,
    "discussion": {
     "additions": [
      "A commenter who says they are a biologist explains that resistance genes can spread between bacteria by swapping small pieces of DNA. Such genes may have existed in nature long before modern use.",
@@ -535,7 +535,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50773150",
    "id": 50773150,
    "image": "https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png",
-   "score": 213,
+   "score": 216,
    "summary": {
     "article_type": "opinion",
     "headline": "Big drug companies left antibiotics over science, money and regulation, essay says",
@@ -796,7 +796,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "azhenley",
-   "comments": 41,
+   "comments": 48,
    "discussion": {
     "additions": [
      "A commenter explains shaders with a line-drawing example. A normal drawing routine moves step by step along a line, while a shader asks, for each pixel, whether it lies on the line.",
@@ -874,7 +874,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50780575",
    "id": 50780575,
    "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
-   "score": 198,
+   "score": 221,
    "summary": {
     "article_type": "tutorial",
     "headline": "Tutorial ranks shader math in ten levels of difficulty",
@@ -919,7 +919,7 @@
    "article_status": "full",
    "best_rank": 23,
    "by": "bryanrasmussen",
-   "comments": 26,
+   "comments": 27,
    "discussion": {
     "additions": [
      "A commenter who says they have visited a Tokyo gem and mineral show reports that local sellers kept their best specimens for Tokyo buyers.",
@@ -1011,7 +1011,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50782476",
    "id": 50782476,
    "image": "https://cdn.japan-forward.com/wp-content/uploads/2026/05/RAK62IT72ZLZBFUSF53CQ2FJVE.webp",
-   "score": 105,
+   "score": 108,
    "summary": {
     "article_type": "news",
     "headline": "Lapis lazuli confirmed in Japan for the first time",
@@ -1056,7 +1056,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "Bluestein",
-   "comments": 7,
+   "comments": 8,
    "fr": {
     "summary": {
      "headline": "Un document déclassifié de la CIA décrit l'espionnage de radars soviétiques via la Lune",
@@ -1091,7 +1091,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50783705",
    "id": 50783705,
-   "score": 35,
+   "score": 46,
    "summary": {
     "article_type": "other",
     "headline": "Declassified CIA paper describes spying on Soviet radars via the moon",
@@ -1136,8 +1136,46 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "jonotime",
-   "comments": 14,
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work at an open source company reports more than 800 AI-assisted reports since October. They say about 98 percent were useless, though a few found real problems.",
+     "A commenter who says they maintain an open source project describes useful AI-written bug reports. They say the AI can shrink a bug to a minimal reproducible example, a small test case that shows the problem."
+    ],
+    "comment_count": 21,
+    "comments_read": 20,
+    "disagreement": "One commenter says AI can create good tests and that adding them should not be a burden. Another says a maintainer who ignores untested code is using sensible triage, not ignorance.",
+    "links": [
+     {
+      "label": "Corrected link to the blog post on testing with Docker, which a commenter said the original article pointed to incorrectly",
+      "url": "https://www.dgt.is/blog/2015-05-01-testing-made-awesome-with-docker/"
+     }
+    ],
+    "main_view": "Most commenters say AI can write code and tests quickly, but people still must review and test the results. Several say AI-made bug reports and pull requests cost maintainers more time than they save.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit travailler dans une entreprise de logiciel libre signale plus de 800 rapports réalisés avec l'aide de l'IA depuis octobre. Selon lui, environ 98 % étaient inutiles, mais quelques-uns ont révélé de vrais problèmes.",
+      "Un commentateur qui dit maintenir un projet de logiciel libre décrit des rapports de bogues utiles rédigés par l'IA. Selon lui, l'IA peut réduire un bogue à un exemple minimal reproductible, un petit cas de test qui montre le problème."
+     ],
+     "disagreement": "Un commentateur affirme que l'IA peut créer de bons tests et que leur ajout ne devrait pas être un fardeau. Un autre estime qu'un mainteneur qui écarte du code non testé fait un tri raisonnable et non preuve d'ignorance.",
+     "links": [
+      {
+       "label": "Lien corrigé vers l'article de blog sur les tests avec Docker, que l'article d'origine indiquait de façon erronée selon un commentateur",
+       "url": "https://www.dgt.is/blog/2015-05-01-testing-made-awesome-with-docker/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'IA peut écrire du code et des tests rapidement, mais que des humains doivent encore relire et tester le résultat. Plusieurs affirment que les rapports de bogues et les pull requests produits par l'IA coûtent aux mainteneurs plus de temps qu'ils n'en font gagner.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "dc36f50da52d",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un développeur défend l'usage de l'IA pour signaler des bugs aux projets libres",
      "links": [
@@ -1171,7 +1209,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50784426",
    "id": 50784426,
-   "score": 24,
+   "score": 33,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer defends using AI to send bug reports to open source projects",
@@ -1216,7 +1254,7 @@
    "article_status": "full",
    "best_rank": 21,
    "by": "zdw",
-   "comments": 35,
+   "comments": 38,
    "discussion": {
     "additions": [
      "A commenter notes that the NSA guidance applies to National Security Systems, not all users, and that it does not mention secp256k1, the curve used by Bitcoin.",
@@ -1315,7 +1353,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50788503",
    "id": 50788503,
    "image": "https://www.johndcook.com/blog/wp-content/uploads/2022/05/twittercard.png",
-   "score": 96,
+   "score": 104,
    "summary": {
     "article_type": "opinion",
     "headline": "Blog post weighs Ed448 as an alternative to the NSA's P-384 curve",
@@ -1482,7 +1520,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "samclemens",
-   "comments": 81,
+   "comments": 88,
    "discussion": {
     "additions": [
      "A commenter who says they are a heavy daily AI user argues that an AI tutor could drill students for exams. They say they would have welcomed such a tutor as a student.",
@@ -1550,7 +1588,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804628",
    "id": 50804628,
    "image": "https://d181q449nqu6en.cloudfront.net/content/craft/articles/Tyson-Web-Preview.jpg",
-   "score": 205,
+   "score": 210,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist questions the boom in online learning for adults",
@@ -1578,7 +1616,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "mpweiher",
-   "comments": 376,
+   "comments": 388,
    "discussion": {
     "additions": [
      "A commenter who says they run a local model on a 128GB Strix Halo machine reports performance close to a 2025 frontier model for their own work.",
@@ -1667,7 +1705,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
    "id": 50806994,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-   "score": 432,
+   "score": 442,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer finds local Qwen4 model nearly matches paid AI for coding",
@@ -2069,7 +2107,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "allanmacgregor",
-   "comments": 544,
+   "comments": 554,
    "discussion": {
     "additions": [
      "A commenter who says they have ADHD and recovered from burnout says creative work, such as making music, helps more than simply resting.",
@@ -2147,7 +2185,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50808749",
    "id": 50808749,
-   "score": 1000,
+   "score": 1020,
    "summary": {
     "article_type": "other",
     "headline": "Developer says AI coding tools have left them burned out",
@@ -2184,7 +2222,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "encyclopedism",
-   "comments": 618,
+   "comments": 639,
    "discussion": {
     "additions": [
      "A commenter reports that the talk was about Claude, the AI model from Anthropic, rather than other AI systems, and that Knuth mentioned Copilot in a previous year's talk.",
@@ -2271,7 +2309,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "id": 50809071,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-   "score": 973,
+   "score": 986,
    "summary": {
     "article_type": "other",
     "headline": "Donald Knuth says AI now rivals his best graduate student",
@@ -2392,7 +2430,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810109",
    "id": 50810109,
    "image": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria/cover.jpg",
-   "score": 176,
+   "score": 183,
    "summary": {
     "article_type": "tutorial",
     "headline": "Interactive guide explains how fusion experiments are measured against the Lawson criteria",
@@ -2439,7 +2477,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "rafaelc",
-   "comments": 107,
+   "comments": 110,
    "discussion": {
     "additions": [
      "A commenter who says they used to fear dogs describes learning that movie scenes with angry dogs often show excited, playful ones. Exposure to dog body language, not trauma or repetition, changed their fear.",
@@ -2513,7 +2551,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810573",
    "id": 50810573,
    "image": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-   "score": 304,
+   "score": 318,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist argues people seek stories to relearn life's deepest lessons",
@@ -2680,7 +2718,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "vinhnx",
-   "comments": 180,
+   "comments": 184,
    "discussion": {
     "additions": [
      "A commenter says prompt caching, which bills repeated text at a lower rate, likely explains why token counts rise while spending stays flat.",
@@ -2756,7 +2794,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810899",
    "id": 50810899,
    "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
-   "score": 537,
+   "score": 548,
    "summary": {
     "article_type": "other",
     "headline": "OpenRouter says AI agents now use most tokens on its platform",
@@ -2801,7 +2839,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "ollin",
-   "comments": 543,
+   "comments": 555,
    "discussion": {
     "additions": [
      "A commenter who runs a blind comparison site says Nano Banana 3 scored well against its earlier version, but Nano Banana Pro was rated lower on a separate test.",
@@ -2898,7 +2936,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810966",
    "id": 50810966,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-   "score": 1181,
+   "score": 1206,
    "summary": {
     "article_type": "release",
     "headline": "Google releases Nano Banana 3 image model with layer-based editing",
@@ -3260,7 +3298,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "tosh",
-   "comments": 720,
+   "comments": 811,
    "discussion": {
     "additions": [
      "A commenter who says they worked for years automating IT tasks says AI adds unpredictable errors where automation was meant to remove them.",
@@ -3347,7 +3385,7 @@
    "id": 50812260,
    "read_via": "x",
    "read_via_url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-   "score": 295,
+   "score": 335,
    "summary": {
     "article_type": "opinion",
     "headline": "John Carmack says he is curious about anti-AI motivations",
@@ -3499,7 +3537,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "lnivlac",
-   "comments": 109,
+   "comments": 111,
    "discussion": {
     "additions": [
      "A commenter says Niantic sold off its games business more than a year ago, and that the buyer may hold the rights to the game data.",
@@ -3586,7 +3624,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50813095",
    "id": 50813095,
    "image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk",
-   "score": 456,
+   "score": 462,
    "summary": {
     "article_type": "release",
     "headline": "Niantic Spatial introduces Vega, an AI model for mapping real places",
@@ -3625,7 +3663,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "tptacek",
-   "comments": 168,
+   "comments": 177,
    "discussion": {
     "additions": [
      "The essay's author joined the thread and said the idea of limiting access to accredited researchers is among the parts he is least sure of. He said he does not want a rule that lets some people have crypto tools and others not.",
@@ -3698,7 +3736,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50813672",
    "id": 50813672,
-   "score": 421,
+   "score": 432,
    "summary": {
     "article_type": "opinion",
     "headline": "Cryptographer warns AI restrictions could cripple public cryptography research",
@@ -3784,7 +3822,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50813949",
    "id": 50813949,
    "image": "https://newcriterion.com/wp-content/uploads/2024/07/ottowagnerlinkewienzeile40majolikahaus-18230813612-scaled.jpg",
-   "score": 35,
+   "score": 42,
    "summary": {
     "article_type": "opinion",
     "headline": "Architect traces Czech Cubism's roots to Bohemian Gothic and Baroque buildings",
@@ -3831,9 +3869,9 @@
   },
   "50814216": {
    "article_status": "unavailable",
-   "best_rank": 10,
+   "best_rank": 8,
    "by": "marjancek",
-   "comments": 1,
+   "comments": 6,
    "fr": {
     "summary": {
      "headline": "Un ion piégé reproduit une chaleur de type Unruh sans accélérer",
@@ -3863,7 +3901,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50814216",
    "id": 50814216,
-   "score": 18,
+   "score": 26,
    "summary": {
     "article_type": "paper",
     "headline": "Trapped ion shows Unruh-like heat without accelerating",
@@ -3904,7 +3942,7 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "qainsights",
-   "comments": 71,
+   "comments": 72,
    "discussion": {
     "additions": [
      "A commenter who says they work at Cloudflare says the company built an internal tool called Forge that generates command line tools and other interfaces from API documentation.",
@@ -3998,7 +4036,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50814250",
    "id": 50814250,
    "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b",
-   "score": 229,
+   "score": 234,
    "summary": {
     "article_type": "release",
     "headline": "Cloudflare releases version 1.0 of its cf command-line tool",
@@ -4472,7 +4510,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "droidjj",
-   "comments": 159,
+   "comments": 171,
    "discussion": {
     "additions": [
      "A commenter who says they are building a similar tool for C notes that C is easier to model formally than some expect. Hardware and assembly links make full proofs hard, though.",
@@ -4564,7 +4602,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818064",
    "id": 50818064,
    "image": "https://opengraph.githubassets.com/1/google/anneal",
-   "score": 545,
+   "score": 582,
    "summary": {
     "article_type": "release",
     "headline": "Google project Anneal aims to prove unsafe Rust code correct",
@@ -4609,7 +4647,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "TanZeng",
-   "comments": 12,
+   "comments": 17,
    "fr": {
     "summary": {
      "headline": "Une amatrice conçoit en quatre jours une puce de commutateur réseau à quatre ports",
@@ -4645,7 +4683,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818230",
    "id": 50818230,
    "image": "https://essenceia.github.io/projects/expresso/feature.gif",
-   "score": 138,
+   "score": 157,
    "summary": {
     "article_type": "other",
     "headline": "Hobbyist designs a four-port network switch chip in four days",
@@ -4689,7 +4727,7 @@
    "article_status": "full",
    "best_rank": 21,
    "by": "mr_person",
-   "comments": 7,
+   "comments": 8,
    "fr": {
     "summary": {
      "headline": "Daemonless propose plus de 165 images de conteneurs conçues pour FreeBSD",
@@ -4735,7 +4773,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818260",
    "id": 50818260,
    "image": "https://daemonless.io/assets/images/social/index.png",
-   "score": 86,
+   "score": 91,
    "summary": {
     "article_type": "release",
     "headline": "Daemonless offers more than 165 container images built natively for FreeBSD",
@@ -4789,7 +4827,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "datruck",
-   "comments": 137,
+   "comments": 145,
    "discussion": {
     "additions": [
      "A school employee says their district bought three microfiche readers 35 years ago and was down to one working machine. Some districts reportedly could no longer read their records at all.",
@@ -4876,7 +4914,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818663",
    "id": 50818663,
    "image": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190",
-   "score": 297,
+   "score": 321,
    "summary": {
     "article_type": "release",
     "headline": "Kodak returns to making microfilm for long-term record storage",
@@ -4916,7 +4954,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "signa11",
-   "comments": 24,
+   "comments": 27,
    "discussion": {
     "additions": [
      "A commenter says the Pentium moved from CORDIC, a method that builds math results one bit at a time, to polynomial approximations because it had a fast multiplier. Polynomials are formulas that estimate a function's values.",
@@ -4995,7 +5033,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50819142",
    "id": 50819142,
    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sL0t-yXBGHJ1x7VOanAQJfRUopINigrgW_cIxhlDO6zT8ACIHwCZp2V8qHZfIUkiP5-LB8eatwnvRSDu-o0sH3ZbcU9C6l6oQfNtLEaxSQI4yjH592xE2TeofuIf4WrXi_9sSRGor9IYDDWA=w1200-h630-p-k-no-nu",
-   "score": 120,
+   "score": 126,
    "summary": {
     "article_type": "other",
     "headline": "Engineer decodes how Intel's 1980 math chip computes logarithms",
@@ -5152,6 +5190,322 @@
    "time": 1796804708,
    "title": "We Are All Playable Characters",
    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
+  },
+  "50822944": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "blackcatsec",
+   "comments": 37,
+   "discussion": {
+    "additions": [
+     "One commenter notes that regulatory capture needs a heavily regulated market to work, so the push for rules is itself the goal. Another says AI could let companies cut junior and mid-level staff, which would shift money toward shareholders.",
+     "A commenter who points to a 2025 Google document, which argued that open-source AI models were eroding the company's advantage, says the same logic explains a push for official barriers."
+    ],
+    "comment_count": 37,
+    "comments_read": 19,
+    "disagreement": "One commenter argues the leaders may be sincere, pointing out that few business owners have publicly asked to be regulated before. Others reply that lobbying for favorable rules is common and often presented as serving the public good.",
+    "links": [
+     {
+      "label": "Leaked Google memo arguing it has no moat, meaning no lasting advantage over rivals",
+      "url": "https://newsletter.semianalysis.com/p/google-we-have-no-moat-and-neither"
+     },
+     {
+      "label": "Wikipedia entry on regulatory capture, where regulators serve the industry they oversee",
+      "url": "https://en.wikipedia.org/wiki/Regulatory_capture"
+     },
+     {
+      "label": "Guardian report on the Musk v. OpenAI trial",
+      "url": "https://www.theguardian.com/us-news/2026/may/11/musk-v-openai-altman-trial"
+     }
+    ],
+    "main_view": "Most commenters doubt that AI company leaders are sincere about wanting regulation. Many see it as a way to lock out rivals, a pattern they call regulatory capture, where rules end up favoring the industry they cover.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur note que la capture réglementaire suppose un marché très réglementé pour fonctionner. Selon lui, la demande de règles est donc en elle-même l'objectif. Un autre affirme que l'IA pourrait permettre aux entreprises de réduire leurs effectifs juniors et intermédiaires, ce qui ferait basculer l'argent vers les actionnaires.",
+      "Un commentateur cite un document de Google datant de 2025, selon lequel les modèles d'IA open source érodaient l'avantage de l'entreprise. Selon lui, la même logique explique la volonté d'ériger des barrières officielles."
+     ],
+     "disagreement": "Un commentateur estime que ces dirigeants sont peut-être sincères. Il souligne que peu de chefs d'entreprise ont déjà demandé publiquement à être réglementés. D'autres lui répondent que faire pression pour obtenir des règles favorables est courant, et souvent présenté comme servant l'intérêt général.",
+     "links": [
+      {
+       "label": "Note interne de Google ayant fuité, selon laquelle l'entreprise n'a pas de « moat », c'est-à-dire aucun avantage durable sur ses concurrents",
+       "url": "https://newsletter.semianalysis.com/p/google-we-have-no-moat-and-neither"
+      },
+      {
+       "label": "Article de Wikipédia sur la capture réglementaire, quand les régulateurs servent le secteur qu'ils surveillent",
+       "url": "https://en.wikipedia.org/wiki/Regulatory_capture"
+      },
+      {
+       "label": "Article du Guardian sur le procès Musk contre OpenAI",
+       "url": "https://www.theguardian.com/us-news/2026/may/11/musk-v-openai-altman-trial"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent de la sincérité des dirigeants des entreprises d'IA quand ils disent vouloir une réglementation. Beaucoup y voient un moyen d'écarter leurs concurrents. Ils parlent de « capture réglementaire », un phénomène où les règles finissent par favoriser le secteur qu'elles encadrent.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9d02379b8f96",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Sur Hacker News, un auteur doute des patrons de l'IA qui réclament une régulation",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un texte publié sur Hacker News, un auteur anonyme estime que l'on a tort de croire sur parole les dirigeants des entreprises d'intelligence artificielle lorsqu'ils demandent une régulation publique.",
+      "Selon l'auteur, le discours public sur l'IA ressemble à une forme de psychose. Il cite notamment l'idée que les grands modèles de langage actuels, les systèmes qui font fonctionner des chatbots comme ChatGPT, seraient conscients ou capables de résoudre des problèmes hors de portée humaine.",
+      "L'auteur demande à quel moment de l'histoire du capitalisme américain des chefs d'entreprise ont publiquement supplié l'État de les réguler. Selon le texte, les dirigeants ne veulent pas vraiment être régulés. Le message s'interrompt au milieu d'une phrase, alors que l'auteur commence à expliquer ce que veulent réellement ces dirigeants."
+     ],
+     "problems": [],
+     "source": "193025c2d514",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50822944",
+   "id": 50822944,
+   "score": 98,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Hacker News post questions why AI executives' calls for regulation are believed",
+    "links": [
+     {
+      "text": "LLMs",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a text post on Hacker News, an anonymous author argues that people are wrong to take AI company executives at their word when they ask for government regulation.",
+     "The author says public talk about AI resembles a kind of psychosis. This includes claims that current LLMs, the systems behind chatbots such as ChatGPT, are conscious or can solve problems beyond human reach.",
+     "The author asks when, in the history of American capitalism, business owners have publicly begged the government to regulate them. The post says executives do not actually want to be regulated. The text breaks off mid-sentence as the author begins to explain what the executives want instead."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796826213,
+   "title": "Why are we taking AI executives seriously?",
+   "topics": [
+    "ai",
+    "policy"
+   ]
+  },
+  "50823054": {
+   "article_status": "unavailable",
+   "best_rank": 17,
+   "by": "gwu78",
+   "comments": 82,
+   "discussion": {
+    "additions": [
+     "A commenter who says they ran interviews with recent graduates reports that the students knew how AI works but did not want to use it for software development.",
+     "A commenter who says they attended a work trip with tech employees reports that staff at several firms praised Huang while criticizing other tech leaders.",
+     "A commenter cites a similar Economist/YouGov poll in which only 30% of respondents said they knew of Huang. A commenter who checked a 2023 AI survey question says the share of people agreeing AI is bad for humanity has stayed near 50% since 2023."
+    ],
+    "comment_count": 82,
+    "comments_read": 45,
+    "disagreement": "One commenter argues the anti-AI mood is manufactured and harmful, saying societies that embrace AI are doing better and that opposing it slows progress. Another replies that the public's view does not change the underlying trend of AI spreading.",
+    "links": [
+     {
+      "label": "Economist/YouGov poll report on Huang, November 2025",
+      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_haD1h0G.pdf"
+     },
+     {
+      "label": "Wikipedia overview of opinion polls",
+      "url": "https://en.wikipedia.org/wiki/Opinion_poll"
+     },
+     {
+      "label": "Wikipedia explainer on margin of error",
+      "url": "https://en.wikipedia.org/wiki/Margin_of_error"
+     }
+    ],
+    "main_view": "Most commenters doubt the poll tells much. Several point out that many respondents do not know who Jensen Huang is, and that the wording and sample size may skew results. Others say the public's dislike of AI and big tech is real and growing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir mené des entretiens avec de jeunes diplômés rapporte que ces étudiants savaient comment fonctionne l'IA, mais ne voulaient pas s'en servir pour le développement de logiciels.",
+      "Un commentateur qui dit avoir participé à un déplacement professionnel avec des salariés de la tech rapporte que des employés de plusieurs entreprises faisaient l'éloge de Jensen Huang tout en critiquant d'autres dirigeants du secteur.",
+      "Un commentateur cite un sondage comparable de The Economist et YouGov, dans lequel seulement 30 % des personnes interrogées disaient connaître Jensen Huang. Un commentateur qui a vérifié une question d'une enquête de 2023 sur l'IA indique que la part des personnes jugeant l'IA mauvaise pour l'humanité reste proche de 50 % depuis 2023."
+     ],
+     "disagreement": "Un commentateur affirme que l'hostilité envers l'IA est fabriquée et nuisible. Selon lui, les sociétés qui adoptent l'IA se portent mieux, et s'y opposer freine le progrès. Un autre lui répond que l'opinion du public ne change rien à la tendance de fond, celle de la diffusion de l'IA.",
+     "links": [
+      {
+       "label": "Compte rendu du sondage The Economist/YouGov sur Jensen Huang, novembre 2025",
+       "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_haD1h0G.pdf"
+      },
+      {
+       "label": "Présentation des sondages d'opinion sur Wikipédia",
+       "url": "https://en.wikipedia.org/wiki/Opinion_poll"
+      },
+      {
+       "label": "Explication de la marge d'erreur sur Wikipédia",
+       "url": "https://en.wikipedia.org/wiki/Margin_of_error"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que le sondage soit très parlant. Plusieurs font remarquer que de nombreuses personnes interrogées ne savent pas qui est Jensen Huang. Selon eux, la formulation des questions et la taille de l'échantillon peuvent fausser les résultats. D'autres estiment que le rejet de l'IA et des géants de la tech par le public est réel et qu'il progresse.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b61c5b2e0f1d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Selon un sondage, la plupart des Américains qui connaissent Jensen Huang le jugent défavorablement",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Quelque 46 % des Américains ont une opinion défavorable de Jensen Huang, PDG de Nvidia, et 16 % une opinion favorable, selon un sondage Reuters/Ipsos. Ces résultats ont été publiés par Reuters puis repris par d'autres médias. Le sondage a été clos lundi.",
+      "Ces résultats tranchent avec les éloges du président Donald Trump envers Jensen Huang, après que des responsables américains l'ont relié à un possible espion chinois, selon Reuters. Jensen Huang doit témoigner jeudi devant la commission du renseignement de la Chambre des représentants.",
+      "Le sondage montre aussi un doute croissant envers l'intelligence artificielle. Quelque 52 % des personnes interrogées estiment que l'IA est néfaste pour l'humanité, contre 47 % dans un sondage d'août 2025. Elles sont 31 % à penser le contraire. Seuls 15 % jugent que l'IA a un effet positif sur l'économie américaine.",
+      "Les opinions se divisent selon l'appartenance partisane. Soixante pour cent des démocrates voient l'IA comme néfaste pour l'humanité, contre 47 % des républicains. Ce sondage en ligne a recueilli les réponses de 4 136 adultes américains."
+     ],
+     "problems": [],
+     "source": "6d2c72fe13b3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50823054",
+   "id": 50823054,
+   "score": 75,
+   "summary": {
+    "article_type": "news",
+    "headline": "Poll finds most Americans who know Nvidia's Huang view him unfavorably",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Some 46% of Americans have an unfavorable view of Nvidia chief executive Jensen Huang and 16% a favorable one, according to a Reuters/Ipsos poll. The findings were reported by Reuters and republished by other outlets. The poll was completed on Monday.",
+     "The findings contrast with President Donald Trump's praise of Huang after US officials linked him to a possible Chinese spy, Reuters reported. Huang is due to testify before the House Intelligence Committee on Thursday.",
+     "The poll also found growing doubt about artificial intelligence. Some 52% of respondents said AI is bad for humanity, up from 47% in an August 2025 poll, while 31% disagreed. Just 15% said AI is having a positive effect on the US economy.",
+     "Views are splitting along party lines. Sixty percent of Democrats see AI as bad for humanity, compared with 47% of Republicans. The online poll gathered responses from 4,136 US adults."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Reuters (via WHTC)",
+      "url": "https://whtc.com/2026/12/09/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reuters-ipsos-poll-finds/"
+     },
+     {
+      "label": "Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261209/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-poll-finds"
+     },
+     {
+      "label": "Techstrong.ai",
+      "url": "https://techstrong.ai/articles/americans-sour-on-ai-nvidia-ceo-jensen-huang-amid-security-scrutiny-outages-polls"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796826813,
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "topics": [
+    "business"
+   ],
+   "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+  },
+  "50823377": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "goatley",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Weight Space Labs publie Theta, un modèle d'IA entraîné sur d'autres modèles d'IA",
+     "links": [
+      {
+       "text": "réseaux de neurones",
+       "title": "Réseau de neurones artificiels",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels"
+      },
+      {
+       "text": "Hugging Face",
+       "title": "Hugging Face",
+       "url": "https://fr.wikipedia.org/wiki/Hugging_Face"
+      },
+      {
+       "text": "ResNet-50",
+       "title": "Réseau neuronal résiduel",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_r%C3%A9siduel"
+      },
+      {
+       "text": "ImageNet",
+       "title": "ImageNet",
+       "url": "https://fr.wikipedia.org/wiki/ImageNet"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Weight Space Labs a publié Theta, un modèle d'IA de 3 milliards de paramètres entraîné sur les réglages internes de 50 000 autres réseaux de neurones. C'est ce qu'indique un billet de recherche daté du 8 décembre 2026. Les auteurs, menés par Boris Knyazev et Damian Borth, le présentent comme le premier modèle de fondation des réseaux de neurones.",
+      "Les 50 000 modèles ont été choisis parmi plus de 3,2 millions disponibles sur Hugging Face, un site où chacun partage des modèles d'IA. Theta compresse les poids d'un réseau, les nombres qui déterminent son comportement, en un code compact. Il peut ensuite les reconstruire à partir de ce code.",
+      "Selon l'équipe, un ResNet-50, réseau de reconnaissance d'images, compressé de moitié puis affiné en 10 étapes a obtenu 67,4 % sur le banc d'essai ImageNet, contre 76,3 % pour l'original. Entraîner un petit réseau d'images via le code de Theta a demandé 2,8 fois moins d'étapes qu'avec Adam, une méthode d'entraînement courante.",
+      "L'entreprise publie Theta et deux versions plus petites sur Hugging Face, avec des exemples de code sur GitHub."
+     ],
+     "problems": [],
+     "source": "a25963b1e81b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50823377",
+   "id": 50823377,
+   "score": 12,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
+    "links": [
+     {
+      "text": "neural networks",
+      "title": "Neural network (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+     },
+     {
+      "text": "Hugging Face",
+      "title": "Hugging Face",
+      "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+     },
+     {
+      "text": "ResNet-50",
+      "title": "Residual neural network",
+      "url": "https://en.wikipedia.org/wiki/Residual_neural_network"
+     },
+     {
+      "text": "ImageNet",
+      "title": "ImageNet",
+      "url": "https://en.wikipedia.org/wiki/ImageNet"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Weight Space Labs has released Theta, a 3-billion-parameter AI model trained on the internal settings of 50,000 other neural networks, according to a research post dated December 8, 2026. The authors, led by Boris Knyazev and Damian Borth, call it the first foundation model of neural networks.",
+     "The 50,000 models were chosen from more than 3.2 million on Hugging Face, a site where people share AI models. Theta compresses a network's weights, the numbers that determine its behavior, into a compact code and can rebuild them from it.",
+     "The team reports that a ResNet-50, an image-recognition network, compressed by half and refined in 10 steps scored 67.4% on the ImageNet benchmark, against 76.3% for the original. Training a small image network through Theta's code took 2.8 times fewer steps than Adam, a standard training method.",
+     "The company is publishing Theta and two smaller versions on Hugging Face, with code examples on GitHub."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796828398,
+   "title": "Theta. The first foundation model of neural networks",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://weightspacelabs.ai/theta/"
   }
  }
 }
