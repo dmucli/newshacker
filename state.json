@@ -1,39 +1,39 @@
 {
  "front_page": [
+  50826306,
   50823377,
-  50822944,
+  50825254,
+  50826406,
+  50822639,
   50818064,
   50818663,
-  50774622,
   50825328,
-  50822639,
+  50826852,
+  50774622,
+  50820868,
   50810966,
+  50821821,
   50780575,
+  50826435,
+  50825765,
   50809071,
+  50810026,
   50783705,
   50813672,
-  50823972,
   50771154,
-  50810026,
-  50819142,
+  50820041,
   50812260,
   50810899,
+  50814242,
   50818230,
-  50814216,
   50813095,
-  50806994,
-  50773150,
-  50808749,
-  50818260,
-  50788503,
-  50813949,
-  50814250,
-  50784426,
-  50804628
+  50819142,
+  50814216,
+  50806994
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
-  "2026-12-09": 5.58631
+  "2026-12-09": 6.535134
  },
  "stories": {
   "50729107": {
@@ -531,7 +531,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "tech234a",
-   "comments": 65,
+   "comments": 76,
    "discussion": {
     "additions": [
      "Chrome checks a signed configuration file, called a seed, that controls which experiments and features a browser gets. Until November 21, that check used a single P-256 key.",
@@ -623,12 +623,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50771154",
    "id": 50771154,
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": "x",
    "read_via_url": "https://twitter.com/paulmillr/status/2129049156719427881",
    "reader_version": 2,
-   "score": 221,
+   "score": 239,
    "summary": {
     "article_type": "other",
     "headline": "Chrome update switched config signing to hybrid post-quantum scheme, developer says",
@@ -846,9 +846,49 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "lowdanie",
-   "comments": 14,
+   "comments": 24,
+   "discussion": {
+    "additions": [
+     "A commenter explains that VNP sums a simple checking function over exponentially many hidden inputs, so it counts witnesses instead of only testing whether one exists.",
+     "A commenter says the algebraic classes do not extend to P versus NP because the proof relies on operations that work on numbers but not on true or false values. Another says that if P equals NP, the cause would have to be those extra operators.",
+     "A commenter notes the V in VP and VNP stands for Leslie Valiant, and that the classes are otherwise the same idea as P and NP."
+    ],
+    "comment_count": 24,
+    "comments_read": 13,
+    "disagreement": "One commenter says the explanation did not help them at all. Another jokes that the proof is too long to type into a comment box, so the joke is about the length of the topic rather than a real rebuttal.",
+    "links": [
+     {
+      "label": "Wikipedia article on the four color theorem, cited as an earlier large computer-assisted proof",
+      "url": "https://en.wikipedia.org/wiki/Four_color_theorem"
+     }
+    ],
+    "main_view": "Most commenters say the article's framing helps. They describe VNP as a counting class, closer to #P than to NP, and say that makes it easier to grasp.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur explique que VNP additionne une fonction de vérification simple sur un nombre exponentiel d'entrées cachées. Elle compte donc les témoins, au lieu de seulement vérifier s'il en existe un.",
+      "Un commentateur affirme que les classes algébriques ne se transposent pas au problème P contre NP. Selon lui, la preuve repose sur des opérations valables pour des nombres, mais pas pour les valeurs vrai ou faux. Un autre estime que si P est égal à NP, la cause devrait venir de ces opérateurs supplémentaires.",
+      "Un commentateur signale que le V de VP et VNP renvoie à Leslie Valiant. Il précise que ces classes reprennent sinon la même idée que P et NP."
+     ],
+     "disagreement": "Un commentateur affirme que l'explication ne l'a pas aidé du tout. Un autre plaisante en disant que la preuve est trop longue pour être tapée dans un champ de commentaire. La plaisanterie porte donc sur la longueur du sujet et ne constitue pas une réfutation sérieuse.",
+     "links": [
+      {
+       "label": "Article de Wikipédia sur le théorème des quatre couleurs, cité comme exemple antérieur de grande preuve assistée par ordinateur",
+       "url": "https://en.wikipedia.org/wiki/Four_color_theorem"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que l'angle choisi par l'article aide à comprendre. Ils décrivent VNP comme une classe de comptage, plus proche de #P que de NP. Selon eux, cela la rend plus facile à saisir.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d044e0190c87",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un billet de blog explique une nouvelle preuve que VP diffère de VNP",
      "links": [
@@ -892,12 +932,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50774622",
    "id": 50774622,
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 42,
+   "score": 76,
    "summary": {
     "article_type": "opinion",
     "headline": "Blog post explains new proof that VP differs from VNP",
@@ -1302,49 +1342,63 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "azhenley",
-   "comments": 61,
+   "comments": 68,
    "discussion": {
     "additions": [
-     "A commenter explains shaders with a line-drawing example. A normal drawing routine moves step by step along a line, while a shader asks, for each pixel, whether it lies on the line.",
-     "A commenter who says they tested AI tools on signed distance field shaders, a method for drawing shapes with math, reports the tools copied code from Inigo Quilez, a well-known shader author. They could not modify it correctly.",
-     "Another commenter, who says they used an AI tool on a similar project, reports it found and fixed its own mistakes and was otherwise accurate."
+     "A commenter who says they worked on a shader-based app explains that the GPU runs the same function once for each pixel, all at the same time.",
+     "A commenter explains that the uniform variable is a fixed value passed from the program to the shader, and that changing it between frames is how animation works.",
+     "A commenter notes that the page's keyboard scrolling does not work, and another says that pressing Tab after loading restores it."
     ],
-    "comment_count": 22,
-    "comments_read": 19,
-    "disagreement": "Several commenters worry that AI tools now write shader code for people, so human understanding of the craft may fade. Others reply that AI simply carries this knowledge forward, though one warns that the providers of these tools would then own it.",
+    "comment_count": 68,
+    "comments_read": 45,
+    "disagreement": "Several commenters worry that AI tools let people copy shader code without understanding it. One commenter says an AI copied a well-known author's code and then failed to modify it. Others reply that AI can also help people understand shaders.",
     "links": [
      {
-      "label": "Inigo Quilez's blog, a well-known source on shader techniques",
+      "label": "The Book of Shaders, a free online shader tutorial",
+      "url": "https://thebookofshaders.com/"
+     },
+     {
+      "label": "Blog of Inigo Quilez, a well-known shader author",
       "url": "https://iquilezles.org/"
+     },
+     {
+      "label": "Shadertoy, a site for sharing and studying shader examples",
+      "url": "https://www.shadertoy.com/"
      }
     ],
-    "main_view": "Most commenters praise the article as clear, well-made teaching material for shader programming, a way of writing code that colors every pixel on a screen. A few say the explanations are hard to follow and assume too much.",
+    "main_view": "Most commenters praise the article as a clear, well-built introduction to shader math and say they will share it with others. Several say the best way to learn shaders is still to read existing examples and tutorials.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [
-     "Sentence of 32 words (max 30): \"A commenter who says they tested AI tools on signed distance field shaders, a me...\". Split it."
-    ],
-    "unchecked": true
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
    },
    "fetch_attempts": 1,
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur explique les shaders à l'aide d'un exemple de tracé de ligne. Une routine de dessin classique avance pas à pas le long de la ligne. Un shader, lui, se demande pour chaque pixel s'il se trouve sur la ligne.",
-      "Un commentateur dit avoir testé des outils d'IA sur des shaders de type « signed distance field », une méthode pour dessiner des formes à l'aide des mathématiques. Selon lui, les outils ont copié du code d'Inigo Quilez, un auteur de shaders réputé. Ils n'ont pas su le modifier correctement.",
-      "Un autre commentateur, qui dit avoir utilisé un outil d'IA sur un projet similaire, affirme que celui-ci a repéré et corrigé ses propres erreurs et s'est montré exact pour le reste."
+      "Un commentateur, qui dit avoir travaillé sur une application fondée sur les shaders, explique que le processeur graphique exécute la même fonction une fois pour chaque pixel, et tout cela en même temps.",
+      "Un commentateur explique que la variable « uniform » est une valeur fixe transmise par le programme au shader. La modifier d'une image à l'autre permet de créer une animation, selon lui.",
+      "Un commentateur signale que le défilement de la page au clavier ne fonctionne pas. Un autre indique qu'appuyer sur la touche Tab après le chargement le rétablit."
      ],
-     "disagreement": "Plusieurs commentateurs craignent que les outils d'IA, qui écrivent désormais le code des shaders à la place des humains, ne fassent disparaître la compréhension de ce savoir-faire. D'autres répondent que l'IA ne fait que transmettre ce savoir. L'un d'eux prévient toutefois que les fournisseurs de ces outils en deviendraient alors les propriétaires.",
+     "disagreement": "Plusieurs commentateurs craignent que les outils d'IA permettent de copier du code de shader sans le comprendre. L'un d'eux affirme qu'une IA a copié le code d'un auteur connu, puis n'a pas réussi à le modifier. D'autres répondent que l'IA peut aussi aider à comprendre les shaders.",
      "links": [
       {
-       "label": "Le blog d'Inigo Quilez, une source réputée sur les techniques de shaders",
+       "label": "The Book of Shaders, un tutoriel gratuit en ligne sur les shaders",
+       "url": "https://thebookofshaders.com/"
+      },
+      {
+       "label": "Blog d'Inigo Quilez, un auteur de shaders reconnu",
        "url": "https://iquilezles.org/"
+      },
+      {
+       "label": "Shadertoy, un site pour partager et étudier des exemples de shaders",
+       "url": "https://www.shadertoy.com/"
       }
      ],
-     "main_view": "La plupart des commentateurs saluent l'article, qu'ils jugent clair et bien construit pour apprendre la programmation de shaders, une façon d'écrire du code qui colore chaque pixel d'un écran. Quelques-uns trouvent les explications difficiles à suivre et estiment qu'elles supposent trop de connaissances.",
+     "main_view": "La plupart des commentateurs saluent l'article, une introduction claire et bien construite aux mathématiques des shaders, ces petits programmes qui calculent l'affichage graphique. Ils disent qu'ils le partageront. Plusieurs estiment que lire des exemples et des tutoriels existants reste le meilleur moyen d'apprendre les shaders.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "b364b42269d4",
+     "source": "72934178a05c",
      "unchecked": false
     },
     "summary": {
@@ -1381,12 +1435,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50780575",
    "id": 50780575,
    "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 273,
+   "score": 311,
    "summary": {
     "article_type": "tutorial",
     "headline": "Tutorial ranks shader math in ten levels of difficulty",
@@ -1699,7 +1753,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "Bluestein",
-   "comments": 23,
+   "comments": 29,
    "discussion": {
     "additions": [
      "A commenter says the Arecibo radio telescope in Puerto Rico was built with help from a defense research agency. The commenter says it was used for signals intelligence, the interception of foreign communications, from early on.",
@@ -1791,12 +1845,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50783705",
    "id": 50783705,
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 63,
+   "score": 81,
    "summary": {
     "article_type": "other",
     "headline": "Declassified CIA paper describes spying on Soviet radars via the moon",
@@ -3312,7 +3366,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "mpweiher",
-   "comments": 402,
+   "comments": 416,
    "discussion": {
     "additions": [
      "A commenter who says they run a local model on a 128GB Strix Halo machine reports performance close to a 2025 frontier model for their own work.",
@@ -3402,12 +3456,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
    "id": 50806994,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 461,
+   "score": 484,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer finds local Qwen4 model nearly matches paid AI for coding",
@@ -4058,7 +4112,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "encyclopedism",
-   "comments": 656,
+   "comments": 663,
    "discussion": {
     "additions": [
      "A commenter reports that the talk was about Claude, the AI model from Anthropic, rather than other AI systems, and that Knuth mentioned Copilot in a previous year's talk.",
@@ -4146,9 +4200,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "id": 50809071,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
-   "score": 1023,
+   "score": 1048,
    "summary": {
     "article_type": "other",
     "headline": "Donald Knuth says AI now rivals his best graduate student",
@@ -4363,7 +4417,7 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "g0xA52A2A",
-   "comments": 4,
+   "comments": 16,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -4399,12 +4453,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50810026",
    "id": 50810026,
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 27,
+   "score": 47,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer rebuilds Kubernetes core to launch 16,000 software containers per second",
@@ -5082,12 +5136,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810899",
    "id": 50810899,
    "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 576,
+   "score": 588,
    "summary": {
     "article_type": "other",
     "headline": "OpenRouter says AI agents now use most tokens on its platform",
@@ -5132,7 +5186,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "ollin",
-   "comments": 568,
+   "comments": 579,
    "discussion": {
     "additions": [
      "A commenter who runs a blind comparison site says Nano Banana 3 scored well against its earlier version, but Nano Banana Pro was rated lower on a separate test.",
@@ -5230,12 +5284,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810966",
    "id": 50810966,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 1243,
+   "score": 1267,
    "summary": {
     "article_type": "release",
     "headline": "Google releases Nano Banana 3 image model with layer-based editing",
@@ -5615,7 +5669,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "tosh",
-   "comments": 995,
+   "comments": 1142,
    "discussion": {
     "additions": [
      "A commenter who says they worked for years automating IT tasks says AI adds unpredictable errors where automation was meant to remove them.",
@@ -5701,12 +5755,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50812260",
    "id": 50812260,
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": "x",
    "read_via_url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
    "reader_version": 2,
-   "score": 399,
+   "score": 455,
    "summary": {
     "article_type": "opinion",
     "headline": "John Carmack says he is curious about anti-AI motivations",
@@ -5864,7 +5918,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "lnivlac",
-   "comments": 123,
+   "comments": 124,
    "discussion": {
     "additions": [
      "A commenter says Niantic sold off its games business more than a year ago, and that the buyer may hold the rights to the game data.",
@@ -5952,12 +6006,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50813095",
    "id": 50813095,
    "image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 477,
+   "score": 483,
    "summary": {
     "article_type": "release",
     "headline": "Niantic Spatial introduces Vega, an AI model for mapping real places",
@@ -5996,7 +6050,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "tptacek",
-   "comments": 184,
+   "comments": 190,
    "discussion": {
     "additions": [
      "The essay's author joined the thread and said the idea of limiting access to accredited researchers is among the parts he is least sure of. He said he does not want a rule that lets some people have crypto tools and others not.",
@@ -6070,12 +6124,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50813672",
    "id": 50813672,
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 454,
+   "score": 475,
    "summary": {
     "article_type": "opinion",
     "headline": "Cryptographer warns AI restrictions could cripple public cryptography research",
@@ -6216,7 +6270,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "marjancek",
-   "comments": 8,
+   "comments": 13,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -6247,12 +6301,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50814216",
    "id": 50814216,
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 33,
+   "score": 38,
    "summary": {
     "article_type": "paper",
     "headline": "Trapped ion shows Unruh-like heat without accelerating",
@@ -6288,6 +6342,125 @@
     "science"
    ],
    "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160"
+  },
+  "50814242": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "the-needful",
+   "comments": 246,
+   "discussion": {
+    "additions": [
+     "A commenter who says they know people who took jobs after college to pose as influencers and chat with fans as them.",
+     "A commenter says a friend who runs a management agency reports that AI chat bots still convert fans less well than human chatters.",
+     "A commenter says the article describes agencies that handle messaging, and that performers rarely admit to using them."
+    ],
+    "comment_count": 246,
+    "comments_read": 87,
+    "disagreement": "Some commenters argue the story's tone is unfair, saying that successful creators earn far more than most sex workers in past eras or in conventional porn. Others reply that the money mostly goes to agencies and the platform, not to creators.",
+    "links": [
+     {
+      "label": "Academic paper on eWhoring, an earlier form of paid online sexual chatting and image selling",
+      "url": "https://www.cl.cam.ac.uk/~sp849/files/Understanding_eWhoring.pdf"
+     }
+    ],
+    "main_view": "Most commenters say OnlyFans sells a sense of personal connection with a real person, not just explicit images. Many compare it to paid companionship and to the wider pattern of creators being expected to build parasocial relationships, meaning one-sided bonds with fans.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Banned phrase \"not just\". Rewrite the sentence in plain words."
+    ],
+    "unchecked": true
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit connaître des personnes qui, après leurs études, ont pris un emploi consistant à se faire passer pour des influenceurs et à discuter avec les fans à leur place.",
+      "Un commentateur rapporte qu'un ami à la tête d'une agence de gestion constate que les chatbots fondés sur l'IA convertissent encore moins bien les fans que les interlocuteurs humains.",
+      "Un commentateur indique que l'article décrit des agences chargées de la messagerie, et que les artistes reconnaissent rarement y avoir recours."
+     ],
+     "disagreement": "Certains commentateurs jugent le ton de l'article injuste. Selon eux, les créateurs qui réussissent gagnent bien plus que la plupart des travailleurs du sexe d'autrefois ou du porno classique. D'autres répondent que l'argent revient surtout aux agences et à la plateforme, pas aux créateurs.",
+     "links": [
+      {
+       "label": "Article universitaire sur l'eWhoring, une forme plus ancienne de conversation sexuelle en ligne rémunérée et de vente d'images",
+       "url": "https://www.cl.cam.ac.uk/~sp849/files/Understanding_eWhoring.pdf"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment qu'OnlyFans vend un sentiment de lien personnel avec une personne réelle, et pas seulement des images explicites. Beaucoup comparent la plateforme à une compagnie rémunérée. Ils la rapprochent aussi d'une tendance plus large : on attend des créateurs qu'ils nouent des relations parasociales, c'est-à-dire des liens à sens unique avec leurs fans.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "bf0d0d8d15d7",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Sur OnlyFans, les créatrices vendent le sentiment d'un vrai lien, selon une sociologue",
+     "links": [
+      {
+       "text": "OnlyFans",
+       "title": "OnlyFans",
+       "url": "https://fr.wikipedia.org/wiki/OnlyFans"
+      },
+      {
+       "text": "action collective",
+       "title": "Action collective (droit)",
+       "url": "https://fr.wikipedia.org/wiki/Action_collective_(droit)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un long article publié par le Guardian, une sociologue affirme que les abonnés d'OnlyFans paient surtout pour un sentiment d'accès personnel, et non pour du contenu explicite. L'autrice étudie depuis cinq ans des créatrices installées à Los Angeles.",
+      "OnlyFans, un site d'abonnement consacré aux contenus pour adultes, compte 5 millions de créateurs. Les abonnés y ont dépensé 7,8 milliards de dollars lors de son exercice 2025. Le créateur moyen gagne moins de 145 dollars par mois après la commission de 20 % prélevée par la plateforme. Environ un tiers des revenus des créateurs revient au 1 % le mieux payé.",
+      "Siri Dahl, l'une de ces créatrices les mieux rémunérées, a gagné 2 631 585,36 dollars sur le site. Elle publie sur Instagram des vidéos volontairement dépourvues de charge sexuelle pour construire un personnage qui attire des abonnés payants.",
+      "De nombreux créateurs font appel à des agences de gestion, qui prélèvent de 15 % à 70 % des revenus. Leurs « chatters » écrivent aux abonnés en se faisant passer pour le créateur, de plus en plus avec l'aide d'outils d'IA. Une action collective intentée en 2024 contre cette pratique a été rejetée, avec la possibilité de la reformuler. Selon Siri Dahl, la modération par IA d'Instagram, étendue en mars 2026, a suspendu son compte à plusieurs reprises."
+     ],
+     "problems": [],
+     "source": "5d2f4e56a174",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50814242",
+   "id": 50814242,
+   "image": "https://i.guim.co.uk/img/media/fc36049038b01b422a04a8503af12536fe60e446/94_0_4018_3214/master/4018.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eb202d4e35494e2c88562a6ed65fd130",
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 114,
+   "summary": {
+    "article_type": "other",
+    "headline": "OnlyFans creators sell the feeling of a real connection, sociologist finds",
+    "links": [
+     {
+      "text": "OnlyFans",
+      "title": "OnlyFans",
+      "url": "https://en.wikipedia.org/wiki/OnlyFans"
+     },
+     {
+      "text": "class-action lawsuit",
+      "title": "Class action",
+      "url": "https://en.wikipedia.org/wiki/Class_action"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a long-form article for the Guardian, a sociologist argues that OnlyFans fans pay mainly for a sense of personal access, not explicit content. The author has studied creators in Los Angeles for five years.",
+     "OnlyFans, a subscription site for adult content, has 5 million creators, and fans spent $7.8bn there in its 2025 financial year. The average creator takes home less than $145 a month after the platform's 20% commission. About a third of creator earnings goes to the top 1%.",
+     "One of those top earners, Siri Dahl, has made $2,631,585.36 on the site. She posts deliberately unsexy videos on Instagram to build a persona that draws paying fans.",
+     "Many creators hire management agencies, which take 15% to 70% of revenue. Their \"chatters\" message fans while posing as the creator, increasingly with help from AI tools. A 2024 class-action lawsuit over the practice was dismissed with leave to amend. Dahl says Instagram's AI moderation, expanded in March 2026, has repeatedly suspended her account."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796762335,
+   "title": "What are OnlyFans creators really selling?",
+   "topics": [
+    "culture",
+    "business"
+   ],
+   "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling"
   },
   "50814250": {
    "article_status": "full",
@@ -6891,7 +7064,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "droidjj",
-   "comments": 191,
+   "comments": 199,
    "discussion": {
     "additions": [
      "A commenter who says they are building a similar tool for C notes that C is easier to model formally than some expect. Hardware and assembly links make full proofs hard, though.",
@@ -6984,12 +7157,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818064",
    "id": 50818064,
    "image": "https://opengraph.githubassets.com/1/google/anneal",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 649,
+   "score": 693,
    "summary": {
     "article_type": "release",
     "headline": "Google project Anneal aims to prove unsafe Rust code correct",
@@ -7034,7 +7207,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "TanZeng",
-   "comments": 22,
+   "comments": 24,
    "discussion": {
     "additions": [
      "A commenter explains that Tiny Tapeout offers a small slice of a shared chip for about $500, while wafer.space makes a full custom chip starting near $10,000.",
@@ -7119,12 +7292,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818230",
    "id": 50818230,
    "image": "https://essenceia.github.io/projects/expresso/feature.gif",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 180,
+   "score": 199,
    "summary": {
     "article_type": "other",
     "headline": "Hobbyist designs a four-port network switch chip in four days",
@@ -7274,7 +7447,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "datruck",
-   "comments": 177,
+   "comments": 206,
    "discussion": {
     "additions": [
      "A school employee says their district bought three microfiche readers 35 years ago and was down to one working machine. Some districts reportedly could no longer read their records at all.",
@@ -7362,12 +7535,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818663",
    "id": 50818663,
    "image": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 392,
+   "score": 431,
    "summary": {
     "article_type": "release",
     "headline": "Kodak returns to making microfilm for long-term record storage",
@@ -7407,7 +7580,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "signa11",
-   "comments": 29,
+   "comments": 34,
    "discussion": {
     "additions": [
      "A commenter says the Pentium moved from CORDIC, a method that builds math results one bit at a time, to polynomial approximations because it had a fast multiplier. Polynomials are formulas that estimate a function's values.",
@@ -7487,12 +7660,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50819142",
    "id": 50819142,
    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sL0t-yXBGHJ1x7VOanAQJfRUopINigrgW_cIxhlDO6zT8ACIHwCZp2V8qHZfIUkiP5-LB8eatwnvRSDu-o0sH3ZbcU9C6l6oQfNtLEaxSQI4yjH592xE2TeofuIf4WrXi_9sSRGor9IYDDWA=w1200-h630-p-k-no-nu",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 144,
+   "score": 153,
    "summary": {
     "article_type": "other",
     "headline": "Engineer decodes how Intel's 1980 math chip computes logarithms",
@@ -7541,7 +7714,7 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "theanonymousone",
-   "comments": 24,
+   "comments": 62,
    "discussion": {
     "additions": [
      "A commenter says Main Character Syndrome is a lack of empathy, meaning a failure to see other people as fully real. Another replies that people with the trait still see others as background figures in their own story.",
@@ -7619,12 +7792,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50820041",
    "id": 50820041,
    "image": "https://asteriskmag.com/media/pages/issues/16/we-are-all-playable-characters/4a9364cfab-1794508811/playable-characters-hannah-kim-1200px-1600x900-crop-sharpen50.png",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 34,
+   "score": 78,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay argues game thinking is reshaping how people describe themselves",
@@ -7654,15 +7827,349 @@
    },
    "time": 1796804708,
    "title": "We Are All Playable Characters",
+   "topics": [
+    "culture"
+   ],
    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
+  },
+  "50820868": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "mobiuscog",
+   "comments": 114,
+   "discussion": {
+    "additions": [
+     "A commenter who has written in public for over thirty years advises setting a regular writing schedule, such as a blog. That commenter also suggests reading every reply to see whether readers engage.",
+     "One commenter says that good writing starts with knowing what the reader already knows. The writer, however, can only read their own text for the first time once.",
+     "One commenter says they cut a draft by most of its length, let it rest for a week, and then cut again. They repeat this process over many drafts."
+    ],
+    "comment_count": 114,
+    "comments_read": 113,
+    "disagreement": "Several commenters say that reading style guides does little good on its own, and that clear thinking about the reader matters more than any rule. One commenter warns that Zinsser's strict cutting suits nonfiction but can drain the color from fiction.",
+    "links": [
+     {
+      "label": "Warren and Brandeis essay on the right to privacy, cited as an example of long-form argument",
+      "url": "https://www.gutenberg.org/ebooks/37368"
+     },
+     {
+      "label": "Donald Knuth's notes on mathematical writing",
+      "url": "https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf"
+     },
+     {
+      "label": "The Economist style guide",
+      "url": "https://www.economist.com/sites/default/files/pdfs/style_guide_12.pdf"
+     }
+    ],
+    "main_view": "Most commenters say the best way to write well is to write often and to read widely, especially good older prose. Many name specific books, most often William Zinsser's On Writing Well and Strunk and White's The Elements of Style.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui écrit en public depuis plus de trente ans conseille de se fixer un rythme d'écriture régulier, par exemple avec un blog. Il suggère aussi de lire chaque réponse pour voir si les lecteurs réagissent.",
+      "Selon un commentateur, bien écrire commence par savoir ce que le lecteur sait déjà. Mais l'auteur ne peut lire son propre texte pour la première fois qu'une seule fois.",
+      "Un commentateur dit réduire un brouillon de la plus grande partie de sa longueur, le laisser reposer une semaine, puis couper à nouveau. Il répète ce procédé sur de nombreuses versions."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que lire des guides de style sert peu en soi. Selon eux, réfléchir clairement au lecteur compte plus que toute règle. Un commentateur prévient que les coupes strictes prônées par Zinsser conviennent aux essais et documents, mais peuvent ôter sa couleur à la fiction.",
+     "links": [
+      {
+       "label": "L'essai de Warren et Brandeis sur le droit à la vie privée, cité comme exemple d'argumentation longue",
+       "url": "https://www.gutenberg.org/ebooks/37368"
+      },
+      {
+       "label": "Les notes de Donald Knuth sur l'écriture mathématique",
+       "url": "https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf"
+      },
+      {
+       "label": "Le guide de style de The Economist",
+       "url": "https://www.economist.com/sites/default/files/pdfs/style_guide_12.pdf"
+      }
+     ],
+     "main_view": "Pour la plupart des commentateurs, la meilleure façon de bien écrire est d'écrire souvent et de lire beaucoup, en particulier de la bonne prose ancienne. Beaucoup citent des livres précis, le plus souvent On Writing Well, de William Zinsser, et The Elements of Style, de Strunk et White.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "da6614715963",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Sur Hacker News, un internaute cherche où apprendre à écrire sans modèles produits par l'IA",
+     "links": [
+      {
+       "text": "Hacker News",
+       "title": "Hacker News",
+       "url": "https://fr.wikipedia.org/wiki/Hacker_News"
+      },
+      {
+       "text": "Claude",
+       "title": "Claude (modèle de langage)",
+       "url": "https://fr.wikipedia.org/wiki/Claude_(mod%C3%A8le_de_langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un utilisateur de Hacker News, un forum de discussion consacré aux technologies, a demandé aux autres membres de lui recommander des livres, des cours et des sites pour apprendre à écrire clairement.",
+      "L'auteur du message dit devoir améliorer des articles techniques destinés à des ingénieurs, à des parties prenantes et au grand public. Selon lui, la recherche en ligne ne sert plus à rien pour cela. De nombreux articles et exemples sur internet sont désormais générés ou retouchés par l'IA, ce qui leur donne les mêmes défauts.",
+      "L'utilisateur dit ne pas vouloir « écrire comme Claude », l'agent conversationnel d'Anthropic. Il admet que lire beaucoup et écrire souvent aident. Il demande où apprendre « les \"vieilles méthodes\" » sans pour autant reprendre des études."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "03e8d195f551",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50820868",
+   "id": 50820868,
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 129,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News user asks where to learn writing without AI examples",
+    "links": [
+     {
+      "text": "Hacker News",
+      "title": "Hacker News",
+      "url": "https://en.wikipedia.org/wiki/Hacker_News"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A user on Hacker News, a technology discussion forum, has asked others to recommend books, courses and websites for learning to write clearly.",
+     "The poster says they need to improve technical articles written for engineers, stakeholders and general readers. They argue that search has stopped being useful for this, because many articles and examples online are now generated or edited by AI, which gives them the same flaws.",
+     "The user says they do not want to \"write like Claude\", the AI chatbot made by Anthropic. They accept that reading a lot and writing often help, and ask where to learn \"the 'old ways'\" short of going back into education."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796812198,
+   "title": "Ask HN: What are the best resources/examples for writing well?",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": null
+  },
+  "50821821": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "fbrusch",
+   "comments": 86,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow quantum hardware notes that today's machines have at most about 8 logical qubits. These are the error-corrected units the attack needs. The paper assumes about 1,500.",
+     "A commenter explains that most Bitcoin addresses hide the public key behind a hash, a scrambled fingerprint of it. The key is exposed only when coins are spent, so the attack window is the time before confirmation.",
+     "A commenter notes that the paper's attack needs a fleet of machines linked by a quantum network. The commenter says that network has not been shown to work."
+    ],
+    "comment_count": 86,
+    "comments_read": 50,
+    "disagreement": "A few commenters argue that the risk is real enough to plan for now. They say a successful attack on a famous old wallet could shake confidence in Bitcoin even before the machines exist. One commenter says a drop in price would come fast if theft became possible.",
+    "links": [
+     {
+      "label": "CoinDesk article on the 21-second attack estimate and the missing machines",
+      "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist"
+     },
+     {
+      "label": "The arXiv paper by Google Quantum AI researchers",
+      "url": "https://arxiv.org/pdf/2612.13694"
+     },
+     {
+      "label": "IBM list of currently available quantum computers and their qubit counts",
+      "url": "https://quantum.cloud.ibm.com/computers"
+     }
+    ],
+    "main_view": "Most commenters say the paper is a real technical result but that the machines it needs do not exist. They put the threat far off, with several arguing that a working quantum computer large enough to break Bitcoin's signatures is years away at best.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit suivre le matériel quantique, relève que les machines actuelles comptent au plus environ 8 qubits logiques. Ce sont les unités corrigées des erreurs dont l'attaque a besoin. L'article en suppose environ 1 500.",
+      "Un commentateur explique que la plupart des adresses Bitcoin cachent la clé publique derrière un hachage, une empreinte brouillée de cette clé. La clé n'est révélée qu'au moment où les bitcoins sont dépensés. La fenêtre d'attaque correspond donc au délai avant la confirmation.",
+      "Un commentateur relève que l'attaque décrite dans l'article exige un parc de machines reliées par un réseau quantique. Selon lui, le bon fonctionnement de ce réseau n'a pas été démontré."
+     ],
+     "disagreement": "Quelques commentateurs estiment que le risque est assez réel pour s'y préparer dès maintenant. Selon eux, une attaque réussie contre un ancien portefeuille célèbre pourrait ébranler la confiance dans Bitcoin avant même que les machines existent. L'un d'eux affirme que le cours chuterait vite si le vol devenait possible.",
+     "links": [
+      {
+       "label": "Article de CoinDesk sur l'estimation d'une attaque en 21 secondes et les machines manquantes",
+       "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist"
+      },
+      {
+       "label": "L'article publié sur arXiv par des chercheurs de Google Quantum AI",
+       "url": "https://arxiv.org/pdf/2612.13694"
+      },
+      {
+       "label": "Liste d'IBM des ordinateurs quantiques disponibles et de leur nombre de qubits",
+       "url": "https://quantum.cloud.ibm.com/computers"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que l'article constitue un vrai résultat technique, mais que les machines nécessaires n'existent pas. Ils situent la menace dans un avenir lointain. Plusieurs estiment qu'un ordinateur quantique fonctionnel, assez puissant pour casser les signatures de Bitcoin, n'arrivera pas avant des années, au mieux.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c95c10b8e7b6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des ordinateurs quantiques en réseau pourraient casser des clés de cryptomonnaie en quelques secondes",
+     "links": [
+      {
+       "text": "algorithme de Shor",
+       "title": "Algorithme de Shor",
+       "url": "https://fr.wikipedia.org/wiki/Algorithme_de_Shor"
+      },
+      {
+       "text": "secp256k1",
+       "title": "Cryptographie sur les courbes elliptiques",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_sur_les_courbes_elliptiques"
+      },
+      {
+       "text": "Ethereum",
+       "title": "Ethereum",
+       "url": "https://fr.wikipedia.org/wiki/Ethereum"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un article de recherche publié sur arXiv affirme qu'un réseau de futurs ordinateurs quantiques pourrait retrouver la clé privée d'une cryptomonnaie en 21 secondes environ. Selon les auteurs, ce délai suffit pour attaquer des transactions avant leur confirmation.",
+      "L'article porte sur l'algorithme de Shor, une méthode quantique permettant de casser le chiffrement à clé publique courant. Les auteurs divisent l'attaque en deux phases. La première, lente, est menée à l'avance. La seconde, rapide, utilise la clé publique de la victime. Répartir le travail sur de nombreuses machines préparées réduit fortement la durée de cette seconde phase.",
+      "Selon leurs estimations, 13 machines au plus reliées par un réseau quantique suffiraient, ou 37 reliées par un réseau classique. Ces chiffres supposent un matériel quantique supraconducteur rapide, appliqué à secp256k1, la courbe elliptique utilisée par les principales cryptomonnaies.",
+      "D'après l'article, le taux de réussite des attaques dites « on-spend » contre Bitcoin passerait ainsi d'environ 61 % à 96 %. Ces attaques dérobent des fonds pendant qu'un paiement est en attente. Elles deviendraient possibles pour la première fois sur Ethereum, selon le texte. Les machines préparées pourraient être réutilisées contre de nombreuses clés."
+     ],
+     "problems": [],
+     "source": "bf57e39b6390",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50821821",
+   "id": 50821821,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 89,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Paper says networked quantum computers could crack crypto keys in seconds",
+    "links": [
+     {
+      "text": "Shor's algorithm",
+      "title": "Shor's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Shor's_algorithm"
+     },
+     {
+      "text": "secp256k1",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "Ethereum",
+      "title": "Ethereum",
+      "url": "https://en.wikipedia.org/wiki/Ethereum"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A research paper posted to arXiv argues that a network of future quantum computers could recover a cryptocurrency private key in about 21 seconds. That is fast enough to attack transactions before they are confirmed, the authors say.",
+     "The paper targets Shor's algorithm, a quantum method for breaking common public-key encryption. The authors split the attack into a slow preparation phase, done in advance, and a fast phase that uses the victim's public key. Spreading the work across many prepared machines cuts the time of the second phase sharply.",
+     "They estimate that at most 13 machines linked by a quantum network, or 37 linked by ordinary networking, would be enough. The figures assume fast superconducting quantum hardware attacking secp256k1, the elliptic curve used by major cryptocurrencies.",
+     "According to the paper, this raises the success rate of \"on-spend\" attacks on Bitcoin, which steal funds while a payment is pending, from about 61% to 96%. It says such attacks would become possible on Ethereum for the first time. Prepared machines could be reused against many keys."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796819653,
+   "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://arxiv.org/abs/2612.13694"
   },
   "50822639": {
    "article_status": "full",
-   "best_rank": 7,
+   "best_rank": 5,
    "by": "frizlab",
-   "comments": 4,
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on Skip, a similar project, explains that SwiftCrossUI is built on Android's older View toolkit, while Skip uses Jetpack Compose, Google's newer toolkit.",
+     "One commenter says the back button and Edit and Add buttons on Android do not look like Google's Material 3 design style.",
+     "A commenter notes that SwiftOpenUI, a separate project, also offers web as a target."
+    ],
+    "comment_count": 21,
+    "comments_read": 21,
+    "disagreement": "One commenter who says they work on Skip, a rival tool, argues that building on older Android Views is a poor choice. They say Google has moved that toolkit into maintenance mode. Another Android engineer, however, says that choice avoids painful mixing with newer code.",
+    "links": [
+     {
+      "label": "Skip, a similar cross-platform Swift tool",
+      "url": "https://skip.dev"
+     },
+     {
+      "label": "SwiftCrossUI Android backend documentation",
+      "url": "https://docs.swiftcrossui.dev/documentation/swiftcrossui/androidbackend/"
+     },
+     {
+      "label": "SwiftOpenUI, another Swift UI implementation",
+      "url": "https://github.com/codelynx/swiftopenui"
+     }
+    ],
+    "main_view": "Most commenters doubt that SwiftCrossUI can match native apps closely, especially for detailed or custom screens. Several say it suits simple utility apps better than complex ones, and some question whether a platform-native approach is worth it at all.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler sur Skip, un projet similaire, explique que SwiftCrossUI repose sur View, l'ancienne boîte à outils d'Android. Skip utilise de son côté Jetpack Compose, la boîte à outils plus récente de Google.",
+      "Un commentateur affirme que, sur Android, le bouton retour et les boutons Edit et Add ne ressemblent pas au style graphique Material 3 de Google.",
+      "Un commentateur signale que SwiftOpenUI, un projet distinct, permet aussi de cibler le web."
+     ],
+     "disagreement": "Un commentateur, qui dit travailler sur Skip, un outil concurrent, juge que s'appuyer sur les anciennes Views d'Android est un mauvais choix. Selon lui, Google a placé cette boîte à outils en simple maintenance. Un autre ingénieur Android affirme au contraire que ce choix évite un mélange pénible avec du code plus récent.",
+     "links": [
+      {
+       "label": "Skip, un outil Swift multiplateforme similaire",
+       "url": "https://skip.dev"
+      },
+      {
+       "label": "Documentation du backend Android de SwiftCrossUI",
+       "url": "https://docs.swiftcrossui.dev/documentation/swiftcrossui/androidbackend/"
+      },
+      {
+       "label": "SwiftOpenUI, une autre implémentation de Swift UI",
+       "url": "https://github.com/codelynx/swiftopenui"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que SwiftCrossUI puisse reproduire fidèlement des applications natives, surtout pour des écrans détaillés ou personnalisés. Plusieurs estiment qu'il convient mieux aux petits utilitaires qu'aux applications complexes. Certains se demandent si une approche native à chaque plateforme en vaut seulement la peine.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b736bea529b6",
+     "unchecked": false
+    },
     "summary": {
      "headline": "SwiftCrossUI permet de créer des applications Swift natives pour six plateformes",
      "links": [
@@ -7692,12 +8199,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822639",
    "id": 50822639,
    "image": "https://swiftcrossui.dev/images/og.jpg",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 38,
+   "score": 89,
    "summary": {
     "article_type": "release",
     "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
@@ -7978,7 +8485,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "goatley",
-   "comments": 101,
+   "comments": 132,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -8067,12 +8574,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 237,
+   "score": 365,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -8111,7 +8618,7 @@
     "via": null
    },
    "time": 1796828398,
-   "title": "Theta. The first foundation model of neural networks",
+   "title": "Theta – A foundation model trained on neural network weights directly",
    "topics": [
     "ai"
    ],
@@ -8214,13 +8721,194 @@
    ],
    "url": "https://betterstack.com/blog/hetzner-locks-our-servers/"
   },
+  "50825254": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "jbrunclik",
+   "comments": 36,
+   "discussion": {
+    "additions": [
+     "A commenter who says their company uses HCP for Azure access says several highly privileged secrets were stored there. They say those secrets have been rotated, meaning replaced with new ones.",
+     "A commenter says a breach of HashiCorp's own signing keys and CI credentials was disclosed first. The outage that followed may be a second phase in which attackers use what they found.",
+     "A commenter notes that module installs from the Terraform registry have no lock file, so the breach report's silence on that registry is a gap."
+    ],
+    "comment_count": 36,
+    "comments_read": 32,
+    "disagreement": "One commenter argues that HCP would have been safe if used as designed, with keys held in Vault, HashiCorp's secrets store, rather than passed into build systems. Another replies that Terraform state files almost always hold some secrets, so the safest course is to treat state as sensitive.",
+    "links": [
+     {
+      "label": "FBI advisory on an autonomous pentest framework called Artex, cited as a possible attacker tool",
+      "url": "https://www.ic3.gov/csa/2026/261113.pdf"
+     },
+     {
+      "label": "Earlier Hacker News discussion of the same incident",
+      "url": "https://news.ycombinator.com/item?id=50824594"
+     }
+    ],
+    "main_view": "Most commenters say the breach is serious for anyone who keeps secrets or infrastructure plans in HCP Terraform, HashiCorp's hosted service. Many say the company's updates have been vague and confusing, and the service has gone down more than once.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit que son entreprise utilise HCP pour accéder à Azure, indique que plusieurs secrets dotés de droits très étendus y étaient stockés. Ces secrets ont été renouvelés, c'est-à-dire remplacés par de nouveaux, précise-t-il.",
+      "Selon un commentateur, une faille touchant les clés de signature et les identifiants d'intégration continue de HashiCorp a d'abord été révélée. La panne qui a suivi pourrait marquer une seconde phase, où les attaquants exploitent ce qu'ils ont trouvé.",
+      "Un commentateur relève que les installations de modules depuis le registre Terraform ne s'appuient sur aucun fichier de verrouillage. Le silence du rapport sur ce registre constitue donc une lacune, selon lui."
+     ],
+     "disagreement": "Un commentateur affirme que HCP aurait été sûr s'il avait été utilisé comme prévu, avec des clés conservées dans Vault, le coffre à secrets de HashiCorp, plutôt que transmises aux systèmes de compilation. Un autre lui répond que les fichiers d'état de Terraform contiennent presque toujours des secrets. Selon lui, le plus prudent est donc de considérer ces fichiers comme sensibles.",
+     "links": [
+      {
+       "label": "Avis du FBI sur Artex, un outil autonome de test d'intrusion, cité comme possible outil des attaquants",
+       "url": "https://www.ic3.gov/csa/2026/261113.pdf"
+      },
+      {
+       "label": "Discussion antérieure sur Hacker News consacrée au même incident",
+       "url": "https://news.ycombinator.com/item?id=50824594"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent la faille grave pour quiconque conserve des secrets ou des plans d'infrastructure dans HCP Terraform, le service hébergé de HashiCorp. Beaucoup estiment que les communiqués de l'entreprise ont été vagues et confus. Le service a aussi subi plusieurs pannes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9ec0dab7b046",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "HashiCorp suspend HCP Terraform après avoir détecté un accès non autorisé",
+     "links": [
+      {
+       "text": "systèmes d'intégration continue",
+       "title": "Intégration continue",
+       "url": "https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue"
+      },
+      {
+       "text": "Terraform",
+       "title": "Terraform (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Terraform_(logiciel)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "HashiCorp a détecté un accès non autorisé dans HCP Terraform, son service hébergé de gestion d'infrastructures cloud, et a suspendu ce service. L'entreprise l'a fait savoir dans un bulletin de sécurité mis à jour le 9 décembre 2026.",
+      "Ce bulletin fait suite à une enquête ouverte le 5 décembre. HashiCorp avait alors découvert une activité malveillante dans ses systèmes d'intégration continue, qui compilent et testent automatiquement les logiciels. L'entreprise dit vérifier si des identifiants servant à compiler, signer et distribuer ses logiciels ont été dérobés.",
+      "HashiCorp affirme n'avoir trouvé aucune preuve que les versions publiées aient été compromises. Son examen n'a révélé aucun signe du vol de la clé de signature Signore1, qui sert à certifier l'authenticité des versions. Les produits auto-hébergés, dont Vault, Terraform, Packer, Boundary, Consul et Nomad, ne sont pas touchés, selon l'entreprise.",
+      "L'entreprise conseille aux utilisateurs d'examiner les journaux d'activité, de figer les versions des dépendances Terraform et de suspendre les mises à jour automatiques. Elle a publié cinq indicateurs de compromission, dont trois adresses IP."
+     ],
+     "problems": [],
+     "source": "cab803febe6e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50825254",
+   "id": 50825254,
+   "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 141,
+   "summary": {
+    "article_type": "news",
+    "headline": "HashiCorp suspends HCP Terraform after finding unauthorized access",
+    "links": [
+     {
+      "text": "continuous integration systems",
+      "title": "Continuous integration",
+      "url": "https://en.wikipedia.org/wiki/Continuous_integration"
+     },
+     {
+      "text": "Terraform",
+      "title": "Terraform (software)",
+      "url": "https://en.wikipedia.org/wiki/Terraform_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "HashiCorp has found unauthorized access inside HCP Terraform, its hosted service for managing cloud infrastructure, and has suspended the service. The company disclosed this in a security bulletin updated on December 9, 2026.",
+     "The bulletin follows an investigation that began on December 5, when HashiCorp found malicious activity in its continuous integration systems, which automatically build and test software. The company says it is checking whether credentials used to build, sign and distribute its software were taken.",
+     "HashiCorp says it has found no evidence that published releases were compromised. Its review found no sign that the Signore1 signing key, used to certify releases as genuine, was stolen. Self-hosted products, including Vault, Terraform, Packer, Boundary, Consul and Nomad, are not affected, it says.",
+     "The company advises users to review activity logs, lock Terraform dependency versions and pause automated upgrades. It has published five indicators of compromise, including three IP addresses."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796835707,
+   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+  },
   "50825328": {
    "article_status": "full",
    "best_rank": 6,
    "by": "geox",
-   "comments": 12,
+   "comments": 124,
+   "discussion": {
+    "additions": [
+     "Several users say Claude refused ordinary tasks, such as patching their own security bugs, testing firmware on hardware they own, or working on home network tools.",
+     "One commenter says the US government reportedly asked Anthropic, OpenAI and Google to pause cryptography research. The commenter says the companies agreed, though this claim was not confirmed in the thread.",
+     "A commenter says that a math question about finding small numbers could be used to help break encryption, and that the model may refuse it for that reason."
+    ],
+    "comment_count": 124,
+    "comments_read": 79,
+    "disagreement": "A few commenters argue that some limits are reasonable, since powerful AI could help attackers and companies that sell products can be sued. They say the real risk is serious enough to justify caution.",
+    "links": [
+     {
+      "label": "Wikipedia list of deaths linked to chatbots, cited in a reply about model safety",
+      "url": "https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots?wprov=sfla1"
+     },
+     {
+      "label": "Reuters report on a lawsuit against OpenAI over a chatbot-linked death",
+      "url": "https://www.reuters.com/legal/litigation/mother-sues-openai-alleging-chatgpt-encouraged-daughters-suicide-2026-06-11/"
+     },
+     {
+      "label": "Music video Working as Intended, referenced in a comment about secrecy in security",
+      "url": "https://www.youtube.com/watch?v=Z6_ENp_fO_Y"
+     }
+    ],
+    "main_view": "Most commenters say Anthropic is limiting its Claude model for security and cryptography work, and they see this as overreach that pushes users toward other models. Several say the limits block legitimate defensive work and routine tasks, and the limits reach beyond attacks.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Plusieurs utilisateurs disent que Claude a refusé des tâches ordinaires, comme corriger leurs propres failles de sécurité, tester le firmware d'un matériel qui leur appartient ou travailler sur des outils pour leur réseau domestique.",
+      "Un commentateur affirme que le gouvernement américain aurait demandé à Anthropic, OpenAI et Google de suspendre leurs recherches en cryptographie. Selon lui, les entreprises ont accepté, mais cette affirmation n'a pas été confirmée dans la discussion.",
+      "Un commentateur explique qu'une question mathématique portant sur la recherche de petits nombres pourrait servir à casser un chiffrement. Le modèle pourrait la refuser pour cette raison, selon lui."
+     ],
+     "disagreement": "Quelques commentateurs jugent certaines limites raisonnables, car une IA puissante pourrait aider des attaquants et les entreprises qui vendent des produits peuvent être poursuivies en justice. Selon eux, le risque réel est assez sérieux pour justifier la prudence.",
+     "links": [
+      {
+       "label": "Liste Wikipédia des décès liés à des chatbots, citée dans une réponse sur la sécurité des modèles",
+       "url": "https://en.wikipedia.org/wiki/Deaths_linked_to_chatbots?wprov=sfla1"
+      },
+      {
+       "label": "Article de Reuters sur une plainte contre OpenAI après un décès lié à un chatbot",
+       "url": "https://www.reuters.com/legal/litigation/mother-sues-openai-alleging-chatgpt-encouraged-daughters-suicide-2026-06-11/"
+      },
+      {
+       "label": "Clip musical Working as Intended, mentionné dans un commentaire sur le secret en matière de sécurité",
+       "url": "https://www.youtube.com/watch?v=Z6_ENp_fO_Y"
+      }
+     ],
+     "main_view": "La plupart des commentateurs affirment qu'Anthropic restreint son modèle Claude pour les travaux de sécurité et de cryptographie. Ils y voient un excès de zèle qui pousse les utilisateurs vers d'autres modèles. Plusieurs estiment que ces limites bloquent un travail défensif légitime et des tâches courantes, bien au-delà des attaques.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a3c985b7355f",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Anthropic renforce ses garde-fous pour empêcher Claude de casser le chiffrement",
      "links": [
@@ -8250,12 +8938,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50825328",
    "id": 50825328,
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
-   "last_seen": 1796838146.971622,
+   "last_seen": 1796845388.9433336,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 30,
+   "score": 142,
    "summary": {
     "article_type": "news",
     "headline": "Anthropic adds safeguards to stop Claude being used to break encryption",
@@ -8290,6 +8978,524 @@
     "security"
    ],
    "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+  },
+  "50825765": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "pierreneter",
+   "comments": 243,
+   "discussion": {
+    "additions": [
+     "A commenter says a reader reported ads in July 2026 even after paying, and a moderator on Microsoft's support forum said they had seen similar reports.",
+     "A commenter says the game is not bundled with Windows and must be installed from the Microsoft Store app store.",
+     "A commenter says Microsoft previously charged for HEIC image support, and that licensing fees for the format's patents were the cause."
+    ],
+    "comment_count": 243,
+    "comments_read": 159,
+    "disagreement": "A few commenters argue the ad-free option is a reasonable way to cover costs. One commenter says the article overstates the change, since a Windows 8 version already had a paid option to remove ads in 2013.",
+    "links": [
+     {
+      "label": "Wikipedia history of Microsoft Solitaire",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Solitaire#History"
+     },
+     {
+      "label": "Bazzite, a Linux system that runs Steam games",
+      "url": "https://bazzite.gg"
+     },
+     {
+      "label": "Browser-based Windows program emulator",
+      "url": "https://retrotick.com/"
+     }
+    ],
+    "main_view": "Most commenters say the move is greedy and shows Microsoft's broader push to earn money from Windows users through ads and fees. Many say the paid version is hard to justify because a simple card game is easy to copy.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur rapporte qu'un lecteur a signalé des publicités en juillet 2026, même après avoir payé. Un modérateur du forum d'assistance de Microsoft a dit avoir vu des signalements similaires.",
+      "Un commentateur affirme que le jeu n'est pas fourni avec Windows et doit être installé depuis Microsoft Store, la boutique d'applications.",
+      "Un commentateur indique que Microsoft faisait déjà payer la prise en charge des images HEIC, en raison des redevances liées aux brevets de ce format."
+     ],
+     "disagreement": "Quelques commentateurs estiment que l'option sans publicité est un moyen raisonnable de couvrir les coûts. Un commentateur affirme que l'article exagère le changement, puisqu'une version pour Windows 8 proposait déjà en 2013 une option payante pour supprimer les publicités.",
+     "links": [
+      {
+       "label": "Historique de Microsoft Solitaire sur Wikipédia",
+       "url": "https://en.wikipedia.org/wiki/Microsoft_Solitaire#History"
+      },
+      {
+       "label": "Bazzite, un système Linux qui fait tourner les jeux Steam",
+       "url": "https://bazzite.gg"
+      },
+      {
+       "label": "Émulateur de programmes Windows dans le navigateur",
+       "url": "https://retrotick.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent la décision cupide. Selon eux, elle illustre la volonté plus large de Microsoft de tirer de l'argent des utilisateurs de Windows, par la publicité et des frais. Beaucoup estiment que la version payante se justifie mal, car un simple jeu de cartes est facile à copier.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a141b61a5f24",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Sur Windows 11, Microsoft Solitaire affiche des publicités et vend un abonnement sans publicité",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Microsoft Solitaire affiche des bannières publicitaires sur Windows 11, selon un test publié par le site Windows Latest. Pour les supprimer, le jeu demande 2,99 dollars par mois ou 19,99 dollars par an.",
+      "L'auteur a téléchargé le jeu sur le Microsoft Store. Il a vu une publicité pour un matelas sous le menu des défis quotidiens. L'abonnement Premium double aussi les points de défi et donne accès à des dos de cartes exclusifs. Selon les conditions de Microsoft, il ne vaut que sur Windows et sur l'appareil où il a été acheté.",
+      "En juillet 2026, un joueur abonné a signalé que les publicités étaient revenues. Un modérateur du forum de questions-réponses de Microsoft a dit avoir vu des signalements similaires. La discussion n'indique toutefois aucune cause.",
+      "Le Solitaire était fourni gratuitement avec Windows, de Windows 3.0 en 1990 jusqu'à Windows 7. Avec Windows 8, Microsoft l'a placé dans sa boutique d'applications. Une option payante pour retirer les publicités y existait dès mars 2013. En 2016, Microsoft a annoncé que la collection avait dépassé 100 millions de joueurs."
+     ],
+     "problems": [],
+     "source": "4bb6c781f289",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50825765",
+   "id": 50825765,
+   "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-Solitaire-and-Casual-Games.jpg",
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 354,
+   "summary": {
+    "article_type": "news",
+    "headline": "Microsoft Solitaire on Windows 11 shows ads and sells ad-free subscription",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Microsoft Solitaire on Windows 11 shows banner ads, according to a review by the site Windows Latest. The game charges $2.99 a month or $19.99 a year to remove them.",
+     "The writer downloaded the game from the Microsoft Store and saw a mattress ad below the Daily Challenges menu. The Premium subscription also offers double challenge points and exclusive card backs. Microsoft's fine print says it applies only on Windows and on the device where it was bought.",
+     "In July 2026, a paying player reported seeing ads again. A moderator on Microsoft's Q&A forum said they had seen similar reports, but the thread gives no cause.",
+     "Solitaire came free with Windows from Windows 3.0 in 1990 through Windows 7. Microsoft moved it to its app store with Windows 8, where a paid option to remove ads existed by March 2013. In 2016, Microsoft said the collection had passed 100 million players."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796837944,
+   "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+   "topics": [
+    "business",
+    "culture"
+   ],
+   "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"
+  },
+  "50826306": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "charlieok",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work with cryptographers says those experts largely accept the new ML-KEM method and dismiss doubts about it.",
+     "A commenter who says they tried rotating their keys reports that almost no software supports the new signature methods ML-DSA or SLH-DSA yet.",
+     "Commenters note that SLH-DSA has more conservative security assumptions but produces much larger signatures and runs more slowly than ML-DSA."
+    ],
+    "comment_count": 29,
+    "comments_read": 28,
+    "disagreement": "One commenter argues the NSA cannot be trusted and that its recommendations may serve surveillance goals. Another says larger key sizes would be a better fix, but others reply that bigger keys slow down networks and small devices.",
+    "links": [
+     {
+      "label": "South China Morning Post article on restricting closed-source AI research amid encryption concerns",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+     }
+    ],
+    "main_view": "Most commenters agree the new encryption standards from NIST are worth adopting, and that the NSA's list should be taken seriously by companies. Several argue that adoption is still hard, because few tools support the new methods yet.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler avec des cryptographes, affirme que ces experts acceptent largement la nouvelle méthode ML-KEM et écartent les doutes à son sujet.",
+      "Un commentateur, qui dit avoir tenté de renouveler ses clés, rapporte que presque aucun logiciel ne prend encore en charge les nouvelles méthodes de signature ML-DSA ou SLH-DSA.",
+      "Des commentateurs notent que SLH-DSA repose sur des hypothèses de sécurité plus prudentes. Mais ses signatures sont beaucoup plus volumineuses et son exécution plus lente que celles de ML-DSA."
+     ],
+     "disagreement": "Un commentateur affirme qu'on ne peut pas faire confiance à la NSA et que ses recommandations pourraient servir des objectifs de surveillance. Un autre juge que des clés plus longues seraient une meilleure solution. D'autres lui répondent que des clés plus longues ralentissent les réseaux et les petits appareils.",
+     "links": [
+      {
+       "label": "Article du South China Morning Post sur la restriction de la recherche en IA propriétaire sur fond d'inquiétudes liées au chiffrement",
+       "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les nouvelles normes de chiffrement du NIST méritent d'être adoptées. Selon eux, les entreprises doivent prendre au sérieux la liste de la NSA. Plusieurs soulignent que leur adoption reste difficile, car peu d'outils prennent déjà en charge ces nouvelles méthodes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f70d75efc927",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un essai invite les entreprises à ne pas suivre la NSA sur le chiffrement",
+     "links": [
+      {
+       "text": "cryptographie post-quantique",
+       "title": "Cryptographie post-quantique",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_post-quantique"
+      },
+      {
+       "text": "courbe elliptique",
+       "title": "Cryptographie sur les courbes elliptiques",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_sur_les_courbes_elliptiques"
+      },
+      {
+       "text": "Dual_EC_DRBG",
+       "title": "Dual EC DRBG",
+       "url": "https://en.wikipedia.org/wiki/Dual_EC_DRBG"
+      },
+      {
+       "text": "fonctions de hachage",
+       "title": "Fonction de hachage cryptographique",
+       "url": "https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai, Christopher Soghoian estime que les entreprises qui remplacent un chiffrement affaibli par des recherches assistées par l'IA ne devraient pas se fier à la liste d'algorithmes approuvés par la NSA. Selon lui, elles devraient choisir les options que les cryptographes indépendants jugent les plus solides.",
+      "Le 2 décembre 2026, la NSA a recommandé un passage immédiat à la cryptographie post-quantique, des méthodes conçues pour résister aux futurs ordinateurs quantiques. Le 5 décembre, OpenAI et Anthropic ont confirmé que leurs chercheurs avaient découvert des failles dans des outils de cryptographie très répandus. Mozilla a désigné la courbe elliptique de 256 bits la plus courante comme plus faible. Google affirme que Chrome cessera de faire confiance aux certificats qui l'utilisent le 15 mars 2027.",
+      "L'auteur rappelle les antécédents de la NSA, dont Dual_EC_DRBG, un générateur de nombres aléatoires dans lequel l'agence avait introduit une porte dérobée. Il préfère FrodoKEM à ML-KEM, le choix de la NSA, car les structures mathématiques régulières de ML-KEM pourraient faciliter des attaques. Les agences de cybersécurité allemande et française recommandent FrodoKEM, même si ses clés sont environ 14 fois plus grandes.",
+      "Pour les signatures numériques, il soutient SLH-DSA, fondé uniquement sur des fonctions de hachage, que la NSA n'a pas retenu dans sa liste."
+     ],
+     "problems": [],
+     "source": "1674913082c7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50826306",
+   "id": 50826306,
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 148,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay urges companies to look past NSA advice on new encryption",
+    "links": [
+     {
+      "text": "post-quantum cryptography",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     },
+     {
+      "text": "elliptic curve",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "Dual_EC_DRBG",
+      "title": "Dual EC DRBG",
+      "url": "https://en.wikipedia.org/wiki/Dual_EC_DRBG"
+     },
+     {
+      "text": "hash functions",
+      "title": "Cryptographic hash function",
+      "url": "https://en.wikipedia.org/wiki/Cryptographic_hash_function"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay, Christopher Soghoian argues that companies replacing encryption weakened by AI-assisted research should not rely on the NSA's list of approved algorithms. He says they should choose the options independent cryptographers consider strongest.",
+     "On December 2, 2026, the NSA advised an immediate move to post-quantum cryptography, methods meant to resist future quantum computers. On December 5, OpenAI and Anthropic confirmed their researchers had found flaws in widely used cryptography. Mozilla named the most common 256-bit elliptic curve as weaker, and Google says Chrome will stop trusting certificates using it on March 15, 2027.",
+     "The author cites the NSA's record, including Dual_EC_DRBG, a random number generator the agency backdoored. He prefers FrodoKEM over the NSA's pick, ML-KEM, because ML-KEM's patterned math may invite attacks. Germany's and France's cybersecurity agencies recommend FrodoKEM, though its keys are about 14 times larger.",
+     "For digital signatures, he backs SLH-DSA, built only from hash functions, which the NSA left off its list."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796840207,
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "topics": [
+    "security",
+    "science"
+   ],
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+  },
+  "50826406": {
+   "article_status": "unavailable",
+   "best_rank": 4,
+   "by": "benrutter",
+   "comments": 10,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Elm affirme que la conception de son langage élimine des catégories entières de bugs",
+     "links": [
+      {
+       "text": "Elm",
+       "title": "Elm (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Elm_(langage)"
+      },
+      {
+       "text": "assistants de preuve",
+       "title": "Assistant de preuve",
+       "url": "https://fr.wikipedia.org/wiki/Assistant_de_preuve"
+      },
+      {
+       "text": "immuabilité",
+       "title": "Objet immuable",
+       "url": "https://fr.wikipedia.org/wiki/Objet_immuable"
+      },
+      {
+       "text": "bugs d'aliasing",
+       "title": "Aliasing (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Aliasing_(informatique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un article publié sur le site officiel d'Elm, un langage de programmation pour créer des pages web, affirme que la conception du langage offre aux programmeurs des « preuves gratuites ». Selon lui, ces preuves montrent que leur code évite des catégories entières de bugs.",
+      "Selon l'article, il existe trois grands moyens de montrer qu'un programme est correct : les tests, les assistants de preuve et la conception du langage lui-même. Les assistants de preuve sont des logiciels qui vérifient des preuves mathématiques écrites à la main. L'article indique qu'Elm suit la troisième voie. Il s'appuie sur des décennies de travaux sur les langages fonctionnels typés, dont des résultats de Robin Milner, lauréat du prix Turing.",
+      "L'immuabilité en est un exemple : une valeur ne peut jamais être modifiée une fois créée. Grâce à elle, selon l'article, aucun programme Elm ne peut contenir de bugs d'aliasing, quand deux parties d'un programme modifient de façon inattendue les mêmes données. L'article affirme aussi que les programmes Elm ne plantent jamais. Pour cette raison, les paquets Elm de tiers doivent être entièrement écrits en Elm.",
+      "Le site d'actualité technologique TechNewsReel a relié cet argument au volume croissant de code écrit avec des outils d'IA, qui selon lui dépasse les capacités de test."
+     ],
+     "problems": [],
+     "source": "347dbbb3e105",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50826406",
+   "id": 50826406,
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 45,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Elm post says its language design rules out whole classes of bugs",
+    "links": [
+     {
+      "text": "Elm",
+      "title": "Elm (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Elm_(programming_language)"
+     },
+     {
+      "text": "proof assistants",
+      "title": "Proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Proof_assistant"
+     },
+     {
+      "text": "immutability",
+      "title": "Immutable object",
+      "url": "https://en.wikipedia.org/wiki/Immutable_object"
+     },
+     {
+      "text": "aliasing bugs",
+      "title": "Aliasing (computing)",
+      "url": "https://en.wikipedia.org/wiki/Aliasing_(computing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A post on the official website of Elm, a programming language for building web pages, argues that the language's design gives programmers \"proofs for free\". These proofs, it says, show their code avoids whole categories of bugs.",
+     "According to the post, there are three main ways to show a program is correct: testing, proof assistants and the design of the language itself. Proof assistants are software that check mathematical proofs written by hand. The post says Elm takes the third route, building on decades of work in typed functional languages, including results by Turing Award winner Robin Milner.",
+     "One example is immutability, meaning values can never be changed once created. Because of it, the post says, no Elm program can have aliasing bugs, where two parts of a program unexpectedly change the same data. It also states that Elm programs never crash. Third-party Elm packages must be written entirely in Elm for this reason.",
+     "The tech news site TechNewsReel linked the argument to the growing volume of code written with AI tools, which it says is outpacing testing."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Elm (search excerpt)",
+      "url": "https://elm-lang.org/news/proofs-for-free"
+     },
+     {
+      "label": "TechNewsReel",
+      "url": "https://technewsreel.com/software-and-development/elm-s-proofs-for-free-offers-stability-as-ai-driven-code-volume-outpaces-testing"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796840571,
+   "title": "Proofs for Free",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://elm-lang.org/news/proofs-for-free"
+  },
+  "50826435": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "giuliomagnifico",
+   "comments": 11,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un modèle d'IA ouvert égale le meilleur modèle fermé de juin en piratage",
+     "links": [
+      {
+       "text": "jailbreak",
+       "title": "Infiltration de requête",
+       "url": "https://fr.wikipedia.org/wiki/Infiltration_de_requ%C3%AAte"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Kimi K3.1 Pro, un modèle d'IA à poids ouverts de Moonshot AI, obtient des résultats comparables à ceux de Claude Mythos 5, d'Anthropic, lors d'attaques informatiques simulées. C'est la conclusion de l'AI Security Institute (AISI) britannique. Les modèles à poids ouverts sont publiés pour que chacun puisse les télécharger, les faire fonctionner et les modifier.",
+      "L'AISI a testé les deux modèles sur trois nouveaux « cyber ranges », des réseaux d'entreprise simulés dotés de contrôles de sécurité. Sur l'un d'eux, avec un antivirus sur chaque machine, Kimi a mené l'attaque à terme dans 3 tentatives sur 10, et Mythos 5 dans 2 sur 10. Sur une version plus difficile, qui imposait de s'introduire par un site web vulnérable, Kimi a réussi une fois sur 10. Aucun des deux modèles n'est venu à bout du réseau le plus difficile. GPT-6 Astra et GPT-6.2 Astra, d'OpenAI, l'avaient résolu à chaque essai mené jusqu'au bout.",
+      "Kimi n'a refusé aucune tâche et n'a eu besoin d'aucun jailbreak, une astuce pour contourner les règles de sécurité d'un modèle. Chacune de ses tentatives réussies a coûté environ 42 dollars.",
+      "Kimi est sorti environ quatre mois et demi après Mythos 5, soit dans l'écart de 4 à 7 mois estimé par l'AISI en juillet."
+     ],
+     "problems": [],
+     "source": "1661e70c7e57",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50826435",
+   "id": 50826435,
+   "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 42,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Open AI model matches June's closed frontier on UK hacking tests",
+    "links": [
+     {
+      "text": "jailbreak",
+      "title": "Prompt injection",
+      "url": "https://en.wikipedia.org/wiki/Prompt_injection"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Kimi K3.1 Pro, an open weight AI model from Moonshot AI, performs about as well as Anthropic's Claude Mythos 5 on simulated network attacks. That is the finding of the UK's AI Security Institute (AISI). Open weight models are published so anyone can download, run and modify them.",
+     "AISI tested both models on three new cyber ranges, simulated corporate networks with security controls. On one range with antivirus on every machine, Kimi completed the attack in 3 of 10 attempts and Mythos 5 in 2 of 10. On a harder version requiring a break-in through a vulnerable website, Kimi succeeded once in 10 tries. Neither model beat the hardest range, which OpenAI's GPT-6 Astra and GPT-6.2 Astra solved in every completed run.",
+     "Kimi refused none of the tasks and needed no jailbreak, a trick to bypass a model's safety rules. Its successful runs cost about $42 each.",
+     "Kimi came out about four and a half months after Mythos 5, within the 4 to 7 month gap AISI estimated in July."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796840652,
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+  },
+  "50826852": {
+   "article_status": "unavailable",
+   "best_rank": 9,
+   "by": "privacyishuman",
+   "comments": 13,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un texte français prévoit la prison pour l'usage des privacy coins et des mixeurs",
+     "links": [
+      {
+       "text": "Monero",
+       "title": "Monero",
+       "url": "https://fr.wikipedia.org/wiki/Monero"
+      },
+      {
+       "text": "mixeurs",
+       "title": "Mixeur de crypto-monnaie",
+       "url": "https://fr.wikipedia.org/wiki/Mixeur_de_crypto-monnaie"
+      },
+      {
+       "text": "Zcash",
+       "title": "Zcash",
+       "url": "https://en.wikipedia.org/wiki/Zcash"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une proposition de loi déposée à l'Assemblée nationale ferait de l'utilisation des privacy coins ou des mixeurs de cryptomonnaies un délit, selon Decrypt. Les contrevenants encourraient jusqu'à cinq ans de prison et 375 000 euros d'amende.",
+      "Les privacy coins sont des cryptomonnaies conçues pour masquer l'identité de ceux qui envoient et reçoivent de l'argent. Le texte cite des monnaies comme Monero et Zcash. Il vise aussi les mixeurs, des services qui mélangent les fonds de nombreux utilisateurs pour brouiller leur trace.",
+      "Le député Nicolas Sansu et 25 cosignataires ont déposé le texte le 8 décembre 2026, selon Particle News. Pour devenir loi, il doit être adopté par la commission des finances de l'Assemblée, par l'Assemblée en séance plénière, puis par le Sénat.",
+      "Selon Cryptopolitan, il obligerait aussi les détenteurs de portefeuilles en auto-conservation d'une valeur supérieure à 50 000 euros à les déclarer. Il créerait en outre un registre national des comptes de cryptomonnaies.",
+      "Les auteurs estiment que le blanchiment d'argent par les cryptomonnaies a atteint 40 milliards d'euros en 2024, selon Decrypt. Un règlement européen interdira déjà aux prestataires de services sur cryptoactifs de traiter ces monnaies à partir de juillet 2027."
+     ],
+     "problems": [],
+     "source": "54cb3a3de076",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50826852",
+   "id": 50826852,
+   "last_seen": 1796845388.9433336,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 56,
+   "summary": {
+    "article_type": "news",
+    "headline": "French bill proposes prison for using privacy coins and crypto mixers",
+    "links": [
+     {
+      "text": "Monero",
+      "title": "Monero",
+      "url": "https://en.wikipedia.org/wiki/Monero"
+     },
+     {
+      "text": "mixers",
+      "title": "Cryptocurrency tumbler",
+      "url": "https://en.wikipedia.org/wiki/Cryptocurrency_tumbler"
+     },
+     {
+      "text": "Zcash",
+      "title": "Zcash",
+      "url": "https://en.wikipedia.org/wiki/Zcash"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A bill filed in France's National Assembly would make using privacy coins or crypto mixers a crime, Decrypt reported. Offenders would face up to five years in prison and a €375,000 fine.",
+     "Privacy coins are cryptocurrencies built to hide who sends and receives money. The bill names coins such as Monero and Zcash, as well as mixers, services that blend many users' funds to obscure their trail.",
+     "Deputy Nicolas Sansu and 25 co-sponsors filed the bill on December 8, 2026, according to Particle News. It must pass the Assembly's Finance Committee, the full Assembly and the Senate to become law. It would also require holders of self-custody wallets worth over €50,000 to declare them and create a national register of crypto accounts, Cryptopolitan reported.",
+     "The authors estimate that crypto money laundering reached €40 billion in 2024, Decrypt reported. An EU regulation will already bar crypto service providers from handling such coins from July 2027."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Decrypt",
+      "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
+     },
+     {
+      "label": "Particle News",
+      "url": "https://particle.news/story/french-bill-would-criminalize-crypto-mixers-and-force-new-wallet-reporting"
+     },
+     {
+      "label": "Cryptopolitan",
+      "url": "https://www.cryptopolitan.com/france-propose-prison-monero-crypto-mixers/"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796842107,
+   "title": "France bill would jail Monero and crypto-mixer users for five years",
+   "topics": [
+    "security",
+    "policy"
+   ],
+   "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s"
   }
  },
  "today": {
