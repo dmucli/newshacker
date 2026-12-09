@@ -1,39 +1,39 @@
 {
  "front_page": [
+  50818064,
+  50818663,
   50810966,
-  50813672,
-  50813095,
+  50780575,
+  50819142,
   50809071,
+  50813672,
+  50771154,
+  50813095,
   50810899,
-  50816784,
-  50814491,
-  50804628,
+  50818230,
+  50813949,
   50773150,
-  50816582,
-  50810573,
+  50783705,
+  50812260,
+  50784426,
   50806994,
+  50820041,
   50808749,
-  50765947,
   50814250,
-  50811208,
-  50800730,
-  50810882,
-  50807594,
-  50745221,
-  50812735,
-  50811152,
-  50779728,
-  50811663,
+  50818260,
+  50788503,
+  50782476,
+  50753473,
+  50804628,
   50810109,
-  50779353,
-  50808399,
-  50807506,
-  50777569,
-  50816789
+  50810573,
+  50800730,
+  50811208,
+  50745221
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
-  "2026-12-09": 2.136731
+  "2026-12-09": 4.386949
  },
  "stories": {
   "50729107": {
@@ -70,9 +70,65 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "saurabh",
-   "comments": 19,
+   "comments": 26,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tried the older C1M challenge on Gentoo Linux in 2008 says they never finished it.",
+     "A commenter says the network link is the bottleneck, so connection data could move to an SSD. They suggest indexing it by county rather than by IP hash, which leaves more room for each connection's state.",
+     "A commenter who says they took part in the earlier C10K contests says those problems were solved by switching from one thread per connection to event loops."
+    ],
+    "comment_count": 26,
+    "comments_read": 20,
+    "disagreement": "One commenter says the test setup skips encryption (TLS, the scheme that protects web traffic), which most real applications need. Another argues that a content delivery network serving polled files would be far cheaper than keeping a live connection open for every user. A third commenter says the C1M and C10K problems need different solutions, so the post is not a simple step up from older work.",
+    "links": [
+     {
+      "label": "2010 Hacker News discussion of the C500K tuning post",
+      "url": "https://news.ycombinator.com/item?id=1740823"
+     },
+     {
+      "label": "archived 2010 Urban Airship post on Linux tuning for 500,000 connections",
+      "url": "https://web.archive.org/web/20110707102536/http://urbanairship.com/blog/2010/09/29/linux-kernel-tuning-for-c500k/"
+     },
+     {
+      "label": "Hacker News thread on 15 million web servers on one virtual machine",
+      "url": "https://news.ycombinator.com/item?id=50556533"
+     }
+    ],
+    "main_view": "Most commenters treat the post as a fun, well-built exercise in handling huge numbers of network connections on one laptop. Several say the real lesson is that plain, simple designs often beat elaborate scalable ones.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir tenté en 2008 l'ancien défi C1M sous Gentoo Linux. Il affirme ne jamais l'avoir mené à terme.",
+      "Selon un commentateur, le goulet d'étranglement est la liaison réseau. Les données de connexion pourraient donc être déplacées sur un SSD. Il propose de les indexer par comté plutôt que par hachage de l'adresse IP, ce qui laisserait plus de place à l'état de chaque connexion.",
+      "Un commentateur qui dit avoir participé aux premiers défis C10K explique que ces problèmes ont été résolus en abandonnant un fil d'exécution par connexion au profit de boucles d'événements."
+     ],
+     "disagreement": "Un commentateur relève que le dispositif de test se passe de chiffrement (TLS, le protocole qui protège le trafic web), alors que la plupart des applications réelles en ont besoin. Un autre juge qu'un réseau de diffusion de contenu (CDN) servant des fichiers interrogés à intervalles réguliers coûterait bien moins cher que de garder une connexion ouverte en permanence pour chaque utilisateur. Un troisième affirme que les problèmes C1M et C10K appellent des solutions différentes. Le billet ne constitue donc pas, selon lui, un simple prolongement de travaux plus anciens.",
+     "links": [
+      {
+       "label": "Discussion de 2010 sur Hacker News à propos du billet sur le réglage pour 500 000 connexions (C500K)",
+       "url": "https://news.ycombinator.com/item?id=1740823"
+      },
+      {
+       "label": "Billet archivé d'Urban Airship (2010) sur le réglage de Linux pour 500 000 connexions",
+       "url": "https://web.archive.org/web/20110707102536/http://urbanairship.com/blog/2010/09/29/linux-kernel-tuning-for-c500k/"
+      },
+      {
+       "label": "Fil Hacker News sur 15 millions de serveurs web sur une seule machine virtuelle",
+       "url": "https://news.ycombinator.com/item?id=50556533"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ce billet un exercice amusant et bien mené : gérer un nombre énorme de connexions réseau sur un seul ordinateur portable. Plusieurs estiment que la vraie leçon est ailleurs. Selon eux, des conceptions simples l'emportent souvent sur des architectures élaborées et extensibles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "efd4c1134e41",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un développeur maintient un milliard de connexions réseau sur un portable de 16 Go",
      "links": [
@@ -112,12 +168,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50745221",
    "id": 50745221,
    "image": "https://kyle.cascade.family/uploads/2026-11-28-solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/grafana-one-billion-connections.thumb.png",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 98,
+   "score": 185,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer holds one billion network connections open on a 16 GB laptop",
@@ -158,6 +214,56 @@
    "time": 1796304069,
    "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
    "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/"
+  },
+  "50753473": {
+   "article_status": "unavailable",
+   "best_rank": 24,
+   "by": "gmays",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "De minuscules défauts rendent la coquille d'œuf solide à l'extérieur et fragile de l'intérieur",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les coquilles d'œufs d'oiseaux comportent de minuscules « défauts » intégrés. Ils les rendent résistantes aux pressions extérieures mais faciles à briser de l'intérieur pour le poussin, selon une étude publiée dans Nature. Les travaux ont été dirigés par Ling Li, spécialiste des matériaux à l'université de Pennsylvanie, et Mary (Cassie) Stoddard, de l'université de Princeton.",
+      "Ces défauts sont les cônes mamillaires, de petites bosses en forme d'encoche sur la face interne de la coquille. Ils ne sont que faiblement liés à la fine membrane qui tapisse la coquille. Quand un oiseau qui couve fissure la coquille en carbonate de calcium, la membrane se détache des cônes. Elle répartit alors la contrainte et absorbe l'énergie. Dans des œufs artificiels dotés d'une membrane fortement liée et sans cônes, la membrane s'est déchirée presque immédiatement.",
+      "Quand un poussin pousse vers l'extérieur, les cônes jouent le rôle de l'entaille tracée sur du verre à découper. Ils réduisent la force nécessaire. Une fois entaillée, la membrane se déchire avec une résistance de deux à trois ordres de grandeur inférieure à celle de la peau animale.",
+      "Chez des dizaines d'espèces, du colibri à l'émeu, la hauteur des cônes est restée d'environ 0,3 fois l'épaisseur de la coquille, selon l'équipe."
+     ],
+     "problems": [],
+     "source": "bfd5fc66133b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50753473",
+   "id": 50753473,
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 14,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Tiny flaws let eggshells resist outside pressure but break from inside",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Bird eggshells carry tiny built-in \"flaws\" that make them strong against pressure from outside but easy for a chick to break from inside, according to a study published in Nature. University of Pennsylvania materials scientist Ling Li and Mary (Cassie) Stoddard of Princeton University led the work.",
+     "The flaws are mammillary cones, small notch-like bumps on the shell's inner surface. They are only loosely bonded to the thin membrane lining the shell. When a sitting bird cracks the calcium carbonate shell, the membrane comes away from the cones, spreads the stress and absorbs the energy. In artificial eggs with a tightly bonded membrane and no cones, the membrane tore almost at once.",
+     "When a chick pushes outward, the cones act like the score line on cut glass and lower the force it needs. Once nicked, the membrane tears with two to three orders of magnitude less resistance than animal skin.",
+     "Across dozens of species, from hummingbirds to emus, cone height stayed at about 0.3 of shell thickness, the team found."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1796337352,
+   "title": "Cracking the code: How eggshells balance being protective yet breakable",
+   "url": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable"
   },
   "50765356": {
    "article_status": "full",
@@ -321,22 +427,35 @@
    "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
    "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games"
   },
-  "50773150": {
+  "50771154": {
    "article_status": "full",
-   "best_rank": 9,
-   "by": "Brajeshwar",
-   "comments": 62,
+   "best_rank": 8,
+   "by": "tech234a",
+   "comments": 36,
    "discussion": {
     "additions": [
-     "A commenter who says they took Levaquin in 2009 reports paying more than $200 out of pocket, while older antibiotics cost about $10.",
-     "One commenter notes that Congress gives priority review vouchers to speed up rare disease drugs, and says the same tool could apply to antibiotics.",
-     "A commenter says a 1980s university ethics course taught that aspirin was under-studied because no one could patent it, a point they say parallels antibiotics."
+     "Chrome checks a signed configuration file, called a seed, that controls which experiments and features a browser gets. Until November 21, that check used a single P-256 key.",
+     "A commenter who says they work with cryptography libraries notes that Google's Tink library recommends ML-DSA-44 alone. Tink supports the hybrid form too.",
+     "A commenter says post-quantum signatures are much larger than current ones, from about 32 bytes to as much as 50 kilobytes. That adds delay when connecting."
     ],
-    "comment_count": 62,
-    "comments_read": 18,
-    "disagreement": "One commenter argues that high prices could fix the problem. Another replies that new antibiotics are already expensive and still sell poorly because doctors hold them back as last-resort drugs. Some commenters also say public funding is the answer, though others call that unrealistic.",
-    "links": [],
-    "main_view": "Most commenters agree that antibiotics earn little money. Drugs are used briefly and sparingly, so companies see weak returns on the cost of developing them.",
+    "comment_count": 36,
+    "comments_read": 31,
+    "disagreement": "One commenter argues that ML-DSA-44 has its own risks, since a recent paper claims to weaken it. That commenter suggests the more conservative SLH-DSA scheme would fit Chrome's needs better. Another commenter says the rush may reflect a real, if unpublished, weakening of elliptic curve encryption, so the timing is not suspicious.",
+    "links": [
+     {
+      "label": "XDA Developers article on the Chrome key change",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
+     },
+     {
+      "label": "Google Tink documentation on digital signatures",
+      "url": "https://developers.google.com/tink/digitally-sign-data"
+     },
+     {
+      "label": "Wikipedia article on SPHINCS+ (SLH-DSA)",
+      "url": "https://en.wikipedia.org/wiki/SPHINCS%2B"
+     }
+    ],
+    "main_view": "Most commenters say Google's switch to a hybrid key pairing ML-DSA-44 with P-256 is an odd choice. They question why a 256-bit curve was kept rather than a stronger one.",
     "model": "claude-haiku-5-5",
     "passes": 1,
     "problems": [],
@@ -346,16 +465,151 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit avoir pris du Levaquin en 2009, affirme avoir payé plus de 200 dollars de sa poche, contre environ 10 dollars pour des antibiotiques plus anciens.",
-      "Un commentateur rappelle que le Congrès accorde des bons d'examen prioritaire pour accélérer les médicaments contre les maladies rares. Selon lui, le même outil pourrait s'appliquer aux antibiotiques.",
-      "Un commentateur raconte qu'un cours d'éthique suivi à l'université dans les années 1980 enseignait que l'aspirine était peu étudiée faute de pouvoir être brevetée. Il y voit un parallèle avec les antibiotiques."
+      "Chrome vérifie un fichier de configuration signé, appelé « seed », qui détermine les expériences et les fonctions activées dans un navigateur. Jusqu'au 21 novembre, cette vérification reposait sur une seule clé P-256.",
+      "Un commentateur, qui dit travailler sur des bibliothèques de cryptographie, souligne que la bibliothèque Tink de Google recommande ML-DSA-44 seul. Tink prend aussi en charge la forme hybride.",
+      "Selon un commentateur, les signatures post-quantiques sont bien plus volumineuses que les signatures actuelles. Elles passent d'environ 32 octets à 50 kilo-octets au plus. Cela allonge le temps de connexion."
      ],
-     "disagreement": "Un commentateur estime que des prix élevés pourraient régler le problème. Un autre lui répond que les nouveaux antibiotiques sont déjà chers et se vendent pourtant mal, car les médecins les réservent aux cas de dernier recours. Certains commentateurs jugent aussi que le financement public est la solution. D'autres le jugent irréaliste.",
-     "links": [],
-     "main_view": "La plupart des commentateurs s'accordent à dire que les antibiotiques rapportent peu. Ces médicaments sont pris sur de courtes durées et avec parcimonie. Les entreprises tirent donc un faible rendement de leurs coûts de développement.",
+     "disagreement": "Un commentateur estime que ML-DSA-44 présente ses propres risques, puisqu'un article récent affirme l'affaiblir. Selon lui, le schéma SLH-DSA, plus prudent, répondrait mieux aux besoins de Chrome. Un autre commentateur juge que cette hâte pourrait traduire un affaiblissement réel, mais non publié, du chiffrement par courbes elliptiques. Le calendrier n'aurait donc rien de suspect, selon lui.",
+     "links": [
+      {
+       "label": "Article de XDA Developers sur le changement de clé de Chrome",
+       "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
+      },
+      {
+       "label": "Documentation de Google Tink sur les signatures numériques",
+       "url": "https://developers.google.com/tink/digitally-sign-data"
+      },
+      {
+       "label": "Article de Wikipédia sur SPHINCS+ (SLH-DSA)",
+       "url": "https://en.wikipedia.org/wiki/SPHINCS%2B"
+      }
+     ],
+     "main_view": "Pour la plupart des commentateurs, le passage de Google à une clé hybride, qui associe ML-DSA-44 à P-256, est un choix étrange. Ils se demandent pourquoi une courbe de 256 bits a été conservée plutôt qu'une courbe plus solide.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "0a58e70f4c70",
+     "source": "860c3dfbaeef",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Chrome signe désormais sa configuration avec un procédé hybride post-quantique, selon un développeur",
+     "links": [
+      {
+       "text": "P-256",
+       "title": "Elliptic curve digital signature algorithm",
+       "url": "https://fr.wikipedia.org/wiki/Elliptic_curve_digital_signature_algorithm"
+      },
+      {
+       "text": "ordinateurs quantiques",
+       "title": "Informatique quantique",
+       "url": "https://fr.wikipedia.org/wiki/Informatique_quantique"
+      },
+      {
+       "text": "NSA",
+       "title": "National Security Agency",
+       "url": "https://fr.wikipedia.org/wiki/National_Security_Agency"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a déployé le 21 novembre une mise à jour de Chrome qui modifie la signature des données de configuration du navigateur, selon un message publié sur X par le développeur Paul Miller.",
+      "Selon Miller, la mise à jour a remplacé P-256, une méthode très répandue de création de signatures numériques, par un hybride de P-256 et de ML-DSA. ML-DSA est une méthode de signature conçue pour résister aux attaques des ordinateurs quantiques. La mise à jour a aussi bloqué l'ancienne clé de signature, affirme-t-il.",
+      "D'après Miller, Google a déployé rapidement ce changement sur tous les canaux de diffusion, y compris la version à support long terme. La mise à jour est intervenue 11 jours avant un avertissement sur la cryptographie de la NSA, l'agence américaine de renseignement électronique, ajoute-t-il.",
+      "Le message ne donne pas d'autres détails sur ce changement ni sur l'avertissement de la NSA. Les raisons de Google ne sont pas précisées."
+     ],
+     "problems": [],
+     "source": "bf6f70a0e7e9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50771154",
+   "id": 50771154,
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/paulmillr/status/2129049156719427881",
+   "reader_version": 2,
+   "score": 172,
+   "summary": {
+    "article_type": "other",
+    "headline": "Chrome update switched config signing to hybrid post-quantum scheme, developer says",
+    "links": [
+     {
+      "text": "P-256",
+      "title": "Elliptic Curve Digital Signature Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+     },
+     {
+      "text": "quantum computers",
+      "title": "Quantum computing",
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing"
+     },
+     {
+      "text": "NSA",
+      "title": "National Security Agency",
+      "url": "https://en.wikipedia.org/wiki/National_Security_Agency"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google pushed a Chrome update on November 21 that changed how the browser's configuration data is signed, according to a post on X by developer Paul Miller.",
+     "Miller writes that the update replaced P-256, a widely used method for creating digital signatures, with a hybrid of P-256 and ML-DSA. ML-DSA is a signature method designed to resist attacks by quantum computers. He says the update also locked out the old signing key.",
+     "According to Miller, Google pushed the change quickly to all release channels, including the long-term support version. He says the update came 11 days before a cryptography warning from the NSA, the US signals intelligence agency.",
+     "The post gives no further details on the change or on the NSA warning, and Google's reasons are not stated."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796455602,
+   "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+   "url": "https://twitter.com/paulmillr/status/2129049156719427881"
+  },
+  "50773150": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "Brajeshwar",
+   "comments": 190,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are a biologist explains that resistance genes can spread between bacteria by swapping small pieces of DNA. Such genes may have existed in nature long before modern use.",
+     "Commenters note that most antibiotics sold are used on farm animals, not people, and that much of that use is considered unnecessary.",
+     "One commenter notes that antibiotics were once widely found in soil samples, and that most of the earliest discoveries came from soil screening."
+    ],
+    "comment_count": 190,
+    "comments_read": 73,
+    "disagreement": "One commenter argues that regulators caused the problem, since loose rules let antibiotics be used heavily in livestock. Another says the claim that resistance comes from overuse is a correlation, and that resistance genes may already exist in nature.",
+    "links": [
+     {
+      "label": "BBC report on an old onion and garlic recipe said to kill MRSA, a drug-resistant staph infection",
+      "url": "https://www.bbc.com/news/uk-england-nottinghamshire-32117815"
+     }
+    ],
+    "main_view": "Most commenters agree the main problem is money. New antibiotics are used rarely, so they earn little, while drugs for chronic illness earn far more. Several add that older antibiotics are cheap and newer ones are often held in reserve for last-resort cases.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui se présente comme biologiste explique que les gènes de résistance peuvent se propager d'une bactérie à l'autre par l'échange de petits fragments d'ADN. Ces gènes existaient peut-être dans la nature bien avant l'usage moderne des antibiotiques.",
+      "Des commentateurs soulignent que la plupart des antibiotiques vendus sont destinés aux animaux d'élevage et non aux humains, et qu'une grande partie de cet usage est jugée inutile.",
+      "Un commentateur rappelle que les antibiotiques étaient autrefois couramment trouvés dans des échantillons de sol, et que la plupart des premières découvertes sont issues de l'analyse de sols."
+     ],
+     "disagreement": "Un commentateur affirme que les autorités de régulation sont à l'origine du problème, car des règles trop souples ont permis un usage massif des antibiotiques dans l'élevage. Un autre estime que l'idée d'une résistance due à la surconsommation repose sur une simple corrélation. Selon lui, les gènes de résistance existent peut-être déjà dans la nature.",
+     "links": [
+      {
+       "label": "Reportage de la BBC sur une ancienne recette à base d'oignon et d'ail qui tuerait le SARM, un staphylocoque résistant aux antibiotiques",
+       "url": "https://www.bbc.com/news/uk-england-nottinghamshire-32117815"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'accordent à dire que le principal problème est l'argent. Les nouveaux antibiotiques sont peu utilisés et rapportent donc peu, alors que les médicaments contre les maladies chroniques rapportent bien davantage. Plusieurs ajoutent que les anciens antibiotiques coûtent peu cher et que les plus récents sont souvent gardés en réserve pour les cas de dernier recours.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "ca616c9803cd",
      "unchecked": false
     },
     "summary": {
@@ -382,12 +636,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50773150",
    "id": 50773150,
    "image": "https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 90,
+   "score": 201,
    "summary": {
     "article_type": "opinion",
     "headline": "Big drug companies left antibiotics over science, money and regulation, essay says",
@@ -830,6 +1084,270 @@
    "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
    "url": null
   },
+  "50780575": {
+   "article_status": "unavailable",
+   "best_rank": 4,
+   "by": "azhenley",
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter explains shaders with a line-drawing example. A normal drawing routine moves step by step along a line, while a shader asks, for each pixel, whether it lies on the line.",
+     "A commenter who says they tested AI tools on signed distance field shaders, a method for drawing shapes with math, reports the tools copied code from Inigo Quilez, a well-known shader author. They could not modify it correctly.",
+     "Another commenter, who says they used an AI tool on a similar project, reports it found and fixed its own mistakes and was otherwise accurate."
+    ],
+    "comment_count": 22,
+    "comments_read": 19,
+    "disagreement": "Several commenters worry that AI tools now write shader code for people, so human understanding of the craft may fade. Others reply that AI simply carries this knowledge forward, though one warns that the providers of these tools would then own it.",
+    "links": [
+     {
+      "label": "Inigo Quilez's blog, a well-known source on shader techniques",
+      "url": "https://iquilezles.org/"
+     }
+    ],
+    "main_view": "Most commenters praise the article as clear, well-made teaching material for shader programming, a way of writing code that colors every pixel on a screen. A few say the explanations are hard to follow and assume too much.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 32 words (max 30): \"A commenter who says they tested AI tools on signed distance field shaders, a me...\". Split it."
+    ],
+    "unchecked": true
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur explique les shaders à l'aide d'un exemple de tracé de ligne. Une routine de dessin classique avance pas à pas le long de la ligne. Un shader, lui, se demande pour chaque pixel s'il se trouve sur la ligne.",
+      "Un commentateur dit avoir testé des outils d'IA sur des shaders de type « signed distance field », une méthode pour dessiner des formes à l'aide des mathématiques. Selon lui, les outils ont copié du code d'Inigo Quilez, un auteur de shaders réputé. Ils n'ont pas su le modifier correctement.",
+      "Un autre commentateur, qui dit avoir utilisé un outil d'IA sur un projet similaire, affirme que celui-ci a repéré et corrigé ses propres erreurs et s'est montré exact pour le reste."
+     ],
+     "disagreement": "Plusieurs commentateurs craignent que les outils d'IA, qui écrivent désormais le code des shaders à la place des humains, ne fassent disparaître la compréhension de ce savoir-faire. D'autres répondent que l'IA ne fait que transmettre ce savoir. L'un d'eux prévient toutefois que les fournisseurs de ces outils en deviendraient alors les propriétaires.",
+     "links": [
+      {
+       "label": "Le blog d'Inigo Quilez, une source réputée sur les techniques de shaders",
+       "url": "https://iquilezles.org/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'article, qu'ils jugent clair et bien construit pour apprendre la programmation de shaders, une façon d'écrire du code qui colore chaque pixel d'un écran. Quelques-uns trouvent les explications difficiles à suivre et estiment qu'elles supposent trop de connaissances.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b364b42269d4",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un tutoriel classe les mathématiques des shaders en dix niveaux de difficulté",
+     "links": [
+      {
+       "text": "shaders",
+       "title": "Shader",
+       "url": "https://fr.wikipedia.org/wiki/Shader"
+      },
+      {
+       "text": "matrices",
+       "title": "Matrice (mathématiques)",
+       "url": "https://fr.wikipedia.org/wiki/Matrice_(math%C3%A9matiques)"
+      },
+      {
+       "text": "dérivées",
+       "title": "Dérivée",
+       "url": "https://fr.wikipedia.org/wiki/D%C3%A9riv%C3%A9e"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un tutoriel publié sur le site FragCoord.xyz, le programmeur de shaders connu sous le nom de Xor classe en dix niveaux les mathématiques utilisées dans les shaders, de l'arithmétique simple au calcul infinitésimal. Les shaders sont de petits programmes exécutés par une puce graphique pour colorer les pixels.",
+      "Les niveaux vont des mathématiques linéaires, comme multiplier une couleur pour l'éclaircir, aux arrondis par paliers pour la pixellisation, puis aux vecteurs, à la géométrie et à l'atténuation exponentielle de la lumière. Viennent ensuite la trigonométrie pour déplacer des lumières, les matrices pour changer de système de coordonnées et les astuces sur les bits pour compacter des données. Les deux derniers niveaux sont les dérivées, utilisées pour les détails de surface, et l'intégration, qui permet de dessiner un brouillard de façon exacte.",
+      "Chaque niveau est accompagné d'un exemple de code interactif et de liens vers des lectures complémentaires. L'auteur qualifie ce classement de subjectif et dit vouloir construire « une échelle que l'on peut utiliser pour grimper ».",
+      "Dans le dernier exemple, la formule du brouillard est exacte, mais le halo autour de la lumière n'est qu'une approximation, écrit l'auteur. Le tutoriel a été publié le 5 décembre 2026."
+     ],
+     "problems": [],
+     "source": "e72cf4e1a765",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50780575",
+   "id": 50780575,
+   "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 126,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Tutorial ranks shader math in ten levels of difficulty",
+    "links": [
+     {
+      "text": "Shaders",
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader"
+     },
+     {
+      "text": "matrices",
+      "title": "Matrix (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Matrix_(mathematics)"
+     },
+     {
+      "text": "derivatives",
+      "title": "Derivative",
+      "url": "https://en.wikipedia.org/wiki/Derivative"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a tutorial on the site FragCoord.xyz, the shader programmer known as Xor sorts the math used in shaders into ten levels, from simple arithmetic to calculus. Shaders are small programs that run on a graphics chip to color pixels.\n",
+     "The levels run from linear math, such as multiplying a color to brighten it, through rounding steps for pixelation, vectors, geometry and exponential light falloff. Next come trigonometry for moving lights, matrices for changing coordinate systems, and bitwise tricks for packing data. The last two are derivatives, used for surface detail, and integration, used to draw fog exactly.\n",
+     "Each level comes with an interactive code example and links to further reading. The author calls the ranking subjective and says the aim is to build \"a ladder that you can use to climb.\"\n",
+     "In the final example, the fog formula is exact, but the glow around the light is only an approximation, the author writes. The tutorial was published on 2026-12-05."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1796527229,
+   "title": "The 10 Levels of Shader Math",
+   "url": "https://fragcoord.xyz/t/tf1bv2g5"
+  },
+  "50782476": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "bryanrasmussen",
+   "comments": 24,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have visited a Tokyo gem and mineral show reports that local sellers kept their best specimens for Tokyo buyers.",
+     "Lapis lazuli was once the only source of a deep blue pigment, mined in Badakhshan, in what is now Afghanistan. Ancient Egyptians made a synthetic blue that was later lost for a time, according to commenters.",
+     "Indigo is a plant-based blue that is older than lapis-based pigments. A commenter who says they know the history of pigments notes that ancient buyers often faced adulterated paint."
+    ],
+    "comment_count": 24,
+    "comments_read": 20,
+    "disagreement": "One commenter says Itoigawa is a sleepy town and not a destination on its own. They suggest pairing a visit with nearby Hakuba or Kanazawa instead.",
+    "links": [
+     {
+      "label": "Fossa Magna museum in Itoigawa",
+      "url": "https://fmm.geo-itoigawa.com/en/"
+     },
+     {
+      "label": "Jade Coast rock-hunting area",
+      "url": "https://geo-itoigawa.com/en/igp/area/area15/"
+     },
+     {
+      "label": "Wikipedia article on Prussian blue pigment",
+      "url": "https://en.wikipedia.org/wiki/Prussian_blue"
+     }
+    ],
+    "main_view": "Most commenters treat the find as a sign that Japan's geology is worth a rock-hunting trip. Several point readers to specific sites in the Itoigawa area, including the Jade Coast and the Fossa Magna museum.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir visité un salon des gemmes et minéraux à Tokyo, rapporte que les vendeurs locaux gardaient leurs plus belles pièces pour les acheteurs de Tokyo.",
+      "Le lapis-lazuli a longtemps été la seule source d'un pigment bleu profond. Il était extrait au Badakhshan, dans l'actuel Afghanistan. Les anciens Égyptiens fabriquaient un bleu synthétique, dont le secret s'est ensuite perdu un temps, selon des commentateurs.",
+      "L'indigo est un bleu d'origine végétale, plus ancien que les pigments tirés du lapis-lazuli. Un commentateur, qui dit connaître l'histoire des pigments, note que les acheteurs de l'Antiquité se voyaient souvent vendre de la peinture frelatée."
+     ],
+     "disagreement": "Un commentateur estime qu'Itoigawa est une petite ville endormie, qui ne mérite pas le voyage à elle seule. Il conseille plutôt de combiner la visite avec Hakuba ou Kanazawa, toutes proches.",
+     "links": [
+      {
+       "label": "Musée de la Fossa Magna à Itoigawa",
+       "url": "https://fmm.geo-itoigawa.com/en/"
+      },
+      {
+       "label": "Côte du jade, site de chasse aux minéraux",
+       "url": "https://geo-itoigawa.com/en/igp/area/area15/"
+      },
+      {
+       "label": "Article de Wikipédia sur le pigment bleu de Prusse",
+       "url": "https://en.wikipedia.org/wiki/Prussian_blue"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette découverte la preuve que la géologie du Japon vaut un voyage de chasse aux minéraux. Plusieurs signalent des sites précis de la région d'Itoigawa, dont la Côte du jade et le musée de la Fossa Magna.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d001b156dd64",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Du lapis-lazuli identifié pour la première fois au Japon",
+     "links": [
+      {
+       "text": "diffraction des rayons X",
+       "title": "Cristallographie aux rayons X",
+       "url": "https://fr.wikipedia.org/wiki/Cristallographie_aux_rayons_X"
+      },
+      {
+       "text": "Fossa Magna",
+       "title": "Fossa Magna",
+       "url": "https://fr.wikipedia.org/wiki/Fossa_Magna"
+      },
+      {
+       "text": "lapis-lazuli",
+       "title": "Lapis-lazuli",
+       "url": "https://fr.wikipedia.org/wiki/Lapis-lazuli"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des scientifiques ont confirmé que des roches bleues ramassées à Itoigawa, dans la préfecture de Niigata, sont du lapis-lazuli, selon le Sankei Shimbun. C'est la première découverte confirmée de cette pierre précieuse au Japon.",
+      "Deux passionnés de jadéite avaient ramassé ces roches, qu'une boutique locale vendait comme de la dumortiérite. Satoshi Matsubara, professeur émérite au Musée national de la nature et des sciences, a remarqué une anomalie au grossissement en 2025. Des analyses chimiques et la diffraction des rayons X, une méthode qui identifie les minéraux d'après leur structure cristalline, ont confirmé l'identification.",
+      "Selon Koichi Monma, chercheur au musée, la roche contient de l'haüyne, qui lui donne sa couleur bleue, ainsi que de la sodalite. Sa composition diffère de celle des pierres d'Afghanistan et du Chili, dit-il.",
+      "Itoigawa se trouve sur la Fossa Magna, une zone de failles qui traverse le Japon. La ville est la principale source de jadéite du pays. La présence des deux pierres dans une même région est considérée comme une première mondiale. Les chercheurs prévoient d'étudier comment le lapis-lazuli s'est formé et a atteint la surface."
+     ],
+     "problems": [],
+     "source": "d2530d973073",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50782476",
+   "id": 50782476,
+   "image": "https://cdn.japan-forward.com/wp-content/uploads/2026/05/RAK62IT72ZLZBFUSF53CQ2FJVE.webp",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 92,
+   "summary": {
+    "article_type": "news",
+    "headline": "Lapis lazuli confirmed in Japan for the first time",
+    "links": [
+     {
+      "text": "X-ray diffraction",
+      "title": "X-ray crystallography",
+      "url": "https://en.wikipedia.org/wiki/X-ray_crystallography"
+     },
+     {
+      "text": "Fossa Magna",
+      "title": "Fossa Magna",
+      "url": "https://en.wikipedia.org/wiki/Fossa_Magna"
+     },
+     {
+      "text": "lapis lazuli",
+      "title": "Lapis lazuli",
+      "url": "https://en.wikipedia.org/wiki/Lapis_lazuli"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Scientists have confirmed that blue rocks collected in Itoigawa City, Niigata Prefecture, are lapis lazuli, the first confirmed find of the gemstone in Japan, according to The Sankei Shimbun.",
+     "Two jadeite enthusiasts collected the rocks, which a local shop had sold as dumortierite. Satoshi Matsubara, professor emeritus at the National Museum of Nature and Science, noticed something unusual under magnification in 2025. Chemical testing and X-ray diffraction, a method that identifies minerals from their crystal structure, confirmed the identification.",
+     "Museum researcher Koichi Monma says the rock contains hauyne, which gives it its blue color, and sodalite. He says its composition differs from that of stones from Afghanistan and Chile.",
+     "Itoigawa sits on the Fossa Magna, a fault zone crossing Japan, and is the country's main source of jadeite. Finding both stones in one region is considered a world first. Researchers plan to study how the lapis lazuli formed and reached the surface."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796550205,
+   "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+   "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/"
+  },
   "50782864": {
    "article_status": "unavailable",
    "best_rank": 20,
@@ -954,6 +1472,321 @@
    "time": 1796557328,
    "title": "Nokia Composer in 512 Bytes",
    "url": "https://zserge.com/posts/nokia/"
+  },
+  "50783705": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "Bluestein",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un document déclassifié de la CIA décrit l'espionnage de radars soviétiques via la Lune",
+     "links": [
+      {
+       "text": "ionosphère",
+       "title": "Ionosphère",
+       "url": "https://fr.wikipedia.org/wiki/Ionosph%C3%A8re"
+      },
+      {
+       "text": "étalement de spectre",
+       "title": "Étalement de spectre",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89talement_de_spectre"
+      },
+      {
+       "text": "antimissile balistique",
+       "title": "Missile antibalistique",
+       "url": "https://fr.wikipedia.org/wiki/Missile_antibalistique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un article déclassifié de la CIA, signé Frank Eliot, décrit comment le renseignement américain a surveillé des radars situés loin à l'intérieur de l'Union soviétique. Il captait leurs signaux au moment où ils se réfléchissaient sur la Lune.",
+      "Les ondes radar traversent normalement l'ionosphère, une couche supérieure de l'atmosphère chargée électriquement, et se perdent dans l'espace. Les radars situés loin à l'intérieur du territoire soviétique échappaient donc aux stations d'écoute au sol. Les signaux réfléchis par la Lune sont plus d'un million de milliards de fois plus faibles que ceux captés depuis un avion à 10 miles. Ce travail exigeait donc des antennes paraboliques d'au moins 150 pieds.",
+      "La cible principale était « Hen House », un radar du polygone d'essais de missiles de Sary Shagan. La Navy l'a intercepté pour la première fois via la Lune en janvier 1964. Le projet de la CIA, installé sur l'antenne de Stanford à Palo Alto, y est parvenu en août 1965.",
+      "Les analystes ont découvert que le radar utilisait un mode à étalement de spectre, qui élargit volontairement la gamme de fréquences d'un signal, ainsi qu'un mode de balayage et de pointage piloté par ordinateur. Sa puissance de crête atteignait environ 25 mégawatts. La CIA en a conclu qu'il s'agissait d'un nouveau radar antimissile balistique."
+     ],
+     "problems": [],
+     "source": "b45d7e2ed777",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50783705",
+   "id": 50783705,
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 7,
+   "summary": {
+    "article_type": "other",
+    "headline": "Declassified CIA paper describes spying on Soviet radars via the moon",
+    "links": [
+     {
+      "text": "ionosphere",
+      "title": "Ionosphere",
+      "url": "https://en.wikipedia.org/wiki/Ionosphere"
+     },
+     {
+      "text": "spread-spectrum",
+      "title": "Spread spectrum",
+      "url": "https://en.wikipedia.org/wiki/Spread_spectrum"
+     },
+     {
+      "text": "anti-ballistic-missile",
+      "title": "Anti-ballistic missile",
+      "url": "https://en.wikipedia.org/wiki/Anti-ballistic_missile"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A declassified CIA article by Frank Eliot describes how US intelligence monitored Soviet radars deep inside the Soviet Union by catching their signals as they reflected off the moon.",
+     "Radar waves normally pass through the ionosphere, an electrically charged upper layer of the atmosphere, and are lost in space. That left radars far inside Soviet territory out of reach of ground listening posts. Signals reflected from the moon are more than a million billion times weaker than those heard from a plane 10 miles away. The work therefore needed dishes of at least 150 feet.",
+     "The main target was \"Hen House\", a radar at the Sary Shagan missile test range. The Navy first intercepted it via the moon in January 1964, and the CIA's project at Stanford's dish in Palo Alto did so in August 1965.",
+     "Analysts found the radar used a spread-spectrum mode, which deliberately widens a signal's frequency range, and a computer-controlled scan-and-dwell mode. Its peak power was about 25 megawatts. The CIA concluded it was a new anti-ballistic-missile radar."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796564190,
+   "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+   "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf"
+  },
+  "50784426": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "jonotime",
+   "comments": 10,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur défend l'usage de l'IA pour signaler des bugs aux projets libres",
+     "links": [
+      {
+       "text": "pull request",
+       "title": "Gestion de version décentralisée",
+       "url": "https://fr.wikipedia.org/wiki/Gestion_de_version_d%C3%A9centralis%C3%A9e"
+      },
+      {
+       "text": "PostgreSQL",
+       "title": "PostgreSQL",
+       "url": "https://fr.wikipedia.org/wiki/PostgreSQL"
+      },
+      {
+       "text": "Claude",
+       "title": "Claude (modèle de langage)",
+       "url": "https://fr.wikipedia.org/wiki/Claude_(mod%C3%A8le_de_langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur avoue utiliser l'IA pour soumettre des signalements de bugs et des modifications de code à des projets de logiciel libre qu'il ne maintient pas. Selon lui, bien fait, cela rend service.",
+      "Il reconnaît que les projets sont submergés de contributions générées par l'IA, dont certaines sont inutiles ou malveillantes. Certains projets ont même cessé d'accepter toute contribution. Selon lui, un bon signalement assisté par l'IA devrait fonctionner comme un test d'assurance qualité, mené par quelqu'un du côté du mainteneur.",
+      "La meilleure contribution, écrit-il, est un test en échec qui reproduit le bug. Il raconte comment Claude, un assistant d'IA, a relié une panne de son environnement de travail à une nouvelle version de pg8000. Il s'agit d'une bibliothèque Python pour la base de données PostgreSQL. Claude a trouvé une correction en moins de trois minutes. Le développeur a ouvert un ticket et soumis une pull request, c'est-à-dire une proposition de modification du code.",
+      "Il conseille aux contributeurs de lire les règles du projet, de vérifier si les contributions par IA sont autorisées, de signaler l'usage de l'IA et de suivre chaque pull request jusqu'à son intégration."
+     ],
+     "problems": [],
+     "source": "3cf93ad9fc50",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50784426",
+   "id": 50784426,
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 14,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer defends using AI to send bug reports to open source projects",
+    "links": [
+     {
+      "text": "pull request",
+      "title": "Distributed version control",
+      "url": "https://en.wikipedia.org/wiki/Distributed_version_control"
+     },
+     {
+      "text": "PostgreSQL",
+      "title": "PostgreSQL",
+      "url": "https://en.wikipedia.org/wiki/PostgreSQL"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer confesses that he uses AI to file bug reports and code changes for open source projects he does not maintain. He argues that, done right, this helps.",
+     "He acknowledges that projects are flooded with AI-generated submissions, some of them useless or malicious, and that some have stopped accepting contributions entirely. He says a good AI-assisted report should work like quality assurance testing, coming from someone on the maintainer's side.",
+     "The best contribution, he writes, is a failing test that reproduces the bug. He describes how Claude, an AI assistant, traced a broken work setup to a new release of pg8000. That is a Python library for the PostgreSQL database, and Claude found a fix within three minutes. He filed an issue and a pull request, a proposed code change.",
+     "He advises contributors to read project guidelines, check whether AI submissions are allowed, disclose AI use, and see each pull request through to merge."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796570045,
+   "title": "Confessions of a Good Samaritan Coder",
+   "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/"
+  },
+  "50788503": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "zdw",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter notes that the NSA guidance applies to National Security Systems, not all users, and that it does not mention secp256k1, the curve used by Bitcoin.",
+     "A commenter says that PuTTY, a common Windows remote login program, already supports Ed448 keys, though common servers do not.",
+     "A commenter says that most common tools, including OpenSSH, browsers and Let's Encrypt, do not yet support Ed448, so adoption would take a long time."
+    ],
+    "comment_count": 29,
+    "comments_read": 15,
+    "disagreement": "One commenter says the NSA's push toward post-quantum encryption and its endorsement of hybrid methods signal real concern, beyond rumor. Another says the NSA's guidance is aimed at government systems, not everyone, and that the original claim was overstated.",
+    "links": [
+     {
+      "label": "BADA55 paper by Daniel J. Bernstein on curve seed choices",
+      "url": "https://bada55.cr.yp.to/"
+     },
+     {
+      "label": "Comparison of SSH software features",
+      "url": "https://ssh-comparison.quendi.de"
+     },
+     {
+      "label": "Monero disclosure of a bug tied to curve cofactor",
+      "url": "https://www.getmonero.org/2017/05/17/disclosure-of-a-major-bug-in-cryptonote-based-currencies.html"
+     }
+    ],
+    "main_view": "Most commenters say the rumors of weakness in standard 256-bit elliptic curves lack public evidence, so the switch to P-384 was too hasty. Several say Ed448, a stronger curve, deserves a second look instead.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur souligne que les recommandations de la NSA s'appliquent aux National Security Systems, et non à tous les utilisateurs. Elles ne mentionnent pas secp256k1, la courbe utilisée par Bitcoin.",
+      "Un commentateur indique que PuTTY, un logiciel de connexion à distance courant sous Windows, prend déjà en charge les clés Ed448. Les serveurs courants ne le font pas encore.",
+      "Un commentateur affirme que la plupart des outils courants, dont OpenSSH, les navigateurs et Let's Encrypt, ne prennent pas encore en charge Ed448. Son adoption prendrait donc beaucoup de temps."
+     ],
+     "disagreement": "Un commentateur affirme que la promotion par la NSA du chiffrement post-quantique et son soutien aux méthodes hybrides traduisent une inquiétude réelle, au-delà de la rumeur. Un autre répond que les recommandations de la NSA visent les systèmes gouvernementaux, pas tout le monde, et que l'affirmation initiale était exagérée.",
+     "links": [
+      {
+       "label": "Article BADA55 de Daniel J. Bernstein sur le choix des graines des courbes",
+       "url": "https://bada55.cr.yp.to/"
+      },
+      {
+       "label": "Comparaison des fonctionnalités des logiciels SSH",
+       "url": "https://ssh-comparison.quendi.de"
+      },
+      {
+       "label": "Révélation par Monero d'un bogue lié au cofacteur de la courbe",
+       "url": "https://www.getmonero.org/2017/05/17/disclosure-of-a-major-bug-in-cryptonote-based-currencies.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les rumeurs de faiblesse des courbes elliptiques standard de 256 bits ne reposent sur aucune preuve publique. Le passage à P-384 a donc été trop précipité, selon eux. Plusieurs jugent qu'il faudrait plutôt réexaminer Ed448, une courbe plus solide.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e0527fde4a86",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un billet de blog présente Ed448 comme alternative à la courbe P-384 de la NSA",
+     "links": [
+      {
+       "text": "cryptographie sur les courbes elliptiques",
+       "title": "Cryptographie sur les courbes elliptiques",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_sur_les_courbes_elliptiques"
+      },
+      {
+       "text": "courbe d'Edwards",
+       "title": "Courbe d'Edwards",
+       "url": "https://fr.wikipedia.org/wiki/Courbe_d'Edwards"
+      },
+      {
+       "text": "NIST",
+       "title": "National Institute of Standards and Technology",
+       "url": "https://fr.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology"
+      },
+      {
+       "text": "Curve25519",
+       "title": "Curve25519",
+       "url": "https://fr.wikipedia.org/wiki/Curve25519"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le mathématicien John D. Cook présente Ed448, une courbe de chiffrement que certains proposent d'utiliser à la place de P-384, une courbe conçue par la NSA.",
+      "Cook rappelle la cryptographie sur les courbes elliptiques, une méthode qui protège les données grâce aux mathématiques de certaines courbes. Selon lui, on a longtemps pensé qu'elle offrait 128 bits de sécurité avec des clés de 256 bits. Il ajoute que, selon des rumeurs, elle n'en offrirait plus qu'environ 85. Ce niveau pourrait être cassé à très grands frais.",
+      "La NSA recommande de passer des courbes de 256 bits, comme Curve25519, à sa courbe P-384 de 384 bits. D'après Cook, certains se méfient de cette courbe. L'agence aurait pu y cacher une porte dérobée, et elle est difficile à mettre en œuvre de façon sûre.",
+      "Ed448 utilise des clés de 448 bits. Selon Cook, elle est plus rapide que P-384 car c'est une courbe d'Edwards, une forme qui permet des calculs efficaces. Le NIST, l'agence américaine de normalisation, l'a approuvée. Son concepteur, Mike Hamburg, appelle le nombre premier sur lequel elle repose le nombre premier « Goldilocks », en raison de son lien avec le nombre d'or."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "52602f8f1662",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50788503",
+   "id": 50788503,
+   "image": "https://www.johndcook.com/blog/wp-content/uploads/2022/05/twittercard.png",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 81,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blog post weighs Ed448 as an alternative to the NSA's P-384 curve",
+    "links": [
+     {
+      "text": "elliptic curve cryptography",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "Edwards curve",
+      "title": "Edwards curve",
+      "url": "https://en.wikipedia.org/wiki/Edwards_curve"
+     },
+     {
+      "text": "NIST",
+      "title": "National Institute of Standards and Technology",
+      "url": "https://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology"
+     },
+     {
+      "text": "Curve25519",
+      "title": "Curve25519",
+      "url": "https://en.wikipedia.org/wiki/Curve25519"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, mathematician John D. Cook describes Ed448, an encryption curve that some suggest using instead of P-384, a curve designed by the NSA.",
+     "Cook writes that elliptic curve cryptography, a method of securing data using the math of certain curves, was long thought to give 128 bits of security with 256-bit keys. He says there are now rumors it may give only about 85 bits, which could be broken at great expense.",
+     "The NSA recommends moving from 256-bit curves such as Curve25519 to its 384-bit P-384. Cook says some distrust the curve because the agency could have hidden a backdoor, and because it is hard to implement safely.",
+     "Ed448 uses 448-bit keys. According to Cook, it is faster than P-384 because it is an Edwards curve, a form that allows efficient calculation. NIST, the US standards agency, has approved it. Its designer, Mike Hamburg, calls its underlying prime number the \"Goldilocks\" prime, citing its link to the golden ratio."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796595911,
+   "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+   "url": "https://www.johndcook.com/blog/2026/12/06/ed448/"
   },
   "50796504": {
    "article_status": "full",
@@ -1443,7 +2276,7 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "Doubleguitars",
-   "comments": 231,
+   "comments": 263,
    "discussion": {
     "additions": [
      "A commenter who says they run a weather forum says scrapers and bots now take much more time to manage than before. They say outsourcing to Discord could save money and headaches.",
@@ -1523,12 +2356,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50800730",
    "id": 50800730,
    "image": "https://forum-en-cdn.warthunder.com/original/3X/9/7/977525253f01992531d87d4a3fcd86c895dc001b.png",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 131,
+   "score": 175,
    "summary": {
     "article_type": "release",
     "headline": "War Thunder developers will shut down the game's official forum",
@@ -1930,7 +2763,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "samclemens",
-   "comments": 53,
+   "comments": 73,
    "discussion": {
     "additions": [
      "A commenter who says they are a heavy daily AI user argues that an AI tutor could drill students for exams. They say they would have welcomed such a tutor as a student.",
@@ -1999,12 +2832,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804628",
    "id": 50804628,
    "image": "https://d181q449nqu6en.cloudfront.net/content/craft/articles/Tyson-Web-Preview.jpg",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 112,
+   "score": 192,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist questions the boom in online learning for adults",
@@ -2146,7 +2979,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "mpweiher",
-   "comments": 275,
+   "comments": 365,
    "discussion": {
     "additions": [
      "A commenter who says they run a local model on a 128GB Strix Halo machine reports performance close to a 2025 frontier model for their own work.",
@@ -2236,12 +3069,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
    "id": 50806994,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 251,
+   "score": 411,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer finds local Qwen4 model nearly matches paid AI for coding",
@@ -2720,7 +3553,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "allanmacgregor",
-   "comments": 359,
+   "comments": 528,
    "discussion": {
     "additions": [
      "A commenter who says they have ADHD and recovered from burnout says creative work, such as making music, helps more than simply resting.",
@@ -2799,9 +3632,9 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50808749",
    "id": 50808749,
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
-   "score": 648,
+   "score": 965,
    "summary": {
     "article_type": "other",
     "headline": "Developer says AI coding tools have left them burned out",
@@ -2884,7 +3717,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "encyclopedism",
-   "comments": 477,
+   "comments": 599,
    "discussion": {
     "additions": [
      "A commenter reports that the talk was about Claude, the AI model from Anthropic, rather than other AI systems, and that Knuth mentioned Copilot in a previous year's talk.",
@@ -2972,9 +3805,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "id": 50809071,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
-   "score": 663,
+   "score": 931,
    "summary": {
     "article_type": "other",
     "headline": "Donald Knuth says AI now rivals his best graduate student",
@@ -3185,7 +4018,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "sam",
-   "comments": 100,
+   "comments": 136,
    "discussion": {
     "additions": [
      "A commenter says fusion fuel supply is a hard problem. Deuterium-tritium fuel needs tritium, which is scarce, so plants would need to breed it from lithium.",
@@ -3269,9 +4102,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810109",
    "id": 50810109,
    "image": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria/cover.jpg",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
-   "score": 124,
+   "score": 169,
    "summary": {
     "article_type": "tutorial",
     "headline": "Interactive guide explains how fusion experiments are measured against the Lawson criteria",
@@ -3486,7 +4319,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "rafaelc",
-   "comments": 73,
+   "comments": 103,
    "discussion": {
     "additions": [
      "A commenter who says they used to fear dogs describes learning that movie scenes with angry dogs often show excited, playful ones. Exposure to dog body language, not trauma or repetition, changed their fear.",
@@ -3561,12 +4394,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810573",
    "id": 50810573,
    "image": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 199,
+   "score": 289,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist argues people seek stories to relearn life's deepest lessons",
@@ -3736,7 +4569,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "vinhnx",
-   "comments": 114,
+   "comments": 170,
    "discussion": {
     "additions": [
      "A commenter says prompt caching, which bills repeated text at a lower rate, likely explains why token counts rise while spending stays flat.",
@@ -3813,12 +4646,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810899",
    "id": 50810899,
    "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 310,
+   "score": 512,
    "summary": {
     "article_type": "other",
     "headline": "OpenRouter says AI agents now use most tokens on its platform",
@@ -3859,7 +4692,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "ollin",
-   "comments": 418,
+   "comments": 525,
    "discussion": {
     "additions": [
      "A commenter who runs a blind comparison site says Nano Banana 3 scored well against its earlier version, but Nano Banana Pro was rated lower on a separate test.",
@@ -3957,12 +4790,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810966",
    "id": 50810966,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 843,
+   "score": 1140,
    "summary": {
     "article_type": "release",
     "headline": "Google releases Nano Banana 3 image model with layer-based editing",
@@ -4099,7 +4932,7 @@
    "article_status": "full",
    "best_rank": 16,
    "by": "meetpateltech",
-   "comments": 66,
+   "comments": 194,
    "discussion": {
     "additions": [
      "A commenter says number theory topics such as elliptic curve ranks and isogeny graphs were not blocked in their tests on one model. Another says a SHA256 hash research project was stopped on every try.",
@@ -4187,12 +5020,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50811208",
    "id": 50811208,
    "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 118,
+   "score": 199,
    "summary": {
     "article_type": "release",
     "headline": "Anthropic bars Claude from helping break widely used cryptography",
@@ -4331,6 +5164,132 @@
    "title": "Copilot Fusion",
    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
   },
+  "50812260": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "tosh",
+   "comments": 524,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked for years automating IT tasks says AI adds unpredictable errors where automation was meant to remove them.",
+     "A commenter who says they worked in photojournalism says they lost a career when that field changed, and fears the same for software work.",
+     "One commenter says a publisher receives many AI-written book submissions, and that the gate that once filtered writers has largely disappeared."
+    ],
+    "comment_count": 524,
+    "comments_read": 127,
+    "disagreement": "Several commenters argue that past technologies like the industrial revolution also caused hardship before their benefits arrived, so the current worry may be a familiar pattern. One commenter says that calling anti-AI views mere motivated reasoning misses real harms such as data use without consent and effects on work.",
+    "links": [
+     {
+      "label": "xkcd comic on competing standards, cited to argue that rewriting old specs does not fix politics",
+      "url": "https://xkcd.com/927/"
+     },
+     {
+      "label": "Marx's Capital, volume 1, cited on the enclosure of common land",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/"
+     },
+     {
+      "label": "Variety report on why the Ted TV series may not continue, cited on CGI costs",
+      "url": "https://variety.com/2026/tv/news/seth-macfarlane-no-plan-ted-season-three-really-expensive-1236681690/"
+     }
+    ],
+    "main_view": "Most commenters say the anti-AI mood comes from fear of job loss, concentrated power, and a sense that AI has given ordinary people little so far. Many say Carmack is too focused on long-run progress and too little on people who bear the costs now.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir passé des années à automatiser des tâches informatiques, affirme que l'IA ajoute des erreurs imprévisibles là où l'automatisation devait justement les supprimer.",
+      "Un commentateur, qui dit avoir travaillé dans le photojournalisme, raconte avoir perdu sa carrière quand ce secteur a changé. Il craint le même sort pour les métiers du logiciel.",
+      "Un commentateur indique qu'un éditeur reçoit de nombreux manuscrits écrits par l'IA. Selon lui, le filtre qui sélectionnait autrefois les auteurs a en grande partie disparu."
+     ],
+     "disagreement": "Plusieurs commentateurs font valoir que des technologies passées, comme la révolution industrielle, ont aussi causé des souffrances avant que leurs bienfaits n'arrivent. L'inquiétude actuelle suivrait donc un schéma connu. Un commentateur affirme que réduire les positions hostiles à l'IA à un simple raisonnement intéressé revient à ignorer des torts réels. Il cite l'utilisation de données sans consentement et les effets sur le travail.",
+     "links": [
+      {
+       "label": "Bande dessinée xkcd sur les normes concurrentes, citée pour soutenir que réécrire d'anciennes spécifications ne règle pas les problèmes politiques",
+       "url": "https://xkcd.com/927/"
+      },
+      {
+       "label": "Le Capital de Marx, livre 1, cité à propos de l'enclosure des terres communales",
+       "url": "https://www.marxists.org/archive/marx/works/1867-c1/"
+      },
+      {
+       "label": "Article de Variety expliquant pourquoi la série télévisée Ted pourrait ne pas continuer, cité à propos du coût des images de synthèse",
+       "url": "https://variety.com/2026/tv/news/seth-macfarlane-no-plan-ted-season-three-really-expensive-1236681690/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'hostilité envers l'IA vient de la peur de perdre son emploi, de la concentration du pouvoir et du sentiment que l'IA a jusqu'ici peu apporté aux gens ordinaires. Beaucoup jugent que Carmack s'intéresse trop au progrès à long terme. Selon eux, il ne se soucie pas assez de ceux qui en supportent le coût aujourd'hui.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "7ad31448e295",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "John Carmack s'interroge sur les motivations des opposants à l'intelligence artificielle",
+     "links": [
+      {
+       "text": "John Carmack",
+       "title": "John Carmack",
+       "url": "https://fr.wikipedia.org/wiki/John_Carmack"
+      },
+      {
+       "text": "raisonnement motivé",
+       "title": "Motivated reasoning",
+       "url": "https://en.wikipedia.org/wiki/Motivated_reasoning"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "John Carmack, le programmeur qui a cocréé les jeux vidéo Doom et Quake, a publié sur X une question sur l'opposition à l'IA. Il se dit « sincèrement curieux » des motivations des opposants à l'intelligence artificielle.",
+      "Dans ce message daté du 8 décembre 2026, Carmack écrit que les personnes qui se sentent menacées économiquement, « à tort ou à raison », vont se livrer à un raisonnement motivé. Ce type de raisonnement, selon lui, rend difficile une conversation rationnelle.",
+      "Il ajoute ne pas penser que la majorité du mouvement anti-IA soit directement guidée par cela. Le texte disponible du message s'interrompt à ce stade, et la suite de son argumentation n'est pas visible."
+     ],
+     "problems": [],
+     "source": "ca201e9b8d89",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50812260",
+   "id": 50812260,
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "reader_version": 2,
+   "score": 238,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "John Carmack says he is curious about anti-AI motivations",
+    "links": [
+     {
+      "text": "John Carmack",
+      "title": "John Carmack",
+      "url": "https://en.wikipedia.org/wiki/John_Carmack"
+     },
+     {
+      "text": "motivated reasoning",
+      "title": "Motivated reasoning",
+      "url": "https://en.wikipedia.org/wiki/Motivated_reasoning"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "John Carmack, the programmer who co-created the video games Doom and Quake, posted a question on X about opposition to AI. He says he is \"genuinely curious\" about the motivations behind opposition to artificial intelligence.",
+     "In the post, dated December 8, 2026, Carmack writes that people who feel economically threatened, \"rightly or wrongly\", will engage in motivated reasoning. That kind of reasoning, he says, makes a rational conversation difficult.",
+     "He adds that he does not think the majority of the anti-AI movement is directly driven by that. The available text of the post is cut off at that point, and the rest of his argument is not shown."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796754327,
+   "title": "I am curious about the anti-AI motivations",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
+  },
   "50812735": {
    "article_status": "unavailable",
    "best_rank": 21,
@@ -4454,7 +5413,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "lnivlac",
-   "comments": 74,
+   "comments": 106,
    "discussion": {
     "additions": [
      "A commenter says Niantic sold off its games business more than a year ago, and that the buyer may hold the rights to the game data.",
@@ -4542,12 +5501,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50813095",
    "id": 50813095,
    "image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 281,
+   "score": 439,
    "summary": {
     "article_type": "release",
     "headline": "Niantic Spatial introduces Vega, an AI model for mapping real places",
@@ -4583,7 +5542,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "tptacek",
-   "comments": 68,
+   "comments": 158,
    "discussion": {
     "additions": [
      "The essay's author joined the thread and said the idea of limiting access to accredited researchers is among the parts he is least sure of. He said he does not want a rule that lets some people have crypto tools and others not.",
@@ -4657,12 +5616,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50813672",
    "id": 50813672,
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 198,
+   "score": 395,
    "summary": {
     "article_type": "opinion",
     "headline": "Cryptographer warns AI restrictions could cripple public cryptography research",
@@ -4699,33 +5658,126 @@
    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
   },
+  "50813949": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "beatstop",
+   "comments": 3,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un architecte relie le cubisme tchèque au gothique et au baroque de Bohême",
+     "links": [
+      {
+       "text": "cubisme tchèque",
+       "title": "Cubisme tchécoslovaque",
+       "url": "https://fr.wikipedia.org/wiki/Cubisme_tch%C3%A9coslovaque"
+      },
+      {
+       "text": "Sécession viennoise",
+       "title": "Sécession viennoise",
+       "url": "https://fr.wikipedia.org/wiki/S%C3%A9cession_viennoise"
+      },
+      {
+       "text": "Gesamtkunstwerk",
+       "title": "Œuvre d'art totale",
+       "url": "https://fr.wikipedia.org/wiki/%C5%92uvre_d'art_totale"
+      },
+      {
+       "text": "maison à la Vierge noire",
+       "title": "Maison à la Vierge noire",
+       "url": "https://fr.wikipedia.org/wiki/Maison_%C3%A0_la_Vierge_noire"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai publié par The New Criterion, un architecte affirme que le cubisme tchèque, un mouvement pragois actif de 1908 à 1914, a produit des bâtiments fidèles à son manifeste. L'auteur dit que son cabinet s'inspire de ce style pour une maison à Hunting Valley, dans l'Ohio, et pour une horloge du Moynihan Train Hall de New York.",
+      "Selon l'auteur, le nom est trompeur. Les bâtiments utilisaient des triangles, des formes cristallines et des angles obliques, pas des cubes. Ils ont peu de rapport avec la peinture cubiste de Picasso à Paris. Il écrit que ces architectes ont rejeté l'ornement appliqué de la Sécession viennoise, un mouvement artistique autrichien du tournant du siècle. Ils se sont plutôt tournés vers les églises gothiques tardives et baroques de Bohême.",
+      "Jan Kotěra a formé les principaux architectes du mouvement, Josef Gočár, Pavel Janák et Josef Chochol. L'essai décrit la maison à la Vierge noire de Gočár, un grand magasin de 1911 devenu le musée du Cubisme tchèque. Il présente aussi l'immeuble d'habitation construit par Chochol en 1913 sur un terrain triangulaire.",
+      "D'après l'auteur, le groupe n'a jamais atteint son objectif de Gesamtkunstwerk, une œuvre d'art totale, car les commanditaires refusaient de payer pour des intérieurs cubistes."
+     ],
+     "problems": [],
+     "source": "f3769c296984",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50813949",
+   "id": 50813949,
+   "image": "https://newcriterion.com/wp-content/uploads/2024/07/ottowagnerlinkewienzeile40majolikahaus-18230813612-scaled.jpg",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 20,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Architect traces Czech Cubism's roots to Bohemian Gothic and Baroque buildings",
+    "links": [
+     {
+      "text": "Czech Cubism",
+      "title": "Czech Cubism",
+      "url": "https://en.wikipedia.org/wiki/Czech_Cubism"
+     },
+     {
+      "text": "Vienna Secession",
+      "title": "Vienna Secession",
+      "url": "https://en.wikipedia.org/wiki/Vienna_Secession"
+     },
+     {
+      "text": "Gesamtkunstwerk",
+      "title": "Gesamtkunstwerk",
+      "url": "https://en.wikipedia.org/wiki/Gesamtkunstwerk"
+     },
+     {
+      "text": "House of the Black Madonna",
+      "title": "House of the Black Madonna",
+      "url": "https://en.wikipedia.org/wiki/House_of_the_Black_Madonna"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay in The New Criterion, an architect argues that Czech Cubism, a Prague movement that lasted from 1908 to 1914, produced buildings that faithfully express its manifesto. The author says his firm draws on the style for a house in Hunting Valley, Ohio, and a clock in New York's Moynihan Train Hall.",
+     "The author calls the name a misnomer. The buildings used triangles, crystalline shapes and oblique angles, not cubes, and have little connection to the Cubist painting of Picasso in Paris. He writes that the architects rejected the applied ornament of the Vienna Secession, a turn-of-the-century Austrian art movement, and looked to late-Gothic and Baroque churches in Bohemia instead.",
+     "Jan Kotěra taught the movement's core architects, Josef Gočár, Pavel Janák and Josef Chochol. The essay describes Gočár's House of the Black Madonna, a 1911 department store now the Museum of Czech Cubism, and Chochol's 1913 apartment house on a triangular lot.",
+     "The author says the group never achieved its goal of a Gesamtkunstwerk, a fully unified work of art, because patrons would not pay for Cubist interiors."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796761094,
+   "title": "On Czech Cubist architecture",
+   "url": "https://newcriterion.com/article/czech-please/"
+  },
   "50814250": {
    "article_status": "full",
    "best_rank": 15,
    "by": "qainsights",
-   "comments": 21,
+   "comments": 65,
    "discussion": {
     "additions": [
-     "A commenter says the Cloudflare product manager confirmed the CLI should handle everything the dashboard can do. Cloudflare's own staff reply in the thread and say the MCP and CLI will eventually share one source.",
-     "Cloudflare staff say the tool was built with Forge, an internal generator that makes command-line tools and code libraries from API documentation. Forge is open source, according to a linked Cloudflare post.",
-     "A commenter reports that the migration command fails when run through Bun, a rival JavaScript runtime. Cloudflare says Bun compatibility is a Bun problem and does not support it."
+     "A commenter who says they work at Cloudflare says the company built an internal tool called Forge that generates command line tools and other interfaces from API documentation.",
+     "A commenter who says they used Amazon's AWS command line tool says the AWS web console calls the same web interfaces as the command line tool. The two reach the same features.",
+     "One commenter reports the package is about 230 megabytes to install, which makes a Docker container image about 500 megabytes before any app is built."
     ],
-    "comment_count": 21,
-    "comments_read": 21,
-    "disagreement": "A few commenters doubt that the older MCP tool bridge already covered the same ground. One commenter who tried it says it solved only some of their problems. Others argue that a CLI is simply easier for agents and people to use than a local MCP server.",
+    "comment_count": 65,
+    "comments_read": 42,
+    "disagreement": "Several commenters argue the tool is a poor replacement for the older wrangler tool and for Terraform, and object that it is written in TypeScript and needs Node.js. One says a single compiled program written in Go would be better.",
     "links": [
      {
-      "label": "Cloudflare blog post on Forge, the tool that generates the CLI",
+      "label": "Cloudflare blog post on Forge, its code generation tool",
       "url": "https://blog.cloudflare.com/forge-open-source-generation-pipeline/"
      },
      {
-      "label": "Smithy, a tool AWS uses to generate its client libraries",
+      "label": "Smithy, a tool for defining web service interfaces, used by AWS",
       "url": "https://smithy.io/"
      }
     ],
-    "main_view": "Most commenters welcome that the Cloudflare CLI can now do nearly everything the web dashboard does. Several say this makes it practical for AI coding tools such as Claude Code to configure Cloudflare directly.",
+    "main_view": "Most commenters say the new Cloudflare CLI, called cf, lets AI agents such as Claude Code configure nearly everything the web dashboard can. Several say a well-built command line tool is a better fit for agents than the older plug-in style connectors.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -4733,25 +5785,25 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur affirme que le chef de produit de Cloudflare a confirmé que la CLI devrait gérer tout ce que fait le tableau de bord. Des employés de Cloudflare répondent dans la discussion. Selon eux, le MCP et la CLI partageront à terme une source unique.",
-      "Selon des employés de Cloudflare, l'outil a été conçu avec Forge, un générateur interne qui produit des outils en ligne de commande et des bibliothèques de code à partir de la documentation d'une API. Forge est un logiciel libre, selon un article de Cloudflare cité en lien.",
-      "Un commentateur signale que la commande de migration échoue lorsqu'elle est lancée avec Bun, un environnement d'exécution JavaScript concurrent. Cloudflare répond que la compatibilité relève de Bun et ne la prend pas en charge."
+      "Un commentateur qui dit travailler chez Cloudflare explique que l'entreprise a créé un outil interne, Forge, qui génère des outils en ligne de commande et d'autres interfaces à partir de la documentation de l'API.",
+      "Un commentateur qui dit avoir utilisé l'outil en ligne de commande d'AWS, d'Amazon, explique que la console web d'AWS appelle les mêmes interfaces web que l'outil en ligne de commande. Les deux donnent accès aux mêmes fonctions.",
+      "Selon un commentateur, le paquet pèse environ 230 mégaoctets à l'installation. Une image de conteneur Docker atteint ainsi environ 500 mégaoctets avant même la construction d'une application."
      ],
-     "disagreement": "Quelques commentateurs doutent que l'ancienne passerelle d'outils MCP couvrait déjà le même périmètre. L'un d'eux, qui l'a essayée, dit qu'elle n'a résolu qu'une partie de ses problèmes. D'autres jugent qu'une CLI est tout simplement plus facile à utiliser qu'un serveur MCP local, pour les agents comme pour les humains.",
+     "disagreement": "Plusieurs commentateurs affirment que l'outil remplace mal l'ancien outil wrangler et Terraform. Ils reprochent aussi qu'il soit écrit en TypeScript et qu'il nécessite Node.js. L'un d'eux juge qu'un programme unique compilé, écrit en Go, serait préférable.",
      "links": [
       {
-       "label": "Article du blog de Cloudflare sur Forge, l'outil qui génère la CLI",
+       "label": "Article du blog de Cloudflare sur Forge, son outil de génération de code",
        "url": "https://blog.cloudflare.com/forge-open-source-generation-pipeline/"
       },
       {
-       "label": "Smithy, un outil utilisé par AWS pour générer ses bibliothèques clientes",
+       "label": "Smithy, un outil de définition d'interfaces de services web, utilisé par AWS",
        "url": "https://smithy.io/"
       }
      ],
-     "main_view": "La plupart des commentateurs saluent le fait que l'outil en ligne de commande (CLI) de Cloudflare puisse désormais faire presque tout ce que permet le tableau de bord web. Plusieurs estiment que des outils de programmation par IA comme Claude Code peuvent ainsi configurer Cloudflare directement.",
+     "main_view": "Selon la plupart des commentateurs, le nouvel outil en ligne de commande de Cloudflare s'appelle cf. Il permet à des agents d'intelligence artificielle comme Claude Code de configurer presque tout ce que permet le tableau de bord web. Plusieurs jugent qu'un outil en ligne de commande bien conçu convient mieux aux agents que les anciens connecteurs sous forme de modules d'extension.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "0be230e0f949",
+     "source": "330965e8588e",
      "unchecked": false
     },
     "summary": {
@@ -4798,12 +5850,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50814250",
    "id": 50814250,
    "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b",
-   "last_seen": 1796781183.6692467,
+   "last_seen": 1796821887.301609,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 73,
+   "score": 215,
    "summary": {
     "article_type": "release",
     "headline": "Cloudflare releases version 1.0 of its cf command-line tool",
@@ -5293,6 +6345,672 @@
    "time": 1796776398,
    "title": "AI made me quit my developer career",
    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/"
+  },
+  "50818064": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "droidjj",
+   "comments": 128,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are building a similar tool for C notes that C is easier to model formally than some expect. Hardware and assembly links make full proofs hard, though.",
+     "The developer says the trust base is Anneal's model of Rust's mid-level intermediate representation, plus the Rust backend that turns it into machine code.",
+     "The developer says the alpha lets users write specifications in Lean files, with a planned inline Rust syntax still in development."
+    ],
+    "comment_count": 128,
+    "comments_read": 72,
+    "disagreement": "Several commenters say the tool's README conflates memory safety with general program correctness. One says memory safety in safe Rust already rules out undefined behavior, so the replacement the developer suggested does not fix the confusion.",
+    "links": [
+     {
+      "label": "Aeneas, another Rust-to-Lean verification framework",
+      "url": "https://github.com/AeneasVerif/aeneas"
+     },
+     {
+      "label": "Flux tutorial on refinement types in Rust",
+      "url": "https://flux-rs.github.io/flux/tutorial/01-refinements.html"
+     },
+     {
+      "label": "Post on formally verifying Erlang and Elixir programs in Lean",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
+     }
+    ],
+    "main_view": "Most commenters are curious but cautious about Anneal, a tool that checks Rust programs against formal rules written in Lean 4, a proof assistant. Several ask how it compares to existing Rust verifiers like Creusot, Kani, Prusti, and Verus, and some ask what the project actually does.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit développer un outil similaire pour le langage C, note que ce langage est plus facile à modéliser formellement qu'on ne le croit souvent. Les liens avec le matériel et l'assembleur rendent toutefois les preuves complètes difficiles.",
+      "Selon le développeur, la base de confiance repose sur le modèle qu'Anneal fait de la représentation intermédiaire de niveau moyen de Rust. Elle inclut aussi le backend de Rust qui la convertit en code machine.",
+      "Le développeur indique que la version alpha permet d'écrire les spécifications dans des fichiers Lean. Une syntaxe intégrée directement au code Rust est prévue, mais reste en développement."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que le README de l'outil confond la sécurité de la mémoire avec la correction générale d'un programme. L'un d'eux rappelle que la sécurité de la mémoire en Rust « sûr » exclut déjà tout comportement indéfini. Selon lui, la formulation de remplacement proposée par le développeur ne lève donc pas la confusion.",
+     "links": [
+      {
+       "label": "Aeneas, un autre cadre de vérification de Rust vers Lean",
+       "url": "https://github.com/AeneasVerif/aeneas"
+      },
+      {
+       "label": "Tutoriel Flux sur les types raffinés en Rust",
+       "url": "https://flux-rs.github.io/flux/tutorial/01-refinements.html"
+      },
+      {
+       "label": "Article sur la vérification formelle de programmes Erlang et Elixir en Lean",
+       "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se montrent curieux mais prudents face à Anneal. Cet outil vérifie des programmes Rust à partir de règles formelles écrites en Lean 4, un assistant de preuve. Plusieurs demandent comment il se situe par rapport aux vérificateurs Rust existants, comme Creusot, Kani, Prusti et Verus. Certains demandent ce que fait concrètement le projet.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b4db17c1e479",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Avec Anneal, Google veut prouver la fiabilité du code Rust non sécurisé",
+     "links": [
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "Lean 4",
+       "title": "Lean (assistant de preuve)",
+       "url": "https://fr.wikipedia.org/wiki/Lean_(assistant_de_preuve)"
+      },
+      {
+       "text": "assistant de preuve",
+       "title": "Assistant de preuve",
+       "url": "https://fr.wikipedia.org/wiki/Assistant_de_preuve"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anneal, un nouvel outil libre publié dans un dépôt GitHub de Google, vérifie des programmes Rust par rapport à des spécifications écrites, au moyen de preuves mathématiques. Ses développeurs le présentent comme un logiciel en version alpha, en développement rapide.",
+      "Rust, un langage de programmation conçu pour éviter les erreurs de mémoire, ne garantit la sécurité de la mémoire que pour son code dit « sûr ». Le code marqué « unsafe » peut encore accepter des entrées qui provoquent un comportement indéfini, comme une division par zéro. Anneal doit étendre les garanties de Rust à ce code, ainsi qu'à d'autres règles d'exactitude définies par le développeur.",
+      "L'utilisateur fournit le programme, une spécification du comportement attendu et une preuve. Anneal les vérifie dans Lean 4, un assistant de preuve, c'est-à-dire un logiciel qui contrôle les preuves mathématiques étape par étape. Il produit ensuite un reçu qui indique ce qui a été prouvé, ce qui a été supposé et ce qui a échoué.",
+      "Selon les développeurs, la partie de l'outil à laquelle il faut faire confiance reste réduite. Ils la testent avec des modèles existants de Rust et avec le compilateur officiel. Anneal est publié sous licence BSD, Apache 2.0 ou MIT."
+     ],
+     "problems": [],
+     "source": "326f3e1e8c3c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50818064",
+   "id": 50818064,
+   "image": "https://opengraph.githubassets.com/1/google/anneal",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 462,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google project Anneal aims to prove unsafe Rust code correct",
+    "links": [
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "Lean 4",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     },
+     {
+      "text": "proof assistant",
+      "title": "Proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Proof_assistant"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anneal, a new open-source tool in a Google GitHub repository, checks Rust programs against written specifications using mathematical proofs. Its developers describe it as alpha-quality software in rapid development.",
+     "Rust, a programming language designed to prevent memory bugs, guarantees memory safety only for its \"safe\" code. Code marked \"unsafe\" can still accept inputs that cause undefined behavior, such as dividing by zero. Anneal is meant to extend Rust's guarantees to that code and to other correctness rules a developer defines.",
+     "A user supplies the program, a specification of intended behavior and a proof. Anneal checks them in Lean 4, a proof assistant, software that verifies mathematical proofs step by step. It then produces a receipt listing what was proven, what was assumed and what failed.",
+     "The developers say they keep the trusted part of the tool small and test it against existing Rust models and the official compiler. Anneal is released under BSD, Apache 2.0 or MIT licenses."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796787024,
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal"
+  },
+  "50818230": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "TanZeng",
+   "comments": 10,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Une amatrice conçoit en quatre jours une puce de commutateur réseau à quatre ports",
+     "links": [
+      {
+       "text": "tapeout",
+       "title": "Tape-out",
+       "url": "https://en.wikipedia.org/wiki/Tape-out"
+      },
+      {
+       "text": "PDP-11",
+       "title": "PDP-11",
+       "url": "https://fr.wikipedia.org/wiki/PDP-11"
+      },
+      {
+       "text": "GlobalFoundries",
+       "title": "GlobalFoundries",
+       "url": "https://fr.wikipedia.org/wiki/GlobalFoundries"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, une conceptrice de matériel indépendante raconte avoir créé une puce entièrement sur mesure en 96 heures. Il s'agit d'un commutateur Ethernet à quatre ports de 100 Mbit. Elle l'a fait fabriquer gratuitement par wafer.space, un service qui fait produire des puces chez GlobalFoundries.",
+      "Wafer.space a été fondé par Tim Ansell, ancien de Google. Il permet à des particuliers de commander des séries de puces gravées en 180 nanomètres. Les acheteurs reçoivent au moins 1 000 puces, qui peuvent être soudées directement sur un circuit imprimé.",
+      "L'autrice avait déjà réalisé un commutateur à trois ports via Tiny Tapeout, un projet où de nombreux circuits partagent une même puce. Elle était alors limitée à 24 broches, alors que chaque port Ethernet en exige 7. La nouvelle puce compte jusqu'à 46 broches. Elle s'est arrêtée à quatre ports en raison de contraintes de synchronisation et d'une table d'adresses réduite.",
+      "La puce comporte aussi une balise qui diffuse l'heure sur le réseau Ethernet. C'est son dixième tapeout, c'est-à-dire un circuit envoyé en fabrication. Elle prévoit d'ajouter à ses futurs circuits un processeur inspiré du PDP-11, un ancien mini-ordinateur."
+     ],
+     "problems": [],
+     "source": "60409b8746c6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50818230",
+   "id": 50818230,
+   "image": "https://essenceia.github.io/projects/expresso/feature.gif",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 100,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hobbyist designs a four-port network switch chip in four days",
+    "links": [
+     {
+      "text": "tapeout",
+      "title": "Tape-out",
+      "url": "https://en.wikipedia.org/wiki/Tape-out"
+     },
+     {
+      "text": "PDP-11",
+      "title": "PDP-11",
+      "url": "https://en.wikipedia.org/wiki/PDP-11"
+     },
+     {
+      "text": "GlobalFoundries",
+      "title": "GlobalFoundries",
+      "url": "https://en.wikipedia.org/wiki/GlobalFoundries"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, an independent hardware designer describes building a full custom chip, a four-port 100 Mbit Ethernet switch, in 96 hours. She produced it for free through wafer.space, a service that has chips made at GlobalFoundries.",
+     "Wafer.space was started by Tim Ansell, formerly of Google, and lets individuals order runs of chips made with a 180-nanometer process. Buyers get at least 1,000 chips, which can be packaged by bonding them directly onto a circuit board.",
+     "The author had earlier built a three-port switch through Tiny Tapeout, a project where many designs share one chip. That limited her to 24 pins, and each Ethernet port needs 7. The new chip has up to 46 pins. She stopped at four ports because of timing limits and a small address table.",
+     "The chip also carries a beacon that broadcasts the time over Ethernet. It is her 10th tapeout, or design sent for manufacturing. She plans to add a processor modeled on the PDP-11, an old minicomputer, to future designs."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796788794,
+   "title": "Building a networking switch ASIC chip",
+   "url": "https://essenceia.github.io/projects/expresso/"
+  },
+  "50818260": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "mr_person",
+   "comments": 5,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Daemonless propose plus de 165 images de conteneurs conçues pour FreeBSD",
+     "links": [
+      {
+       "text": "FreeBSD",
+       "title": "FreeBSD",
+       "url": "https://fr.wikipedia.org/wiki/FreeBSD"
+      },
+      {
+       "text": "norme OCI",
+       "title": "Open Container Initiative",
+       "url": "https://fr.wikipedia.org/wiki/Open_Container_Initiative"
+      },
+      {
+       "text": "jails FreeBSD",
+       "title": "BSD Jail",
+       "url": "https://fr.wikipedia.org/wiki/BSD_Jail"
+      },
+      {
+       "text": "Podman",
+       "title": "Podman",
+       "url": "https://fr.wikipedia.org/wiki/Podman"
+      },
+      {
+       "text": "ZFS",
+       "title": "ZFS",
+       "url": "https://fr.wikipedia.org/wiki/ZFS"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Daemonless, un projet libre, propose plus de 165 logiciels prêts à l'emploi qui fonctionnent comme conteneurs directement sous FreeBSD, un système d'exploitation de type Unix, selon son site internet.",
+      "Les images suivent la norme OCI, un format commun pour empaqueter des logiciels sous forme de conteneurs. Elles tournent dans des jails FreeBSD, le mécanisme intégré au système pour isoler les programmes les uns des autres. Selon le projet, cela évite la machine virtuelle Linux dont Docker a besoin sur les ordinateurs qui ne sont pas sous Linux.",
+      "Le catalogue comprend des services comme le gestionnaire de photos Immich et l'outil de partage de fichiers Nextcloud. Les utilisateurs peuvent les lancer avec Podman, un outil de conteneurs, avec AppJail ou avec fjord, le gestionnaire du projet, qui configure aussi la machine hôte. Par défaut, les programmes s'exécutent dans les conteneurs sans droits d'administrateur.",
+      "Selon le projet, les images sont construites à partir de fichiers de recettes publics et testées automatiquement à chaque nouvelle version des logiciels d'origine. Elles peuvent stocker leurs données sur ZFS, le système de fichiers de FreeBSD qui permet les instantanés et la réplication."
+     ],
+     "problems": [],
+     "source": "d55ddf730ffe",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50818260",
+   "id": 50818260,
+   "image": "https://daemonless.io/assets/images/social/index.png",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 74,
+   "summary": {
+    "article_type": "release",
+    "headline": "Daemonless offers more than 165 container images built natively for FreeBSD",
+    "links": [
+     {
+      "text": "FreeBSD",
+      "title": "FreeBSD",
+      "url": "https://en.wikipedia.org/wiki/FreeBSD"
+     },
+     {
+      "text": "OCI standard",
+      "title": "Open Container Initiative",
+      "url": "https://en.wikipedia.org/wiki/Open_Container_Initiative"
+     },
+     {
+      "text": "FreeBSD jails",
+      "title": "FreeBSD jail",
+      "url": "https://en.wikipedia.org/wiki/FreeBSD_jail"
+     },
+     {
+      "text": "Podman",
+      "title": "Podman",
+      "url": "https://en.wikipedia.org/wiki/Podman"
+     },
+     {
+      "text": "ZFS",
+      "title": "ZFS",
+      "url": "https://en.wikipedia.org/wiki/ZFS"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Daemonless, an open-source project, offers more than 165 ready-made software packages that run as containers directly on FreeBSD, a Unix-like operating system, according to its website.",
+     "The images follow the OCI standard, a common format for packaging software as containers. They run inside FreeBSD jails, the system's built-in way of isolating programs from each other. The project says this avoids the Linux virtual machine that Docker needs on non-Linux computers.",
+     "The catalog includes services such as the photo manager Immich and the file-sharing tool Nextcloud. Users can run them with Podman, a container tool, with AppJail, or with fjord, the project's own manager, which also sets up the host. Programs inside containers run without administrator rights by default.",
+     "The project says images are built from public recipe files and tested automatically against new upstream releases. They can store data on ZFS, FreeBSD's file system that supports snapshots and replication."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796789102,
+   "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+   "url": "https://daemonless.io/"
+  },
+  "50818663": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "datruck",
+   "comments": 97,
+   "discussion": {
+    "additions": [
+     "A school employee says their district bought three microfiche readers 35 years ago and was down to one working machine. Some districts reportedly could no longer read their records at all.",
+     "A commenter who says they worked with an older process notes that Kalvar film, once common in microfilm, gave off acid fumes that slowly corroded metal containers.",
+     "A commenter explains that gelatin in silver-based film comes from animal sources, and that no one has yet found a substitute with the same long life."
+    ],
+    "comment_count": 97,
+    "comments_read": 58,
+    "disagreement": "One commenter doubts the 500-year lifespan claim from Kodak, saying the company has no stake in whether its promise holds that long. Another argues that paper and glass last longer than digital files, and that digital data often cannot be fully restored after 30 years.",
+    "links": [
+     {
+      "label": "Nature paper on laser-etched glass storage",
+      "url": "https://www.nature.com/articles/s41586-025-10042-w"
+     },
+     {
+      "label": "Piql, a Norwegian firm selling archival microfilm",
+      "url": "https://piql.com/technology/film"
+     },
+     {
+      "label": "Review of a scanner lens sought for digital copying",
+      "url": "https://www.closeuphotography.com/minolta-dimage-scan-elite-5400-lens/"
+     }
+    ],
+    "main_view": "Most commenters agree that microfilm lasts far longer than digital storage, but they say the real problem is finding readers and film to use it. Several say older readers have become hard to repair or replace.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un employé scolaire raconte que son district a acheté trois lecteurs de microfiches il y a 35 ans et qu'il ne lui restait plus qu'une seule machine en état de marche. Certains districts ne pouvaient plus du tout lire leurs archives, selon lui.",
+      "Un commentateur, qui dit avoir travaillé avec un procédé plus ancien, explique que le film Kalvar, autrefois courant pour le microfilm, dégageait des vapeurs acides. Celles-ci corrodaient lentement les boîtiers métalliques.",
+      "Un commentateur explique que la gélatine des films argentiques est d'origine animale. Selon lui, personne n'a encore trouvé de substitut offrant la même longévité."
+     ],
+     "disagreement": "Un commentateur met en doute la durée de vie de 500 ans annoncée par Kodak. Selon lui, l'entreprise n'a aucun intérêt à ce que sa promesse tienne aussi longtemps. Un autre soutient que le papier et le verre durent plus longtemps que les fichiers numériques, et que les données numériques ne peuvent souvent plus être entièrement restaurées au bout de 30 ans.",
+     "links": [
+      {
+       "label": "Article de Nature sur le stockage dans du verre gravé au laser",
+       "url": "https://www.nature.com/articles/s41586-025-10042-w"
+      },
+      {
+       "label": "Piql, entreprise norvégienne qui vend du microfilm d'archivage",
+       "url": "https://piql.com/technology/film"
+      },
+      {
+       "label": "Test d'un objectif de scanner recherché pour la numérisation",
+       "url": "https://www.closeuphotography.com/minolta-dimage-scan-elite-5400-lens/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le microfilm dure bien plus longtemps que le stockage numérique. Selon eux, le vrai problème est de trouver des lecteurs et de la pellicule pour l'utiliser. Plusieurs affirment que les anciens lecteurs sont devenus difficiles à réparer ou à remplacer.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c9c4a4760e8b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Kodak relance la fabrication de microfilms pour l'archivage à long terme",
+     "links": [
+      {
+       "text": "microfilm",
+       "title": "Microforme",
+       "url": "https://fr.wikipedia.org/wiki/Microforme"
+      },
+      {
+       "text": "émulsion argentique à la gélatine",
+       "title": "Procédé gélatino-argentique",
+       "url": "https://fr.wikipedia.org/wiki/Proc%C3%A9d%C3%A9_g%C3%A9latino-argentique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Eastman Kodak annonce reprendre la fabrication de microfilms. L'entreprise invoque la demande d'organisations qui veulent des copies analogiques de leurs archives numériques face aux cyberattaques et aux pertes de données.",
+      "Le microfilm conserve sur des bobines de film de minuscules images photographiques de documents. Selon Kodak, son nouveau film durera 500 ans s'il est développé et conservé selon les normes d'archivage. Il utilise une émulsion argentique à la gélatine, la couche photosensible des films photographiques traditionnels, sur un support en polyester.",
+      "L'entreprise affirme que les copies sur microfilm ne peuvent être ni modifiées ni effacées. Elles ne nécessitent ni mises à jour logicielles, ni migrations de matériel, ni alimentation électrique permanente. Kodak destine ce film aux administrations, aux universités et aux bibliothèques.",
+      "Huit produits, dont des films négatifs de prise de vue, de duplication et d'archivage de documents, seront commercialisés dans le monde entier en 2027. Genus, un spécialiste britannique du microfilm, en sera le distributeur exclusif. Selon Kodak, l'offre s'est raréfiée depuis que le dernier grand fournisseur du secteur a quitté le marché en 2025. L'entreprise a construit le premier système commercial de microfilm à grande échelle il y a près de 100 ans."
+     ],
+     "problems": [],
+     "source": "5eacddd4e1e3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50818663",
+   "id": 50818663,
+   "image": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 214,
+   "summary": {
+    "article_type": "release",
+    "headline": "Kodak returns to making microfilm for long-term record storage",
+    "links": [
+     {
+      "text": "Microfilm",
+      "title": "Microform",
+      "url": "https://en.wikipedia.org/wiki/Microform"
+     },
+     {
+      "text": "gelatin-silver emulsion",
+      "title": "Gelatin silver print",
+      "url": "https://en.wikipedia.org/wiki/Gelatin_silver_print"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Eastman Kodak says it is returning to microfilm manufacturing, citing demand from organizations that want analog backups of digital archives against cyberattacks and data loss.",
+     "Microfilm stores tiny photographic images of documents on rolls of film. Kodak says its new film will last 500 years when processed and stored to archival standards. It uses a gelatin-silver emulsion, the light-sensitive layer of traditional photographic film, on a polyester base.",
+     "The company says microfilm copies cannot be altered or deleted and need no software updates, hardware migrations or constant power. It pitches the film to government agencies, universities and libraries.",
+     "Eight products, including camera negative, duplicating and document archiving films, will go on sale worldwide in 2027. Genus, a British microfilm specialist, will be the exclusive distributor. Kodak says supply has tightened since the industry's last remaining major supplier left the market in 2025. The company built the first large-scale commercial microfilm system nearly 100 years ago."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796792886,
+   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+  },
+  "50819142": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "signa11",
+   "comments": 20,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un ingénieur décrypte le calcul des logarithmes par une puce mathématique d'Intel de 1980",
+     "links": [
+      {
+       "text": "microcode",
+       "title": "Microprogrammation",
+       "url": "https://fr.wikipedia.org/wiki/Microprogrammation"
+      },
+      {
+       "text": "CORDIC",
+       "title": "CORDIC",
+       "url": "https://fr.wikipedia.org/wiki/CORDIC"
+      },
+      {
+       "text": "approximation de Padé",
+       "title": "Approximant de Padé",
+       "url": "https://fr.wikipedia.org/wiki/Approximant_de_Pad%C3%A9"
+      },
+      {
+       "text": "coprocesseur arithmétique 8087 d'Intel",
+       "title": "Intel 8087",
+       "url": "https://fr.wikipedia.org/wiki/Intel_8087"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Ken Shirriff a reconstitué sur son blog la manière dont le coprocesseur arithmétique 8087 d'Intel calcule les logarithmes. Cette puce de 1980 accélérait les calculs mathématiques du processeur 8086. Il a ouvert une puce au burin, l'a photographiée au microscope et a étudié son microcode, les instructions internes qui pilotent la puce.",
+      "Le code des logarithmes est la plus grande routine de la puce. Il utilise 190 de ses 1 648 micro-instructions et demande de 700 à 1 100 cycles d'horloge. Il associe CORDIC, une méthode qui calcule des fonctions avec de simples décalages et additions, à une approximation de Padé, un rapport de polynômes. La première étape donne une précision d'environ 16 bits, la seconde la porte à environ 64 bits.",
+      "Ken Shirriff fait remonter la méthode aux tables établies par le mathématicien Henry Briggs en 1617. Il juge « très improbable » l'affirmation de Danny Hillis selon laquelle le physicien Richard Feynman aurait inventé l'algorithme à Los Alamos. Il note que les machines de Feynman y utilisaient l'arithmétique décimale, et non binaire.",
+      "Il attribue à William Kahan, spécialiste de la virgule flottante, le mérite d'avoir poussé Intel à rendre la puce précise."
+     ],
+     "problems": [],
+     "source": "498a538ad8d7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50819142",
+   "id": 50819142,
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sL0t-yXBGHJ1x7VOanAQJfRUopINigrgW_cIxhlDO6zT8ACIHwCZp2V8qHZfIUkiP5-LB8eatwnvRSDu-o0sH3ZbcU9C6l6oQfNtLEaxSQI4yjH592xE2TeofuIf4WrXi_9sSRGor9IYDDWA=w1200-h630-p-k-no-nu",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 90,
+   "summary": {
+    "article_type": "other",
+    "headline": "Engineer decodes how Intel's 1980 math chip computes logarithms",
+    "links": [
+     {
+      "text": "microcode",
+      "title": "Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+     },
+     {
+      "text": "CORDIC",
+      "title": "CORDIC",
+      "url": "https://en.wikipedia.org/wiki/CORDIC"
+     },
+     {
+      "text": "Padé approximation",
+      "title": "Padé approximant",
+      "url": "https://en.wikipedia.org/wiki/Pad%C3%A9_approximant"
+     },
+     {
+      "text": "Intel's 8087 floating-point coprocessor",
+      "title": "Intel 8087",
+      "url": "https://en.wikipedia.org/wiki/Intel_8087"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Ken Shirriff, writing on his blog, has reverse-engineered how Intel's 8087 floating-point coprocessor, a 1980 chip that sped up math for the 8086 processor, calculates logarithms. He opened a chip with a chisel, photographed it under a microscope and examined its microcode, the internal instructions that control the chip.",
+     "The logarithm code is the chip's largest routine, using 190 of its 1648 micro-instructions, and takes 700 to 1100 clock cycles. It combines CORDIC, a method that computes functions using only shifts and additions, with a Padé approximation, a ratio of polynomials. The first step gives about 16 bits of accuracy; the second raises it to about 64 bits.",
+     "Shirriff traces the method to tables made by mathematician Henry Briggs in 1617. He calls \"highly unlikely\" a claim by Danny Hillis that physicist Richard Feynman invented the algorithm at Los Alamos, noting that Feynman's machines there used decimal, not binary, arithmetic.",
+     "He credits floating-point expert William Kahan with pushing Intel to make the chip accurate."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796797727,
+   "title": "The Intel 8087 chip: logarithm algorithms",
+   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+  },
+  "50820041": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "theanonymousone",
+   "comments": 24,
+   "discussion": {
+    "additions": [
+     "A commenter says Main Character Syndrome is a lack of empathy, meaning a failure to see other people as fully real. Another replies that people with the trait still see others as background figures in their own story.",
+     "A commenter notes that main characters in many games are blank slates, so players can easily put themselves into them."
+    ],
+    "comment_count": 24,
+    "comments_read": 20,
+    "disagreement": "One commenter defends the idea that stories and labels help people decide how to live, and says the article's point about archetypes is reasonable. Another says a book review should be readable, so the article falls short.",
+    "links": [
+     {
+      "label": "Wikipedia entry on Main Character Syndrome",
+      "url": "https://en.wikipedia.org/wiki/Main_character_syndrome"
+     },
+     {
+      "label": "Wikipedia entry on narcissism",
+      "url": "https://en.wikipedia.org/wiki/Narcissism"
+     }
+    ],
+    "main_view": "Most commenters find the article hard to follow and too heavy on jargon. Several say its link between games, Plato and everyday identity labels is weak.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que le « syndrome du personnage principal » relève d'un manque d'empathie, c'est-à-dire d'une incapacité à percevoir les autres comme pleinement réels. Un autre répond que les personnes concernées voient malgré tout les autres comme des figurants de leur propre histoire.",
+      "Un commentateur relève que, dans de nombreux jeux vidéo, le personnage principal est une page blanche. Les joueurs peuvent ainsi facilement s'y projeter."
+     ],
+     "disagreement": "Un commentateur défend l'idée que les récits et les étiquettes aident les gens à choisir leur façon de vivre. Selon lui, le propos de l'article sur les archétypes est raisonnable. Un autre estime qu'une critique de livre doit être lisible et que l'article n'y parvient pas.",
+     "links": [
+      {
+       "label": "Article Wikipédia sur le syndrome du personnage principal",
+       "url": "https://en.wikipedia.org/wiki/Main_character_syndrome"
+      },
+      {
+       "label": "Article Wikipédia sur le narcissisme",
+       "url": "https://en.wikipedia.org/wiki/Narcissism"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent l'article difficile à suivre et trop chargé en jargon. Plusieurs estiment que le lien qu'il établit entre les jeux vidéo, Platon et les étiquettes identitaires du quotidien est fragile.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "616378a7131b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un essai affirme que la logique du jeu change notre façon de nous raconter",
+     "links": [
+      {
+       "text": "PNJ",
+       "title": "Personnage non-joueur",
+       "url": "https://fr.wikipedia.org/wiki/Personnage_non-joueur"
+      },
+      {
+       "text": "roman d'apprentissage",
+       "title": "Roman d'apprentissage",
+       "url": "https://fr.wikipedia.org/wiki/Roman_d'apprentissage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai publié par le magazine Asterisk, l'auteur affirme que des idées empruntées aux jeux rejoignent les récits comme principale manière de donner un sens à sa vie. Des termes comme « side quest » (quête secondaire), « grinding » ou « PNJ », pour personnage non joueur, sont entrés dans le langage courant.",
+      "La tradition européenne, des Confessions d'Augustin au roman d'apprentissage, qui raconte le passage à l'âge adulte, présente depuis longtemps les vies comme des histoires, écrit l'auteur. Citant la philosophe Elisabeth Camp, l'essai explique que les récits tirent leur sens de leur fin. Ils aident donc peu à savoir quoi faire ensuite.",
+      "Les jeux, à l'inverse, exigent d'agir dans le présent. S'appuyant sur le philosophe C. Thi Nguyen, l'auteur explique que les jeux permettent aux joueurs d'essayer de nouveaux objectifs et de nouvelles valeurs.",
+      "Selon l'essai, des figures modernes comme la « tradwife », la « girlboss » ou la « Horse Girl » fonctionnent comme des rôles jouables. Chacune offre un ensemble prêt à l'emploi de valeurs et d'actions. L'auteur met en garde contre la « capture des valeurs », expression de Nguyen désignant l'adoption d'objectifs simplifiés fixés par d'autres. Le dictionnaire Merriam-Webster a ajouté « level up » à son lexique d'argot en 2022, puis « side quest »."
+     ],
+     "problems": [],
+     "source": "e3ec7fa3feba",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50820041",
+   "id": 50820041,
+   "image": "https://asteriskmag.com/media/pages/issues/16/we-are-all-playable-characters/4a9364cfab-1794508811/playable-characters-hannah-kim-1200px-1600x900-crop-sharpen50.png",
+   "last_seen": 1796821887.301609,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 29,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay argues game thinking is reshaping how people describe themselves",
+    "links": [
+     {
+      "text": "NPC",
+      "title": "Non-player character",
+      "url": "https://en.wikipedia.org/wiki/Non-player_character"
+     },
+     {
+      "text": "bildungsroman",
+      "title": "Bildungsroman",
+      "url": "https://en.wikipedia.org/wiki/Bildungsroman"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay in Asterisk magazine, the author argues that ideas borrowed from games are joining stories as the main way people make sense of their lives. Terms such as side quest, grinding and NPC, short for non-player character, have entered everyday speech.",
+     "European tradition, from Augustine's Confessions to the bildungsroman, a novel about growing up, has long told lives as stories, the author writes. Citing philosopher Elisabeth Camp, the essay says stories get their meaning from their ending, so they help little with what to do next.",
+     "Games, by contrast, demand a move in the present. Drawing on philosopher C. Thi Nguyen, the author says games let players try on new goals and values.",
+     "The essay says modern character types such as tradwife, girlboss and Horse Girl work like playable roles, each with a ready set of values and actions. The author warns of \"value capture\", Nguyen's term for adopting simplified goals defined by others. Merriam-Webster added \"level up\" in 2022 and later \"side quest\" to its slang dictionary."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796804708,
+   "title": "We Are All Playable Characters",
+   "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
   }
  },
  "wikipedia": {
@@ -5706,7 +7424,815 @@
     }
    ],
    "day": "2026-12-07"
+  },
+  "2026-12-08": {
+   "articles": [
+    {
+     "description": "Marxist theory of the origin of capitalism",
+     "desktop_share": 0.08362373568731256,
+     "extract": "In Marxist theory, primitive accumulation is the process by which precapitalist modes of production, such as feudalism and subsistence agriculture, are transformed into the capitalist mode of production. The concept was first articulated in its modern form by Karl Marx in chapter 26 of the first volume of Das Kapital. Marx described primitive accumulation as the historical process of divorcing the producer from the means of production. For Marx, this was not a peaceful transition but a violent, brutal, and coercive expropriation of the direct producers—the peasantry and artisans—from their means of livelihood. At its core, the process was a transformation in social property relations that established the preconditions for capitalism, particularly in the English countryside and later globally through colonialism and national competition.",
+     "image": null,
+     "key": "Primitive_accumulation",
+     "raw_rank": 4,
+     "summary": {
+      "about": "Primitive accumulation is a Marxist idea about how capitalism began. Karl Marx set out the modern form of the concept in chapter 26 of the first volume of Das Kapital. He described it as the process of separating peasants and artisans from the land and tools they used to make a living. Marx said this happened through force, first in the English countryside and later around the world through colonialism.",
+      "confidence": "unclear",
+      "headline": "No clear news event explains the spike in readers",
+      "links": [
+       {
+        "text": "Das Kapital",
+        "title": "Das Kapital",
+        "url": "https://en.wikipedia.org/wiki/Das_Kapital"
+       },
+       {
+        "text": "capitalism",
+        "title": "Capitalism",
+        "url": "https://en.wikipedia.org/wiki/Capitalism"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [],
+      "unchecked": false,
+      "why": "No single news event explains the interest on 8 December 2026. A search found no news story, anniversary or viral post linked to the concept on or just before that date. A jump to more than 329,000 views in a day is unusual for a theory article. It may come from automated traffic or a link on a popular website, but no source confirms this."
+     },
+     "title": "Primitive accumulation",
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+     "views": 329428
+    },
+    {
+     "description": "American writer, artist and director (1957–2026)",
+     "desktop_share": 0.32388807952695176,
+     "extract": "Frank Miller was an American comic book creator, screenwriter and director known for his comic book stories and graphic novels. He was noted for combining film noir and manga influences in his comic art creations. In 2015, he was inducted into the Will Eisner Award Hall of Fame. Miller is regarded as one of the most influential comic book figures whose works \"revolutionized\" the genre.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg/330px-Frank_Miller_-_Lucca_Comics_%26_Games_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Frank_Miller",
+     "raw_rank": 5,
+     "summary": {
+      "about": "Miller was an American comic book creator, screenwriter and director. He reinvented Batman with \"Batman: The Dark Knight Returns\" and worked on the Daredevil series. He also created original works such as \"Sin City\" and \"300\". His art mixed film noir, a dark style of crime film, with influences from manga, which are Japanese comics. He entered the Will Eisner Award Hall of Fame in 2015.",
+      "confidence": "clear",
+      "headline": "Comic book creator Frank Miller dies at 69",
+      "links": [
+       {
+        "text": "film noir",
+        "title": "Film noir",
+        "url": "https://en.wikipedia.org/wiki/Film_noir"
+       },
+       {
+        "text": "manga",
+        "title": "Manga",
+        "url": "https://en.wikipedia.org/wiki/Manga"
+       },
+       {
+        "text": "Batman: The Dark Knight Returns",
+        "title": "The Dark Knight Returns",
+        "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Returns"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "The Washington Post",
+        "url": "https://www.washingtonpost.com/obituaries/2026/12/08/frank-miller-dies-comics-creator-known-dark-knight-returns-daredevil/"
+       }
+      ],
+      "unchecked": false,
+      "why": "Frank Miller died on Sunday in a New York hospital at the age of 69, the Washington Post reported. The cause was atherosclerotic cardiovascular disease, according to a statement from his brother, Steve Miller. His death was also announced on his Instagram page."
+     },
+     "title": "Frank Miller",
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+     "views": 233380
+    },
+    {
+     "description": "2026 killing in Brooklyn, New York",
+     "desktop_share": 0.30817586368357885,
+     "extract": "On November 25, 2026, Jie Cai \"Jacky\" Liang, a 42-year-old Chinese citizen and chef who had immigrated to New York City in 2022, was killed by three adolescents while riding the New York City Subway. Beaten unconscious, he suffered severe blunt force injuries to the head and died at Maimonides Medical Center on December 4, after spending nine days in a coma while paralyzed following the attack.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/f/fc/Jacky_Liang.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Killing_of_Jacky_Jie_Cai_Liang",
+     "raw_rank": 6,
+     "summary": {
+      "about": "Liang was a 42-year-old Chinese citizen and chef who moved to New York City in 2022. Three adolescents attacked him on the New York City Subway on November 25, 2026, and beat him unconscious. He was in a coma and paralyzed for nine days. He died at Maimonides Medical Center.",
+      "confidence": "clear",
+      "headline": "Teens charged with murder in Brooklyn subway beating death of chef",
+      "links": [
+       {
+        "text": "medical examiner",
+        "title": "Medical examiner",
+        "url": "https://en.wikipedia.org/wiki/Medical_examiner"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "NBC New York",
+        "url": "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/"
+       }
+      ],
+      "unchecked": false,
+      "why": "Two teenage boys arrested over the beating of Jie Cai \"Jacky\" Liang at a Brooklyn subway station had their charges upgraded to murder, NBC New York reported on December 7. The city's medical examiner ruled that Liang died of blunt force trauma to the head. He died on Friday, December 4, after being on life support since the attack. NBC New York said public outrage over the case was growing."
+     },
+     "title": "Killing of Jacky Jie Cai Liang",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+     "views": 185803
+    },
+    {
+     "description": "American politician and activist (born 1989)",
+     "desktop_share": 0.3108519520129019,
+     "extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/330px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Alexandria_Ocasio-Cortez",
+     "raw_rank": 7,
+     "summary": {
+      "about": "Ocasio-Cortez, known as AOC, has represented New York's 14th congressional district in the U.S. House since 2019. She belongs to the Democratic Party and the Democratic Socialists of America. She first drew national attention in 2018, when she defeated 10-term incumbent Joe Crowley in a Democratic primary. She was reelected in 2020, 2022, 2024 and 2026.",
+      "confidence": "clear",
+      "headline": "Ocasio-Cortez announces 2028 run for Schumer's Senate seat",
+      "links": [
+       {
+        "text": "Democratic Socialists of America",
+        "title": "Democratic Socialists of America",
+        "url": "https://en.wikipedia.org/wiki/Democratic_Socialists_of_America"
+       },
+       {
+        "text": "Chuck Schumer",
+        "title": "Chuck Schumer",
+        "url": "https://en.wikipedia.org/wiki/Chuck_Schumer"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Jewish Telegraphic Agency",
+        "url": "https://www.jta.org/2026/12/08/politics/alexandria-ocasio-cortez-launches-2028-senate-run"
+       }
+      ],
+      "unchecked": false,
+      "why": "Alexandria Ocasio-Cortez said on Tuesday, December 8, that she would run for the U.S. Senate in 2028, the Jewish Telegraphic Agency reported. She announced the decision in a short video to supporters. The announcement came two days after Senator Chuck Schumer, who has held the New York seat for decades, said he would retire."
+     },
+     "title": "Alexandria Ocasio-Cortez",
+     "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+     "views": 182299
+    },
+    {
+     "description": "Internet top-level domain",
+     "desktop_share": 0.018942175309775128,
+     "extract": ".xxx is a sponsored top-level domain (sTLD) intended as a voluntary option for pornographic websites on the Internet. This option enables website operators to establish a web address like example.xxx instead of example.com. The sponsoring organization for .xxx is the International Foundation for Online Responsibility (IFFOR). The domain name registry for .xxx was initially operated by ICM Registry. The board of the Internet Corporation for Assigned Names and Numbers (ICANN), the nonprofit that manages several technical aspects of the Internet including the list of top-level domains, approved the .xxx registry agreement with ICM Registry in March 2011. The first .xxx websites went into operation in April 2011.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dotxxx.png/330px-Dotxxx.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": ".xxx",
+     "raw_rank": 8,
+     "summary": {
+      "about": ".xxx is a sponsored top-level domain meant as a voluntary address for pornographic websites, such as example.xxx instead of example.com. A top-level domain is the last part of a web address. The board of ICANN, the nonprofit that manages the list of these domains, approved the .xxx agreement with ICM Registry in March 2011. The first .xxx sites went live in April 2011.",
+      "confidence": "unclear",
+      "headline": "No clear news event behind interest in the .xxx domain",
+      "links": [
+       {
+        "text": "top-level domain",
+        "title": "Top-level domain",
+        "url": "https://en.wikipedia.org/wiki/Top-level_domain"
+       },
+       {
+        "text": "ICANN",
+        "title": "ICANN",
+        "url": "https://en.wikipedia.org/wiki/ICANN"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [],
+      "unchecked": false,
+      "why": "No single news event explains the interest on December 8, 2026. A search turned up no recent reports about the .xxx domain around that date. The only results were older coverage from its launch period in 2011, when general registration opened in early December."
+     },
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "views": 174320
+    },
+    {
+     "description": "Indian film by Nitesh Tiwari",
+     "desktop_share": 0.10076044113548592,
+     "extract": "Ramayana is a 2026 Indian Hindi-language epic mythological film directed by Nitesh Tiwari, who co-wrote the screenplay with Shridhar Raghavan. Produced by Namit Malhotra and Yash, the film is based on the eponymous Hindu epic Ramayana by Valmiki. It is the first installment of a two-part film series, with Part 1 being based on the first three kāṇḍa (chapters) of Ramayana, which chronicle the life of Prince Rama from childhood up to his adventurous 14-year exile. The first part features an ensemble cast that includes Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, Anupam Kher, Lara Dutta, Shobana, Kajal Aggarwal, Rakul Preet Singh, Vivek Oberoi, Kunal Kapoor, Arun Govil, Adinath Kothare.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/4/48/Ramayana_Part_1_%28poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Ramayana_(2026_film)",
+     "raw_rank": 10,
+     "summary": {
+      "about": "Ramayana is a 2026 Hindi-language film directed by Nitesh Tiwari. Ranbir Kapoor and Yash lead the cast. It retells the Hindu epic credited to the poet Valmiki. This first of two parts follows Prince Rama from childhood into his 14-year exile.",
+      "confidence": "likely",
+      "headline": "Indian epic film misses Golden Globe nomination during record box office run",
+      "links": [
+       {
+        "text": "Hindu epic",
+        "title": "Ramayana",
+        "url": "https://en.wikipedia.org/wiki/Ramayana"
+       },
+       {
+        "text": "Golden Globe nominations",
+        "title": "84th Golden Globe Awards",
+        "url": "https://en.wikipedia.org/wiki/84th_Golden_Globe_Awards"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "News Minimalist",
+        "url": "https://www.newsminimalist.com/articles/ramayana-with-ranbir-kapoor-and-yash-misses-golden-globes-nomination-eyes-oscars-2027-be38bfe4"
+       },
+       {
+        "label": "India TV News",
+        "url": "https://www.indiatvnews.com/entertainment/news/ramayana-box-office-collection-day-30-ranbir-kapoor-film-nears-rs-1900-crore-worldwide-yet-to-beat-dangal-2026-12-05-1061126"
+       },
+       {
+        "label": "The Week",
+        "url": "https://www.theweek.in/news/entertainment/2026/12/04/ramayana-box-office-collection.html"
+       }
+      ],
+      "unchecked": false,
+      "why": "Ramayana did not receive a nomination for Best Motion Picture (Drama) when the 84th Golden Globe nominations were announced on Monday, December 7, News Minimalist reported. The film is still in cinemas a month after release. It had earned Rs 1,057 crore net in India by December 5, according to India TV News, citing the trade tracker Sacnilk. Its worldwide total was close to Rs 1,900 crore. No source directly links the reading on December 8 to either story."
+     },
+     "title": "Ramayana (2026 film)",
+     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
+     "views": 125585
+    },
+    {
+     "description": "2026 Indian film by Laxman Utekar",
+     "desktop_share": 0.09600735816714745,
+     "extract": "Eetha is a 2026 Indian Hindi-language musical dance biographical film directed by Laxman Utekar, who also co-produced with Dinesh Vijan and Karishma Sharma under Maddock Films and Kathputli Creations. It stars Shraddha Kapoor in the titular role as the Tamasha and Lavani artist Vithabai Bhau Mang Narayangaonkar, alongside Randeep Hooda, Mohammed Zeeshan Ayyub, Siddharth Jadhav, Ishtiyak Khan and Anant Joshi.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/3/31/Eetha_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Eetha",
+     "raw_rank": 11,
+     "summary": {
+      "about": "Eetha is a Hindi-language biographical film with music and dance, directed by Laxman Utekar and produced by Maddock Films and Kathputli Creations. Shraddha Kapoor plays Vithabai Bhau Mang Narayangaonkar, a performer of Tamasha and Lavani. These are folk theatre and dance forms from Maharashtra. Randeep Hooda and Mohammed Zeeshan Ayyub also star.",
+      "confidence": "likely",
+      "headline": "Shraddha Kapoor film opened in cinemas days earlier",
+      "links": [
+       {
+        "text": "Tamasha",
+        "title": "Tamasha",
+        "url": "https://en.wikipedia.org/wiki/Tamasha"
+       },
+       {
+        "text": "Lavani",
+        "title": "Lavani",
+        "url": "https://en.wikipedia.org/wiki/Lavani"
+       },
+       {
+        "text": "Shraddha Kapoor",
+        "title": "Shraddha Kapoor",
+        "url": "https://en.wikipedia.org/wiki/Shraddha_Kapoor"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Bollywood Hungama",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/shraddha-kapoor-starrer-eetha-gets-new-release-date-laxman-utekar-directorial-to-hit-theatres-on-december-4-2026/"
+       }
+      ],
+      "unchecked": false,
+      "why": "Eetha was scheduled to open in Indian cinemas on December 4, 2026, Bollywood Hungama reported, after moving from an earlier August 28 date. The spike in reading on December 8 came in the film's first week in theatres. No source found ties that specific day to a separate event."
+     },
+     "title": "Eetha",
+     "url": "https://en.wikipedia.org/wiki/Eetha",
+     "views": 119595
+    },
+    {
+     "description": "2026 Indian film by Apoorva Lakhia",
+     "desktop_share": 0.09971943547015813,
+     "extract": "Maatrubhumi: May War Rest in Peace,, is a 2026 Indian Hindi-language war film directed by Apoorva Lakhia and produced by Salman Khan under Salman Khan Films banner. The film stars Salman Khan in the lead role, alongside Chitrangada Singh, Anoop Bikram Shahi, Zeyn Shaw and Prashant Tamang in his final film appearance following his death in January 2026.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/f/f0/Maatrubhumi_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Maatrubhumi:_May_War_Rest_in_Peace",
+     "raw_rank": 12,
+     "summary": {
+      "about": "Maatrubhumi: May War Rest in Peace is a Hindi-language war film directed by Apoorva Lakhia. Salman Khan produced it through his company, Salman Khan Films, and plays the lead role. Chitrangada Singh, Anoop Bikram Shahi and Zeyn Shaw also appear. It is the final film appearance of Prashant Tamang, who died in January 2026.",
+      "confidence": "likely",
+      "headline": "Salman Khan war film in its first week in cinemas",
+      "links": [
+       {
+        "text": "Salman Khan",
+        "title": "Salman Khan",
+        "url": "https://en.wikipedia.org/wiki/Salman_Khan"
+       },
+       {
+        "text": "Apoorva Lakhia",
+        "title": "Apoorva Lakhia",
+        "url": "https://en.wikipedia.org/wiki/Apoorva_Lakhia"
+       },
+       {
+        "text": "Prashant Tamang",
+        "title": "Prashant Tamang",
+        "url": "https://en.wikipedia.org/wiki/Prashant_Tamang"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maatrubhumi:_May_War_Rest_in_Peace"
+       }
+      ],
+      "unchecked": false,
+      "why": "The film was released in cinemas on 4 December 2026, according to its Wikipedia entry. December 8 fell in its first week on screens, when interest in new releases usually peaks. No news report found in the search links the day's readership to a specific event such as box office figures."
+     },
+     "title": "Maatrubhumi: May War Rest in Peace",
+     "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
+     "views": 117620
+    },
+    {
+     "description": "Upcoming Marvel Studios film",
+     "desktop_share": 0.2876452274280507,
+     "extract": "Avengers: Doomsday is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom. In the film, the Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom amidst the collapse of the multiverse.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Avengers:_Doomsday",
+     "raw_rank": 13,
+     "summary": {
+      "about": "Avengers: Doomsday is a superhero film from Marvel Studios. It follows Avengers: Endgame (2019) and is the 39th film in the Marvel Cinematic Universe, the shared fictional world of Marvel's films. Anthony and Joe Russo directed it. Robert Downey Jr. plays the villain Doctor Doom. In the story, several superhero teams from different universes come together to fight Doom as the multiverse collapses.",
+      "confidence": "likely",
+      "headline": "Marvel film draws interest ten days before its theatrical release",
+      "links": [
+       {
+        "text": "Marvel Cinematic Universe",
+        "title": "Marvel Cinematic Universe",
+        "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
+       },
+       {
+        "text": "Doctor Doom",
+        "title": "Doctor Doom",
+        "url": "https://en.wikipedia.org/wiki/Doctor_Doom"
+       },
+       {
+        "text": "multiverse",
+        "title": "Multiverse (Marvel Comics)",
+        "url": "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Comics)"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Disney+",
+        "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday"
+       },
+       {
+        "label": "ABC News (Australia)",
+        "url": "https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422"
+       }
+      ],
+      "unchecked": false,
+      "why": "Interest grew ahead of the film's release. Disney says it opens in US cinemas on December 18, 2026, and tickets are already on sale. According to Wikipedia, the premiere is set for December 14 at the Intuit Dome. ABC News in Australia covered the film on December 9 and said it opens there on December 17. No single news event on December 8 was found."
+     },
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+     "views": 105352
+    },
+    {
+     "description": "American businessman (born 1964)",
+     "desktop_share": 0.26121672121254325,
+     "extract": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billionaires Index and Forbes, he was the world's wealthiest person from 2017 to 2021, and in 2026, his net worth was approximately US$284 billion. He is commonly considered part of the global elite.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg/330px-260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Jeff_Bezos",
+     "raw_rank": 14,
+     "summary": {
+      "about": "Jeff Bezos is an American businessman who founded Amazon, the world's largest e-commerce and cloud computing company. He is now its executive chairman and was previously its president and CEO. According to the Bloomberg Billionaires Index and Forbes, he was the world's richest person from 2017 to 2021. Liverpool is an English Premier League football club.",
+      "confidence": "clear",
+      "headline": "Bezos consortium cleared to buy nearly 40 percent of Liverpool",
+      "links": [
+       {
+        "text": "Fenway Sports Group",
+        "title": "Fenway Sports Group",
+        "url": "https://en.wikipedia.org/wiki/Fenway_Sports_Group"
+       },
+       {
+        "text": "Liverpool Football Club",
+        "title": "Liverpool F.C.",
+        "url": "https://en.wikipedia.org/wiki/Liverpool_F.C."
+       },
+       {
+        "text": "Eduardo Saverin",
+        "title": "Eduardo Saverin",
+        "url": "https://en.wikipedia.org/wiki/Eduardo_Saverin"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "FourFourTwo via Yahoo Sports",
+        "url": "https://sports.yahoo.com/articles/jeff-bezos-liverpool-takeover-gathers-170000623.html"
+       }
+      ],
+      "unchecked": false,
+      "why": "A consortium that includes Jeff Bezos received regulatory approval to buy nearly 40 percent of Liverpool Football Club from its US owners, Fenway Sports Group. The club announced the approval on Monday, December 7, according to reports carried by Yahoo Sports. The group also includes Facebook co-founder Eduardo Saverin. On December 8, FourFourTwo published a report on the timeline for the deal."
+     },
+     "title": "Jeff Bezos",
+     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+     "views": 86166
+    }
+   ],
+   "day": "2026-12-08"
   }
  },
- "wikipedia_fr": {}
+ "wikipedia_fr": {
+  "2026-12-08": {
+   "articles": [
+    {
+     "description": "homme politique français",
+     "desktop_share": 0.19645238913716054,
+     "extract": "David Lisnard, né le 2 février 1969 à Limoges (Haute-Vienne), est un homme politique français.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/330px-David_Lisnard_en_2026.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "David_Lisnard",
+     "raw_rank": 3,
+     "summary": {
+      "about": "David Lisnard, né le 2 février 1969 à Limoges, est un homme politique français. Il est maire de Cannes et préside l'Association des maires de France (AMF). Il a été membre du RPR, de l'UMP puis des Républicains. Il se présente à l'élection présidentielle de 2027 sous l'étiquette de son parti, Nouvelle Énergie.",
+      "confidence": "clear",
+      "headline": "Le candidat à la présidentielle progresse dans les sondages et devient une cible",
+      "links": [
+       {
+        "text": "Association des maires de France",
+        "title": "Association des maires de France",
+        "url": "https://fr.wikipedia.org/wiki/Association_des_maires_de_France"
+       },
+       {
+        "text": "présidentielle de 2027",
+        "title": "Élection présidentielle française de 2027",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "AFP (via Boursorama)",
+        "url": "https://www.boursorama.com/bourse/actualites/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-4145b8998cd49c556989b149935aa664"
+       },
+       {
+        "label": "Reuters",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-07/conservative-lisnard-surges-in-french-election-poll-but-trails-le-pen-melenchon"
+       },
+       {
+        "label": "Sud Radio",
+        "url": "https://www.sudradio.fr/politique/des-maires-annoncent-leur-ralliement-a-david-lisnard"
+       }
+      ],
+      "unchecked": false,
+      "why": "Un sondage Ipsos publié dimanche 6 décembre au soir place David Lisnard en progression pour la présidentielle de 2027, entre 13,5 % et 17 % selon les scénarios, rapporte Reuters. L'AFP le décrit lundi 7 décembre comme le « troisième homme » de la campagne. Il est désormais attaqué par La France insoumise, et Bruno Retailleau a souligné ses « différences » avec lui. Selon un baromètre Toluna Harris Interactive cité par l'AFP, il ferait jeu égal avec Marine Le Pen au second tour."
+     },
+     "title": "David Lisnard",
+     "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
+     "views": 72725
+    },
+    {
+     "description": "page de liste de Wikimédia",
+     "desktop_share": 0.40078941753787073,
+     "extract": "\nCette page dresse la liste des sondages d'opinion relatifs à l'élection présidentielle française de 2027, qui se tiendra les dimanches 18 avril 2027 et 2 mai 2027.",
+     "image": null,
+     "key": "Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
+     "raw_rank": 4,
+     "summary": {
+      "about": "La page rassemble les sondages d'opinion sur l'élection présidentielle française de 2027. Le premier tour est prévu le dimanche 18 avril 2027 et le second le dimanche 2 mai 2027. Pour chaque enquête, la liste indique l'institut, le média commanditaire, les dates, la taille de l'échantillon et les intentions de vote par candidat.",
+      "confidence": "likely",
+      "headline": "Plusieurs nouveaux sondages sur la présidentielle de 2027 publiés début décembre",
+      "links": [
+       {
+        "text": "sondages d'opinion",
+        "title": "Sondage d'opinion",
+        "url": "https://fr.wikipedia.org/wiki/Sondage_d'opinion"
+       },
+       {
+        "text": "élection présidentielle française de 2027",
+        "title": "Élection présidentielle française de 2027",
+        "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Wikipédia",
+        "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027"
+       }
+      ],
+      "unchecked": false,
+      "why": "Plusieurs sondages d'intention de vote pour 2027 ont été réalisés les 2 et 3 décembre 2026, selon la liste tenue sur Wikipédia. Il s'agit notamment d'une enquête Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs, et d'une autre de Harris Interactive pour M6, RTL et L'Express. Leur publication dans les jours suivants concorde avec la hausse des consultations. Aucun article de presse consulté ne fait toutefois directement le lien avec les vues du 8 décembre."
+     },
+     "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+     "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
+     "views": 56244
+    },
+    {
+     "description": "personnalité médiatique française",
+     "desktop_share": 0.1738182346812686,
+     "extract": "Sylvain Durif, né le 23 août 1969 à Nantua, est un vidéaste web français, connu notamment sous les appellations de « Christ cosmique » et de « Grand Monarque ». Il acquiert une notoriété sur l'Internet francophone en décembre 2012, lors de la médiatisation des prédictions de fin du monde associées au village de Bugarach, dans l'Aude.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png/330px-Sylvain_Durif%2C_sur_une_aire_d%27autoroute%2C_en_2013.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Sylvain_Durif",
+     "raw_rank": 5,
+     "summary": {
+      "about": "Sylvain Durif, né en 1969 à Nantua, dans l'Ain, est un vidéaste web français. On le connaît sous les surnoms de « Christ cosmique » et de « Grand Monarque ». Il s'est fait connaître sur Internet en décembre 2012, pendant la couverture médiatique des prédictions de fin du monde liées au village de Bugarach, dans l'Aude.",
+      "confidence": "clear",
+      "headline": "Sylvain Durif interviewé dans l'émission Legend de Guillaume Pley",
+      "links": [
+       {
+        "text": "Bugarach",
+        "title": "Bugarach",
+        "url": "https://fr.wikipedia.org/wiki/Bugarach"
+       },
+       {
+        "text": "Guillaume Pley",
+        "title": "Guillaume Pley",
+        "url": "https://fr.wikipedia.org/wiki/Guillaume_Pley"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Sud Radio",
+        "url": "https://www.sudradio.fr/emission/le-coup-de-show-de-philippe-david-71"
+       }
+      ],
+      "unchecked": false,
+      "why": "Sylvain Durif a été interviewé par Guillaume Pley dans l'émission Legend, une apparition qui a fait parler de lui début décembre 2026. Le mardi 8 décembre, Sud Radio a consacré un épisode de la chronique de Philippe David à cette interview et aux apparitions de celui qu'elle présente comme « candidat » à l'élection présidentielle."
+     },
+     "title": "Sylvain Durif",
+     "url": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
+     "views": 41273
+    },
+    {
+     "description": "femme politique française",
+     "desktop_share": 0.13529461828704362,
+     "extract": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1719930258552_20240702_KNAFO_Sarah_FR_021.jpg/330px-1719930258552_20240702_KNAFO_Sarah_FR_021.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Sarah_Knafo",
+     "raw_rank": 6,
+     "summary": {
+      "about": "Sarah Knafo, née le 24 avril 1993 aux Pavillons-sous-Bois (Seine-Saint-Denis), est une femme politique française. Elle est députée européenne du parti Reconquête, fondé par Éric Zemmour, dont elle a été la conseillère.",
+      "confidence": "clear",
+      "headline": "L'eurodéputée invitée de l'émission « Face à BFM » la veille au soir",
+      "links": [
+       {
+        "text": "Reconquête",
+        "title": "Reconquête (parti politique)",
+        "url": "https://fr.wikipedia.org/wiki/Reconqu%C3%AAte_(parti_politique)"
+       },
+       {
+        "text": "BFMTV",
+        "title": "BFM TV",
+        "url": "https://fr.wikipedia.org/wiki/BFM_TV"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Touch-actu",
+        "url": "https://touch-actu.fr/actualites/portraits-politiques-997227-sarah-knafo-face-a-bfm-800-000-fonctionnaires-immigration-zemmour-ce-quelle-a-dit"
+       },
+       {
+        "label": "Stéphane Larue",
+        "url": "https://stephanelarue.com/sarah-knafo-dans-face-a-bfm-le-replay-integral-et-le-debat-avec-guedj-sont-en-ligne/"
+       },
+       {
+        "label": "Être heureux",
+        "url": "https://etreheureux.net/sarah-knafo-au-bord-des-larmes-sur-bfmtv-cest-difficile-de-parler-apres-avoir-entendu-ca/"
+       }
+      ],
+      "unchecked": false,
+      "why": "Le lundi 7 décembre 2026, Sarah Knafo était l'invitée de « Face à BFM » sur BFMTV, en première partie de soirée. Elle a répondu aux questions de quatre journalistes, puis a débattu avec le député socialiste Jérôme Guedj, rapportent plusieurs sites d'actualité. Elle n'a pas annoncé de candidature. Selon ces sources, elle a défendu le programme d'Éric Zemmour, candidat déclaré, notamment le non-remplacement de 800 000 fonctionnaires et des mesures sur l'immigration."
+     },
+     "title": "Sarah Knafo",
+     "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
+     "views": 35249
+    },
+    {
+     "description": "tueur en série français",
+     "desktop_share": 0.1713348545350827,
+     "extract": "Francis Heaulme, né le 25 février 1959 à Metz et mort le 7 décembre 2026 à Ensisheim, est un tueur en série français, surnommé le « routard du crime », reconnu coupable de onze assassinats — acquitté d'un douzième — dans au moins neuf affaires criminelles françaises différentes.",
+     "image": null,
+     "key": "Francis_Heaulme",
+     "raw_rank": 7,
+     "summary": {
+      "about": "Francis Heaulme, né en 1959 à Metz, est un tueur en série français surnommé le « routard du crime ». La justice l'a reconnu coupable de onze assassinats dans au moins neuf affaires criminelles différentes. Il a été acquitté dans une douzième affaire.",
+      "confidence": "clear",
+      "headline": "Le tueur en série Francis Heaulme meurt à 67 ans en prison",
+      "links": [
+       {
+        "text": "tueur en série",
+        "title": "Tueur en série",
+        "url": "https://fr.wikipedia.org/wiki/Tueur_en_s%C3%A9rie"
+       },
+       {
+        "text": "Montigny-lès-Metz",
+        "title": "Double meurtre de Montigny-lès-Metz",
+        "url": "https://fr.wikipedia.org/wiki/Double_meurtre_de_Montigny-l%C3%A8s-Metz"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "France 3 Grand Est",
+        "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/francis-heaulme-est-mort-le-tueur-en-serie-avait-ete-condamne-pour-onze-meurtres-dont-celui-de-deux-enfants-a-montigny-les-metz-3461981.html"
+       }
+      ],
+      "unchecked": false,
+      "why": "Francis Heaulme est mort à 67 ans en détention à la prison d'Ensisheim, dans le Haut-Rhin, a-t-on appris de source judiciaire lundi 7 décembre 2026, rapporte France 3 Grand Est. Il y était incarcéré avec d'autres criminels condamnés, dont Dominique Pelicot, Nordahl Lelandais et Guy Georges. La nouvelle de sa mort a ravivé le souvenir de ses crimes, notamment le meurtre de deux enfants à Montigny-lès-Metz."
+     },
+     "title": "Francis Heaulme",
+     "url": "https://fr.wikipedia.org/wiki/Francis_Heaulme",
+     "views": 35060
+    },
+    {
+     "description": "film de Richard Curtis, sorti en 2003",
+     "desktop_share": 0.12239583333333333,
+     "extract": "Love Actually, ou Réellement l'amour au Québec, est un film de Noël comique et romantique britannique écrit et réalisé par Richard Curtis et sorti en salles en 2003. Le film se penche sur les différents aspects de l'amour montré à travers dix histoires distinctes impliquant un large éventail de personnages, dont beaucoup sont reliés entre eux, et leur évolution. Située principalement à Londres, l'action de Love Actually commence cinq semaines avant les fêtes de Noël, et se joue comme un compte à rebours jusqu'à la fête, suivie d'un épilogue un mois après les événements.",
+     "image": "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c4/Love_Actually.png/330px-Love_Actually.png?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Love_Actually",
+     "raw_rank": 8,
+     "summary": {
+      "about": "Love Actually, ou Réellement l'amour au Québec, est une comédie romantique britannique de Noël. Richard Curtis l'a écrite et réalisée, et elle est sortie en 2003. Le film suit dix histoires d'amour liées entre elles, surtout à Londres. L'action commence cinq semaines avant Noël et se déroule comme un compte à rebours jusqu'à la fête.",
+      "confidence": "unclear",
+      "headline": "Le film de Noël attire les lecteurs à l'approche des fêtes",
+      "links": [
+       {
+        "text": "Richard Curtis",
+        "title": "Richard Curtis",
+        "url": "https://fr.wikipedia.org/wiki/Richard_Curtis"
+       },
+       {
+        "text": "film de Noël",
+        "title": "Film de Noël",
+        "url": "https://fr.wikipedia.org/wiki/Film_de_No%C3%ABl"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [],
+      "unchecked": false,
+      "why": "Aucun événement précis n'explique cet intérêt le 8 décembre 2026. La recherche n'a donné aucun résultat exploitable. L'article est souvent consulté en décembre, quand le film revient sur les écrans et dans les discussions de saison."
+     },
+     "title": "Love Actually",
+     "url": "https://fr.wikipedia.org/wiki/Love_Actually",
+     "views": 26880
+    },
+    {
+     "description": "homme d'affaires et entrepreneur français",
+     "desktop_share": 0.17769390451028497,
+     "extract": "Vincent Bolloré, né le 1er avril 1952 à Boulogne-Billancourt (Seine), est un industriel, homme d'affaires, propriétaire de médias et milliardaire français d’extrême droite. Il est l'actionnaire majoritaire du groupe Bolloré et actionnaire d'Universal Music Group, ainsi que l'ancien président du conseil de surveillance de Vivendi et du groupe Canal+.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Festival_automobile_international_2014_-_Photocall_-_103.jpg/330px-Festival_automobile_international_2014_-_Photocall_-_103.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Vincent_Bolloré",
+     "raw_rank": 9,
+     "summary": {
+      "about": "Vincent Bolloré, né en 1952 à Boulogne-Billancourt, est un industriel et milliardaire français qui possède aussi des médias. Il est l'actionnaire majoritaire du groupe Bolloré et actionnaire d'Universal Music Group. Il a présidé le conseil de surveillance de Vivendi et celui du groupe Canal+.",
+      "confidence": "clear",
+      "headline": "Vincent Bolloré giflé à l'ouverture de son procès pour corruption au Togo",
+      "links": [
+       {
+        "text": "Vivendi",
+        "title": "Vivendi",
+        "url": "https://fr.wikipedia.org/wiki/Vivendi"
+       },
+       {
+        "text": "corruption active d'agent public étranger",
+        "title": "Corruption",
+        "url": "https://fr.wikipedia.org/wiki/Corruption"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "franceinfo",
+        "url": "https://www.franceinfo.fr/economie/vincent-bollore/vincent-bollore-gifle-au-tribunal-de-paris-a-l-ouverture-de-son-proces-pour-corruption-au-togo_8318481.html"
+       },
+       {
+        "label": "Le Club des juristes",
+        "url": "https://www.leclubdesjuristes.com/justice/affaire-bollore-au-togo-le-proces-pour-corruption-dagent-public-etranger-arrive-a-bon-port-18572/"
+       }
+      ],
+      "unchecked": false,
+      "why": "Vincent Bolloré a été giflé lundi 7 décembre 2026 à son arrivée au tribunal de Paris, rapporte franceinfo. L'auteur du geste lui a reproché d'avoir « volé Michel Rocard » et a été aussitôt interpellé par deux policiers. L'industriel comparaissait le même jour devant le tribunal correctionnel pour corruption active d'agent public étranger et complicité d'abus de confiance, dans l'affaire du Togo, selon Le Club des juristes. Ce procès s'ouvre treize ans après le début de l'information judiciaire."
+     },
+     "title": "Vincent Bolloré",
+     "url": "https://fr.wikipedia.org/wiki/Vincent_Bollor%C3%A9",
+     "views": 26495
+    },
+    {
+     "description": "arbre remarquable par ses dimensions, États-Unis",
+     "desktop_share": 0.26153300212916963,
+     "extract": "Le General Sherman est un séquoia géant situé dans la Giant Forest du parc national de Sequoia, en Californie, dans le Sud-Ouest des États-Unis. Il s'agit d'un arbre à un seul tronc, considéré comme l'organisme vivant le plus imposant en raison des 1 487 m3 de son tronc. Son âge est estimé à environ 2 200 ans.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg/330px-General_Sherman_en_californie_a_s%C3%A9quoia_parc.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "General_Sherman_(arbre)",
+     "raw_rank": 10,
+     "summary": {
+      "about": "Le General Sherman est un séquoia géant de la Giant Forest, dans le parc national de Sequoia, en Californie. Il n'a qu'un seul tronc, d'un volume de 1 487 m³. Ce volume en fait l'organisme vivant considéré comme le plus imposant. Son âge est estimé à environ 2 200 ans.",
+      "confidence": "unclear",
+      "headline": "Aucun événement précis n'explique l'intérêt pour cet arbre",
+      "links": [
+       {
+        "text": "séquoia géant",
+        "title": "Séquoia géant",
+        "url": "https://fr.wikipedia.org/wiki/S%C3%A9quoia_g%C3%A9ant"
+       },
+       {
+        "text": "parc national de Sequoia",
+        "title": "Parc national de Sequoia",
+        "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Sequoia"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [],
+      "unchecked": false,
+      "why": "Aucun événement précis n'explique cet intérêt le 8 décembre 2026. Les recherches n'ont fait apparaître aucun article de presse consacré à l'arbre ce jour-là ou les jours précédents. L'article est souvent consulté par des lecteurs curieux des records de la nature. Une mention dans une émission, un jeu télévisé ou sur les réseaux sociaux a pu attirer les lecteurs, mais aucune source ne le confirme."
+     },
+     "title": "General Sherman (arbre)",
+     "url": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
+     "views": 22544
+    },
+    {
+     "description": "actrice franco-algérienne",
+     "desktop_share": 0.13771886169298286,
+     "extract": "Leïla Bekhti est une actrice française, née le 6 mars 1984 à Issy-les-Moulineaux, dans les Hauts-de-Seine.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Le%C3%AFla_Bekhti_avp_Planes_2013.jpg/330px-Le%C3%AFla_Bekhti_avp_Planes_2013.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Leïla_Bekhti",
+     "raw_rank": 11,
+     "summary": {
+      "about": "Leïla Bekhti est une actrice française née le 6 mars 1984 à Issy-les-Moulineaux, dans les Hauts-de-Seine. Elle est présentée comme une actrice franco-algérienne. Elle joue au cinéma et à la télévision depuis le milieu des années 2000.",
+      "confidence": "likely",
+      "headline": "L'actrice fait la promotion de « Changer l'eau des fleurs », en salles le 9 décembre",
+      "links": [
+       {
+        "text": "Jean-Pierre Jeunet",
+        "title": "Jean-Pierre Jeunet",
+        "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Jeunet"
+       },
+       {
+        "text": "Valérie Perrin",
+        "title": "Valérie Perrin",
+        "url": "https://fr.wikipedia.org/wiki/Val%C3%A9rie_Perrin"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "franceinfo",
+        "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/leila-bekhti-en-femme-en-reconstruction-dans-changer-l-eau-des-fleurs-ce-film-parle-de-ce-qu-on-peut-faire-apres-une-grande-douleur_8298564.html"
+       }
+      ],
+      "unchecked": false,
+      "why": "Leïla Bekhti tient le premier rôle de « Changer l'eau des fleurs », film de Jean-Pierre Jeunet sorti en salles le mercredi 9 décembre 2026, selon franceinfo. Elle y joue Violette Toussaint, personnage principal de cette adaptation du roman de Valérie Perrin. L'intérêt pour l'article, la veille de la sortie, coïncide avec la promotion du film dans les médias. Aucune source ne relie toutefois directement ces consultations à un événement précis du 8 décembre."
+     },
+     "title": "Leïla Bekhti",
+     "url": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
+     "views": 22103
+    },
+    {
+     "description": "auteur de bandes dessinées américain (1957–2026)",
+     "desktop_share": 0.2580433046827298,
+     "extract": "Frank Miller, né le 27 janvier 1957 à Olney (Maryland) et mort le 6 décembre 2026 à New York, est un auteur de bandes dessinées américain, également scénariste de films et réalisateur.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/FrankMillerSanDiego.jpg/330px-FrankMillerSanDiego.jpg?utm_source=fr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Frank_Miller",
+     "raw_rank": 12,
+     "summary": {
+      "about": "Né le 27 janvier 1957 à Olney, dans le Maryland, Frank Miller était un auteur américain de bandes dessinées. Il a aussi écrit des scénarios de films et en a réalisé. Selon ActuaBD, il a changé le style des comics au milieu des années 1980. Il avait reçu plusieurs prix Eisner et Harvey et venait de publier ses mémoires en 2026.",
+      "confidence": "clear",
+      "headline": "L'auteur de comics Frank Miller meurt à 69 ans à New York",
+      "links": [
+       {
+        "text": "comics",
+        "title": "Comics",
+        "url": "https://fr.wikipedia.org/wiki/Comics"
+       },
+       {
+        "text": "athérosclérose",
+        "title": "Athérosclérose",
+        "url": "https://fr.wikipedia.org/wiki/Ath%C3%A9roscl%C3%A9rose"
+       },
+       {
+        "text": "prix Eisner",
+        "title": "Prix Eisner",
+        "url": "https://fr.wikipedia.org/wiki/Prix_Eisner"
+       }
+      ],
+      "model": "claude-opus-5-5",
+      "problems": [],
+      "sources": [
+       {
+        "label": "ActuaBD",
+        "url": "https://www.actuabd.com/Mort-de-Frank-Miller-un-geant-des-comics"
+       }
+      ],
+      "unchecked": false,
+      "why": "Frank Miller est mort le dimanche 6 décembre 2026 à New York, à l'âge de 69 ans. Sa famille a confirmé le décès le mardi 8 décembre, rapporte ActuaBD. Selon son frère Steve, il est mort d'une maladie cardiovasculaire liée à l'athérosclérose."
+     },
+     "title": "Frank Miller",
+     "url": "https://fr.wikipedia.org/wiki/Frank_Miller",
+     "views": 21291
+    }
+   ],
+   "day": "2026-12-08"
+  }
+ }
 }
