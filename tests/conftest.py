@@ -136,3 +136,10 @@ def no_web_fallback(monkeypatch):
     """Tests opt in to the Claude web fallback explicitly (tests/test_routes.py)."""
     from newshacker import config
     monkeypatch.setattr(config, "WEB_FALLBACK_PER_RUN", 0)
+
+
+@pytest.fixture(autouse=True)
+def site_in_tmp(tmp_path, monkeypatch):
+    """Nothing a test runs writes into the real site/ folder."""
+    from newshacker import config
+    monkeypatch.setattr(config, "SITE_DIR", tmp_path / "site")

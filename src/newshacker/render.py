@@ -1,6 +1,7 @@
 """Build the site from state.json and archive/.
 
-    site/index.html                 Hacker News front page now
+    site/index.html                 front page: a bit of everything
+    site/hn/index.html              Hacker News front page now
     site/archive/index.html         Hacker News, list of past days
     site/archive/2026-12-08.html    every story seen on the front page that day
     site/wikipedia/index.html       Wikipedia's most-read articles, latest day
@@ -159,10 +160,11 @@ def first_words(text: str, n: int = 80) -> str:
     return cut[:end + 1] if end > len(cut) // 2 else cut + "..."
 
 
-def today_view(record: dict, lang: str = "en") -> tuple[list[dict], bool]:
+def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) -> tuple[list[dict], bool]:
     """One dict per section, in page order, in the page's language where a translation exists.
 
     Also says whether any English text is still waiting for its translation.
+    local: names of the pictures saved on this site (today/media/), used instead of the source's address.
     """
     t = STRINGS[lang]
     french = record.get("fr", {}) if lang != "en" else {}
@@ -186,6 +188,9 @@ def today_view(record: dict, lang: str = "en") -> tuple[list[dict], bool]:
         note = s.get("note") or {}
         item = {"kind": name, "kicker": t["kicker"][name], "url": s.get("url"), "meta": [], "paragraphs": [],
                 "image": s.get("image"), "alt": s.get("alt") or "", "credit": "", "flag": note.get("unchecked")}
+        saved = today.local_image_name(record.get("day", ""), name)
+        if saved in local:
+            item["local_image"] = f"today/media/{saved}"   # relative to the site's top folder
         if name == "space":
             item["title"] = tr("space.headline", note.get("headline")) or tr("space.title", s["title"])
             item["paragraphs"] = [tr("space.text", note["text"])] if note.get("text") else [first_words(s["text"])]
@@ -287,7 +292,7 @@ class Site:
 
     def front_page(self, state: dict) -> str:
         views = self.front_views(state)
-        return self.page("index.html", "index.html", page_title=self.t["hn_title"],
+        return self.page("index.html", "hn/index.html", page_title=self.t["hn_title"],
                          description=self.t["hn_description"], section="hn", intro=self.t["hn_intro"],
                          stories=views, chips=topic_chips(views, self.lang))
 
@@ -329,11 +334,38 @@ class Site:
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))
 
+    # --- Front page: a bit of everything ----------------------------------------
+
+    def home(self, state: dict, local: set[str] = frozenset()) -> str:
+        stories = self.front_views(state)
+        wiki = state.get("wikipedia" if self.lang == "en" else f"wikipedia_{self.lang}", {})
+        wiki_record = wiki[max(wiki)] if wiki else None
+        reads = [wiki_view(a, self.lang) for a in (wiki_record or {}).get("articles", [])
+                 if not (a.get("folded") or wikitop.folded(a, self.lang))]
+        days = state.get("today", {})
+        items, _ = today_view(days[max(days)] if days else {}, self.lang, local)
+        pictures = sorted((i for i in items if i["kind"] in config.HOME_PICTURES and (i.get("image") or i.get("local_image"))),
+                          key=lambda i: config.HOME_PICTURES.index(i["kind"]))
+        extras = [i for i in items if i["kind"] in ("word", "history", "chess")]
+        for item in extras:
+            if item["kind"] == "word":
+                item["line"] = item["senses"][0]["definitions"][0] if item.get("senses") else ""
+            elif item["kind"] == "chess":
+                item["line"] = " · ".join(str(m) for m in item["meta"])
+            else:
+                item["line"] = ""
+        return self.page("home.html", "index.html", page_title=self.t["home_title"],
+                         description=self.t["home_description"], section="home", intro=self.t["home_intro"],
+                         stories=stories[:config.HOME_STORIES], story_count=len(stories),
+                         reads=reads[:config.HOME_WIKI], wiki_day=self.label(wiki_record["day"]) if wiki_record else None,
+                         pictures=pictures, extras=extras)
+
     # --- Today ----------------------------------------------------------------
 
-    def today_day(self, record: dict | None, older: str | None, newer: str | None, path: str) -> str:
+    def today_day(self, record: dict | None, older: str | None, newer: str | None, path: str,
+                  local: set[str] = frozenset()) -> str:
         day = record["day"] if record else None
-        items, untranslated = today_view(record or {}, self.lang)
+        items, untranslated = today_view(record or {}, self.lang, local)
         return self.page("today.html", path, page_title=self.t["today_title"] + (f", {self.label(day)}" if day else ""),
                          description=self.t["today_description"], section="today",
                          intro=self.t["today_intro"].format(day=self.label(day)) if day else self.t["today_none"],
@@ -383,7 +415,10 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
         out = site_dir if lang == "en" else site_dir / lang
         for sub in ("archive", "wikipedia", "today"):
             (out / sub).mkdir(parents=True, exist_ok=True)
-        (out / "index.html").write_text(site.front_page(state))
+        local = {p.name for p in (site_dir / "today" / "media").glob("*.jpg")}
+        (out / "hn").mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(site.home(state, local))
+        (out / "hn" / "index.html").write_text(site.front_page(state))
         (out / "feed.xml").write_text(feed.build(site.front_views(state), now, lang))
         (out / "manifest.webmanifest").write_text(manifest(lang))
         (out / "about.html").write_text(site.about())
@@ -415,7 +450,7 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
         for i, day in enumerate(today_days):
             newer = today_days[i - 1] if i > 0 else None
             older = today_days[i + 1] if i + 1 < len(today_days) else None
-            (out / "today" / f"{day}.html").write_text(site.today_day(days[day], older, newer, f"today/{day}.html"))
+            (out / "today" / f"{day}.html").write_text(site.today_day(days[day], older, newer, f"today/{day}.html", local))
         latest = days[today_days[0]] if today_days else None
         older = today_days[1] if len(today_days) > 1 else None
-        (out / "today" / "index.html").write_text(site.today_day(latest, older, None, "today/index.html"))
+        (out / "today" / "index.html").write_text(site.today_day(latest, older, None, "today/index.html", local))
