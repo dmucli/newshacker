@@ -299,7 +299,7 @@ A fourth tab, decided on 9 December 2026: seven small things to look at each day
 | Space picture | NASA Astronomy Picture of the Day (API; `NASA_API_KEY` if set, else the shared demo key). When APOD is down, NASA's Image of the Day feed | Picture, a plain note written from NASA's text |
 | Chart | Our World in Data, latest "Data Insight" (Atom feed, CC BY) | Chart and the first two paragraphs of its text |
 | Nature photo | iNaturalist, Observation of the Day project. The newest one not shown in the last 7 days | Photo, names, place, a note grounded on the species' Wikipedia lead |
-| Artwork | Art Institute of Chicago, highlighted public-domain works (about 230). The day number picks one | Picture (IIIF), artist, date, a note from the museum's text |
+| Artwork | Cleveland Museum of Art open access (CC0 highlights); the Art Institute of Chicago if Cleveland is down. The day number picks one | Picture (saved on the site), artist, date, a note from the museum's text |
 | 100 years ago | Library of Congress, Chronicling America: a front page from the same date 100 years ago, the Washington Evening Star when there is one | Scan, and the main story read from the OCR text. If Claude can't tell what it is, the page says so |
 | Word | Wiktionary word of the day (English) | Word, part of speech, two definitions per sense. In French: "Le mot anglais du jour", definitions translated |
 | Chess | Lichess daily puzzle | Board drawn on the page (SVG, from the FEN), side to move, rating, solution hidden behind a click |
@@ -320,7 +320,9 @@ Decided on 9 December 2026: the site opens on a page with a bit of everything, a
 
 Nothing on it costs extra: it reuses what the other tabs already have. Counts and tile order are in `config.py` (`HOME_STORIES`, `HOME_WIKI`, `HOME_PICTURES`).
 
-The Art Institute of Chicago's image server refuses pictures shown on other sites, so the update downloads the artwork and the site serves its own copy (`today/media/`; the works are public domain). If the download fails, the page uses the museum's address.
+The update downloads the artwork and the site serves its own copy (`today/media/`; the works are public domain). The first live runs showed that the Art Institute of Chicago's image server refuses both other sites and GitHub's servers (403), so the artwork now comes from the Cleveland Museum of Art, whose open-access pictures are CC0. Chicago stays as a fallback. If a download fails, the page uses the museum's address.
+
+The update workflow checks out the latest `main` rather than the commit it was queued on, so a run that waited behind another one starts from that run's saved state.
 
 ## Appendix: sample output
 

@@ -219,7 +219,8 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
             item["paragraphs"] = ([tr("art.text", note["text"])] if note.get("text")
                                   else [first_words(s["about"])] if s.get("about") else [])
             item["alt"] = item["alt"] or s["title"]
-            item["source"] = f"{t['source']['art']}, {t['public_domain']}"
+            museum = "art_cleveland" if s.get("museum") == "cleveland" else "art"
+            item["source"] = f"{t['source'][museum]}, {t['public_domain']}"
         elif name == "history":
             caption = t["front_page_of"].format(paper=s["paper"], day=day_label(s["date"], lang))
             if note.get("found"):

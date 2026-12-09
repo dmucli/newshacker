@@ -112,10 +112,48 @@ def wikipedia_extract(http: httpx.Client, url: str) -> str:
 
 # --- Artwork of the day ---------------------------------------------------------
 
+# The Cleveland Museum of Art first: its open-access pictures (CC0) can be downloaded and
+# shown anywhere. The Art Institute of Chicago is the fallback; its image server refuses
+# requests from other sites and from GitHub's servers, so its pictures may not show.
+CLEVELAND = "https://openaccess-api.clevelandart.org/api/artworks/"
 ARTIC = "https://api.artic.edu/api/v1/artworks/search"
 
 
 def art(http: httpx.Client, day: str) -> dict:
+    try:
+        return art_cleveland(http, day)
+    except Exception as error:  # noqa: BLE001 (any failure: try the other museum)
+        work = art_chicago(http, day)
+        work["fallback_reason"] = f"{type(error).__name__}: {error}"[:200]
+        return work
+
+
+def art_cleveland(http: httpx.Client, day: str) -> dict:
+    query = {"cc0": 1, "has_image": 1, "highlight": 1, "limit": 1}
+    total = _get(http, CLEVELAND, timeout=SLOW_TIMEOUT, **query, skip=0).json()["info"]["total"]
+    skip = date.fromisoformat(day).toordinal() % max(total, 1)
+    work = _get(http, CLEVELAND, timeout=SLOW_TIMEOUT, **query, skip=skip).json()["data"][0]
+    image = ((work.get("images") or {}).get("web") or {}).get("url")
+    if not image:
+        raise ValueError("artwork has no image")
+    creators = work.get("creators") or []
+    artist = (creators[0].get("description") or "") if creators else ""
+    return {
+        "museum": "cleveland",
+        "id": work["id"],
+        "title": work.get("title") or "",
+        "artist": re.sub(r"\s*\(.*$", "", artist).strip() or (work.get("culture") or [""])[0],
+        "date": work.get("creation_date") or "",
+        "medium": (work.get("technique") or "")[:1].upper() + (work.get("technique") or "")[1:],
+        "place": "",
+        "about": strip_html(work.get("wall_description") or work.get("description") or work.get("fun_fact") or "")[:3000],
+        "image": image,
+        "alt": work.get("title") or "",
+        "url": work.get("url") or f"https://clevelandart.org/art/{work.get('accession_number', '')}",
+    }
+
+
+def art_chicago(http: httpx.Client, day: str) -> dict:
     query = {"query[bool][must][0][term][is_public_domain]": "true",
              "query[bool][must][1][term][is_boosted]": "true",
              "fields": "id,title,artist_display,date_display,image_id,medium_display,place_of_origin,"
@@ -126,6 +164,7 @@ def art(http: httpx.Client, day: str) -> dict:
     if not work.get("image_id"):
         raise ValueError("artwork has no image")
     return {
+        "museum": "chicago",
         "id": work["id"],
         "title": work.get("title", ""),
         "artist": (work.get("artist_display") or "").split("\n")[0],
@@ -139,8 +178,8 @@ def art(http: httpx.Client, day: str) -> dict:
     }
 
 
-# The museum's image server refuses pictures shown on other sites, so the artwork is
-# downloaded during the update and served from this site (it's public domain).
+# The artwork is downloaded during the update and served from this site (it's public
+# domain), so the page doesn't depend on the museum letting other sites show its pictures.
 LOCAL_IMAGES = ("art",)
 IMAGE_MAX_BYTES = 6_000_000
 

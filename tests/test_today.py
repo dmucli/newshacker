@@ -48,6 +48,13 @@ ARTWORK = {"id": 27992, "title": "A Sunday on La Grande Jatte", "artist_display"
            "place_of_origin": "France", "description": "<p>Seurat spent two years painting this park scene.</p>",
            "thumbnail": {"alt_text": "Painting of people relaxing in a park by a river."}}
 
+CLEVELAND = {"id": 135382, "accession_number": "1958.31", "title": "The Large Plane Trees",
+             "creation_date": "1889", "technique": "oil on canvas",
+             "creators": [{"description": "Vincent van Gogh (Dutch, 1853\u20131890)"}],
+             "wall_description": "Van Gogh painted road menders working under plane trees in Saint-R\u00e9my.",
+             "url": "https://clevelandart.org/art/1958.31",
+             "images": {"web": {"url": "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg"}}}
+
 LOC_SEARCH = {"results": [
     {"id": "http://www.loc.gov/resource/sn99/1926-12-09/ed-1/?sp=3", "date": "1926-12-09",
      "title": "Image 3 of Evening star (Washington, D.C.), December 9, 1926"},
@@ -85,7 +92,7 @@ IOTD = """<?xml version="1.0"?><rss version="2.0"><channel><item>
 </item></channel></rss>"""
 
 
-def internet(broken: set[str] = frozenset(), apod_down: bool = False):
+def internet(broken: set[str] = frozenset(), apod_down: bool = False, cleveland: bool = True):
     calls = []
 
     def handler(request: httpx.Request) -> httpx.Response:
@@ -100,7 +107,11 @@ def internet(broken: set[str] = frozenset(), apod_down: bool = False):
             return httpx.Response(200, json=INAT, request=request)
         if "/page/summary/Leopard" in url:
             return httpx.Response(200, json={"extract": "The leopard is a large cat native to Africa and Asia."})
-        if host == "www.artic.edu" and "/iiif/" in url:
+        if host == "openaccess-api.clevelandart.org" and cleveland:
+            skip = int(request.url.params["skip"])
+            return httpx.Response(200, json={"info": {"total": 812}, "data": [{**CLEVELAND, "skip": skip}]},
+                                  request=request)
+        if host == "openaccess-cdn.clevelandart.org" or (host == "www.artic.edu" and "/iiif/" in url):
             return httpx.Response(200, content=b"\xff\xd8\xff fake jpeg", headers={"content-type": "image/jpeg"},
                                   request=request)
         if host == "api.artic.edu":
@@ -150,17 +161,25 @@ def test_nature_skips_observations_already_shown():
         today.nature(internet(), DAY, seen={111, 112})
 
 
-def test_art_changes_with_the_day():
+def test_art_comes_from_cleveland_and_changes_with_the_day():
     work = today.art(internet(), DAY)
-    assert work["artist"] == "Georges Seurat"
-    assert work["image"] == "https://www.artic.edu/iiif/2/abc-123/full/843,/0/default.jpg"
-    assert work["about"] == "Seurat spent two years painting this park scene."
-    pages = []
+    assert work["museum"] == "cleveland" and work["artist"] == "Vincent van Gogh"
+    assert work["medium"] == "Oil on canvas" and work["about"].startswith("Van Gogh painted")
+    assert work["image"] == "https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg"
+    skips = []
     for day in ("2026-12-10", "2026-12-11"):
         http = internet()
         today.art(http, day)
-        pages.append(httpx.URL(http.calls[1]).params["page"])
-    assert pages[0] != pages[1] and all(1 <= int(p) <= 229 for p in pages)
+        skips.append(httpx.URL(http.calls[1]).params["skip"])
+    assert skips[0] != skips[1] and all(0 <= int(n) < 812 for n in skips)
+
+
+def test_art_falls_back_to_chicago():
+    work = today.art(internet(cleveland=False), DAY)
+    assert work["museum"] == "chicago" and work["artist"] == "Georges Seurat"
+    assert work["image"] == "https://www.artic.edu/iiif/2/abc-123/full/843,/0/default.jpg"
+    assert work["about"] == "Seurat spent two years painting this park scene."
+    assert "404" in work["fallback_reason"] or "HTTPStatusError" in work["fallback_reason"]
 
 
 def test_history_prefers_a_known_paper_front_page():
@@ -297,10 +316,25 @@ def test_artwork_picture_is_saved_on_the_site(tmp_path):
 def test_artwork_falls_back_to_the_museum_address(tmp_path):
     data = {"spend_usd": {}, "stories": {}, "front_page": []}
     site = tmp_path / "site"
-    app.run_today(internet(broken={"/iiif/"}), app.DryRunSummarizer(), data, now=NOW, site_dir=site)
+    app.run_today(internet(broken={"openaccess-cdn"}), app.DryRunSummarizer(), data, now=NOW, site_dir=site)
     assert not (site / "today" / "media").exists()
     render.write_site(data, now=NOW, site_dir=site, archive_dir=tmp_path / "archive")
-    assert 'src="https://www.artic.edu/iiif/2/abc-123/full/843,/0/default.jpg"' in (site / "today" / "index.html").read_text()
+    assert 'src="https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg"' in (site / "today" / "index.html").read_text()
+
+
+def test_todays_old_chicago_artwork_is_replaced_when_its_picture_is_refused(tmp_path):
+    data = {"spend_usd": {}, "stories": {}, "front_page": []}
+    site = tmp_path / "site"
+    app.run_today(internet(broken={"/iiif/", "clevelandart"}), app.DryRunSummarizer(), data, now=NOW, site_dir=site)
+    record = data["today"][DAY]
+    record["sections"]["art"].pop("museum")   # as stored before this change
+    record["fr"]["art.title"] = {"en": "x", "fr": "y"}
+    app.run_today(internet(broken={"/iiif/"}), app.DryRunSummarizer(), data, now=NOW, site_dir=site)
+    art = record["sections"]["art"]
+    assert art["museum"] == "cleveland" and art["title"] == "The Large Plane Trees"
+    assert art["note"]["headline"] == "[Dry run] art"            # written again for the new work
+    assert record["fr"]["art.title"]["en"] == "The Large Plane Trees"
+    assert (site / "today" / "media" / f"{DAY}-art.jpg").exists()
 
 
 def test_old_days_are_dropped():
