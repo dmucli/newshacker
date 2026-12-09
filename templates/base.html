@@ -78,6 +78,9 @@
   .chip[aria-pressed="true"] { color: var(--bg); background: var(--text); border-color: var(--text); }
   .chip[aria-pressed="true"] .n { color: var(--bg); opacity: .7; }
   .meta .topic { white-space: nowrap; }
+  .spark { vertical-align: -3px; margin: 0 .15rem; overflow: visible; }
+  .spark polyline { fill: none; stroke: var(--muted); stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; }
+  .spark circle { fill: var(--accent); }
   @media (max-width: 560px) {
     .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -1.25rem; padding-right: 1.25rem; }
     .chips::-webkit-scrollbar { display: none; }

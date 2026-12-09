@@ -269,6 +269,18 @@ def french_links(http: httpx.Client, english: list[dict], terms: list[dict]) -> 
     return links
 
 
+def fill_trends(http: httpx.Client, days: dict, lang: str = "en") -> None:
+    """Views over the last two weeks for every stored article that doesn't have them yet. Free."""
+    for record in days.values():
+        for article in record["articles"]:
+            if "trend" in article or not article.get("key"):
+                continue
+            try:
+                article["trend"] = wikitop.trend(http, article["key"], record["day"], lang)
+            except httpx.HTTPError:
+                pass  # tried again next run
+
+
 def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: str = "en") -> bool:
     """Explain yesterday's most-read Wikipedia articles, once. Returns True if the budget ran out."""
     days = data.setdefault("wikipedia" if lang == "en" else f"wikipedia_{lang}", {})
@@ -295,6 +307,7 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
         log(f"{name}: the list for {day} is not published yet")
     if record is None:
         return False
+    fill_trends(http, days, lang)
     todo = [a for a in record["articles"]
             if "summary" not in a and not a.get("failed") and not a.get("folded")]
     if todo:
