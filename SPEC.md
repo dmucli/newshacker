@@ -234,7 +234,7 @@ Writing the entry. Each article gets one call to Opus with web search (up to 3 s
 - a confidence level: clear (a news event explains it), likely (a plausible reason, not confirmed) or unclear (nothing found). The page shows "Likely reason" or "No clear reason" next to the headline when it is not clear, rather than guessing
 - up to 3 sources. Only links the search actually returned are kept, so the model cannot invent a source
 
-The text goes through the same style check as Hacker News summaries, with one rewrite if it fails. The list runs once a day, on the first run after the day's data appears. Seven days are kept in `state.json`.
+The text goes through the same style check as Hacker News summaries, with one rewrite if it fails. The list runs once a day, on the first run after the day's data appears. Wikimedia publishes a day a few hours after midnight UTC; until then a run uses the day before if it has not been done yet, so the tab is never two days behind. Seven days are kept in `state.json`.
 
 Cost. About 25,000 input tokens per article once search results are counted, plus 3 searches at $0.01 each. Ten articles come to roughly $1.50 to $2.50 a day, inside the same daily cap as the rest. If the cap is hit, Wikipedia is skipped for that run and tried again on the next one.
 
