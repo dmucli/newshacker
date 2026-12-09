@@ -87,3 +87,16 @@ def test_site_url_from_github(monkeypatch):
     assert config._site_url() == "https://dmucli.github.io/newshacker/"
     monkeypatch.setenv("NEWSHACKER_SITE_URL", "https://news.example.org")
     assert config._site_url() == "https://news.example.org/"
+
+
+def test_no_description_lines_and_short_footer(tmp_path):
+    site = tmp_path / "site"
+    data = {"stories": {}, "front_page": [], "wikipedia": {"2026-12-07": {"day": "2026-12-07", "articles": []}}}
+    render.write_site(data, now=1_796_800_000, site_dir=site, archive_dir=tmp_path / "archive")
+    front = (site / "index.html").read_text()
+    wiki = (site / "wikipedia" / "index.html").read_text()
+    assert "Nobody reviews them" not in front and "Personne ne les relit" not in (site / "fr" / "index.html").read_text()
+    assert '<a href="about.html">How this works</a>' in front
+    assert "and why people looked them up" not in wiki and "Monday 7 December 2026" in wiki
+    assert "Front page" not in front.split("<main>")[1].split("</nav>")[0]   # no separate front page tab
+    assert not (site / "hn").exists()

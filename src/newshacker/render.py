@@ -1,7 +1,6 @@
 """Build the site from state.json and archive/.
 
-    site/index.html                 front page: a bit of everything
-    site/hn/index.html              Hacker News front page now
+    site/index.html                 Hacker News front page now
     site/archive/index.html         Hacker News, list of past days
     site/archive/2026-12-08.html    every story seen on the front page that day
     site/wikipedia/index.html       Wikipedia's most-read articles, latest day
@@ -293,8 +292,8 @@ class Site:
 
     def front_page(self, state: dict) -> str:
         views = self.front_views(state)
-        return self.page("index.html", "hn/index.html", page_title=self.t["hn_title"],
-                         description=self.t["hn_description"], section="hn", intro=self.t["hn_intro"],
+        return self.page("index.html", "index.html", page_title=self.t["hn_title"],
+                         description=self.t["hn_description"], section="hn",
                          stories=views, chips=topic_chips(views, self.lang))
 
     def hn_day(self, record: dict, older: str | None, newer: str | None) -> str:
@@ -303,7 +302,7 @@ class Site:
         return self.page("index.html", f"archive/{day}.html",
                          page_title=self.t["hn_day_title"].format(day=self.label(day)),
                          description=self.t["hn_description"], section="hn", is_day_page=True,
-                         intro=self.t["hn_day_intro"].format(day=self.label(day)),
+                         date=self.label(day),
                          stories=views, chips=topic_chips(views, self.lang),
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))
@@ -311,7 +310,7 @@ class Site:
     def hn_days(self, listing: list[dict]) -> str:
         return self.page("archive.html", "archive/index.html", page_title=self.t["hn_days_title"],
                          description=self.t["hn_description"], section="hn",
-                         intro=self.t["hn_days_intro"].format(n=config.HISTORY_DAYS), days=listing)
+                         days=listing)
 
     # --- Wikipedia ------------------------------------------------------------
 
@@ -325,41 +324,14 @@ class Site:
             (folded if hidden else shown).append(wiki_view(article, self.lang))
         folded.sort(key=lambda a: -a.get("views", 0))
         fold_label = config.WIKI_FOLD_LABEL.get(self.lang, "")
-        intro = self.t["wiki_intro"].format(day=self.label(day)) if day else self.t["wiki_intro_none"]
         # The two languages list different articles, so the switch always goes to the other latest list.
         return self.page("wikipedia.html", path, switch_path="wikipedia/index.html",
                          page_title=self.t["wiki_title"] + (f", {self.label(day)}" if day else ""),
-                         description=self.t["wiki_description"], section="wikipedia", intro=intro,
+                         description=self.t["wiki_description"], section="wikipedia", date=self.label(day),
                          day=day, articles=shown, folded=folded,
                          fold_summary=self.t["fold_summary"].format(label=fold_label, n=len(folded)),
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))
-
-    # --- Front page: a bit of everything ----------------------------------------
-
-    def home(self, state: dict, local: set[str] = frozenset()) -> str:
-        stories = self.front_views(state)
-        wiki = state.get("wikipedia" if self.lang == "en" else f"wikipedia_{self.lang}", {})
-        wiki_record = wiki[max(wiki)] if wiki else None
-        reads = [wiki_view(a, self.lang) for a in (wiki_record or {}).get("articles", [])
-                 if not (a.get("folded") or wikitop.folded(a, self.lang))]
-        days = state.get("today", {})
-        items, _ = today_view(days[max(days)] if days else {}, self.lang, local)
-        pictures = sorted((i for i in items if i["kind"] in config.HOME_PICTURES and (i.get("image") or i.get("local_image"))),
-                          key=lambda i: config.HOME_PICTURES.index(i["kind"]))
-        extras = [i for i in items if i["kind"] in ("word", "history", "chess")]
-        for item in extras:
-            if item["kind"] == "word":
-                item["line"] = item["senses"][0]["definitions"][0] if item.get("senses") else ""
-            elif item["kind"] == "chess":
-                item["line"] = " · ".join(str(m) for m in item["meta"])
-            else:
-                item["line"] = ""
-        return self.page("home.html", "index.html", page_title=self.t["home_title"],
-                         description=self.t["home_description"], section="home", intro=self.t["home_intro"],
-                         stories=stories[:config.HOME_STORIES], story_count=len(stories),
-                         reads=reads[:config.HOME_WIKI], wiki_day=self.label(wiki_record["day"]) if wiki_record else None,
-                         pictures=pictures, extras=extras)
 
     # --- Today ----------------------------------------------------------------
 
@@ -369,7 +341,7 @@ class Site:
         items, untranslated = today_view(record or {}, self.lang, local)
         return self.page("today.html", path, page_title=self.t["today_title"] + (f", {self.label(day)}" if day else ""),
                          description=self.t["today_description"], section="today",
-                         intro=self.t["today_intro"].format(day=self.label(day)) if day else self.t["today_none"],
+                         date=self.label(day),
                          items=items, untranslated=untranslated and self.lang != "en",
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))
@@ -416,10 +388,7 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
         out = site_dir if lang == "en" else site_dir / lang
         for sub in ("archive", "wikipedia", "today"):
             (out / sub).mkdir(parents=True, exist_ok=True)
-        local = {p.name for p in (site_dir / "today" / "media").glob("*.jpg")}
-        (out / "hn").mkdir(parents=True, exist_ok=True)
-        (out / "index.html").write_text(site.home(state, local))
-        (out / "hn" / "index.html").write_text(site.front_page(state))
+        (out / "index.html").write_text(site.front_page(state))
         (out / "feed.xml").write_text(feed.build(site.front_views(state), now, lang))
         (out / "manifest.webmanifest").write_text(manifest(lang))
         (out / "about.html").write_text(site.about())
@@ -447,6 +416,7 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
 
         # Today, newest first. index.html shows the latest day.
         days = state.get("today", {})
+        local = {p.name for p in (site_dir / "today" / "media").glob("*.jpg")}
         today_days = sorted(days, reverse=True)
         for i, day in enumerate(today_days):
             newer = today_days[i - 1] if i > 0 else None

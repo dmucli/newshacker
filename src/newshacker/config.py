@@ -75,10 +75,6 @@ WIKI_SUMMARY_MAX_WORDS = 160
 # Today tab (see SPEC.md section 12): seven daily features from free public sources.
 TODAY_NOTE_WORDS = {"other": (35, 100), "history": (35, 120)}   # a little looser than the prompt asks
 TODAY_NOTE_TRIES = 2            # calls per day for a section's note before giving up on it
-# Front page (site/index.html): a bit of everything, each part linking to its full tab.
-HOME_STORIES = 5                # top Hacker News stories
-HOME_WIKI = 3                   # most-read Wikipedia articles
-HOME_PICTURES = ("art", "space", "nature", "chart")   # Today pictures shown as tiles, in this order
 
 # French edition (site/fr/). Hacker News summaries are translated from the English;
 # the Wikipedia tab is French Wikipedia's own most-read list, written in French.
