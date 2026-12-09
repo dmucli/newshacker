@@ -39,8 +39,10 @@ def test_site_has_day_pages_and_links(tmp_path):
     assert 'href="2025-12-09.html"' in listing and 'href="2025-12-08.html"' in listing
     older = (site / "archive" / "2025-12-08.html").read_text()
     assert 'href="2025-12-09.html"' in older and "Monday 8 December 2025" in older
-    assert 'href="../hn/index.html"' in listing   # back to the front page now
-    assert 'href="../archive/index.html"' in (site / "hn" / "index.html").read_text()
+    assert 'href="../index.html"' in listing   # back to the front page now
+    assert "Monday 8 December 2025" in older and "Every story on the front page" not in older
+    front = (site / "index.html").read_text()
+    assert 'href="archive/index.html"' in front and "The Hacker News front page right now" not in front
 
 
 def test_only_last_seven_days_are_kept(tmp_path):

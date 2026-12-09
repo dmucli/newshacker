@@ -310,15 +310,9 @@ Writing. One Opus call per day writes the notes for space, nature, art and histo
 
 Cost: about $0.05 to $0.10 a day. Days kept: 7, like the other tabs.
 
-## 13. Front page (v0.8)
+## 13. Simpler pages, artwork saved on the site (v0.8)
 
-Decided on 9 December 2026: the site opens on a page with a bit of everything, and Hacker News moves to its own tab (`hn/index.html`; the history stays in `archive/`). The front page (`templates/home.html`) shows:
-
-- Hacker News: the top 5 stories, headline and first paragraph, linking to the full summary on the Hacker News tab.
-- Today: the artwork large, then the space picture, nature photo and chart as tiles; then the 1926 front page, the word and the chess puzzle as one line each. Each links to its place on the Today tab.
-- Wikipedia: the top 3 most-read articles (folded ones left out) with the reason in one line.
-
-Nothing on it costs extra: it reuses what the other tabs already have. Counts and tile order are in `config.py` (`HOME_STORIES`, `HOME_WIKI`, `HOME_PICTURES`).
+On 9 December 2026 a mixed front page was tried and then removed: the site opens on Hacker News again. The sentence under each tab's name ("The Hacker News front page right now", "Wikipedia's most-read articles on...") is gone; pages for a given day show the date alone. The footer keeps only the "How this works" link.
 
 The update downloads the artwork and the site serves its own copy (`today/media/`; the works are public domain). The first live runs showed that the Art Institute of Chicago's image server refuses both other sites and GitHub's servers (403), so the artwork now comes from the Cleveland Museum of Art, whose open-access pictures are CC0. Chicago stays as a fallback. If a download fails, the page uses the museum's address.
 

@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {% block subnav %}
-<div class="subnav"><p>{{ intro }}</p></div>
+{% if date %}<div class="subnav"><p>{{ date }}</p></div>{% endif %}
 {% endblock %}
 
 {% block content %}

@@ -111,16 +111,13 @@ def test_french_pages(http, tmp_path):
     now = datetime(2026, 12, 8, 10, tzinfo=timezone.utc).timestamp()
     render.write_site(data, now=now, site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
 
-    fr = (tmp_path / "site" / "fr" / "hn" / "index.html").read_text()
+    fr = (tmp_path / "site" / "fr" / "index.html").read_text()
     assert '<html lang="fr">' in fr and FR_ARTICLE["headline"] in fr
     assert 'href="https://fr.wikipedia.org/wiki/Rust_(langage)"' in fr
     assert "Article non accessible (paywall ou accès bloqué)" in fr
-    assert 'class="lang-switch" href="../../hn/index.html"' in fr
-    en = (tmp_path / "site" / "hn" / "index.html").read_text()
-    assert 'class="lang-switch" href="../fr/hn/index.html"' in en and FR_ARTICLE["headline"] not in en
-    home_fr = (tmp_path / "site" / "fr" / "index.html").read_text()
-    assert 'class="lang-switch" href="../index.html"' in home_fr and FR_ARTICLE["headline"] in home_fr
-    assert 'class="lang-switch" href="fr/index.html"' in (tmp_path / "site" / "index.html").read_text()
+    assert 'class="lang-switch" href="../index.html"' in fr
+    en = (tmp_path / "site" / "index.html").read_text()
+    assert 'class="lang-switch" href="fr/index.html"' in en and FR_ARTICLE["headline"] not in en
 
     wiki_fr = (tmp_path / "site" / "fr" / "wikipedia" / "2026-12-07.html").read_text()
     assert "lundi 7 décembre 2026" in wiki_fr and 'href="../../wikipedia/index.html"' in wiki_fr

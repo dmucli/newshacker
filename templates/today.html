@@ -1,10 +1,11 @@
 {% extends "base.html" %}
 
 {% block subnav %}
-<div class="subnav"><p>{{ intro }}</p></div>
+{% if date %}<div class="subnav"><p>{{ date }}</p></div>{% endif %}
 {% endblock %}
 
 {% block content %}
+{% if not items %}<p class="note">{{ t.today_none }}</p>{% endif %}
 {% if untranslated %}<p class="note">{{ t.untranslated_note }}</p>{% endif %}
 {% for item in items %}
 <article class="card today-item {{ item.kind }}" id="{{ item.kind }}">

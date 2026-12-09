@@ -20,8 +20,6 @@ STRINGS = {
         "sections": "Sections",
         "updated": "Updated",
         "switch_label": "Lire en français", "switch_short": "FR", "switch_lang": "fr",
-        "footer": "Summaries are written by Claude and checked automatically. Nobody reviews them before "
-                  "they go up, so check the original before relying on a detail.",
         "how": "How this works",
         "rss": "RSS feed", "keys_hint": "Press ? for keyboard shortcuts.",
         "keys_title": "Keyboard shortcuts",
@@ -35,14 +33,11 @@ STRINGS = {
         # Hacker News
         "hn_title": "newshacker: Hacker News in plain English",
         "hn_description": "The Hacker News front page, summarized in plain English, with technical terms explained.",
-        "hn_intro": "The Hacker News front page right now.",
         "topics": {"ai": "AI", "programming": "Programming", "security": "Security", "science": "Science",
                    "hardware": "Hardware", "business": "Business", "policy": "Policy & law", "culture": "Culture"},
         "all_topics": "All", "filter_label": "Filter by topic",
         "hn_day_title": "newshacker: Hacker News, {day}",
-        "hn_day_intro": "Every story on the front page on {day} (UTC), best-ranked first.",
         "hn_days_title": "newshacker: Hacker News, past days",
-        "hn_days_intro": "The last {n} days of the Hacker News front page.",
         "all_days": "All days", "past_days": "Past 7 days", "front_now": "Front page now",
         "stories": "stories", "no_days": "No past days yet.", "other_days": "Other days",
         "new": "New", "points": "points", "comments_on_hn": "{n} comments on HN",
@@ -62,8 +57,6 @@ STRINGS = {
         # Wikipedia
         "wiki_title": "newshacker: Wikipedia's most read",
         "wiki_description": "Why people read these Wikipedia articles yesterday, explained in plain English.",
-        "wiki_intro": "Wikipedia's most-read articles on {day}, and why people looked them up.",
-        "wiki_intro_none": "Wikipedia's most-read articles of the previous day, and why people looked them up.",
         "views": "views", "likely": "Likely reason", "unclear": "No clear reason", "sources": "Sources",
         "no_explanation": "No explanation", "coming": "Explanation coming in the next update.",
         "not_ready": "The list for the latest day isn't ready yet. Wikipedia publishes it a few hours "
@@ -72,21 +65,11 @@ STRINGS = {
         "spark_label": "Views per day over {days} days: {first} on the first day, {last} on the last, peak {peak}",
         "fold_note": "Hidden by default because these pages often fill half the list. "
                      "Listed by views, without an explanation.",
-        # Front page
-        "tab_home": "Front page",
-        "home_title": "newshacker: the day in plain English",
-        "home_description": "Tech news, what the world is reading on Wikipedia, and things to look at, "
-                            "explained in plain English.",
-        "home_intro": "A bit of everything: the top of Hacker News, today's pictures and puzzle, and what "
-                      "the world read on Wikipedia.",
-        "home_all_hn": "All {n} stories", "home_all_today": "All seven", "home_all_wiki": "Top 10",
-        "home_wiki": "Most read on Wikipedia",
         # Today
         "tab_today": "Today",
         "today_title": "newshacker: today",
         "today_description": "A space picture, a chart, a nature photo, an artwork, a front page from 100 years ago, "
                              "a word and a chess puzzle, every day.",
-        "today_intro": "Seven things to look at on {day}, from public collections. A new set every day (UTC).",
         "today_none": "Nothing here yet. The first update after midnight UTC fills this page.",
         "kicker": {"space": "Space picture of the day", "chart": "Chart of the day", "nature": "Nature photo of the day",
                    "art": "Artwork of the day", "history": "100 years ago today", "word": "Word of the day",
@@ -116,8 +99,6 @@ STRINGS = {
         "sections": "Rubriques",
         "updated": "Mis à jour",
         "switch_label": "Read in English", "switch_short": "EN", "switch_lang": "en",
-        "footer": "Les résumés sont écrits par Claude, en anglais puis traduits, et vérifiés automatiquement. "
-                  "Personne ne les relit avant publication : vérifiez l'original avant de vous fier à un détail.",
         "how": "Comment ça marche",
         "rss": "Flux RSS", "keys_hint": "Tapez ? pour les raccourcis clavier.",
         "keys_title": "Raccourcis clavier",
@@ -131,14 +112,11 @@ STRINGS = {
         # Hacker News
         "hn_title": "newshacker : Hacker News expliqué simplement",
         "hn_description": "La une de Hacker News résumée en français, avec les termes techniques expliqués.",
-        "hn_intro": "La une de Hacker News en ce moment.",
         "topics": {"ai": "IA", "programming": "Programmation", "security": "Sécurité", "science": "Sciences",
                    "hardware": "Matériel", "business": "Économie", "policy": "Droit et politique", "culture": "Culture"},
         "all_topics": "Tout", "filter_label": "Filtrer par sujet",
         "hn_day_title": "newshacker : Hacker News, {day}",
-        "hn_day_intro": "Tous les articles passés en une le {day} (UTC), les mieux classés d'abord.",
         "hn_days_title": "newshacker : Hacker News, jours précédents",
-        "hn_days_intro": "Les {n} derniers jours de la une de Hacker News.",
         "all_days": "Tous les jours", "past_days": "7 derniers jours", "front_now": "La une maintenant",
         "stories": "articles", "no_days": "Pas encore de jours précédents.", "other_days": "Autres jours",
         "new": "Nouveau", "points": "points", "comments_on_hn": "{n} commentaires sur HN",
@@ -158,8 +136,6 @@ STRINGS = {
         # Wikipedia
         "wiki_title": "newshacker : les articles les plus lus de Wikipédia",
         "wiki_description": "Pourquoi ces articles de Wikipédia en français ont été lus hier, expliqué simplement.",
-        "wiki_intro": "Les articles les plus lus de Wikipédia en français le {day}, et pourquoi.",
-        "wiki_intro_none": "Les articles les plus lus de Wikipédia en français la veille, et pourquoi.",
         "views": "vues", "likely": "Raison probable", "unclear": "Pas de raison claire", "sources": "Sources",
         "no_explanation": "Pas d'explication", "coming": "Explication à la prochaine mise à jour.",
         "not_ready": "La liste de la veille n'est pas encore prête. Wikipédia la publie quelques heures "
@@ -168,22 +144,11 @@ STRINGS = {
         "spark_label": "Vues par jour sur {days} jours : {first} le premier jour, {last} le dernier, pic à {peak}",
         "fold_note": "Masqués par défaut, car ces pages occupent souvent la moitié de la liste. "
                      "Classés par vues, sans explication.",
-        # Front page
-        "tab_home": "À la une",
-        "home_title": "newshacker : la journée expliquée simplement",
-        "home_description": "L'actualité tech, ce que le monde lit sur Wikipédia et des choses à découvrir, "
-                            "expliqués simplement.",
-        "home_intro": "Un peu de tout : le haut de Hacker News, les images et le problème du jour, et ce que "
-                      "les lecteurs de Wikipédia ont consulté.",
-        "home_all_hn": "Les {n} articles", "home_all_today": "Les sept", "home_all_wiki": "Le top 10",
-        "home_wiki": "Les plus lus sur Wikipédia",
         # Today
         "tab_today": "Aujourd'hui",
         "today_title": "newshacker : aujourd'hui",
         "today_description": "Une image de l'espace, un graphique, une photo de nature, une œuvre, une une d'il y a "
                              "cent ans, un mot anglais et un problème d'échecs, chaque jour.",
-        "today_intro": "Sept choses à découvrir le {day}, tirées de collections publiques. Une nouvelle sélection "
-                       "chaque jour (UTC).",
         "today_none": "Rien pour l'instant. La première mise à jour après minuit UTC remplit cette page.",
         "kicker": {"space": "L'image de l'espace", "chart": "Le graphique du jour", "nature": "La photo nature du jour",
                    "art": "L'œuvre du jour", "history": "Il y a 100 ans", "word": "Le mot anglais du jour",
