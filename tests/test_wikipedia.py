@@ -183,6 +183,23 @@ def test_run_step_once_per_day_and_page(tmp_path, monkeypatch):
     assert "How the writing is checked" in (tmp_path / "site" / "about.html").read_text()
 
 
+def test_falls_back_to_the_day_before_when_yesterday_is_not_out(monkeypatch):
+    # Run at 01:00 UTC on the 9th: the list for the 8th is not out yet, the 7th is.
+    monkeypatch.setattr(wikitop, "latest_day", lambda now=None: "2026-12-08")
+    data = {"stories": {}, "front_page": [], "spend_usd": {}}
+    claude = FakeResearcher([response([publish_block(dict(GOOD))], searches=0),
+                             response([publish_block(dict(GOOD, headline="Comet passes closest to Earth",
+                                                          confidence="likely", sources=[]))], searches=0)])
+    app.run_wikipedia(wiki_http(), Summarizer(claude, Budget(data["spend_usd"])), data)
+    assert list(data["wikipedia"]) == [DAY]
+    assert all("summary" in a for a in data["wikipedia"][DAY]["articles"])
+
+    # Next run, still before the 8th is out: the 7th is already done, nothing to pay for.
+    again = FakeResearcher([])
+    app.run_wikipedia(wiki_http(), Summarizer(again, Budget(data["spend_usd"])), data)
+    assert again.requests == [] and list(data["wikipedia"]) == [DAY]
+
+
 def test_wikipedia_history_keeps_seven_days(monkeypatch):
     data = {"stories": {}, "front_page": [], "spend_usd": {},
             "wikipedia": {f"2026-11-{d:02d}": {"day": f"2026-11-{d:02d}", "articles": []} for d in range(1, 11)}}

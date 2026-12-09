@@ -13,6 +13,7 @@ import json
 import sys
 import time
 from dataclasses import asdict
+from datetime import date, timedelta
 
 import anthropic
 import httpx
@@ -243,9 +244,15 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
     """Explain yesterday's most-read Wikipedia articles, once. Returns True if the budget ran out."""
     days = data.setdefault("wikipedia" if lang == "en" else f"wikipedia_{lang}", {})
     name = "Wikipedia" if lang == "en" else f"Wikipedia ({lang})"
-    day = wikitop.latest_day(now)
-    record = days.get(day)
-    if record is None:
+    latest = wikitop.latest_day(now)
+    # Wikimedia publishes a day's list a few hours after midnight UTC. Until then,
+    # fall back to the day before so the page never lags two days behind.
+    day_before = (date.fromisoformat(latest) - timedelta(days=1)).isoformat()
+    record = None
+    for day in (latest, day_before):
+        record = days.get(day)
+        if record is not None:
+            break
         try:
             picked = wikitop.pick(http, day, lang=lang)
         except httpx.HTTPError as error:
@@ -253,10 +260,12 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
                       if isinstance(error, httpx.HTTPStatusError) else type(error).__name__)
             log(f"{name}: could not load the list ({detail}), will retry next run")
             return False
-        if picked is None:
-            log(f"{name}: the list for {day} is not published yet")
-            return False
-        record = days[day] = {"day": day, "articles": picked}
+        if picked is not None:
+            record = days[day] = {"day": day, "articles": picked}
+            break
+        log(f"{name}: the list for {day} is not published yet")
+    if record is None:
+        return False
     todo = [a for a in record["articles"] if "summary" not in a and not a.get("failed")]
     if todo:
         log(f"\n{name}, {day}: {len(todo)} articles to explain")
