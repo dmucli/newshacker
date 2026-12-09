@@ -5,7 +5,7 @@
 {% endblock %}
 
 {% block content %}
-{% if not articles %}
+{% if not articles and not folded %}
 <p class="note">{{ t.not_ready }}</p>
 {% endif %}
 {% for a in articles %}
@@ -28,6 +28,18 @@
   {% endif %}
 </article>
 {% endfor %}
+
+{% if folded %}
+<details class="folded">
+  <summary>{{ fold_summary }}</summary>
+  <p class="note">{{ t.fold_note }}</p>
+  <ul>
+  {% for a in folded %}
+    <li><a href="{{ a.url }}">{{ a.title }}</a> <span class="meta">{{ a.views_label }} {{ t.views }}{% if a.description %} · {{ a.description }}{% endif %}</span>{% if a.summary %}<br><span class="folded-why">{{ a.summary.headline }}.</span>{% endif %}</li>
+  {% endfor %}
+  </ul>
+</details>
+{% endif %}
 
 {% if previous_day or next_day %}
 <nav class="pager" aria-label="{{ t.other_days }}">

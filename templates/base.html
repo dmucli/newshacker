@@ -104,6 +104,12 @@
   details > summary::before { content: "▸"; display: inline-block; width: 1em; transition: transform .15s; }
   details[open] > summary::before { transform: rotate(90deg); }
   details.more[open] > summary { display: none; }
+  details.folded { margin: 1.2rem 0 .5rem; }
+  details.folded .note { margin: .5rem 0 .3rem; }
+  details.folded ul { margin: .3rem 0 0; padding-left: 1.1rem; }
+  details.folded li { margin: .45rem 0; line-height: 1.4; }
+  details.folded .meta { margin: 0; }
+  details.folded .folded-why { font-size: .9rem; color: var(--muted); }
   .discussion { margin: .6rem 0 .2rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--line); font-size: .95rem; }
   .discussion h3 { font: 700 .7rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: .8rem 0 .25rem; }
   .discussion ul { margin: 0 0 .5rem; padding-left: 1.1rem; }
