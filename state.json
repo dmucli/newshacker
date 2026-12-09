@@ -4,36 +4,36 @@
   50818663,
   50810966,
   50780575,
-  50819142,
+  50783705,
   50809071,
+  50819142,
   50813672,
   50771154,
-  50810899,
-  50813095,
+  50814216,
   50818230,
-  50784426,
+  50813095,
+  50810899,
   50812260,
-  50773150,
-  50820041,
   50813949,
+  50773150,
   50806994,
-  50783705,
+  50784426,
+  50758002,
   50808749,
-  50814250,
-  50818260,
   50788503,
+  50818260,
+  50814250,
   50782476,
-  50804628,
   50753473,
+  50804628,
   50810109,
   50810573,
   50800730,
-  50811208,
-  50745221
+  50811208
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
-  "2026-12-09": 4.406678
+  "2026-12-09": 4.730087
  },
  "stories": {
   "50729107": {
@@ -219,7 +219,7 @@
    "article_status": "unavailable",
    "best_rank": 24,
    "by": "gmays",
-   "comments": 1,
+   "comments": 3,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -239,12 +239,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50753473",
    "id": 50753473,
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 14,
+   "score": 21,
    "summary": {
     "article_type": "paper",
     "headline": "Tiny flaws let eggshells resist outside pressure but break from inside",
@@ -263,7 +263,107 @@
    },
    "time": 1796337352,
    "title": "Cracking the code: How eggshells balance being protective yet breakable",
+   "topics": [
+    "science"
+   ],
    "url": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable"
+  },
+  "50758002": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "threeme3",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un projet de norme réunit deux certificats dans un seul fichier pour l'ère post-quantique",
+     "links": [
+      {
+       "text": "IETF",
+       "title": "Internet Engineering Task Force",
+       "url": "https://fr.wikipedia.org/wiki/Internet_Engineering_Task_Force"
+      },
+      {
+       "text": "cryptographie post-quantique",
+       "title": "Cryptographie post-quantique",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_post-quantique"
+      },
+      {
+       "text": "RSA",
+       "title": "Chiffrement RSA",
+       "url": "https://fr.wikipedia.org/wiki/Chiffrement_RSA"
+      },
+      {
+       "text": "Merkle Tree",
+       "title": "Arbre de Merkle",
+       "url": "https://fr.wikipedia.org/wiki/Arbre_de_Merkle"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un nouveau projet de norme déposé à l'IETF, l'organisme qui définit les protocoles d'internet, permettrait à un certificat de sécurité d'en contenir un second, émis par une autre autorité. L'auteur du blog Unmitigated Risk présente la proposition dans un billet. Ses auteurs sont David Benjamin, Corey Bonnell, John Gray et Mike Ounsworth.",
+      "Le projet, intitulé Embedded Alternate Issuer Certificates, a été surnommé « Turducken » pendant sa conception. Il vise à faciliter le passage à la cryptographie post-quantique, un chiffrement conçu pour résister aux futurs ordinateurs quantiques. Les anciens clients vérifieraient un certificat classique signé avec RSA ou des courbes elliptiques. Les clients plus récents reconstitueraient un Merkle Tree Certificate intégré, un format post-quantique compact, et vérifieraient celui-ci à la place.",
+      "Les deux certificats couvrent le même nom de site et la même clé de serveur. L'objectif est d'aider les nombreuses applications qui ne peuvent charger qu'un seul fichier de certificat. Les exploitants n'auraient ainsi pas à attendre les mises à jour des éditeurs. Selon l'auteur, les données supplémentaires peuvent ralentir les connexions et le format est censé être temporaire.",
+      "Le projet est une soumission individuelle, à sa version 01."
+     ],
+     "problems": [],
+     "source": "079ccfd4e8cd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50758002",
+   "id": 50758002,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Peacock_Plumage.jpg/1280px-Peacock_Plumage.jpg",
+   "last_seen": 1796828138.1988063,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 4,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Draft standard packs two certificates into one file for post-quantum shift",
+    "links": [
+     {
+      "text": "IETF",
+      "title": "Internet Engineering Task Force",
+      "url": "https://en.wikipedia.org/wiki/Internet_Engineering_Task_Force"
+     },
+     {
+      "text": "post-quantum cryptography",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     },
+     {
+      "text": "RSA",
+      "title": "RSA cryptosystem",
+      "url": "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+     },
+     {
+      "text": "Merkle Tree",
+      "title": "Merkle tree",
+      "url": "https://en.wikipedia.org/wiki/Merkle_tree"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A new draft standard at the IETF, the body that sets internet protocols, would let one security certificate carry a second one from a different issuer. The author of the blog Unmitigated Risk describes the proposal in a post. Its authors are David Benjamin, Corey Bonnell, John Gray and Mike Ounsworth.",
+     "The draft, titled Embedded Alternate Issuer Certificates, was nicknamed the Turducken during development. It aims to ease the move to post-quantum cryptography, encryption meant to resist future quantum computers. Older clients would check a classical certificate signed with RSA or elliptic curves. Newer clients would rebuild an embedded Merkle Tree Certificate, a compact post-quantum format, and check that instead.",
+     "Both certificates cover the same website name and server key. The point is to help the many applications that can load only one certificate file, so operators need not wait for vendor updates. The author says the extra data can slow connections and that the format is meant to be temporary.",
+     "The draft is an individual submission at version 01."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796372746,
+   "title": "Why put a certificate inside a certificate?",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://unmitigatedrisk.com/2026/12/why-put-a-certificate-inside-a-certificate/"
   },
   "50765356": {
    "article_status": "full",
@@ -431,7 +531,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "tech234a",
-   "comments": 38,
+   "comments": 42,
    "discussion": {
     "additions": [
      "Chrome checks a signed configuration file, called a seed, that controls which experiments and features a browser gets. Until November 21, that check used a single P-256 key.",
@@ -523,12 +623,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50771154",
    "id": 50771154,
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": "x",
    "read_via_url": "https://twitter.com/paulmillr/status/2129049156719427881",
    "reader_version": 2,
-   "score": 175,
+   "score": 192,
    "summary": {
     "article_type": "other",
     "headline": "Chrome update switched config signing to hybrid post-quantum scheme, developer says",
@@ -563,13 +663,17 @@
    },
    "time": 1796455602,
    "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+   "topics": [
+    "programming",
+    "security"
+   ],
    "url": "https://twitter.com/paulmillr/status/2129049156719427881"
   },
   "50773150": {
    "article_status": "full",
    "best_rank": 9,
    "by": "Brajeshwar",
-   "comments": 192,
+   "comments": 210,
    "discussion": {
     "additions": [
      "A commenter who says they are a biologist explains that resistance genes can spread between bacteria by swapping small pieces of DNA. Such genes may have existed in nature long before modern use.",
@@ -636,12 +740,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50773150",
    "id": 50773150,
    "image": "https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 203,
+   "score": 213,
    "summary": {
     "article_type": "opinion",
     "headline": "Big drug companies left antibiotics over science, money and regulation, essay says",
@@ -666,6 +770,10 @@
    },
    "time": 1796476258,
    "title": "Why did big pharmaceutical companies abandon antibiotics?",
+   "topics": [
+    "science",
+    "business"
+   ],
    "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies"
   },
   "50773985": {
@@ -1088,7 +1196,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "azhenley",
-   "comments": 26,
+   "comments": 41,
    "discussion": {
     "additions": [
      "A commenter explains shaders with a line-drawing example. A normal drawing routine moves step by step along a line, while a shader asks, for each pixel, whether it lies on the line.",
@@ -1167,12 +1275,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50780575",
    "id": 50780575,
    "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 136,
+   "score": 198,
    "summary": {
     "article_type": "tutorial",
     "headline": "Tutorial ranks shader math in ten levels of difficulty",
@@ -1207,13 +1315,17 @@
    },
    "time": 1796527229,
    "title": "The 10 Levels of Shader Math",
+   "topics": [
+    "programming",
+    "science"
+   ],
    "url": "https://fragcoord.xyz/t/tf1bv2g5"
   },
   "50782476": {
    "article_status": "full",
    "best_rank": 23,
    "by": "bryanrasmussen",
-   "comments": 24,
+   "comments": 26,
    "discussion": {
     "additions": [
      "A commenter who says they have visited a Tokyo gem and mineral show reports that local sellers kept their best specimens for Tokyo buyers.",
@@ -1306,12 +1418,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50782476",
    "id": 50782476,
    "image": "https://cdn.japan-forward.com/wp-content/uploads/2026/05/RAK62IT72ZLZBFUSF53CQ2FJVE.webp",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 92,
+   "score": 105,
    "summary": {
     "article_type": "news",
     "headline": "Lapis lazuli confirmed in Japan for the first time",
@@ -1346,6 +1458,10 @@
    },
    "time": 1796550205,
    "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+   "topics": [
+    "science",
+    "culture"
+   ],
    "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/"
   },
   "50782864": {
@@ -1475,9 +1591,9 @@
   },
   "50783705": {
    "article_status": "full",
-   "best_rank": 14,
+   "best_rank": 5,
    "by": "Bluestein",
-   "comments": 2,
+   "comments": 7,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -1513,12 +1629,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50783705",
    "id": 50783705,
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 7,
+   "score": 35,
    "summary": {
     "article_type": "other",
     "headline": "Declassified CIA paper describes spying on Soviet radars via the moon",
@@ -1553,13 +1669,17 @@
    },
    "time": 1796564190,
    "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+   "topics": [
+    "security",
+    "science"
+   ],
    "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf"
   },
   "50784426": {
    "article_status": "full",
    "best_rank": 12,
    "by": "jonotime",
-   "comments": 11,
+   "comments": 14,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -1595,12 +1715,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50784426",
    "id": 50784426,
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 16,
+   "score": 24,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer defends using AI to send bug reports to open source projects",
@@ -1635,13 +1755,17 @@
    },
    "time": 1796570045,
    "title": "Confessions of a Good Samaritan Coder",
+   "topics": [
+    "ai",
+    "programming"
+   ],
    "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/"
   },
   "50788503": {
    "article_status": "full",
-   "best_rank": 22,
+   "best_rank": 21,
    "by": "zdw",
-   "comments": 31,
+   "comments": 35,
    "discussion": {
     "additions": [
      "A commenter notes that the NSA guidance applies to National Security Systems, not all users, and that it does not mention secp256k1, the curve used by Bitcoin.",
@@ -1741,12 +1865,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50788503",
    "id": 50788503,
    "image": "https://www.johndcook.com/blog/wp-content/uploads/2022/05/twittercard.png",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 82,
+   "score": 96,
    "summary": {
     "article_type": "opinion",
     "headline": "Blog post weighs Ed448 as an alternative to the NSA's P-384 curve",
@@ -1786,6 +1910,9 @@
    },
    "time": 1796595911,
    "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+   "topics": [
+    "security"
+   ],
    "url": "https://www.johndcook.com/blog/2026/12/06/ed448/"
   },
   "50796504": {
@@ -2276,7 +2403,7 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "Doubleguitars",
-   "comments": 263,
+   "comments": 267,
    "discussion": {
     "additions": [
      "A commenter who says they run a weather forum says scrapers and bots now take much more time to manage than before. They say outsourcing to Discord could save money and headaches.",
@@ -2356,12 +2483,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50800730",
    "id": 50800730,
    "image": "https://forum-en-cdn.warthunder.com/original/3X/9/7/977525253f01992531d87d4a3fcd86c895dc001b.png",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 175,
+   "score": 179,
    "summary": {
     "article_type": "release",
     "headline": "War Thunder developers will shut down the game's official forum",
@@ -2391,6 +2518,9 @@
    },
    "time": 1796677870,
    "title": "The War Thunder Forum Closure",
+   "topics": [
+    "culture"
+   ],
    "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315"
   },
   "50800830": {
@@ -2763,7 +2893,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "samclemens",
-   "comments": 73,
+   "comments": 81,
    "discussion": {
     "additions": [
      "A commenter who says they are a heavy daily AI user argues that an AI tutor could drill students for exams. They say they would have welcomed such a tutor as a student.",
@@ -2832,12 +2962,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804628",
    "id": 50804628,
    "image": "https://d181q449nqu6en.cloudfront.net/content/craft/articles/Tyson-Web-Preview.jpg",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 195,
+   "score": 205,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist questions the boom in online learning for adults",
@@ -2856,6 +2986,9 @@
    },
    "time": 1796707990,
    "title": "The New Autodidacts",
+   "topics": [
+    "culture"
+   ],
    "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts"
   },
   "50805459": {
@@ -2979,7 +3112,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "mpweiher",
-   "comments": 365,
+   "comments": 376,
    "discussion": {
     "additions": [
      "A commenter who says they run a local model on a 128GB Strix Halo machine reports performance close to a 2025 frontier model for their own work.",
@@ -3069,12 +3202,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
    "id": 50806994,
    "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 416,
+   "score": 432,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer finds local Qwen4 model nearly matches paid AI for coding",
@@ -3104,6 +3237,10 @@
    },
    "time": 1796730209,
    "title": "Local LLM development is here?",
+   "topics": [
+    "ai",
+    "programming"
+   ],
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
   },
   "50807349": {
@@ -3553,7 +3690,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "allanmacgregor",
-   "comments": 529,
+   "comments": 544,
    "discussion": {
     "additions": [
      "A commenter who says they have ADHD and recovered from burnout says creative work, such as making music, helps more than simply resting.",
@@ -3632,9 +3769,9 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50808749",
    "id": 50808749,
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
-   "score": 972,
+   "score": 1000,
    "summary": {
     "article_type": "other",
     "headline": "Developer says AI coding tools have left them burned out",
@@ -3662,6 +3799,10 @@
    },
    "time": 1796739902,
    "title": "Ask HN: I'm burned out",
+   "topics": [
+    "ai",
+    "business"
+   ],
    "url": null
   },
   "50809016": {
@@ -3717,7 +3858,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "encyclopedism",
-   "comments": 599,
+   "comments": 618,
    "discussion": {
     "additions": [
      "A commenter reports that the talk was about Claude, the AI model from Anthropic, rather than other AI systems, and that Knuth mentioned Copilot in a previous year's talk.",
@@ -3805,9 +3946,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50809071",
    "id": 50809071,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
-   "score": 936,
+   "score": 973,
    "summary": {
     "article_type": "other",
     "headline": "Donald Knuth says AI now rivals his best graduate student",
@@ -3835,6 +3976,10 @@
    },
    "time": 1796741333,
    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "topics": [
+    "ai",
+    "programming"
+   ],
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
   },
   "50809372": {
@@ -4018,7 +4163,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "sam",
-   "comments": 136,
+   "comments": 140,
    "discussion": {
     "additions": [
      "A commenter says fusion fuel supply is a hard problem. Deuterium-tritium fuel needs tritium, which is scarce, so plants would need to breed it from lithium.",
@@ -4102,9 +4247,9 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810109",
    "id": 50810109,
    "image": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria/cover.jpg",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
-   "score": 171,
+   "score": 176,
    "summary": {
     "article_type": "tutorial",
     "headline": "Interactive guide explains how fusion experiments are measured against the Lawson criteria",
@@ -4142,6 +4287,9 @@
    },
    "time": 1796745897,
    "title": "Plasma physics progress towards fusion energy",
+   "topics": [
+    "science"
+   ],
    "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria"
   },
   "50810194": {
@@ -4319,7 +4467,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "rafaelc",
-   "comments": 103,
+   "comments": 107,
    "discussion": {
     "additions": [
      "A commenter who says they used to fear dogs describes learning that movie scenes with angry dogs often show excited, playful ones. Exposure to dog body language, not trauma or repetition, changed their fear.",
@@ -4394,12 +4542,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810573",
    "id": 50810573,
    "image": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 293,
+   "score": 304,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist argues people seek stories to relearn life's deepest lessons",
@@ -4424,6 +4572,9 @@
    },
    "time": 1796747772,
    "title": "Life has seven secrets but I can only remember one at a time",
+   "topics": [
+    "culture"
+   ],
    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can"
   },
   "50810882": {
@@ -4569,7 +4720,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "vinhnx",
-   "comments": 172,
+   "comments": 180,
    "discussion": {
     "additions": [
      "A commenter says prompt caching, which bills repeated text at a lower rate, likely explains why token counts rise while spending stays flat.",
@@ -4646,12 +4797,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810899",
    "id": 50810899,
    "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 516,
+   "score": 537,
    "summary": {
     "article_type": "other",
     "headline": "OpenRouter says AI agents now use most tokens on its platform",
@@ -4686,13 +4837,17 @@
    },
    "time": 1796749216,
    "title": "State of AI, 2026",
+   "topics": [
+    "ai",
+    "business"
+   ],
    "url": "https://openrouter.ai/state-of-ai/2026"
   },
   "50810966": {
    "article_status": "full",
    "best_rank": 1,
    "by": "ollin",
-   "comments": 527,
+   "comments": 543,
    "discussion": {
     "additions": [
      "A commenter who runs a blind comparison site says Nano Banana 3 scored well against its earlier version, but Nano Banana Pro was rated lower on a separate test.",
@@ -4790,12 +4945,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50810966",
    "id": 50810966,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 1146,
+   "score": 1181,
    "summary": {
     "article_type": "release",
     "headline": "Google releases Nano Banana 3 image model with layer-based editing",
@@ -4835,6 +4990,9 @@
    },
    "time": 1796749435,
    "title": "Nano Banana 3",
+   "topics": [
+    "ai"
+   ],
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
   },
   "50811152": {
@@ -4932,33 +5090,33 @@
    "article_status": "full",
    "best_rank": 16,
    "by": "meetpateltech",
-   "comments": 195,
+   "comments": 205,
    "discussion": {
     "additions": [
-     "A commenter says number theory topics such as elliptic curve ranks and isogeny graphs were not blocked in their tests on one model. Another says a SHA256 hash research project was stopped on every try.",
-     "A commenter reports that a blake2b hash test led to a downgrade to an older model, Opus 4.8. Another says a web session test using words like attacker was blocked on OpenAI's tools.",
-     "A commenter quotes the UK AI Security Institute, which says the most capable open weight models trail the closed frontier on offensive cyber tasks by about 4 to 7 months. It says Kimi K3.1 Pro did not refuse any cyber tasks."
+     "A commenter who says they tested number theory and elliptic curve topics reports that Anthropic's Opus 5.5 model answered them without blocks. Others report blocks on hash function research and on reverse engineering malware.",
+     "A commenter quotes a UK government AI Security Institute report. It says open-weight models trail closed models by four to seven months on offensive cyber tasks. One open model did not refuse any tasks.",
+     "Several commenters say the rules are aimed at stopping rival countries from using Claude to speed up a suspected weakness in 256-bit elliptic curve cryptography. That weakness is a guess, not a public finding."
     ],
-    "comment_count": 66,
-    "comments_read": 41,
-    "disagreement": "One commenter argues the restriction is aimed at Chinese state actors and at stopping them from using Claude to speed up an elliptic curve cryptography break. Another commenter says that is a reasonable reason to restrict the work.",
+    "comment_count": 205,
+    "comments_read": 130,
+    "disagreement": "One commenter argues that a secret weakness would be found anyway by well-funded state teams, so the rules only hurt defenders. Another says that some commenters who claim blocks have not shown proof, and that the sandbagging claims lack evidence.",
     "links": [
      {
-      "label": "Cyber-Frost-35B, a modified open model shared as an uncensored cyber variant",
-      "url": "https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B"
+      "label": "1990s document on NSA slowing public cryptography research",
+      "url": "https://www.cryptome.org/0001/nsa-meyer.htm"
      },
      {
-      "label": "Earlier Hacker News thread on restricting LLM use for cryptography research",
+      "label": "Background on the Crypto Wars debate over encryption controls",
+      "url": "https://en.wikipedia.org/wiki/Crypto_Wars"
+     },
+     {
+      "label": "Earlier Hacker News thread criticizing limits on LLM cryptography research",
       "url": "https://news.ycombinator.com/item?id=50813672"
-     },
-     {
-      "label": "Hacker News thread on Kimi K3.1 Pro cyber ranges results",
-      "url": "https://news.ycombinator.com/item?id=50814050"
      }
     ],
-    "main_view": "Most commenters say Anthropic's new limits on cryptanalysis research, the study of breaking codes, will slow legitimate defenders and push researchers to open models. Several say the company is trying to stop rivals, not improve safety.",
+    "main_view": "Most commenters say the new Anthropic rules block or slow legitimate cryptography and math research, and they doubt the rules will stop attackers. Many read the limits as a way to protect government or company advantage rather than real safety.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -4966,29 +5124,29 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur dit que des sujets de théorie des nombres, comme le rang des courbes elliptiques et les graphes d'isogénies, n'ont pas été bloqués lors de ses tests sur un modèle. Un autre affirme qu'un projet de recherche sur le hachage SHA256 a été stoppé à chaque tentative.",
-      "Un commentateur rapporte qu'un test sur le hachage blake2b a entraîné un basculement vers un modèle plus ancien, Opus 4.8. Un autre indique qu'un test de session web employant des mots comme « attaquant » a été bloqué sur les outils d'OpenAI.",
-      "Un commentateur cite l'AI Security Institute britannique. Selon cet organisme, les modèles à poids ouverts les plus performants ont environ 4 à 7 mois de retard sur les modèles fermés les plus avancés pour les tâches de cyberattaque. Il précise que Kimi K3.1 Pro n'a refusé aucune tâche informatique offensive."
+      "Un commentateur, qui dit avoir testé des sujets de théorie des nombres et de courbes elliptiques, rapporte qu'Opus 5.5, le modèle d'Anthropic, y a répondu sans blocage. D'autres signalent des blocages sur la recherche en fonctions de hachage et sur la rétro-ingénierie de logiciels malveillants.",
+      "Un commentateur cite un rapport de l'AI Security Institute, un organisme du gouvernement britannique. Selon ce rapport, les modèles à poids ouverts ont quatre à sept mois de retard sur les modèles fermés pour les tâches de cyberattaque. Un modèle ouvert n'a refusé aucune tâche.",
+      "Plusieurs commentateurs affirment que les règles visent à empêcher des pays rivaux d'utiliser Claude pour accélérer l'exploitation d'une faiblesse supposée de la cryptographie sur courbes elliptiques à 256 bits. Cette faiblesse relève de la supposition, pas d'une découverte publique."
      ],
-     "disagreement": "Un commentateur soutient que la restriction vise des acteurs étatiques chinois. Il s'agirait de les empêcher d'utiliser Claude pour accélérer le cassage de la cryptographie sur les courbes elliptiques. Un autre juge que c'est une raison valable de restreindre ces travaux.",
+     "disagreement": "Un commentateur affirme qu'une faiblesse secrète serait de toute façon découverte par des équipes étatiques bien financées, si bien que les règles ne pénalisent que les défenseurs. Un autre dit que certains commentateurs qui signalent des blocages n'en ont pas apporté la preuve. Selon lui, les accusations de « sandbagging », le fait de brider volontairement les performances, manquent d'éléments.",
      "links": [
       {
-       "label": "Cyber-Frost-35B, un modèle ouvert modifié, diffusé comme variante cyber non censurée",
-       "url": "https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B"
+       "label": "Document des années 1990 sur le ralentissement de la recherche publique en cryptographie par la NSA",
+       "url": "https://www.cryptome.org/0001/nsa-meyer.htm"
       },
       {
-       "label": "Précédente discussion sur Hacker News sur la restriction des LLM pour la recherche en cryptographie",
+       "label": "Contexte sur la « guerre de la cryptographie », le débat sur le contrôle du chiffrement",
+       "url": "https://en.wikipedia.org/wiki/Crypto_Wars"
+      },
+      {
+       "label": "Ancienne discussion sur Hacker News critiquant les limites imposées aux LLM en recherche cryptographique",
        "url": "https://news.ycombinator.com/item?id=50813672"
-      },
-      {
-       "label": "Discussion sur Hacker News sur les résultats de Kimi K3.1 Pro sur des terrains d'entraînement cyber",
-       "url": "https://news.ycombinator.com/item?id=50814050"
       }
      ],
-     "main_view": "La plupart des commentateurs estiment que les nouvelles limites imposées par Anthropic à la recherche en cryptanalyse, l'étude du cassage des codes, vont freiner les défenseurs légitimes. Elles pousseront selon eux les chercheurs vers les modèles ouverts. Plusieurs affirment que l'entreprise cherche à bloquer ses concurrents, et non à renforcer la sécurité.",
+     "main_view": "La plupart des commentateurs estiment que les nouvelles règles d'Anthropic bloquent ou ralentissent des recherches légitimes en cryptographie et en mathématiques. Ils doutent qu'elles arrêtent les attaquants. Beaucoup y voient un moyen de protéger un avantage de l'État ou des entreprises, et non une mesure de sécurité réelle.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "3b72310ba2b8",
+     "source": "e74beab710e6",
      "unchecked": false
     },
     "summary": {
@@ -5020,12 +5178,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50811208",
    "id": 50811208,
    "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 202,
+   "score": 211,
    "summary": {
     "article_type": "release",
     "headline": "Anthropic bars Claude from helping break widely used cryptography",
@@ -5055,6 +5213,10 @@
    },
    "time": 1796750379,
    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "topics": [
+    "ai",
+    "security"
+   ],
    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
   },
   "50811663": {
@@ -5168,7 +5330,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "tosh",
-   "comments": 543,
+   "comments": 720,
    "discussion": {
     "additions": [
      "A commenter who says they worked for years automating IT tasks says AI adds unpredictable errors where automation was meant to remove them.",
@@ -5254,12 +5416,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50812260",
    "id": 50812260,
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": "x",
    "read_via_url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
    "reader_version": 2,
-   "score": 244,
+   "score": 295,
    "summary": {
     "article_type": "opinion",
     "headline": "John Carmack says he is curious about anti-AI motivations",
@@ -5288,6 +5450,10 @@
    },
    "time": 1796754327,
    "title": "I am curious about the anti-AI motivations",
+   "topics": [
+    "ai",
+    "culture"
+   ],
    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
   },
   "50812735": {
@@ -5413,7 +5579,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "lnivlac",
-   "comments": 106,
+   "comments": 109,
    "discussion": {
     "additions": [
      "A commenter says Niantic sold off its games business more than a year ago, and that the buyer may hold the rights to the game data.",
@@ -5501,12 +5667,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50813095",
    "id": 50813095,
    "image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 441,
+   "score": 456,
    "summary": {
     "article_type": "release",
     "headline": "Niantic Spatial introduces Vega, an AI model for mapping real places",
@@ -5536,13 +5702,16 @@
    },
    "time": 1796757550,
    "title": "Vega",
+   "topics": [
+    "ai"
+   ],
    "url": "https://www.nianticspatial.com/blog/vega"
   },
   "50813672": {
    "article_status": "full",
    "best_rank": 2,
    "by": "tptacek",
-   "comments": 159,
+   "comments": 168,
    "discussion": {
     "additions": [
      "The essay's author joined the thread and said the idea of limiting access to accredited researchers is among the parts he is least sure of. He said he does not want a rule that lets some people have crypto tools and others not.",
@@ -5616,12 +5785,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50813672",
    "id": 50813672,
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 399,
+   "score": 421,
    "summary": {
     "article_type": "opinion",
     "headline": "Cryptographer warns AI restrictions could cripple public cryptography research",
@@ -5656,13 +5825,17 @@
    },
    "time": 1796759850,
    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "topics": [
+    "ai",
+    "security"
+   ],
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
   },
   "50813949": {
    "article_status": "full",
    "best_rank": 12,
    "by": "beatstop",
-   "comments": 4,
+   "comments": 9,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -5704,12 +5877,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50813949",
    "id": 50813949,
    "image": "https://newcriterion.com/wp-content/uploads/2024/07/ottowagnerlinkewienzeile40majolikahaus-18230813612-scaled.jpg",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 22,
+   "score": 35,
    "summary": {
     "article_type": "opinion",
     "headline": "Architect traces Czech Cubism's roots to Bohemian Gothic and Baroque buildings",
@@ -5749,13 +5922,93 @@
    },
    "time": 1796761094,
    "title": "On Czech Cubist architecture",
+   "topics": [
+    "culture"
+   ],
    "url": "https://newcriterion.com/article/czech-please/"
+  },
+  "50814216": {
+   "article_status": "unavailable",
+   "best_rank": 10,
+   "by": "marjancek",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un ion piégé reproduit une chaleur de type Unruh sans accélérer",
+     "links": [
+      {
+       "text": "effet Unruh",
+       "title": "Effet Unruh",
+       "url": "https://fr.wikipedia.org/wiki/Effet_Unruh"
+      },
+      {
+       "text": "piège de Paul",
+       "title": "Ion trap",
+       "url": "https://en.wikipedia.org/wiki/Ion_trap"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des physiciens en Chine ont reproduit une version de l'effet Unruh à l'aide d'un seul ion calcium piégé, qui n'accélère pas. Le résultat est présenté dans un article de la rubrique Viewpoint signé Mengjie Wang, paru le 30 novembre 2026 dans Physics, le magazine de l'American Physical Society.",
+      "L'effet Unruh, prédit par William Unruh il y a cinquante ans, veut qu'un observateur en accélération perçoive le vide comme un bain chaud de particules. Atteindre à peine 1 kelvin exige une accélération d'environ 10^20 mètres par seconde au carré. Les tests directs sont donc très difficiles.",
+      "L'équipe, dirigée par Yiheng Lin, de l'Université des sciences et technologies de Chine, et Zehua Tian, de l'Université normale de Hangzhou, a plutôt testé une version apparentée dite « de genre temps ». Les chercheurs ont maintenu l'ion dans un piège de Paul, un dispositif qui retient des particules chargées à l'aide de champs électriques. Deux de ses états électroniques ont servi de détecteur, et sa vibration a tenu lieu de champ quantique.",
+      "Des lasers ont fait varier dans le temps l'écart d'énergie du détecteur, ce qui revient à accélérer son horloge interne. Le rapport mesuré entre l'absorption et l'émission d'énergie correspond à la température prédite, écrit Mengjie Wang."
+     ],
+     "problems": [],
+     "source": "e27df193cf75",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50814216",
+   "id": 50814216,
+   "last_seen": 1796828138.1988063,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 18,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Trapped ion shows Unruh-like heat without accelerating",
+    "links": [
+     {
+      "text": "Unruh effect",
+      "title": "Unruh effect",
+      "url": "https://en.wikipedia.org/wiki/Unruh_effect"
+     },
+     {
+      "text": "Paul trap",
+      "title": "Ion trap",
+      "url": "https://en.wikipedia.org/wiki/Ion_trap"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Physicists in China have reproduced a version of the Unruh effect using a single trapped calcium ion that does not accelerate. The result is described in a Viewpoint article by Mengjie Wang in the American Physical Society's Physics magazine, dated November 30, 2026.",
+     "The Unruh effect, predicted by William Unruh fifty years ago, says an accelerating observer should see empty space as a warm bath of particles. Reaching just 1 kelvin needs an acceleration of about 10^20 metres per second squared, which makes direct tests very hard.",
+     "The team, led by Yiheng Lin of the University of Science and Technology of China and Zehua Tian of Hangzhou Normal University, tested a related \"time-like\" version instead. They held the ion in a Paul trap, a device that holds charged particles with electric fields. Two of its electron states acted as a detector, and its vibration stood in for a quantum field.",
+     "Lasers changed the detector's energy gap over time, which works like speeding up its internal clock. The measured ratio of energy absorption to emission matched the predicted temperature, Wang writes."
+    ],
+    "problems": [
+     "Summary has 181 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": "web"
+   },
+   "time": 1796762202,
+   "title": "The Unruh effect, without the acceleration",
+   "topics": [
+    "science"
+   ],
+   "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160"
   },
   "50814250": {
    "article_status": "full",
    "best_rank": 15,
    "by": "qainsights",
-   "comments": 66,
+   "comments": 71,
    "discussion": {
     "additions": [
      "A commenter who says they work at Cloudflare says the company built an internal tool called Forge that generates command line tools and other interfaces from API documentation.",
@@ -5850,12 +6103,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50814250",
    "id": 50814250,
    "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 218,
+   "score": 229,
    "summary": {
     "article_type": "release",
     "headline": "Cloudflare releases version 1.0 of its cf command-line tool",
@@ -5900,6 +6153,9 @@
    },
    "time": 1796762377,
    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+   "topics": [
+    "programming"
+   ],
    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
   },
   "50814491": {
@@ -6350,7 +6606,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "droidjj",
-   "comments": 134,
+   "comments": 159,
    "discussion": {
     "additions": [
      "A commenter who says they are building a similar tool for C notes that C is easier to model formally than some expect. Hardware and assembly links make full proofs hard, though.",
@@ -6443,12 +6699,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818064",
    "id": 50818064,
    "image": "https://opengraph.githubassets.com/1/google/anneal",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 468,
+   "score": 545,
    "summary": {
     "article_type": "release",
     "headline": "Google project Anneal aims to prove unsafe Rust code correct",
@@ -6483,13 +6739,17 @@
    },
    "time": 1796787024,
    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "topics": [
+    "programming",
+    "security"
+   ],
    "url": "https://github.com/google/anneal"
   },
   "50818230": {
    "article_status": "full",
    "best_rank": 11,
    "by": "TanZeng",
-   "comments": 10,
+   "comments": 12,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -6526,12 +6786,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818230",
    "id": 50818230,
    "image": "https://essenceia.github.io/projects/expresso/feature.gif",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 106,
+   "score": 138,
    "summary": {
     "article_type": "other",
     "headline": "Hobbyist designs a four-port network switch chip in four days",
@@ -6566,13 +6826,16 @@
    },
    "time": 1796788794,
    "title": "Building a networking switch ASIC chip",
+   "topics": [
+    "hardware"
+   ],
    "url": "https://essenceia.github.io/projects/expresso/"
   },
   "50818260": {
    "article_status": "full",
    "best_rank": 21,
    "by": "mr_person",
-   "comments": 6,
+   "comments": 7,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -6619,12 +6882,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818260",
    "id": 50818260,
    "image": "https://daemonless.io/assets/images/social/index.png",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 75,
+   "score": 86,
    "summary": {
     "article_type": "release",
     "headline": "Daemonless offers more than 165 container images built natively for FreeBSD",
@@ -6669,13 +6932,16 @@
    },
    "time": 1796789102,
    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+   "topics": [
+    "programming"
+   ],
    "url": "https://daemonless.io/"
   },
   "50818663": {
    "article_status": "full",
    "best_rank": 2,
    "by": "datruck",
-   "comments": 99,
+   "comments": 137,
    "discussion": {
     "additions": [
      "A school employee says their district bought three microfiche readers 35 years ago and was down to one working machine. Some districts reportedly could no longer read their records at all.",
@@ -6763,12 +7029,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50818663",
    "id": 50818663,
    "image": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 224,
+   "score": 297,
    "summary": {
     "article_type": "release",
     "headline": "Kodak returns to making microfilm for long-term record storage",
@@ -6798,13 +7064,17 @@
    },
    "time": 1796792886,
    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
    "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
   },
   "50819142": {
    "article_status": "full",
    "best_rank": 5,
    "by": "signa11",
-   "comments": 21,
+   "comments": 24,
    "discussion": {
     "additions": [
      "A commenter says the Pentium moved from CORDIC, a method that builds math results one bit at a time, to polynomial approximations because it had a fast multiplier. Polynomials are formulas that estimate a function's values.",
@@ -6884,12 +7154,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50819142",
    "id": 50819142,
    "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_sL0t-yXBGHJ1x7VOanAQJfRUopINigrgW_cIxhlDO6zT8ACIHwCZp2V8qHZfIUkiP5-LB8eatwnvRSDu-o0sH3ZbcU9C6l6oQfNtLEaxSQI4yjH592xE2TeofuIf4WrXi_9sSRGor9IYDDWA=w1200-h630-p-k-no-nu",
-   "last_seen": 1796822696.4599025,
+   "last_seen": 1796828138.1988063,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 92,
+   "score": 120,
    "summary": {
     "article_type": "other",
     "headline": "Engineer decodes how Intel's 1980 math chip computes logarithms",
@@ -6929,6 +7199,9 @@
    },
    "time": 1796797727,
    "title": "The Intel 8087 chip: logarithm algorithms",
+   "topics": [
+    "hardware"
+   ],
    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
   },
   "50820041": {
@@ -7051,6 +7324,183 @@
    "url": "https://asteriskmag.com/issues/16/we-are-all-playable-characters"
   }
  },
+ "today": {
+  "2026-12-09": {
+   "day": "2026-12-09",
+   "fr": {
+    "art.headline": {
+     "en": "An American croquet game painted by Winslow Homer in 1866",
+     "fr": "Une partie de croquet américaine peinte par Winslow Homer en 1866"
+    },
+    "art.text": {
+     "en": "Men and women play croquet in bright afternoon sun. A crouching man positions the ball of a woman in red, who is about to strike another ball. A woman in the left foreground shields her eyes. Winslow Homer, who began as a Civil War illustrator, painted it in oil on canvas in 1866. It is one of five works he made on the sport, then newly arrived from the British Isles. The museum cites its bold patterning, strong outlines and light effects.",
+     "fr": "Des hommes et des femmes jouent au croquet sous un vif soleil d'après-midi. Un homme accroupi place la boule d'une femme en rouge, qui s'apprête à frapper une autre boule. Au premier plan à gauche, une femme se protège les yeux. Winslow Homer, qui a débuté comme illustrateur pendant la guerre de Sécession, l'a peint à l'huile sur toile en 1866. C'est l'une des cinq œuvres qu'il a consacrées à ce sport, alors tout juste arrivé des îles Britanniques. Le musée souligne ses motifs audacieux, ses contours marqués et ses effets de lumière."
+    },
+    "art.title": {
+     "en": "Croquet Scene",
+     "fr": "Partie de croquet"
+    },
+    "chart.text.0": {
+     "en": "In 1820, only about 1 in 10 people over the age of 15 could read. Today, the corresponding global literacy rate — the share of adults aged 15 and older who can read and write — is 88%. That means more than 5 billion people can read and write today, compared to fewer than 100 million two centuries ago.",
+     "fr": "En 1820, environ une personne de plus de 15 ans sur dix savait lire. Aujourd'hui, le taux d'alphabétisation mondial, soit la part des adultes de 15 ans et plus qui savent lire et écrire, atteint 88 %. Plus de 5 milliards de personnes savent donc lire et écrire aujourd'hui, contre moins de 100 millions il y a deux siècles."
+    },
+    "chart.text.1": {
+     "en": "The chart shows the rising global literacy rate over time. The data combines historical estimates from academic historians with more recent statistics from UNESCO.",
+     "fr": "Le graphique montre la hausse du taux d'alphabétisation mondial au fil du temps. Les données associent des estimations historiques d'universitaires et des statistiques plus récentes de l'Unesco."
+    },
+    "chart.title": {
+     "en": "Two centuries ago, only 1 in 10 adults could read. Today, it’s almost 9 in 10",
+     "fr": "Il y a deux siècles, un adulte sur dix savait lire. Aujourd'hui, près de neuf sur dix"
+    },
+    "nature.headline": {
+     "en": "Greater argonaut",
+     "fr": "Argonaute"
+    },
+    "nature.text": {
+     "en": "The greater argonaut, Argonauta argo, is a species of octopus that lives in the open sea, away from the coast and the seabed. It belongs to the genus Argonauta. In parts of Guangdong, China, it is called \"white sea-horse's nest\". There, \"sea-horse\" refers to sand crabs, not to the fish known as seahorses. In Taizhou, older local speakers call its shell a \"sea-horse shell\" and its soft body an \"octopus\".",
+     "fr": "L'argonaute, Argonauta argo, est une espèce de poulpe qui vit en haute mer, loin des côtes et des fonds marins. Il appartient au genre Argonauta. Dans certaines régions du Guangdong, en Chine, on l'appelle « nid de cheval de mer blanc ». Là-bas, « cheval de mer » désigne les crabes des sables, et non les poissons appelés hippocampes. À Taizhou, les locuteurs âgés appellent sa coquille « coquille de cheval de mer » et son corps mou « poulpe »."
+    },
+    "space.headline": {
+     "en": "NASA released the first images from the Roman Space Telescope",
+     "fr": "La NASA publie les premières images du télescope spatial Roman"
+    },
+    "space.text": {
+     "en": "NASA revealed the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union's 2026 annual meeting. The gathering, held at the Moscone Center in San Francisco, California, is a major conference for Earth and space science. The telescope is named after Nancy Grace Roman, a NASA astronomer. The NASA text does not describe what the individual images show, how far away their subjects are, or how they were made.",
+     "fr": "La NASA a dévoilé les premières images du télescope spatial Nancy Grace Roman lors de la réunion annuelle 2026 de l'American Geophysical Union. Ce rassemblement, organisé au Moscone Center de San Francisco, en Californie, est une grande conférence consacrée aux sciences de la Terre et de l'espace. Le télescope porte le nom de Nancy Grace Roman, astronome de la NASA. Le texte de la NASA ne précise ni ce que montre chaque image, ni la distance des objets observés, ni la façon dont elles ont été réalisées."
+    },
+    "space.title": {
+     "en": "NASA's Roman Space Telescope First Images Revealed",
+     "fr": "Les premières images du télescope spatial Roman de la NASA dévoilées"
+    },
+    "word.0.0": {
+     "en": "Money; an amount of money.\n\n Pay, salary; specifically, the pay of a (German) army soldier.\n\n In full Hanukkah gelt: money given to a child as a gift on Hanukkah, which is often used as stakes in games of dreidel; now also , coin-shaped chocolate candy, usually wrapped in metallic foil, given for this purpose; a real or chocolate coin given for this purpose.\n\n Gold.",
+     "fr": "Argent ; somme d'argent.\n\n Paie, salaire ; en particulier, la solde d'un soldat (allemand).\n\n Forme complète Hanukkah gelt : argent offert à un enfant pour Hanoukka, souvent misé lors de parties de toupie (dreidel) ; désigne aussi aujourd'hui des chocolats en forme de pièces, généralement enveloppés de papier métallisé, offerts dans ce but ; pièce réelle ou en chocolat offerte dans ce but.\n\n Or."
+    },
+    "word.0.1": {
+     "en": "Pay, salary; specifically, the pay of a (German) army soldier.",
+     "fr": "Paie, salaire ; en particulier, la solde d'un soldat (allemand)."
+    },
+    "word.1.0": {
+     "en": "Especially of a male animal or a person: synonym of gelded (“made infertile by having had the reproductive organs (in a male, the testicles) removed; castrated, neutered”).",
+     "fr": "Se dit surtout d'un animal mâle ou d'une personne : synonyme de gelded (« rendu stérile par l'ablation des organes reproducteurs, chez le mâle les testicules ; castré, stérilisé »)."
+    }
+   },
+   "note_tries": {
+    "art": 1,
+    "nature": 1,
+    "space": 1
+   },
+   "sections": {
+    "art": {
+     "about": "One of America’s foremost painters, Winslow Homer began his career as an illustrator during the Civil War. In the late 1860s, he turned his acute observational and technical skills toward oil painting, depicting figures bathed in sunlight out-of-doors. These early paintings, often executed in series, feature scenes of upper-class leisure pursuits—in this case, women and men competing with one another in the popular sport of croquet, which had recently been introduced to the United States from the British Isles. In Croquet Scene, one of five paintings Homer completed on the subject, progress on “the grand round” seems fairly advanced. The crouching male figure positions the ball belonging to the woman dressed in red. She is about to croquet (or “send up the country”) another ball, probably belonging to the woman in the left foreground, who shields her eyes against the bright afternoon sun. Notable for its bold patterning, strong contours, and brilliant light effects, the painting epitomizes the spirit of a breezy summer afternoon.",
+     "alt": "Painting of four figures in blue, red, brown dresses playing croquet.",
+     "artist": "Winslow Homer (American, 1836–1910)",
+     "date": "1866",
+     "id": 44018,
+     "image": "https://www.artic.edu/iiif/2/f7b2db45-f393-653c-07ef-84319b0cdb92/full/843,/0/default.jpg",
+     "medium": "Oil on canvas",
+     "note": {
+      "found": true,
+      "headline": "An American croquet game painted by Winslow Homer in 1866",
+      "text": "Men and women play croquet in bright afternoon sun. A crouching man positions the ball of a woman in red, who is about to strike another ball. A woman in the left foreground shields her eyes. Winslow Homer, who began as a Civil War illustrator, painted it in oil on canvas in 1866. It is one of five works he made on the sport, then newly arrived from the British Isles. The museum cites its bold patterning, strong outlines and light effects.",
+      "unchecked": false
+     },
+     "place": "United States",
+     "title": "Croquet Scene",
+     "url": "https://www.artic.edu/artworks/44018"
+    },
+    "chart": {
+     "alt": "Area chart of the global share of adults who can read and write a simple statement about their everyday life, where literacy rises from 12% in 1820 to 88% in 2024. Growth was slow until about 1900, then accelerated sharply after 1950, with a brief dip around 1950. Early estimates use looser definitions, such as signing one's name. Data source: van Zanden et al. (2014, OECD); UNESCO Institute for Statistics (2026). License: CC BY to Our World in Data.",
+     "authors": [
+      "Esteban Ortiz-Ospina",
+      "Pablo Arriagada"
+     ],
+     "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/710e9858-e1bc-4afb-0773-d20b7dd8b100/w=1350",
+     "published": "2026-12-08",
+     "text": [
+      "In 1820, only about 1 in 10 people over the age of 15 could read. Today, the corresponding global literacy rate — the share of adults aged 15 and older who can read and write — is 88%. That means more than 5 billion people can read and write today, compared to fewer than 100 million two centuries ago.",
+      "The chart shows the rising global literacy rate over time. The data combines historical estimates from academic historians with more recent statistics from UNESCO."
+     ],
+     "title": "Two centuries ago, only 1 in 10 adults could read. Today, it’s almost 9 in 10",
+     "url": "https://ourworldindata.org/data-insights/two-centuries-ago-only-1-in-10-adults-could-read-today-its-almost-9-in-10"
+    },
+    "chess": {
+     "fen": "5k2/R2B4/1R1p4/3Pp3/4bp2/3r4/P4Pr1/5K2 b - - 0 1",
+     "id": "DNaRN",
+     "last_move": "b2b6",
+     "rating": 2201,
+     "solution": [
+      "g2g1",
+      "f1g1",
+      "d3d1",
+      "g1h2",
+      "d1h1"
+     ],
+     "themes": [
+      "endgame",
+      "operaMate",
+      "attraction",
+      "long",
+      "mateIn3",
+      "sacrifice"
+     ],
+     "url": "https://lichess.org/training/DNaRN"
+    },
+    "nature": {
+     "common": "Greater Argonaut",
+     "credit": "(c) centronyx, some rights reserved (CC BY-NC)",
+     "group": "Mollusca",
+     "id": 416455689,
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/766973193/large.jpg",
+     "name": "Argonauta argo",
+     "note": {
+      "found": true,
+      "headline": "Greater argonaut",
+      "text": "The greater argonaut, Argonauta argo, is a species of octopus that lives in the open sea, away from the coast and the seabed. It belongs to the genus Argonauta. In parts of Guangdong, China, it is called \"white sea-horse's nest\". There, \"sea-horse\" refers to sand crabs, not to the fish known as seahorses. In Taizhou, older local speakers call its shell a \"sea-horse shell\" and its soft body an \"octopus\".",
+      "unchecked": false
+     },
+     "observed": "2026-11-22",
+     "place": "Bandon, OR 97411, USA",
+     "url": "https://www.inaturalist.org/observations/416455689",
+     "wiki_extract": "Argonauta argo, also known as the greater argonaut, is a species of pelagic octopus belonging to the genus Argonauta. In some parts of Guangdong, China, this species is locally known as “白海马巢” While the name literally translates as \"white sea-horse's nest\", the term \"sea-horse\" in regional Sinitic languages actually refers to sand crabs rather than the animal commonly known as a seahorse, and bears no relation to horses. In Taizhou, local elderly speakers refer to its shell as \"sea-horse shell\", while the soft body is called \"octopus\".",
+     "wikipedia": "http://en.wikipedia.org/wiki/Argonauta_argo"
+    },
+    "space": {
+     "credit": "NASA",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+     "note": {
+      "found": true,
+      "headline": "NASA released the first images from the Roman Space Telescope",
+      "text": "NASA revealed the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union's 2026 annual meeting. The gathering, held at the Moscone Center in San Francisco, California, is a major conference for Earth and space science. The telescope is named after Nancy Grace Roman, a NASA astronomer. The NASA text does not describe what the individual images show, how far away their subjects are, or how they were made.",
+      "unchecked": false
+     },
+     "source": "iotd",
+     "text": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
+     "title": "NASA's Roman Space Telescope First Images Revealed",
+     "url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/"
+    },
+    "word": {
+     "senses": [
+      {
+       "definitions": [
+        "Money; an amount of money.\n\n Pay, salary; specifically, the pay of a (German) army soldier.\n\n In full Hanukkah gelt: money given to a child as a gift on Hanukkah, which is often used as stakes in games of dreidel; now also , coin-shaped chocolate candy, usually wrapped in metallic foil, given for this purpose; a real or chocolate coin given for this purpose.\n\n Gold.",
+        "Pay, salary; specifically, the pay of a (German) army soldier."
+       ],
+       "pos": "noun"
+      },
+      {
+       "definitions": [
+        "Especially of a male animal or a person: synonym of gelded (“made infertile by having had the reproductive organs (in a male, the testicles) removed; castrated, neutered”)."
+       ],
+       "pos": "adjective"
+      }
+     ],
+     "url": "https://en.wiktionary.org/wiki/gelt#English",
+     "word": "gelt"
+    }
+   }
+  }
+ },
  "wikipedia": {
   "2026-12-07": {
    "articles": [
@@ -7089,6 +7539,22 @@
       "why": "Jacky Jie Cai Liang died on Friday, December 4, nine days after a confrontation with a group of teenagers. The encounter took place on a D train and subway platform, the Brooklyn district attorney's office said, according to WABC-TV. Prosecutors said they would seek upgraded charges against one defendant once the death is ruled a homicide. Images of the beating also circulated in the days after his death."
      },
      "title": "Killing of Jacky Jie Cai Liang",
+     "trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      68987,
+      164728
+     ],
      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
      "views": 164728
     },
@@ -7127,6 +7593,22 @@
       "why": "Eetha opened in Indian cinemas on Friday, December 4, the same day as Salman Khan's war drama Maatrubhumi. Outlook India reported on December 7 that the film earned 13 crore rupees net on Sunday, citing the tracker Sacnilk. That brought its domestic gross to 34.55 crore rupees and kept it ahead of Maatrubhumi over the opening weekend."
      },
      "title": "Eetha",
+     "trend": [
+      7897,
+      10843,
+      10539,
+      10146,
+      9444,
+      9029,
+      9558,
+      13980,
+      15364,
+      21352,
+      90311,
+      156287,
+      166816,
+      160269
+     ],
      "url": "https://en.wikipedia.org/wiki/Eetha",
      "views": 160269
     },
@@ -7165,6 +7647,22 @@
       "why": "Interest followed reports on the film's box office takings. On Monday, 7 December, its 33rd day in cinemas, Business Today reported that it was close to ₹2,000 crore (about 20 billion rupees) worldwide. According to the report, its net takings from the Hindi version had reached ₹806.05 crore. No single new event explains the views that day, but readers were following the film's box office run."
      },
      "title": "Ramayana (2026 film)",
+     "trend": [
+      461,
+      407,
+      375,
+      365,
+      332,
+      373,
+      10277,
+      58365,
+      58018,
+      55317,
+      107289,
+      145213,
+      155816,
+      146048
+     ],
      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
      "views": 146048
     },
@@ -7208,6 +7706,22 @@
       "why": "The film came out in cinemas on 4 December 2026, according to its Wikipedia article. December 7 was the first Monday after its opening weekend, and readers usually look up new releases then. I found no news report that explains the spike on that exact day."
      },
      "title": "Maatrubhumi: May War Rest in Peace",
+     "trend": [
+      5589,
+      5910,
+      5924,
+      6126,
+      8259,
+      19981,
+      15114,
+      12717,
+      15881,
+      25880,
+      162602,
+      218221,
+      175025,
+      141419
+     ],
      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
      "views": 141419
     },
@@ -7246,6 +7760,22 @@
       "why": "The U.S. Army executed Nidal Hasan, 56, by firing squad at Fort Hood, Texas, on Saturday, December 5, CNBC reported. The U.S. Supreme Court had denied his request to halt the execution. According to CNBC, it was the U.S. military's first execution by firing squad since 1945. A military court sentenced him to death in 2013."
      },
      "title": "Nidal Hasan",
+     "trend": [
+      2832,
+      9364,
+      4762,
+      4040,
+      3514,
+      6155,
+      20457,
+      38018,
+      14433,
+      94171,
+      83110,
+      525694,
+      454166,
+      136427
+     ],
      "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
      "views": 136427
     },
@@ -7279,6 +7809,22 @@
       "why": "No single news event explains the interest on December 7, 2026. A search of domain industry news from that week found no report involving the .xxx domain. The cause of the 135,078 views is unclear."
      },
      "title": ".xxx",
+     "trend": [
+      83971,
+      50360,
+      89101,
+      249819,
+      237541,
+      257864,
+      263700,
+      199770,
+      254564,
+      165671,
+      100281,
+      94576,
+      101504,
+      135078
+     ],
      "url": "https://en.wikipedia.org/wiki/.xxx",
      "views": 135078
     },
@@ -7325,6 +7871,22 @@
       "why": "DeVito threw two touchdown passes as the New England Patriots beat the Buffalo Bills 26-24 on Sunday, December 6, the Associated Press reported. The Boston Globe said he went 19 for 25 for a career-high 265 yards and committed no turnovers. It was his second start in place of the injured Drake Maye. New England held on after its defense stopped Bills quarterback Josh Allen on a fourth-down sneak at the goal line."
      },
      "title": "Tommy DeVito (American football)",
+     "trend": [
+      2688,
+      2976,
+      2539,
+      2259,
+      1781,
+      26107,
+      18510,
+      4010,
+      2298,
+      1826,
+      1820,
+      1300,
+      62342,
+      134079
+     ],
      "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
      "views": 134079
     },
@@ -7368,6 +7930,22 @@
       "why": "Kevin Godley, a founding member of 10cc, has died aged 81, Hot Press reported. He died in Dublin after a brief illness, according to the Irish music magazine. He had lived in County Wicklow since 2008 and is survived by his wife, Sue."
      },
      "title": "Kevin Godley",
+     "trend": [
+      214,
+      209,
+      286,
+      263,
+      270,
+      176,
+      205,
+      215,
+      194,
+      212,
+      186,
+      484,
+      52640,
+      118389
+     ],
      "url": "https://en.wikipedia.org/wiki/Kevin_Godley",
      "views": 118389
     },
@@ -7414,6 +7992,22 @@
       "why": "Nitesh Tiwari's Ramayana: Part 1 became the second Indian film to gross more than ₹1,900 crore worldwide, Outlook India reported on 8 December. Sacnilk put its worldwide gross at ₹1,898.30 crore after 31 days. The film trails only Dangal, which has a lifetime worldwide total of ₹2,070.30 crore, according to The Week. The Week also reported on a planned release in China."
      },
      "title": "List of highest-grossing Indian films",
+     "trend": [
+      128464,
+      127151,
+      125901,
+      116885,
+      140754,
+      169919,
+      159702,
+      126025,
+      112481,
+      103731,
+      93821,
+      94881,
+      103703,
+      101499
+     ],
      "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
      "views": 101499
     },
@@ -7457,6 +8051,22 @@
       "why": "Late on Sunday, December 6, 2026, Eisenkot announced that he had told President Isaac Herzog he had formed a new emergency government, Al Jazeera reported. He had been asked to form a government after the October election. Netanyahu's bloc won 53 of the Knesset's 120 seats in that election, and Eisenkot's opposition bloc won 48. According to Al Jazeera, 46 members had confirmed their support. The seven members of United Torah Judaism had not yet said where they stood. A Knesset confidence vote was still to come."
      },
      "title": "Gadi Eisenkot",
+     "trend": [
+      3037,
+      3236,
+      3422,
+      3602,
+      6722,
+      12257,
+      7854,
+      20704,
+      14871,
+      10004,
+      8150,
+      5949,
+      52859,
+      86775
+     ],
      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
      "views": 86775
     }
@@ -7495,6 +8105,22 @@
       "why": "No single news event explains the interest on 8 December 2026. A search found no news story, anniversary or viral post linked to the concept on or just before that date. A jump to more than 329,000 views in a day is unusual for a theory article. It may come from automated traffic or a link on a popular website, but no source confirms this."
      },
      "title": "Primitive accumulation",
+     "trend": [
+      92,
+      69,
+      71,
+      68,
+      90,
+      68,
+      87,
+      75,
+      76,
+      68,
+      65,
+      86,
+      100,
+      329428
+     ],
      "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
      "views": 329428
     },
@@ -7538,6 +8164,22 @@
       "why": "Frank Miller died on Sunday in a New York hospital at the age of 69, the Washington Post reported. The cause was atherosclerotic cardiovascular disease, according to a statement from his brother, Steve Miller. His death was also announced on his Instagram page."
      },
      "title": "Frank Miller",
+     "trend": [
+      612,
+      646,
+      609,
+      749,
+      739,
+      674,
+      690,
+      719,
+      653,
+      901,
+      808,
+      856,
+      877,
+      233380
+     ],
      "url": "https://en.wikipedia.org/wiki/Frank_Miller",
      "views": 233380
     },
@@ -7571,6 +8213,22 @@
       "why": "Two teenage boys arrested over the beating of Jie Cai \"Jacky\" Liang at a Brooklyn subway station had their charges upgraded to murder, NBC New York reported on December 7. The city's medical examiner ruled that Liang died of blunt force trauma to the head. He died on Friday, December 4, after being on life support since the attack. NBC New York said public outrage over the case was growing."
      },
      "title": "Killing of Jacky Jie Cai Liang",
+     "trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      68987,
+      164728,
+      185803
+     ],
      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
      "views": 185803
     },
@@ -7609,6 +8267,22 @@
       "why": "Alexandria Ocasio-Cortez said on Tuesday, December 8, that she would run for the U.S. Senate in 2028, the Jewish Telegraphic Agency reported. She announced the decision in a short video to supporters. The announcement came two days after Senator Chuck Schumer, who has held the New York seat for decades, said he would retire."
      },
      "title": "Alexandria Ocasio-Cortez",
+     "trend": [
+      5176,
+      5294,
+      6607,
+      5355,
+      7047,
+      5673,
+      6188,
+      7917,
+      6157,
+      5839,
+      5681,
+      18507,
+      33082,
+      182299
+     ],
      "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
      "views": 182299
     },
@@ -7642,6 +8316,22 @@
       "why": "No single news event explains the interest on December 8, 2026. A search turned up no recent reports about the .xxx domain around that date. The only results were older coverage from its launch period in 2011, when general registration opened in early December."
      },
      "title": ".xxx",
+     "trend": [
+      50360,
+      89101,
+      249819,
+      237541,
+      257864,
+      263700,
+      199770,
+      254564,
+      165671,
+      100281,
+      94576,
+      101504,
+      135078,
+      174320
+     ],
      "url": "https://en.wikipedia.org/wiki/.xxx",
      "views": 174320
     },
@@ -7688,6 +8378,22 @@
       "why": "Ramayana did not receive a nomination for Best Motion Picture (Drama) when the 84th Golden Globe nominations were announced on Monday, December 7, News Minimalist reported. The film is still in cinemas a month after release. It had earned Rs 1,057 crore net in India by December 5, according to India TV News, citing the trade tracker Sacnilk. Its worldwide total was close to Rs 1,900 crore. No source directly links the reading on December 8 to either story."
      },
      "title": "Ramayana (2026 film)",
+     "trend": [
+      407,
+      375,
+      365,
+      332,
+      373,
+      10277,
+      58365,
+      58018,
+      55317,
+      107289,
+      145213,
+      155816,
+      146048,
+      125585
+     ],
      "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
      "views": 125585
     },
@@ -7731,6 +8437,22 @@
       "why": "Eetha was scheduled to open in Indian cinemas on December 4, 2026, Bollywood Hungama reported, after moving from an earlier August 28 date. The spike in reading on December 8 came in the film's first week in theatres. No source found ties that specific day to a separate event."
      },
      "title": "Eetha",
+     "trend": [
+      10843,
+      10539,
+      10146,
+      9444,
+      9029,
+      9558,
+      13980,
+      15364,
+      21352,
+      90311,
+      156287,
+      166816,
+      160269,
+      119595
+     ],
      "url": "https://en.wikipedia.org/wiki/Eetha",
      "views": 119595
     },
@@ -7774,6 +8496,22 @@
       "why": "The film was released in cinemas on 4 December 2026, according to its Wikipedia entry. December 8 fell in its first week on screens, when interest in new releases usually peaks. No news report found in the search links the day's readership to a specific event such as box office figures."
      },
      "title": "Maatrubhumi: May War Rest in Peace",
+     "trend": [
+      5910,
+      5924,
+      6126,
+      8259,
+      19981,
+      15114,
+      12717,
+      15881,
+      25880,
+      162602,
+      218221,
+      175025,
+      141419,
+      117620
+     ],
      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace",
      "views": 117620
     },
@@ -7821,6 +8559,22 @@
       "why": "Interest grew ahead of the film's release. Disney says it opens in US cinemas on December 18, 2026, and tickets are already on sale. According to Wikipedia, the premiere is set for December 14 at the Intuit Dome. ABC News in Australia covered the film on December 9 and said it opens there on December 17. No single news event on December 8 was found."
      },
      "title": "Avengers: Doomsday",
+     "trend": [
+      81398,
+      75914,
+      69457,
+      64358,
+      60593,
+      57371,
+      56799,
+      61164,
+      66955,
+      79604,
+      74533,
+      76872,
+      85396,
+      105352
+     ],
      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
      "views": 105352
     },
@@ -7864,6 +8618,22 @@
       "why": "A consortium that includes Jeff Bezos received regulatory approval to buy nearly 40 percent of Liverpool Football Club from its US owners, Fenway Sports Group. The club announced the approval on Monday, December 7, according to reports carried by Yahoo Sports. The group also includes Facebook co-founder Eduardo Saverin. On December 8, FourFourTwo published a report on the timeline for the deal."
      },
      "title": "Jeff Bezos",
+     "trend": [
+      33035,
+      28470,
+      27459,
+      12666,
+      14165,
+      41264,
+      57226,
+      78204,
+      82476,
+      75208,
+      45970,
+      28527,
+      78734,
+      86166
+     ],
      "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
      "views": 86166
     }
@@ -7917,6 +8687,22 @@
       "why": "Un sondage Ipsos publié dimanche 6 décembre au soir place David Lisnard en progression pour la présidentielle de 2027, entre 13,5 % et 17 % selon les scénarios, rapporte Reuters. L'AFP le décrit lundi 7 décembre comme le « troisième homme » de la campagne. Il est désormais attaqué par La France insoumise, et Bruno Retailleau a souligné ses « différences » avec lui. Selon un baromètre Toluna Harris Interactive cité par l'AFP, il ferait jeu égal avec Marine Le Pen au second tour."
      },
      "title": "David Lisnard",
+     "trend": [
+      94204,
+      76004,
+      58123,
+      41283,
+      35248,
+      24567,
+      35251,
+      67693,
+      46463,
+      35664,
+      26989,
+      49361,
+      57945,
+      72725
+     ],
      "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
      "views": 72725
     },
@@ -7955,6 +8741,22 @@
       "why": "Plusieurs sondages d'intention de vote pour 2027 ont été réalisés les 2 et 3 décembre 2026, selon la liste tenue sur Wikipédia. Il s'agit notamment d'une enquête Odoxa pour Public Sénat, la presse régionale et Le Nouvel Obs, et d'une autre de Harris Interactive pour M6, RTL et L'Express. Leur publication dans les jours suivants concorde avec la hausse des consultations. Aucun article de presse consulté ne fait toutefois directement le lien avec les vues du 8 décembre."
      },
      "title": "Liste de sondages sur l'élection présidentielle française de 2027",
+     "trend": [
+      48542,
+      48626,
+      46311,
+      36861,
+      38471,
+      59537,
+      64102,
+      56527,
+      52046,
+      49039,
+      45877,
+      52036,
+      52934,
+      56244
+     ],
      "url": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
      "views": 56244
     },
@@ -7993,6 +8795,22 @@
       "why": "Sylvain Durif a été interviewé par Guillaume Pley dans l'émission Legend, une apparition qui a fait parler de lui début décembre 2026. Le mardi 8 décembre, Sud Radio a consacré un épisode de la chronique de Philippe David à cette interview et aux apparitions de celui qu'elle présente comme « candidat » à l'élection présidentielle."
      },
      "title": "Sylvain Durif",
+     "trend": [
+      6161,
+      9046,
+      8785,
+      7105,
+      5315,
+      5228,
+      4757,
+      4587,
+      5099,
+      5182,
+      4835,
+      22870,
+      45346,
+      41273
+     ],
      "url": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
      "views": 41273
     },
@@ -8039,6 +8857,22 @@
       "why": "Le lundi 7 décembre 2026, Sarah Knafo était l'invitée de « Face à BFM » sur BFMTV, en première partie de soirée. Elle a répondu aux questions de quatre journalistes, puis a débattu avec le député socialiste Jérôme Guedj, rapportent plusieurs sites d'actualité. Elle n'a pas annoncé de candidature. Selon ces sources, elle a défendu le programme d'Éric Zemmour, candidat déclaré, notamment le non-remplacement de 800 000 fonctionnaires et des mesures sur l'immigration."
      },
      "title": "Sarah Knafo",
+     "trend": [
+      7602,
+      8998,
+      9295,
+      6760,
+      7694,
+      6137,
+      7060,
+      7115,
+      13433,
+      12116,
+      7679,
+      7557,
+      41919,
+      35249
+     ],
      "url": "https://fr.wikipedia.org/wiki/Sarah_Knafo",
      "views": 35249
     },
@@ -8077,6 +8911,22 @@
       "why": "Francis Heaulme est mort à 67 ans en détention à la prison d'Ensisheim, dans le Haut-Rhin, a-t-on appris de source judiciaire lundi 7 décembre 2026, rapporte France 3 Grand Est. Il y était incarcéré avec d'autres criminels condamnés, dont Dominique Pelicot, Nordahl Lelandais et Guy Georges. La nouvelle de sa mort a ravivé le souvenir de ses crimes, notamment le meurtre de deux enfants à Montigny-lès-Metz."
      },
      "title": "Francis Heaulme",
+     "trend": [
+      371,
+      385,
+      441,
+      395,
+      453,
+      714,
+      585,
+      408,
+      381,
+      333,
+      385,
+      465,
+      143169,
+      35060
+     ],
      "url": "https://fr.wikipedia.org/wiki/Francis_Heaulme",
      "views": 35060
     },
@@ -8110,6 +8960,22 @@
       "why": "Aucun événement précis n'explique cet intérêt le 8 décembre 2026. La recherche n'a donné aucun résultat exploitable. L'article est souvent consulté en décembre, quand le film revient sur les écrans et dans les discussions de saison."
      },
      "title": "Love Actually",
+     "trend": [
+      213,
+      214,
+      275,
+      414,
+      491,
+      317,
+      428,
+      741,
+      493,
+      535,
+      1011,
+      1186,
+      1089,
+      26880
+     ],
      "url": "https://fr.wikipedia.org/wiki/Love_Actually",
      "views": 26880
     },
@@ -8152,6 +9018,22 @@
       "why": "Vincent Bolloré a été giflé lundi 7 décembre 2026 à son arrivée au tribunal de Paris, rapporte franceinfo. L'auteur du geste lui a reproché d'avoir « volé Michel Rocard » et a été aussitôt interpellé par deux policiers. L'industriel comparaissait le même jour devant le tribunal correctionnel pour corruption active d'agent public étranger et complicité d'abus de confiance, dans l'affaire du Togo, selon Le Club des juristes. Ce procès s'ouvre treize ans après le début de l'information judiciaire."
      },
      "title": "Vincent Bolloré",
+     "trend": [
+      1320,
+      1374,
+      1509,
+      1313,
+      1842,
+      1325,
+      1240,
+      1180,
+      1350,
+      1768,
+      1721,
+      1510,
+      56144,
+      26495
+     ],
      "url": "https://fr.wikipedia.org/wiki/Vincent_Bollor%C3%A9",
      "views": 26495
     },
@@ -8185,6 +9067,22 @@
       "why": "Aucun événement précis n'explique cet intérêt le 8 décembre 2026. Les recherches n'ont fait apparaître aucun article de presse consacré à l'arbre ce jour-là ou les jours précédents. L'article est souvent consulté par des lecteurs curieux des records de la nature. Une mention dans une émission, un jeu télévisé ou sur les réseaux sociaux a pu attirer les lecteurs, mais aucune source ne le confirme."
      },
      "title": "General Sherman (arbre)",
+     "trend": [
+      8803,
+      4783,
+      13424,
+      3606,
+      2970,
+      13587,
+      22450,
+      24928,
+      24552,
+      20652,
+      12239,
+      5623,
+      25370,
+      22544
+     ],
      "url": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
      "views": 22544
     },
@@ -8223,6 +9121,22 @@
       "why": "Leïla Bekhti tient le premier rôle de « Changer l'eau des fleurs », film de Jean-Pierre Jeunet sorti en salles le mercredi 9 décembre 2026, selon franceinfo. Elle y joue Violette Toussaint, personnage principal de cette adaptation du roman de Valérie Perrin. L'intérêt pour l'article, la veille de la sortie, coïncide avec la promotion du film dans les médias. Aucune source ne relie toutefois directement ces consultations à un événement précis du 8 décembre."
      },
      "title": "Leïla Bekhti",
+     "trend": [
+      1253,
+      2246,
+      1901,
+      2123,
+      2462,
+      1614,
+      24359,
+      10823,
+      8972,
+      8762,
+      10495,
+      75204,
+      33391,
+      22103
+     ],
      "url": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti",
      "views": 22103
     },
@@ -8266,6 +9180,22 @@
       "why": "Frank Miller est mort le dimanche 6 décembre 2026 à New York, à l'âge de 69 ans. Sa famille a confirmé le décès le mardi 8 décembre, rapporte ActuaBD. Selon son frère Steve, il est mort d'une maladie cardiovasculaire liée à l'athérosclérose."
      },
      "title": "Frank Miller",
+     "trend": [
+      45,
+      32,
+      24,
+      43,
+      36,
+      29,
+      29,
+      24,
+      27,
+      45,
+      52,
+      39,
+      53,
+      21291
+     ],
      "url": "https://fr.wikipedia.org/wiki/Frank_Miller",
      "views": 21291
     }
