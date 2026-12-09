@@ -227,6 +227,8 @@ Picking the list. Wikimedia publishes the top 1,000 articles for each day, usual
 
 It keeps the first 10 that remain, with their view counts, short description and picture.
 
+Folded pages. On English Wikipedia, pages about Indian films, actors and TV shows often take half the top 10. They are recognized from the title, Wikipedia's short description and the first sentence (for example "2026 Indian film by…", "Indian actor", "Hindi-language", "Bollywood"). Such pages don't take one of the 10 places: they are kept, at most 10 a day, and shown under the list in a section closed by default, with their views and description but no explanation, so they cost nothing. Indian politics, sport and news are not folded. The patterns are `WIKI_FOLD` in `config.py`, per language; French Wikipedia has none.
+
 Writing the entry. Each article gets one call to Opus with web search (up to 3 searches). It returns:
 
 - a headline under 12 words, no colon, no question

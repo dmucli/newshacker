@@ -19,7 +19,7 @@ from urllib.parse import urlparse
 from markupsafe import Markup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import archive, config, i18n
+from . import archive, config, i18n, wikitop
 from .i18n import STRINGS, day_label
 from .wiki import Link, linkify
 
@@ -172,12 +172,21 @@ class Site:
 
     def wiki_day(self, record: dict | None, older: str | None, newer: str | None, path: str) -> str:
         day = record["day"] if record else None
+        # Pages matching config.WIKI_FOLD (Indian film and TV on English Wikipedia) are
+        # folded under the list. Checked here too, so days stored before the rule follow it.
+        shown, folded = [], []
+        for article in (record or {}).get("articles", []):
+            hidden = article.get("folded") or wikitop.folded(article, self.lang)
+            (folded if hidden else shown).append(wiki_view(article, self.lang))
+        folded.sort(key=lambda a: -a.get("views", 0))
+        fold_label = config.WIKI_FOLD_LABEL.get(self.lang, "")
         intro = self.t["wiki_intro"].format(day=self.label(day)) if day else self.t["wiki_intro_none"]
         # The two languages list different articles, so the switch always goes to the other latest list.
         return self.page("wikipedia.html", path, switch_path="wikipedia/index.html",
                          page_title=self.t["wiki_title"] + (f", {self.label(day)}" if day else ""),
                          description=self.t["wiki_description"], section="wikipedia", intro=intro,
-                         day=day, articles=[wiki_view(a, self.lang) for a in (record or {}).get("articles", [])],
+                         day=day, articles=shown, folded=folded,
+                         fold_summary=self.t["fold_summary"].format(label=fold_label, n=len(folded)),
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))
 

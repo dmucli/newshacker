@@ -268,3 +268,52 @@ def test_pages_have_the_theme_switch(tmp_path):
     for page in ("index.html", "about.html"):
         html = (tmp_path / "site" / page).read_text()
         assert 'class="theme-toggle"' in html and "newshacker-theme" in html
+
+
+EETHA = {"type": "standard", "title": "Eetha", "description": "2026 Indian film by Laxman Utekar",
+         "extract": "Eetha is a 2026 Indian Hindi-language musical film. It stars a large cast.",
+         "content_urls": {"desktop": {"page": "https://en.wikipedia.org/wiki/Eetha"}}}
+
+
+def wiki_http_with_indian_film():
+    inner = wiki_http()
+
+    def handler(request):
+        url = str(request.url)
+        if "/top/en.wikipedia/all-access/2026/12/07" in url:
+            top = [("Eetha", 900_000)] + TOP
+            articles = [{"article": t, "views": v, "rank": i} for i, (t, v) in enumerate(top, 1)]
+            return httpx.Response(200, json={"items": [{"articles": articles}]})
+        if "/page/summary/Eetha" in url:
+            return httpx.Response(200, json=EETHA)
+        return inner.send(request)
+    return httpx.Client(transport=httpx.MockTransport(handler))
+
+
+def test_indian_film_pages_are_folded_and_dont_take_a_place():
+    picked = wikitop.pick(wiki_http_with_indian_film(), DAY, n=2)
+    assert [(a["title"], bool(a.get("folded"))) for a in picked] == [
+        ("Eetha", True), ("Jane Doe (actress)", False), ("Comet X", False)]
+    # Only English Wikipedia folds them.
+    assert wikitop.folded(EETHA, "en") and not wikitop.folded(EETHA, "fr")
+    assert not wikitop.folded({"title": "Virat Kohli", "description": "Indian cricketer (born 1988)"})
+    assert not wikitop.folded({"title": "Avengers: Doomsday", "description": "Upcoming Marvel Studios film"})
+
+
+def test_folded_pages_cost_nothing_and_sit_under_the_list(tmp_path, monkeypatch):
+    monkeypatch.setattr(wikitop, "latest_day", lambda now=None: DAY)
+    data = {"stories": {}, "front_page": [], "spend_usd": {}}
+    claude = FakeResearcher([response([publish_block(dict(GOOD))], searches=0),
+                             response([publish_block(dict(GOOD, headline="Comet passes closest to Earth",
+                                                          confidence="likely", sources=[]))], searches=0)])
+    app.run_wikipedia(wiki_http_with_indian_film(), Summarizer(claude, Budget(data["spend_usd"])), data)
+    assert len(claude.requests) == 2  # Eetha was not sent to Claude
+    # A day stored before the rule existed: no "folded" flag, but the page still folds it.
+    data["wikipedia"]["2026-12-06"] = {"day": "2026-12-06", "articles": [dict(EETHA, views=5, url="u")]}
+    render.write_site(data, now=NOW.timestamp(), site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
+    page = (tmp_path / "site" / "wikipedia" / "index.html").read_text()
+    cards, folded = page.split('<details class="folded">')
+    assert "Jane Doe" in cards and "Eetha" not in cards
+    assert "Indian film and TV: 1 hidden" in folded and "Eetha" in folded and "900k views" in folded
+    old = (tmp_path / "site" / "wikipedia" / "2026-12-06.html").read_text()
+    assert '<details class="folded">' in old and 'class="card"' not in old

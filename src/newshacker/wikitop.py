@@ -8,6 +8,7 @@ Free Wikimedia APIs:
 
 from __future__ import annotations
 
+import re
 import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
@@ -111,6 +112,14 @@ def page_summary(http: httpx.Client, title: str, lang: str = "en") -> dict | Non
     }
 
 
+def folded(article: dict, lang: str = "en") -> bool:
+    """True for pages hidden by default under the list (see config.WIKI_FOLD)."""
+    patterns = config.WIKI_FOLD.get(lang, ())
+    first_sentence = (article.get("extract") or "").strip().split(". ")[0]
+    text = " ".join((article.get("title") or "", article.get("description") or "", first_sentence))
+    return any(re.search(pattern, text) for pattern in patterns)
+
+
 def pick(http: httpx.Client, day: str, n: int = config.WIKI_TOP_N, lang: str = "en") -> list[dict] | None:
     """The day's n most-read articles that look like real human interest. None if not published yet."""
     candidates = top_candidates(http, day, lang)
@@ -128,9 +137,15 @@ def pick(http: httpx.Client, day: str, n: int = config.WIKI_TOP_N, lang: str = "
             continue
         if summary is None:
             continue
-        chosen.append({**summary, "key": candidate.title, "views": candidate.views,
-                       "raw_rank": candidate.rank, "desktop_share": share})
-        if len(chosen) >= n:
+        item = {**summary, "key": candidate.title, "views": candidate.views,
+                "raw_rank": candidate.rank, "desktop_share": share}
+        if folded(item, lang):
+            # Kept for the folded list, but doesn't take one of the n places.
+            if sum(1 for c in chosen if c.get("folded")) < config.WIKI_FOLD_MAX:
+                chosen.append({**item, "folded": True})
+            continue
+        chosen.append(item)
+        if sum(1 for c in chosen if not c.get("folded")) >= n:
             break
     if not chosen and errors:
         raise errors[0]

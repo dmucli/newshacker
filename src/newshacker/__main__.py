@@ -266,7 +266,8 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
         log(f"{name}: the list for {day} is not published yet")
     if record is None:
         return False
-    todo = [a for a in record["articles"] if "summary" not in a and not a.get("failed")]
+    todo = [a for a in record["articles"]
+            if "summary" not in a and not a.get("failed") and not a.get("folded")]
     if todo:
         log(f"\n{name}, {day}: {len(todo)} articles to explain")
     for article in todo:

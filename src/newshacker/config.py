@@ -52,6 +52,21 @@ WIKI_MAX_SEARCHES = 3           # web searches allowed per article
 WIKI_DESKTOP_MAX_SHARE = 0.9    # above this share of desktop views, the spike is probably automated
 WIKI_EXCLUDE = ("Main_Page", "Deaths_in_", "Wikipedia", "Special:", "Portal:", "File:", "Help:",
                 "Talk:", "Category:", "Template:", "User:", "Draft:", "-", "Undefined")
+# Pages folded away under the list by default, per language (regular expressions,
+# matched against the title, Wikipedia's short description and the first sentence).
+# They are listed with their views but not explained, so they cost nothing.
+# On English Wikipedia, Indian film and TV pages often fill half the top 10.
+WIKI_FOLD = {
+    "en": (
+        r"\bIndian\b[^.;]{0,40}\b(?:films?|cinema|actor|actress|actors|singer|playback singer|television|TV"
+        r"|web series|series|soap opera|director|filmmaker|producer|composer|music director|lyricist"
+        r"|screenwriter|dancer|model|comedian|YouTuber|rapper|reality show)\b",
+        r"\b(?:Hindi|Telugu|Tamil|Malayalam|Kannada|Marathi|Bengali|Punjabi|Bhojpuri|Gujarati|Odia)-language\b",
+        r"\b(?:Bollywood|Tollywood|Kollywood|Mollywood|Bigg Boss)\b",
+    ),
+}
+WIKI_FOLD_LABEL = {"en": "Indian film and TV"}
+WIKI_FOLD_MAX = 10              # folded pages kept per day, at most
 WIKI_SUMMARY_MIN_WORDS = 50
 WIKI_SUMMARY_MAX_WORDS = 160
 

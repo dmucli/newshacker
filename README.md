@@ -93,6 +93,7 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Models, limits, daily budget | `src/newshacker/config.py` |
 | How summaries are written | `prompts/article.md`, `prompts/discussion.md`, `prompts/wikipedia.md` |
 | How many Wikipedia articles, which pages are skipped | `WIKI_TOP_N` and `WIKI_EXCLUDE` in `src/newshacker/config.py` |
+| Which Wikipedia pages are hidden under the list (Indian film and TV) | `WIKI_FOLD` and `WIKI_FOLD_LABEL` in `src/newshacker/config.py` |
 | French translations, French Wikipedia entries | `prompts/translate.md`, `prompts/wikipedia_fr.md`, `prompts/banned_fr.txt` |
 | Interface text in both languages | `src/newshacker/i18n.py` |
 | Turn the French edition off for a run | `python run.py --no-french` |
