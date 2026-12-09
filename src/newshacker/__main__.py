@@ -339,6 +339,25 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
     return False
 
 
+def replace_artwork(http: httpx.Client, record: dict, path) -> None:
+    """Today's artwork was picked before the switch to a museum whose pictures can be shown: pick again."""
+    try:
+        section = today.art(http, record["day"])
+    except Exception as error:
+        log(f"  art: could not pick another work ({type(error).__name__}: {error})")
+        return
+    record["sections"]["art"] = section
+    record.get("note_tries", {}).pop("art", None)
+    for key in [k for k in record.get("fr", {}) if k.startswith("art.")]:
+        del record["fr"][key]
+    log(f"  art: replaced with {section['title']} ({section['museum']})")
+    try:
+        size = today.download_image(http, section["image"], path)
+        log(f"  art picture: saved on the site ({size // 1000} kB)")
+    except Exception as error:
+        log(f"  art picture: could not download this one either ({type(error).__name__})")
+
+
 def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = None, site_dir=None) -> bool:
     """The Today tab: fetch the day's seven features, write the notes, translate. Returns True if over budget.
 
@@ -366,6 +385,8 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
             log(f"  {name}: not available ({detail}), will retry next run")
             continue
         sections[name] = section
+        if section.get("fallback_reason"):
+            log(f"  {name}: first choice failed ({section['fallback_reason']}), used the fallback")
         log(f"  {name}: {section.get('title') or section.get('common') or section.get('word') or section.get('paper') or 'ok'}")
 
     # Pictures served from this site (the site is rebuilt from scratch on each run).
@@ -383,6 +404,9 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
                 detail = (f"{error.response.status_code}" if isinstance(error, httpx.HTTPStatusError)
                           else f"{type(error).__name__}: {error}")
                 log(f"  {name} picture for {record_day}: could not download ({detail})")
+                if name == "art" and record_day == day and "museum" not in section:
+                    replace_artwork(http, stored, path)
+
 
     # Notes, in one call for every section that has none yet.
     tries = record.setdefault("note_tries", {})
