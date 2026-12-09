@@ -1,0 +1,26 @@
+name: Probe daily sources (temporary)
+on:
+  push:
+    branches: [claude/hackernews-summarizer-app-w6dp3p]
+    paths: [.github/workflows/probe.yml]
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="newshacker/0.2 (https://github.com/$GITHUB_REPOSITORY)"
+          p() { echo; echo "===== $1"; curl -sSL -A "$UA" --max-time 25 -w "\n[HTTP %{http_code}]\n" "$1" | head -c ${2:-2500}; echo; }
+          p "https://api.inaturalist.org/v1/observations?project_id=inat-observation-of-the-day&per_page=2&order=desc&order_by=created_at" 4000
+          p "https://ourworldindata.org/atom-data-insights.xml" 4000
+          p "https://api.artic.edu/api/v1/artworks/search?query%5Bbool%5D%5Bmust%5D%5B0%5D%5Bterm%5D%5Bis_public_domain%5D=true&query%5Bbool%5D%5Bmust%5D%5B1%5D%5Bterm%5D%5Bis_boosted%5D=true&limit=1&page=5&fields=id,title,artist_display,date_display,image_id,medium_display,place_of_origin,short_description,description,thumbnail" 4000
+          p "https://lichess.org/api/puzzle/daily" 3000
+          p "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY" 2500
+          p "https://apod.nasa.gov/apod/astropix.html" 2500
+          p "https://chroniclingamerica.loc.gov/search/pages/results/?dateFilterType=range&date1=12/09/1926&date2=12/09/1926&sequence=1&format=json&rows=3" 3000
+          p "https://www.loc.gov/collections/chronicling-america/?start_date=1926-12-09&end_date=1926-12-09&fo=json&c=3&at=results" 4000
+          p "https://gallica.bnf.fr/services/Issues?ark=ark:/12148/cb34419111x/date&date=1926" 1500
+          p "https://gallica.bnf.fr/services/Issues?ark=ark:/12148/cb32895690j/date&date=1926" 1500
+          p "https://en.wiktionary.org/w/api.php?action=featuredfeed&feed=wotd&feedformat=atom" 3000
+          p "https://fr.wiktionary.org/w/api.php?action=paraminfo&modules=featuredfeed&format=json" 2500
+          p "https://en.wiktionary.org/api/rest_v1/page/definition/serendipity" 1500
