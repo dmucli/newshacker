@@ -116,9 +116,26 @@ def read_note(summary: dict, story: dict, lang: str = "en") -> Markup | None:
     return None
 
 
+def sparkline(values: list[int], width: int = 64, height: int = 18) -> dict | None:
+    """Points for a small line chart of daily views, or None when there's nothing to draw."""
+    if len(values) < 2 or max(values) <= 0:
+        return None
+    top, pad = max(values), 2
+    step = (width - 2 * pad) / (len(values) - 1)
+    points = [(pad + i * step, height - pad - (v / top) * (height - 2 * pad)) for i, v in enumerate(values)]
+    return {"points": " ".join(f"{x:.1f},{y:.1f}" for x, y in points),
+            "last_x": f"{points[-1][0]:.1f}", "last_y": f"{points[-1][1]:.1f}", "width": width, "height": height}
+
+
 def wiki_view(article: dict, lang: str = "en") -> dict:
     view = dict(article)
     view["views_label"] = short_number(article.get("views", 0), lang)
+    trend = article.get("trend") or []
+    view["spark"] = sparkline(trend)
+    if view["spark"]:
+        view["spark_label"] = STRINGS[lang]["spark_label"].format(
+            days=len(trend), first=short_number(trend[0], lang), last=short_number(trend[-1], lang),
+            peak=short_number(max(trend), lang))
     summary = article.get("summary")
     if summary:
         links = [Link(**link) for link in summary.get("links", [])]

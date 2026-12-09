@@ -63,6 +63,7 @@ STRINGS = {
         "not_ready": "The list for the latest day isn't ready yet. Wikipedia publishes it a few hours "
                      "after midnight UTC.",
         "fold_summary": "{label}: {n} hidden",
+        "spark_label": "Views per day over {days} days: {first} on the first day, {last} on the last, peak {peak}",
         "fold_note": "Hidden by default because these pages often fill half the list. "
                      "Listed by views, without an explanation.",
         "about_title": "newshacker: how it works",
@@ -117,6 +118,7 @@ STRINGS = {
         "not_ready": "La liste de la veille n'est pas encore prête. Wikipédia la publie quelques heures "
                      "après minuit UTC.",
         "fold_summary": "{label} : {n} masqués",
+        "spark_label": "Vues par jour sur {days} jours : {first} le premier jour, {last} le dernier, pic à {peak}",
         "fold_note": "Masqués par défaut, car ces pages occupent souvent la moitié de la liste. "
                      "Classés par vues, sans explication.",
         "about_title": "newshacker : comment ça marche",

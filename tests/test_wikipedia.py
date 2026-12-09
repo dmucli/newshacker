@@ -39,6 +39,11 @@ def wiki_http():
             return httpx.Response(200, json={"items": [{"articles": articles}]})
         if "/top/" in url:
             return httpx.Response(404, json={})
+        if "/per-article/" in url and "/all-access/" in url:
+            # Two weeks of views ending on the day: flat, then a spike.
+            items = [{"timestamp": f"202611{d:02d}00", "views": 1_000} for d in range(24, 31)]
+            items += [{"timestamp": f"202612{d:02d}00", "views": 1_000 * d * d} for d in range(1, 8)]
+            return httpx.Response(200, json={"items": items})
         if "/per-article/" in url:
             title = request.url.path.split("/user/")[1].split("/")[0]
             title = httpx.URL("https://x/" + title).path[1:]
@@ -317,3 +322,23 @@ def test_folded_pages_cost_nothing_and_sit_under_the_list(tmp_path, monkeypatch)
     assert "Indian film and TV: 1 hidden" in folded and "Eetha" in folded and "900k views" in folded
     old = (tmp_path / "site" / "wikipedia" / "2026-12-06.html").read_text()
     assert '<details class="folded">' in old and 'class="card"' not in old
+
+
+def test_trend_and_sparkline(tmp_path, monkeypatch):
+    values = wikitop.trend(wiki_http(), "Jane_Doe_(actress)", DAY)
+    assert len(values) == 14 and values[0] == 1_000 and values[-1] == 49_000
+
+    monkeypatch.setattr(wikitop, "latest_day", lambda now=None: DAY)
+    data = {"stories": {}, "front_page": [], "spend_usd": {},
+            "wikipedia": {"2026-12-06": {"day": "2026-12-06", "articles": [
+                {"title": "Old", "key": "Old_page", "views": 5, "url": "u", "summary": None}]}}}
+    claude = FakeResearcher([response([publish_block(dict(GOOD))], searches=0),
+                             response([publish_block(dict(GOOD, headline="Comet passes closest to Earth",
+                                                          confidence="likely", sources=[]))], searches=0)])
+    app.run_wikipedia(wiki_http(), Summarizer(claude, Budget(data["spend_usd"])), data)
+    assert all(len(a["trend"]) == 14 for r in data["wikipedia"].values() for a in r["articles"])
+
+    render.write_site(data, now=NOW.timestamp(), site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
+    page = (tmp_path / "site" / "wikipedia" / "index.html").read_text()
+    assert '<svg class="spark"' in page and "Views per day over 14 days: 1k on the first day, 49k on the last" in page
+    assert render.sparkline([0, 0, 0]) is None and render.sparkline([5]) is None

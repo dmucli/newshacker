@@ -11,7 +11,7 @@ from __future__ import annotations
 import re
 import time
 from dataclasses import dataclass
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote
 
 import httpx
@@ -91,6 +91,21 @@ def desktop_share(http: httpx.Client, title: str, day: str, lang: str = "en") ->
         views[access] = items[0]["views"] if items else 0
     total = sum(views.values())
     return views["desktop"] / total if total else None
+
+
+def trend(http: httpx.Client, title: str, day: str, lang: str = "en",
+          days: int = config.WIKI_TREND_DAYS) -> list[int]:
+    """Human views per day for the `days` days ending on `day`, oldest first. One request."""
+    end = date.fromisoformat(day)
+    start = end - timedelta(days=days - 1)
+    response = _get(http, f"{PAGEVIEWS}/per-article/{lang}.wikipedia/all-access/user/"
+                          f"{_path_title(title)}/daily/{start:%Y%m%d}/{end:%Y%m%d}")
+    if response.status_code == 404:
+        return []
+    response.raise_for_status()
+    by_day = {str(item.get("timestamp", ""))[:8]: item.get("views", 0)
+              for item in response.json().get("items", [])}
+    return [by_day.get(f"{start + timedelta(days=i):%Y%m%d}", 0) for i in range(days)]
 
 
 def page_summary(http: httpx.Client, title: str, lang: str = "en") -> dict | None:

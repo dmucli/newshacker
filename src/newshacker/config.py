@@ -66,6 +66,7 @@ WIKI_FOLD = {
     ),
 }
 WIKI_FOLD_LABEL = {"en": "Indian film and TV"}
+WIKI_TREND_DAYS = 14            # days of views drawn as a small line next to the count
 WIKI_FOLD_MAX = 10              # folded pages kept per day, at most
 WIKI_SUMMARY_MIN_WORDS = 50
 WIKI_SUMMARY_MAX_WORDS = 160
