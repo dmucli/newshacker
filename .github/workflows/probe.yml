@@ -10,15 +10,12 @@ jobs:
     steps:
       - run: |
           UA="newshacker/0.2 (https://github.com/$GITHUB_REPOSITORY)"
-          g() { curl -sSL -A "$UA" --max-time 30 -o "$2" -w "[HTTP %{http_code}] $1\n" "$1"; }
-          echo "== NASA API"; g "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY" a.json; head -c 1500 a.json; echo
-          echo "== APOD page"; g "https://apod.nasa.gov/apod/astropix.html" p.html; grep -oiE '<meta (property|name)="(og|twitter):[a-z:]+" content="[^"]{0,400}"' p.html | head -20; grep -oE 'https://[^" ]+\.(jpg|jpeg|png|gif)' p.html | sort -u | head -15
-          echo "== APOD archive page"; g "https://apod.nasa.gov/apod/ap261208.html" q.html; head -c 2500 q.html; echo
-          echo "== science.nasa.gov apod"; g "https://science.nasa.gov/apod/" r.html; grep -oiE '<meta (property|name)="(og|twitter):[a-z:]+" content="[^"]{0,400}"' r.html | head -12
-          for q in "start_date=1926-12-09&end_date=1926-12-09&dl=page" "dates=1926-12-09/1926-12-09&dl=page" "dates=1926-12-09&dl=page" "fa=date:1926-12-09"; do
-            echo "== loc $q"; g "https://www.loc.gov/collections/chronicling-america/?$q&fo=json&c=4&at=results" l.json
-            jq -c '.results[]? | {date, title: (.title|tostring|.[0:80]), id, page: (.page // .segment_count), img: (.image_url[-1]? // null), fulltext: (.fulltext_file // .full_text // null)}' l.json | head -4
-          done
-          echo "== loc one result keys"; jq -c '.results[0] | keys' l.json
-          echo "== iNat"; g "https://api.inaturalist.org/v1/observations?project_id=inat-observation-of-the-day&per_page=3&order=desc&order_by=created_at" i.json
-          jq -c '.results[] | {id, uri, observed_on, place_guess, user: .user.login, uname: .user.name, taxon: {name: .taxon.name, common: .taxon.preferred_common_name, rank: .taxon.rank, wiki: .taxon.wikipedia_url, iconic: .taxon.iconic_taxon_name}, photo: .photos[0].url, attr: .photos[0].attribution, lic: .photos[0].license_code, desc: (.description // "" | .[0:200])}' i.json
+          g() { curl -sSL -A "$UA" --max-time 40 -o "$2" -w "[HTTP %{http_code}] $1\n" "$1"; }
+          echo "== iNat"; g "https://api.inaturalist.org/v1/observations?project_id=inat-observation-of-the-day&per_page=2&order=desc&order_by=created_at" i.json
+          jq -c '.results[] | {id, uri, observed_on, place_guess, user: .user.login, uname: .user.name, taxon: {name: .taxon.name, common: .taxon.preferred_common_name, rank: .taxon.rank, wiki: .taxon.wikipedia_url, iconic: .taxon.iconic_taxon_name}, photo: .photos[0].url, attr: .photos[0].attribution, lic: .photos[0].license_code}' i.json
+          echo "== NASA IOTD rss"; g "https://www.nasa.gov/feeds/iotd-feed/" n.xml; head -c 3000 n.xml; echo
+          echo "== APOD API retry"; sleep 5; g "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY" a.json; head -c 800 a.json; echo
+          echo "== LoC resource"; g "https://www.loc.gov/resource/sn83045462/1926-12-09/ed-1/?sp=1&fo=json" r.json
+          jq -c 'keys' r.json; jq -c '.page // .resource | keys? // .' r.json | head -c 800; echo
+          jq -c '[.. | strings | select(test("full_text|fulltext|\\.txt|iiif.*default\\.jpg|/full/"))] | unique | .[0:12]' r.json
+          jq -c '{title: .item.title, date: .item.date, image: .resource.image, ft: .resource.fulltext_file, files: (.page[0]? // null)}' r.json | head -c 1500; echo
