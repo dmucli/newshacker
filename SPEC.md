@@ -114,7 +114,7 @@ Each Claude call returns JSON validated against a schema:
 |---|---|---|
 | Language | Python 3.12 | readable for a beginner; best article-extraction library (trafilatura) |
 | LLM | Claude API, official `anthropic` SDK | structured outputs, prompt caching |
-| Scheduler | GitHub Actions cron, every 2 hours | free on public repos, no server to run |
+| Scheduler | GitHub Actions cron, every 2 hours, plus a Timer workflow that waits 2 hours in a `timer` environment and starts the update | free on public repos, no server to run; the Timer covers the runs GitHub's cron skips |
 | Hosting | GitHub Pages | free, deploys from the same repo |
 | Secrets | `ANTHROPIC_API_KEY` in GitHub repository secrets | never in code |
 
@@ -145,6 +145,7 @@ newshacker/
   archive/            one JSON file per day, last 7 days
   .github/workflows/
     update.yml        every 2 hours: summarize, commit state.json, publish the page
+    timer.yml         backup clock: wait 2 hours, start update.yml, start itself again
     tests.yml         runs the tests on every pull request
 ```
 

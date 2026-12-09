@@ -45,6 +45,19 @@ The code becomes visible to anyone. Your API key does not, because it goes in th
 
 After that it runs by itself every 2 hours. Your page address is `https://<your-github-username>.github.io/newshacker/`.
 
+### 6. Make the 2-hour clock reliable
+
+GitHub's built-in schedule often skips runs on new or quiet repositories. A second workflow, **Timer**, works around that using only GitHub: it waits 2 hours, starts **Update page**, then starts itself again.
+
+The wait comes from a GitHub *environment*, which you create once:
+
+1. **Settings → Environments → New environment**.
+2. Name it `timer` and click **Configure environment**.
+3. Tick **Wait timer**, type `120`, then click **Save protection rules**.
+4. Open the **Actions** tab, click **Timer** in the left column, then **Run workflow → Run workflow**. This starts the chain.
+
+Each wait shows up as a "deployment" in the repository's sidebar. That's expected. If the `timer` environment ever loses its wait timer, the Timer run fails with a message saying so instead of starting updates back to back. Fix the setting and start Timer again. To stop the chain, click **Timer** in the Actions tab, then the **⋯** menu, then **Disable workflow**.
+
 ### If something goes wrong
 
 - **Red cross in Actions**: click the run, then the step with the red cross, and read the last lines. "authentication_error" means the secret is missing or mistyped (step 3). "Pages" errors usually mean step 4 wasn't done.
@@ -86,4 +99,4 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | What Claude does when a site blocks our reader | `prompts/article_web.md`, and `WEB_FALLBACK_PER_RUN` in `src/newshacker/config.py` (set to 0 to turn it off) |
 | Words that are never allowed | `prompts/banned.txt` |
 | How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories), `templates/wikipedia.html`, `templates/about.html` |
-| How often it runs | the `cron` line in `.github/workflows/update.yml` |
+| How often it runs | the **Wait timer** of the `timer` environment (Settings → Environments), and the `cron` line in `.github/workflows/update.yml` |
