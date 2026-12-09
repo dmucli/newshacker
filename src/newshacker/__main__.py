@@ -19,7 +19,7 @@ from datetime import date, timedelta
 import anthropic
 import httpx
 
-from . import archive, config, extract, hn, render, state as state_store, wiki, wikitop
+from . import archive, config, extract, hn, render, state as state_store, today, wiki, wikitop
 from .budget import Budget
 from .summarize import NoSummary, OverBudget, Summarizer
 
@@ -339,6 +339,79 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
     return False
 
 
+def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = None) -> bool:
+    """The Today tab: fetch the day's seven features, write the notes, translate. Returns True if over budget.
+
+    Each section is fetched on its own. One that fails is tried again on the next run.
+    """
+    days = data.setdefault("today", {})
+    day = today.today(now)
+    record = days.setdefault(day, {"day": day, "sections": {}})
+    sections = record["sections"]
+    seen = {d["sections"]["nature"]["id"] for d in days.values() if "nature" in d.get("sections", {})}
+    missing = [name for name in today.SECTIONS if name not in sections]
+    if missing:
+        log(f"\nToday, {day}: fetching {', '.join(missing)}")
+    for name in missing:
+        try:
+            if name == "nature":
+                section = today.nature(http, day, seen)
+                section["wiki_extract"] = today.wikipedia_extract(http, section["wikipedia"])
+            else:
+                section = today.FETCHERS[name](http, day)
+        except Exception as error:  # one bad source never stops the others
+            detail = (f"{error.response.status_code} from {error.request.url.host}"
+                      if isinstance(error, httpx.HTTPStatusError) else f"{type(error).__name__}: {error}")
+            log(f"  {name}: not available ({detail}), will retry next run")
+            continue
+        sections[name] = section
+        log(f"  {name}: {section.get('title') or section.get('common') or section.get('word') or section.get('paper') or 'ok'}")
+
+    # Notes, in one call for every section that has none yet.
+    tries = record.setdefault("note_tries", {})
+    todo = [n for n in today.NOTED if n in sections and "note" not in sections[n]
+            and tries.get(n, 0) < config.TODAY_NOTE_TRIES]
+    if todo:
+        try:
+            result = summarizer.today_notes({n: today.note_source(n, sections[n]) for n in todo}, day)
+        except OverBudget:
+            log("  daily budget reached, no notes today")
+            return True
+        except (NoSummary, anthropic.APIError) as error:
+            result = None
+            log(f"  notes: skipped this run ({error})")
+        for name in todo:
+            tries[name] = tries.get(name, 0) + 1
+        result = result or {"notes": {}}
+        for name, note in result["notes"].items():
+            sections[name]["note"] = {**note, "unchecked": result["unchecked"]}
+            log(f"  {name} note: {note['headline'] or '(main story not readable)'}")
+
+    # French: translate whatever English text is new or changed since the last run.
+    french = record.setdefault("fr", {})
+    texts = today.english_texts(record)
+    todo_fr = {k: v for k, v in texts.items() if french.get(k, {}).get("en") != v}
+    mark = fingerprint(todo_fr)
+    if todo_fr and record.get("fr_failed") != mark:
+        try:
+            translated = summarizer.translate_today(todo_fr)
+        except OverBudget:
+            log("  daily budget reached, no French today")
+            return True
+        except (NoSummary, anthropic.APIError) as error:
+            record["fr_failed"] = mark
+            log(f"  French: skipped ({error})")
+            translated = {}
+        for key, text in translated.items():
+            french[key] = {"en": todo_fr[key], "fr": text}
+        if translated:
+            log(f"  French: {len(translated)} of {len(todo_fr)} texts translated")
+
+    for old_day in sorted(days)[:-config.HISTORY_DAYS]:
+        del days[old_day]
+    return False
+
+
 class DryRunSummarizer:
     """Stands in for Claude so the whole pipeline can be tested for free."""
 
@@ -371,6 +444,14 @@ class DryRunSummarizer:
     def topics(self, stories):
         return {story["id"]: ["programming"] for story in stories}
 
+    def today_notes(self, material, day):
+        return {"notes": {name: {"found": True, "headline": f"[Dry run] {name}",
+                                 "text": "No API call in a dry run."} for name in material},
+                "unchecked": False, "problems": [], "model": "dry-run"}
+
+    def translate_today(self, texts):
+        return {key: f"[FR] {text}" for key, text in texts.items()}
+
     def discussion(self, story, comments_text):
         return {"main_view": f"[Dry run] {len(comments_text)} characters of comments selected.",
                 "disagreement": "", "additions": [], "links": [], "unchecked": False,
@@ -385,6 +466,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--no-discussions", action="store_true", help="skip comment summaries")
     parser.add_argument("--no-wikipedia", action="store_true", help="skip Wikipedia's most-read articles")
     parser.add_argument("--no-french", action="store_true", help="skip the French edition")
+    parser.add_argument("--no-today", action="store_true", help="skip the Today tab")
     args = parser.parse_args(argv)
 
     data = state_store.load()
@@ -406,6 +488,9 @@ def main(argv: list[str] | None = None) -> int:
                 over_budget = run_wikipedia(http, summarizer, data)
             if not over_budget and not args.no_wikipedia and not args.no_french:
                 over_budget = run_wikipedia(http, summarizer, data, lang="fr")
+            if not args.no_today:
+                # Fetching is free, so it runs even when the budget is spent; the notes wait.
+                over_budget = run_today(http, summarizer, data) or over_budget
         except httpx.HTTPError as error:
             log(f"Could not reach Hacker News ({error}). Nothing was changed.")
             return 1

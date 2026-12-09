@@ -99,6 +99,8 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Interface text in both languages | `src/newshacker/i18n.py` |
 | Turn the French edition off for a run | `python run.py --no-french` |
 | What Claude does when a site blocks our reader | `prompts/article_web.md`, and `WEB_FALLBACK_PER_RUN` in `src/newshacker/config.py` (set to 0 to turn it off) |
+| The Today tab: its sources, notes and French | `src/newshacker/today.py`, `prompts/today.md`, `prompts/today_fr.md`, `templates/today.html` |
+| Turn the Today tab off for a run | `python run.py --no-today` |
 | Words that are never allowed | `prompts/banned.txt` |
 | Icons, fonts and the offline script | `static/` (copied into the site as is) |
 | The site's address used in the RSS feed | `NEWSHACKER_SITE_URL` (only needed for a custom domain) |

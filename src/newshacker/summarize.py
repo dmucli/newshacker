@@ -114,6 +114,46 @@ TOPICS_SCHEMA = {
 }
 
 
+TODAY_NOTES_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "notes": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "section": {"type": "string", "enum": ["space", "nature", "art", "history"]},
+                    "found": {"type": "boolean"},
+                    "headline": {"type": "string"},
+                    "text": {"type": "string"},
+                },
+                "required": ["section", "found", "headline", "text"],
+                "additionalProperties": False,
+            },
+        },
+    },
+    "required": ["notes"],
+    "additionalProperties": False,
+}
+
+TRANSLATED_ITEMS_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {"key": {"type": "string"}, "text": {"type": "string"}},
+                "required": ["key", "text"],
+                "additionalProperties": False,
+            },
+        },
+    },
+    "required": ["items"],
+    "additionalProperties": False,
+}
+
+
 TRANSLATED_ARTICLE_SCHEMA = {
     "type": "object",
     "properties": {
@@ -319,6 +359,33 @@ class Summarizer:
         if len(result.get("link_labels", [])) != len(source["link_labels"]):
             result["link_labels"] = source["link_labels"]  # keep the English labels rather than mismatch them
         return result
+
+    # --- Today tab ---------------------------------------------------------------
+
+    def today_notes(self, material: dict[str, dict], day: str) -> dict:
+        """{section: {"found", "headline", "text"}} for the sections in `material`, plus "unchecked"/"problems"."""
+        sections = list(material)
+        user = (f"Today's date: {day}\n\n<material>\n"
+                f"{json.dumps(material, ensure_ascii=False, indent=1)}\n</material>")
+        result = self._call_checked(config.ARTICLE_MODEL, prompt("today"), user, TODAY_NOTES_SCHEMA,
+                                    lambda r: lint.check_today_notes(r, sections))
+        notes = {}
+        for note in result.get("notes", []):
+            name = note.get("section")
+            if name in material and name not in notes:
+                found = bool(note.get("found")) and bool(note.get("text", "").strip())
+                notes[name] = {"found": found, "headline": note.get("headline", "").strip().rstrip(".") if found else "",
+                               "text": note.get("text", "").strip() if found else ""}
+        return {"notes": notes, "unchecked": result["unchecked"], "problems": result["problems"],
+                "model": result["model"]}
+
+    def translate_today(self, texts: dict[str, str]) -> dict[str, str]:
+        """French for each key. Keys missing from the answer are left out (the page shows the English)."""
+        source = {"items": [{"key": k, "text": v} for k, v in texts.items()]}
+        result = self._call(config.TRANSLATE_MODEL, prompt("today_fr"), self._source(source),
+                            TRANSLATED_ITEMS_SCHEMA)
+        return {item["key"]: item["text"].strip() for item in result.get("items", [])
+                if item.get("key") in texts and item.get("text", "").strip()}
 
     @staticmethod
     def _source(source: dict) -> str:

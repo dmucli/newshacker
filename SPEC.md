@@ -290,6 +290,26 @@ Interface. All interface text is in `src/newshacker/i18n.py`. French typography 
 
 Cost. About 140 texts a day to translate at roughly $0.015 each with Opus: about €2. French Wikipedia: about €2, like the English one. The daily cap moves from €8 to €10, the ceiling set at the start of the project. Order within a run: Hacker News, French translations, English Wikipedia, French Wikipedia. If the cap is reached, the later steps wait for the next day.
 
+## 12. Today tab (v0.7)
+
+A fourth tab, decided on 9 December 2026: seven small things to look at each day, from free public sources, so the site isn't only news. Code in `src/newshacker/today.py`, page in `templates/today.html`.
+
+| Section | Source | What is shown |
+|---|---|---|
+| Space picture | NASA Astronomy Picture of the Day (API; `NASA_API_KEY` if set, else the shared demo key). When APOD is down, NASA's Image of the Day feed | Picture, a plain note written from NASA's text |
+| Chart | Our World in Data, latest "Data Insight" (Atom feed, CC BY) | Chart and the first two paragraphs of its text |
+| Nature photo | iNaturalist, Observation of the Day project. The newest one not shown in the last 7 days | Photo, names, place, a note grounded on the species' Wikipedia lead |
+| Artwork | Art Institute of Chicago, highlighted public-domain works (about 230). The day number picks one | Picture (IIIF), artist, date, a note from the museum's text |
+| 100 years ago | Library of Congress, Chronicling America: a front page from the same date 100 years ago, the Washington Evening Star when there is one | Scan, and the main story read from the OCR text. If Claude can't tell what it is, the page says so |
+| Word | Wiktionary word of the day (English) | Word, part of speech, two definitions per sense. In French: "Le mot anglais du jour", definitions translated |
+| Chess | Lichess daily puzzle | Board drawn on the page (SVG, from the FEN), side to move, rating, solution hidden behind a click |
+
+Each source is fetched on its own. One that fails is logged and tried again on the next run; the others are kept. Fetching is free, so it runs even when the budget is spent.
+
+Writing. One Opus call per day writes the notes for space, nature, art and history (`prompts/today.md`), only from the material given, checked by the linter (12-word headlines, 35 to 100 words, 120 for history), with one rewrite. A section whose note fails twice is shown without one. One more call translates every English text on the page into French (`prompts/today_fr.md`); later runs translate only what's new. Images are linked from the sources, not copied, with credits.
+
+Cost: about $0.05 to $0.10 a day. Days kept: 7, like the other tabs.
+
 ## Appendix: sample output
 
 Written by hand to show the target style, using a real 2014 event.
