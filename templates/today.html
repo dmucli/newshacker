@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block subnav %}
+<div class="subnav"><p>{{ intro }}</p></div>
+{% endblock %}
+
+{% block content %}
+{% if untranslated %}<p class="note">{{ t.untranslated_note }}</p>{% endif %}
+{% for item in items %}
+<article class="card today-item {{ item.kind }}" id="{{ item.kind }}">
+  <p class="kicker">{{ item.kicker }}</p>
+  <h2>{% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h2>
+  {% if item.meta %}<p class="meta">{% for m in item.meta %}{{ m }}{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+
+  {% if item.kind == "chess" %}
+  {% set b = item.board %}
+  <svg class="board" viewBox="-16 0 336 336" role="img" aria-label="{{ item.board_label }}">
+    {% for sq in b.squares %}<rect x="{{ sq.x }}" y="{{ sq.y }}" width="40" height="40" class="{{ 'd' if sq.dark else 'l' }}{{ ' m' if sq.mark }}"/>{% endfor %}
+    {% for sq in b.squares if sq.piece %}<text x="{{ sq.x + 20 }}" y="{{ sq.y + 33 }}" class="{{ 'pw' if sq.white else 'pb' }}">{{ sq.piece }}</text>{% endfor %}
+    {% for r in b.ranks %}<text x="-8" y="{{ loop.index0 * 40 + 25 }}" class="co">{{ r }}</text>{% endfor %}
+    {% for f in b.files %}<text x="{{ loop.index0 * 40 + 20 }}" y="333" class="co">{{ f }}</text>{% endfor %}
+  </svg>
+  <p>{{ t.find_best }}{% if b.squares | selectattr("mark") | list %} {{ t.last_move }}{% endif %}</p>
+  <details class="solution"><summary>{{ t.solution }}</summary><p>{{ item.solution }}</p></details>
+  <p class="source"><a href="{{ item.url }}">{{ t.solve_on }}</a></p>
+
+  {% elif item.kind == "word" %}
+  {% for sense in item.senses %}
+  <p class="pos">{{ sense.pos }}</p>
+  <ol class="defs">{% for d in sense.definitions %}<li>{{ d }}</li>{% endfor %}</ol>
+  {% endfor %}
+  <p class="source"><a href="{{ item.url }}">{{ item.source }}</a></p>
+
+  {% else %}
+  {% if item.image %}
+  <a href="{{ item.url }}" tabindex="-1" aria-hidden="true" class="pic"><img src="{{ item.image }}" alt="{{ item.alt }}"{% if not loop.first %} loading="lazy"{% endif %} referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+  {% endif %}
+  {% for p in item.paragraphs %}<p>{{ p }}</p>{% endfor %}
+  {% if item.note %}<p class="note">{{ item.note }}</p>{% endif %}
+  {% if item.flag %}<p class="note flag">{{ t.unchecked }}</p>{% endif %}
+  <p class="source">{% if item.credit %}{{ item.credit }} · {% endif %}<a href="{{ item.url }}">{{ item.source }}</a></p>
+  {% endif %}
+</article>
+{% endfor %}
+
+{% if previous_day or next_day %}
+<nav class="pager" aria-label="{{ t.other_days }}">
+  <span>{% if previous_day %}<a href="{{ previous_day }}.html">← {{ previous_day_label }}</a>{% endif %}</span>
+  <span>{% if next_day %}<a href="{{ next_day }}.html">{{ next_day_label }} →</a>{% endif %}</span>
+</nav>
+{% endif %}
+{% endblock %}

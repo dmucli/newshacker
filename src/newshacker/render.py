@@ -5,6 +5,8 @@
     site/archive/2026-12-08.html    every story seen on the front page that day
     site/wikipedia/index.html       Wikipedia's most-read articles, latest day
     site/wikipedia/2026-12-07.html  same, for each of the last 7 days
+    site/today/index.html           the Today tab: seven daily features
+    site/today/2026-12-09.html      same, for each of the last 7 days
     site/about.html                 how it works
     site/fr/...                     the same pages in French (Wikipedia: French Wikipedia's own list)
 """
@@ -21,7 +23,7 @@ from urllib.parse import urlparse
 from markupsafe import Markup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import archive, config, feed, i18n, wikitop
+from . import archive, config, feed, i18n, today, wikitop
 from .i18n import STRINGS, day_label
 from .wiki import Link, linkify
 
@@ -147,6 +149,106 @@ def wiki_view(article: dict, lang: str = "en") -> dict:
     return view
 
 
+def first_words(text: str, n: int = 80) -> str:
+    """The first n words, cut at a sentence end when possible (for texts shown without a note)."""
+    words = text.split()
+    if len(words) <= n:
+        return text
+    cut = " ".join(words[:n])
+    end = max(cut.rfind(". "), cut.rfind(".\n"))
+    return cut[:end + 1] if end > len(cut) // 2 else cut + "..."
+
+
+def today_view(record: dict, lang: str = "en") -> tuple[list[dict], bool]:
+    """One dict per section, in page order, in the page's language where a translation exists.
+
+    Also says whether any English text is still waiting for its translation.
+    """
+    t = STRINGS[lang]
+    french = record.get("fr", {}) if lang != "en" else {}
+    sections = record.get("sections", {})
+    pending = []
+
+    def tr(key: str, english: str) -> str:
+        if lang == "en" or not english:
+            return english
+        entry = french.get(key)
+        if entry and entry.get("en") == english:
+            return entry["fr"]
+        pending.append(key)
+        return english
+
+    items = []
+    for name in today.SECTIONS:
+        s = sections.get(name)
+        if not s:
+            continue
+        note = s.get("note") or {}
+        item = {"kind": name, "kicker": t["kicker"][name], "url": s.get("url"), "meta": [], "paragraphs": [],
+                "image": s.get("image"), "alt": s.get("alt") or "", "credit": "", "flag": note.get("unchecked")}
+        if name == "space":
+            item["title"] = tr("space.headline", note.get("headline")) or tr("space.title", s["title"])
+            item["paragraphs"] = [tr("space.text", note["text"])] if note.get("text") else [first_words(s["text"])]
+            if note.get("headline") and s["title"]:
+                item["meta"].append(tr("space.title", s["title"]))
+            item["alt"] = s["title"]
+            item["credit"] = f"{t['image_credit']}: {s['credit']}" if s.get("credit") else ""
+            item["source"] = t["source"][s.get("source", "apod")]
+        elif name == "chart":
+            item["title"] = tr("chart.title", s["title"])
+            item["paragraphs"] = [tr(f"chart.text.{i}", p) for i, p in enumerate(s["text"])]
+            item["credit"] = ", ".join(a for a in s.get("authors", []) if a)
+            item["source"] = f"{t['source']['chart']}, {t['cc_by']}"
+        elif name == "nature":
+            item["title"] = tr("nature.headline", note.get("headline")) or s["common"][:1].upper() + s["common"][1:] or s["name"]
+            item["meta"] = [Markup("<i>{}</i>").format(s["name"])]
+            if s.get("place"):
+                item["meta"].append(t["seen_in"].format(place=s["place"]))
+            item["paragraphs"] = [tr("nature.text", note["text"])] if note.get("text") else []
+            item["alt"] = s["common"] or s["name"]
+            item["credit"] = s.get("credit", "")
+            item["source"] = t["source"]["nature"]
+        elif name == "art":
+            item["title"] = tr("art.title", s["title"])
+            item["meta"] = [x for x in (s["artist"], s["date"], s["medium"]) if x]
+            item["paragraphs"] = ([tr("art.text", note["text"])] if note.get("text")
+                                  else [first_words(s["about"])] if s.get("about") else [])
+            item["alt"] = item["alt"] or s["title"]
+            item["source"] = f"{t['source']['art']}, {t['public_domain']}"
+        elif name == "history":
+            caption = t["front_page_of"].format(paper=s["paper"], day=day_label(s["date"], lang))
+            if note.get("found"):
+                item["title"] = tr("history.headline", note["headline"])
+                item["paragraphs"] = [tr("history.text", note["text"])]
+                item["meta"] = [caption]
+            else:
+                item["title"] = caption
+                item["note"] = t["story_unread"]
+            item["alt"] = caption
+            item["source"] = f"{t['source']['history']}, {t['public_domain']}"
+        elif name == "word":
+            item["title"] = s["word"]
+            item["senses"] = [{"pos": t["pos"].get(sense["pos"], sense["pos"]),
+                               "definitions": [tr(f"word.{i}.{j}", d) for j, d in enumerate(sense["definitions"])]}
+                              for i, sense in enumerate(s["senses"])]
+            item["source"] = t["source"]["word"]
+        elif name == "chess":
+            try:
+                item["board"] = today.board(s["fen"], s.get("last_move", ""))
+                item["solution"] = ", ".join(today.solution_text(s["fen"], s.get("solution", [])))
+            except (ValueError, IndexError, KeyError):
+                continue
+            side = t["white_to_move"] if item["board"]["to_move"] == "white" else t["black_to_move"]
+            item["title"] = side
+            item["board_label"] = t["board_label"].format(side=side)
+            item["meta"] = [t["rating"].format(n=s["rating"])] if s.get("rating") else []
+            item["source"] = t["source"]["chess"]
+        items.append(item)
+    for item in items:
+        item["meta"] = [Markup.escape(m) if not isinstance(m, Markup) else m for m in item["meta"]]
+    return items, bool(pending)
+
+
 class Site:
     def __init__(self, now: float, over_budget: bool = False, lang: str = "en"):
         self.now = now
@@ -227,6 +329,18 @@ class Site:
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))
 
+    # --- Today ----------------------------------------------------------------
+
+    def today_day(self, record: dict | None, older: str | None, newer: str | None, path: str) -> str:
+        day = record["day"] if record else None
+        items, untranslated = today_view(record or {}, self.lang)
+        return self.page("today.html", path, page_title=self.t["today_title"] + (f", {self.label(day)}" if day else ""),
+                         description=self.t["today_description"], section="today",
+                         intro=self.t["today_intro"].format(day=self.label(day)) if day else self.t["today_none"],
+                         items=items, untranslated=untranslated and self.lang != "en",
+                         previous_day=older, previous_day_label=self.label(older),
+                         next_day=newer, next_day_label=self.label(newer))
+
     def about(self) -> str:
         template = "about.html" if self.lang == "en" else f"about_{self.lang}.html"
         return self.page(template, "about.html", page_title=self.t["about_title"],
@@ -267,7 +381,7 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
     for lang in i18n.LANGS:
         site = Site(now, over_budget, lang)
         out = site_dir if lang == "en" else site_dir / lang
-        for sub in ("archive", "wikipedia"):
+        for sub in ("archive", "wikipedia", "today"):
             (out / sub).mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(site.front_page(state))
         (out / "feed.xml").write_text(feed.build(site.front_views(state), now, lang))
@@ -294,3 +408,14 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
         latest = wiki[wiki_days[0]] if wiki_days else None
         older = wiki_days[1] if len(wiki_days) > 1 else None
         (out / "wikipedia" / "index.html").write_text(site.wiki_day(latest, older, None, "wikipedia/index.html"))
+
+        # Today, newest first. index.html shows the latest day.
+        days = state.get("today", {})
+        today_days = sorted(days, reverse=True)
+        for i, day in enumerate(today_days):
+            newer = today_days[i - 1] if i > 0 else None
+            older = today_days[i + 1] if i + 1 < len(today_days) else None
+            (out / "today" / f"{day}.html").write_text(site.today_day(days[day], older, newer, f"today/{day}.html"))
+        latest = days[today_days[0]] if today_days else None
+        older = today_days[1] if len(today_days) > 1 else None
+        (out / "today" / "index.html").write_text(site.today_day(latest, older, None, "today/index.html"))

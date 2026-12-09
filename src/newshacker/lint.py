@@ -127,3 +127,30 @@ def check_trending(summary: dict, lang: str = "en") -> list[str]:
         problems.append(f"why and about have {total} words together (min {low}).")
     problems += check_text(headline + "\n\n" + body, lang)
     return _dedupe(problems)
+
+
+def check_today_notes(result: dict, sections: list[str], lang: str = "en") -> list[str]:
+    """Notes for the Today page: one per section asked for, short, plain."""
+    problems = []
+    limits = config.LIMITS[lang]
+    notes = {note.get("section"): note for note in result.get("notes", [])}
+    for name in sections:
+        note = notes.get(name)
+        if note is None:
+            problems.append(f"No note for the {name} section.")
+            continue
+        if name == "history" and not note.get("found"):
+            continue
+        headline, text = note.get("headline", ""), note.get("text", "")
+        if len(words(headline)) > limits["headline"]:
+            problems.append(f"{name}: headline has {len(words(headline))} words (max {limits['headline']}).")
+        if ":" in headline or "?" in headline:
+            problems.append(f"{name}: headline uses a colon or a question. Write one plain statement.")
+        low, high = config.TODAY_NOTE_WORDS["history" if name == "history" else "other"]
+        count = len(words(text))
+        if count > high:
+            problems.append(f"{name}: text has {count} words (max {high}).")
+        if count < low:
+            problems.append(f"{name}: text has {count} words (min {low}).")
+        problems += [f"{name}: {p}" for p in check_text(headline + "\n\n" + text, lang)]
+    return _dedupe(problems)
