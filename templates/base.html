@@ -69,6 +69,21 @@
   .subnav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font: .85rem var(--sans); color: var(--muted); margin: .9rem 0 .25rem; }
   .subnav p { margin: 0; }
 
+  /* Topic filter */
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .9rem 0 .2rem; }
+  .chip { font: 600 .78rem/1 var(--sans); color: var(--muted); background: transparent; border: 1px solid var(--line);
+          border-radius: 999px; padding: .42rem .75rem; cursor: pointer; }
+  .chip .n { font-weight: 400; color: var(--faint); margin-left: .15rem; font-variant-numeric: tabular-nums; }
+  .chip:hover { color: var(--text); border-color: var(--muted); }
+  .chip[aria-pressed="true"] { color: var(--bg); background: var(--text); border-color: var(--text); }
+  .chip[aria-pressed="true"] .n { color: var(--bg); opacity: .7; }
+  .meta .topic { white-space: nowrap; }
+  @media (max-width: 560px) {
+    .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -1.25rem; padding-right: 1.25rem; }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip { flex: none; }
+  }
+
   /* Story cards */
   article.card { border-bottom: 1px solid var(--line); padding: 1.3rem 0; }
   article.card::after { content: ""; display: block; clear: both; }
@@ -205,6 +220,29 @@
       if (d.open && !frame.src) frame.src = frame.dataset.src;
     });
   });
+
+  // Topic filter. The choice sits in the address (?topic=ai), so a filtered page can be shared.
+  (function () {
+    var chips = document.querySelectorAll(".chip");
+    if (!chips.length) return;
+    var cards = document.querySelectorAll("article[data-topics]");
+    function apply(topic) {
+      if (topic && !document.querySelector('.chip[data-topic="' + topic + '"]')) topic = "";
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", String(c.dataset.topic === topic)); });
+      cards.forEach(function (card) {
+        card.hidden = !!topic && card.dataset.topics.split(" ").indexOf(topic) === -1;
+      });
+      var url = new URL(location.href);
+      if (topic) url.searchParams.set("topic", topic); else url.searchParams.delete("topic");
+      history.replaceState(null, "", url);
+    }
+    chips.forEach(function (c) {
+      c.addEventListener("click", function () {
+        apply(c.getAttribute("aria-pressed") === "true" ? "" : c.dataset.topic);
+      });
+    });
+    apply(new URLSearchParams(location.search).get("topic") || "");
+  })();
 
   // "New" badge on stories you haven't seen before. Stored in this browser only.
   (function () {

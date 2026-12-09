@@ -215,6 +215,10 @@ History. Every run writes the day's stories to `archive/YYYY-MM-DD.json` (UTC), 
 
 None of this costs API money: pictures and preview checks come from the article fetch the app already does.
 
+## 8b. Topics
+
+Each front-page story gets one or two topics (AI, Programming, Security, Science, Hardware, Business, Policy & law, Culture). One Haiku call per run tags every front-page story that has none yet, from its headline, site and first paragraph, so it costs about a cent a run. Chips above the list filter the page; the choice is kept in the address (`?topic=ai`) so a filtered page can be shared. The prompt is `prompts/topics.md`, the list `TOPICS` in `summarize.py`.
+
 ## 9. Wikipedia most-read (v0.4)
 
 A second tab lists the 10 English Wikipedia articles people read most the previous day (UTC), and says why each one was popular.

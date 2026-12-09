@@ -80,6 +80,7 @@ def story_view(story: dict, now: float, lang: str = "en") -> dict:
         "image": story.get("image"),
         "embed_url": embed_url,
         "is_video": bool(embed_url and "youtube" in embed_url),
+        "topics": [{"key": key, "label": t["topics"][key]} for key in story.get("topics", []) if key in t["topics"]],
     }
     if summary:
         links = [Link(**link) for link in summary.get("links", [])]
@@ -89,6 +90,16 @@ def story_view(story: dict, now: float, lang: str = "en") -> dict:
         view["show_hn_title"] = summary["headline"].strip().lower() != story["title"].strip().lower()
         view["read_note_html"] = read_note(summary, story, lang)
     return view
+
+
+def topic_chips(views: list[dict], lang: str = "en") -> list[dict]:
+    """The filter buttons: topics present on the page, in a fixed order, with counts."""
+    labels = STRINGS[lang]["topics"]
+    counts: dict[str, int] = {}
+    for view in views:
+        for topic in view["topics"]:
+            counts[topic["key"]] = counts.get(topic["key"], 0) + 1
+    return [{"key": key, "label": label, "count": counts[key]} for key, label in labels.items() if key in counts]
 
 
 def read_note(summary: dict, story: dict, lang: str = "en") -> Markup | None:
@@ -149,17 +160,19 @@ class Site:
 
     def front_page(self, state: dict) -> str:
         stories = [state["stories"][str(i)] for i in state["front_page"] if str(i) in state["stories"]]
+        views = [story_view(s, self.now, self.lang) for s in stories]
         return self.page("index.html", "index.html", page_title=self.t["hn_title"],
                          description=self.t["hn_description"], section="hn", intro=self.t["hn_intro"],
-                         stories=[story_view(s, self.now, self.lang) for s in stories])
+                         stories=views, chips=topic_chips(views, self.lang))
 
     def hn_day(self, record: dict, older: str | None, newer: str | None) -> str:
         day = record["day"]
+        views = [story_view(s, self.now, self.lang) for s in archive.ordered(record)]
         return self.page("index.html", f"archive/{day}.html",
                          page_title=self.t["hn_day_title"].format(day=self.label(day)),
                          description=self.t["hn_description"], section="hn", is_day_page=True,
                          intro=self.t["hn_day_intro"].format(day=self.label(day)),
-                         stories=[story_view(s, self.now, self.lang) for s in archive.ordered(record)],
+                         stories=views, chips=topic_chips(views, self.lang),
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))
 
