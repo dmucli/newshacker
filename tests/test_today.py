@@ -100,6 +100,9 @@ def internet(broken: set[str] = frozenset(), apod_down: bool = False):
             return httpx.Response(200, json=INAT, request=request)
         if "/page/summary/Leopard" in url:
             return httpx.Response(200, json={"extract": "The leopard is a large cat native to Africa and Asia."})
+        if host == "www.artic.edu" and "/iiif/" in url:
+            return httpx.Response(200, content=b"\xff\xd8\xff fake jpeg", headers={"content-type": "image/jpeg"},
+                                  request=request)
         if host == "api.artic.edu":
             page = int(request.url.params["page"])
             return httpx.Response(200, json={"pagination": {"total": 229}, "data": [{**ARTWORK, "page": page}]})
@@ -278,6 +281,26 @@ def test_unreadable_front_page_and_failed_notes():
     record = data["today"][DAY]
     assert record["note_tries"]["space"] == config.TODAY_NOTE_TRIES
     assert "note" not in record["sections"]["space"]
+
+
+def test_artwork_picture_is_saved_on_the_site(tmp_path):
+    data = {"spend_usd": {}, "stories": {}, "front_page": []}
+    site = tmp_path / "site"
+    app.run_today(internet(), app.DryRunSummarizer(), data, now=NOW, site_dir=site)
+    saved = site / "today" / "media" / f"{DAY}-art.jpg"
+    assert saved.read_bytes().startswith(b"\xff\xd8")
+    render.write_site(data, now=NOW, site_dir=site, archive_dir=tmp_path / "archive")
+    assert f'src="../today/media/{DAY}-art.jpg"' in (site / "today" / "index.html").read_text()
+    assert f'src="../../today/media/{DAY}-art.jpg"' in (site / "fr" / "today" / "index.html").read_text()
+
+
+def test_artwork_falls_back_to_the_museum_address(tmp_path):
+    data = {"spend_usd": {}, "stories": {}, "front_page": []}
+    site = tmp_path / "site"
+    app.run_today(internet(broken={"/iiif/"}), app.DryRunSummarizer(), data, now=NOW, site_dir=site)
+    assert not (site / "today" / "media").exists()
+    render.write_site(data, now=NOW, site_dir=site, archive_dir=tmp_path / "archive")
+    assert 'src="https://www.artic.edu/iiif/2/abc-123/full/843,/0/default.jpg"' in (site / "today" / "index.html").read_text()
 
 
 def test_old_days_are_dropped():

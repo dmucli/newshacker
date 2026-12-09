@@ -339,11 +339,12 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
     return False
 
 
-def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = None) -> bool:
+def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = None, site_dir=None) -> bool:
     """The Today tab: fetch the day's seven features, write the notes, translate. Returns True if over budget.
 
     Each section is fetched on its own. One that fails is tried again on the next run.
     """
+    site_dir = site_dir or config.SITE_DIR
     days = data.setdefault("today", {})
     day = today.today(now)
     record = days.setdefault(day, {"day": day, "sections": {}})
@@ -366,6 +367,22 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
             continue
         sections[name] = section
         log(f"  {name}: {section.get('title') or section.get('common') or section.get('word') or section.get('paper') or 'ok'}")
+
+    # Pictures served from this site (the site is rebuilt from scratch on each run).
+    for record_day, stored in sorted(days.items()):
+        for name in today.LOCAL_IMAGES:
+            section = stored.get("sections", {}).get(name)
+            path = site_dir / "today" / "media" / today.local_image_name(record_day, name)
+            if not section or not section.get("image") or path.exists():
+                continue
+            try:
+                size = today.download_image(http, section["image"], path)
+                if record_day == day:
+                    log(f"  {name} picture: saved on the site ({size // 1000} kB)")
+            except Exception as error:  # the page falls back to the source's own address
+                detail = (f"{error.response.status_code}" if isinstance(error, httpx.HTTPStatusError)
+                          else f"{type(error).__name__}: {error}")
+                log(f"  {name} picture for {record_day}: could not download ({detail})")
 
     # Notes, in one call for every section that has none yet.
     tries = record.setdefault("note_tries", {})

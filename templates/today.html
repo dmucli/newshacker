@@ -33,7 +33,7 @@
 
   {% else %}
   {% if item.image %}
-  <a href="{{ item.url }}" tabindex="-1" aria-hidden="true" class="pic"><img src="{{ item.image }}" alt="{{ item.alt }}"{% if not loop.first %} loading="lazy"{% endif %} referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
+  <a href="{{ item.url }}" tabindex="-1" aria-hidden="true" class="pic"><img src="{{ (static ~ item.local_image) if item.local_image else item.image }}" alt="{{ item.alt }}"{% if not loop.first %} loading="lazy"{% endif %} referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>
   {% endif %}
   {% for p in item.paragraphs %}<p>{{ p }}</p>{% endfor %}
   {% if item.note %}<p class="note">{{ item.note }}</p>{% endif %}

@@ -72,6 +72,15 @@ STRINGS = {
         "spark_label": "Views per day over {days} days: {first} on the first day, {last} on the last, peak {peak}",
         "fold_note": "Hidden by default because these pages often fill half the list. "
                      "Listed by views, without an explanation.",
+        # Front page
+        "tab_home": "Front page",
+        "home_title": "newshacker: the day in plain English",
+        "home_description": "Tech news, what the world is reading on Wikipedia, and things to look at, "
+                            "explained in plain English.",
+        "home_intro": "A bit of everything: the top of Hacker News, today's pictures and puzzle, and what "
+                      "the world read on Wikipedia.",
+        "home_all_hn": "All {n} stories", "home_all_today": "All seven", "home_all_wiki": "Top 10",
+        "home_wiki": "Most read on Wikipedia",
         # Today
         "tab_today": "Today",
         "today_title": "newshacker: today",
@@ -158,6 +167,15 @@ STRINGS = {
         "spark_label": "Vues par jour sur {days} jours : {first} le premier jour, {last} le dernier, pic à {peak}",
         "fold_note": "Masqués par défaut, car ces pages occupent souvent la moitié de la liste. "
                      "Classés par vues, sans explication.",
+        # Front page
+        "tab_home": "À la une",
+        "home_title": "newshacker : la journée expliquée simplement",
+        "home_description": "L'actualité tech, ce que le monde lit sur Wikipédia et des choses à découvrir, "
+                            "expliqués simplement.",
+        "home_intro": "Un peu de tout : le haut de Hacker News, les images et le problème du jour, et ce que "
+                      "les lecteurs de Wikipédia ont consulté.",
+        "home_all_hn": "Les {n} articles", "home_all_today": "Les sept", "home_all_wiki": "Le top 10",
+        "home_wiki": "Les plus lus sur Wikipédia",
         # Today
         "tab_today": "Aujourd'hui",
         "today_title": "newshacker : aujourd'hui",

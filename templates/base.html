@@ -91,6 +91,10 @@
   nav.tabs a { color: var(--muted); text-decoration: none; padding: .45rem 0; margin-bottom: -2px; border-bottom: 3px solid transparent; }
   nav.tabs a:hover { color: var(--text); }
   nav.tabs a.current { color: var(--text); border-bottom-color: var(--accent); }
+  @media (max-width: 560px) {
+    nav.tabs { gap: 1.1rem; overflow-x: auto; white-space: nowrap; scrollbar-width: none; margin-right: -1.25rem; padding-right: 1.25rem; }
+    nav.tabs::-webkit-scrollbar { display: none; }
+  }
   .subnav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font: .85rem var(--sans); color: var(--muted); margin: .9rem 0 .25rem; }
   .subnav p { margin: 0; }
 
@@ -158,6 +162,40 @@
   .discussion ul { margin: 0 0 .5rem; padding-left: 1.1rem; }
   .preview iframe { display: block; width: 100%; height: 540px; border: 1px solid var(--line); border-radius: 6px; margin-top: .5rem; background: #fff; }
   .preview .open { font: .8rem var(--sans); margin-top: .3rem; }
+
+  /* Front page */
+  .block { margin: 1.6rem 0 .5rem; }
+  .block-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+                font: 700 .75rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .08em;
+                border-bottom: 1px solid var(--text); padding-bottom: .35rem; margin: 0 0 .2rem; }
+  .block-head a { color: var(--text); text-decoration: none; }
+  .block-head a.all { color: var(--muted); font-weight: 600; text-transform: none; letter-spacing: 0; font-size: .8rem; }
+  .block-head a:hover { color: var(--accent); }
+  .brief { padding: .85rem 0; border-bottom: 1px solid var(--line); }
+  .brief h3 { font-size: 1.12rem; font-weight: 650; line-height: 1.3; margin: 0 0 .2rem; letter-spacing: -.01em; }
+  .brief h3 a { color: inherit; text-decoration: none; }
+  .brief h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .brief .meta { margin: 0 0 .35rem; }
+  .brief .lede { margin: 0; font-size: .95rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .brief .lede a.wiki { text-decoration: none; color: inherit; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem .8rem; margin: .9rem 0 .4rem; }
+  .tile { display: flex; flex-direction: column; color: inherit; text-decoration: none; min-width: 0; }
+  .tile img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: var(--panel); margin-bottom: .45rem; }
+  .tile:first-child { grid-column: 1 / -1; }
+  .tile:first-child img { aspect-ratio: auto; max-height: 28rem; object-fit: contain; }
+  .tile .kicker { margin: 0 0 .1rem; }
+  .tile .tile-title { font-weight: 650; line-height: 1.3; }
+  .tile:first-child .tile-title { font-size: 1.2rem; }
+  .tile:not(:first-child) .tile-title { font-size: .92rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .tile:hover .tile-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  @media (max-width: 560px) { .tile:not(:first-child) .kicker { display: none; } .tiles { gap: .7rem .6rem; } }
+  ul.extras { list-style: none; padding: 0; margin: .4rem 0 0; }
+  ul.extras li { padding: .6rem 0; border-top: 1px solid var(--line); line-height: 1.4; }
+  ul.extras .kicker { display: block; }
+  ul.extras a { color: inherit; font-weight: 650; text-decoration: none; }
+  ul.extras a:hover { text-decoration: underline; }
+  ul.extras .line { color: var(--muted); font-size: .95rem; }
+  ul.extras .line::before { content: " · "; }
 
   /* Today */
   .kicker { font: 700 .68rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 0 0 .3rem; }
@@ -238,7 +276,8 @@
   </div>
   <p class="tagline">{{ t.tagline }}</p>
   <nav class="tabs" aria-label="{{ t.sections }}">
-    <a href="{{ root }}index.html"{% if section == "hn" %} class="current" aria-current="page"{% endif %}>{{ t.tab_hn }}</a>
+    <a href="{{ root }}index.html"{% if section == "home" %} class="current" aria-current="page"{% endif %}>{{ t.tab_home }}</a>
+    <a href="{{ root }}hn/index.html"{% if section == "hn" %} class="current" aria-current="page"{% endif %}>{{ t.tab_hn }}</a>
     <a href="{{ root }}wikipedia/index.html"{% if section == "wikipedia" %} class="current" aria-current="page"{% endif %}>{{ t.tab_wiki }}</a>
     <a href="{{ root }}today/index.html"{% if section == "today" %} class="current" aria-current="page"{% endif %}>{{ t.tab_today }}</a>
     <a href="{{ root }}about.html"{% if section == "about" %} class="current" aria-current="page"{% endif %}>{{ t.tab_about }}</a>

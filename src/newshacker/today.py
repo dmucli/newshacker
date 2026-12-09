@@ -40,8 +40,11 @@ def strip_html(text: str) -> str:
     return re.sub(r"[ \t]+", " ", html.unescape(text)).strip()
 
 
-def _get(http: httpx.Client, url: str, **params) -> httpx.Response:
-    response = http.get(url, params=params or None, timeout=config.HTTP_TIMEOUT)
+SLOW_TIMEOUT = 60.0   # the Library of Congress can take a long time to answer
+
+
+def _get(http: httpx.Client, url: str, timeout: float = config.HTTP_TIMEOUT, **params) -> httpx.Response:
+    response = http.get(url, params=params or None, timeout=timeout)
     response.raise_for_status()
     return response
 
@@ -136,6 +139,30 @@ def art(http: httpx.Client, day: str) -> dict:
     }
 
 
+# The museum's image server refuses pictures shown on other sites, so the artwork is
+# downloaded during the update and served from this site (it's public domain).
+LOCAL_IMAGES = ("art",)
+IMAGE_MAX_BYTES = 6_000_000
+
+
+def local_image_name(day: str, section: str) -> str:
+    return f"{day}-{section}.jpg"
+
+
+def download_image(http: httpx.Client, url: str, path) -> int:
+    """Save the picture at `url` to `path`. Returns its size in bytes; raises if it isn't a picture."""
+    response = http.get(url, timeout=SLOW_TIMEOUT, headers={"Accept": "image/avif,image/webp,image/*,*/*;q=0.8"})
+    response.raise_for_status()
+    kind = response.headers.get("content-type", "")
+    if not kind.startswith("image/"):
+        raise ValueError(f"not a picture ({kind or 'no type'})")
+    if len(response.content) > IMAGE_MAX_BYTES:
+        raise ValueError(f"picture too big ({len(response.content):,} bytes)")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(response.content)
+    return len(response.content)
+
+
 # --- 100 years ago today --------------------------------------------------------
 
 PREFERRED_PAPERS = ("Evening star (Washington", "The Washington times", "New-York tribune", "The Washington daily news")
@@ -145,7 +172,7 @@ def history(http: httpx.Client, day: str) -> dict:
     then = date.fromisoformat(day)
     then = then.replace(year=then.year - 100)
     stamp = then.isoformat()
-    results = _get(http, "https://www.loc.gov/collections/chronicling-america/",
+    results = _get(http, "https://www.loc.gov/collections/chronicling-america/", timeout=SLOW_TIMEOUT,
                    dates=f"{stamp}/{stamp}", dl="page", fo="json", c=40, at="results").json()["results"]
     fronts = [r for r in results if r.get("date") == stamp and str(r.get("title", "")).startswith("Image 1 of")]
     if not fronts:
@@ -153,14 +180,14 @@ def history(http: httpx.Client, day: str) -> dict:
     fronts.sort(key=lambda r: next((i for i, p in enumerate(PREFERRED_PAPERS) if p.lower() in r["title"].lower()),
                                    len(PREFERRED_PAPERS)))
     page_url = fronts[0]["id"]
-    resource = _get(http, page_url.replace("http://", "https://"), fo="json").json()
+    resource = _get(http, page_url.replace("http://", "https://"), timeout=SLOW_TIMEOUT, fo="json").json()
     image = (resource.get("resource") or {}).get("image") or ""
     image = re.sub(r"/full/pct:[\d.]+/", "/full/pct:25/", image)
     text = ""
     fulltext = (resource.get("resource") or {}).get("fulltext_file")
     if fulltext:
         try:
-            response = http.get(fulltext, timeout=config.HTTP_TIMEOUT)
+            response = http.get(fulltext, timeout=SLOW_TIMEOUT)
             body = response.text
             if body.lstrip().startswith("{"):
                 body = " ".join(v for v in _strings(response.json()) if len(v) > 20)

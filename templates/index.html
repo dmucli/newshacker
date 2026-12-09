@@ -3,7 +3,7 @@
 {% block subnav %}
 <div class="subnav">
   <p>{{ intro }}</p>
-  <p>{% if is_day_page %}<a href="index.html">{{ t.all_days }}</a>{% else %}<a href="archive/index.html">{{ t.past_days }}</a>{% endif %}</p>
+  <p>{% if is_day_page %}<a href="index.html">{{ t.all_days }}</a>{% else %}<a href="{{ root }}archive/index.html">{{ t.past_days }}</a>{% endif %}</p>
 </div>
 {% endblock %}
 
