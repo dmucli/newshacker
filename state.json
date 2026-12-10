@@ -1,40 +1,40 @@
 {
  "front_page": [
   50837118,
+  50841026,
   50836606,
   50837516,
   50838361,
   50836021,
   50798046,
-  50837498,
   50821619,
+  50831660,
+  50840177,
   50833569,
+  50840975,
+  50837498,
   50797314,
-  50839045,
-  50826306,
-  50835942,
+  50837317,
+  50792353,
   50817238,
+  50803339,
+  50840859,
+  50835942,
   50838714,
   50807851,
-  50835970,
-  50837317,
-  50831882,
-  50829167,
-  50812380,
-  50832741,
-  50804005,
-  50793339,
   50835309,
-  50828804,
-  50834275,
-  50835779,
-  50799357,
-  50823377
+  50835970,
+  50812380,
+  50829167,
+  50832741,
+  50831882,
+  50793339,
+  50804005
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
-  "2026-12-10": 5.515925
+  "2026-12-10": 5.889183
  },
  "stories": {
   "50729107": {
@@ -2270,6 +2270,83 @@
    ],
    "url": "https://www.johndcook.com/blog/2026/12/06/ed448/"
   },
+  "50792353": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "girish_r",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "À Stanford, des fils de puce minuscules conduisent mieux à mesure qu'ils rétrécissent",
+     "links": [
+      {
+       "text": "conducteur topologique",
+       "title": "Isolant topologique",
+       "url": "https://fr.wikipedia.org/wiki/Isolant_topologique"
+      },
+      {
+       "text": "transistors",
+       "title": "Transistor",
+       "url": "https://fr.wikipedia.org/wiki/Transistor"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs dirigés par Eric Pop, ingénieur à l'université Stanford, ont fabriqué des fils d'environ 9 nanomètres de large en phosphure de niobium, selon un article publié dans le numéro de Nature du 26 novembre. Ces fils conduisent l'électricité mieux que tout autre matériau tridimensionnel connu à cette échelle.",
+      "Ils doivent remplacer les interconnexions en cuivre, les minuscules fils qui relient les transistors à l'intérieur d'une puce. La résistance du cuivre augmente fortement en dessous d'environ 40 nanomètres. Les plus petites interconnexions en cuivre actuelles mesurent environ 11 nanomètres, selon Ching-Tzu Chen, d'IBM.",
+      "Le phosphure de niobium est un conducteur topologique, un matériau qui transporte les électrons à sa surface. Ce type de fil devient plus conducteur à mesure qu'il s'amincit. La résistance des fils de Stanford a continué de baisser jusqu'à environ 6 nanomètres. L'équipe a utilisé des méthodes compatibles avec la fabrication des puces.",
+      "Selon Judy Cha, de l'université Cornell, les meilleurs échantillons contiennent une couche de niobium pur, si bien que les gains ne seraient peut-être pas d'origine topologique. IBM et Samsung testent d'autres matériaux. Ching-Tzu Chen s'attend à ce que les interconnexions atteignent la limite des 10 nanomètres d'ici 3 à 5 ans."
+     ],
+     "problems": [],
+     "source": "833afc88b3cd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50792353",
+   "id": 50792353,
+   "image": "https://spectrum.ieee.org/media-library/microscope-image-of-two-pieces-on-a-computer-chip-that-are-connected-by-a-very-thin-wire.jpg?id=68829582&width=1200&height=600&coordinates=0%2C207%2C0%2C273",
+   "last_seen": 1796924704.3644485,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 7,
+   "summary": {
+    "article_type": "news",
+    "headline": "Stanford team makes tiny chip wires that conduct better as they shrink",
+    "links": [
+     {
+      "text": "topological conductor",
+      "title": "Topological insulator",
+      "url": "https://en.wikipedia.org/wiki/Topological_insulator"
+     },
+     {
+      "text": "transistors",
+      "title": "Transistor",
+      "url": "https://en.wikipedia.org/wiki/Transistor"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers led by Stanford University engineer Eric Pop have made wires about 9 nanometers wide from niobium phosphide, according to a paper in the 26 November issue of Nature. The wires conduct electricity better than any known three-dimensional material at that scale.",
+     "The wires are meant to replace copper interconnects, the tiny wires linking transistors inside a chip. Copper's resistance rises sharply below about 40 nanometers. Today's smallest copper interconnects are about 11 nanometers, says Ching-Tzu Chen of IBM.",
+     "Niobium phosphide is a topological conductor, a material that carries electrons along its surface. Such wires grow more conductive as they get thinner. The Stanford wires' resistance kept falling down to about 6 nanometers, and the team used methods compatible with chip manufacturing.",
+     "Judy Cha of Cornell University says the best samples contain a layer of pure niobium, so the gains may not be topological. IBM and Samsung are testing other materials. Chen expects interconnects to reach the 10-nanometer limit in 3 to 5 years."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796629340,
+   "title": "The Future of Transistor Wires Is the Topological Conductor",
+   "topics": [
+    "science",
+    "hardware"
+   ],
+   "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors"
+  },
   "50793339": {
    "article_status": "full",
    "best_rank": 10,
@@ -2306,12 +2383,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50793339",
    "id": 50793339,
    "image": "https://causisresearch.com/assets/og-image.png",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 64,
+   "score": 77,
    "summary": {
     "article_type": "paper",
     "headline": "Causis Research describes engine that finds equations in noisy data on CPUs",
@@ -2411,7 +2488,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "northlondoner",
-   "comments": 6,
+   "comments": 13,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -2448,12 +2525,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50797314",
    "id": 50797314,
    "image": "https://opengraph.githubassets.com/1/nats-io/nats.net",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 16,
+   "score": 41,
    "summary": {
     "article_type": "release",
     "headline": "NATS .NET version 3 adds tracing and .NET 10 support",
@@ -2629,7 +2706,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "ishikawa",
-   "comments": 35,
+   "comments": 61,
    "discussion": {
     "additions": [
      "A commenter who says they measured their own Pi 5 found 150 mW in suspend. They say results vary between chips, and that newer chip revisions may differ.",
@@ -2721,12 +2798,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50798046",
    "id": 50798046,
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 106,
+   "score": 160,
    "summary": {
     "article_type": "release",
     "headline": "Raspberry Pi 5 gains a preview of suspend to RAM",
@@ -3570,6 +3647,83 @@
    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
   },
+  "50803339": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "burntcaramel",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Dan Abramov explique comment le langage Lean traite les preuves comme des valeurs",
+     "links": [
+      {
+       "text": "Lean",
+       "title": "Lean (assistant de preuve)",
+       "url": "https://fr.wikipedia.org/wiki/Lean_(assistant_de_preuve)"
+      },
+      {
+       "text": "TypeScript",
+       "title": "TypeScript",
+       "url": "https://fr.wikipedia.org/wiki/TypeScript"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le programmeur Dan Abramov a publié un billet de blog daté du 16 août 2025. Il y explique comment Lean, un langage de programmation servant à vérifier des preuves mathématiques, traite les énoncés logiques autrement que la plupart des langages.",
+      "En TypeScript, une version de JavaScript dotée d'une vérification des types, un énoncé comme 2 + 2 = 4 se réduit à vrai ou faux. En Lean, écrit-il, il reste une « proposition », une affirmation qui sert aussi de type. Une preuve est une valeur de ce type. Vérifier une preuve revient donc à vérifier les types d'un programme.",
+      "Une affirmation fausse comme 2 + 2 = 5 est un type dont on ne peut construire aucune valeur sans tricher. Pour montrer qu'elle est fausse, l'utilisateur prouve plutôt sa négation.",
+      "Dan Abramov présente une fonction qui n'accepte que des nombres compris entre 0 et 1, et qui exige de ceux qui l'appellent qu'ils fournissent des preuves. Il trouve ces preuves dans Mathlib, la bibliothèque mathématique open source de Lean. Selon lui, les idées sous-jacentes ont près d'un siècle. Il recommande le Natural Number Game pour s'initier."
+     ],
+     "problems": [],
+     "source": "fd8dd785207b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50803339",
+   "id": 50803339,
+   "image": "https://overreacted.io/beyond-booleans/opengraph-image?5b0b970dfd19bb8c",
+   "last_seen": 1796924704.3644485,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 18,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Dan Abramov explains how the Lean language treats proofs as values",
+    "links": [
+     {
+      "text": "Lean",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     },
+     {
+      "text": "TypeScript",
+      "title": "TypeScript",
+      "url": "https://en.wikipedia.org/wiki/TypeScript"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post dated August 16, 2025, programmer Dan Abramov explains how Lean, a programming language used to check mathematical proofs, handles logical statements differently from most languages.",
+     "In TypeScript, a version of JavaScript with type checking, a statement like 2 + 2 = 4 collapses into true or false. In Lean, he writes, it stays a \"proposition\", a claim that also acts as a type. A proof is a value of that type, so checking a proof is the same as type checking a program.",
+     "A false claim such as 2 + 2 = 5 is a type for which no value can be built without cheating. To show it is false, a user proves its negation instead.",
+     "Abramov shows a function that only accepts numbers between 0 and 1, with callers required to supply proofs. He finds those proofs in Mathlib, Lean's open-source library of mathematics. He says the underlying ideas are almost a century old and recommends the Natural Number Game as an introduction."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796694928,
+   "title": "Beyond Booleans (2025)",
+   "topics": [
+    "programming",
+    "science"
+   ],
+   "url": "https://overreacted.io/beyond-booleans/"
+  },
   "50803387": {
    "article_status": "full",
    "best_rank": 30,
@@ -3793,7 +3947,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "Aryon111",
-   "comments": 24,
+   "comments": 27,
    "discussion": {
     "additions": [
      "A commenter who says they tried it with an orchestral track reports that the melody was missed and the chords and tempo were off. They also say the output loops short phrases.",
@@ -3873,12 +4027,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804005",
    "id": 50804005,
    "image": "https://toaster.locust.lol/preview-sharks.jpg",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 138,
+   "score": 150,
    "summary": {
     "article_type": "other",
     "headline": "Toaster turns playing music into live Strudel code with visuals",
@@ -4622,7 +4776,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "LaurensBER",
-   "comments": 81,
+   "comments": 85,
    "discussion": {
     "additions": [
      "A commenter who says they work on Linux memory handling reports that a common memory breakdown in a popular chart does not add up, with an error near 2 GB. Another commenter reaches a similar conclusion, saying the numbers in standard tools are hard to reconcile.",
@@ -4720,12 +4874,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807851",
    "id": 50807851,
    "image": "https://blog.bosscher.ch/nano.png",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 256,
+   "score": 281,
    "summary": {
     "article_type": "opinion",
     "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
@@ -6893,7 +7047,7 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "NaOH",
-   "comments": 2,
+   "comments": 10,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -6920,12 +7074,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50812380",
    "id": 50812380,
    "image": "https://substackcdn.com/image/fetch/$s_!cQkr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4562!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb4ee138-8b9b-420e-8d67-7c6c53545238_1200x1827.png",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 30,
+   "score": 49,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay examines why Wikipedia's food pages are thin and poorly sourced",
@@ -8224,7 +8378,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "toomuchtodo",
-   "comments": 83,
+   "comments": 104,
    "discussion": {
     "additions": [
      "A commenter notes that Vevo was a joint venture of three major record companies, with Warner Music joining later. The commenter says they had long suspected a link to Sony.",
@@ -8301,12 +8455,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50817238",
    "id": 50817238,
    "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 182,
+   "score": 214,
    "summary": {
     "article_type": "news",
     "headline": "Vevo will shut down, but its music videos stay on YouTube",
@@ -9272,9 +9426,65 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "mooreds",
-   "comments": 18,
+   "comments": 46,
+   "discussion": {
+    "additions": [
+     "A commenter explains that the ending of a generic name shows the drug type. For example, names ending in -mab are monoclonal antibodies, and names ending in -pril are ACE inhibitors.",
+     "A commenter says the name rocuronium breaks into parts: -ium marks a charged molecule, -cur- marks a curare-like paralytic, and Ro- stands for rapid onset.",
+     "Commenters say brand names differ by country. Zyrtec is sold as Reactine in Canada, and Sudafed uses a different ingredient in the US than in Canada."
+    ],
+    "comment_count": 46,
+    "comments_read": 44,
+    "disagreement": "One commenter argues the names should be shorter or taken from Greek or Latin, as scientists use for other new things. Another replies that brand names follow their own separate rules set by the FDA, so the two systems are not meant to be alike.",
+    "links": [
+     {
+      "label": "Cheat sheet of common drug name stems, linked from the article",
+      "url": "https://www.adldata.org/wp-content/uploads/2015/07/CommonDrugStemsCheatSheet.pdf"
+     },
+     {
+      "label": "FDA document on rules for brand names",
+      "url": "https://www.fda.gov/media/88496/download"
+     },
+     {
+      "label": "Video on why a drug name was ruled illegal for being too similar to another",
+      "url": "https://youtu.be/lX_SnVQXC-A"
+     }
+    ],
+    "main_view": "Most commenters say generic drug names follow a loose system. Suffixes mark the drug class, and makers avoid names that sound like brand names or odd words. Several say the prefixes look more random than the suffixes.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur explique que la terminaison d'un nom générique indique le type de médicament. Par exemple, les noms en -mab désignent des anticorps monoclonaux, et ceux en -pril des inhibiteurs de l'enzyme de conversion.",
+      "Un commentateur affirme que le nom rocuronium se décompose en plusieurs parties. « -ium » signale une molécule chargée, « -cur- » un paralysant proche du curare, et « Ro- » signifie « rapid onset », c'est-à-dire action rapide.",
+      "Des commentateurs indiquent que les noms de marque varient selon les pays. Zyrtec est vendu sous le nom de Reactine au Canada, et Sudafed contient un principe actif différent aux États-Unis et au Canada."
+     ],
+     "disagreement": "Un commentateur estime que ces noms devraient être plus courts ou tirés du grec ou du latin, comme le font les scientifiques pour d'autres nouveautés. Un autre répond que les noms de marque obéissent à leurs propres règles, fixées par la FDA. Les deux systèmes ne sont donc pas censés se ressembler.",
+     "links": [
+      {
+       "label": "Aide-mémoire des racines courantes des noms de médicaments, en lien dans l'article",
+       "url": "https://www.adldata.org/wp-content/uploads/2015/07/CommonDrugStemsCheatSheet.pdf"
+      },
+      {
+       "label": "Document de la FDA sur les règles applicables aux noms de marque",
+       "url": "https://www.fda.gov/media/88496/download"
+      },
+      {
+       "label": "Vidéo expliquant pourquoi un nom de médicament a été jugé illégal car trop proche d'un autre",
+       "url": "https://youtu.be/lX_SnVQXC-A"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, les noms génériques des médicaments suivent un système souple. Les suffixes indiquent la classe du médicament. Les fabricants évitent les noms qui ressemblent à des noms de marque ou à des mots étranges. Plusieurs estiment que les préfixes semblent plus aléatoires que les suffixes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c09795b95829",
+     "unchecked": false
+    },
     "summary": {
      "headline": "À Chicago, deux femmes choisissent la plupart des nouveaux noms de médicaments génériques",
      "links": [],
@@ -9293,12 +9503,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50821619",
    "id": 50821619,
    "image": "https://ca-times.brightspotcdn.com/dims4/default/5688b60/2147483647/strip/true/crop/2700x1418+0+191/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd9%2Fb4%2F460a388f4ad295c6993fe1f6c0c4%2Fla-fi-generic-drugs-1.jpg",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 64,
+   "score": 122,
    "summary": {
     "article_type": "news",
     "headline": "Two women in Chicago name most new generic drugs",
@@ -12591,7 +12801,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 255,
+   "comments": 264,
    "discussion": {
     "additions": [
      "The author says he built Olo mainly for himself, and he uses AI coding agents to fix bugs and add features. He says it is his daily desktop.",
@@ -12687,12 +12897,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 514,
+   "score": 540,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -13615,6 +13825,151 @@
    ],
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
   },
+  "50831660": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "zdw",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on a compiler notes that their tool adds a check for the FMA feature inside the level 2 code path. Many level 2 chips have FMA, a fused multiply-add instruction.",
+     "A commenter says Intel's Cannon Lake chip did support AVX-512 but was cancelled, which explains why AVX-512 arrived late in consumer parts.",
+     "Commenters explain that the levels are for build-time choices, while runtime feature checks remain common in code that must run on many chips."
+    ],
+    "comment_count": 29,
+    "comments_read": 23,
+    "disagreement": "One commenter argues the levels add complexity to a messy hardware field and should be bars that new chips can clear, not exact matches for real processors. Another says the levels cause problems because the feature sets do not line up with what older machines actually have.",
+    "links": [
+     {
+      "label": "openSUSE page on the x86-64 microarchitecture levels and their rules",
+      "url": "https://en.opensuse.org/X86-64_microarchitecture_levels"
+     },
+     {
+      "label": "Specification for x86 ACE v2, a newer instruction set",
+      "url": "https://x86ecosystem.org/wp-content/uploads/2026/11/ACE_v2_AVX10_3_Specification_public.pdf"
+     }
+    ],
+    "main_view": "Most commenters say the x86-64 levels are a useful simplification for distributions, but they do not match real chips closely. Several point to AVX-512 as a clear example, since Intel dropped it from later consumer chips after shipping it for a short time.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler sur un compilateur, indique que son outil ajoute une vérification de la fonction FMA dans le code destiné au niveau 2. De nombreuses puces de niveau 2 disposent de FMA, une instruction de multiplication-addition fusionnée.",
+      "Un commentateur affirme que la puce Cannon Lake d'Intel prenait bien en charge AVX-512, mais qu'elle a été abandonnée. Cela explique, selon lui, l'arrivée tardive d'AVX-512 dans les produits grand public.",
+      "Des commentateurs expliquent que les niveaux servent aux choix faits lors de la compilation. Les vérifications des fonctions au moment de l'exécution restent courantes dans les programmes qui doivent tourner sur de nombreuses puces."
+     ],
+     "disagreement": "Un commentateur estime que les niveaux ajoutent de la complexité dans un domaine matériel déjà confus. Selon lui, ils devraient être des seuils que les nouvelles puces peuvent franchir, et non une description exacte de processeurs réels. Un autre affirme que les niveaux posent problème, car les ensembles de fonctions ne correspondent pas à ce que possèdent réellement les machines plus anciennes.",
+     "links": [
+      {
+       "label": "Page d'openSUSE sur les niveaux de microarchitecture x86-64 et leurs règles",
+       "url": "https://en.opensuse.org/X86-64_microarchitecture_levels"
+      },
+      {
+       "label": "Spécification de x86 ACE v2, un jeu d'instructions plus récent",
+       "url": "https://x86ecosystem.org/wp-content/uploads/2026/11/ACE_v2_AVX10_3_Specification_public.pdf"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que les niveaux x86-64 offrent une simplification utile aux distributions, mais qu'ils ne correspondent pas fidèlement aux puces réelles. Plusieurs citent l'exemple d'AVX-512. Intel l'a retiré de ses puces grand public plus récentes, après l'avoir proposé pendant une courte période.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "76544fd3b931",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Pour Daniel Lemire, les niveaux des processeurs x86-64 omettent des instructions courantes",
+     "links": [
+      {
+       "text": "compilateur",
+       "title": "Compilateur",
+       "url": "https://fr.wikipedia.org/wiki/Compilateur"
+      },
+      {
+       "text": "AES",
+       "title": "Jeu d'instructions AES",
+       "url": "https://fr.wikipedia.org/wiki/Jeu_d'instructions_AES"
+      },
+      {
+       "text": "JSON",
+       "title": "JavaScript Object Notation",
+       "url": "https://fr.wikipedia.org/wiki/JavaScript_Object_Notation"
+      },
+      {
+       "text": "AVX-512",
+       "title": "AVX-512",
+       "url": "https://en.wikipedia.org/wiki/AVX-512"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le programmeur Daniel Lemire affirme que les quatre « niveaux de microarchitecture » x86-64 utilisés pour compiler les logiciels ne correspondent pas aux processeurs que les gens possèdent réellement.",
+      "AMD, Intel, Red Hat et SUSE se sont accordés sur ces niveaux en 2020. Ils permettent à un compilateur, le programme qui transforme le code source en instructions machine, de viser d'un coup un groupe de processeurs. Red Hat Enterprise Linux 10 exige le niveau v3.",
+      "Selon Daniel Lemire, le niveau v3, calqué sur les puces Haswell lancées par Intel en 2013, omet la multiplication sans retenue et les instructions AES, présentes sur presque tous ces processeurs. Sa bibliothèque simdjson, qui lit rapidement les données JSON, utilise la multiplication sans retenue pour repérer des caractères dans les chaînes.",
+      "Le niveau v4 est pire, selon lui. Il repose sur les débuts d'AVX-512, un jeu d'instructions de calcul sur de larges données, issu de puces de 2017 qui réduisent leur fréquence d'horloge en l'exécutant. Il exclut des instructions plus récentes qui rendent AVX-512 utile. Il propose de nouveaux niveaux, v2+, v3+ et v4+, correspondant à du matériel réel comme Ice Lake et les AMD Zen 4 et Zen 5."
+     ],
+     "problems": [],
+     "source": "60b85f5a9e6f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831660",
+   "id": 50831660,
+   "image": "https://lemire.me/blog/wp-content/uploads/2026/12/x86-levels-cover-1024x538.jpg",
+   "last_seen": 1796924704.3644485,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 54,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Daniel Lemire says x86-64 processor levels leave out common instructions",
+    "links": [
+     {
+      "text": "compiler",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     },
+     {
+      "text": "AES",
+      "title": "AES instruction set",
+      "url": "https://en.wikipedia.org/wiki/AES_instruction_set"
+     },
+     {
+      "text": "JSON",
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON"
+     },
+     {
+      "text": "AVX-512",
+      "title": "AVX-512",
+      "url": "https://en.wikipedia.org/wiki/AVX-512"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, programmer Daniel Lemire argues that the four x86-64 \"microarchitecture levels\" used to build software do not match processors people actually own.",
+     "AMD, Intel, Red Hat and SUSE agreed on the levels in 2020. They let a compiler, the program that turns source code into machine instructions, target a group of processors at once. Red Hat Enterprise Linux 10 requires level v3.",
+     "Lemire says v3, modeled on Intel's 2013 Haswell chips, omits carry-less multiplication and AES instructions that nearly all such processors have. His simdjson library, which reads JSON data quickly, uses carry-less multiplication to find characters inside strings.",
+     "He says v4 is worse. It is built on early AVX-512, a set of wide math instructions, from 2017 chips that slow their clock speed when running it. It leaves out later instructions that make AVX-512 useful. He proposes new levels, v2+, v3+ and v4+, matching real hardware such as Ice Lake and AMD Zen 4 and Zen 5."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796863403,
+   "title": "The x86-64 levels do not match the hardware",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"
+  },
   "50831784": {
    "article_status": "unavailable",
    "best_rank": 24,
@@ -13794,7 +14149,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "wondersky",
-   "comments": 47,
+   "comments": 51,
    "discussion": {
     "additions": [
      "A commenter who says they have deployed many FortiManager systems says only a small share were properly isolated, mostly in heavily regulated fields like healthcare.",
@@ -13851,12 +14206,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 208,
+   "score": 218,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -13891,7 +14246,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "wondersky",
-   "comments": 180,
+   "comments": 191,
    "discussion": {
     "additions": [
      "A commenter who says they are a neuroscientist applied the model to their own lab data and found it only modestly better than earlier foundation models.",
@@ -13984,12 +14339,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50832741",
    "id": 50832741,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 292,
+   "score": 309,
    "summary": {
     "article_type": "release",
     "headline": "Meta releases one AI model for five kinds of brain recordings",
@@ -14158,7 +14513,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "jeswin",
-   "comments": 140,
+   "comments": 148,
    "discussion": {
     "additions": [
      "A commenter who says they tested it on a recent Android phone reports slow first boot and some graphics glitches, but says it is usable.",
@@ -14240,12 +14595,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833569",
    "id": 50833569,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 411,
+   "score": 447,
    "summary": {
     "article_type": "release",
     "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
@@ -14529,7 +14884,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "romania1",
-   "comments": 43,
+   "comments": 57,
    "discussion": {
     "additions": [
      "A commenter says Google still supports controlling these devices through the Google Home app, so they are not end-of-life for that purpose.",
@@ -14622,12 +14977,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835309",
    "id": 50835309,
    "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 120,
+   "score": 160,
    "summary": {
     "article_type": "tutorial",
     "headline": "Blogger installs OpenWrt on five locked Google WiFi routers with a $7 cable",
@@ -14785,7 +15140,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "walterbell",
-   "comments": 120,
+   "comments": 186,
    "discussion": {
     "additions": [
      "A commenter says financing companies in some regions already require a third-party management app on financed phones. They say these apps lock the phone after missed payments.",
@@ -14868,12 +15223,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835942",
    "id": 50835942,
    "image": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-scaled.jpg",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 159,
+   "score": 219,
    "summary": {
     "article_type": "news",
     "headline": "Apple tests iPhone financing that lets lenders block apps after missed payments",
@@ -14908,7 +15263,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "tee-es-gee",
-   "comments": 12,
+   "comments": 18,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -14945,12 +15300,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835970",
    "id": 50835970,
    "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2FWhy_Postgres_synchronous_replication_doesn_t_have_to_cost_3x_e39a5dc1f2.png&w=1200&h=630&q=75",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 64,
+   "score": 81,
    "summary": {
     "article_type": "release",
     "headline": "ClickHouse offers zero-data-loss Postgres with one standby instead of two",
@@ -14996,7 +15351,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "janee",
-   "comments": 389,
+   "comments": 494,
    "discussion": {
     "additions": [
      "DNS is the system that turns website names into addresses. A commenter who says they know DNS well says country-specific blocking is hard to build because resolvers cannot reliably tell where a user is.",
@@ -15084,12 +15439,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836021",
    "id": 50836021,
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 648,
+   "score": 799,
    "summary": {
     "article_type": "news",
     "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
@@ -15131,7 +15486,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "qznc",
-   "comments": 211,
+   "comments": 293,
    "discussion": {
     "additions": [
      "A commenter who says they built a similar service says donation income is unstable and tends to fade after launch.",
@@ -15219,12 +15574,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836606",
    "id": 50836606,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 476,
+   "score": 642,
    "summary": {
     "article_type": "news",
     "headline": "Danish nonprofit Facebook alternative passes two-year user goal in two days",
@@ -15264,7 +15619,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "hyperknot",
-   "comments": 337,
+   "comments": 545,
    "discussion": {
     "additions": [
      "A commenter who says they have worked in financial systems says accounting reports usually record totals from the app, not each transaction, so they would balance even if the split was wrong.",
@@ -15349,12 +15704,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837118",
    "id": 50837118,
    "image": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 1557,
+   "score": 2279,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer says GitHub Sponsors kept one-time donations as fees",
@@ -15387,11 +15742,69 @@
   },
   "50837317": {
    "article_status": "full",
-   "best_rank": 18,
+   "best_rank": 15,
    "by": "ingve",
-   "comments": 10,
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter who says they helped find the flaws says the maintainer showed no interest in the findings, in setting a threat model, or in replying to email.",
+     "A commenter says GitHub data lists about 230,000 repositories as depending on orjson. orjson is a library that reads and writes JSON, a common text format for sharing data between programs.",
+     "A commenter notes that the CVE IDs listed for the bugs are close in number to unrelated Chrome flaws, and says the total number of flaws this year is high."
+    ],
+    "comment_count": 22,
+    "comments_read": 18,
+    "disagreement": "The first comment, which appears to speak for the project's side, says the team tried many times to help. It recommends that users move to other libraries.",
+    "links": [
+     {
+      "label": "orjson project page on GitHub",
+      "url": "https://github.com/ijl/orjson"
+     },
+     {
+      "label": "OSV vulnerability entry for one of the flaws",
+      "url": "https://osv.dev/vulnerability/CVE-2026-111182"
+     },
+     {
+      "label": "list of packages that depend on orjson",
+      "url": "https://deps.dev/pypi/orjson/3.13.0/dependents"
+     }
+    ],
+    "main_view": "Most commenters say the orjson maintainer has ignored the reported vulnerabilities and has been unresponsive to outside contact. Several note that the project's issue tracker was hidden and old issues were removed.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 32 words (max 30): \"A commenter says GitHub data lists about 230,000 repositories as depending on or...\". Split it."
+    ],
+    "unchecked": true
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir contribué à découvrir les failles, affirme que le mainteneur ne s'est intéressé ni aux résultats, ni à la définition d'un modèle de menace, ni aux courriels.",
+      "Selon un commentateur, les données de GitHub recensent environ 230 000 dépôts qui dépendent d'orjson. orjson est une bibliothèque qui lit et écrit du JSON, un format texte courant pour échanger des données entre programmes.",
+      "Un commentateur note que les identifiants CVE attribués à ces bugs ont des numéros proches de failles de Chrome sans rapport. Il juge élevé le nombre total de failles cette année."
+     ],
+     "disagreement": "Le premier commentaire, qui semble parler au nom du projet, affirme que l'équipe a tenté à de nombreuses reprises d'aider. Il recommande aux utilisateurs de passer à d'autres bibliothèques.",
+     "links": [
+      {
+       "label": "page du projet orjson sur GitHub",
+       "url": "https://github.com/ijl/orjson"
+      },
+      {
+       "label": "fiche de vulnérabilité OSV pour l'une des failles",
+       "url": "https://osv.dev/vulnerability/CVE-2026-111182"
+      },
+      {
+       "label": "liste des paquets qui dépendent d'orjson",
+       "url": "https://deps.dev/pypi/orjson/3.13.0/dependents"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le mainteneur d'orjson a ignoré les vulnérabilités signalées et ne répond pas aux sollicitations extérieures. Plusieurs relèvent que le suivi des tickets du projet a été masqué et que d'anciens tickets ont été supprimés.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "95c43c7d137d",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Une société de sécurité signale des failles non corrigées dans orjson, une bibliothèque Python",
      "links": [
@@ -15426,12 +15839,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837317",
    "id": 50837317,
    "image": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 72,
+   "score": 131,
    "summary": {
     "article_type": "news",
     "headline": "Security firm reports unpatched flaws in popular Python library orjson",
@@ -15476,9 +15889,49 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "sph",
-   "comments": 18,
+   "comments": 27,
+   "discussion": {
+    "additions": [
+     "A commenter who says they helped test Art of Rally says the game passes gamepad input to a controller that holds the car's slip angle steady. They say this is their own guess and not confirmed by the developer.",
+     "A commenter who says they have worked on vehicle simulations says the tire contact patch must be updated at over 1000 times per second to stay accurate at speed.",
+     "A commenter explains that simulation accuracy depends on how often the physics is calculated, so engine speed may need to be tracked as a value rather than computed each step."
+    ],
+    "comment_count": 27,
+    "comments_read": 22,
+    "disagreement": "One commenter argues that a rough, unforgiving feel can be better than polished controls, citing the original GTA games. Another says plane simulations are harder than car ones, and a third says that plane simulations are simpler because the air can be ignored. Both views on planes are disputed.",
+    "links": [
+     {
+      "label": "A village 3D driving game built with help from an AI coding tool, shared by a commenter",
+      "url": "https://cherwellvalleymotorclub.app"
+     }
+    ],
+    "main_view": "Most commenters say that a fun game car model matters more than a realistic one. Several praise Art of Rally for using a controller-smoothing scheme that makes drifting easy to control with a gamepad.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir participé aux tests d'Art of Rally, explique que le jeu transmet les commandes de la manette à un régulateur. Celui-ci maintient constant l'angle de dérive de la voiture. Il précise qu'il s'agit de sa propre supposition, non confirmée par le développeur.",
+      "Un commentateur dit avoir travaillé sur des simulations de véhicules. Selon lui, la zone de contact du pneu doit être mise à jour plus de 1 000 fois par seconde pour rester précise à grande vitesse.",
+      "Un commentateur explique que la précision d'une simulation dépend de la fréquence des calculs physiques. Le régime du moteur devrait donc parfois être suivi comme une valeur, plutôt que recalculé à chaque étape."
+     ],
+     "disagreement": "Un commentateur soutient qu'une conduite brute et exigeante peut valoir mieux que des commandes peaufinées. Il cite les premiers jeux GTA. Un autre affirme que les simulations d'avion sont plus difficiles que celles de voiture. Un troisième juge au contraire les simulations d'avion plus simples, car on peut ignorer l'air. Ces deux avis sur les avions sont contestés.",
+     "links": [
+      {
+       "label": "Un jeu de conduite en 3D dans un village, créé avec l'aide d'un outil de programmation à base d'IA, partagé par un commentateur",
+       "url": "https://cherwellvalleymotorclub.app"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment qu'un modèle de voiture amusant compte davantage qu'un modèle réaliste. Plusieurs saluent Art of Rally, qui utilise un système de lissage des commandes. Ce système rend la dérive facile à maîtriser avec une manette.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f39018f0acf4",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un développeur de jeux vidéo explique comment programmer des voitures crédibles",
      "links": [
@@ -15503,12 +15956,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837498",
    "id": 50837498,
    "image": "https://wassimulator.com/media/legacy/bsc_talk_splash.jpg",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 83,
+   "score": 113,
    "summary": {
     "article_type": "tutorial",
     "headline": "Game developer explains how to program believable cars in video games",
@@ -15558,7 +16011,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "theanonymousone",
-   "comments": 44,
+   "comments": 63,
    "discussion": {
     "additions": [
      "A commenter who says they tested the model reports that its SVG output is coherent, and that it is easier to hand-edit than the output of image models.",
@@ -15646,12 +16099,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "id": 50837516,
    "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 241,
+   "score": 396,
    "summary": {
     "article_type": "release",
     "headline": "Qwen team builds AI that makes images, text and sound as code",
@@ -15690,19 +16143,19 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "acossta",
-   "comments": 10,
+   "comments": 19,
    "fetch_attempts": 2,
    "fr": {},
    "hn_url": "https://news.ycombinator.com/item?id=50838361",
    "id": 50838361,
    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 73,
+   "score": 162,
    "time": 1796911456,
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "topics": [
@@ -15715,7 +16168,7 @@
    "article_status": "unavailable",
    "best_rank": 15,
    "by": "geox",
-   "comments": 5,
+   "comments": 19,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -15743,12 +16196,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50838714",
    "id": 50838714,
-   "last_seen": 1796917491.4337938,
+   "last_seen": 1796924704.3644485,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 38,
+   "score": 82,
    "summary": {
     "article_type": "news",
     "headline": "Hackers stole FBI data on over 100,000 officials, lawmaker says",
@@ -15781,7 +16234,7 @@
     "via": "coverage"
    },
    "time": 1796913073,
-   "title": "FBI hack hit more than 100k people, including judges, White House staff",
+   "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
    "topics": [
     "security",
     "policy"
@@ -15913,6 +16366,267 @@
     "business"
    ],
    "url": "https://whyileftgoogle.ai/"
+  },
+  "50840177": {
+   "article_status": "unavailable",
+   "best_rank": 10,
+   "by": "ilyaster",
+   "comments": 37,
+   "discussion": {
+    "additions": [
+     "A commenter notes that AI use is a spectrum, so a product may use AI in development without advertising it. Another found that one listed company does mention AI in its description.",
+     "A commenter says Microsoft Research has been a major funder of academic computer science, and that its grants let researchers keep the rights to their work."
+    ],
+    "comment_count": 37,
+    "comments_read": 29,
+    "disagreement": "Several commenters argue that a non-AI label is pointless, since nearly every business uses AI somewhere in research, development or marketing. One says it is like calling yourself a non-spellcheck startup.",
+    "links": [
+     {
+      "label": "Y Combinator company list for the Summer 2026 batch",
+      "url": "https://www.ycombinator.com/companies?batch=Summer%202026"
+     }
+    ],
+    "main_view": "Most commenters say non-AI startups still exist in Y Combinator's batches, but they are a small minority. One commenter lists a few that do not advertise AI in their product descriptions.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur souligne que l'usage de l'IA est une affaire de degré. Un produit peut donc recourir à l'IA pendant son développement sans le mettre en avant. Un autre a constaté qu'une des entreprises citées mentionne bien l'IA dans sa description.",
+      "Selon un commentateur, Microsoft Research a été l'un des principaux financeurs de la recherche universitaire en informatique, et ses subventions permettaient aux chercheurs de conserver les droits sur leurs travaux."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent inutile l'étiquette « sans IA », puisque presque toutes les entreprises utilisent l'IA quelque part, en recherche, en développement ou en marketing. L'un d'eux compare cela à se présenter comme une start-up « sans correcteur orthographique ».",
+     "links": [
+      {
+       "label": "Liste des entreprises de la promotion de l'été 2026 de Y Combinator",
+       "url": "https://www.ycombinator.com/companies?batch=Summer%202026"
+      }
+     ],
+     "main_view": "La plupart des commentateurs affirment que des start-up sans IA figurent encore dans les promotions de Y Combinator, mais qu'elles sont très minoritaires. L'un d'eux en cite quelques-unes qui ne mettent pas l'IA en avant dans la description de leur produit.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b6b52cdcd2cc",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50840177",
+   "id": 50840177,
+   "last_seen": 1796924704.3644485,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 46,
+   "time": 1796919263,
+   "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+   "topics": [
+    "business"
+   ],
+   "url": null
+  },
+  "50840859": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "acossta",
+   "comments": 55,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are a software developer describes feeling less frustrated now that AI can solve hard problems. They say they miss the struggle of being stuck for hours.",
+     "A commenter says the report's headline finding about safer AI being the top request seems unlikely, but says they have not yet checked the details.",
+     "Several commenters point out that people in trades, manual, and service jobs were most likely to say AI helped them. They suggest AI mainly helps them look up repair manuals and parts information."
+    ],
+    "comment_count": 55,
+    "comments_read": 43,
+    "disagreement": "One commenter argues that most polls show 70 to 80 percent of people are concerned about AI, so Anthropic is right to try to understand those worries. Another says the company's motive is a sound business and ethical move, and that comparing AI to a utility like electricity is misleading because AI is a complex product.",
+    "links": [
+     {
+      "label": "Full analysis of the report with normal scrolling, shared as a better version of the page",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/#anthropic"
+     }
+    ],
+    "main_view": "Most commenters are skeptical of the report and of Anthropic, the AI company that published it. Many say the survey was cherry-picked to make the company look good or to build support for regulation.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui se présente comme développeur de logiciels, dit se sentir moins frustré maintenant que l'IA peut résoudre des problèmes difficiles. Il dit pourtant regretter les heures passées à buter sur une difficulté.",
+      "Un commentateur juge peu crédible la principale conclusion du rapport, selon laquelle une IA plus sûre serait la demande la plus fréquente. Il reconnaît toutefois ne pas encore avoir vérifié les détails.",
+      "Plusieurs commentateurs relèvent que les personnes exerçant des métiers de l'artisanat, des métiers manuels et des services sont les plus nombreuses à dire que l'IA les a aidées. Selon eux, l'IA leur sert surtout à consulter des manuels de réparation et des informations sur les pièces."
+     ],
+     "disagreement": "Un commentateur fait valoir que la plupart des sondages montrent que 70 à 80 % des gens s'inquiètent de l'IA. Selon lui, Anthropic a donc raison de chercher à comprendre ces craintes. Un autre juge la démarche de l'entreprise saine, sur le plan commercial comme éthique. Il ajoute que comparer l'IA à un service public comme l'électricité est trompeur, car l'IA est un produit complexe.",
+     "links": [
+      {
+       "label": "Analyse complète du rapport avec un défilement normal, partagée comme une meilleure version de la page",
+       "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/#anthropic"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se montrent sceptiques à l'égard du rapport et d'Anthropic, l'entreprise d'intelligence artificielle qui l'a publié. Beaucoup estiment que l'enquête a été sélectionnée pour donner une bonne image de l'entreprise ou pour favoriser une régulation.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "48f3da5533a3",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Selon Anthropic, le monde veut une IA plus sûre, les pays pauvres un meilleur accès",
+     "links": [
+      {
+       "text": "Anthropic",
+       "title": "Anthropic",
+       "url": "https://fr.wikipedia.org/wiki/Anthropic"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic, l'entreprise qui développe l'assistant d'IA Claude, affirme que les personnes interrogées dans le monde lui ont le plus souvent demandé de rendre l'IA plus sûre. Dans les pays à faible revenu, la première demande portait sur un meilleur accès.",
+      "Selon l'institut de recherche de l'entreprise, Anthropic a demandé aux gens ce qu'elle devrait faire différemment. Le titre publié sur Hacker News évalue le nombre de répondants à environ 490 000. La plupart des réponses se rangent en deux groupes : rendre l'IA plus sûre, ou la rendre plus facile d'accès.",
+      "Les partisans d'une IA plus sûre craignaient souvent qu'elle échappe au contrôle humain ou qu'elle soit détournée. Ils demandaient à l'entreprise de la développer plus lentement ou avec plus de prudence. C'était la première demande en Amérique du Nord, en Europe et en Asie de l'Est.",
+      "Ceux qui réclamaient un meilleur accès estimaient que l'IA manquait de fonctions dont ils avaient besoin, atteignait trop vite ses limites d'utilisation ou coûtait trop cher. C'était la première demande en Afrique et en Amérique latine. Les répondants d'Afrique subsaharienne étaient quatre fois plus nombreux que les Nord-Américains à juger l'IA trop chère."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "441b505c633f",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50840859",
+   "id": 50840859,
+   "image": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v2.png",
+   "last_seen": 1796924704.3644485,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 60,
+   "summary": {
+    "article_type": "news",
+    "headline": "Anthropic survey finds safety top wish globally, access in poorer regions",
+    "links": [
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic, the company behind the Claude AI assistant, says people around the world most often asked it to make AI safer. In lower-income countries, the top request was better access.",
+     "According to the company's research institute, it asked people what Anthropic should do differently. The Hacker News title puts the number of respondents at about 490,000. Most answers fell into two groups: make AI safer, or make it easier to get.",
+     "People who wanted safer AI often worried it was outpacing human control or being misused, and asked the company to develop it more slowly or carefully. This was the top request in North America, Europe and East Asia.",
+     "People who wanted more access said AI lacked features they needed, ran out too quickly or cost too much. This was the top request in Africa and Latin America. Respondents in sub-Saharan Africa were four times as likely as North Americans to call AI too expensive."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796922263,
+   "title": "What 490k people told Anthropic they want from AI",
+   "topics": [
+    "ai",
+    "policy"
+   ],
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/"
+  },
+  "50840975": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "swarfield",
+   "comments": 14,
+   "fetch_attempts": 2,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50840975",
+   "id": 50840975,
+   "last_seen": 1796924704.3644485,
+   "media_checked": true,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 24,
+   "time": 1796922845,
+   "title": "GitHub Issues, Again",
+   "topics": [
+    "programming"
+   ],
+   "url": null
+  },
+  "50841026": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "acossta",
+   "comments": 4,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Google lance deux modèles Gemini de transcription de la parole",
+     "links": [
+      {
+       "text": "taux d'erreur sur les mots",
+       "title": "Taux d'erreur de mots",
+       "url": "https://fr.wikipedia.org/wiki/Taux_d'erreur_de_mots"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a publié Gemini Transcribe Live 1 et Gemini Transcribe 1, deux modèles qui convertissent la parole en texte, indique l'entreprise dans un billet de blog.",
+      "Le modèle Live traite l'audio en temps réel, comme les appels téléphoniques et les agents vocaux, des systèmes automatisés qui dialoguent avec les appelants. L'autre traite des enregistrements d'une durée maximale de 8 heures. Il indique le moment où chaque mot est prononcé et peut distinguer jusqu'à 8 locuteurs dans les enregistrements de moins de 15 minutes. Les deux modèles permettent aux utilisateurs de fournir jusqu'à 1 000 termes personnalisés, comme des noms de médicaments, pour que leur orthographe soit correcte.",
+      "Selon Google, les deux modèles sont plus précis que leurs prédécesseurs. Sur le banc d'essai d'Artificial Analysis, Gemini Transcribe 1 affiche un taux d'erreur sur les mots, la part de mots mal transcrits, de 2,2 %, contre 2,6 % auparavant. Google affirme qu'il traite aussi les enregistrements environ 30 % plus vite.",
+      "Le modèle Live prend en charge 88 langues, l'autre 93. Les deux sont accessibles aux développeurs via l'API Gemini et dans l'application Gemini. Ils servent aussi à générer les sous-titres automatiques de YouTube."
+     ],
+     "problems": [],
+     "source": "a0aec11bd1f5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50841026",
+   "id": 50841026,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+   "last_seen": 1796924704.3644485,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 52,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google releases two Gemini speech transcription models",
+    "links": [
+     {
+      "text": "word error rate",
+      "title": "Word error rate",
+      "url": "https://en.wikipedia.org/wiki/Word_error_rate"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has released Gemini Transcribe Live 1 and Gemini Transcribe 1, two models that turn speech into text, the company says in a blog post.",
+     "The Live model handles real-time audio, such as phone calls and voice agents, automated systems that talk with callers. The other processes recordings up to 8 hours long, marks the timing of each word and can tell apart up to 8 speakers in recordings under 15 minutes. Both let users supply up to 1,000 custom terms, such as drug names, so the models spell them correctly.",
+     "Google says both are more accurate than their predecessors. On the Artificial Analysis benchmark, Gemini Transcribe 1 has a word error rate, the share of words transcribed wrongly, of 2.2%, down from 2.6%. Google says it also processes recordings about 30% faster.",
+     "The Live model supports 88 languages and the other 93. Both are available to developers through the Gemini API and in the Gemini app, and power automatic captions on YouTube."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796923054,
+   "title": "Gemini Transcribe 1",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
   }
  },
  "today": {
