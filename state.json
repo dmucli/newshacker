@@ -1,40 +1,40 @@
 {
  "front_page": [
-  50843242,
   50843712,
   50841026,
-  50842707,
-  50843623,
-  50836606,
-  50844617,
   50843521,
-  50843120,
-  50837516,
-  50843600,
   50843876,
-  50842801,
+  50843120,
+  50844197,
+  50843623,
+  50837516,
+  50842081,
+  50843600,
+  50844617,
   50843169,
+  50843242,
   50843159,
+  50842801,
   50836021,
   50838361,
+  50818409,
+  50843262,
+  50842022,
   50837118,
   50798046,
-  50843262,
   50842243,
   50821619,
-  50791691,
-  50803561,
-  50840628,
-  50814585,
-  50792353,
-  50837498,
   50844068,
-  50817238
+  50803561,
+  50814585,
+  50845570,
+  50842707,
+  50840628
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
-  "2026-12-10": 7.725149
+  "2026-12-10": 8.067569
  },
  "stories": {
   "50729107": {
@@ -2782,7 +2782,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "ishikawa",
-   "comments": 92,
+   "comments": 93,
    "discussion": {
     "additions": [
      "A commenter who says they measured their own Pi 5 found 150 mW in suspend. They say results vary between chips, and that newer chip revisions may differ.",
@@ -2874,12 +2874,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50798046",
    "id": 50798046,
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 223,
+   "score": 233,
    "summary": {
     "article_type": "release",
     "headline": "Raspberry Pi 5 gains a preview of suspend to RAM",
@@ -3936,7 +3936,7 @@
    "article_status": "unavailable",
    "best_rank": 24,
    "by": "elsewhen",
-   "comments": 4,
+   "comments": 6,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -3972,12 +3972,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50803561",
    "id": 50803561,
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 20,
+   "score": 27,
    "summary": {
     "article_type": "other",
     "headline": "Seven-cell \"die hard\" pattern in Game of Life vanishes after 130 steps",
@@ -8242,7 +8242,7 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "mzajc",
-   "comments": 24,
+   "comments": 28,
    "discussion": {
     "additions": [
      "A commenter who says they have run OpenWrt for years notes that the software often lacks support for newer routers. That commenter says Asus support has been spotty, partly because of closed-source Broadcom chip parts.",
@@ -8301,12 +8301,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50814585",
    "id": 50814585,
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 89,
+   "score": 107,
    "summary": {
     "article_type": "release",
     "headline": "OpenWrt shortens security support for its stable releases",
@@ -9148,6 +9148,92 @@
    ],
    "url": "https://daemonless.io/"
   },
+  "50818409": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "zdw",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un programmeur mesure le fonctionnement réel des demandes de transfert de la puce RP2350",
+     "links": [
+      {
+       "text": "microcontrôleur",
+       "title": "Microcontrôleur",
+       "url": "https://fr.wikipedia.org/wiki/Microcontr%C3%B4leur"
+      },
+      {
+       "text": "contrôleur DMA",
+       "title": "Accès direct à la mémoire",
+       "url": "https://fr.wikipedia.org/wiki/Acc%C3%A8s_direct_%C3%A0_la_m%C3%A9moire"
+      },
+      {
+       "text": "FIFO",
+       "title": "First in, first out (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/First_in,_first_out_(informatique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Linus Åkesson, programmeur, a mesuré le microcontrôleur RP2350 cycle par cycle. Il a constaté que des passages de sa fiche technique officielle sont faux ou incomplets, écrit-il dans un billet de blog.",
+      "Il a étudié le contrôleur DMA de la puce, un composant qui déplace des données entre la mémoire et les périphériques sans passer par le processeur. Des périphériques comme les ports série lui envoient des « crédits », qui autorisent chacun un transfert. Åkesson a lu le compteur de crédits du contrôleur sur 16 cycles d'horloge consécutifs pour observer son évolution.",
+      "Il a constaté que le lancement d'un canal de transfert déclenche une « poignée de main ». Le périphérique renvoie alors un crédit par cycle pour indiquer le remplissage de sa FIFO, une petite file d'attente matérielle. L'écriture dans un registre de débogage remet le compteur à zéro mais ne déclenche pas cette poignée de main, contrairement à ce qu'indique la fiche technique. Un changement de taille d'une FIFO en cours de transfert n'est pas signalé.",
+      "Selon lui, des minuteurs peuvent alimenter plusieurs canaux sans risque, et des canaux chaînés peuvent partager une même source de demandes, malgré l'avertissement de la fiche technique. Il décrit aussi une astuce qui cache des crédits au contrôleur pour réduire la latence de la file d'attente."
+     ],
+     "problems": [],
+     "source": "37fbad4a159d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50818409",
+   "id": 50818409,
+   "last_seen": 1796944064.37242,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 21,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Programmer measures how RP2350 chip's data transfer requests really work",
+    "links": [
+     {
+      "text": "microcontroller",
+      "title": "Microcontroller",
+      "url": "https://en.wikipedia.org/wiki/Microcontroller"
+     },
+     {
+      "text": "DMA controller",
+      "title": "Direct memory access",
+      "url": "https://en.wikipedia.org/wiki/Direct_memory_access"
+     },
+     {
+      "text": "FIFO",
+      "title": "FIFO (computing and electronics)",
+      "url": "https://en.wikipedia.org/wiki/FIFO_(computing_and_electronics)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Linus Åkesson, a programmer, measured the RP2350 microcontroller cycle by cycle and found that parts of its official datasheet are wrong or incomplete, he writes in a blog post.",
+     "He studied the chip's DMA controller, hardware that moves data between memory and devices without the processor. Devices such as serial ports send it \"credits\" that each authorize one transfer. Åkesson read the controller's credit counter on 16 consecutive clock cycles to see how it changes.",
+     "He found that starting a transfer channel triggers a \"handshake\", in which the device resends one credit per cycle to report how full its FIFO, a small hardware queue, is. Writing to a debug register clears the counter but does not start this handshake, contrary to the datasheet. Changing a FIFO's size mid-transfer is not reported.",
+     "He says timers can safely feed several channels and that chained channels can share one request source, despite the datasheet's warning. He also describes a trick that hides credits from the controller to cut queue latency."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796790554,
+   "title": "Making Sense of RP2350 DMA Data Requests",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://www.linusakesson.net/programming/rp2350/dreq.php"
+  },
   "50818663": {
    "article_status": "full",
    "best_rank": 2,
@@ -9683,7 +9769,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "mooreds",
-   "comments": 87,
+   "comments": 95,
    "discussion": {
     "additions": [
      "A commenter explains that the ending of a generic name shows the drug type. For example, names ending in -mab are monoclonal antibodies, and names ending in -pril are ACE inhibitors.",
@@ -9760,12 +9846,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50821619",
    "id": 50821619,
    "image": "https://ca-times.brightspotcdn.com/dims4/default/5688b60/2147483647/strip/true/crop/2700x1418+0+191/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd9%2Fb4%2F460a388f4ad295c6993fe1f6c0c4%2Fla-fi-generic-drugs-1.jpg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 205,
+   "score": 221,
    "summary": {
     "article_type": "news",
     "headline": "Two women in Chicago name most new generic drugs",
@@ -15710,7 +15796,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "janee",
-   "comments": 615,
+   "comments": 637,
    "discussion": {
     "additions": [
      "A commenter who says they have worked on DNS systems says country-specific blocking is harder to build than Cloudflare's withdrawal, and argues it cannot be done cleanly.",
@@ -15798,12 +15884,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836021",
    "id": 50836021,
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 1000,
+   "score": 1041,
    "summary": {
     "article_type": "news",
     "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
@@ -15978,7 +16064,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "hyperknot",
-   "comments": 744,
+   "comments": 775,
    "discussion": {
     "additions": [
      "A commenter who says they have worked in financial systems says accounting reports usually record totals from the app, not each transaction, so they would balance even if the split was wrong.",
@@ -16063,12 +16149,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837118",
    "id": 50837118,
    "image": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 2748,
+   "score": 2816,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer says GitHub Sponsors kept one-time donations as fees",
@@ -16458,12 +16544,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "id": 50837516,
    "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 566,
+   "score": 599,
    "summary": {
     "article_type": "release",
     "headline": "Qwen team builds AI that makes images, text and sound as code",
@@ -16502,7 +16588,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "acossta",
-   "comments": 35,
+   "comments": 39,
    "discussion": {
     "additions": [
      "A commenter who says they know cell biology explains that kinases are enzymes that add phosphate groups to proteins, switching them on or off. Such switches number about 120,000 sites in human cells, and they vary by cell type and time of day.",
@@ -16539,13 +16625,13 @@
    "hn_url": "https://news.ycombinator.com/item?id=50838361",
    "id": 50838361,
    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 232,
+   "score": 251,
    "time": 1796911456,
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "topics": [
@@ -16823,7 +16909,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "atarus",
-   "comments": 30,
+   "comments": 31,
    "discussion": {
     "additions": [
      "The company behind the benchmark says it tested seven speech agents and that only one, ElevenLabs' agent platform, uses a cascaded design. A cascaded design converts speech to text, runs a language model, then converts text back to speech.",
@@ -16871,12 +16957,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50840628",
    "id": 50840628,
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 39,
+   "score": 44,
    "summary": {
     "article_type": "release",
     "headline": "Cekura benchmark finds voice AI misses emotions conveyed only by tone",
@@ -17036,7 +17122,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "acossta",
-   "comments": 184,
+   "comments": 206,
    "discussion": {
     "additions": [
      "A commenter says open models such as Parakeet and Cohere 2 can be used for streaming with some setup. Streaming means text appears while the speaker is still talking.",
@@ -17119,12 +17205,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50841026",
    "id": 50841026,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 304,
+   "score": 353,
    "summary": {
     "article_type": "release",
     "headline": "Google releases two Gemini speech transcription models",
@@ -17157,9 +17243,9 @@
   },
   "50842022": {
    "article_status": "full",
-   "best_rank": 22,
+   "best_rank": 20,
    "by": "anigbrowl",
-   "comments": 170,
+   "comments": 242,
    "discussion": {
     "additions": [
      "A commenter who says they once worked with a firm that buys medical clinics says most deals happen because older owners are retiring. Younger vets often cannot afford to buy them.",
@@ -17239,12 +17325,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842022",
    "id": 50842022,
    "image": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Francis-Wong-Pluto-scaled.jpg",
-   "last_seen": 1796931916.140527,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 210,
+   "score": 293,
    "summary": {
     "article_type": "news",
     "headline": "Berkeley pet owners and vets say private equity has hurt animal care",
@@ -17280,13 +17366,192 @@
    ],
    "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
   },
+  "50842081": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "frownyface",
+   "comments": 28,
+   "discussion": {
+    "additions": [
+     "One commenter says the interface was built with an AI coding assistant, and that the look relies on fonts the commenter calls typical of AI-made designs.",
+     "A commenter says they run a custom tool in a container that takes voice input, which they use to avoid permission prompts from the AI assistant."
+    ],
+    "comment_count": 28,
+    "comments_read": 26,
+    "disagreement": "One commenter says the project is hard to use for others. It has no license and no source code repository, and the code reads as machine-written. The commenter says it was painful to find out about.",
+    "links": [
+     {
+      "label": "Wacom tablet with Evangelion styling, suggested as matching hardware",
+      "url": "https://www.wacom.com/en-us/products/wacom-movinkpad-pro-14-eva-edition"
+     },
+     {
+      "label": "Font Museum page on the fonts used in the Evangelion series",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion"
+     }
+    ],
+    "main_view": "Most commenters praise the look of the Evangelion-style interface and want to use it on screens such as home systems, media servers or car dashboards. Several say the colors and retro sci-fi feel make it stand out.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que l'interface a été conçue avec un assistant de programmation fondé sur l'IA. Selon lui, son apparence repose sur des polices typiques des designs produits par l'IA.",
+      "Un commentateur dit faire tourner dans un conteneur un outil personnalisé qui accepte les commandes vocales. Il s'en sert pour éviter les demandes d'autorisation de l'assistant d'IA."
+     ],
+     "disagreement": "Un commentateur estime que le projet est difficile à utiliser pour d'autres. Il n'a ni licence ni dépôt de code source, et le code semble écrit par une machine. Le commentateur dit l'avoir découvert à ses dépens.",
+     "links": [
+      {
+       "label": "Tablette Wacom aux couleurs d'Evangelion, proposée comme matériel assorti",
+       "url": "https://www.wacom.com/en-us/products/wacom-movinkpad-pro-14-eva-edition"
+      },
+      {
+       "label": "Page du Font Museum sur les polices utilisées dans la série Evangelion",
+       "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'apparence de l'interface inspirée d'Evangelion. Ils veulent l'utiliser sur des écrans comme des systèmes domotiques, des serveurs multimédias ou des tableaux de bord de voiture. Plusieurs disent que les couleurs et l'ambiance de science-fiction rétro la distinguent.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "6d3d8a41cc5f",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Evangelion UI propose 41 composants d'interface inspirés de l'anime",
+     "links": [
+      {
+       "text": "React",
+       "title": "React",
+       "url": "https://fr.wikipedia.org/wiki/React"
+      },
+      {
+       "text": "Neon Genesis Evangelion",
+       "title": "Neon Genesis Evangelion",
+       "url": "https://fr.wikipedia.org/wiki/Neon_Genesis_Evangelion"
+      },
+      {
+       "text": "télémesure",
+       "title": "Télémesure",
+       "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9mesure"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Evangelion UI, un projet publié sur le site ff.bio, propose 41 composants d'interface pour des écrans d'alarme, des affichages de télémesure et des tableaux de bord de salle de contrôle, selon sa page.",
+      "La télémesure désigne des données envoyées automatiquement par des équipements distants pour leur surveillance. Les composants sont construits avec React, une boîte à outils très répandue pour créer des interfaces web. Selon le projet, ils sont accessibles et disponibles en trois thèmes visuels. Les développeurs sont censés copier le code dans leurs propres projets et le modifier à leur guise.",
+      "Le design s'inspire de Neon Genesis Evangelion, une série d'animation japonaise sur des machines géantes pilotées. La page de démonstration mêle des étiquettes en anglais et en japonais. Elle affiche des relevés fictifs comme un « synchro ratio » de 73,4 % et un « A.T. field monitor ». D'autres panneaux comprennent un moniteur de phase, des graphiques de consommation électrique, un affichage « triad consensus » et une liste de contrôle de combat."
+     ],
+     "problems": [],
+     "source": "a12b66e3e0a3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50842081",
+   "id": 50842081,
+   "image": "https://www.ff.bio/eva-ui/og/home.jpg",
+   "last_seen": 1796944064.37242,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 98,
+   "summary": {
+    "article_type": "release",
+    "headline": "Evangelion UI offers 41 interface components styled after the anime",
+    "links": [
+     {
+      "text": "React",
+      "title": "React (software)",
+      "url": "https://en.wikipedia.org/wiki/React_(software)"
+     },
+     {
+      "text": "Neon Genesis Evangelion",
+      "title": "Neon Genesis Evangelion",
+      "url": "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion"
+     },
+     {
+      "text": "Telemetry",
+      "title": "Telemetry",
+      "url": "https://en.wikipedia.org/wiki/Telemetry"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Evangelion UI, a project published on the site ff.bio, offers 41 interface components for alarm screens, telemetry displays and control-room dashboards, according to its page.",
+     "Telemetry is data sent automatically from remote equipment for monitoring. The components are built with React, a widely used toolkit for building web interfaces. The project says they are accessible and come in three visual themes. Developers are meant to copy the code into their own projects and change it as they like.",
+     "The design borrows from Neon Genesis Evangelion, a Japanese animated series about giant piloted machines. The demo page mixes English and Japanese labels. It shows mock readouts such as a \"synchro ratio\" of 73.4% and an \"A.T. field monitor\". Other panels include a phase monitor, power-draw charts, a \"triad consensus\" display and a combat checklist."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796927333,
+   "title": "Evangelion UI",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://www.ff.bio/ui/evangelion"
+  },
   "50842243": {
    "article_status": "full",
    "best_rank": 10,
    "by": "ChrisArchitect",
-   "comments": 15,
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter notes that contrast-color is already Baseline, meaning it works across major browsers, so it need not wait years.",
+     "A commenter says the page's automatic Google translation turned the title into a German term meaning price comparison portal, and that they added translate=no tags to fix it.",
+     "A commenter says the Web Components standard has not been abandoned, and that work on about twenty missing standards is still under way."
+    ],
+    "comment_count": 22,
+    "comments_read": 19,
+    "disagreement": "Several commenters say many of the features work only in Chrome, which means they are not yet shared web standards. They worry this adds risk and makes the browser harder to rival, and one notes that iOS Safari cannot use them at all.",
+    "links": [
+     {
+      "label": "W3C community group status page on Web Components gaps",
+      "url": "https://w3c-cg.github.io/webcomponents-cg/2022.html"
+     },
+     {
+      "label": "Hacker News discussion linked by a commenter, with a comment from the creator of the HTML5 spec",
+      "url": "https://news.ycombinator.com/item?id=34612696"
+     }
+    ],
+    "main_view": "Most commenters praise the new CSS features, especially margin-trim, contrast-color and focusgroup. Many say the features would make hand-written HTML, CSS and JavaScript much easier to build.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur note que contrast-color relève déjà de Baseline, c'est-à-dire qu'elle fonctionne dans les principaux navigateurs. Il ne faudra donc pas attendre des années.",
+      "Un commentateur raconte que la traduction automatique de Google a changé le titre de la page en un terme allemand signifiant « comparateur de prix ». Il dit avoir ajouté des balises translate=no pour corriger le problème.",
+      "Un commentateur affirme que le standard Web Components n'a pas été abandonné. Selon lui, le travail sur une vingtaine de standards manquants se poursuit."
+     ],
+     "disagreement": "Plusieurs commentateurs soulignent que nombre de ces fonctions ne marchent que dans Chrome. Elles ne sont donc pas encore des standards communs du web. Ils craignent un risque accru et une concurrence plus difficile face à ce navigateur. L'un d'eux note que Safari sur iOS ne peut pas du tout les utiliser.",
+     "links": [
+      {
+       "label": "Page d'état d'un groupe communautaire du W3C sur les lacunes de Web Components",
+       "url": "https://w3c-cg.github.io/webcomponents-cg/2022.html"
+      },
+      {
+       "label": "Discussion sur Hacker News citée par un commentateur, avec un commentaire du créateur de la spécification HTML5",
+       "url": "https://news.ycombinator.com/item?id=34612696"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent les nouvelles fonctions de CSS, notamment margin-trim, contrast-color et focusgroup. Beaucoup estiment qu'elles faciliteraient nettement l'écriture à la main de pages en HTML, CSS et JavaScript.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "6253cf7010ed",
+     "unchecked": false
+    },
     "summary": {
      "headline": "L'équipe Chrome de Google recense 33 nouveautés du web ajoutées en 2026",
      "links": [
@@ -17316,12 +17581,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842243",
    "id": 50842243,
    "image": "https://developer.chrome.com/static/blog/css-wrapped-2026/image/cover.jpg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 42,
+   "score": 55,
    "summary": {
     "article_type": "release",
     "headline": "Google's Chrome team lists 33 new web features added in 2026",
@@ -17409,7 +17674,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "theanonymousone",
-   "comments": 153,
+   "comments": 190,
    "discussion": {
     "additions": [
      "A commenter who says they tested the model says DeepSeek's cheap Flash version works well for everyday coding and is good enough for most tasks.",
@@ -17492,12 +17757,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842707",
    "id": 50842707,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-deepseek-ipo-250-billion-en.jpg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 278,
+   "score": 319,
    "summary": {
     "article_type": "news",
     "headline": "DeepSeek reportedly seeks $250 billion valuation in Shanghai share listing",
@@ -17532,7 +17797,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "u1hcw9nx",
-   "comments": 103,
+   "comments": 129,
    "discussion": {
     "additions": [
      "A commenter who says they have worked at a large technology company says engineers knew about the debt but management kept it low on the priority list.",
@@ -17616,12 +17881,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50842801",
    "id": 50842801,
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 127,
+   "score": 153,
    "summary": {
     "article_type": "opinion",
     "headline": "Spafford says AI-found software flaws reveal decades of deliberate neglect",
@@ -17655,7 +17920,7 @@
     "via": null
    },
    "time": 1796930227,
-   "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+   "title": "The vulnerability flood is 40 years of technical debt [pdf]",
    "topics": [
     "security",
     "ai"
@@ -17664,9 +17929,9 @@
   },
   "50843120": {
    "article_status": "full",
-   "best_rank": 9,
+   "best_rank": 5,
    "by": "shorez",
-   "comments": 5,
+   "comments": 7,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -17703,12 +17968,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843120",
    "id": 50843120,
    "image": "https://a-us.storyblok.com/f/1022730/1200x630/62a8514d48/default-og.png/m/1200x630/filters:format(jpeg):quality(80)/",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210205306/https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
    "reader_version": 2,
-   "score": 54,
+   "score": 109,
    "summary": {
     "article_type": "release",
     "headline": "Grafana Labs releases AI models for monitoring systems and checking AI agents",
@@ -17750,9 +18015,9 @@
   },
   "50843159": {
    "article_status": "full",
-   "best_rank": 15,
+   "best_rank": 14,
    "by": "wondersky",
-   "comments": 2,
+   "comments": 9,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -17784,12 +18049,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843159",
    "id": 50843159,
    "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 24,
+   "score": 49,
    "summary": {
     "article_type": "release",
     "headline": "Zyphra releases open AI model that drafts and checks its own text",
@@ -17826,11 +18091,51 @@
   },
   "50843169": {
    "article_status": "full",
-   "best_rank": 14,
+   "best_rank": 12,
    "by": "stackbutterflow",
-   "comments": 14,
+   "comments": 31,
+   "discussion": {
+    "additions": [
+     "A commenter who says they visited Italy describes seeing famous works on screens first, then in person, and says the scale and brush strokes were the main difference.",
+     "A commenter who says they saw the Sistine Chapel in the 1990s says the side walls were covered and the visit felt disappointing. Another says the famous ceiling image is small and crowded with people below it.",
+     "One commenter says the Mona Lisa is small and heavily visited, which some say makes it underwhelming in person."
+    ],
+    "comment_count": 31,
+    "comments_read": 27,
+    "disagreement": "Some commenters argue that digital copies still have value, since they preserve works that could be destroyed and help people who cannot travel. One commenter adds that screens cannot reproduce light-based or sculptural art well, so the gap is real.",
+    "links": [
+     {
+      "label": "Vatican Museums virtual tour of the Sistine Chapel, cited as a better view than standing in the crowd",
+      "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/tour-virtuale.html"
+     }
+    ],
+    "main_view": "Most commenters agree that seeing art in person beats seeing it on a screen or in print. Several describe scale, texture, and color that screens miss, and one says a Winslow Homer looks brighter at the Met than in a poster.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir visité l'Italie, raconte avoir d'abord vu des œuvres célèbres sur écran, puis en vrai. Selon lui, l'échelle et les coups de pinceau faisaient la principale différence.",
+      "Un commentateur, qui dit avoir vu la chapelle Sixtine dans les années 1990, affirme que les murs latéraux étaient couverts et que la visite l'a déçu. Un autre dit que la célèbre fresque du plafond est petite et que la foule se presse en dessous.",
+      "Un commentateur affirme que la Joconde est petite et très visitée. Selon certains, elle déçoit pour cette raison quand on la voit en vrai."
+     ],
+     "disagreement": "Certains commentateurs jugent que les copies numériques gardent leur utilité. Elles conservent la trace d'œuvres qui pourraient être détruites et servent aux personnes qui ne peuvent pas voyager. Un commentateur ajoute que les écrans rendent mal les œuvres fondées sur la lumière ou les sculptures, et que l'écart est donc réel.",
+     "links": [
+      {
+       "label": "Visite virtuelle de la chapelle Sixtine par les musées du Vatican, citée comme une meilleure façon de la voir que debout dans la foule",
+       "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/tour-virtuale.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que voir une œuvre d'art en vrai vaut mieux que la voir sur un écran ou imprimée. Plusieurs évoquent l'échelle, la texture et les couleurs, que les écrans ne rendent pas. L'un d'eux affirme qu'un tableau de Winslow Homer paraît plus lumineux au Met que sur une affiche.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "051d3a5b69e7",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un artiste du stylo Bic refait son site pour montrer ses dessins grandeur nature",
      "links": [
@@ -17860,12 +18165,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843169",
    "id": 50843169,
    "image": "https://tourreilles.com/_astro/pourquoi-un-site-web-d-artiste-couverture._ophuP4N_Z1ocmSx.jpg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 28,
+   "score": 50,
    "summary": {
     "article_type": "opinion",
     "headline": "Ballpoint artist rebuilds website to show drawings at true size",
@@ -17904,7 +18209,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "lisper",
-   "comments": 110,
+   "comments": 240,
    "discussion": {
     "additions": [
      "A commenter says they once found a bag with $40,000 in a returned rental car and had a police call afterward, though they kept no money.",
@@ -17971,12 +18276,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843242",
    "id": 50843242,
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE5DJHfRqMiRDl_HAOmPxExHSpJPCMSRB5rDl2xcUaLRmfNfVlJ0xPeZvHbtmE7_HJ6ZTvmKzlZfA679h2nZkVu1Z22TRIIoQbGWOjawKWT_Wye1EI7ZNfQ5lWMQXjfqLSbQqusctGB5UfMvnYNyZlg0CdpCUIWjER071DxWRSrV9tRAyt3cSV/w1200-h630-p-k-no-nu/4.jpeg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210203614/http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
    "reader_version": 2,
-   "score": 286,
+   "score": 491,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger says Avis billed him $18,970 after rental car broke down",
@@ -18000,7 +18305,7 @@
     "via": null
    },
    "time": 1796931876,
-   "title": "Worst. Car Rental. Ever.",
+   "title": "Worst Car Rental Ever",
    "topics": [
     "business"
    ],
@@ -18008,24 +18313,81 @@
   },
   "50843262": {
    "article_status": "unavailable",
-   "best_rank": 20,
+   "best_rank": 19,
    "by": "throwaway2037",
-   "comments": 14,
+   "comments": 26,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are an engineer finds it surprising that these engines cost about as much to run as a diesel engine for ground use. Weight does not matter for that use.",
+     "A commenter says some oil fields burn off natural gas, which could fuel turbines cheaply. Another says the gas volume varies too much to use easily.",
+     "A commenter says Hacker News placed the video on its front page through its second chance pool, a feature for stories that did not get early votes. The commenter says it stays only if it gets organic votes."
+    ],
+    "comment_count": 26,
+    "comments_read": 21,
+    "disagreement": "One commenter argues that running jet engines as ground power for AI data centers is a sound way to test their long-term reliability. Another replies that the power would be better sent to a hospital or the public grid.",
+    "links": [
+     {
+      "label": "Seller of small turbine engines for radio-controlled model jets",
+      "url": "https://pacificrcjets.com/collections/kingtech-turbines"
+     },
+     {
+      "label": "Gas turbine maker whose products were used by the Bell System telephone network",
+      "url": "https://www.solarturbines.com/en_US.html"
+     },
+     {
+      "label": "2022 report on Boom Supersonic's U.S. Air Force partnership worth up to $60 million",
+      "url": "https://www.compositesworld.com/news/us-air-force-contract-accelerates-rd-of-boom-supersonics-overture-aircraft"
+     }
+    ],
+    "main_view": "Most commenters say the video is less about building an engine from scratch than the title suggests. Many also see it as a pitch tied to AI data centers, which they find odd for a jet engine story.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "embed_url": "https://www.youtube-nocookie.com/embed/-ieJwYq4j-o",
-   "fetch_attempts": 1,
-   "fr": {},
+   "fetch_attempts": 2,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui se présente comme ingénieur s'étonne que ces moteurs coûtent à peu près autant à faire fonctionner qu'un moteur diesel pour un usage au sol. Pour cet usage, le poids ne compte pas.",
+      "Un commentateur affirme que certains champs pétroliers brûlent du gaz naturel à la torche, qui pourrait alimenter des turbines à bas coût. Un autre répond que le volume de gaz varie trop pour être facilement exploité.",
+      "Un commentateur explique que Hacker News a placé la vidéo en page d'accueil grâce à sa « second chance pool », une fonction destinée aux articles qui n'ont pas obtenu de votes au départ. Selon lui, elle n'y reste que si elle reçoit des votes spontanés."
+     ],
+     "disagreement": "Un commentateur soutient qu'utiliser des moteurs à réaction comme source d'électricité au sol pour des centres de données d'IA est un bon moyen de tester leur fiabilité sur la durée. Un autre lui répond que cette électricité serait mieux employée dans un hôpital ou sur le réseau public.",
+     "links": [
+      {
+       "label": "Vendeur de petits turboréacteurs pour modèles réduits d'avions radiocommandés",
+       "url": "https://pacificrcjets.com/collections/kingtech-turbines"
+      },
+      {
+       "label": "Fabricant de turbines à gaz dont les produits ont été utilisés par le réseau téléphonique Bell System",
+       "url": "https://www.solarturbines.com/en_US.html"
+      },
+      {
+       "label": "Article de 2022 sur le partenariat de Boom Supersonic avec l'US Air Force, d'une valeur pouvant atteindre 60 millions de dollars",
+       "url": "https://www.compositesworld.com/news/us-air-force-contract-accelerates-rd-of-boom-supersonics-overture-aircraft"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la vidéo parle moins de la construction d'un moteur à partir de zéro que ne le laisse entendre son titre. Beaucoup y voient aussi un argumentaire lié aux centres de données d'intelligence artificielle (IA), ce qu'ils jugent étrange pour un sujet consacré à un moteur d'avion à réaction.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "cb6a20d7bc7d",
+     "unchecked": false
+    }
+   },
    "hn_url": "https://news.ycombinator.com/item?id=50843262",
    "id": 50843262,
    "image": "https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "no_summary_reason": "Article not accessible (video)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 28,
+   "score": 40,
    "time": 1796931961,
-   "title": "How to Build a Jet Engine from Scratch [video]",
+   "title": "How Boom Supersonic is building a jet engine from scratch [video]",
    "topics": [
     "hardware"
    ],
@@ -18033,9 +18395,9 @@
   },
   "50843521": {
    "article_status": "full",
-   "best_rank": 8,
+   "best_rank": 3,
    "by": "nick007",
-   "comments": 58,
+   "comments": 85,
    "discussion": {
     "additions": [
      "A commenter who says they once did \"hearts and minds\" work on 4chan says their team used the term \"weaponized autism\" for that kind of campaign.",
@@ -18086,12 +18448,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843521",
    "id": 50843521,
    "image": "https://nickalexander.org/assets/images/og/attention.jpg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 113,
+   "score": 194,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist argues smartphones have eroded the focused attention behind human achievement",
@@ -18109,7 +18471,7 @@
     "via": null
    },
    "time": 1796932907,
-   "title": "Attention (Really) Is All You Need",
+   "title": "Attention really is all you need",
    "topics": [
     "culture"
    ],
@@ -18117,11 +18479,57 @@
   },
   "50843600": {
    "article_status": "unavailable",
-   "best_rank": 11,
+   "best_rank": 10,
    "by": "NaOH",
-   "comments": 14,
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have eaten at the restaurant in Cologne reports a warm evening and a chance meeting with other diners.",
+     "A commenter identifies one of the dishes in a video as Königsberger Klopse, a German meatball dish in a cream and caper sauce, and posts a recipe for it."
+    ],
+    "comment_count": 29,
+    "comments_read": 29,
+    "disagreement": "One commenter argues that delivery apps such as Uber Eats would destroy the point of the concept, which is the personal connection with the cook. Another commenter who favors delivery says a subscription would help people who struggle to cook or eat well.",
+    "links": [
+     {
+      "label": "Website of the German restaurant described in the article",
+      "url": "https://www.omagerichte.de/"
+     },
+     {
+      "label": "Wikipedia page on Königsberger Klopse, a German meatball dish",
+      "url": "https://en.wikipedia.org/wiki/Königsberger_Klopse"
+     }
+    ],
+    "main_view": "Most commenters like the idea of a restaurant where an older home cook serves simple, home-style meals. Several say they miss similar places they have known, from Poland, China and elsewhere.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir mangé dans ce restaurant de Cologne raconte une soirée chaleureuse et une rencontre fortuite avec d'autres convives.",
+      "Un commentateur reconnaît dans une vidéo les Königsberger Klopse, des boulettes de viande allemandes servies dans une sauce à la crème et aux câpres, et en publie la recette."
+     ],
+     "disagreement": "Un commentateur estime que les applications de livraison comme Uber Eats ruineraient le principe du concept, à savoir le lien personnel avec la cuisinière. Un autre, favorable à la livraison, affirme qu'un abonnement aiderait les personnes qui ont du mal à cuisiner ou à bien se nourrir.",
+     "links": [
+      {
+       "label": "Site du restaurant allemand décrit dans l'article",
+       "url": "https://www.omagerichte.de/"
+      },
+      {
+       "label": "Page Wikipédia sur les Königsberger Klopse, des boulettes de viande allemandes",
+       "url": "https://en.wikipedia.org/wiki/Königsberger_Klopse"
+      }
+     ],
+     "main_view": "La plupart des commentateurs apprécient l'idée d'un restaurant où une cuisinière âgée, sans formation professionnelle, sert des plats simples et familiaux. Plusieurs disent regretter des établissements semblables qu'ils ont connus, en Pologne, en Chine ou ailleurs.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "62f15c0ef3b4",
+     "unchecked": false
+    },
     "summary": {
      "headline": "À Cologne, un restaurant fait cuisiner des grands-mères pour servir des plats allemands traditionnels",
      "links": [],
@@ -18138,12 +18546,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50843600",
    "id": 50843600,
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 38,
+   "score": 59,
    "summary": {
     "article_type": "news",
     "headline": "Cologne restaurant hires grandmothers to cook traditional German meals",
@@ -18179,7 +18587,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "blacksqr",
-   "comments": 6,
+   "comments": 16,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -18220,12 +18628,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50843623",
    "id": 50843623,
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 36,
+   "score": 69,
    "summary": {
     "article_type": "release",
     "headline": "MyTcl 2.0.0 offers a commercial development tool for Tcl/Tk",
@@ -18272,9 +18680,9 @@
   },
   "50843712": {
    "article_status": "full",
-   "best_rank": 2,
+   "best_rank": 1,
    "by": "gwehrli",
-   "comments": 90,
+   "comments": 146,
    "discussion": {
     "additions": [
      "A commenter says the instructions point to gitlab.com even for self-hosted GitLab users, which they see as a clear mistake.",
@@ -18372,12 +18780,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843712",
    "id": 50843712,
    "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 188,
+   "score": 282,
    "summary": {
     "article_type": "opinion",
     "headline": "GitLab adds hidden instructions for AI agents to every issue page",
@@ -18416,7 +18824,7 @@
     "via": null
    },
    "time": 1796933586,
-   "title": "GitLab Pushes a Prompt Injection to Every Instance",
+   "title": "GitLab pushes a prompt injection to every instance",
    "topics": [
     "ai",
     "programming"
@@ -18425,11 +18833,59 @@
   },
   "50843876": {
    "article_status": "full",
-   "best_rank": 12,
+   "best_rank": 4,
    "by": "robimoller",
-   "comments": 13,
+   "comments": 43,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a similar tool for code review says boxes and arrows became hard to arrange, and they went back to reading code in their editor.",
+     "A commenter who says they build coupling maps says an AI model read one of its generated images and then refactored the code to reduce coupling. No written map of linked files was given to the model.",
+     "Commenters note that dependencies come in many kinds, such as libraries, tests, databases, and run-time calls, so defining one shared meaning of dependency is hard."
+    ],
+    "comment_count": 43,
+    "comments_read": 31,
+    "disagreement": "One commenter calls the demonstrated examples vague LLM explanations with arrows added. Another says a call graph of a large TypeScript project is too complicated for any person to read.",
+    "links": [
+     {
+      "label": "TypeScript Call Graph tool that draws call graphs for TypeScript code",
+      "url": "https://github.com/whyboris/TypeScript-Call-Graph"
+     },
+     {
+      "label": "Groma, a tool shared as a possible partner to the C4 diagram approach",
+      "url": "https://github.com/MrLesk/groma.md"
+     }
+    ],
+    "main_view": "Most commenters agree that visual maps of code help people grasp large systems. Several say the hard part is not drawing the map but making the layout and the meaning of links clear enough to be useful.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir conçu un outil similaire pour la relecture de code, explique que les boîtes et les flèches devenaient difficiles à agencer. Il est revenu à la lecture du code dans son éditeur.",
+      "Un commentateur, qui dit concevoir des cartes de couplage, raconte qu'un modèle d'IA a lu l'une des images produites, puis a restructuré le code pour réduire le couplage. Aucune liste écrite des fichiers liés n'avait été fournie au modèle.",
+      "Des commentateurs soulignent que les dépendances sont de natures très diverses : bibliothèques, tests, bases de données, appels à l'exécution. Il est donc difficile de donner à la notion de dépendance un sens commun."
+     ],
+     "disagreement": "Un commentateur qualifie les exemples présentés d'explications floues produites par un LLM, auxquelles on aurait ajouté des flèches. Un autre affirme que le graphe d'appels d'un grand projet TypeScript est trop complexe pour être lu par quiconque.",
+     "links": [
+      {
+       "label": "TypeScript Call Graph, un outil qui dessine les graphes d'appels du code TypeScript",
+       "url": "https://github.com/whyboris/TypeScript-Call-Graph"
+      },
+      {
+       "label": "Groma, un outil présenté comme un complément possible à la méthode de diagrammes C4",
+       "url": "https://github.com/MrLesk/groma.md"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'accordent à dire que les cartes visuelles du code aident à comprendre les grands systèmes. Plusieurs estiment que la difficulté n'est pas de dessiner la carte. Elle est de rendre la disposition et le sens des liens assez clairs pour être utiles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "ca916fbc1171",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un développeur crée un plugin pour Claude qui dessine le code en boîtes et liens",
      "links": [
@@ -18461,12 +18917,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843876",
    "id": 50843876,
    "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 39,
+   "score": 83,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer builds Claude plugin that draws code as boxes and links",
@@ -18495,7 +18951,7 @@
     "via": null
    },
    "time": 1796934297,
-   "title": "Visualizing Code Helps a Lot",
+   "title": "Visualizing code helps a lot",
    "topics": [
     "ai",
     "programming"
@@ -18504,11 +18960,51 @@
   },
   "50844068": {
    "article_status": "full",
-   "best_rank": 29,
+   "best_rank": 25,
    "by": "illidan1000",
-   "comments": 10,
+   "comments": 103,
+   "discussion": {
+    "additions": [
+     "A commenter says the new prime minister, Gadi Eisenkot, created the Dahiya doctrine, a military strategy that targets buildings and infrastructure in densely populated areas. Critics call it a serious human rights violation.",
+     "A commenter notes that Netanyahu still holds a seat in parliament, since Israel uses a parliamentary system. He keeps his place but loses the top job.",
+     "A commenter says Netanyahu's corruption trial was moving forward on schedule before he left office."
+    ],
+    "comment_count": 103,
+    "comments_read": 40,
+    "disagreement": "Some commenters argue Eisenkot has signaled a wish to improve Israel's international standing and ease settler presence in the West Bank. They say this could bring real change, though others doubt he will act on it.",
+    "links": [
+     {
+      "label": "Wikipedia article on the Dahiya doctrine, a military strategy of striking civilian infrastructure",
+      "url": "https://en.wikipedia.org/wiki/Dahiya_doctrine"
+     }
+    ],
+    "main_view": "Most commenters say the change of leader will not bring much change in policy. They point out that Eisenkot's bloc won by a narrow margin and that Netanyahu's side got about as many votes.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur rappelle que le nouveau Premier ministre, Gadi Eisenkot, est l'auteur de la doctrine Dahiya, une stratégie militaire qui vise les bâtiments et les infrastructures dans les zones densément peuplées. Ses détracteurs la jugent gravement contraire aux droits humains.",
+      "Un commentateur note que Netanyahu conserve un siège au Parlement, Israël ayant un régime parlementaire. Il garde sa place mais perd la tête du gouvernement.",
+      "Un commentateur affirme que le procès de Netanyahu pour corruption avançait selon le calendrier prévu avant son départ du pouvoir."
+     ],
+     "disagreement": "Certains commentateurs affirment qu'Eisenkot a fait part de sa volonté d'améliorer l'image internationale d'Israël et d'alléger la présence des colons en Cisjordanie. Selon eux, cela pourrait apporter un vrai changement. D'autres doutent qu'il passe aux actes.",
+     "links": [
+      {
+       "label": "Article de Wikipédia sur la doctrine Dahiya, une stratégie militaire consistant à frapper les infrastructures civiles",
+       "url": "https://en.wikipedia.org/wiki/Dahiya_doctrine"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le changement de dirigeant n'entraînera guère de changement de politique. Ils soulignent que le bloc d'Eisenkot l'a emporté de peu et que le camp de Netanyahu a obtenu à peu près autant de voix.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "608e699a6c69",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Gadi Eisenkot remplace Benjamin Netanyahu au poste de Premier ministre d'Israël",
      "links": [
@@ -18543,12 +19039,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50844068",
    "id": 50844068,
    "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2304040820.jpg?w=1024",
-   "last_seen": 1796939124.2931025,
+   "last_seen": 1796944064.37242,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 59,
+   "score": 195,
    "summary": {
     "article_type": "news",
     "headline": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel's prime minister",
@@ -18582,11 +19078,221 @@
     "via": null
    },
    "time": 1796935114,
-   "title": "Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel",
+   "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
    "topics": [
     "policy"
    ],
-   "url": "https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/"
+   "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o"
+  },
+  "50844197": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "speckx",
+   "comments": 78,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked at a company with loaner netbooks says the machines were slow and unpopular with staff. Another replies that the poor results came from cheap work hardware, not the device itself.",
+     "Several commenters note that today's software was built for large screens, so it fits poorly on a 10-inch display. One says modern apps no longer let the operating system manage window title bars.",
+     "A commenter says 11-inch Chromebooks with high-resolution screens and scaling exist, but their memory is often small and Linux can be hard to install on them."
+    ],
+    "comment_count": 78,
+    "comments_read": 65,
+    "disagreement": "Several commenters say 10-inch screens are too small for modern software, and that 13 inches is the smallest comfortable size. One commenter adds that the real problem is the form factor itself, and that a detachable tablet with a keyboard is more useful.",
+    "links": [
+     {
+      "label": "Screen mount for the Raspberry Pi 400 keyboard computer",
+      "url": "https://github.com/helgiw/pi400-mount"
+     },
+     {
+      "label": "Wikipedia page on the Sony Vaio P, a small 2008 laptop",
+      "url": "https://en.wikipedia.org/wiki/Sony_Vaio_P_series"
+     },
+     {
+      "label": "GPD maker of small handheld and pocket computers",
+      "url": "https://www.gpd.hk/"
+     }
+    ],
+    "main_view": "Most commenters say they miss small laptops, but many say the old netbooks were too slow and cramped to bring back as they were. Several point to today's options, such as the MacBook Neo, 11-inch Chromebooks, or small Windows machines, as closer replacements.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir travaillé dans une entreprise qui prêtait des netbooks. Selon lui, ces machines étaient lentes et peu appréciées du personnel. Un autre répond que ces mauvais résultats venaient du matériel professionnel bon marché, pas de l'appareil lui-même.",
+      "Plusieurs commentateurs notent que les logiciels actuels ont été conçus pour de grands écrans. Ils s'affichent donc mal sur un écran de 10 pouces. L'un d'eux affirme que les applications modernes ne laissent plus le système d'exploitation gérer les barres de titre des fenêtres.",
+      "Un commentateur indique qu'il existe des Chromebooks de 11 pouces dotés d'écrans haute résolution et d'une mise à l'échelle. Leur mémoire est cependant souvent limitée, et Linux peut être difficile à y installer."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent les écrans de 10 pouces trop petits pour les logiciels modernes. Selon eux, 13 pouces est la taille minimale confortable. Un commentateur ajoute que le vrai problème tient au format lui-même. Une tablette détachable avec clavier serait plus utile, selon lui.",
+     "links": [
+      {
+       "label": "Support d'écran pour le Raspberry Pi 400, un ordinateur intégré au clavier",
+       "url": "https://github.com/helgiw/pi400-mount"
+      },
+      {
+       "label": "Page Wikipédia sur le Sony Vaio P, un petit ordinateur portable de 2008",
+       "url": "https://en.wikipedia.org/wiki/Sony_Vaio_P_series"
+      },
+      {
+       "label": "GPD, fabricant de petits ordinateurs portatifs et de poche",
+       "url": "https://www.gpd.hk/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs disent regretter les petits ordinateurs portables. Beaucoup estiment toutefois que les anciens netbooks étaient trop lents et trop exigus pour revenir tels quels. Plusieurs citent des options actuelles plus proches, comme le MacBook Neo, les Chromebooks de 11 pouces ou de petites machines sous Windows.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b7de5bfbe215",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Une blogueuse demande aux fabricants de relancer les netbooks, ces petits ordinateurs portables",
+     "links": [
+      {
+       "text": "netbooks",
+       "title": "Netbook",
+       "url": "https://fr.wikipedia.org/wiki/Netbook"
+      },
+      {
+       "text": "Eee PC",
+       "title": "Asus Eee PC",
+       "url": "https://fr.wikipedia.org/wiki/Asus_Eee_PC"
+      },
+      {
+       "text": "Raspberry Pi",
+       "title": "Raspberry Pi",
+       "url": "https://fr.wikipedia.org/wiki/Raspberry_Pi"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, une autrice du site jetgirl.art estime que les fabricants d'ordinateurs devraient relancer les netbooks. Ces petits ordinateurs portables bon marché servaient surtout à naviguer sur le web.",
+      "Selon l'autrice, les tablettes et les ordinateurs portables légers comme le MacBook Air ont pris la place des netbooks sur le marché. Elle écrit qu'un petit groupe d'utilisateurs veut encore un ordinateur minuscule, avec un vrai clavier et des ports USB, qui tienne dans un sac à main.",
+      "Son modèle préféré était l'Eee PC, doté d'un écran de 9 à 11 pouces. Elle le qualifie d'ordinateur parfait pour bloguer. Selon elle, les claviers d'iPad et de téléphone sont peu pratiques pour taper, et les appareils dédiés à l'écriture affichent trop peu de texte.",
+      "Elle propose d'appeler les nouveaux modèles « blogbooks », destinés à l'écriture hors ligne avec des applications comme Obsidian, un logiciel de prise de notes. Elle envisage d'en fabriquer un elle-même avec un Raspberry Pi, un ordinateur bon marché de la taille d'une carte bancaire. Elle prévoit un boîtier imprimé en 3D et compte publier les plans."
+     ],
+     "problems": [],
+     "source": "0d4181f39681",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50844197",
+   "id": 50844197,
+   "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp",
+   "last_seen": 1796944064.37242,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 64,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger asks manufacturers to bring back small netbook laptops",
+    "links": [
+     {
+      "text": "netbooks",
+      "title": "Netbook",
+      "url": "https://en.wikipedia.org/wiki/Netbook"
+     },
+     {
+      "text": "Eee PC",
+      "title": "Asus Eee PC",
+      "url": "https://en.wikipedia.org/wiki/Asus_Eee_PC"
+     },
+     {
+      "text": "Raspberry Pi",
+      "title": "Raspberry Pi",
+      "url": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a writer at jetgirl.art argues that computer makers should revive netbooks, the small, cheap laptops once used mainly for web browsing.",
+     "The author says tablets and lightweight laptops such as the MacBook Air took over the netbook market. She writes that a small group of people still want a tiny laptop with a proper keyboard and USB ports that fits in a purse.",
+     "Her favorite was the Eee PC, which had a 9 to 11 inch screen. She calls it a flawless blogging computer. She says iPad and phone keyboards are hard to type on, and that dedicated writing devices show too little text.",
+     "She proposes calling new models \"blogbooks\" for offline writing with apps such as Obsidian, a note-taking program. She is considering building one herself with a Raspberry Pi, a cheap credit-card-sized computer, and a 3D-printed case, and publishing the design."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796935723,
+   "title": "Bring back netbooks please",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://jetgirl.art/bring-back-netbooks-please/"
+  },
+  "50845570": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "LelouBil",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Des pirates étrangers ont infiltré deux réseaux du Cyber Command américain, selon NBC",
+     "links": [
+      {
+       "text": "Commandement cyber des États-Unis",
+       "title": "United States Cyber Command",
+       "url": "https://fr.wikipedia.org/wiki/United_States_Cyber_Command"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un adversaire étranger a récemment piraté deux réseaux internes utilisés par le Commandement cyber des États-Unis, a rapporté NBC News jeudi, selon Forbes. Le Cyber Command est l'unité militaire qui défend les réseaux du Pentagone et mène des opérations en ligne.",
+      "Citant deux sources anonymes, NBC indique que les pirates ont aussi tenté de compromettre des plateformes du Pentagone servant à concevoir et à distribuer des logiciels militaires. Le Pentagone a découvert l'intrusion lors d'une analyse de ses défenses. On ignore si des dégâts ont été causés.",
+      "Selon ces sources, le ministère de la Défense a ordonné vendredi dernier l'arrêt et l'isolement immédiats de ses activités de développement logiciel, à la suite d'un autre incident informatique. Un porte-parole a assuré que ces arrêts ne touchent ni les missions critiques ni les communications classifiées.",
+      "Cette intrusion fait suite à d'autres attaques récentes. Elles ont visé un réseau non classifié partagé par la CIA et le Bureau du directeur du renseignement national, ainsi que la plateforme Cloud One de l'armée de l'air. Les responsables soupçonnent des groupes liés à la Chine dans ces deux cas. En septembre, une intrusion au Pentagone a exposé les données de près de 3 millions de personnes."
+     ],
+     "problems": [],
+     "source": "6d836ef257b9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50845570",
+   "id": 50845570,
+   "image": "https://imageio.forbes.com/specials-images/imageserve/6b1ae4e38c0a4a383ef4bd6e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+   "last_seen": 1796944064.37242,
+   "media_checked": true,
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261210210434/https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
+   "reader_version": 2,
+   "score": 24,
+   "summary": {
+    "article_type": "news",
+    "headline": "Foreign hackers breached two U.S. Cyber Command networks, NBC reports",
+    "links": [
+     {
+      "text": "U.S. Cyber Command",
+      "title": "United States Cyber Command",
+      "url": "https://en.wikipedia.org/wiki/United_States_Cyber_Command"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A foreign adversary recently hacked two internal networks used by U.S. Cyber Command, NBC News reported Thursday, according to Forbes. Cyber Command is the military unit that defends Pentagon networks and conducts online operations.",
+     "Citing two unnamed sources, NBC said the hackers also tried to compromise Pentagon platforms used to build and distribute military software. The Pentagon found the intrusion during a scan of its defenses. It is unclear whether any damage was caused.",
+     "Sources said the Defense Department last Friday ordered an immediate shutdown and isolation of its software development operations after a separate cyber incident. A spokesperson said the shutdowns do not affect critical missions or classified communications.",
+     "The breach follows other recent intrusions. These include an unclassified network shared by the CIA and the Office of the Director of National Intelligence, and the Air Force's Cloud One platform. Officials suspect China-linked groups in those two cases. A Pentagon breach in September exposed data on nearly 3 million people."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796941442,
+   "title": "Foreign Hackers Reportedly Breached U.S. Cyber Command",
+   "topics": [
+    "security",
+    "policy"
+   ],
+   "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
   }
  },
  "today": {
