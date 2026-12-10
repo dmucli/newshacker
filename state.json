@@ -2,39 +2,39 @@
  "front_page": [
   50833569,
   50826306,
-  50807851,
+  50817238,
   50832741,
+  50807851,
   50831882,
   50804005,
-  50833479,
   50829167,
+  50799357,
+  50793339,
+  50833479,
   50831338,
-  50817238,
   50828804,
   50823377,
   50828982,
-  50833907,
+  50834275,
   50784972,
-  50803988,
   50827147,
   50808547,
-  50831582,
   50826766,
+  50831582,
   50820868,
+  50833907,
+  50803988,
   50834526,
-  50827884,
-  50834275,
   50822139,
+  50827884,
   50826406,
-  50829443,
-  50828344,
-  50831834,
-  50822639
+  50822639,
+  50828344
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
-  "2026-12-10": 2.226013
+  "2026-12-10": 2.450118
  },
  "stories": {
   "50729107": {
@@ -2020,7 +2020,7 @@
    "article_status": "unavailable",
    "best_rank": 9,
    "by": "xqcgrek2",
-   "comments": 0,
+   "comments": 2,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -2058,12 +2058,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50784972",
    "id": 50784972,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 45,
+   "score": 59,
    "summary": {
     "article_type": "news",
     "headline": "Seafarers carried live wallabies to an Indonesian island 42,000 years ago",
@@ -2269,6 +2269,83 @@
     "security"
    ],
    "url": "https://www.johndcook.com/blog/2026/12/06/ed448/"
+  },
+  "50793339": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "notinvariant",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Causis Research présente un moteur qui extrait des équations de données bruitées sur processeur",
+     "links": [
+      {
+       "text": "SINDy",
+       "title": "Sparse identification of non-linear dynamics",
+       "url": "https://en.wikipedia.org/wiki/Sparse_identification_of_non-linear_dynamics"
+      },
+      {
+       "text": "facteur de confusion",
+       "title": "Facteur de confusion",
+       "url": "https://fr.wikipedia.org/wiki/Facteur_de_confusion"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Causis Research a publié une note technique décrivant un logiciel capable de retrouver les équations qui régissent un système à partir de mesures bruitées. Il fonctionne sur un processeur ordinaire, avec une mémoire fixe.",
+      "Le moteur, écrit en C, comporte deux parties. CR-Stream tient un résumé continu des données au lieu de les stocker. La mémoire reste donc la même quelle que soit la durée du flux. L'entreprise oppose cette approche à SINDy, une méthode qui exprime les équations comme des combinaisons parcimonieuses de termes simples. SINDy conserve toutes les données passées et recalcule tout depuis le début. Sur un test proie-prédateur, le moteur a retrouvé la loi exacte avec une erreur d'environ 0,001 après huit exécutions.",
+      "CR-Causal vérifie si un terme traduit une cause réelle ou un facteur de confusion, un facteur caché qui agit sur les deux variables. Pour cela, il impose la valeur d'une variable et observe l'autre. Plusieurs sites peuvent aussi fusionner leurs résumés sans partager leurs données brutes. Le résultat correspond à un ajustement sur les données mises en commun à environ 10⁻¹⁴ près, selon l'entreprise.",
+      "Les auteurs précisent que la méthode ne fonctionne que sur des systèmes numériques structurés. Elle exige aussi de pouvoir intervenir pour écarter certaines causes cachées."
+     ],
+     "problems": [],
+     "source": "61a84cb77ea6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50793339",
+   "id": 50793339,
+   "image": "https://causisresearch.com/assets/og-image.png",
+   "last_seen": 1796895853.5397723,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 8,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Causis Research describes engine that finds equations in noisy data on CPUs",
+    "links": [
+     {
+      "text": "SINDy",
+      "title": "Sparse identification of non-linear dynamics",
+      "url": "https://en.wikipedia.org/wiki/Sparse_identification_of_non-linear_dynamics"
+     },
+     {
+      "text": "confounder",
+      "title": "Confounding",
+      "url": "https://en.wikipedia.org/wiki/Confounding"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Causis Research has published a technical note describing software that recovers the equations governing a system from noisy measurements, running on an ordinary computer processor in fixed memory.",
+     "The engine, written in C, has two parts. CR-Stream keeps a running summary of the data instead of storing it, so memory stays the same size however long the stream runs. The company contrasts this with SINDy, a method that finds equations as sparse combinations of simple terms, which keeps all past data and refits from scratch. On a predator-prey test, the engine found the true law with an error of about 0.001 after eight runs.",
+     "CR-Causal tests whether a term reflects real cause or a confounder, a hidden factor driving both variables. It does this by forcing one variable and watching the other. Sites can also merge summaries without sharing raw data, matching a pooled fit to about 10⁻¹⁴, the company says.",
+     "The authors say the method works only on structured numerical systems and needs the ability to intervene to rule out some hidden causes."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796637913,
+   "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+   "topics": [
+    "science",
+    "programming"
+   ],
+   "url": "https://causisresearch.com/notes/odes-in-constant-memory/"
   },
   "50796504": {
    "article_status": "full",
@@ -2596,6 +2673,81 @@
    "time": 1796670684,
    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
    "url": "https://defyallchallenges.com/"
+  },
+  "50799357": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "aray07",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un blogueur estime que les arbres LSM classiques fonctionnent mal en cas de suppressions",
+     "links": [
+      {
+       "text": "arbres LSM",
+       "title": "Log-structured merge-tree",
+       "url": "https://en.wikipedia.org/wiki/Log-structured_merge-tree"
+      },
+      {
+       "text": "contrôle de concurrence multiversion",
+       "title": "Multiversion Concurrency Control",
+       "url": "https://fr.wikipedia.org/wiki/Multiversion_Concurrency_Control"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'auteur du site scattered-thoughts.net affirme que les descriptions courantes des arbres LSM donnent de mauvaises performances dès que les suppressions sont permises. Les arbres LSM sont une structure de données utilisée par de nombreuses bases de données pour stocker des clés triées.",
+      "Les versions des manuels fonctionnent pour des collections qui ne font que grandir, écrit l'auteur. Avec des suppressions ou un contrôle de concurrence multiversion, méthode qui conserve plusieurs versions passées de chaque enregistrement, certaines conceptions ralentissent avec le temps. D'autres gardent indéfiniment les données supprimées sur le disque. L'auteur relève que les services juridiques s'opposent souvent à la conservation sans limite de données supprimées.",
+      "À l'aide d'exemples animés, le billet passe en revue plusieurs variantes. L'une échoue face à un schéma fréquent d'insertions et de suppressions continues, comme dans les index secondaires ou les tables à durée de vie limitée. Une autre laisse d'anciennes données à l'abandon après la réduction d'une table.",
+      "La solution proposée cadence les fusions selon le nombre total d'opérations, et non selon la taille des niveaux. Selon l'auteur, cela garantit que même les données les plus anciennes sont fusionnées régulièrement. Les coûts de stockage et de lecture baissent ainsi quand le nombre de clés diminue."
+     ],
+     "problems": [],
+     "source": "c44504ab6412",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50799357",
+   "id": 50799357,
+   "last_seen": 1796895853.5397723,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 18,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger argues common LSM tree designs break down when data is deleted",
+    "links": [
+     {
+      "text": "LSM trees",
+      "title": "Log-structured merge-tree",
+      "url": "https://en.wikipedia.org/wiki/Log-structured_merge-tree"
+     },
+     {
+      "text": "multi-version concurrency control",
+      "title": "Multiversion concurrency control",
+      "url": "https://en.wikipedia.org/wiki/Multiversion_concurrency_control"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the author of scattered-thoughts.net argues that common descriptions of LSM trees perform badly once deletions are allowed. LSM trees are a data structure many databases use to store sorted keys.",
+     "The textbook versions work for collections that only grow, the author writes. With deletions or multi-version concurrency control, a method that keeps several past versions of each record, some designs slow down over time or keep deleted data in storage indefinitely. The author notes that legal departments often object to keeping deleted data forever.",
+     "Using animated examples, the post walks through several variants. One fails under a common pattern of constant inserts and deletes, as seen in secondary indexes or tables with a time-to-live. Another leaves old data stranded after a table shrinks.",
+     "The proposed fix times merges by a count of total operations rather than by level size. The author says this guarantees even the oldest data gets merged regularly, so storage and read costs fall when the number of keys drops."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796671699,
+   "title": "A better description of LSM trees",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
   },
   "50799662": {
    "article_status": "full",
@@ -3248,7 +3400,7 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "gmays",
-   "comments": 3,
+   "comments": 4,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -3285,12 +3437,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50803988",
    "id": 50803988,
    "image": "https://perthirtysix.com/img/touchscreen-cover.png",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 33,
+   "score": 47,
    "summary": {
     "article_type": "tutorial",
     "headline": "Interactive essay explains how phone touchscreens find a finger",
@@ -3335,7 +3487,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "Aryon111",
-   "comments": 10,
+   "comments": 15,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -3367,12 +3519,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804005",
    "id": 50804005,
    "image": "https://toaster.locust.lol/preview-sharks.jpg",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 63,
+   "score": 87,
    "summary": {
     "article_type": "other",
     "headline": "Toaster turns playing music into live Strudel code with visuals",
@@ -3401,7 +3553,7 @@
     "via": null
    },
    "time": 1796701709,
-   "title": "Toaster – turns whatever's playing into live Strudel code",
+   "title": "Toaster – Turns whatever’s playing into live Strudel code",
    "topics": [
     "programming",
     "culture"
@@ -4116,7 +4268,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "LaurensBER",
-   "comments": 21,
+   "comments": 42,
    "discussion": {
     "additions": [
      "A commenter who says they worked on a product with no swap space says zram still helped, though mainly by reducing the waste from running programs.",
@@ -4218,12 +4370,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807851",
    "id": 50807851,
    "image": "https://blog.bosscher.ch/nano.png",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 96,
+   "score": 155,
    "summary": {
     "article_type": "opinion",
     "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
@@ -4366,9 +4518,39 @@
    "article_status": "full",
    "best_rank": 18,
    "by": "bookofjoe",
-   "comments": 19,
+   "comments": 27,
+   "discussion": {
+    "additions": [
+     "A commenter notes that the word souvenir comes from a French word meaning to remember.",
+     "A commenter who says they work in anthropology says the paper is a review of earlier work rather than new data.",
+     "A commenter says the bicameral mind theory, which proposes abrupt changes in human thinking, is not taken seriously in academic circles."
+    ],
+    "comment_count": 27,
+    "comments_read": 21,
+    "disagreement": "One commenter argues that early people had weaker language and may not have separated a keepsake from the memory it held, so their use of objects may have been different. Another points out that memory does not seem to need language, based on animal research.",
+    "links": [],
+    "main_view": "Most commenters treat the idea that early humans kept keepsakes as obvious, since modern people do the same. Several say the article reads too much into a few collected objects.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur rappelle que le mot « souvenir » vient d'un mot français qui signifie se rappeler.",
+      "Un commentateur, qui dit travailler en anthropologie, affirme que l'article est une synthèse de travaux antérieurs et n'apporte pas de nouvelles données.",
+      "Un commentateur affirme que la théorie de l'esprit bicaméral, selon laquelle la pensée humaine aurait connu des changements brusques, n'est pas prise au sérieux dans les milieux universitaires."
+     ],
+     "disagreement": "Un commentateur soutient que les premiers humains disposaient d'un langage moins développé. Selon lui, ils ne distinguaient peut-être pas un souvenir de la mémoire qu'il contenait, et leur usage des objets pouvait donc être différent. Un autre fait remarquer que la mémoire ne semble pas dépendre du langage, d'après des recherches sur les animaux.",
+     "links": [],
+     "main_view": "La plupart des commentateurs jugent évidente l'idée que les premiers humains conservaient des souvenirs, puisque les humains modernes font de même. Plusieurs estiment que l'article tire trop de conclusions de quelques objets collectés.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "28a6dd186163",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Les premiers humains gardaient peut-être des souvenirs il y a 500 000 ans",
      "links": [
@@ -4402,12 +4584,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50808547",
    "id": 50808547,
    "image": "https://cdn.sci.news/images/2026/12/image_15229-Paleolithic-Keepsakes.jpg",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 46,
+   "score": 61,
    "summary": {
     "article_type": "paper",
     "headline": "Early humans may have kept souvenirs 500,000 years ago, researchers propose",
@@ -7624,11 +7806,67 @@
   },
   "50817238": {
    "article_status": "full",
-   "best_rank": 10,
+   "best_rank": 3,
    "by": "toomuchtodo",
-   "comments": 9,
+   "comments": 36,
+   "discussion": {
+    "additions": [
+     "A commenter notes that Vevo was a joint venture of three major record companies, with Warner Music joining later. The commenter says they had long suspected a link to Sony.",
+     "A commenter says Vevo's revenue mostly comes from YouTube ads, and most of that money is paid out to artists. Another says the company's reported profit can depend on how stakeholders agree to account for it.",
+     "A commenter says that AI-generated music videos often carry the Vevo logo, possibly to lend them credibility. Another suggests the uploaders are testing how quickly viewers click away."
+    ],
+    "comment_count": 36,
+    "comments_read": 28,
+    "disagreement": "One commenter argues that because Vevo's share of YouTube ad revenue is predictable, a sustainable business should have been possible. Another replies that a small share of a low-margin business is still low-margin.",
+    "links": [
+     {
+      "label": "Archived 1999 Vevo homepage, showing its early AlphaWorld-style virtual world",
+      "url": "https://web.archive.org/web/19990507032945/http://vevo.com/"
+     },
+     {
+      "label": "Wikipedia article on Vevo",
+      "url": "https://en.wikipedia.org/wiki/Vevo"
+     },
+     {
+      "label": "Vevo corporate website",
+      "url": "https://www.hq.vevo.com/"
+     }
+    ],
+    "main_view": "Most commenters are glad to see Vevo go and say the company was always a mystery to them. Many describe it as a middleman that took a cut between artists and YouTube.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur rappelle que Vevo était une coentreprise de trois grandes maisons de disques, rejointes plus tard par Warner Music. Il dit avoir longtemps soupçonné un lien avec Sony.",
+      "Un commentateur affirme que les recettes de Vevo proviennent surtout des publicités sur YouTube, et que la plus grande partie de cet argent est reversée aux artistes. Un autre dit que le bénéfice déclaré de l'entreprise peut dépendre de la façon dont les parties prenantes conviennent de le comptabiliser.",
+      "Un commentateur indique que des clips musicaux générés par intelligence artificielle portent souvent le logo de Vevo, peut-être pour paraître crédibles. Un autre suggère que leurs auteurs testent la rapidité avec laquelle les spectateurs quittent la vidéo."
+     ],
+     "disagreement": "Un commentateur estime qu'une activité viable aurait dû être possible, puisque la part de Vevo dans les recettes publicitaires de YouTube est prévisible. Un autre lui répond qu'une petite part d'une activité à faible marge reste une activité à faible marge.",
+     "links": [
+      {
+       "label": "Page d'accueil de Vevo archivée en 1999, montrant son premier monde virtuel inspiré d'AlphaWorld",
+       "url": "https://web.archive.org/web/19990507032945/http://vevo.com/"
+      },
+      {
+       "label": "Article de Wikipédia consacré à Vevo",
+       "url": "https://en.wikipedia.org/wiki/Vevo"
+      },
+      {
+       "label": "Site institutionnel de Vevo",
+       "url": "https://www.hq.vevo.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se réjouissent de la disparition de Vevo et disent que l'entreprise est toujours restée un mystère pour eux. Beaucoup la décrivent comme un intermédiaire qui prélevait sa part entre les artistes et YouTube.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f039c95ad3cf",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Vevo va fermer, mais ses clips musicaux resteront sur YouTube",
      "links": [],
@@ -7647,12 +7885,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50817238",
    "id": 50817238,
    "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 20,
+   "score": 67,
    "summary": {
     "article_type": "news",
     "headline": "Vevo will shut down, but its music videos stay on YouTube",
@@ -8463,7 +8701,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "mobiuscog",
-   "comments": 219,
+   "comments": 227,
    "discussion": {
     "additions": [
      "A commenter who has written in public for over thirty years advises setting a regular writing schedule, such as a blog. That commenter also suggests reading every reply to see whether readers engage.",
@@ -8551,12 +8789,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50820868",
    "id": 50820868,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 346,
+   "score": 365,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News user asks where to learn writing without AI examples",
@@ -8738,7 +8976,7 @@
    "article_status": "unavailable",
    "best_rank": 21,
    "by": "OccamsMirror",
-   "comments": 229,
+   "comments": 299,
    "discussion": {
     "additions": [
      "A commenter who says they work on the field notes that the METR study measuring AI productivity gains rests on self-reported figures. The figures come from one company's own model, which outsiders cannot test.",
@@ -8815,12 +9053,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822139",
    "id": 50822139,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 169,
+   "score": 201,
    "summary": {
     "article_type": "opinion",
     "headline": "AI forecasters now expect a superhuman AI researcher in 2027",
@@ -8955,7 +9193,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "frizlab",
-   "comments": 77,
+   "comments": 81,
    "discussion": {
     "additions": [
      "A project creator says the project began in December 2021 as a hobby and that every control is a native widget under the hood.",
@@ -9043,12 +9281,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822639",
    "id": 50822639,
    "image": "https://swiftcrossui.dev/images/og.jpg",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 207,
+   "score": 216,
    "summary": {
     "article_type": "release",
     "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
@@ -9385,7 +9623,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "goatley",
-   "comments": 176,
+   "comments": 178,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -9474,12 +9712,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 534,
+   "score": 551,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -10002,7 +10240,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 391,
+   "comments": 419,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -10091,12 +10329,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 981,
+   "score": 1071,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -10146,7 +10384,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "benrutter",
-   "comments": 58,
+   "comments": 65,
    "discussion": {
     "additions": [
      "A commenter who says they have used Elm since 2018 says the language community kept working after its apparent decline, and that there were two patch releases this year.",
@@ -10243,12 +10481,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826406",
    "id": 50826406,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 203,
+   "score": 215,
    "summary": {
     "article_type": "opinion",
     "headline": "Elm post says its language design rules out whole classes of bugs",
@@ -10413,7 +10651,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "bigwheels",
-   "comments": 482,
+   "comments": 526,
    "discussion": {
     "additions": [
      "A commenter says the lawsuit papers in a separate OpenAI case show OpenAI's legal team first suggested using LibGen, and that Daniela Amodei passed the idea along.",
@@ -10506,12 +10744,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826766",
    "id": 50826766,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 881,
+   "score": 962,
    "summary": {
     "article_type": "news",
     "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
@@ -10722,7 +10960,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 63,
+   "comments": 70,
    "discussion": {
     "additions": [
      "A commenter who says they build a native Mac app says GPUI's docs describe a bridge to macOS accessibility tools, but component authors still must handle focus and keyboard behavior.",
@@ -10825,12 +11063,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 218,
+   "score": 239,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -10884,7 +11122,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "gsky",
-   "comments": 195,
+   "comments": 221,
    "discussion": {
     "additions": [
      "A commenter who says they have used LibreOffice for over a decade says it has been fully adequate for their work. Another says they still need Microsoft Office for shared files with clients, since some form features and layouts do not survive conversion.",
@@ -10947,13 +11185,13 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827884",
    "id": 50827884,
    "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 525,
+   "score": 566,
    "time": 1796846107,
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
    "topics": [
@@ -11003,12 +11241,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828344",
    "id": 50828344,
    "image": "https://www.mushroom-appreciation.com/wp-content/uploads/2026/12/common-conecap-fb.jpg",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 96,
+   "score": 110,
    "summary": {
     "article_type": "other",
     "headline": "Some plants without chlorophyll feed on trees through underground fungi",
@@ -11309,25 +11547,33 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 84,
+   "comments": 97,
    "discussion": {
     "additions": [
-     "A commenter who says they work in .NET writes that the flaw sits in the old Framework's runtime compilation pipeline. That is the part that turns code into running programs on the fly. They say .NET Core and .NET 5 and later are not affected.",
-     "A commenter who says they maintain a .NET package reports that many developers still use .NET Framework with no migration plans. They note Microsoft still supports .NET Framework 4.7 and later.",
-     "A commenter who says their company was hit reports they isolated one server and are restoring it. Another says their employer began patching older .NET projects right away."
+     "A commenter who says they work in .NET says the flaw is in the old Framework's runtime compilation pipeline, which turns code into running programs. Modern .NET Core and .NET 5 and later are not affected.",
+     "A commenter who says they run Azure App Service describes how to check which version of a system file is in use, through the Kudu debug console. Microsoft may have patched some hosts already.",
+     "A commenter who says their company was hit says they have isolated a server and are restoring it from backups."
     ],
-    "comment_count": 29,
-    "comments_read": 16,
-    "disagreement": "One commenter jokes that firewalls are not worth it once a system has been breached. Another argues that Kestrel, the built-in web server in newer .NET, still has its own flaws despite being open source.",
+    "comment_count": 97,
+    "comments_read": 55,
+    "disagreement": "One commenter argues that firewalls and managed web application firewalls are not a real fix, and that only patching closes the hole. Others say that reliance on managed services did not protect their companies.",
     "links": [
      {
-      "label": "Hacker News discussion of the NemesIIS exploit",
-      "url": "https://news.ycombinator.com/item?id=50814270"
+      "label": "Microsoft's published reference source code for .NET Framework",
+      "url": "https://github.com/microsoft/referencesource"
+     },
+     {
+      "label": "Wikipedia article on the 2001 Code Red worm, cited as a similar case",
+      "url": "https://en.wikipedia.org/wiki/Code_Red_(computer_worm)"
+     },
+     {
+      "label": "Aspire, a Microsoft tool for running local development stacks",
+      "url": "https://aspire.dev"
      }
     ],
-    "main_view": "Most commenters say the flaw matters mainly for apps still on the old .NET Framework, since newer .NET versions are not affected. Several say that keeping software patched is no longer enough, and that firewalls and similar protections are becoming standard for internet-facing services.",
+    "main_view": "Most commenters say the flaw affects the old .NET Framework and IIS web server, not modern .NET, and that many older apps are still exposed. Several say the first attacks were probes, but warn that real attacks are now appearing.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -11335,21 +11581,29 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur qui dit travailler sur .NET écrit que la faille se situe dans la chaîne de compilation à l'exécution de l'ancien Framework. C'est la partie qui transforme le code en programmes exécutés à la volée. Selon lui, .NET Core et les versions .NET 5 et suivantes ne sont pas touchés.",
-      "Un commentateur qui dit maintenir un paquet .NET rapporte que de nombreux développeurs utilisent encore .NET Framework sans projet de migration. Il rappelle que Microsoft assure toujours le support de .NET Framework 4.7 et des versions suivantes.",
-      "Un commentateur qui dit que son entreprise a été touchée explique avoir isolé un serveur, en cours de restauration. Un autre indique que son employeur a aussitôt commencé à corriger ses anciens projets .NET."
+      "Un commentateur qui dit travailler sur .NET explique que la faille se trouve dans la chaîne de compilation à l'exécution de l'ancien Framework, qui transforme le code en programmes exécutables. Les versions modernes .NET Core et .NET 5 et suivantes ne sont pas concernées.",
+      "Un commentateur qui dit utiliser Azure App Service explique comment vérifier quelle version d'un fichier système est en service, grâce à la console de débogage Kudu. Microsoft a peut-être déjà corrigé certains serveurs.",
+      "Un commentateur dont l'entreprise a été touchée, selon ses dires, indique avoir isolé un serveur et le restaurer à partir de sauvegardes."
      ],
-     "disagreement": "Un commentateur ironise en disant que les pare-feu ne servent plus à rien une fois le système compromis. Un autre fait valoir que Kestrel, le serveur web intégré aux versions récentes de .NET, a lui aussi ses failles, bien qu'il soit open source.",
+     "disagreement": "Un commentateur soutient que les pare-feu et les pare-feu applicatifs web gérés ne constituent pas une vraie solution, et que seul un correctif bouche la faille. D'autres affirment que le recours à des services gérés n'a pas protégé leur entreprise.",
      "links": [
       {
-       "label": "Discussion sur Hacker News à propos de l'exploit NemesIIS",
-       "url": "https://news.ycombinator.com/item?id=50814270"
+       "label": "Le code source de référence du .NET Framework publié par Microsoft",
+       "url": "https://github.com/microsoft/referencesource"
+      },
+      {
+       "label": "L'article de Wikipédia sur le ver Code Red de 2001, cité comme cas similaire",
+       "url": "https://en.wikipedia.org/wiki/Code_Red_(computer_worm)"
+      },
+      {
+       "label": "Aspire, un outil de Microsoft pour faire tourner des environnements de développement en local",
+       "url": "https://aspire.dev"
       }
      ],
-     "main_view": "La plupart des commentateurs estiment que la faille concerne surtout les applications encore sous l'ancien .NET Framework, car les versions récentes de .NET ne sont pas touchées. Plusieurs jugent qu'il ne suffit plus de maintenir les logiciels à jour. Selon eux, les pare-feu et les protections du même type deviennent la norme pour les services exposés à Internet.",
+     "main_view": "Selon la plupart des commentateurs, la faille touche l'ancien .NET Framework et le serveur web IIS, et non le .NET moderne. Ils estiment que de nombreuses applications anciennes restent exposées. Plusieurs disent que les premières attaques étaient des sondages, mais préviennent que de vraies attaques apparaissent désormais.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "f4bb9e9f3c0c",
+     "source": "f9d8eb62e0ee",
      "unchecked": false
     },
     "summary": {
@@ -11390,12 +11644,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 210,
+   "score": 241,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -11696,7 +11950,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "ceejayoz",
-   "comments": 267,
+   "comments": 283,
    "discussion": {
     "additions": [
      "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
@@ -11779,12 +12033,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
    "id": 50828982,
    "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 555,
+   "score": 594,
    "summary": {
     "article_type": "news",
     "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
@@ -11844,7 +12098,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 177,
+   "comments": 205,
    "discussion": {
     "additions": [
      "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
@@ -11940,12 +12194,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 365,
+   "score": 423,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -12442,7 +12696,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "wondersky",
-   "comments": 66,
+   "comments": 74,
    "discussion": {
     "additions": [
      "Commenters say the flaw lets an attacker send specially built email headers that the device runs as the root administrator account, the highest level of control. Root means full control of the system.",
@@ -12508,12 +12762,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50831338",
    "id": 50831338,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 161,
+   "score": 177,
    "summary": {
     "article_type": "news",
     "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
@@ -12645,7 +12899,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "nixass",
-   "comments": 22,
+   "comments": 30,
    "discussion": {
     "additions": [
      "A commenter says the Beverly Hills High School site had a pump jack on campus, and that LA oil fields were common before the 1980s.",
@@ -12728,12 +12982,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831582",
    "id": 50831582,
    "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 55,
+   "score": 73,
    "summary": {
     "article_type": "news",
     "headline": "Los Angeles hides oil wells behind fake buildings and walls",
@@ -13047,7 +13301,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "wondersky",
-   "comments": 30,
+   "comments": 36,
    "discussion": {
     "additions": [
      "A commenter who says they have deployed many FortiManager systems says only a small share were properly isolated, mostly in heavily regulated fields like healthcare.",
@@ -13104,12 +13358,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 147,
+   "score": 169,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -13144,7 +13398,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "wondersky",
-   "comments": 108,
+   "comments": 126,
    "discussion": {
     "additions": [
      "A commenter who says they used to do EEG research on seizure detection says brain signals are noisy and models often fail on new data. They think large brain models could help them generalise.",
@@ -13237,12 +13491,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50832741",
    "id": 50832741,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 188,
+   "score": 220,
    "summary": {
     "article_type": "release",
     "headline": "Meta releases one AI model for five kinds of brain recordings",
@@ -13287,7 +13541,7 @@
    "article_status": "partial",
    "best_rank": 7,
    "by": "freakynit",
-   "comments": 158,
+   "comments": 221,
    "discussion": {
     "additions": [
      "A commenter who says they used an AI tool to summarize the 108-page bill says the law covers developers whose training uses a large amount of computing power. The threshold is 10 to the 26th power operations.",
@@ -13371,12 +13625,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50833479",
    "id": 50833479,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 249,
+   "score": 330,
    "summary": {
     "article_type": "other",
     "headline": "House draft bill would create federal oversight of frontier AI models",
@@ -13400,7 +13654,7 @@
     "via": null
    },
    "time": 1796876675,
-   "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
    "topics": [
     "ai",
     "policy"
@@ -13411,7 +13665,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "jeswin",
-   "comments": 43,
+   "comments": 88,
    "discussion": {
     "additions": [
      "A commenter who says they tested it reports that first boot is slow, but everyday speed is decent on a recent flagship phone. They add that older phones may struggle.",
@@ -13501,12 +13755,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833569",
    "id": 50833569,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 145,
+   "score": 241,
    "summary": {
     "article_type": "release",
     "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
@@ -13556,7 +13810,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "aaronw122",
-   "comments": 8,
+   "comments": 13,
    "embed_url": "https://awill.co/uwb-pt1",
    "fetch_attempts": 1,
    "fr": {
@@ -13599,12 +13853,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833907",
    "id": 50833907,
    "image": "https://awill.co/images/upside_down.webp",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 18,
+   "score": 27,
    "summary": {
     "article_type": "tutorial",
     "headline": "Developer explains how ultra-wideband radio measures distance",
@@ -13652,7 +13906,7 @@
   },
   "50834275": {
    "article_status": "full",
-   "best_rank": 24,
+   "best_rank": 16,
    "by": "ai2l",
    "comments": 0,
    "fetch_attempts": 1,
@@ -13675,12 +13929,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50834275",
    "id": 50834275,
    "image": "https://opengraph.githubassets.com/1/apple-aiml-research/ml-simplefold",
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 3,
+   "score": 17,
    "summary": {
     "article_type": "release",
     "headline": "Apple researchers release SimpleFold2, a model that predicts molecular structures",
@@ -13725,7 +13979,7 @@
    "article_status": "full",
    "best_rank": 22,
    "by": "HotGarbage",
-   "comments": 0,
+   "comments": 4,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -13751,12 +14005,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50834526",
    "id": 50834526,
-   "last_seen": 1796888640.0740309,
+   "last_seen": 1796895853.5397723,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 18,
+   "score": 64,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer says new macOS tries to send analytics after users opt out",
