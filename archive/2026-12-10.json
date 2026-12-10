@@ -319,7 +319,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50784972",
    "id": 50784972,
-   "score": 13,
+   "score": 28,
    "summary": {
     "article_type": "news",
     "headline": "Seafarers carried live wallabies to an Indonesian island 42,000 years ago",
@@ -372,11 +372,173 @@
    ],
    "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
   },
+  "50804005": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "Aryon111",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Toaster transforme la musique jouée en code Strudel en direct avec des visuels",
+     "links": [
+      {
+       "text": "spectrogramme",
+       "title": "Spectrogramme",
+       "url": "https://fr.wikipedia.org/wiki/Spectrogramme"
+      },
+      {
+       "text": "MIDI",
+       "title": "Musical Instrument Digital Interface",
+       "url": "https://fr.wikipedia.org/wiki/Musical_Instrument_Digital_Interface"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Toaster, un logiciel pour ordinateur, écoute la musique en cours de lecture et la réécrit en code en direct pour Strudel, selon son site. Strudel est un outil qui permet de composer de la musique en écrivant du code. La page présente une liste de commandes clavier plutôt qu'une description du fonctionnement du programme.",
+      "Toaster peut capter le son de l'ordinateur, d'un fichier, d'une entrée micro, d'une radio sur internet ou d'un rythme de démonstration intégré. Il affiche le code sur des fonds animés. Parmi eux figurent des images de la Terre filmées par la NASA depuis la station spatiale, une promenade dans des pièces jaunes sans fin et un spectrogramme, une représentation des fréquences d'un son. Les visuels réagissent à la grosse caisse et aux « drops ».",
+      "Les utilisateurs peuvent exporter un morceau reconstruit à partir de ses propres sons, avec des fichiers MIDI, un format standard pour les notes de musique, et des notes Strudel. Le programme peut enregistrer une vidéo et ouvrir le code en direct dans Strudel.",
+      "Un mode webcam facultatif réagit aux gestes de la main. Selon le site, les fonctions liées à la caméra s'exécutent sur la machine de l'utilisateur et rien n'est envoyé en ligne."
+     ],
+     "problems": [],
+     "source": "4d4af07298ac",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50804005",
+   "id": 50804005,
+   "image": "https://toaster.locust.lol/preview-sharks.jpg",
+   "score": 20,
+   "summary": {
+    "article_type": "other",
+    "headline": "Toaster turns playing music into live Strudel code with visuals",
+    "links": [
+     {
+      "text": "spectrogram",
+      "title": "Spectrogram",
+      "url": "https://en.wikipedia.org/wiki/Spectrogram"
+     },
+     {
+      "text": "MIDI",
+      "title": "MIDI",
+      "url": "https://en.wikipedia.org/wiki/MIDI"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Toaster, a desktop program, listens to whatever music is playing and rewrites it as live code for Strudel, a tool for making music by writing code, according to its website. The page is a list of keyboard controls rather than a description of how the program works.",
+     "Toaster can take sound from the computer, a file, a microphone input, internet radio or a built-in demo beat. It shows the code over animated backgrounds. These include NASA footage of Earth from the space station, a walk through endless yellow rooms and a spectrogram, a picture of a sound's frequencies. The visuals react to the kick drum and to drops.",
+     "Users can export a song rebuilt from its own sounds, with MIDI files, a standard format for musical notes, and Strudel notes. The program can record video and open the live code in Strudel.",
+     "An optional webcam mode responds to hand gestures. The site says camera features run on the user's machine and nothing is uploaded."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796701709,
+   "title": "Toaster – turns whatever's playing into live Strudel code",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://toaster.locust.lol"
+  },
+  "50807851": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "LaurensBER",
+   "comments": 11,
+   "fr": {
+    "summary": {
+     "headline": "Des outils Linux peuvent remplacer un coûteux ajout de mémoire vive, selon un blogueur",
+     "links": [
+      {
+       "text": "swap",
+       "title": "Memory paging",
+       "url": "https://en.wikipedia.org/wiki/Memory_paging"
+      },
+      {
+       "text": "zram",
+       "title": "ZRam",
+       "url": "https://fr.wikipedia.org/wiki/ZRam"
+      },
+      {
+       "text": "zswap",
+       "title": "Zswap",
+       "url": "https://en.wikipedia.org/wiki/Zswap"
+      },
+      {
+       "text": "NVMe",
+       "title": "NVM Express",
+       "url": "https://fr.wikipedia.org/wiki/NVM_Express"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un utilisateur de Linux estime que le prix élevé de la mémoire vive rend coûteux le conseil « achetez plus de mémoire ». Selon lui, le swap, zram et zswap peuvent aider à la place.",
+      "Quand Linux manque de mémoire, il arrête un programme, souvent le plus gros. Le swap, un espace disque servant de mémoire de débordement, permet au système de sortir de la mémoire vive les données inutilisées. Selon l'auteur, la mauvaise réputation du swap remonte à d'anciens noyaux et aux disques durs mécaniques, lents.",
+      "zram est une zone de swap compressée conservée dans la mémoire vive. Elle peut souvent contenir deux à trois fois plus de données. zswap compresse en mémoire vive les données récemment déplacées et envoie les plus anciennes sur le disque. L'auteur déconseille d'utiliser les deux en même temps, car les données seraient compressées deux fois.",
+      "Pour la plupart des ordinateurs de bureau équipés de disques NVMe, un type rapide de stockage à semi-conducteurs, le billet recommande zswap, adossé à un swap sur disque. Il conseille zram seul pour les consoles portables et les petites cartes utilisant des cartes SD lentes. Il décrit aussi des outils expérimentaux qui utilisent la mémoire d'une carte graphique comme swap."
+     ],
+     "problems": [],
+     "source": "4b896e8ffe5f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50807851",
+   "id": 50807851,
+   "image": "https://blog.bosscher.ch/nano.png",
+   "score": 44,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
+    "links": [
+     {
+      "text": "Swap",
+      "title": "Memory paging",
+      "url": "https://en.wikipedia.org/wiki/Memory_paging"
+     },
+     {
+      "text": "zram",
+      "title": "Zram",
+      "url": "https://en.wikipedia.org/wiki/Zram"
+     },
+     {
+      "text": "zswap",
+      "title": "Zswap",
+      "url": "https://en.wikipedia.org/wiki/Zswap"
+     },
+     {
+      "text": "NVMe",
+      "title": "NVM Express",
+      "url": "https://en.wikipedia.org/wiki/NVM_Express"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a Linux user argues that high RAM prices make \"buy more memory\" expensive advice, and that swap, zram and zswap can help instead.",
+     "When Linux runs out of memory, it kills a program, often the largest one. Swap, disk space used as overflow memory, lets the system move unused data out of RAM. The author says swap's poor reputation dates from older kernels and slow spinning hard drives.",
+     "zram is a compressed swap area kept inside RAM. It often fits two to three times more data. zswap compresses recently swapped data in RAM and sends the oldest data to disk. The author advises against running both at once, since data would be compressed twice.",
+     "For most desktops with NVMe drives, a fast type of solid-state storage, the post recommends zswap with disk swap behind it. It suggests zram alone for handhelds and small boards using slow SD cards. It also describes experimental tools that use a graphics card's memory as swap."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796735935,
+   "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
+  },
   "50808547": {
    "article_status": "full",
    "best_rank": 18,
    "by": "bookofjoe",
-   "comments": 6,
+   "comments": 10,
    "fr": {
     "summary": {
      "headline": "Les premiers humains gardaient peut-être des souvenirs il y a 500 000 ans",
@@ -411,7 +573,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50808547",
    "id": 50808547,
    "image": "https://cdn.sci.news/images/2026/12/image_15229-Paleolithic-Keepsakes.jpg",
-   "score": 16,
+   "score": 29,
    "summary": {
     "article_type": "paper",
     "headline": "Early humans may have kept souvenirs 500,000 years ago, researchers propose",
@@ -454,7 +616,7 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "mobiuscog",
-   "comments": 197,
+   "comments": 215,
    "discussion": {
     "additions": [
      "A commenter who has written in public for over thirty years advises setting a regular writing schedule, such as a blog. That commenter also suggests reading every reply to see whether readers engage.",
@@ -541,7 +703,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50820868",
    "id": 50820868,
-   "score": 287,
+   "score": 320,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News user asks where to learn writing without AI examples",
@@ -716,7 +878,7 @@
    "article_status": "unavailable",
    "best_rank": 21,
    "by": "OccamsMirror",
-   "comments": 120,
+   "comments": 175,
    "discussion": {
     "additions": [
      "A commenter says the original AI 2027 scenario was written in April 2025, not 2005, and that its authors have since moved their median timeline to 2030.",
@@ -792,7 +954,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822139",
    "id": 50822139,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
-   "score": 100,
+   "score": 137,
    "summary": {
     "article_type": "opinion",
     "headline": "AI forecasters now expect a superhuman AI researcher in 2027",
@@ -810,7 +972,7 @@
     "via": "web"
    },
    "time": 1796821733,
-   "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+   "title": "Looks like the intelligence explosion will happen in 2027 after all",
    "topics": [
     "ai",
     "science"
@@ -821,7 +983,7 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "frizlab",
-   "comments": 63,
+   "comments": 71,
    "discussion": {
     "additions": [
      "A project creator says the project began in December 2021 as a hobby and that every control is a native widget under the hood.",
@@ -908,7 +1070,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822639",
    "id": 50822639,
    "image": "https://swiftcrossui.dev/images/og.jpg",
-   "score": 191,
+   "score": 197,
    "summary": {
     "article_type": "release",
     "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
@@ -947,7 +1109,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "goatley",
-   "comments": 168,
+   "comments": 173,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -1035,7 +1197,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "score": 503,
+   "score": 521,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -1084,7 +1246,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "jbrunclik",
-   "comments": 146,
+   "comments": 154,
    "discussion": {
     "additions": [
      "A commenter who says they run a large team's infrastructure has revoked cloud access links and OIDC trust connections as a precaution. OIDC trust connections let outside services log in without stored passwords.",
@@ -1171,7 +1333,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50825254",
    "id": 50825254,
    "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
-   "score": 428,
+   "score": 448,
    "summary": {
     "article_type": "news",
     "headline": "HashiCorp suspends HCP Terraform after finding unauthorized access",
@@ -1211,7 +1373,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 314,
+   "comments": 355,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -1299,7 +1461,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "score": 828,
+   "score": 905,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -1349,7 +1511,7 @@
    "article_status": "unavailable",
    "best_rank": 11,
    "by": "benrutter",
-   "comments": 50,
+   "comments": 53,
    "discussion": {
     "additions": [
      "A commenter who says they have used Elm since 2018 says the language community kept working after its apparent decline, and that there were two patch releases this year.",
@@ -1445,7 +1607,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826406",
    "id": 50826406,
-   "score": 181,
+   "score": 193,
    "summary": {
     "article_type": "opinion",
     "headline": "Elm post says its language design rules out whole classes of bugs",
@@ -1503,7 +1665,7 @@
    "article_status": "full",
    "best_rank": 19,
    "by": "giuliomagnifico",
-   "comments": 126,
+   "comments": 128,
    "discussion": {
     "additions": [
      "A commenter who says they have access to a restricted Anthropic program says the public models are being nerfed, meaning deliberately weakened.",
@@ -1569,7 +1731,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50826435",
    "id": 50826435,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
-   "score": 357,
+   "score": 388,
    "summary": {
     "article_type": "paper",
     "headline": "Open AI model matches June's closed frontier on UK hacking tests",
@@ -1604,7 +1766,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "bigwheels",
-   "comments": 403,
+   "comments": 449,
    "discussion": {
     "additions": [
      "A commenter says the lawsuit papers in a separate OpenAI case show OpenAI's legal team first suggested using LibGen, and that Daniela Amodei passed the idea along.",
@@ -1696,7 +1858,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826766",
    "id": 50826766,
-   "score": 731,
+   "score": 815,
    "summary": {
     "article_type": "news",
     "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
@@ -1751,7 +1913,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 44,
+   "comments": 51,
    "discussion": {
     "additions": [
      "GPUI's new documentation describes a bridge to macOS accessibility, called AccessKit, and includes an example to test with VoiceOver, Apple's screen reader.",
@@ -1853,7 +2015,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "score": 173,
+   "score": 197,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -1907,7 +2069,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "gsky",
-   "comments": 157,
+   "comments": 181,
    "discussion": {
     "additions": [
      "A commenter who says they have used LibreOffice for over a decade says it has been fully adequate for their work. Another says they still need Microsoft Office for shared files with clients, since some form features and layouts do not survive conversion.",
@@ -1970,7 +2132,7 @@
    "id": 50827884,
    "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
    "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 444,
+   "score": 481,
    "time": 1796846107,
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
    "topics": [
@@ -1983,7 +2145,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "speckx",
-   "comments": 4,
+   "comments": 5,
    "fr": {
     "summary": {
      "headline": "Des plantes sans chlorophylle se nourrissent des arbres grâce à des champignons souterrains",
@@ -2019,7 +2181,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828344",
    "id": 50828344,
    "image": "https://www.mushroom-appreciation.com/wp-content/uploads/2026/12/common-conecap-fb.jpg",
-   "score": 79,
+   "score": 88,
    "summary": {
     "article_type": "other",
     "headline": "Some plants without chlorophyll feed on trees through underground fungi",
@@ -2283,7 +2445,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 49,
+   "comments": 66,
    "discussion": {
     "additions": [
      "A commenter who says they work in .NET writes that the flaw sits in the old Framework's runtime compilation pipeline. That is the part that turns code into running programs on the fly. They say .NET Core and .NET 5 and later are not affected.",
@@ -2363,7 +2525,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "score": 127,
+   "score": 167,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -2422,7 +2584,7 @@
    "article_status": "full",
    "best_rank": 16,
    "by": "mikestew",
-   "comments": 55,
+   "comments": 60,
    "discussion": {
     "additions": [
      "A commenter who says they use Backblaze only as plain storage with the restic backup tool says that setup avoids the consumer features where the problem appeared. Restic is a backup program that encrypts files before upload.",
@@ -2488,7 +2650,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828924",
    "id": 50828924,
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
-   "score": 209,
+   "score": 240,
    "summary": {
     "article_type": "news",
     "headline": "Backblaze removes LinkedIn tracker that sent customers' file names",
@@ -2533,7 +2695,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "ceejayoz",
-   "comments": 231,
+   "comments": 250,
    "discussion": {
     "additions": [
      "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
@@ -2615,7 +2777,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
    "id": 50828982,
    "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
-   "score": 444,
+   "score": 505,
    "summary": {
     "article_type": "news",
     "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
@@ -2650,7 +2812,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 147,
+   "comments": 160,
    "discussion": {
     "additions": [
      "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
@@ -2745,7 +2907,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "score": 273,
+   "score": 320,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -2790,7 +2952,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "bartekrutkowski",
-   "comments": 59,
+   "comments": 67,
    "discussion": {
     "additions": [
      "A commenter notes that the article's title is about finding and building on artifacts that coworkers share, not an app store. Another says the headline was likely written by the person who posted it.",
@@ -2866,7 +3028,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829443",
    "id": 50829443,
    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
-   "score": 81,
+   "score": 103,
    "summary": {
     "article_type": "release",
     "headline": "Anthropic launches Explore page for sharing apps built with Claude",
@@ -3055,7 +3217,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "wondersky",
-   "comments": 44,
+   "comments": 61,
    "discussion": {
     "additions": [
      "Commenters say the flaw lets an attacker send specially built email headers that the device runs as the root administrator account, the highest level of control. Root means full control of the system.",
@@ -3120,7 +3282,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50831338",
    "id": 50831338,
-   "score": 98,
+   "score": 128,
    "summary": {
     "article_type": "news",
     "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
@@ -3246,7 +3408,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "nixass",
-   "comments": 11,
+   "comments": 15,
    "fr": {
     "summary": {
      "headline": "Los Angeles cache ses puits de pétrole derrière de faux bâtiments et des murs",
@@ -3272,7 +3434,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831582",
    "id": 50831582,
    "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
-   "score": 27,
+   "score": 41,
    "summary": {
     "article_type": "news",
     "headline": "Los Angeles hides oil wells behind fake buildings and walls",
@@ -3306,8 +3468,46 @@
    "article_status": "full",
    "best_rank": 21,
    "by": "odig",
-   "comments": 20,
+   "comments": 43,
+   "discussion": {
+    "additions": [
+     "A commenter notes that a delayed quarterly filing cited material weaknesses in internal controls, meaning gaps in how a company checks its own accounts. The commenter says it is odd these gaps appeared so suddenly.",
+     "A commenter who says they follow the chip industry recalls that rival chipmakers AMD and Intel once competed closely with Nvidia. They blame the industry's shift to Nvidia on the CUDA programming tools, not on chip quality alone."
+    ],
+    "comment_count": 43,
+    "comments_read": 24,
+    "disagreement": "One commenter argues the warning about lobbying against open-source models is simply a fact, and that Nvidia's interest in open models is real, so the statement is not pure marketing.",
+    "links": [
+     {
+      "label": "Earlier Hacker News discussion of Nvidia's 10-Q filing, the quarterly report to regulators",
+      "url": "https://news.ycombinator.com/item?id=50829695"
+     }
+    ],
+    "main_view": "Most commenters doubt Nvidia's new risk warnings are fully candid. Several suspect the filings reflect pressure from auditors, and some see the open-source warning as self-interested.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur relève qu'un rapport trimestriel publié en retard faisait état de faiblesses importantes du contrôle interne, c'est-à-dire de lacunes dans la façon dont une entreprise vérifie ses propres comptes. Il juge étrange que ces lacunes soient apparues si soudainement.",
+      "Un commentateur, qui dit suivre le secteur des puces, rappelle que les fabricants concurrents AMD et Intel rivalisaient autrefois de près avec Nvidia. Il attribue le basculement du secteur vers Nvidia aux outils de programmation CUDA, et pas seulement à la qualité des puces."
+     ],
+     "disagreement": "Un commentateur estime que l'avertissement sur le lobbying contre les modèles open source relève du simple constat. Selon lui, l'intérêt de Nvidia pour les modèles ouverts est réel, et la déclaration n'est donc pas un pur argument marketing.",
+     "links": [
+      {
+       "label": "Discussion antérieure sur Hacker News du formulaire 10-Q de Nvidia, le rapport trimestriel remis aux autorités de régulation",
+       "url": "https://news.ycombinator.com/item?id=50829695"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent de la pleine sincérité des nouveaux avertissements de Nvidia sur les risques. Plusieurs soupçonnent que ces documents réglementaires traduisent une pression des auditeurs. Certains jugent l'avertissement sur les modèles open source intéressé.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "acf1350e37bb",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Nvidia publie onze avertissements sur les risques dans un rapport trimestriel retardé",
      "links": [
@@ -3332,7 +3532,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831621",
    "id": 50831621,
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-   "score": 64,
+   "score": 99,
    "summary": {
     "article_type": "news",
     "headline": "Nvidia lists 11 risk warnings in delayed quarterly filing",
@@ -3384,7 +3584,7 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "elo2000",
-   "comments": 28,
+   "comments": 54,
    "discussion": {
     "additions": [
      "Commenters note that a blood test for herpes simplex virus type 1 costs about $111 and that official health agencies do not recommend routine testing. Antibody tests are described as unreliable.",
@@ -3481,7 +3681,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831834",
    "id": 50831834,
    "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
-   "score": 71,
+   "score": 113,
    "summary": {
     "article_type": "news",
     "headline": "Review links cold sore virus to higher Alzheimer's risk",
@@ -3530,8 +3730,38 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "wondersky",
-   "comments": 11,
+   "comments": 24,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have deployed many FortiManager systems says only a small share were properly isolated, mostly in heavily regulated fields like healthcare.",
+     "A commenter who says they run Fortinet across their whole network reports stable hardware and a clear interface. They say its debugging tools helped them trace faults in VPN tunnels.",
+     "One commenter says a Fortinet VPN client changes the Linux system file that holds network name settings, which causes problems on that system."
+    ],
+    "comment_count": 24,
+    "comments_read": 21,
+    "disagreement": "One commenter argues Fortinet remains good value, citing its low price and wide security feature set. Another replies that the critics are simply angry, and that Fortinet is often the cheapest option available.",
+    "links": [],
+    "main_view": "Most commenters say the 9.6 severity score overstates the risk for well-run networks, since FortiManager should sit in an isolated segment. Many add that few real networks are set up that way, and several say the product line has a poor reputation for usability and reliability.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir déployé de nombreux systèmes FortiManager affirme que seule une petite partie était correctement isolée, surtout dans des secteurs très réglementés comme la santé.",
+      "Un commentateur qui dit utiliser Fortinet sur l'ensemble de son réseau fait état d'un matériel stable et d'une interface claire. Selon lui, ses outils de débogage l'ont aidé à localiser des pannes dans des tunnels VPN.",
+      "Un commentateur affirme qu'un client VPN de Fortinet modifie le fichier système de Linux qui contient les réglages de noms de réseau, ce qui cause des problèmes sur ce système."
+     ],
+     "disagreement": "Un commentateur estime que Fortinet reste un bon rapport qualité-prix, en citant son prix bas et sa large palette de fonctions de sécurité. Un autre répond que les critiques sont simplement en colère et que Fortinet est souvent l'option la moins chère.",
+     "links": [],
+     "main_view": "La plupart des commentateurs jugent que la note de gravité de 9,6 exagère le risque pour les réseaux bien administrés, puisque FortiManager devrait se trouver dans un segment isolé. Beaucoup ajoutent que peu de réseaux réels sont configurés ainsi. Plusieurs disent que cette gamme de produits a une mauvaise réputation en matière de facilité d'utilisation et de fiabilité.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "95dfee014821",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Fortinet signale l'exploitation d'une faille dans son logiciel de gestion FortiManager",
      "links": [
@@ -3556,7 +3786,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "score": 73,
+   "score": 117,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -3589,10 +3819,66 @@
   },
   "50832741": {
    "article_status": "full",
-   "best_rank": 3,
+   "best_rank": 1,
    "by": "wondersky",
-   "comments": 9,
+   "comments": 57,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used to do EEG research on seizure detection says brain signals are noisy and models often fail on new data. They think large brain models could help them generalise.",
+     "A commenter says consumer headsets such as the Muse S Athena and Neurosity Crown can record fairly good EEG and fNIRS signals. EEG reads electrical activity and fNIRS reads blood flow in the brain.",
+     "A commenter says the project's tutorial runs on an ordinary computer processor in about two minutes. It identifies whether a person heard a left or right tone from one second of recording."
+    ],
+    "comment_count": 57,
+    "comments_read": 39,
+    "disagreement": "Some commenters argue the science matters more than the owner, and that fears of misuse are premature. One says brain research is among the most important fields and that AI will speed it up.",
+    "links": [
+     {
+      "label": "Meta's EEG and MEG tutorial notebook in the project repository",
+      "url": "https://github.com/facebookresearch/universal-brain/blob/main/tutorials/eeg_meg_decoding.ipynb"
+     },
+     {
+      "label": "Wiki list of brain-computer interfaces in fiction",
+      "url": "https://bciwiki.org/index.php/Brain_Computer_Interfaces_In_Fiction"
+     },
+     {
+      "label": "Short story about a scanned human brain used as a worker",
+      "url": "https://qntm.org/mmacevedo."
+     }
+    ],
+    "main_view": "Most commenters are uneasy about Meta building a brain model, mainly because of who is paying for it. Several see medical promise but doubt a company with Meta's record should hold such data.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir mené des recherches en EEG sur la détection des crises d'épilepsie, explique que les signaux cérébraux sont bruités. Selon lui, les modèles échouent souvent sur de nouvelles données. Il pense que de grands modèles du cerveau pourraient les aider à généraliser.",
+      "Un commentateur affirme que des casques grand public comme le Muse S Athena et le Neurosity Crown enregistrent des signaux EEG et fNIRS d'assez bonne qualité. L'EEG mesure l'activité électrique du cerveau, la fNIRS son flux sanguin.",
+      "Un commentateur indique que le tutoriel du projet tourne sur un processeur d'ordinateur ordinaire en deux minutes environ. Il détermine si une personne a entendu un son à gauche ou à droite à partir d'une seconde d'enregistrement."
+     ],
+     "disagreement": "Certains commentateurs estiment que la science compte davantage que son propriétaire et que les craintes d'abus sont prématurées. L'un d'eux affirme que la recherche sur le cerveau figure parmi les domaines les plus importants et que l'IA va l'accélérer.",
+     "links": [
+      {
+       "label": "Le notebook de tutoriel EEG et MEG de Meta dans le dépôt du projet",
+       "url": "https://github.com/facebookresearch/universal-brain/blob/main/tutorials/eeg_meg_decoding.ipynb"
+      },
+      {
+       "label": "Liste wiki des interfaces cerveau-machine dans la fiction",
+       "url": "https://bciwiki.org/index.php/Brain_Computer_Interfaces_In_Fiction"
+      },
+      {
+       "label": "Nouvelle sur un cerveau humain numérisé utilisé comme travailleur",
+       "url": "https://qntm.org/mmacevedo."
+      }
+     ],
+     "main_view": "La plupart des commentateurs se disent mal à l'aise face au projet de Meta de construire un modèle du cerveau, surtout en raison de son financeur. Plusieurs y voient un potentiel médical. Ils doutent toutefois qu'une entreprise au passé de Meta doive détenir de telles données.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9e8443ad482e",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Meta publie un modèle d'IA unique pour cinq types d'enregistrements cérébraux",
      "links": [
@@ -3627,7 +3913,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50832741",
    "id": 50832741,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
-   "score": 24,
+   "score": 128,
    "summary": {
     "article_type": "release",
     "headline": "Meta releases one AI model for five kinds of brain recordings",
@@ -3667,6 +3953,289 @@
     "science"
    ],
    "url": "https://github.com/facebookresearch/universal-brain"
+  },
+  "50833479": {
+   "article_status": "partial",
+   "best_rank": 9,
+   "by": "freakynit",
+   "comments": 25,
+   "discussion": {
+    "additions": [
+     "A commenter says the bill would hold developers of open weight models liable for damages. The liability applies if a certain level of computing power or funding was used for training.",
+     "The damages apply if someone later misuses the model for harm. A commenter notes that the official title of the bill is broader than the Hacker News title, which focuses on open weights. The bill is titled to provide for federal oversight of frontier artificial intelligence."
+    ],
+    "comment_count": 25,
+    "comments_read": 19,
+    "disagreement": "One commenter argues the bill's definition of artificial intelligence is so broad that it could cover ordinary software. Another points out that a bill cannot reach foreign companies without a legal basis for jurisdiction, so the reach is limited.",
+    "links": [
+     {
+      "label": "ModelScope, a Chinese platform for sharing AI models, suggested as an alternative",
+      "url": "https://www.modelscope.cn/"
+     }
+    ],
+    "main_view": "Most commenters think the bill would hurt US open weights AI models, which are published model files anyone can download and run. Several say it would be hard to enforce and would mainly help large US AI companies.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le projet de loi rendrait les développeurs de modèles à poids ouverts responsables des dommages. Cette responsabilité s'appliquerait si un certain niveau de puissance de calcul ou de financement a servi à l'entraînement.",
+      "Les dommages sont en cause si quelqu'un détourne ensuite le modèle pour nuire. Un commentateur relève que l'intitulé officiel du texte est plus large que le titre sur Hacker News, centré sur les poids ouverts. Le projet de loi vise à instaurer une supervision fédérale de l'intelligence artificielle dite « frontière », c'est-à-dire des modèles les plus avancés."
+     ],
+     "disagreement": "Un commentateur affirme que la définition de l'intelligence artificielle retenue par le texte est si large qu'elle pourrait englober des logiciels ordinaires. Un autre souligne qu'une loi ne peut pas viser des entreprises étrangères sans base juridique de compétence. Sa portée serait donc limitée.",
+     "links": [
+      {
+       "label": "ModelScope, une plateforme chinoise de partage de modèles d'IA, proposée comme solution de rechange",
+       "url": "https://www.modelscope.cn/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le projet de loi nuirait aux modèles d'IA américains à poids ouverts, des fichiers de modèles publiés que chacun peut télécharger et faire tourner. Plusieurs jugent le texte difficile à appliquer. Selon eux, il profiterait surtout aux grandes entreprises américaines d'IA.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "7fa3b14eac65",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un projet de loi américain prévoit une supervision fédérale des modèles d'IA les plus puissants",
+     "links": [
+      {
+       "text": "fine-tuning",
+       "title": "Réglage fin",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9glage_fin"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un projet de loi publié sur le site de la représentante américaine Sara Jacobs créerait une supervision fédérale des modèles d'intelligence artificielle les plus puissants. Il prévoit notamment des règles sur la publication de leurs poids. Le texte s'intitule SAFE AI Act.",
+      "Le projet vise les « modèles frontières » entraînés avec au moins 10^26 opérations de calcul, conçus par des développeurs ayant dépensé au moins 100 millions de dollars en entraînement l'année précédente. Les modèles qui en sont dérivés par fine-tuning, un entraînement supplémentaire d'un modèle existant, sont aussi concernés si leur production coûte au moins 10 millions de dollars.",
+      "Un nouveau Center for AI Standards and Innovation, rattaché au ministère du Commerce, fixerait des règles de sécurité minimales pour quatre domaines de risque. Il s'agit des menaces chimiques, biologiques, nucléaires et explosives, du piratage offensif, de la recherche automatisée en IA et de la perte de contrôle humain.",
+      "Ces règles doivent encadrer la diffusion à des tiers des poids des modèles, les valeurs numériques qui déterminent leur comportement. Les développeurs testeraient les modèles une fois leurs garde-fous retirés. Selon le texte, les restrictions sur les poids doivent reposer sur les capacités d'un modèle dans ces domaines de risque."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "fda4ddae4059",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50833479",
+   "id": 50833479,
+   "score": 91,
+   "summary": {
+    "article_type": "other",
+    "headline": "House draft bill would create federal oversight of frontier AI models",
+    "links": [
+     {
+      "text": "fine-tuning",
+      "title": "Fine-tuning (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A draft bill posted on the website of US Representative Sara Jacobs would create federal oversight of the most powerful artificial intelligence models, including rules on releasing their weights publicly. It is called the SAFE AI Act.",
+     "The bill covers \"frontier models\" trained with at least 10^26 computing operations, built by developers that spent at least $100 million on training in the prior year. Models derived from them through fine-tuning, a process of further training an existing model, are also covered if production costs at least $10 million.",
+     "A new Center for AI Standards and Innovation inside the Commerce Department would set minimum safety rules for four risk areas. These are chemical, biological, nuclear and explosive threats, offensive hacking, automated AI research and loss of human control.",
+     "Those rules must address releasing model weights, the numbers that determine how a model behaves, to outsiders. Developers would test models after safeguards are removed. Weight restrictions must rest on a model's capabilities in those risk areas, the bill says."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796876675,
+   "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+   "topics": [
+    "ai",
+    "policy"
+   ],
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+  },
+  "50833569": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "jeswin",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "L'application libre iDroid fait tourner iOS non modifié sur des téléphones Android",
+     "links": [
+      {
+       "text": "arm64",
+       "title": "ARMv8",
+       "url": "https://fr.wikipedia.org/wiki/ARMv8"
+      },
+      {
+       "text": "hyperviseur",
+       "title": "Hyperviseur",
+       "url": "https://fr.wikipedia.org/wiki/Hyperviseur"
+      },
+      {
+       "text": "XNU",
+       "title": "XNU",
+       "url": "https://fr.wikipedia.org/wiki/XNU"
+      },
+      {
+       "text": "licence publique générale GNU",
+       "title": "Licence publique générale GNU",
+       "url": "https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "iDroid, un projet libre publié sur GitHub, exécute le logiciel d'un système d'exploitation d'iPhone non modifié à l'intérieur d'une application Android ordinaire, jusqu'à l'écran d'accueil d'iOS. Le projet se présente comme un travail en cours.",
+      "Il utilise le firmware d'iOS 27.2.1 pour un modèle d'iPhone. L'application en télécharge environ 11 Go depuis les serveurs d'Apple, si bien que le projet ne contient aucun logiciel d'Apple. Le code d'iOS s'exécute directement sur le processeur arm64 du téléphone, une architecture de puce utilisée dans la plupart des téléphones. Il n'y a ni émulation ni hyperviseur, un logiciel qui fait tourner un système d'exploitation à l'intérieur d'un autre.",
+      "Un petit programme appelé ikernel remplace à la place XNU, le cœur du système d'exploitation d'Apple. Il intercepte les requêtes que les programmes d'iOS adressent à ce cœur et y répond. Chaque processus iOS devient un processus Linux.",
+      "L'application nécessite un appareil Android doté de 8 Go de mémoire et de 50 Go d'espace de stockage libre. Les utilisateurs peuvent installer leurs propres applications iOS non chiffrées, mais celles téléchargées sur l'App Store ne fonctionneront pas. Le code est publié sous licence publique générale GNU."
+     ],
+     "problems": [],
+     "source": "1f51c6d36e2e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50833569",
+   "id": 50833569,
+   "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
+   "score": 10,
+   "summary": {
+    "article_type": "release",
+    "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
+    "links": [
+     {
+      "text": "arm64",
+      "title": "AArch64",
+      "url": "https://en.wikipedia.org/wiki/AArch64"
+     },
+     {
+      "text": "hypervisor",
+      "title": "Hypervisor",
+      "url": "https://en.wikipedia.org/wiki/Hypervisor"
+     },
+     {
+      "text": "XNU",
+      "title": "XNU",
+      "url": "https://en.wikipedia.org/wiki/XNU"
+     },
+     {
+      "text": "GNU General Public License",
+      "title": "GNU General Public License",
+      "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "iDroid, an open-source project on GitHub, runs the software of an unmodified iPhone operating system inside an ordinary Android app, up to the iOS Home Screen. The project describes itself as a work in progress.",
+     "It uses iOS 27.2.1 firmware for one iPhone model. The app downloads about 11 GB of it from Apple's servers, so the project contains no Apple software. The iOS code runs directly on the phone's arm64 processor, a chip design used in most phones. There is no emulation and no hypervisor, software that runs one operating system inside another.",
+     "Instead, a small program called ikernel stands in for XNU, the core of Apple's operating system. It intercepts the requests iOS programs make to that core and answers them. Each iOS process becomes a Linux process.",
+     "The app needs an Android device with 8 GB of memory and 50 GB of free storage. Users can install their own unencrypted iOS apps, but App Store downloads will not run. The code is released under the GNU General Public License."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796877550,
+   "title": "Run iOS 27 as an App on Android",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://github.com/tiann/iDroid"
+  },
+  "50833907": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "aaronw122",
+   "comments": 0,
+   "embed_url": "https://awill.co/uwb-pt1",
+   "fr": {
+    "summary": {
+     "headline": "Un développeur explique comment la radio ultra-large bande mesure les distances",
+     "links": [
+      {
+       "text": "ultra-large bande",
+       "title": "Ultra wideband",
+       "url": "https://fr.wikipedia.org/wiki/Ultra_wideband"
+      },
+      {
+       "text": "transformée de Fourier",
+       "title": "Transformation de Fourier",
+       "url": "https://fr.wikipedia.org/wiki/Transformation_de_Fourier"
+      },
+      {
+       "text": "bande passante",
+       "title": "Bande passante",
+       "url": "https://fr.wikipedia.org/wiki/Bande_passante"
+      },
+      {
+       "text": "enveloppe",
+       "title": "Envelope (waves)",
+       "url": "https://en.wikipedia.org/wiki/Envelope_(waves)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur qui conçoit un système de positionnement explique le fonctionnement de l'ultra-large bande. Cette technologie radio chronomètre des impulsions très brèves pour mesurer une distance. Les AirTags d'Apple l'utilisent à courte portée, note l'auteur.",
+      "Le billet construit l'idée à partir des fréquences de base, à l'aide de graphiques interactifs. L'addition d'ondes de fréquences différentes crée une « impulsion » dont la forme peut être chronométrée par un récepteur. La transformée de Fourier, une méthode qui décompose un signal en ses fréquences, montre un lien inverse : plus une impulsion est brève, plus elle exige une large gamme de fréquences, appelée bande passante.",
+      "Le canal 9 de l'ultra-large bande utilise une porteuse de 7 987,2 MHz avec une bande passante de 499,2 MHz, ce qui donne des impulsions d'environ 2,003 nanosecondes. Chaque nanoseconde d'erreur de chronométrage ajoute environ 30 centimètres d'erreur sur la distance, écrit l'auteur. Le récepteur suit le contour de l'impulsion, appelé enveloppe, en l'échantillonnant 500 millions de fois par seconde.",
+      "Les impulsions brèves aident aussi à gérer les réflexions sur les murs, selon l'auteur, car les copies risquent moins de se superposer à l'original. Une seconde partie portera sur le protocole DL-TDoA."
+     ],
+     "problems": [],
+     "source": "350fc4452bde",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50833907",
+   "id": 50833907,
+   "image": "https://awill.co/images/upside_down.webp",
+   "score": 3,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Developer explains how ultra-wideband radio measures distance",
+    "links": [
+     {
+      "text": "ultra-wideband",
+      "title": "Ultra-wideband",
+      "url": "https://en.wikipedia.org/wiki/Ultra-wideband"
+     },
+     {
+      "text": "Fourier transform",
+      "title": "Fourier transform",
+      "url": "https://en.wikipedia.org/wiki/Fourier_transform"
+     },
+     {
+      "text": "bandwidth",
+      "title": "Bandwidth (signal processing)",
+      "url": "https://en.wikipedia.org/wiki/Bandwidth_(signal_processing)"
+     },
+     {
+      "text": "envelope",
+      "title": "Envelope (waves)",
+      "url": "https://en.wikipedia.org/wiki/Envelope_(waves)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer building a positioning system explains how ultra-wideband, a radio technology that times very short pulses to measure distance, works. Apple's AirTags use it at close range, the author notes.",
+     "The post builds the idea from basic frequencies, using interactive graphs. Adding waves of different frequencies creates a \"pulse\" with a shape a receiver can time. A Fourier transform, a method that splits a signal into its component frequencies, shows an inverse link: shorter pulses need a wider range of frequencies, or bandwidth.",
+     "Ultra-wideband channel 9 uses a carrier of 7987.2 MHz with a bandwidth of 499.2 MHz, giving pulses about 2.003 nanoseconds long. Each nanosecond of timing error adds about 30 centimeters of distance error, the author writes. The receiver tracks the pulse's outline, or envelope, sampling 500 million times a second.",
+     "Short pulses also help with reflections off walls, the author says, because copies are less likely to overlap the original. A second part will cover the DL-TDoA protocol."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796880376,
+   "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+   "topics": [
+    "hardware",
+    "science"
+   ],
+   "url": "https://awill.co/uwb-pt1"
   }
  }
 }
