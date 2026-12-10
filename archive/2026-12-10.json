@@ -376,7 +376,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "notinvariant",
-   "comments": 3,
+   "comments": 5,
    "fr": {
     "summary": {
      "headline": "Causis Research présente un moteur qui extrait des équations de données bruitées sur processeur",
@@ -407,7 +407,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50793339",
    "id": 50793339,
    "image": "https://causisresearch.com/assets/og-image.png",
-   "score": 49,
+   "score": 64,
    "summary": {
     "article_type": "paper",
     "headline": "Causis Research describes engine that finds equations in noisy data on CPUs",
@@ -443,12 +443,148 @@
    ],
    "url": "https://causisresearch.com/notes/odes-in-constant-memory/"
   },
+  "50797314": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "northlondoner",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "NATS .NET 3 ajoute le traçage et la prise en charge de .NET 10",
+     "links": [
+      {
+       "text": ".NET",
+       "title": ".NET",
+       "url": "https://fr.wikipedia.org/wiki/.NET"
+      },
+      {
+       "text": "OpenTelemetry",
+       "title": "Cloud Native Computing Foundation",
+       "url": "https://fr.wikipedia.org/wiki/Cloud_Native_Computing_Foundation"
+      },
+      {
+       "text": "Unity",
+       "title": "Unity (moteur de jeu)",
+       "url": "https://fr.wikipedia.org/wiki/Unity_(moteur_de_jeu)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les développeurs de NATS .NET, la bibliothèque officielle qui permet aux programmes écrits pour la plateforme .NET de Microsoft d'utiliser le système de messagerie NATS, ont publié la version 3.",
+      "NATS est un système de messagerie distribué, un logiciel qui transmet des messages entre des programmes tournant sur de nombreuses machines. La bibliothèque prend en charge la messagerie de type publication/abonnement, les requêtes et réponses, des flux de messages persistants grâce à une fonction appelée JetStream, ainsi que le stockage clé-valeur et le stockage d'objets.",
+      "La version 3 ajoute OpenTelemetry, une norme de collecte des données de performance et de traçage des logiciels. Elle prend aussi en charge .NET 10. Elle abandonne en revanche .NET 6.0. Selon le projet, la bibliothèque cible .NET Standard 2.0 et 2.1 ainsi que les deux versions de .NET à support long les plus récentes. Elle fonctionne donc aussi avec .NET Framework 4.6.2 et le moteur de jeu Unity.",
+      "Les outils d'assistance de plus haut niveau sont regroupés dans un projet distinct appelé Orbit. La bibliothèque principale peut ainsi rester légère et s'aligner sur les clients NATS officiels dans d'autres langages. Elle est publiée sous licence Apache 2.0 et s'appuie sur un projet antérieur, Cysharp/AlterNats."
+     ],
+     "problems": [],
+     "source": "43d5326e0865",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50797314",
+   "id": 50797314,
+   "image": "https://opengraph.githubassets.com/1/nats-io/nats.net",
+   "score": 16,
+   "summary": {
+    "article_type": "release",
+    "headline": "NATS .NET version 3 adds tracing and .NET 10 support",
+    "links": [
+     {
+      "text": ".NET",
+      "title": ".NET",
+      "url": "https://en.wikipedia.org/wiki/.NET"
+     },
+     {
+      "text": "OpenTelemetry",
+      "title": "Cloud Native Computing Foundation",
+      "url": "https://en.wikipedia.org/wiki/Cloud_Native_Computing_Foundation"
+     },
+     {
+      "text": "Unity",
+      "title": "Unity (game engine)",
+      "url": "https://en.wikipedia.org/wiki/Unity_(game_engine)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of NATS .NET, the official library that lets programs written for Microsoft's .NET platform use the NATS messaging system, have released version 3.",
+     "NATS is a distributed messaging system, software that passes messages between programs running on many machines. The library supports publish/subscribe messaging, request and reply, persistent message streams through a feature called JetStream, and key-value and object storage.",
+     "Version 3 adds OpenTelemetry, a standard for collecting performance and tracing data from software, along with support for .NET 10. It drops support for .NET 6.0. The project says it targets .NET Standard 2.0 and 2.1 and the two most recent long-term .NET releases. That means it also works with .NET Framework 4.6.2 and the Unity game engine.",
+     "Higher-level helper tools live in a separate project called Orbit, so the core library can stay small and match official NATS clients in other languages. The library is published under the Apache 2.0 license and is based on an earlier project, Cysharp/AlterNats."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796661844,
+   "title": "C# NATS: C# AI and distributed computing",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/nats-io/nats.net"
+  },
   "50798046": {
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "ishikawa",
-   "comments": 6,
+   "comments": 35,
+   "discussion": {
+    "additions": [
+     "A commenter who says they measured their own Pi 5 found 150 mW in suspend. They say results vary between chips, and that newer chip revisions may differ.",
+     "A commenter explains that phones pair sleep with a separate radio processor, so they can receive calls and messages while the main processor sleeps. Commenters say PCs usually lack that part.",
+     "Commenters note that Pi 5 suspend does not yet wake on USB or wake-on-LAN, which limits its usefulness."
+    ],
+    "comment_count": 35,
+    "comments_read": 24,
+    "disagreement": "One commenter questions the use case, saying a device without wake-on-LAN might as well be shut down, and that sleep power is too high for battery use. Another replies that the headline number includes the power adapter and that battery use is the typical case for suspend.",
+    "links": [
+     {
+      "label": "Raspberry Pi announcement of suspend to RAM support",
+      "url": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/"
+     },
+     {
+      "label": "Jeff Geerling blog post with power measurements of Pi 5 suspend",
+      "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/"
+     },
+     {
+      "label": "Reddit post on how ACPI, a hardware power-management standard, shaped Linux sleep support",
+      "url": "https://www.reddit.com/r/linux/comments/1l2rn3t/oc_how_i_discovered_that_bill_gates_monopolized/"
+     }
+    ],
+    "main_view": "Most commenters say suspend to RAM is a welcome step, but the Pi 5 draws too much power in sleep to matter much on batteries. Several note that the 450 mW figure is measured at the wall, while the board itself draws about half that.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir mesuré son propre Pi 5 a relevé 150 mW en veille. Selon lui, les résultats varient d'une puce à l'autre et les nouvelles révisions de la puce pourraient différer.",
+      "Un commentateur explique que les téléphones associent la veille à un processeur radio distinct. Ils peuvent ainsi recevoir appels et messages pendant que le processeur principal est en veille. Selon des commentateurs, les PC sont généralement dépourvus de ce composant.",
+      "Des commentateurs notent que la mise en veille du Pi 5 ne permet pas encore le réveil par USB ou par wake-on-LAN, ce qui limite son intérêt."
+     ],
+     "disagreement": "Un commentateur s'interroge sur l'usage. Selon lui, un appareil sans wake-on-LAN pourrait aussi bien être éteint, et la consommation en veille est trop élevée pour un usage sur batterie. Un autre lui répond que le chiffre annoncé inclut l'adaptateur secteur et que l'usage sur batterie est le cas typique de la mise en veille.",
+     "links": [
+      {
+       "label": "Annonce de Raspberry Pi sur la prise en charge de la mise en veille en mémoire vive",
+       "url": "https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/"
+      },
+      {
+       "label": "Billet de blog de Jeff Geerling avec des mesures de consommation du Pi 5 en veille",
+       "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/"
+      },
+      {
+       "label": "Message Reddit sur l'influence d'ACPI, une norme de gestion de l'alimentation du matériel, sur la mise en veille sous Linux",
+       "url": "https://www.reddit.com/r/linux/comments/1l2rn3t/oc_how_i_discovered_that_bill_gates_monopolized/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent la mise en veille en mémoire vive (suspend to RAM) bienvenue. Mais le Pi 5 consomme trop en veille pour que cela change beaucoup sur batterie. Plusieurs relèvent que le chiffre de 450 mW est mesuré à la prise, alors que la carte elle-même consomme environ moitié moins.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "be558cb9a353",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Le Raspberry Pi 5 reçoit une préversion de la mise en veille en mémoire",
      "links": [
@@ -482,7 +618,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50798046",
    "id": 50798046,
-   "score": 34,
+   "score": 106,
    "summary": {
     "article_type": "release",
     "headline": "Raspberry Pi 5 gains a preview of suspend to RAM",
@@ -569,7 +705,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50799357",
    "id": 50799357,
-   "score": 49,
+   "score": 74,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger argues common LSM tree designs break down when data is deleted",
@@ -751,8 +887,56 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "Aryon111",
-   "comments": 19,
+   "comments": 24,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tried it with an orchestral track reports that the melody was missed and the chords and tempo were off. They also say the output loops short phrases.",
+     "The developer replied in the thread. They said the song keeps playing while the code is written beside it, and that the code is heard through the menu, with the option \"open in Strudel\".",
+     "The developer also said that in Chrome a YouTube tab can be shared with system audio, which gives another way to feed in music."
+    ],
+    "comment_count": 24,
+    "comments_read": 23,
+    "disagreement": "One commenter argues the tool mostly acts as a visualizer, and that its transcriptions are too rough to be a serious audio-to-code tool. Others see it as a fun start rather than a professional product.",
+    "links": [
+     {
+      "label": "Strudel sample list, showing the instrument sounds the tool can use",
+      "url": "https://strudel.cc/learn/samples/"
+     },
+     {
+      "label": "Video of a live coder writing Strudel music, shared as a comparison",
+      "url": "https://www.youtube.com/watch?v=AifAIqHezb8"
+     }
+    ],
+    "main_view": "Most commenters found the Toaster tool confusing to use at first, with the audio staying on the original track and the Strudel code appearing separately. Several said the code they got back sounded little like the songs they fed in.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit l'avoir essayé avec un morceau orchestral, rapporte que la mélodie n'a pas été reconnue et que les accords et le tempo étaient faux. Il ajoute que le résultat répète en boucle de courtes phrases musicales.",
+      "Le développeur a répondu dans la discussion. Selon lui, la chanson continue de jouer pendant que le code s'écrit à côté, et ce code s'écoute depuis le menu, avec l'option « open in Strudel ».",
+      "Le développeur indique aussi que, dans Chrome, on peut partager un onglet YouTube avec le son du système, ce qui offre un autre moyen de soumettre de la musique."
+     ],
+     "disagreement": "Un commentateur estime que l'outil sert surtout de visualiseur. Selon lui, ses transcriptions sont trop approximatives pour en faire un outil sérieux de conversion du son en code. D'autres y voient un point de départ ludique plutôt qu'un produit professionnel.",
+     "links": [
+      {
+       "label": "Liste des échantillons de Strudel, avec les sons d'instruments que l'outil peut utiliser",
+       "url": "https://strudel.cc/learn/samples/"
+      },
+      {
+       "label": "Vidéo d'un live coder composant de la musique avec Strudel, partagée à titre de comparaison",
+       "url": "https://www.youtube.com/watch?v=AifAIqHezb8"
+      }
+     ],
+     "main_view": "La plupart des commentateurs ont d'abord trouvé l'outil Toaster déroutant. Le son reste sur le morceau d'origine et le code Strudel s'affiche à part. Plusieurs disent que le code obtenu ressemblait peu aux chansons soumises.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "0ec3ef2d81ee",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Toaster transforme la musique jouée en code Strudel en direct avec des visuels",
      "links": [
@@ -782,7 +966,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804005",
    "id": 50804005,
    "image": "https://toaster.locust.lol/preview-sharks.jpg",
-   "score": 126,
+   "score": 138,
    "summary": {
     "article_type": "other",
     "headline": "Toaster turns playing music into live Strudel code with visuals",
@@ -822,7 +1006,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "LaurensBER",
-   "comments": 76,
+   "comments": 81,
    "discussion": {
     "additions": [
      "A commenter who says they work on Linux memory handling reports that a common memory breakdown in a popular chart does not add up, with an error near 2 GB. Another commenter reaches a similar conclusion, saying the numbers in standard tools are hard to reconcile.",
@@ -919,7 +1103,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807851",
    "id": 50807851,
    "image": "https://blog.bosscher.ch/nano.png",
-   "score": 225,
+   "score": 256,
    "summary": {
     "article_type": "opinion",
     "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
@@ -1077,7 +1261,7 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "NaOH",
-   "comments": 1,
+   "comments": 2,
    "fr": {
     "summary": {
      "headline": "Un essai explique pourquoi les pages culinaires de Wikipédia sont minces et mal sourcées",
@@ -1103,7 +1287,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50812380",
    "id": 50812380,
    "image": "https://substackcdn.com/image/fetch/$s_!cQkr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4562!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb4ee138-8b9b-420e-8d67-7c6c53545238_1200x1827.png",
-   "score": 16,
+   "score": 30,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay examines why Wikipedia's food pages are thin and poorly sourced",
@@ -1137,7 +1321,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "toomuchtodo",
-   "comments": 62,
+   "comments": 83,
    "discussion": {
     "additions": [
      "A commenter notes that Vevo was a joint venture of three major record companies, with Warner Music joining later. The commenter says they had long suspected a link to Sony.",
@@ -1213,7 +1397,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50817238",
    "id": 50817238,
    "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
-   "score": 146,
+   "score": 182,
    "summary": {
     "article_type": "news",
     "headline": "Vevo will shut down, but its music videos stay on YouTube",
@@ -1379,6 +1563,54 @@
     "programming",
     "culture"
    ]
+  },
+  "50821619": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "mooreds",
+   "comments": 18,
+   "fr": {
+    "summary": {
+     "headline": "À Chicago, deux femmes choisissent la plupart des nouveaux noms de médicaments génériques",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "La plupart des noms des nouveaux médicaments génériques aux États-Unis sont choisis par deux femmes à Chicago, rapporte David Lazarus, chroniqueur au Los Angeles Times. Stephanie Shubat et Gail Karet dirigent le programme United States Adopted Names. Ce service quasi public dépend de l'American Medical Association.",
+      "Elles traitent environ 200 demandes par an. Leurs recommandations sont transmises au USAN Council, un conseil de cinq membres qui travaille surtout par courriel et se réunit deux fois par an.",
+      "Les noms sont construits à partir de « racines » communes, qui regroupent les médicaments selon leur structure ou leur fonction. Le lorazépam, par exemple, partage la racine « azépam » avec des anxiolytiques similaires. Le préfixe ne doit pas rappeler le nom de marque ni être choquant dans une langue quelconque. Selon Stephanie Shubat, le célécoxib, approuvé dans les années 1990 pour le Celebrex de Pfizer, ne serait pas accepté aujourd'hui, car il ressemble trop à la marque. Le programme évite aussi les lettres W, K, H, J et Y.",
+      "Les noms commencent à manquer après environ 11 000 noms génériques en 50 ans, affirme Stephanie Shubat. Elle puise parfois des idées de préfixes dans des plaques d'immatriculation et des noms d'animaux de compagnie."
+     ],
+     "problems": [],
+     "source": "23767cf69d84",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50821619",
+   "id": 50821619,
+   "image": "https://ca-times.brightspotcdn.com/dims4/default/5688b60/2147483647/strip/true/crop/2700x1418+0+191/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd9%2Fb4%2F460a388f4ad295c6993fe1f6c0c4%2Fla-fi-generic-drugs-1.jpg",
+   "score": 64,
+   "summary": {
+    "article_type": "news",
+    "headline": "Two women in Chicago name most new generic drugs",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Most new generic drug names in the United States are chosen by two women in Chicago, Los Angeles Times columnist David Lazarus reports. Stephanie Shubat and Gail Karet run the United States Adopted Names program, a quasi-public department within the American Medical Association.",
+     "They handle about 200 drug applications a year. Their recommendations go to the five-person USAN Council, which works mostly by email and meets twice a year.",
+     "Names are built from shared \"stems\" that group drugs by structure or purpose. Lorazepam, for example, shares \"azepam\" with similar anti-anxiety drugs. The prefix must not echo the brand name or be offensive in any language. Shubat says celecoxib, approved for Pfizer's Celebrex in the 1990s, would not be accepted today because it resembles the brand. The program also avoids the letters W, K, H, J and Y.",
+     "Shubat says names are running short after about 11,000 generic names over 50 years. She sometimes takes prefix ideas from license plates and pet names."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796818144,
+   "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html"
   },
   "50821821": {
    "article_status": "full",
@@ -1840,7 +2072,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "score": 570,
+   "score": 583,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -2016,7 +2248,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 465,
+   "comments": 494,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -2104,7 +2336,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "score": 1185,
+   "score": 1227,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -3088,7 +3320,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 110,
+   "comments": 117,
    "discussion": {
     "additions": [
      "A commenter who says they work in .NET says the flaw is in the old Framework's runtime compilation pipeline, which turns code into running programs. Modern .NET Core and .NET 5 and later are not affected.",
@@ -3184,7 +3416,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "score": 281,
+   "score": 304,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -3471,7 +3703,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 233,
+   "comments": 255,
    "discussion": {
     "additions": [
      "The author says he built Olo mainly for himself, and he uses AI coding agents to fix bugs and add features. He says it is his daily desktop.",
@@ -3566,7 +3798,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "score": 494,
+   "score": 514,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -4445,7 +4677,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "wondersky",
-   "comments": 45,
+   "comments": 47,
    "discussion": {
     "additions": [
      "A commenter who says they have deployed many FortiManager systems says only a small share were properly isolated, mostly in heavily regulated fields like healthcare.",
@@ -4501,7 +4733,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "score": 197,
+   "score": 208,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -4536,62 +4768,62 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "wondersky",
-   "comments": 161,
+   "comments": 180,
    "discussion": {
     "additions": [
-     "A commenter who says they used to do EEG research on seizure detection says brain signals are noisy and models often fail on new data. They think large brain models could help them generalise.",
-     "A commenter says consumer headsets such as the Muse S Athena and Neurosity Crown can record fairly good EEG and fNIRS signals. EEG reads electrical activity and fNIRS reads blood flow in the brain.",
-     "A commenter says the project's tutorial runs on an ordinary computer processor in about two minutes. It identifies whether a person heard a left or right tone from one second of recording."
+     "A commenter who says they are a neuroscientist applied the model to their own lab data and found it only modestly better than earlier foundation models.",
+     "A commenter who says they once worked on seizure detection says brain-signal models often fail to generalise, and that large models might help fix this.",
+     "One commenter notes that consumer headsets such as the Muse S Athena and Neurosity Crown can record usable EEG signals."
     ],
-    "comment_count": 57,
-    "comments_read": 39,
-    "disagreement": "Some commenters argue the science matters more than the owner, and that fears of misuse are premature. One says brain research is among the most important fields and that AI will speed it up.",
+    "comment_count": 180,
+    "comments_read": 94,
+    "disagreement": "A neuroscientist says the model was only slightly better than earlier tools on a visual test they ran. Another commenter says it is an imaging simulation based on limited brain scanning, not a universal brain model at all.",
     "links": [
      {
-      "label": "Meta's EEG and MEG tutorial notebook in the project repository",
-      "url": "https://github.com/facebookresearch/universal-brain/blob/main/tutorials/eeg_meg_decoding.ipynb"
+      "label": "Meta's paper on the Universal Brain Model",
+      "url": "https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf"
      },
      {
-      "label": "Wiki list of brain-computer interfaces in fiction",
-      "url": "https://bciwiki.org/index.php/Brain_Computer_Interfaces_In_Fiction"
+      "label": "Meta's blog walkthrough with decoding results",
+      "url": "https://aidemos.atmeta.com/universal-brain/blog/"
      },
      {
-      "label": "Short story about a scanned human brain used as a worker",
-      "url": "https://qntm.org/mmacevedo."
+      "label": "Short story about a brain-scan upload, cited as a warning",
+      "url": "https://qntm.org/mmacevedo"
      }
     ],
-    "main_view": "Most commenters are uneasy about Meta building a brain model, mainly because of who is paying for it. Several see medical promise but doubt a company with Meta's record should hold such data.",
+    "main_view": "Most commenters say the model is a feature extractor for brain recordings, not a simulation of a brain or a way to read thoughts. Many still object to Meta running the work and fear what the data could be used for.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit avoir mené des recherches en EEG sur la détection des crises d'épilepsie, explique que les signaux cérébraux sont bruités. Selon lui, les modèles échouent souvent sur de nouvelles données. Il pense que de grands modèles du cerveau pourraient les aider à généraliser.",
-      "Un commentateur affirme que des casques grand public comme le Muse S Athena et le Neurosity Crown enregistrent des signaux EEG et fNIRS d'assez bonne qualité. L'EEG mesure l'activité électrique du cerveau, la fNIRS son flux sanguin.",
-      "Un commentateur indique que le tutoriel du projet tourne sur un processeur d'ordinateur ordinaire en deux minutes environ. Il détermine si une personne a entendu un son à gauche ou à droite à partir d'une seconde d'enregistrement."
+      "Un commentateur qui se présente comme neuroscientifique a appliqué le modèle aux données de son laboratoire. Il le juge à peine meilleur que les modèles de fondation antérieurs.",
+      "Un commentateur qui dit avoir travaillé sur la détection des crises d'épilepsie explique que les modèles de signaux cérébraux se généralisent souvent mal. Selon lui, les grands modèles pourraient aider à corriger ce défaut.",
+      "Un commentateur note que des casques grand public comme le Muse S Athena et le Neurosity Crown peuvent enregistrer des signaux EEG exploitables."
      ],
-     "disagreement": "Certains commentateurs estiment que la science compte davantage que son propriétaire et que les craintes d'abus sont prématurées. L'un d'eux affirme que la recherche sur le cerveau figure parmi les domaines les plus importants et que l'IA va l'accélérer.",
+     "disagreement": "Un neuroscientifique affirme que le modèle n'a fait guère mieux que les outils précédents lors d'un test visuel qu'il a mené. Selon un autre commentateur, il s'agit d'une simulation d'imagerie fondée sur un nombre limité de scanners cérébraux, et non d'un modèle universel du cerveau.",
      "links": [
       {
-       "label": "Le notebook de tutoriel EEG et MEG de Meta dans le dépôt du projet",
-       "url": "https://github.com/facebookresearch/universal-brain/blob/main/tutorials/eeg_meg_decoding.ipynb"
+       "label": "L'article de Meta sur le Universal Brain Model",
+       "url": "https://github.com/facebookresearch/universal-brain/blob/main/paper/universal_brain_model.pdf"
       },
       {
-       "label": "Liste wiki des interfaces cerveau-machine dans la fiction",
-       "url": "https://bciwiki.org/index.php/Brain_Computer_Interfaces_In_Fiction"
+       "label": "La présentation de Meta sur son blog, avec les résultats de décodage",
+       "url": "https://aidemos.atmeta.com/universal-brain/blog/"
       },
       {
-       "label": "Nouvelle sur un cerveau humain numérisé utilisé comme travailleur",
-       "url": "https://qntm.org/mmacevedo."
+       "label": "Une nouvelle sur le téléversement d'un cerveau scanné, citée comme mise en garde",
+       "url": "https://qntm.org/mmacevedo"
       }
      ],
-     "main_view": "La plupart des commentateurs se disent mal à l'aise face au projet de Meta de construire un modèle du cerveau, surtout en raison de son financeur. Plusieurs y voient un potentiel médical. Ils doutent toutefois qu'une entreprise au passé de Meta doive détenir de telles données.",
+     "main_view": "Pour la plupart des commentateurs, le modèle sert à extraire des caractéristiques d'enregistrements cérébraux. Il ne simule pas un cerveau et ne permet pas de lire les pensées. Beaucoup contestent toutefois le fait que Meta mène ces travaux et s'inquiètent de l'usage possible des données.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "9e8443ad482e",
+     "source": "bb9e3ffd9366",
      "unchecked": false
     },
     "summary": {
@@ -4628,7 +4860,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50832741",
    "id": 50832741,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
-   "score": 271,
+   "score": 292,
    "summary": {
     "article_type": "release",
     "headline": "Meta releases one AI model for five kinds of brain recordings",
@@ -4791,7 +5023,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "jeswin",
-   "comments": 133,
+   "comments": 140,
    "discussion": {
     "additions": [
      "A commenter who says they tested it on a recent Android phone reports slow first boot and some graphics glitches, but says it is usable.",
@@ -4872,7 +5104,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833569",
    "id": 50833569,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
-   "score": 370,
+   "score": 411,
    "summary": {
     "article_type": "release",
     "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
@@ -5034,7 +5266,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50834275",
    "id": 50834275,
    "image": "https://opengraph.githubassets.com/1/apple-aiml-research/ml-simplefold",
-   "score": 52,
+   "score": 61,
    "summary": {
     "article_type": "release",
     "headline": "Apple researchers release SimpleFold2, a model that predicts molecular structures",
@@ -5138,7 +5370,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "romania1",
-   "comments": 30,
+   "comments": 43,
    "discussion": {
     "additions": [
      "A commenter says Google still supports controlling these devices through the Google Home app, so they are not end-of-life for that purpose.",
@@ -5230,7 +5462,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835309",
    "id": 50835309,
    "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
-   "score": 88,
+   "score": 120,
    "summary": {
     "article_type": "tutorial",
     "headline": "Blogger installs OpenWrt on five locked Google WiFi routers with a $7 cable",
@@ -5277,46 +5509,62 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "mark_undoio",
-   "comments": 57,
+   "comments": 104,
    "discussion": {
     "additions": [
-     "A commenter who says they run a bike shop in Bratislava says they returned two bikes stolen near Rotterdam to their owners, after the manufacturer named the original seller.",
-     "A commenter who says a close relative is a police officer says funding pressure is real, but that police still have many easy cases they could handle.",
-     "One commenter says a bike thief gang stole about 400,000 euros of e-bikes in a few months in a German town, and that the cases slowed only after arrests."
+     "A commenter who says they run a bike shop in Slovakia says they recovered two stolen bikes in a similar way, by tracing the original owners through the manufacturer.",
+     "FLIT's founder, who identifies himself as one of the company's founders, says the charger was picked by a Taiwanese partner. He says the company is stuck with that supplier and is waiting for EU battery rules to settle before changing it.",
+     "A commenter who says they are a privacy specialist raises concerns that the company's privacy policy conflicts with its handling of criminal-offence data under European data protection law (GDPR)."
     ],
-    "comment_count": 31,
-    "comments_read": 22,
-    "disagreement": "Several commenters argue that police lack staff and must focus on violent crime, so bike theft is low priority. A few others say police are wrong to ignore clear cases, and they blame poor priorities as well as a lack of money.",
+    "comment_count": 104,
+    "comments_read": 56,
+    "disagreement": "Several commenters say vigilante recovery with tools like angle grinders is dangerous and wrong, and that a thief or bystander could be hurt. Others argue that police failure to act justifies stronger self-help, and one says victims should be allowed to pursue justice with no limits.",
     "links": [
+     {
+      "label": "Backpedal, a firm building bike recovery tools",
+      "url": "https://backpedal.co/"
+     },
+     {
+      "label": "Metropolitan Police data on non-crime hate incident records, 2019 to 2024",
+      "url": "https://www.met.police.uk/foi-ai/metropolitan-police/disclosure-2025/january-2025/non-crime-hate-incident-2019-2024/"
+     },
      {
       "label": "German news report on a bike theft gang in Ergolding",
       "url": "https://www.idowa.de/regionen/landshut/landkreis-landshut/seit-september-80-gestohlene-raeder-in-ergolding-gefunden-art-367933"
      }
     ],
-    "main_view": "Most commenters say the FLIT story shows a good outcome, but they focus on how hard it is to get police help with bike theft. One commenter describes police in the UK saying they no longer recover stolen bikes.",
+    "main_view": "Most commenters praise the recovery of the stolen bike but say the story exposes how little UK police will do about bike theft. Many also criticise the company's proprietary charger, which they say made the recovery possible.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit tenir un magasin de vélos à Bratislava, affirme avoir rendu à leurs propriétaires deux vélos volés près de Rotterdam, après que le fabricant a identifié le vendeur d'origine.",
-      "Un commentateur, qui dit avoir un proche policier, reconnaît que la pression budgétaire est réelle. Selon lui, la police a pourtant de nombreuses affaires simples qu'elle pourrait traiter.",
-      "Un commentateur affirme qu'une bande de voleurs a dérobé en quelques mois environ 400 000 euros de vélos électriques dans une ville allemande. Selon lui, les vols n'ont ralenti qu'après des arrestations."
+      "Un commentateur, qui dit tenir un magasin de vélos en Slovaquie, affirme avoir récupéré deux vélos volés de la même manière. Il a retrouvé les propriétaires d'origine par l'intermédiaire du fabricant.",
+      "Le fondateur de FLIT, qui se présente comme l'un des fondateurs de l'entreprise, explique que le chargeur a été choisi par un partenaire taïwanais. Selon lui, l'entreprise est liée à ce fournisseur et attend que les règles européennes sur les batteries se stabilisent avant d'en changer.",
+      "Un commentateur, qui se dit spécialiste de la protection de la vie privée, s'inquiète d'une contradiction. Selon lui, la politique de confidentialité de l'entreprise est incompatible avec son traitement des données sur les infractions pénales au regard du droit européen de la protection des données (RGPD)."
      ],
-     "disagreement": "Plusieurs commentateurs jugent que la police manque d'effectifs et doit se concentrer sur les violences, ce qui relègue le vol de vélo au second plan. D'autres, moins nombreux, estiment que la police a tort d'ignorer les cas évidents. Ils mettent en cause de mauvaises priorités autant que le manque d'argent.",
+     "disagreement": "Plusieurs commentateurs jugent dangereux et condamnable de récupérer soi-même un vélo à l'aide d'outils comme une meuleuse d'angle. Selon eux, un voleur ou un passant pourrait être blessé. D'autres estiment que l'inaction de la police justifie des initiatives plus musclées. L'un d'eux affirme que les victimes devraient pouvoir obtenir justice sans aucune limite.",
      "links": [
       {
-       "label": "Article de presse allemand sur une bande de voleurs de vélos à Ergolding",
+       "label": "Backpedal, une entreprise qui conçoit des outils de récupération de vélos",
+       "url": "https://backpedal.co/"
+      },
+      {
+       "label": "Données de la police métropolitaine de Londres sur les signalements d'incidents haineux non criminels, de 2019 à 2024",
+       "url": "https://www.met.police.uk/foi-ai/metropolitan-police/disclosure-2025/january-2025/non-crime-hate-incident-2019-2024/"
+      },
+      {
+       "label": "Article de presse allemand sur un gang de voleurs de vélos à Ergolding",
        "url": "https://www.idowa.de/regionen/landshut/landkreis-landshut/seit-september-80-gestohlene-raeder-in-ergolding-gefunden-art-367933"
       }
      ],
-     "main_view": "La plupart des commentateurs estiment que l'histoire de FLIT se termine bien. Mais ils insistent sur la difficulté d'obtenir l'aide de la police en cas de vol de vélo. L'un d'eux raconte qu'au Royaume-Uni, la police dit ne plus rechercher les vélos volés.",
+     "main_view": "La plupart des commentateurs saluent la récupération du vélo volé. Ils estiment toutefois que l'affaire montre le peu d'efforts de la police britannique face aux vols de vélos. Beaucoup critiquent aussi le chargeur propriétaire de l'entreprise, qui a selon eux permis de retrouver le vélo.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "b6e5ca3fb825",
+     "source": "b07bc8bbd6fa",
      "unchecked": false
     },
     "summary": {
@@ -5337,7 +5585,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835779",
    "id": 50835779,
    "image": "https://flit.bike/wp-content/uploads/2026/12/Folded-Sheffield-1024x696-1.jpg",
-   "score": 92,
+   "score": 136,
    "summary": {
     "article_type": "other",
     "headline": "Ebike maker tricks buyer of stolen bike into returning it",
@@ -5366,54 +5614,62 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "walterbell",
-   "comments": 69,
+   "comments": 120,
    "discussion": {
     "additions": [
-     "A commenter says mobile carriers can already cut mobile data for unpaid bills, and that blocking social apps over Wi-Fi would be a more effective lock.",
-     "A commenter says Apple keeps serial numbers for replacement parts, so loaned phones can be tracked.",
-     "A commenter recalls a local internet provider that cut off outbound calls after a missed payment, leaving the customer unable to call to arrange payment."
+     "A commenter says financing companies in some regions already require a third-party management app on financed phones. They say these apps lock the phone after missed payments.",
+     "A commenter says a lender in Australia fits ride-share drivers' rented cars with a device that beeps when payments are late.",
+     "A commenter says Apple's support page lists required third-party apps that must stay installed on the phone under this program."
     ],
-    "comment_count": 32,
-    "comments_read": 24,
-    "disagreement": "One commenter says the feature is only an app layered on top of iOS, so it is less serious than first feared. Another notes that car makers already disable vehicles over missed payments, so the practice is not new.",
+    "comment_count": 120,
+    "comments_read": 75,
+    "disagreement": "Several commenters say this is ordinary financing. They compare it to car repossession and argue that buyers who miss payments on a loan should expect the lender to enforce it.",
     "links": [
      {
-      "label": "9to5Mac report on Apple's Managed Financing program",
+      "label": "Apple support page on managed financing terms",
+      "url": "https://support.apple.com/en-us/127036"
+     },
+     {
+      "label": "9to5Mac article on the new iPhone financing program",
       "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
      },
      {
-      "label": "CBS News on devices that disable cars over missed payments",
-      "url": "https://www.cbsnews.com/news/car-repossession-device-starter-interrupter-auto-dealer-car-credit-city/"
+      "label": "ABC News report on Splend rideshare car leases",
+      "url": "https://www.abc.net.au/news/2026-12-02/splend-rideshare-drivers-rent-to-buy-contract-fees-uber/107430376"
      }
     ],
-    "main_view": "Most commenters see the feature as a step toward devices that can be controlled remotely by sellers. Several say the phone is effectively a lease, not something the buyer owns outright.",
+    "main_view": "Most commenters say the plan is a bad step. They worry that lenders can lock phones over missed payments, and that the idea is spreading to cars and other devices.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur rappelle que les opérateurs mobiles peuvent déjà couper les données mobiles en cas de factures impayées. Selon lui, bloquer les applications de réseaux sociaux en Wi-Fi serait un verrou plus efficace.",
-      "Un commentateur affirme qu'Apple conserve les numéros de série des pièces de rechange, ce qui permet de suivre les téléphones prêtés.",
-      "Un commentateur se souvient d'un fournisseur d'accès à Internet local qui avait coupé les appels sortants après un impayé. Le client ne pouvait alors plus appeler pour organiser le paiement."
+      "Un commentateur affirme que, dans certaines régions, les sociétés de financement imposent déjà une application de gestion tierce sur les téléphones achetés à crédit. Selon lui, ces applications bloquent le téléphone après des retards de paiement.",
+      "Un commentateur affirme qu'en Australie, un prêteur équipe les voitures louées par des chauffeurs de VTC d'un appareil qui émet un bip en cas de retard de paiement.",
+      "Un commentateur affirme que la page d'assistance d'Apple énumère les applications tierces obligatoires, qui doivent rester installées sur le téléphone dans le cadre de ce programme."
      ],
-     "disagreement": "Un commentateur affirme que cette fonction n'est qu'une application ajoutée à iOS et qu'elle est donc moins grave qu'on ne le craignait. Un autre rappelle que les constructeurs automobiles bloquent déjà des véhicules en cas d'impayés, et que la pratique n'a donc rien de nouveau.",
+     "disagreement": "Plusieurs commentateurs y voient un financement ordinaire. Ils comparent la situation à la saisie d'une voiture. Selon eux, un acheteur qui ne rembourse pas son prêt doit s'attendre à ce que le prêteur fasse valoir ses droits.",
      "links": [
       {
-       "label": "Article de 9to5Mac sur le programme Managed Financing d'Apple",
+       "label": "Page d'assistance d'Apple sur les conditions du financement géré",
+       "url": "https://support.apple.com/en-us/127036"
+      },
+      {
+       "label": "Article de 9to5Mac sur le nouveau programme de financement de l'iPhone",
        "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
       },
       {
-       "label": "CBS News sur les dispositifs qui bloquent les voitures en cas d'impayés",
-       "url": "https://www.cbsnews.com/news/car-repossession-device-starter-interrupter-auto-dealer-car-credit-city/"
+       "label": "Reportage d'ABC News sur les locations de voitures de VTC de Splend",
+       "url": "https://www.abc.net.au/news/2026-12-02/splend-rideshare-drivers-rent-to-buy-contract-fees-uber/107430376"
       }
      ],
-     "main_view": "La plupart des commentateurs voient dans cette fonction un pas vers des appareils que les vendeurs pourraient contrôler à distance. Plusieurs estiment que le téléphone relève en fait de la location et que l'acheteur n'en est pas pleinement propriétaire.",
+     "main_view": "La plupart des commentateurs jugent ce projet comme un pas dans la mauvaise direction. Ils craignent que les prêteurs puissent bloquer des téléphones en cas de retard de paiement. Ils s'inquiètent aussi de voir cette pratique s'étendre aux voitures et à d'autres appareils.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "f04d70c14882",
+     "source": "d78c5000598d",
      "unchecked": false
     },
     "summary": {
@@ -5440,7 +5696,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835942",
    "id": 50835942,
    "image": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-scaled.jpg",
-   "score": 111,
+   "score": 159,
    "summary": {
     "article_type": "news",
     "headline": "Apple tests iPhone financing that lets lenders block apps after missed payments",
@@ -5475,7 +5731,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "tee-es-gee",
-   "comments": 11,
+   "comments": 12,
    "fr": {
     "summary": {
      "headline": "ClickHouse propose Postgres sans perte de données avec un seul serveur de secours",
@@ -5511,7 +5767,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835970",
    "id": 50835970,
    "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2FWhy_Postgres_synchronous_replication_doesn_t_have_to_cost_3x_e39a5dc1f2.png&w=1200&h=630&q=75",
-   "score": 40,
+   "score": 64,
    "summary": {
     "article_type": "release",
     "headline": "ClickHouse offers zero-data-loss Postgres with one standby instead of two",
@@ -5557,7 +5813,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "janee",
-   "comments": 294,
+   "comments": 389,
    "discussion": {
     "additions": [
      "DNS is the system that turns website names into addresses. A commenter who says they know DNS well says country-specific blocking is hard to build because resolvers cannot reliably tell where a user is.",
@@ -5644,7 +5900,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836021",
    "id": 50836021,
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-   "score": 487,
+   "score": 648,
    "summary": {
     "article_type": "news",
     "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
@@ -5686,7 +5942,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "qznc",
-   "comments": 149,
+   "comments": 211,
    "discussion": {
     "additions": [
      "A commenter who says they built a similar service says donation income is unstable and tends to fade after launch.",
@@ -5773,7 +6029,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836606",
    "id": 50836606,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
-   "score": 302,
+   "score": 476,
    "summary": {
     "article_type": "news",
     "headline": "Danish nonprofit Facebook alternative passes two-year user goal in two days",
@@ -5813,54 +6069,64 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "hyperknot",
-   "comments": 104,
+   "comments": 337,
    "discussion": {
     "additions": [
-     "A commenter who says they worked at a federal bank says money goes missing there too, mostly through honest mistakes, and accountants rarely check the underlying numbers.",
-     "Commenters note that the books could balance perfectly even with the error, because the $1,000 fee and $60 payment together equal the $1,060 received.",
-     "One commenter says a GitHub support ticket they opened was closed twice by automatic inactivity rules, and their billing problem remained unresolved."
+     "A commenter who says they have worked in financial systems says accounting reports usually record totals from the app, not each transaction, so they would balance even if the split was wrong.",
+     "A commenter points to a December 2024 GitHub discussion where a maintainer reported a similar problem, which was closed.",
+     "Several commenters note that the post says the problem began in June 2025 and affected one-time sponsorships, not recurring ones, which may explain why it went unnoticed."
     ],
-    "comment_count": 104,
-    "comments_read": 81,
-    "disagreement": "One commenter argues that donors cannot check how the money was split, so asking them to dispute the charges would hurt them. Another replies that the donor screenshots in the post show the split, so donors can see it.",
+    "comment_count": 337,
+    "comments_read": 205,
+    "disagreement": "A few commenters argue this was a plain coding mistake, not fraud, because fraud needs intent. They say a company as large as Microsoft would get the benefit of the doubt.",
     "links": [
      {
-      "label": "Related bug report from December 2024, posted in GitHub's community forum",
+      "label": "December 2024 GitHub discussion reporting a similar payout problem",
       "url": "https://github.com/orgs/community/discussions/146835"
      },
      {
-      "label": "Ars Technica article on a 2021 Citibank error that cost the bank $500 million",
-      "url": "https://arstechnica.com/tech-policy/2021/02/citibank-just-got-a-500-million-lesson-in-the-importance-of-ui-design/"
+      "label": "Wikipedia page on BaFin, Germany's financial regulator",
+      "url": "https://en.wikipedia.org/wiki/Federal_Financial_Supervisory_Authority"
+     },
+     {
+      "label": "Liberapay, a donation platform for free software projects",
+      "url": "https://liberapay.com"
      }
     ],
-    "main_view": "Most commenters say the fee error is serious and should be fixed and repaid, with several calling it possible fraud. Many doubt it went unnoticed for years and suspect it affected only some accounts or regions.",
+    "main_view": "Most commenters say the bug is real and serious, since donors paid $1,000 and projects got about $60. Many doubt it went unnoticed for two years and want GitHub to pay everything back.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
+    "passes": 2,
+    "problems": [
+     "Sentence of 32 words (max 30): \"A commenter who says they have worked in financial systems says accounting repor...\". Split it."
+    ],
+    "unchecked": true
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit avoir travaillé dans une banque fédérale, affirme que de l'argent y disparaît aussi, surtout à cause d'erreurs de bonne foi, et que les comptables vérifient rarement les chiffres de base.",
-      "Des commentateurs soulignent que les comptes pouvaient être parfaitement équilibrés malgré l'erreur. Les frais de 1 000 dollars et le paiement de 60 dollars font en effet ensemble les 1 060 dollars reçus.",
-      "Un commentateur raconte qu'un ticket ouvert auprès du support de GitHub a été fermé deux fois par des règles automatiques d'inactivité. Son problème de facturation n'a pas été résolu."
+      "Un commentateur, qui dit avoir travaillé sur des systèmes financiers, explique que les rapports comptables enregistrent en général les totaux fournis par l'application, et non chaque transaction. Ils seraient donc équilibrés même si la répartition était fausse.",
+      "Un commentateur cite une discussion sur GitHub datant de décembre 2024, dans laquelle un mainteneur signalait un problème similaire. Cette discussion a été close.",
+      "Plusieurs commentateurs relèvent que, selon le billet, le problème a commencé en juin 2025 et touchait les parrainages ponctuels, et non les parrainages récurrents. Cela pourrait expliquer qu'il soit passé inaperçu."
      ],
-     "disagreement": "Un commentateur estime que les donateurs ne peuvent pas vérifier la répartition de l'argent. Leur demander de contester les prélèvements leur nuirait donc. Un autre répond que les captures d'écran de donateurs publiées dans le message montrent cette répartition, et que les donateurs peuvent donc la voir.",
+     "disagreement": "Quelques commentateurs estiment qu'il s'agit d'une simple erreur de programmation, et non d'une fraude, car la fraude suppose une intention. Selon eux, une entreprise aussi grande que Microsoft bénéficierait du doute.",
      "links": [
       {
-       "label": "Signalement d'un bug similaire publié en décembre 2024 sur le forum communautaire de GitHub",
+       "label": "Discussion sur GitHub de décembre 2024 signalant un problème de versement similaire",
        "url": "https://github.com/orgs/community/discussions/146835"
       },
       {
-       "label": "Article d'Ars Technica sur une erreur de Citibank en 2021 qui a coûté 500 millions de dollars à la banque",
-       "url": "https://arstechnica.com/tech-policy/2021/02/citibank-just-got-a-500-million-lesson-in-the-importance-of-ui-design/"
+       "label": "Page Wikipédia sur la BaFin, l'autorité de régulation financière allemande",
+       "url": "https://en.wikipedia.org/wiki/Federal_Financial_Supervisory_Authority"
+      },
+      {
+       "label": "Liberapay, une plateforme de dons pour les projets de logiciel libre",
+       "url": "https://liberapay.com"
       }
      ],
-     "main_view": "La plupart des commentateurs jugent l'erreur de frais grave. Selon eux, elle doit être corrigée et les sommes remboursées. Plusieurs y voient une possible fraude. Beaucoup doutent qu'elle soit passée inaperçue pendant des années et soupçonnent qu'elle n'ait touché que certains comptes ou certaines régions.",
+     "main_view": "La plupart des commentateurs jugent le bug réel et grave. Les donateurs ont payé 1 000 dollars, et les projets ont reçu environ 60 dollars. Beaucoup doutent qu'il soit passé inaperçu pendant deux ans et veulent que GitHub rembourse la totalité.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "375e36b94d59",
+     "source": "eef4ea6988eb",
      "unchecked": false
     },
     "summary": {
@@ -5887,7 +6153,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837118",
    "id": 50837118,
    "image": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
-   "score": 679,
+   "score": 1557,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer says GitHub Sponsors kept one-time donations as fees",
@@ -5922,7 +6188,7 @@
    "article_status": "full",
    "best_rank": 18,
    "by": "ingve",
-   "comments": 0,
+   "comments": 10,
    "fr": {
     "summary": {
      "headline": "Une société de sécurité signale des failles non corrigées dans orjson, une bibliothèque Python",
@@ -5958,7 +6224,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837317",
    "id": 50837317,
    "image": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png",
-   "score": 7,
+   "score": 72,
    "summary": {
     "article_type": "news",
     "headline": "Security firm reports unpatched flaws in popular Python library orjson",
@@ -6003,7 +6269,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "sph",
-   "comments": 3,
+   "comments": 18,
    "fr": {
     "summary": {
      "headline": "Un développeur de jeux vidéo explique comment programmer des voitures crédibles",
@@ -6029,7 +6295,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837498",
    "id": 50837498,
    "image": "https://wassimulator.com/media/legacy/bsc_talk_splash.jpg",
-   "score": 27,
+   "score": 83,
    "summary": {
     "article_type": "tutorial",
     "headline": "Game developer explains how to program believable cars in video games",
@@ -6079,8 +6345,64 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "theanonymousone",
-   "comments": 17,
+   "comments": 44,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested the model reports that its SVG output is coherent, and that it is easier to hand-edit than the output of image models.",
+     "A commenter notes that Mozilla and Apple's SVG renderers are slower than Chrome's, especially with complex filters, which could matter if SVG use grows.",
+     "A commenter points out that the README shows copyrighted cartoon characters in its banner, and that the paper contains example prompts and outputs that the README does not."
+    ],
+    "comment_count": 44,
+    "comments_read": 40,
+    "disagreement": "Several commenters say the model is closed rather than open, and one says the paper lacks any benchmark tables to prove its quality. Others argue that frontier models and existing tools like Quiver already do this work, so the release is less new than it looks.",
+    "links": [
+     {
+      "label": "Baidu's Unlimited SVG project, a rival image-to-SVG model",
+      "url": "https://unlimited-svg.github.io/"
+     },
+     {
+      "label": "Qwen-SVG technical report with example outputs",
+      "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf"
+     },
+     {
+      "label": "Quiver AI, an existing model designed to generate SVG",
+      "url": "https://quiver.ai/"
+     }
+    ],
+    "main_view": "Most commenters are impressed that a new Qwen model can produce editable SVG images, a file format built from code rather than pixels. Several say it could help designers and people who want simple vector art on demand.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir testé le modèle juge ses fichiers SVG cohérents. Selon lui, ils sont plus faciles à retoucher à la main que ceux produits par les modèles de génération d'images.",
+      "Un commentateur note que les moteurs d'affichage SVG de Mozilla et d'Apple sont plus lents que celui de Chrome, surtout avec des filtres complexes. Cela pourrait compter si l'usage du SVG se développe.",
+      "Un commentateur fait remarquer que le fichier README affiche dans sa bannière des personnages de dessin animé protégés par le droit d'auteur. Il ajoute que l'article contient des exemples de requêtes et de résultats absents du README."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que le modèle est fermé et non ouvert. L'un d'eux relève que l'article ne contient aucun tableau de tests de performance pour prouver sa qualité. D'autres soutiennent que les modèles les plus avancés et des outils existants comme Quiver font déjà ce travail, et que la nouveauté est donc moindre qu'il n'y paraît.",
+     "links": [
+      {
+       "label": "Unlimited SVG de Baidu, un modèle concurrent qui convertit des images en SVG",
+       "url": "https://unlimited-svg.github.io/"
+      },
+      {
+       "label": "Rapport technique de Qwen-SVG avec des exemples de résultats",
+       "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf"
+      },
+      {
+       "label": "Quiver AI, un modèle existant conçu pour générer du SVG",
+       "url": "https://quiver.ai/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent la capacité d'un nouveau modèle Qwen à produire des images SVG modifiables. Ce format de fichier repose sur du code plutôt que sur des pixels. Plusieurs estiment qu'il pourrait aider les graphistes et ceux qui veulent des dessins vectoriels simples à la demande.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "746a7c5f1b90",
+     "unchecked": false
+    },
     "summary": {
      "headline": "L'équipe Qwen crée une IA qui produit images, texte et son en code",
      "links": [
@@ -6110,7 +6432,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "id": 50837516,
    "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
-   "score": 83,
+   "score": 241,
    "summary": {
     "article_type": "release",
     "headline": "Qwen team builds AI that makes images, text and sound as code",
@@ -6144,6 +6466,216 @@
     "ai"
    ],
    "url": "https://github.com/QwenLM/Qwen-SVG"
+  },
+  "50838361": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "acossta",
+   "comments": 10,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50838361",
+   "id": 50838361,
+   "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 73,
+   "time": 1796911456,
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "topics": [
+    "science",
+    "ai"
+   ],
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  },
+  "50838714": {
+   "article_status": "unavailable",
+   "best_rank": 15,
+   "by": "geox",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Des pirates ont volé au FBI des données sur 100 000 responsables, selon un élu",
+     "links": [
+      {
+       "text": "habilitation de sécurité",
+       "title": "Habilitation de sécurité",
+       "url": "https://fr.wikipedia.org/wiki/Habilitation_de_s%C3%A9curit%C3%A9"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le groupe de pirates informatiques ShinyHunters a volé des données concernant plus de 100 000 personnes lors de son intrusion au FBI plus tôt cette année, a déclaré jeudi un élu américain. Ces chiffres proviennent d'informations de Reuters reprises par Business Recorder.",
+      "Parmi les victimes figurent des responsables des trois branches du pouvoir, dont des juges et des collaborateurs de la Maison Blanche et du Congrès, selon une lettre du représentant Jamie Raskin rapportée par Mediaite. Les fichiers volés étaient des dossiers d'enquête d'habilitation de sécurité. Il s'agit des vérifications que subissent les responsables avant d'accéder à des informations secrètes. Selon Mediaite, ils contenaient des adresses personnelles et des numéros de sécurité sociale.",
+      "Jamie Raskin a indiqué que le nombre final de personnes touchées pourrait être « nettement supérieur » à 100 000. Selon lui, le FBI a laissé des « maîtres chanteurs professionnels » voler ces dossiers.",
+      "ShinyHunters était encore récemment l'un des groupes de pirates criminels les plus agressifs en ligne, selon le rapport. Il a volé des données à plusieurs reprises pour extorquer à ses victimes des dizaines de millions de dollars."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "a173a1d31fc7",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50838714",
+   "id": 50838714,
+   "score": 38,
+   "summary": {
+    "article_type": "news",
+    "headline": "Hackers stole FBI data on over 100,000 officials, lawmaker says",
+    "links": [
+     {
+      "text": "security clearance",
+      "title": "Security clearance",
+      "url": "https://en.wikipedia.org/wiki/Security_clearance"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The hacking group ShinyHunters stole data on more than 100,000 people when it broke into the FBI earlier this year, a US lawmaker said on Thursday. The figures come from Reuters reporting carried by Business Recorder.",
+     "The victims include officials across all three branches of government, among them judges and White House and congressional staff, according to a letter from Representative Jamie Raskin reported by Mediaite. The stolen files were security clearance investigation materials, the background checks officials undergo before getting access to secret information. Mediaite reported that they included home addresses and Social Security numbers.",
+     "Raskin said the final number of people affected could be \"significantly higher\" than 100,000. He said the FBI let the records be stolen by \"professional blackmailers.\"",
+     "ShinyHunters was until recently one of the most aggressive criminal hacking groups online, according to the report. It has repeatedly stolen data to extort victims out of tens of millions of dollars."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40452991/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says"
+     },
+     {
+      "label": "Mediaite",
+      "url": "https://www.mediaite.com/politics/counterintelligence-disaster-more-than-100k-hit-in-whopping-shinyhunters-fbi-hack-including-judges-white-house-staff-and-more/"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796913073,
+   "title": "FBI hack hit more than 100k people, including judges, White House staff",
+   "topics": [
+    "security",
+    "policy"
+   ],
+   "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/"
+  },
+  "50839045": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "jklingner",
+   "comments": 56,
+   "discussion": {
+    "additions": [
+     "One commenter says the company's 2018 pledge against lethal autonomous weapons was later dropped, and that Google signed a Pentagon contract this year with no limit on lethal uses.",
+     "A commenter says Google's shift toward advertising was visible to many people well before this year, after the 'Don't be evil' motto was removed around 2014.",
+     "Recursive self-improvement, often called RSI, means an AI system helps build better AI systems. Commenters say this could make progress speed up quickly."
+    ],
+    "comment_count": 56,
+    "comments_read": 44,
+    "disagreement": "A few commenters argue Google is still the most trustworthy frontier AI lab, citing internal dissent as a check. Others reply that a company's ethics are shaped by its profit motives, so trust is misplaced.",
+    "links": [
+     {
+      "label": "Wikipedia article on the logistic function, cited to explain how AI growth might level off",
+      "url": "https://en.wikipedia.org/wiki/Logistic_function"
+     }
+    ],
+    "main_view": "Most commenters treat the resignation as a sign that Google has dropped its earlier promises on military AI and autonomous weapons. Several say the company's past pledges were never reliable.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, l'engagement pris par l'entreprise en 2018 contre les armes létales autonomes a ensuite été abandonné. Google a signé cette année un contrat avec le Pentagone sans limite sur les usages létaux, ajoute-t-il.",
+      "Un commentateur affirme que le virage de Google vers la publicité était visible pour beaucoup bien avant cette année. Il le date du retrait de la devise « Don't be evil », vers 2014.",
+      "L'auto-amélioration récursive, souvent appelée RSI, désigne un système d'IA qui aide à concevoir des systèmes d'IA plus performants. Selon des commentateurs, elle pourrait accélérer rapidement les progrès."
+     ],
+     "disagreement": "Quelques commentateurs jugent que Google reste le plus digne de confiance des laboratoires qui développent les modèles d'IA les plus avancés. Ils citent la contestation interne comme contre-pouvoir. D'autres répondent que l'éthique d'une entreprise dépend de la recherche du profit, et que cette confiance est donc mal placée.",
+     "links": [
+      {
+       "label": "Article de Wikipédia sur la fonction logistique, cité pour expliquer comment la croissance de l'IA pourrait se stabiliser",
+       "url": "https://en.wikipedia.org/wiki/Logistic_function"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette démission le signe que Google a abandonné ses engagements antérieurs sur l'IA militaire et les armes autonomes. Plusieurs estiment que les promesses passées de l'entreprise n'ont jamais été fiables.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "668ed213704c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un ingénieur de Google Translate démissionne pour dénoncer les armes et l'essor de l'IA",
+     "links": [
+      {
+       "text": "auto-amélioration récursive",
+       "title": "Auto-amélioration récursive",
+       "url": "https://fr.wikipedia.org/wiki/Auto-am%C3%A9lioration_r%C3%A9cursive"
+      },
+      {
+       "text": "Google DeepMind",
+       "title": "Google DeepMind",
+       "url": "https://fr.wikipedia.org/wiki/Google_DeepMind"
+      },
+      {
+       "text": "Yoshua Bengio",
+       "title": "Yoshua Bengio",
+       "url": "https://fr.wikipedia.org/wiki/Yoshua_Bengio"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un ingénieur de Google qui a passé 14 ans dans l'équipe de Google Translate dit avoir démissionné. Dans un texte publié en ligne, il affirme que l'entreprise a rompu sa promesse de ne pas développer d'IA pour des armes autonomes.",
+      "Il dit avoir signé lui-même en 2018 l'engagement contre les armes létales autonomes (Lethal Autonomous Weapons Pledge), tout comme Google DeepMind. Les principes de Google sur l'IA publiés en 2018 excluaient aussi tout travail sur les armes. Selon l'auteur, les principes de 2025 ont supprimé cette interdiction. L'entreprise a ensuite signé avec le Pentagone un contrat qui ne limite pas l'usage dans des armes létales autonomes.",
+      "Il se dit aussi inquiet de la vitesse du développement de l'IA et de l'auto-amélioration récursive, qui consiste à utiliser des systèmes d'IA pour concevoir une IA plus performante. Selon lui, Google a beaucoup investi dans les outils de programmation dits agentiques, des IA qui écrivent du logiciel avec peu d'aide humaine. L'entreprise a aussi réservé ses meilleurs modèles aux équipes de recherche de Gemini, écrit-il.",
+      "Il affirme qu'un groupe interne consacré à la sécurité de l'IA, qu'il avait rejoint, n'a rien changé de concret. Il cite Yoshua Bengio et appelle les salariés des entreprises qui développent les IA les plus avancées à démissionner ou à défendre la sécurité."
+     ],
+     "problems": [],
+     "source": "7e595b33330e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50839045",
+   "id": 50839045,
+   "score": 50,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Google Translate engineer quits over weapons work and fast AI progress",
+    "links": [
+     {
+      "text": "recursive self-improvement",
+      "title": "Recursive self-improvement",
+      "url": "https://en.wikipedia.org/wiki/Recursive_self-improvement"
+     },
+     {
+      "text": "Google DeepMind",
+      "title": "Google DeepMind",
+      "url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+     },
+     {
+      "text": "Yoshua Bengio",
+      "title": "Yoshua Bengio",
+      "url": "https://en.wikipedia.org/wiki/Yoshua_Bengio"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A Google engineer who spent 14 years on the Google Translate team says he has resigned. In an online statement, he argues the company broke its promise not to build AI for autonomous weapons.",
+     "He says he personally signed the 2018 Lethal Autonomous Weapons Pledge, as did Google DeepMind. Google's 2018 AI Principles also ruled out weapons work. According to the author, Google's 2025 principles dropped that ban, and the company later signed a Pentagon contract with no limit on use in lethal autonomous weapons.",
+     "He also says he is alarmed by the speed of AI development and by recursive self-improvement, where AI systems are used to build better AI. He writes that Google invested heavily in agentic coding tools, AI that writes software with little human help, and gave the best models to Gemini research teams.",
+     "He says an internal AI safety group he joined made no real difference. He cites Yoshua Bengio and urges others at frontier AI companies to resign or push for safety."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796914663,
+   "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://whyileftgoogle.ai/"
   }
  }
 }
