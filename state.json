@@ -1,40 +1,40 @@
 {
  "front_page": [
   50826306,
+  50831882,
+  50832741,
   50829167,
   50831338,
   50828982,
   50823377,
   50828804,
+  50784972,
+  50831582,
   50827147,
   50826766,
-  50827884,
   50829443,
-  50826406,
   50828344,
-  50825254,
-  50831882,
+  50827884,
+  50826406,
   50820868,
-  50828924,
-  50822639,
-  50831385,
-  50826435,
-  50828791,
-  50822139,
-  50828392,
-  50829799,
-  50774622,
-  50821821,
+  50808547,
+  50825254,
+  50831834,
   50831621,
-  50780575,
-  50829796,
-  50829695,
-  50831834
+  50822639,
+  50828924,
+  50831784,
+  50826435,
+  50829799,
+  50822139,
+  50828791,
+  50774622,
+  50780575
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
-  "2026-12-10": 0.656016
+  "2026-12-10": 1.185271
  },
  "stories": {
   "50729107": {
@@ -933,12 +933,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50774622",
    "id": 50774622,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 121,
+   "score": 131,
    "summary": {
     "article_type": "opinion",
     "headline": "Blog post explains new proof that VP differs from VNP",
@@ -1343,7 +1343,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "azhenley",
-   "comments": 77,
+   "comments": 79,
    "discussion": {
     "additions": [
      "A commenter who says they worked on a shader-based app explains that the GPU runs the same function once for each pixel, all at the same time.",
@@ -1436,12 +1436,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50780575",
    "id": 50780575,
    "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 360,
+   "score": 371,
    "summary": {
     "article_type": "tutorial",
     "headline": "Tutorial ranks shader math in ten levels of difficulty",
@@ -2015,6 +2015,106 @@
     "programming"
    ],
    "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/"
+  },
+  "50784972": {
+   "article_status": "unavailable",
+   "best_rank": 9,
+   "by": "xqcgrek2",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Des navigateurs ont transporté des wallabies vivants en Indonésie il y a 42 000 ans",
+     "links": [
+      {
+       "text": "wallabies",
+       "title": "Wallaby",
+       "url": "https://fr.wikipedia.org/wiki/Wallaby"
+      },
+      {
+       "text": "pademelon",
+       "title": "Thylogale",
+       "url": "https://fr.wikipedia.org/wiki/Thylogale"
+      },
+      {
+       "text": "couscous tacheté",
+       "title": "Spilocuscus maculatus",
+       "url": "https://fr.wikipedia.org/wiki/Spilocuscus_maculatus"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des navigateurs de l'est de l'Indonésie semblent avoir transporté des wallabies vivants sur plus de 100 kilomètres de haute mer il y a environ 42 000 ans. C'est la conclusion d'une étude publiée dans Science le 3 décembre 2026.",
+      "L'équipe, dirigée par l'Université nationale australienne, a découvert des centaines d'ossements dans un abri sous roche de l'île de Fordata, dans l'archipel des Tanimbar. Ils appartiennent à deux espèces de wallabies, le wallaby agile et le pademelon. Les wallabies, des marsupiaux proches du kangourou, ne vivent aujourd'hui qu'en Australie et en Nouvelle-Guinée.",
+      "Même lorsque le niveau des mers était plus bas pendant la période glaciaire, plus de 100 kilomètres d'eau séparaient l'île des îles Aru, situées à l'est. La plus longue distance parcourue à la nage par l'une de ces espèces est d'environ 10 kilomètres, selon Discover Magazine.",
+      "Selon les auteurs, ces animaux auraient servi de « garde-manger vivant ». Ils auraient été relâchés pour se reproduire sur une île offrant peu d'autres proies. Si elle est confirmée, la découverte précède d'environ 20 000 ans le plus ancien cas connu d'animaux déplacés par la mer, celui du couscous tacheté introduit en Nouvelle-Irlande, en Papouasie-Nouvelle-Guinée."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "036ee3a21cc7",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50784972",
+   "id": 50784972,
+   "last_seen": 1796874221.1029956,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 13,
+   "summary": {
+    "article_type": "news",
+    "headline": "Seafarers carried live wallabies to an Indonesian island 42,000 years ago",
+    "links": [
+     {
+      "text": "Wallabies",
+      "title": "Wallaby",
+      "url": "https://en.wikipedia.org/wiki/Wallaby"
+     },
+     {
+      "text": "pademelons",
+      "title": "Pademelon",
+      "url": "https://en.wikipedia.org/wiki/Pademelon"
+     },
+     {
+      "text": "common cuscus",
+      "title": "Common spotted cuscus",
+      "url": "https://en.wikipedia.org/wiki/Common_spotted_cuscus"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "People sailing in eastern Indonesia about 42,000 years ago appear to have carried live wallabies across more than 100 kilometres of open sea. The finding comes from a study published in Science on December 3, 2026.",
+     "The team, led by the Australian National University, found hundreds of bones in a rock shelter on Fordata Island in the Tanimbar Islands. They came from two wallaby species, agile wallabies and pademelons. Wallabies, kangaroo-like marsupials, live today only in Australia and New Guinea.",
+     "Even when ice age sea levels were lower, more than 100 kilometres of water separated the island from the Aru Islands to the east. The longest recorded swim by one of these species is about 10 kilometres, Discover Magazine reported.",
+     "The authors suggest the animals served as a \"living pantry\", released to breed on an island with little else to hunt. If confirmed, the find predates the previous oldest case of animals moved by sea, the common cuscus taken to New Ireland in Papua New Guinea, by about 20,000 years."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Science (search excerpt)",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
+     },
+     {
+      "label": "Phys.org",
+      "url": "https://phys.org/news/2026-12-wallabies-animals-humans-sea-years.html"
+     },
+     {
+      "label": "Discover Magazine",
+      "url": "https://www.discovermagazine.com/42-000-years-ago-people-may-have-brought-wallabies-62-miles-across-the-sea-to-an-indonesian-island-50066"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796573795,
+   "title": "Ancient islanders ferried wallabies across the open sea",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
   },
   "50788503": {
    "article_status": "full",
@@ -3940,6 +4040,90 @@
    "time": 1796738493,
    "title": "Every infra tool eventually hosts a Minecraft server",
    "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/"
+  },
+  "50808547": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "bookofjoe",
+   "comments": 6,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Les premiers humains gardaient peut-être des souvenirs il y a 500 000 ans",
+     "links": [
+      {
+       "text": "acheuléen",
+       "title": "Acheuléen",
+       "url": "https://fr.wikipedia.org/wiki/Acheul%C3%A9en"
+      },
+      {
+       "text": "coévolution gènes-culture",
+       "title": "Théorie du double héritage",
+       "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_du_double_h%C3%A9ritage"
+      },
+      {
+       "text": "mémoire autobiographique",
+       "title": "Autobiographical memory",
+       "url": "https://en.wikipedia.org/wiki/Autobiographical_memory"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs de l'université de Tel-Aviv et de l'université d'Oxford avancent que les premiers humains ont commencé à collectionner des objets pour leur valeur mémorielle ou sentimentale il y a environ 500 000 ans. Cette hypothèse figure dans un article de synthèse publié dans la revue Evolutionary Anthropology.",
+      "L'équipe s'appuie sur des découvertes faites au Levant. Dans la grotte de Qesem, en Israël, des humains ont ramassé de petits galets colorés il y a environ 400 000 ans, sans usage pratique évident. À Sakhnin Valley, un site acheuléen, une dizaine des plus de 200 bifaces ont été taillés autour d'empreintes fossiles ou de particularités laissées visibles. L'Acheuléen désigne une tradition d'outils en pierre connue pour ses bifaces en forme de goutte. Sur plusieurs sites, des humains ont retravaillé d'anciens outils en silex usés tout en conservant leur surface patinée.",
+      "Selon les auteurs, ces objets aidaient à distinguer les souvenirs réels des souvenirs imaginés. Ils évoquent la coévolution gènes-culture, un processus par lequel gènes et habitudes culturelles s'influencent mutuellement au fil des générations. Par ce biais, disent-ils, cette pratique a pu favoriser le développement de la mémoire autobiographique, celle des événements de sa propre vie."
+     ],
+     "problems": [],
+     "source": "6ef9cba62ea6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50808547",
+   "id": 50808547,
+   "image": "https://cdn.sci.news/images/2026/12/image_15229-Paleolithic-Keepsakes.jpg",
+   "last_seen": 1796874221.1029956,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 16,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Early humans may have kept souvenirs 500,000 years ago, researchers propose",
+    "links": [
+     {
+      "text": "Acheulean",
+      "title": "Acheulean",
+      "url": "https://en.wikipedia.org/wiki/Acheulean"
+     },
+     {
+      "text": "gene-culture coevolution",
+      "title": "Dual inheritance theory",
+      "url": "https://en.wikipedia.org/wiki/Dual_inheritance_theory"
+     },
+     {
+      "text": "autobiographical memory",
+      "title": "Autobiographical memory",
+      "url": "https://en.wikipedia.org/wiki/Autobiographical_memory"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers from Tel Aviv University and the University of Oxford propose that early humans began collecting objects for their memory or sentimental value about 500,000 years ago. The idea appears in a review paper published in the journal Evolutionary Anthropology.",
+     "The team cites finds from the Levant. At Qesem Cave in Israel, people collected small, colorful pebbles from about 400,000 years ago, with no obvious practical use. At Sakhnin Valley, an Acheulean site, about 10 of more than 200 handaxes were shaped around fossil impressions or unusual features left visible. Acheulean refers to a stone-tool tradition known for teardrop-shaped handaxes. At several sites, people reworked old, weathered flint tools while keeping their aged surfaces.",
+     "The authors argue such keepsakes helped people tell real memories from imagined ones. They point to gene-culture coevolution, where genes and cultural habits shape each other over generations. Through it, they say, the practice may have aided the development of autobiographical memory, the memory of one's own life events."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796739047,
+   "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html"
   },
   "50808749": {
    "article_status": "full",
@@ -7903,7 +8087,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "mobiuscog",
-   "comments": 181,
+   "comments": 197,
    "discussion": {
     "additions": [
      "A commenter who has written in public for over thirty years advises setting a regular writing schedule, such as a blog. That commenter also suggests reading every reply to see whether readers engage.",
@@ -7991,12 +8175,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50820868",
    "id": 50820868,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 255,
+   "score": 287,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News user asks where to learn writing without AI examples",
@@ -8178,7 +8362,7 @@
    "article_status": "unavailable",
    "best_rank": 21,
    "by": "OccamsMirror",
-   "comments": 71,
+   "comments": 120,
    "discussion": {
     "additions": [
      "A commenter says the original AI 2027 scenario was written in April 2025, not 2005, and that its authors have since moved their median timeline to 2030.",
@@ -8255,12 +8439,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822139",
    "id": 50822139,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 66,
+   "score": 100,
    "summary": {
     "article_type": "opinion",
     "headline": "AI forecasters now expect a superhuman AI researcher in 2027",
@@ -8395,33 +8579,33 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "frizlab",
-   "comments": 47,
+   "comments": 63,
    "discussion": {
     "additions": [
-     "A commenter who says they work on Skip, a similar project, explains that SwiftCrossUI is built on Android's older View toolkit, while Skip uses Jetpack Compose, Google's newer toolkit.",
-     "One commenter says the back button and Edit and Add buttons on Android do not look like Google's Material 3 design style.",
-     "A commenter notes that SwiftOpenUI, a separate project, also offers web as a target."
+     "A project creator says the project began in December 2021 as a hobby and that every control is a native widget under the hood.",
+     "A commenter who says they work on the Skip team describes a different approach. Skip rebuilds SwiftUI's interface on Android's Compose toolkit, while SwiftCrossUI builds on the older Android Views toolkit.",
+     "A project core member says the team writes the code by hand and does not use AI to port the framework, and that Liquid Glass support is planned."
     ],
-    "comment_count": 21,
-    "comments_read": 21,
-    "disagreement": "One commenter who says they work on Skip, a rival tool, argues that building on older Android Views is a poor choice. They say Google has moved that toolkit into maintenance mode. Another Android engineer, however, says that choice avoids painful mixing with newer code.",
+    "comment_count": 63,
+    "comments_read": 58,
+    "disagreement": "Several commenters argue that platform-native interfaces make apps look inconsistent, and prefer tools like Flutter or React Native that draw the same design everywhere. Others reply that users care more about familiar apps than strict platform rules.",
     "links": [
      {
-      "label": "Skip, a similar cross-platform Swift tool",
+      "label": "Skip, a rival tool that brings SwiftUI code to Android",
       "url": "https://skip.dev"
      },
      {
-      "label": "SwiftCrossUI Android backend documentation",
-      "url": "https://docs.swiftcrossui.dev/documentation/swiftcrossui/androidbackend/"
+      "label": "Kraken, a Blender-style app built with SwiftCrossUI",
+      "url": "https://wabifoundation.com/kraken.html"
      },
      {
-      "label": "SwiftOpenUI, another Swift UI implementation",
-      "url": "https://github.com/codelynx/swiftopenui"
+      "label": "Google page saying the older Android View toolkit is in maintenance mode",
+      "url": "https://developer.android.com/develop/ui/compose/first"
      }
     ],
-    "main_view": "Most commenters doubt that SwiftCrossUI can match native apps closely, especially for detailed or custom screens. Several say it suits simple utility apps better than complex ones, and some question whether a platform-native approach is worth it at all.",
+    "main_view": "Most commenters see SwiftCrossUI as a way to share Swift interface code across Apple, Windows, Linux and Android, while keeping each platform's native controls. Several doubt it can match SwiftUI closely enough to attract existing SwiftUI developers, and the project creator says he now agrees.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -8429,29 +8613,29 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit travailler sur Skip, un projet similaire, explique que SwiftCrossUI repose sur View, l'ancienne boîte à outils d'Android. Skip utilise de son côté Jetpack Compose, la boîte à outils plus récente de Google.",
-      "Un commentateur affirme que, sur Android, le bouton retour et les boutons Edit et Add ne ressemblent pas au style graphique Material 3 de Google.",
-      "Un commentateur signale que SwiftOpenUI, un projet distinct, permet aussi de cibler le web."
+      "Un créateur du projet dit l'avoir lancé en décembre 2021 comme passe-temps. Selon lui, chaque commande repose en interne sur un widget natif.",
+      "Un commentateur, qui dit travailler dans l'équipe de Skip, décrit une autre approche. Skip reconstruit l'interface de SwiftUI sur Compose, la boîte à outils d'Android. SwiftCrossUI s'appuie sur Android Views, une boîte à outils plus ancienne.",
+      "Un membre central du projet dit que l'équipe écrit le code à la main et n'utilise pas l'IA pour porter le framework. Il ajoute que la prise en charge de Liquid Glass est prévue."
      ],
-     "disagreement": "Un commentateur, qui dit travailler sur Skip, un outil concurrent, juge que s'appuyer sur les anciennes Views d'Android est un mauvais choix. Selon lui, Google a placé cette boîte à outils en simple maintenance. Un autre ingénieur Android affirme au contraire que ce choix évite un mélange pénible avec du code plus récent.",
+     "disagreement": "Plusieurs commentateurs estiment que les interfaces propres à chaque plateforme donnent aux applications un aspect disparate. Ils préfèrent des outils comme Flutter ou React Native, qui affichent le même design partout. D'autres répondent que les utilisateurs tiennent davantage à des applications familières qu'au respect strict des règles de chaque plateforme.",
      "links": [
       {
-       "label": "Skip, un outil Swift multiplateforme similaire",
+       "label": "Skip, un outil concurrent qui porte le code SwiftUI sur Android",
        "url": "https://skip.dev"
       },
       {
-       "label": "Documentation du backend Android de SwiftCrossUI",
-       "url": "https://docs.swiftcrossui.dev/documentation/swiftcrossui/androidbackend/"
+       "label": "Kraken, une application dans le style de Blender conçue avec SwiftCrossUI",
+       "url": "https://wabifoundation.com/kraken.html"
       },
       {
-       "label": "SwiftOpenUI, une autre implémentation de Swift UI",
-       "url": "https://github.com/codelynx/swiftopenui"
+       "label": "Page de Google indiquant que l'ancienne boîte à outils Android View n'est plus que maintenue",
+       "url": "https://developer.android.com/develop/ui/compose/first"
       }
      ],
-     "main_view": "La plupart des commentateurs doutent que SwiftCrossUI puisse reproduire fidèlement des applications natives, surtout pour des écrans détaillés ou personnalisés. Plusieurs estiment qu'il convient mieux aux petits utilitaires qu'aux applications complexes. Certains se demandent si une approche native à chaque plateforme en vaut seulement la peine.",
+     "main_view": "La plupart des commentateurs voient dans SwiftCrossUI un moyen de partager du code d'interface écrit en Swift entre Apple, Windows, Linux et Android. Chaque plateforme conserve ses propres commandes natives. Plusieurs doutent que l'outil puisse imiter SwiftUI d'assez près pour attirer les développeurs qui l'utilisent déjà. Le créateur du projet dit désormais partager cet avis.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "b736bea529b6",
+     "source": "cb70ef0fc7d3",
      "unchecked": false
     },
     "summary": {
@@ -8483,12 +8667,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822639",
    "id": 50822639,
    "image": "https://swiftcrossui.dev/images/og.jpg",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 173,
+   "score": 191,
    "summary": {
     "article_type": "release",
     "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
@@ -8825,7 +9009,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "goatley",
-   "comments": 162,
+   "comments": 168,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -8914,12 +9098,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 485,
+   "score": 503,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -9065,7 +9249,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "jbrunclik",
-   "comments": 140,
+   "comments": 146,
    "discussion": {
     "additions": [
      "A commenter who says they run a large team's infrastructure has revoked cloud access links and OIDC trust connections as a precaution. OIDC trust connections let outside services log in without stored passwords.",
@@ -9153,12 +9337,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50825254",
    "id": 50825254,
    "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 402,
+   "score": 428,
    "summary": {
     "article_type": "news",
     "headline": "HashiCorp suspends HCP Terraform after finding unauthorized access",
@@ -9442,7 +9626,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 255,
+   "comments": 314,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -9531,12 +9715,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 728,
+   "score": 828,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -9586,7 +9770,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "benrutter",
-   "comments": 43,
+   "comments": 50,
    "discussion": {
     "additions": [
      "A commenter who says they have used Elm since 2018 says the language community kept working after its apparent decline, and that there were two patch releases this year.",
@@ -9683,12 +9867,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826406",
    "id": 50826406,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 170,
+   "score": 181,
    "summary": {
     "article_type": "opinion",
     "headline": "Elm post says its language design rules out whole classes of bugs",
@@ -9746,7 +9930,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "giuliomagnifico",
-   "comments": 112,
+   "comments": 126,
    "discussion": {
     "additions": [
      "A commenter who says they have access to a restricted Anthropic program says the public models are being nerfed, meaning deliberately weakened.",
@@ -9813,12 +9997,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50826435",
    "id": 50826435,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 312,
+   "score": 357,
    "summary": {
     "article_type": "paper",
     "headline": "Open AI model matches June's closed frontier on UK hacking tests",
@@ -9853,7 +10037,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "bigwheels",
-   "comments": 323,
+   "comments": 403,
    "discussion": {
     "additions": [
      "A commenter says the lawsuit papers in a separate OpenAI case show OpenAI's legal team first suggested using LibGen, and that Daniela Amodei passed the idea along.",
@@ -9946,12 +10130,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826766",
    "id": 50826766,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 630,
+   "score": 731,
    "summary": {
     "article_type": "news",
     "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
@@ -10162,7 +10346,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 35,
+   "comments": 44,
    "discussion": {
     "additions": [
      "GPUI's new documentation describes a bridge to macOS accessibility, called AccessKit, and includes an example to test with VoiceOver, Apple's screen reader.",
@@ -10265,12 +10449,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 147,
+   "score": 173,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -10324,7 +10508,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "gsky",
-   "comments": 133,
+   "comments": 157,
    "discussion": {
     "additions": [
      "A commenter who says they have used LibreOffice for over a decade says it has been fully adequate for their work. Another says they still need Microsoft Office for shared files with clients, since some form features and layouts do not survive conversion.",
@@ -10387,13 +10571,13 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827884",
    "id": 50827884,
    "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 397,
+   "score": 444,
    "time": 1796846107,
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
    "topics": [
@@ -10406,7 +10590,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "speckx",
-   "comments": 3,
+   "comments": 4,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -10443,12 +10627,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828344",
    "id": 50828344,
    "image": "https://www.mushroom-appreciation.com/wp-content/uploads/2026/12/common-conecap-fb.jpg",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 62,
+   "score": 79,
    "summary": {
     "article_type": "other",
     "headline": "Some plants without chlorophyll feed on trees through underground fungi",
@@ -10616,7 +10800,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "tedsanders",
-   "comments": 205,
+   "comments": 236,
    "discussion": {
     "additions": [
      "A commenter who says they read the full technical report says it includes pretraining, but amortizes it only up to the analysis date, and omits post-training and finetuning.",
@@ -10704,12 +10888,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828791",
    "id": 50828791,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 167,
+   "score": 208,
    "summary": {
     "article_type": "release",
     "headline": "OpenAI says a typical ChatGPT query uses 0.33 watt-hours of electricity",
@@ -10749,7 +10933,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 29,
+   "comments": 49,
    "discussion": {
     "additions": [
      "A commenter who says they work in .NET writes that the flaw sits in the old Framework's runtime compilation pipeline. That is the part that turns code into running programs on the fly. They say .NET Core and .NET 5 and later are not affected.",
@@ -10830,12 +11014,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 86,
+   "score": 127,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -11019,7 +11203,7 @@
    "article_status": "full",
    "best_rank": 14,
    "by": "mikestew",
-   "comments": 43,
+   "comments": 55,
    "discussion": {
     "additions": [
      "A commenter who says they use Backblaze only as plain storage with the restic backup tool says that setup avoids the consumer features where the problem appeared. Restic is a backup program that encrypts files before upload.",
@@ -11086,12 +11270,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828924",
    "id": 50828924,
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 159,
+   "score": 209,
    "summary": {
     "article_type": "news",
     "headline": "Backblaze removes LinkedIn tracker that sent customers' file names",
@@ -11136,7 +11320,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "ceejayoz",
-   "comments": 182,
+   "comments": 231,
    "discussion": {
     "additions": [
      "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
@@ -11219,12 +11403,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
    "id": 50828982,
    "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 348,
+   "score": 444,
    "summary": {
     "article_type": "news",
     "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
@@ -11284,7 +11468,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 124,
+   "comments": 147,
    "discussion": {
     "additions": [
      "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
@@ -11380,12 +11564,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 210,
+   "score": 273,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -11430,9 +11614,65 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "bartekrutkowski",
-   "comments": 13,
+   "comments": 59,
+   "discussion": {
+    "additions": [
+     "A commenter notes that the article's title is about finding and building on artifacts that coworkers share, not an app store. Another says the headline was likely written by the person who posted it.",
+     "Artifacts are small pieces of code that Claude creates in its chat window. One commenter says you can now install them as apps on Mac or Windows, which surprised other readers.",
+     "A commenter who says they built an internal documentation site with an AI tool describes keeping it behind a private network connection and using login controls."
+    ],
+    "comment_count": 59,
+    "comments_read": 47,
+    "disagreement": "One commenter argues that convenience features can make commodity products worth using, comparing it to how GitHub added social features to open source code. Another says Anthropic currently leads OpenAI in consumer use, so the feature could help it stand out.",
+    "links": [
+     {
+      "label": "A commenter's proposal for a shareable .claude file format",
+      "url": "https://npilk.github.io/appfile/"
+     },
+     {
+      "label": "Essay arguing for plain files over apps",
+      "url": "https://stephango.com/file-over-app"
+     },
+     {
+      "label": "Proposal for HTML files as an open standard for apps",
+      "url": "https://htmlfileapp.com/"
+     }
+    ],
+    "main_view": "Most commenters doubt that Anthropic's Explore is a real app store, pointing out the article describes sharing artifacts among coworkers. Many see it as a copy of ideas that already exist, such as shared web files and plugin marketplaces.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur note que le titre de l'article porte sur la recherche et la réutilisation d'artifacts partagés par des collègues, et non sur un magasin d'applications. Un autre estime que ce titre a probablement été rédigé par la personne qui a publié le lien.",
+      "Les artifacts sont de petits morceaux de code que Claude crée dans sa fenêtre de discussion. Selon un commentateur, on peut désormais les installer comme applications sur Mac ou Windows, ce qui a surpris d'autres lecteurs.",
+      "Un commentateur dit avoir créé un site de documentation interne avec un outil d'IA. Il explique le garder derrière une connexion réseau privée et utiliser des contrôles d'accès par identifiant."
+     ],
+     "disagreement": "Un commentateur estime que des fonctions pratiques peuvent rendre utiles des produits banalisés. Il compare cela à la façon dont GitHub a ajouté des fonctions sociales au code open source. Un autre affirme qu'Anthropic devance actuellement OpenAI auprès du grand public, et que cette fonction pourrait l'aider à se démarquer.",
+     "links": [
+      {
+       "label": "La proposition d'un commentateur pour un format de fichier .claude partageable",
+       "url": "https://npilk.github.io/appfile/"
+      },
+      {
+       "label": "Essai plaidant pour de simples fichiers plutôt que des applications",
+       "url": "https://stephango.com/file-over-app"
+      },
+      {
+       "label": "Proposition de faire des fichiers HTML un standard ouvert pour les applications",
+       "url": "https://htmlfileapp.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent qu'Explore, d'Anthropic, soit un vrai magasin d'applications. Ils soulignent que l'article décrit le partage d'artifacts entre collègues. Beaucoup y voient une copie d'idées existantes, comme les fichiers web partagés et les places de marché de plugins.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "31214e0ff735",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Anthropic lance Explore, une page pour partager des applications créées avec Claude",
      "links": [],
@@ -11451,12 +11691,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829443",
    "id": 50829443,
    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 31,
+   "score": 81,
    "summary": {
     "article_type": "release",
     "headline": "Anthropic launches Explore page for sharing apps built with Claude",
@@ -11736,18 +11976,18 @@
    "article_status": "unavailable",
    "best_rank": 19,
    "by": "gidellav",
-   "comments": 2,
+   "comments": 3,
    "fetch_attempts": 2,
    "fr": {},
    "hn_url": "https://news.ycombinator.com/item?id=50829799",
    "id": 50829799,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "no_summary_reason": "Article not accessible (page returned error 404)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 18,
+   "score": 26,
    "time": 1796854510,
    "title": "Zerostack Client SDK – the Unix-like library for building agents",
    "topics": [
@@ -11826,9 +12066,39 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "wondersky",
-   "comments": 14,
+   "comments": 44,
+   "discussion": {
+    "additions": [
+     "Commenters say the flaw lets an attacker send specially built email headers that the device runs as the root administrator account, the highest level of control. Root means full control of the system.",
+     "A separate Cisco bug in a related product uses static credentials, meaning fixed passwords built into the software, that let outside attackers log in. Commenters link this to a pattern of similar problems.",
+     "A commenter says the product relies heavily on Python, a programming language, rather than C, which is more prone to memory errors. This points to a different cause than the one many assumed."
+    ],
+    "comment_count": 44,
+    "comments_read": 24,
+    "disagreement": "One commenter argues that AI tools now find such bugs easily, so the state of software, not Cisco alone, is the main problem. Another says AI models often give up or need heavy prompting, so their results are less automatic than some assume.",
+    "links": [],
+    "main_view": "Most commenters treat the flaw as another serious failure for Cisco, pointing to several earlier root-level bugs in its email products. Many say the pattern suggests weak security practices, including hard-coded passwords.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Selon des commentateurs, la faille permet à un attaquant d'envoyer des en-têtes de courriel spécialement conçus, que l'appareil exécute avec le compte administrateur root, le plus haut niveau de contrôle. Root signifie le contrôle total du système.",
+      "Une autre faille de Cisco, dans un produit voisin, repose sur des identifiants statiques, c'est-à-dire des mots de passe fixes intégrés au logiciel. Ils permettent à des attaquants extérieurs de se connecter. Des commentateurs y voient une série de problèmes similaires.",
+      "Un commentateur indique que le produit s'appuie largement sur Python, un langage de programmation, plutôt que sur C, plus sujet aux erreurs de mémoire. La cause serait donc différente de celle que beaucoup supposaient."
+     ],
+     "disagreement": "Un commentateur affirme que les outils d'IA trouvent désormais facilement ce type de faille. Selon lui, le principal problème est l'état général des logiciels, pas Cisco seul. Un autre répond que les modèles d'IA abandonnent souvent ou exigent beaucoup de consignes. Leurs résultats seraient donc moins automatiques que certains ne le pensent.",
+     "links": [],
+     "main_view": "La plupart des commentateurs voient dans cette faille un nouvel échec grave pour Cisco. Ils rappellent plusieurs failles antérieures donnant un accès root dans ses produits de messagerie. Beaucoup estiment que cette répétition révèle des pratiques de sécurité faibles, dont des mots de passe codés en dur.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d411deb37cfe",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Cisco affirme que des pirates exploitent une faille de sa passerelle de sécurité e-mail",
      "links": [
@@ -11862,12 +12132,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50831338",
    "id": 50831338,
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 47,
+   "score": 98,
    "summary": {
     "article_type": "news",
     "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
@@ -11995,11 +12265,77 @@
    ],
    "url": "https://github.com/ShikeChen01/feather-browser"
   },
+  "50831582": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "nixass",
+   "comments": 11,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Los Angeles cache ses puits de pétrole derrière de faux bâtiments et des murs",
+     "links": [
+      {
+       "text": "derrick",
+       "title": "Derrick",
+       "url": "https://fr.wikipedia.org/wiki/Derrick"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des compagnies pétrolières extraient du brut de dizaines de puits à Los Angeles, sur des sites déguisés en bâtiments ou cachés derrière des murs, selon un article du magazine Los Angeles.",
+      "Le Packard Well Site, sur Pico, construit en 1967, ressemble à un immeuble de bureaux beige sans fenêtres. Il abrite 52 puits de pétrole et de gaz appartenant à Sentinel Peak Resources. Un derrick, la tour qui sert à forer et entretenir les puits, se déplace sur des rails entre les têtes de puits, à l'intérieur de cette structure sans toit.",
+      "La même entreprise exploite un site de 54 puits sur le côté ouest du centre commercial Beverly Center. Il puise dans les gisements de Salt Lake et de Beverly Hills et produit des dizaines de milliers de barils par an.",
+      "À Pico-Robertson, un quartier juif, Occidental Petroleum a déguisé un site de forage en synagogue en 1966. Reconstruit en 2001 et aujourd'hui propriété de Pacific Coast Energy, il compte 40 puits. Un derrick de 165 pieds au lycée Beverly Hills High, surnommé « Tour de l'espoir », a fermé en juillet 2017 après la faillite de son propriétaire, Venoco."
+     ],
+     "problems": [],
+     "source": "b504e3c864f5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831582",
+   "id": 50831582,
+   "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
+   "last_seen": 1796874221.1029956,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 27,
+   "summary": {
+    "article_type": "news",
+    "headline": "Los Angeles hides oil wells behind fake buildings and walls",
+    "links": [
+     {
+      "text": "derrick",
+      "title": "Derrick",
+      "url": "https://en.wikipedia.org/wiki/Derrick"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Oil companies pump crude from dozens of wells across Los Angeles from sites disguised as buildings or hidden behind walls, according to an article in Los Angeles magazine.",
+     "The Packard Well Site on Pico, built in 1967, looks like a windowless beige office building. It hides 52 oil and gas wells owned by Sentinel Peak Resources. A derrick, the tower used to drill and service wells, moves on tracks between well heads inside the roofless structure.",
+     "The same company runs a site with 54 wells on the western side of the Beverly Center mall. It taps the Salt Lake and Beverly Hills oil fields and produces tens of thousands of barrels a year.",
+     "In Pico-Robertson, a Jewish neighborhood, Occidental Petroleum disguised a drilling site as a synagogue in 1966. Rebuilt in 2001 and now owned by Pacific Coast Energy, it holds 40 wells. A 165-foot derrick at Beverly Hills High, called the \"Tower of Hope\", closed in July 2017 after its owner Venoco went bankrupt."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796862877,
+   "title": "Oil Wells Hidden in Plain Sight in L.A",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://lamag.com/technology/hidden-oil-wells/"
+  },
   "50831621": {
    "article_status": "full",
-   "best_rank": 26,
+   "best_rank": 21,
    "by": "odig",
-   "comments": 0,
+   "comments": 20,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -12026,12 +12362,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831621",
    "id": 50831621,
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 10,
+   "score": 64,
    "summary": {
     "article_type": "news",
     "headline": "Nvidia lists 11 risk warnings in delayed quarterly filing",
@@ -12062,13 +12398,92 @@
    ],
    "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
   },
+  "50831784": {
+   "article_status": "unavailable",
+   "best_rank": 24,
+   "by": "flood1980",
+   "comments": 3,
+   "fetch_attempts": 2,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50831784",
+   "id": 50831784,
+   "last_seen": 1796874221.1029956,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 16,
+   "time": 1796864214,
+   "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+   "topics": [
+    "security"
+   ],
+   "url": "https://canaryfile.com"
+  },
   "50831834": {
    "article_status": "full",
-   "best_rank": 30,
+   "best_rank": 20,
    "by": "elo2000",
-   "comments": 1,
+   "comments": 28,
+   "discussion": {
+    "additions": [
+     "Commenters note that a blood test for herpes simplex virus type 1 costs about $111 and that official health agencies do not recommend routine testing. Antibody tests are described as unreliable.",
+     "A commenter who says they read the JAMA paper on the valacyclovir trial suggests testing the drug earlier in life would have been more useful. That study would be hard to run, however.",
+     "Commenters say most people with herpes simplex virus type 1 never have visible symptoms. They also say cytomegalovirus, another common herpes virus, is rarely mentioned in the press."
+    ],
+    "comment_count": 28,
+    "comments_read": 23,
+    "disagreement": "One commenter argues there is a strong causal theory, saying herpes viruses lodge in the nervous system and flare up to speed dementia, which is well established for shingles. Another notes that a valacyclovir antiviral trial failed to slow early Alzheimer's, which may mean the trial came too late to help.",
+    "links": [
+     {
+      "label": "World Health Organization fact sheet on herpes simplex virus",
+      "url": "https://www.who.int/en/news-room/fact-sheets/detail/herpes-simplex-virus"
+     },
+     {
+      "label": "Columbia University news on the failed antiviral trial",
+      "url": "https://www.cuimc.columbia.edu/news/antiviral-treatment-fails-slow-early-stage-alzheimers"
+     },
+     {
+      "label": "Study on the accuracy of herpes antibody tests",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38687020/"
+     }
+    ],
+    "main_view": "Most commenters say the link between cold sore virus and Alzheimer's is weak and rests on observational studies, which can show association but not cause. Several point out that the reported risk is a relative increase, not a higher chance for any one person.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Des commentateurs indiquent qu'un test sanguin de dépistage du virus herpès simplex de type 1 coûte environ 111 dollars. Ils précisent que les autorités sanitaires officielles ne recommandent pas de dépistage systématique. Les tests d'anticorps sont décrits comme peu fiables.",
+      "Un commentateur, qui dit avoir lu l'article du JAMA sur l'essai de valaciclovir, estime qu'il aurait été plus utile de tester le médicament plus tôt dans la vie. Une telle étude serait toutefois difficile à mener.",
+      "Selon des commentateurs, la plupart des personnes porteuses du virus herpès simplex de type 1 n'ont jamais de symptômes visibles. Ils ajoutent que le cytomégalovirus, un autre virus de l'herpès courant, est rarement évoqué dans la presse."
+     ],
+     "disagreement": "Un commentateur affirme qu'il existe une théorie causale solide. Selon lui, les virus de l'herpès se logent dans le système nerveux et se réactivent, ce qui accélère la démence, un mécanisme bien établi pour le zona. Un autre rappelle qu'un essai de valaciclovir, un antiviral, n'a pas ralenti la maladie d'Alzheimer à un stade précoce. Cela pourrait signifier que le traitement est intervenu trop tard.",
+     "links": [
+      {
+       "label": "Fiche d'information de l'Organisation mondiale de la santé sur le virus herpès simplex",
+       "url": "https://www.who.int/en/news-room/fact-sheets/detail/herpes-simplex-virus"
+      },
+      {
+       "label": "Article de l'université Columbia sur l'échec de l'essai antiviral",
+       "url": "https://www.cuimc.columbia.edu/news/antiviral-treatment-fails-slow-early-stage-alzheimers"
+      },
+      {
+       "label": "Étude sur la fiabilité des tests d'anticorps contre l'herpès",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38687020/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent fragile le lien entre le virus de l'herpès labial et la maladie d'Alzheimer. Selon eux, il repose sur des études observationnelles, qui peuvent montrer une association mais pas une cause. Plusieurs soulignent que le risque rapporté est une hausse relative, et non une probabilité plus élevée pour chaque individu.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e6f6ff6fcf18",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Le virus de l'herpès labial associé à un risque accru d'Alzheimer, selon une analyse",
      "links": [
@@ -12108,12 +12523,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831834",
    "id": 50831834,
    "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 11,
+   "score": 71,
    "summary": {
     "article_type": "news",
     "headline": "Review links cold sore virus to higher Alzheimer's risk",
@@ -12160,9 +12575,9 @@
   },
   "50831882": {
    "article_status": "full",
-   "best_rank": 14,
+   "best_rank": 2,
    "by": "wondersky",
-   "comments": 0,
+   "comments": 11,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -12189,12 +12604,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "last_seen": 1796867011.5868933,
+   "last_seen": 1796874221.1029956,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 6,
+   "score": 73,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -12224,6 +12639,93 @@
     "programming"
    ],
    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+  },
+  "50832741": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "wondersky",
+   "comments": 9,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Meta publie un modèle d'IA unique pour cinq types d'enregistrements cérébraux",
+     "links": [
+      {
+       "text": "EEG",
+       "title": "Électroencéphalographie",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89lectroenc%C3%A9phalographie"
+      },
+      {
+       "text": "IRMf",
+       "title": "Imagerie par résonance magnétique fonctionnelle",
+       "url": "https://fr.wikipedia.org/wiki/Imagerie_par_r%C3%A9sonance_magn%C3%A9tique_fonctionnelle"
+      },
+      {
+       "text": "MEG",
+       "title": "Magnétoencéphalographie",
+       "url": "https://fr.wikipedia.org/wiki/Magn%C3%A9toenc%C3%A9phalographie"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs de Meta ont publié le Universal Brain Model, un modèle d'IA unique qui lit les enregistrements cérébraux issus de cinq types d'appareils, selon la page GitHub du projet.",
+      "Ces appareils sont l'EEG, qui enregistre l'activité électrique à travers le cuir chevelu, la MEG, l'EEG intracrânien, l'IRMf, qui suit le flux sanguin dans le cerveau, et la fNIRS. Chacun dispose de sa propre couche d'entrée, qui alimente un modèle commun. Celui-ci a été entraîné sur 113 000 heures d'enregistrements. Il devait compléter des parties masquées des signaux cérébraux et prédire ce que les personnes avaient vu ou entendu.",
+      "Selon l'équipe, le modèle se classe premier pour chaque appareil sur NeuralBench, une batterie de tests de 74 tâches et 60 modèles. Ses performances augmentent avec la taille du modèle et la puissance de calcul, affirme-t-elle.",
+      "Quatre tailles sont disponibles, de 1,6 million à 85 millions de paramètres, et une version de 308 millions est annoncée. Les versions publiées ont été entraînées sur une partie des données. Le code est sous licence MIT, et les poids sont réservés à un usage non commercial. Jean-Rémi King figure parmi les 31 auteurs cités."
+     ],
+     "problems": [],
+     "source": "15e88c006835",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50832741",
+   "id": 50832741,
+   "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
+   "last_seen": 1796874221.1029956,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 24,
+   "summary": {
+    "article_type": "release",
+    "headline": "Meta releases one AI model for five kinds of brain recordings",
+    "links": [
+     {
+      "text": "EEG",
+      "title": "Electroencephalography",
+      "url": "https://en.wikipedia.org/wiki/Electroencephalography"
+     },
+     {
+      "text": "fMRI",
+      "title": "Functional magnetic resonance imaging",
+      "url": "https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging"
+     },
+     {
+      "text": "MEG",
+      "title": "Magnetoencephalography",
+      "url": "https://en.wikipedia.org/wiki/Magnetoencephalography"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Meta researchers have released the Universal Brain Model, a single AI model that reads brain recordings from five types of devices, according to the project's GitHub page.",
+     "The devices are EEG, which records electrical activity through the scalp, MEG, intracranial EEG, fMRI, which tracks blood flow in the brain, and fNIRS. Each has its own input layer feeding one shared model. It was trained on 113,000 hours of recordings, by filling in hidden parts of brain signals and predicting what people saw or heard.",
+     "The team says the model ranks first for every device on NeuralBench, a test suite of 74 tasks and 60 models. Performance grows with model size and computing power, it says.",
+     "Four sizes are available, from 1.6 million to 85 million parameters, with a 308-million version coming. The released versions were trained on part of the data. The code is under the MIT license, and the weights are limited to non-commercial use. Jean-Rémi King is among 31 listed authors."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796870375,
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://github.com/facebookresearch/universal-brain"
   }
  },
  "today": {
@@ -12452,6 +12954,14 @@
      "en": "Low-income countries have just one mental health worker for every 100,000 people",
      "fr": "Les pays à faible revenu ne comptent qu'un professionnel de santé mentale pour 100 000 habitants"
     },
+    "history.headline": {
+     "en": "Navy secretary produced documents but withheld some at Doheny trial",
+     "fr": "Au procès Doheny, le secrétaire à la Marine produit des documents mais en garde certains"
+    },
+    "history.text": {
+     "en": "Navy Secretary Curtis Wilbur brought Navy Department papers to the conspiracy trial of oil magnate Doheny in Washington. He withheld a few documents judged too confidential to disclose. Under cross-examination by special prosecutor Owen J. Roberts lasting 5 hours and 15 minutes, the 70-year-old Doheny testified he had advanced former cabinet member Fall $5,000 before coming east for the trial. Defense counsel Frank J. Hogan planned to rest his case that afternoon. The case grew out of the Teapot Dome scandal over leases of naval oil reserves.",
+     "fr": "Le secrétaire à la Marine, Curtis Wilbur, a apporté des documents de son ministère au procès pour complot du magnat du pétrole Doheny, à Washington. Il a gardé quelques pièces jugées trop confidentielles pour être divulguées. Contre-interrogé pendant 5 heures et 15 minutes par le procureur spécial Owen J. Roberts, Doheny, 70 ans, a déclaré avoir avancé 5 000 dollars à l'ancien ministre Fall avant de venir dans l'Est pour le procès. L'avocat de la défense, Frank J. Hogan, comptait clore sa plaidoirie dans l'après-midi. L'affaire est née du scandale du Teapot Dome, lié à la concession de réserves pétrolières de la Marine."
+    },
     "nature.headline": {
      "en": "Eugnophomyia elegans",
      "fr": "Eugnophomyia elegans"
@@ -12459,6 +12969,18 @@
     "nature.text": {
      "en": "Eugnophomyia elegans is an insect, a member of the class Insecta. Insects are animals with six legs and a body in three parts. This species has no common English name. Its scientific name has two parts. Eugnophomyia is the genus, a group of closely related species, and elegans names the species itself.",
      "fr": "Eugnophomyia elegans est un insecte, membre de la classe des Insecta. Les insectes sont des animaux à six pattes, dont le corps se divise en trois parties. Cette espèce n'a pas de nom commun en anglais. Son nom scientifique compte deux parties. Eugnophomyia désigne le genre, un groupe d'espèces proches, et elegans désigne l'espèce elle-même."
+    },
+    "space.headline": {
+     "en": "Lights of boats and cities across Southeast Asia seen from orbit",
+     "fr": "Les lumières des bateaux et des villes d'Asie du Sud-Est vues depuis l'orbite"
+    },
+    "space.text": {
+     "en": "Colored lights from fishing boats and cities spread across Southeast Asia in a photograph taken from the International Space Station as it orbited Earth. The picture is a long exposure, meaning the camera's shutter stayed open for an extended time to gather more light. That technique lets faint lights on the ground at night appear in the image as the station passes overhead.",
+     "fr": "Des lumières colorées de bateaux de pêche et de villes s'étendent sur l'Asie du Sud-Est. La photographie a été prise depuis la Station spatiale internationale, en orbite autour de la Terre. Il s'agit d'une pose longue : l'obturateur de l'appareil est resté ouvert longtemps pour capter davantage de lumière. Cette technique permet de faire apparaître sur l'image les faibles lumières nocturnes au sol, pendant le passage de la station."
+    },
+    "space.title": {
+     "en": "A Colorful View from the International Space Station",
+     "fr": "Une vue colorée depuis la Station spatiale internationale"
     },
     "word.0.0": {
      "en": "Exactly, precisely, specifically.",
@@ -12471,7 +12993,9 @@
    },
    "note_tries": {
     "art": 1,
-    "nature": 1
+    "history": 1,
+    "nature": 1,
+    "space": 1
    },
    "sections": {
     "art": {
@@ -12529,6 +13053,19 @@
      ],
      "url": "https://lichess.org/training/DNaRN"
     },
+    "history": {
+     "date": "1926-12-10",
+     "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_goodman_ver02:data:sn83045462:00280659186:1926121001:0666/full/pct:25/0/default.jpg",
+     "note": {
+      "found": true,
+      "headline": "Navy secretary produced documents but withheld some at Doheny trial",
+      "text": "Navy Secretary Curtis Wilbur brought Navy Department papers to the conspiracy trial of oil magnate Doheny in Washington. He withheld a few documents judged too confidential to disclose. Under cross-examination by special prosecutor Owen J. Roberts lasting 5 hours and 15 minutes, the 70-year-old Doheny testified he had advanced former cabinet member Fall $5,000 before coming east for the trial. Defense counsel Frank J. Hogan planned to rest his case that afternoon. The case grew out of the Teapot Dome scandal over leases of naval oil reserves.",
+      "unchecked": false
+     },
+     "paper": "Evening star (Washington, D.C.)",
+     "text": "WEATHER. (IT. S. Weather Bureau Forecast Partly cloudy tonight; minimum temperature, 32 degrees; tomorrow' in creasing cloudiness, slightly warmer. Temperature—Highest, 37 at noon today; lowest, 32, at 5 a.m. today. Full report on page 9. Closing N.Y. Stocks and Bonds, Page 14 XT qa i7O Kntered as second class matter iNO. OV,liO. post office, Wasbinston, D. C. WILBUR, ON STAND WITH NAVY PAPERS, WITHHOLDS A FEW Confidential Documents Held Injurious to Public Inter est if Disclosed. DCHENY CASE TO REST LATE THIS AFTERNOON Oil Magnate, Cross-Examined, Tes tifies He Advanced Fall' $5,000 Recently. Answering a subpoena calling ufion him to .'produce certain wipers-and documents from the files of the Navy Department, Secretary Curtis P bur this afterrtoon brought to the rail*. Dohepy conspiracy trial a large num ber of official papers, except'a few which, were regarded as of such a confidential nature as to be injurious to the public interest. The subpoena had been .issued by Frank J. Hogan, chief defense coun sel, after he charged difficulty was en couhtdred in the Navy DeiKirtment in securing these documents. Among those produced were telegrams, cables and wireless messages sent by Admiral Alliert (Sleaves from the Asiatic Squad ron- between September 15, 1920, and March 31, 1921. The extremely con fidential message excluded had been similarly treated in another trial,” the Secretary said. Mr. Wilbur was the last prominent person who will testify as a defense witness for Mr. Doheny. Air. Hogan expects to rest his case this after noon. Indications at the courthouse were that attorneys for Fall will pre sent a very brief case, if at all, Mr. Fall himself declared this afternoon In answering a reporter’s question, that the procedure involving him per sonally would not be “a week, three days or two days.” Wilbur Leaves Stand. After Secretary Wilbur had veri fied Mr. Hogan’s statement that he had not produced certain dispatches from Admiral Gleaves, he left the stand and returned to the Navy De partment. Mr. Hogan made the announcement that he will rest Doheny’s case at the lunctx-o.i rect-ss and after his client had been cross-examined for 5 hours and 15 minutes by Owen J. Roberts, special Government prose cutor, during which he testified that prior to coming Fast from California for the trial he advanced Mr. Fall $5,000. Carefully going over the ground cov ered by Mr. Doheny yesterday after noon, Mr. Roberts brought out state-, ments from the witness that just priori to coming Fast for the trial he had i advanced Mr. Fall $5,000. Further es- 1 forts of the Government \\o inquire J Into transactions between the two aft er Fall left the cabinet were blocked, temporarily at least, by Attorney Frank J. Hogan, chief defense counsel, i Justice lloehling reserving his rulings i on the questions. Government counsel also elicited from j Mr. Doheny the willing admission thatj his letter of November 28, 1921, to j Secretary Fall, containing an esti mate of cost to construct the Pearl Harbor project, was a suggestion that the Pan-American Petroleum and Transport Co. was prepared to \"do this work for the Government at this cost.” I Appealed to Patriotism. Mr. Doheny even amplified this with j the statement, \"We were in line to j bid for the work, when the bids were invited.” Several days later Rear Ad- miral J. K. Robison, then chief of the I Bureau of Engineering and special representative of Secretary of the j Navy Denby, made the appeal to Mr. Doheny’s patriotism, which he de-> scribed on the stand yesterday and i which, he testified, was the determin-1 ing factor in his company’s under- j taking the task. The nature of Mr. Roberts’ cross examination of the 70-year-old witness was in marked contrast to the meth-j ods he heretofore has adopted toward defense witnesses. Instead of the rapid-fire, thundering, sarcastic and piercing interrogations lie has hurled at former Secretary Denby, Capt. Robison, Dr. H. Foster Bain and others. Mr. Roberts employed a mild, quiet voice, showing great considera tion for the physical condition of the witness. Once or twice the proceed ings were momentarily halted while a deputy United States marshal con veyed some medicine and a glass of water to the witness. Doheny Appears Refreshed. Appearing much refreshed after his ordeal of four hours on the witness stand yesterday, Mr. Doheny subject ed himself to cross-examination by Mr. Roberts when court reconvened at 9:30 o’clock. Just before the 70- year-old defendant took the stand Mr. Hogan patted him reassuringly on the back. Mr. Doheny was still wearing his arm in the sling. When he sat down in the witness chair the bailiff placed a small white cushion so that he could rest his arm more comfortably. The bland and comparatively easy manner with which Mr. Roi>erts be gan his examination seemed to cause a flutter of surprise in court. Specta tors had expected to see him launch Impetuously into the examination, breaking down the defense with a rapid fire of questions such as he directed at Captain J. K. Robison, Dr. H. Foster Rain and Assistant Sec retary of the Interior Finney, who were put under a merciless grilling. Mr. Roberts' manner was smooth and easy, his questions directed politely and almost with a tinge of sympathy for the ailing defendant. Explains Companies’ Financing. The Government counsel, before going into the subject of the SIOO,OOO loan to Fall, drew from the witness testimony relative to the financing of the defendant’s two companies, the extent of oil drilling by the California company prior to 1921 and its early acquisitions in the naval reserves. Before the contract and lease of De cember 11. 1922, Roberts asked the witness what estimates he had made involving expenditures in return. Mr. Doheny explained that he had made no estimates. “But your lease of December 11 tras a business proposition with an Idea of profit?” Mr. Roberts asked. “Yes,” replied Doheny. Mr Dohenv explained later that he had not calculated the differences In royalty rates paid by the Standard on rage 6, Column 1.) I DAWES DIVIDES NOBEL AWARD; ELIHU ROOT GETS WILSON PRIZE Plan Putting Germany Back on Feet and World Court Work Honored. I Austen Chamberlain, Briand and Stresemann Also on Norwegian List. By the Associated Press. OSLO, Norway, December 10. The Nobel peace prize for 1925 has I been awarded to Charles G. Dawes, I Vice President of the United States, and Sir Austen Chamberlain, British secretary of foreign affairs. This an nouncement was made today at a meeting, of the, Nobel Institute .by Prof.\" Stang. V It w’as -alsor-annmjncejd that- the 1926 peace-■ prize had- been awarded to .Aristitie Briand, French -.minister of foreign-affairs,, atid .to Dr„-Gustav I Stresfefiiahn, .*G6rrnari£’S foreign thin jSter. King Haakorr,\"Cr*ftwn lb-ince Olaf. representatives-of »the Storthing,* the government and-the diplomatic--corps .and. othfer prominent 'persons were', present. Europe’s Plight 'DtWrtbt'd: Dr. Fritjof Nansen, in a speech, recalled the. feelittg' of helplessness’ of Europe during the-post-war days. He said the. first-light shed, on the darkness.'was l# thfe? adoption of tffe Dawes plan, which permitted Ger many to rehabilitate her finances and commence payment of reparations. The United States, he said, stretch ed a helping hand when the darkness was thickest. The Americans recog nized their duty to assist Europe in j her reconstruction. The idea of Sec- i retary of State Hughes in December, 1922, to appoint a commission of ex perts to inquire into Germany’s abil ity to pay reparations had culminated in the adoption of the Dawes plan. This had been of the greatest im portance to Germany, the allies and the whole of Europe and also the United States. It was an important condition. Dr. Nansen added, to the policy of peace which led to the Locarno conference, the outcome of which was the Rhine pact and four arbitration treaties. If the peoples of Europe would only remember the bestial horr",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-10/ed-1/?sp=1"
+    },
     "nature": {
      "common": "",
      "credit": "(c) dombaker, some rights reserved (CC BY-NC)",
@@ -12547,6 +13084,20 @@
      "url": "https://www.inaturalist.org/observations/415392018",
      "wiki_extract": "",
      "wikipedia": ""
+    },
+    "space": {
+     "credit": "NASA",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
+     "note": {
+      "found": true,
+      "headline": "Lights of boats and cities across Southeast Asia seen from orbit",
+      "text": "Colored lights from fishing boats and cities spread across Southeast Asia in a photograph taken from the International Space Station as it orbited Earth. The picture is a long exposure, meaning the camera's shutter stayed open for an extended time to gather more light. That technique lets faint lights on the ground at night appear in the image as the station passes overhead.",
+      "unchecked": false
+     },
+     "source": "iotd",
+     "text": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+     "title": "A Colorful View from the International Space Station",
+     "url": "https://www.nasa.gov/image-detail/iss075e0292191/"
     },
     "word": {
      "senses": [
