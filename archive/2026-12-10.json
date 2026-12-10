@@ -374,9 +374,9 @@
   },
   "50792353": {
    "article_status": "full",
-   "best_rank": 16,
+   "best_rank": 15,
    "by": "girish_r",
-   "comments": 2,
+   "comments": 5,
    "fr": {
     "summary": {
      "headline": "À Stanford, des fils de puce minuscules conduisent mieux à mesure qu'ils rétrécissent",
@@ -407,7 +407,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50792353",
    "id": 50792353,
    "image": "https://spectrum.ieee.org/media-library/microscope-image-of-two-pieces-on-a-computer-chip-that-are-connected-by-a-very-thin-wire.jpg?id=68829582&width=1200&height=600&coordinates=0%2C207%2C0%2C273",
-   "score": 7,
+   "score": 32,
    "summary": {
     "article_type": "news",
     "headline": "Stanford team makes tiny chip wires that conduct better as they shrink",
@@ -518,7 +518,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "northlondoner",
-   "comments": 13,
+   "comments": 17,
    "fr": {
     "summary": {
      "headline": "NATS .NET 3 ajoute le traçage et la prise en charge de .NET 10",
@@ -554,7 +554,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50797314",
    "id": 50797314,
    "image": "https://opengraph.githubassets.com/1/nats-io/nats.net",
-   "score": 41,
+   "score": 54,
    "summary": {
     "article_type": "release",
     "headline": "NATS .NET version 3 adds tracing and .NET 10 support",
@@ -598,7 +598,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "ishikawa",
-   "comments": 61,
+   "comments": 82,
    "discussion": {
     "additions": [
      "A commenter who says they measured their own Pi 5 found 150 mW in suspend. They say results vary between chips, and that newer chip revisions may differ.",
@@ -689,7 +689,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50798046",
    "id": 50798046,
-   "score": 160,
+   "score": 205,
    "summary": {
     "article_type": "release",
     "headline": "Raspberry Pi 5 gains a preview of suspend to RAM",
@@ -815,7 +815,7 @@
    "article_status": "full",
    "best_rank": 18,
    "by": "burntcaramel",
-   "comments": 2,
+   "comments": 5,
    "fr": {
     "summary": {
      "headline": "Dan Abramov explique comment le langage Lean traite les preuves comme des valeurs",
@@ -846,7 +846,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50803339",
    "id": 50803339,
    "image": "https://overreacted.io/beyond-booleans/opengraph-image?5b0b970dfd19bb8c",
-   "score": 18,
+   "score": 33,
    "summary": {
     "article_type": "opinion",
     "headline": "Dan Abramov explains how the Lean language treats proofs as values",
@@ -1148,7 +1148,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "LaurensBER",
-   "comments": 85,
+   "comments": 97,
    "discussion": {
     "additions": [
      "A commenter who says they work on Linux memory handling reports that a common memory breakdown in a popular chart does not add up, with an error near 2 GB. Another commenter reaches a similar conclusion, saying the numbers in standard tools are hard to reconcile.",
@@ -1245,7 +1245,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807851",
    "id": 50807851,
    "image": "https://blog.bosscher.ch/nano.png",
-   "score": 281,
+   "score": 310,
    "summary": {
     "article_type": "opinion",
     "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
@@ -1459,66 +1459,128 @@
    ],
    "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg"
   },
+  "50814585": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "mzajc",
+   "comments": 17,
+   "fr": {
+    "summary": {
+     "headline": "OpenWrt réduit la durée du suivi de sécurité de ses versions stables",
+     "links": [
+      {
+       "text": "OpenWrt",
+       "title": "OpenWrt",
+       "url": "https://fr.wikipedia.org/wiki/OpenWrt"
+      },
+      {
+       "text": "CVE",
+       "title": "Common Vulnerabilities and Exposures",
+       "url": "https://fr.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenWrt, un logiciel libre qui remplace le système d'origine des routeurs domestiques, ne prendra désormais en charge chaque version stable que jusqu'à la sortie de la suivante, a annoncé le projet le 8 décembre.",
+      "Jusqu'ici, chaque version majeure recevait des correctifs de sécurité pendant au moins un an, ou pendant six mois après la version suivante, selon l'échéance la plus tardive. Le projet maintiendra désormais sa branche de développement principale et une seule série stable à la fois.",
+      "La version 25.12 est la version prise en charge. Elle devrait recevoir des correctifs jusqu'à l'arrivée de sa remplaçante, attendue en février 2027. La version 24.10 est arrivée en fin de vie en septembre 2026. Une dernière version 24.10.9 est prévue d'ici deux semaines, mais elle ne corrigera pas tous les bogues connus. Les utilisateurs de la 24.10 ou de versions plus anciennes doivent faire la mise à jour, selon le projet.",
+      "Selon le projet, ses versions sont gérées par un petit groupe de bénévoles sur leur temps libre. Il cessera aussi de tenir une liste d'avis de sécurité sur son wiki. Il souligne que de nombreux correctifs ne reçoivent jamais de CVE, un numéro d'identification public attribué à une faille de sécurité."
+     ],
+     "problems": [],
+     "source": "c90fe631a45d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50814585",
+   "id": 50814585,
+   "score": 59,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenWrt shortens security support for its stable releases",
+    "links": [
+     {
+      "text": "OpenWrt",
+      "title": "OpenWrt",
+      "url": "https://en.wikipedia.org/wiki/OpenWrt"
+     },
+     {
+      "text": "CVE",
+      "title": "Common Vulnerabilities and Exposures",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenWrt, free software that replaces the factory system on home routers, will now support each stable release only until the next one comes out, the project announced on December 8.",
+     "Under the old policy, each major release got security fixes for at least one year, or six months after the next release, whichever was later. The project will now maintain its main development branch and one stable series at a time.",
+     "Version 25.12 is the supported release and should get fixes until its successor, expected in February 2027. Version 24.10 reached end of life in September 2026. A final 24.10.9 release is planned within two weeks but will not fix all known bugs. Users of 24.10 or older should upgrade, the project says.",
+     "The project says its releases are managed by a small group of volunteers in their spare time. It will also stop keeping a security advisories list on its wiki and notes that many fixes never receive a CVE, a public ID number for a security flaw."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796763974,
+   "title": "OpenWrt: Changes to the Security Support Policy",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html"
+  },
   "50817238": {
    "article_status": "full",
    "best_rank": 3,
    "by": "toomuchtodo",
-   "comments": 104,
+   "comments": 118,
    "discussion": {
     "additions": [
-     "A commenter notes that Vevo was a joint venture of three major record companies, with Warner Music joining later. The commenter says they had long suspected a link to Sony.",
-     "A commenter says Vevo's revenue mostly comes from YouTube ads, and most of that money is paid out to artists. Another says the company's reported profit can depend on how stakeholders agree to account for it.",
-     "A commenter says that AI-generated music videos often carry the Vevo logo, possibly to lend them credibility. Another suggests the uploaders are testing how quickly viewers click away."
+     "Vevo was launched in 2009 as a joint venture between YouTube's parent company Google and three major record labels, Universal, Sony and EMI. Warner joined in 2016 to license its premium videos.",
+     "A commenter who says they know the industry says labels once lacked the staff to manage video uploads, so Vevo filled that gap. Labels now handle that work themselves, the commenter says.",
+     "A lawsuit by the band The Cranberries claims Vevo was used to route income away from songwriters, according to one commenter who linked to a music industry news site."
     ],
-    "comment_count": 36,
-    "comments_read": 28,
-    "disagreement": "One commenter argues that because Vevo's share of YouTube ad revenue is predictable, a sustainable business should have been possible. Another replies that a small share of a low-margin business is still low-margin.",
+    "comment_count": 118,
+    "comments_read": 58,
+    "disagreement": "One commenter argues that the company's problem was simple economics: its share of YouTube ad income was small, so its margins were thin. Another says labels could now do the work themselves, so Vevo was no longer needed.",
     "links": [
      {
-      "label": "Archived 1999 Vevo homepage, showing its early AlphaWorld-style virtual world",
-      "url": "https://web.archive.org/web/19990507032945/http://vevo.com/"
-     },
-     {
-      "label": "Wikipedia article on Vevo",
+      "label": "Wikipedia entry on Vevo",
       "url": "https://en.wikipedia.org/wiki/Vevo"
      },
      {
-      "label": "Vevo corporate website",
-      "url": "https://www.hq.vevo.com/"
+      "label": "Report on the Cranberries lawsuit against Universal and Vevo",
+      "url": "https://completemusicupdate.com/universal-uses-vevo-and-unfair-international-deductions-and-to-the-detriment-of-artists-alleges-lawsuit-filed-by-the-cranberries/"
      }
     ],
-    "main_view": "Most commenters are glad to see Vevo go and say the company was always a mystery to them. Many describe it as a middleman that took a cut between artists and YouTube.",
+    "main_view": "Most commenters say Vevo was a middleman that never made clear what it did. Many say its shutdown is no loss, and that it squeezed artists and labels while adding little value.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur rappelle que Vevo était une coentreprise de trois grandes maisons de disques, rejointes plus tard par Warner Music. Il dit avoir longtemps soupçonné un lien avec Sony.",
-      "Un commentateur affirme que les recettes de Vevo proviennent surtout des publicités sur YouTube, et que la plus grande partie de cet argent est reversée aux artistes. Un autre dit que le bénéfice déclaré de l'entreprise peut dépendre de la façon dont les parties prenantes conviennent de le comptabiliser.",
-      "Un commentateur indique que des clips musicaux générés par intelligence artificielle portent souvent le logo de Vevo, peut-être pour paraître crédibles. Un autre suggère que leurs auteurs testent la rapidité avec laquelle les spectateurs quittent la vidéo."
+      "Vevo a été lancé en 2009. Il s'agissait d'une coentreprise entre Google, maison mère de YouTube, et trois grandes maisons de disques, Universal, Sony et EMI. Warner l'a rejointe en 2016 pour céder les droits de ses vidéos haut de gamme.",
+      "Un commentateur qui dit connaître le secteur explique que les maisons de disques manquaient autrefois de personnel pour gérer la mise en ligne des vidéos. Vevo comblait ce manque. Selon lui, les maisons de disques assurent désormais ce travail elles-mêmes.",
+      "Une plainte déposée par le groupe The Cranberries affirme que Vevo a servi à détourner des revenus au détriment des auteurs-compositeurs, selon un commentateur qui renvoie à un site d'actualité de l'industrie musicale."
      ],
-     "disagreement": "Un commentateur estime qu'une activité viable aurait dû être possible, puisque la part de Vevo dans les recettes publicitaires de YouTube est prévisible. Un autre lui répond qu'une petite part d'une activité à faible marge reste une activité à faible marge.",
+     "disagreement": "Un commentateur affirme que le problème de l'entreprise relevait d'une simple question économique : sa part des revenus publicitaires de YouTube était faible, et ses marges étaient donc minces. Un autre estime que les maisons de disques peuvent désormais faire ce travail elles-mêmes, ce qui rendait Vevo inutile.",
      "links": [
       {
-       "label": "Page d'accueil de Vevo archivée en 1999, montrant son premier monde virtuel inspiré d'AlphaWorld",
-       "url": "https://web.archive.org/web/19990507032945/http://vevo.com/"
-      },
-      {
-       "label": "Article de Wikipédia consacré à Vevo",
+       "label": "Article de Wikipédia sur Vevo",
        "url": "https://en.wikipedia.org/wiki/Vevo"
       },
       {
-       "label": "Site institutionnel de Vevo",
-       "url": "https://www.hq.vevo.com/"
+       "label": "Article sur la plainte des Cranberries contre Universal et Vevo",
+       "url": "https://completemusicupdate.com/universal-uses-vevo-and-unfair-international-deductions-and-to-the-detriment-of-artists-alleges-lawsuit-filed-by-the-cranberries/"
       }
      ],
-     "main_view": "La plupart des commentateurs se réjouissent de la disparition de Vevo et disent que l'entreprise est toujours restée un mystère pour eux. Beaucoup la décrivent comme un intermédiaire qui prélevait sa part entre les artistes et YouTube.",
+     "main_view": "La plupart des commentateurs estiment que Vevo était un intermédiaire qui n'a jamais clairement expliqué son rôle. Beaucoup jugent que sa fermeture n'est pas une perte. Selon eux, l'entreprise pressurait les artistes et les maisons de disques sans apporter grand-chose.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "f039c95ad3cf",
+     "source": "80c4e3b6d7e1",
      "unchecked": false
     },
     "summary": {
@@ -1539,7 +1601,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50817238",
    "id": 50817238,
    "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
-   "score": 214,
+   "score": 234,
    "summary": {
     "article_type": "news",
     "headline": "Vevo will shut down, but its music videos stay on YouTube",
@@ -1710,7 +1772,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "mooreds",
-   "comments": 46,
+   "comments": 73,
    "discussion": {
     "additions": [
      "A commenter explains that the ending of a generic name shows the drug type. For example, names ending in -mab are monoclonal antibodies, and names ending in -pril are ACE inhibitors.",
@@ -1786,7 +1848,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50821619",
    "id": 50821619,
    "image": "https://ca-times.brightspotcdn.com/dims4/default/5688b60/2147483647/strip/true/crop/2700x1418+0+191/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd9%2Fb4%2F460a388f4ad295c6993fe1f6c0c4%2Fla-fi-generic-drugs-1.jpg",
-   "score": 122,
+   "score": 178,
    "summary": {
     "article_type": "news",
     "headline": "Two women in Chicago name most new generic drugs",
@@ -1946,6 +2008,102 @@
     "hardware"
    ],
    "url": "https://arxiv.org/abs/2612.13694"
+  },
+  "50822096": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "RobotToaster",
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter says the museum has reported its leak count, and the thread jokes that the count was a large task.",
+     "A commenter who says they once did a project at a US Army base, Fort Hood, says the military is not good at maintaining its buildings. Another commenter notes that Fort Hood is in the United States, not the UK, so that point does not apply to this museum.",
+     "Commenters note the museum is in the UK, where rain is common, and that the article's location was hard to find."
+    ],
+    "comment_count": 22,
+    "comments_read": 20,
+    "disagreement": "One commenter argues the museum's problems say little about the wider military, while another says poor upkeep of facilities reflects the state of the armed forces as a whole.",
+    "links": [
+     {
+      "label": "Wikipedia page on The Tank Museum, which is also known as the Bovington Tank Museum",
+      "url": "https://en.wikipedia.org/wiki/The_Tank_Museum"
+     },
+     {
+      "label": "American Heritage Museum, a US tank museum that is still open and offers tank rides",
+      "url": "https://www.americanheritagemuseum.org/tank-driving-experiences-and-tank-rides/"
+     }
+    ],
+    "main_view": "Most commenters treat the story as a joke about the leaks and the tank puns. Several use it to say the museum's roof and building upkeep is poor.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur indique que le musée a publié le nombre de ses fuites. Les participants plaisantent sur l'ampleur de la tâche qu'a représentée ce décompte.",
+      "Un commentateur, qui dit avoir mené un projet sur une base de l'armée américaine, Fort Hood, affirme que l'armée entretient mal ses bâtiments. Un autre fait remarquer que Fort Hood se trouve aux États-Unis et non au Royaume-Uni, et que l'argument ne vaut donc pas pour ce musée.",
+      "Des commentateurs rappellent que le musée se trouve au Royaume-Uni, où il pleut souvent. Ils notent aussi que l'article ne permettait pas de trouver facilement où il est situé."
+     ],
+     "disagreement": "Un commentateur estime que les problèmes du musée en disent peu sur l'armée en général. Un autre juge au contraire que le mauvais entretien des installations reflète l'état de l'ensemble des forces armées.",
+     "links": [
+      {
+       "label": "Page Wikipédia consacrée au Tank Museum, aussi appelé Bovington Tank Museum",
+       "url": "https://en.wikipedia.org/wiki/The_Tank_Museum"
+      },
+      {
+       "label": "American Heritage Museum, un musée américain des chars toujours ouvert, qui propose des promenades en char",
+       "url": "https://www.americanheritagemuseum.org/tank-driving-experiences-and-tank-rides/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs prennent l'affaire sur le ton de la plaisanterie, entre fuites d'eau et jeux de mots sur les chars. Plusieurs y voient la preuve d'un mauvais entretien de la toiture et du bâtiment du musée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "6ddf3e5fe343",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le Tank Museum ferme pour une durée indéterminée après avoir recensé 264 fuites",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le Tank Museum de Bovington a fermé jusqu'à nouvel ordre après avoir recensé 264 fuites réparties sur 154 endroits de son bâtiment.",
+      "Le musée est fermé au public depuis le 1er décembre. Ce jour-là, l'eau a atteint les installations électriques et rendu certaines parties du bâtiment dangereuses. Au moins 28 fuites laissent couler de l'eau sur des pièces de sa collection, qui compte plus de 300 véhicules.",
+      "Le musée ne peut pas réparer les fuites lui-même. Le bâtiment appartient au ministère de la Défense et il est géré par la Defence Infrastructure Organisation (DIO). Le musée dénonce « des années de négligence et une mauvaise gestion des installations » de la part de la DIO. Il affirme n'avoir vu aucun plan pour traiter les risques de sécurité. Certaines visites scolaires pourraient encore avoir lieu.",
+      "Selon un porte-parole du ministère de la Défense, des prestataires se sont rendus sur place le 3 décembre et le musée a été informé qu'il pouvait rouvrir en toute sécurité, avec des restrictions. La collection comprend le Tiger 131, un char allemand capturé, et Little Willie, le plus ancien prototype de char conservé, datant de 1915."
+     ],
+     "problems": [],
+     "source": "30bea761dc84",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50822096",
+   "id": 50822096,
+   "image": "https://www.forcesnews.com/sites/default/files/styles/cover_image/public/04122026%20The%20Churchill%20AVRE%20was%20a%20Royal%20Engineers%20assault%20vehicle%20-%20and%20now%20The%20Tank%20Museum%20wants%20the%20MOD%20to%20launch%20an%20assault%20on%20the%20264%20leaks%20that%20have%20forced%20it%20to%20close%20CREDIT%20BFBS_0.jpg?itok=W_MkPott",
+   "score": 11,
+   "summary": {
+    "article_type": "news",
+    "headline": "Tank Museum closes indefinitely after logging 264 leaks",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Tank Museum in Bovington has closed until further notice after recording 264 leaks across 154 locations in its building.",
+     "The museum has been shut to visitors since 1 December, when water reached electrical systems and made parts of the building unsafe. At least 28 leaks are letting water onto items in its collection of more than 300 vehicles.",
+     "The museum cannot fix the leaks itself. The building belongs to the Ministry of Defence and is managed by the Defence Infrastructure Organisation (DIO). The museum blames \"years of neglect and poor facilities management\" by DIO and says it has seen no plan to deal with the safety risks. Some school visits may still go ahead.",
+     "A Ministry of Defence spokesperson says contractors visited on 3 December and that the museum has been told it can safely reopen with restrictions. The collection includes Tiger 131, a captured German tank, and Little Willie, the oldest surviving tank prototype, from 1915."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796821469,
+   "title": "Tank Museum now closed as water pours in from 264 separate leaks",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.forcesnews.com/technology/land-vehicles/tank-museum-now-closed-until-further-notice-water-pours-264-separate-leaks"
   },
   "50822139": {
    "article_status": "unavailable",
@@ -3901,7 +4059,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 264,
+   "comments": 282,
    "discussion": {
     "additions": [
      "The author says he built Olo mainly for himself, and he uses AI coding agents to fix bugs and add features. He says it is his daily desktop.",
@@ -3996,7 +4154,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "score": 540,
+   "score": 564,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -4712,7 +4870,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "zdw",
-   "comments": 29,
+   "comments": 56,
    "discussion": {
     "additions": [
      "A commenter who says they work on a compiler notes that their tool adds a check for the FMA feature inside the level 2 code path. Many level 2 chips have FMA, a fused multiply-add instruction.",
@@ -4801,7 +4959,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831660",
    "id": 50831660,
    "image": "https://lemire.me/blog/wp-content/uploads/2026/12/x86-levels-cover-1024x538.jpg",
-   "score": 54,
+   "score": 85,
    "summary": {
     "article_type": "opinion",
     "headline": "Daniel Lemire says x86-64 processor levels leave out common instructions",
@@ -5360,7 +5518,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "jeswin",
-   "comments": 148,
+   "comments": 166,
    "discussion": {
     "additions": [
      "A commenter who says they tested it on a recent Android phone reports slow first boot and some graphics glitches, but says it is usable.",
@@ -5441,7 +5599,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833569",
    "id": 50833569,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
-   "score": 447,
+   "score": 480,
    "summary": {
     "article_type": "release",
     "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
@@ -5707,7 +5865,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "romania1",
-   "comments": 57,
+   "comments": 67,
    "discussion": {
     "additions": [
      "A commenter says Google still supports controlling these devices through the Google Home app, so they are not end-of-life for that purpose.",
@@ -5799,7 +5957,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835309",
    "id": 50835309,
    "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
-   "score": 160,
+   "score": 179,
    "summary": {
     "article_type": "tutorial",
     "headline": "Blogger installs OpenWrt on five locked Google WiFi routers with a $7 cable",
@@ -6068,7 +6226,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "tee-es-gee",
-   "comments": 18,
+   "comments": 20,
    "fr": {
     "summary": {
      "headline": "ClickHouse propose Postgres sans perte de données avec un seul serveur de secours",
@@ -6104,7 +6262,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835970",
    "id": 50835970,
    "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2FWhy_Postgres_synchronous_replication_doesn_t_have_to_cost_3x_e39a5dc1f2.png&w=1200&h=630&q=75",
-   "score": 81,
+   "score": 96,
    "summary": {
     "article_type": "release",
     "headline": "ClickHouse offers zero-data-loss Postgres with one standby instead of two",
@@ -6150,62 +6308,62 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "janee",
-   "comments": 494,
+   "comments": 567,
    "discussion": {
     "additions": [
-     "DNS is the system that turns website names into addresses. A commenter who says they know DNS well says country-specific blocking is hard to build because resolvers cannot reliably tell where a user is.",
-     "A commenter says Spain's court-ordered IP blocks during football matches have also caused outages for unrelated Cloudflare sites.",
-     "A commenter says the French court order also forced the EU-funded DNS4EU service to block the same sites, applied globally."
+     "A commenter who says they have worked on DNS systems says country-specific blocking is harder to build than Cloudflare's withdrawal, and argues it cannot be done cleanly.",
+     "Under the order, Cloudflare must accept block lists from the rights holder, DAZN, and disable the blocked names shortly before matches, according to a legal report one commenter links.",
+     "A commenter says Spain has blocked large parts of Cloudflare during football matches in the past, and that Cloudflare blames those blocks on Spanish authorities."
     ],
-    "comment_count": 165,
-    "comments_read": 108,
-    "disagreement": "One commenter argues Cloudflare is protecting its own business, since it earns money from pirate sites that use its network, and says it is not fighting for internet freedom. Another says the blame belongs as much to US and UK companies like DAZN as to European courts.",
+    "comment_count": 567,
+    "comments_read": 220,
+    "disagreement": "Several commenters say the technical objections are overstated. They argue Cloudflare could filter by country or redirect users, and that Cloudflare chose to withdraw for business or political reasons. Others argue a DNS provider should not be held responsible for pirate sites it does not host or register.",
     "links": [
      {
-      "label": "TorrentFreak report on DNS4EU being ordered to block pirate sites",
+      "label": "Legal report on the Brussels order and its block-list terms",
+      "url": "https://lawyerd.net/news/brussels-dns-blocking-dazn-google-cloudflare-opendns/"
+     },
+     {
+      "label": "Report on the EU-funded DNS4EU service blocking pirate sites",
       "url": "https://torrentfreak.com/eu-funded-dns-provider-must-block-pirate-sites-french-court-rules/"
      },
      {
-      "label": "DNS4EU, an EU-funded public DNS service suggested as an alternative",
-      "url": "https://joindns4.eu"
-     },
-     {
-      "label": "Wikipedia article on EDNS Client Subnet, a way resolvers learn client location",
+      "label": "Explanation of EDNS Client Subnet, a way resolvers learn client location",
       "url": "https://en.wikipedia.org/wiki/EDNS_Client_Subnet"
      }
     ],
-    "main_view": "Most commenters see the withdrawal as a bad result of court orders that force DNS providers to block pirate sports streams. Many blame Belgian and EU courts and the sports companies that asked for the blocks. Several say the blocking is easy to get around and will mostly hurt ordinary users.",
+    "main_view": "Most commenters criticize the Belgian court order and say it is a poor way to stop sports piracy. Many say blocking at the DNS level, the system that turns website names into addresses, breaks internet access for people who did nothing wrong.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Le DNS est le système qui convertit les noms de sites web en adresses. Un commentateur, qui dit bien connaître le DNS, affirme qu'un blocage par pays est difficile à mettre en place. Selon lui, les résolveurs ne peuvent pas déterminer de manière fiable où se trouve un utilisateur.",
-      "Selon un commentateur, les blocages d'adresses IP ordonnés par la justice espagnole pendant les matchs de football ont aussi provoqué des pannes sur des sites Cloudflare sans rapport.",
-      "Un commentateur affirme que la décision de justice française a aussi obligé DNS4EU, un service financé par l'Union européenne, à bloquer les mêmes sites, avec une application mondiale."
+      "Un commentateur, qui dit avoir travaillé sur des systèmes DNS, affirme qu'un blocage pays par pays est plus difficile à mettre en place qu'un retrait de Cloudflare. Selon lui, il est impossible de le faire proprement.",
+      "La décision oblige Cloudflare à accepter les listes de blocage de l'ayant droit, DAZN, et à désactiver les noms visés peu avant les matchs, selon un compte rendu juridique cité par un commentateur.",
+      "Un commentateur rappelle que l'Espagne a déjà bloqué de larges pans de Cloudflare pendant des matchs de football. Cloudflare attribue ces blocages aux autorités espagnoles, ajoute-t-il."
      ],
-     "disagreement": "Un commentateur estime que Cloudflare protège ses propres intérêts commerciaux, puisqu'elle gagne de l'argent grâce aux sites pirates qui utilisent son réseau. Selon lui, l'entreprise ne se bat pas pour la liberté d'internet. Un autre juge que la responsabilité revient autant aux entreprises américaines et britanniques comme DAZN qu'aux tribunaux européens.",
+     "disagreement": "Plusieurs commentateurs jugent les objections techniques exagérées. Ils affirment que Cloudflare pourrait filtrer par pays ou rediriger les utilisateurs, et que l'entreprise a choisi de se retirer pour des raisons commerciales ou politiques. D'autres estiment qu'un fournisseur de DNS ne devrait pas être tenu responsable de sites pirates qu'il n'héberge pas et n'enregistre pas.",
      "links": [
       {
-       "label": "Article de TorrentFreak sur l'obligation faite à DNS4EU de bloquer des sites pirates",
+       "label": "Compte rendu juridique sur la décision de Bruxelles et ses listes de blocage",
+       "url": "https://lawyerd.net/news/brussels-dns-blocking-dazn-google-cloudflare-opendns/"
+      },
+      {
+       "label": "Article sur le blocage de sites pirates par DNS4EU, un service financé par l'UE",
        "url": "https://torrentfreak.com/eu-funded-dns-provider-must-block-pirate-sites-french-court-rules/"
       },
       {
-       "label": "DNS4EU, un service DNS public financé par l'Union européenne, proposé comme solution de rechange",
-       "url": "https://joindns4.eu"
-      },
-      {
-       "label": "Article de Wikipédia sur EDNS Client Subnet, un moyen pour les résolveurs de connaître la localisation des utilisateurs",
+       "label": "Explication d'EDNS Client Subnet, un moyen pour les résolveurs de connaître la localisation des clients",
        "url": "https://en.wikipedia.org/wiki/EDNS_Client_Subnet"
       }
      ],
-     "main_view": "La plupart des commentateurs voient dans ce retrait une conséquence fâcheuse des décisions de justice qui obligent les fournisseurs de DNS à bloquer les retransmissions sportives pirates. Beaucoup mettent en cause les tribunaux belges et européens, ainsi que les entreprises sportives qui ont demandé ces blocages. Plusieurs estiment que le blocage est facile à contourner et qu'il pénalisera surtout les utilisateurs ordinaires.",
+     "main_view": "La plupart des commentateurs critiquent la décision du tribunal belge. Selon eux, c'est un mauvais moyen de lutter contre le piratage des retransmissions sportives. Beaucoup estiment que le blocage au niveau du DNS, le système qui traduit les noms de sites en adresses, prive d'accès à internet des personnes qui n'ont rien fait de mal.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "9601eb8430e8",
+     "source": "8a133919b7ed",
      "unchecked": false
     },
     "summary": {
@@ -6237,7 +6395,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836021",
    "id": 50836021,
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-   "score": 799,
+   "score": 921,
    "summary": {
     "article_type": "news",
     "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
@@ -6279,7 +6437,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "qznc",
-   "comments": 293,
+   "comments": 344,
    "discussion": {
     "additions": [
      "A commenter who says they built a similar service says donation income is unstable and tends to fade after launch.",
@@ -6366,7 +6524,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836606",
    "id": 50836606,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
-   "score": 642,
+   "score": 756,
    "summary": {
     "article_type": "news",
     "headline": "Danish nonprofit Facebook alternative passes two-year user goal in two days",
@@ -6406,7 +6564,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "hyperknot",
-   "comments": 545,
+   "comments": 694,
    "discussion": {
     "additions": [
      "A commenter who says they have worked in financial systems says accounting reports usually record totals from the app, not each transaction, so they would balance even if the split was wrong.",
@@ -6490,7 +6648,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837118",
    "id": 50837118,
    "image": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
-   "score": 2279,
+   "score": 2611,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer says GitHub Sponsors kept one-time donations as fees",
@@ -6525,7 +6683,7 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "ingve",
-   "comments": 22,
+   "comments": 28,
    "discussion": {
     "additions": [
      "A commenter who says they helped find the flaws says the maintainer showed no interest in the findings, in setting a threat model, or in replying to email.",
@@ -6619,7 +6777,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837317",
    "id": 50837317,
    "image": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png",
-   "score": 131,
+   "score": 163,
    "summary": {
     "article_type": "news",
     "headline": "Security firm reports unpatched flaws in popular Python library orjson",
@@ -6664,7 +6822,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "sph",
-   "comments": 27,
+   "comments": 36,
    "discussion": {
     "additions": [
      "A commenter who says they helped test Art of Rally says the game passes gamepad input to a controller that holds the car's slip angle steady. They say this is their own guess and not confirmed by the developer.",
@@ -6730,7 +6888,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837498",
    "id": 50837498,
    "image": "https://wassimulator.com/media/legacy/bsc_talk_splash.jpg",
-   "score": 113,
+   "score": 137,
    "summary": {
     "article_type": "tutorial",
     "headline": "Game developer explains how to program believable cars in video games",
@@ -6780,7 +6938,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "theanonymousone",
-   "comments": 63,
+   "comments": 74,
    "discussion": {
     "additions": [
      "A commenter who says they tested the model reports that its SVG output is coherent, and that it is easier to hand-edit than the output of image models.",
@@ -6867,7 +7025,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "id": 50837516,
    "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
-   "score": 396,
+   "score": 500,
    "summary": {
     "article_type": "release",
     "headline": "Qwen team builds AI that makes images, text and sound as code",
@@ -6906,13 +7064,44 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "acossta",
-   "comments": 19,
-   "fr": {},
+   "comments": 28,
+   "discussion": {
+    "additions": [
+     "A commenter who says they know cell biology explains that kinases are enzymes that add phosphate groups to proteins, switching them on or off. Such switches number about 120,000 sites in human cells, and they vary by cell type and time of day.",
+     "That commenter adds that many kinase sites sit in flexible protein regions and act like AND gates, activating only when several conditions are met together.",
+     "A commenter who says they have worked with AlphaFold notes that predicted structures are less trustworthy when used alone. They prefer using the tool to shrink the list of targets before testing."
+    ],
+    "comment_count": 28,
+    "comments_read": 14,
+    "disagreement": "Some commenters say Google DeepMind's record is overhyped, with AlphaFold producing citations but few treatments so far. They argue rival firms have done more concrete work.",
+    "links": [],
+    "main_view": "Most commenters praise the map as a useful narrowing tool for research, not a finished picture of cell signaling. Several say it helps pick likely kinase candidates to test in the lab.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit connaître la biologie cellulaire explique que les kinases sont des enzymes qui ajoutent des groupes phosphate aux protéines, ce qui les active ou les désactive. Ces interrupteurs occupent environ 120 000 sites dans les cellules humaines. Ils varient selon le type de cellule et le moment de la journée.",
+      "Ce commentateur ajoute que de nombreux sites de kinases se trouvent dans des régions flexibles des protéines. Ils fonctionnent comme des portes logiques « ET », qui ne s'activent que lorsque plusieurs conditions sont réunies.",
+      "Un commentateur qui dit avoir travaillé avec AlphaFold note que les structures prédites sont moins fiables lorsqu'elles sont utilisées seules. Il préfère se servir de l'outil pour réduire la liste des cibles avant de les tester."
+     ],
+     "disagreement": "Certains commentateurs jugent que le bilan de Google DeepMind est surestimé. Selon eux, AlphaFold a produit des citations mais peu de traitements jusqu'ici. Ils affirment que des entreprises concurrentes ont mené des travaux plus concrets.",
+     "links": [],
+     "main_view": "La plupart des commentateurs saluent la carte comme un outil utile pour orienter la recherche, et non comme une image achevée de la signalisation cellulaire. Plusieurs disent qu'elle aide à choisir les kinases candidates les plus probables à tester en laboratoire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "93b9c8446722",
+     "unchecked": false
+    }
+   },
    "hn_url": "https://news.ycombinator.com/item?id=50838361",
    "id": 50838361,
    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
    "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 162,
+   "score": 211,
    "time": 1796911456,
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "topics": [
@@ -7116,7 +7305,7 @@
    "article_status": "unavailable",
    "best_rank": 10,
    "by": "ilyaster",
-   "comments": 37,
+   "comments": 95,
    "discussion": {
     "additions": [
      "A commenter notes that AI use is a spectrum, so a product may use AI in development without advertising it. Another found that one listed company does mention AI in its description.",
@@ -7160,11 +7349,57 @@
    "hn_url": "https://news.ycombinator.com/item?id=50840177",
    "id": 50840177,
    "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 46,
+   "score": 101,
    "time": 1796919263,
-   "title": "Does YC still accepts NON AI startups since most of the hype is all about AI?",
+   "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
    "topics": [
     "business"
+   ]
+  },
+  "50840628": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "atarus",
+   "comments": 17,
+   "fr": {
+    "summary": {
+     "headline": "Les assistants vocaux ne perçoivent pas les émotions exprimées par le ton, selon Cekura",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Cekura, une entreprise qui teste des systèmes d'intelligence artificielle vocale, a publié un banc d'essai qui mesure la capacité des agents vocaux à détecter les émotions des appelants et à y répondre. Son PDG, Tarush, l'a annoncé dans un message sur Hacker News.",
+      "Selon l'entreprise, les agents ont reconnu les émotions à chaque fois que les appelants les exprimaient par des mots. Quand l'émotion passait par le seul ton, le taux de détection tombait à 2 %. Dans un test, un homme résiliait la carte bancaire de sa femme décédée. Il n'a jamais dit qu'elle était morte, mais sa voix s'est brisée en prononçant son nom. Seul ElevenLabs Agents a répondu « Je suis désolé », affirme l'entreprise. La plupart des autres ont proposé une carte de remplacement.",
+      "Même lorsqu'ils détectaient correctement l'émotion, la plupart des modèles modifiaient trop peu leur réponse, selon Cekura. ElevenLabs, à l'inverse, la modifiait trop.",
+      "Le banc d'essai, baptisé CK-EQ, a porté sur 7 agents vocaux et 280 conversations. Des anglophones américains rémunérés ont joué des émotions en direct à partir de scripts couvrant 4 secteurs, dont la santé et les services financiers. Des locuteurs natifs ont ensuite évalué si chaque agent percevait le sentiment exprimé et adaptait sa voix en conséquence."
+     ],
+     "problems": [],
+     "source": "983e30f642d1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50840628",
+   "id": 50840628,
+   "score": 24,
+   "summary": {
+    "article_type": "release",
+    "headline": "Cekura benchmark finds voice AI misses emotions conveyed only by tone",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cekura, a company that tests voice AI systems, has released a benchmark measuring how well voice agents detect and respond to callers' emotions. Its CEO, Tarush, announced it in a post on Hacker News.",
+     "According to the company, the agents recognised emotions every time when callers stated them in words. When emotion came through tone alone, detection fell to 2%. In one test, a man cancelling his late wife's bank card never said she had died, but his voice broke on her name. Only ElevenLabs Agents replied \"I'm sorry\", the company says. Most others offered a replacement card.",
+     "Even when they detected emotion correctly, most models changed their response too little, Cekura says, while ElevenLabs changed it too much.",
+     "The benchmark, called CK-EQ, covered 7 voice agents in 280 conversations. Paid US English speakers acted out emotions live from scripts across 4 industries, including healthcare and financial services. Native speakers then judged whether each agent picked up the feeling and adjusted its voice appropriately."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796921276,
+   "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+   "topics": [
+    "ai"
    ]
   },
   "50840859": {
@@ -7290,8 +7525,64 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "acossta",
-   "comments": 4,
+   "comments": 113,
+   "discussion": {
+    "additions": [
+     "A commenter says open models such as Parakeet and Cohere 2 can be used for streaming with some setup. Streaming means text appears while the speaker is still talking.",
+     "A commenter who says they tested the model through a third-party router reports slow response times, with a 90th-percentile wait of about 4.5 seconds. They say Mistral's service was much faster.",
+     "Commenters say the live model does not support speaker labels, called diarization, which tells apart who is speaking."
+    ],
+    "comment_count": 113,
+    "comments_read": 54,
+    "disagreement": "Several commenters argue the cost is reasonable. They say a voice agent that replaces a worker paid about $20 an hour can justify an extra $0.38 an hour for faster live transcription.",
+    "links": [
+     {
+      "label": "Blog post showing live transcription built on Cohere 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+     },
+     {
+      "label": "Google's index of AI Studio documentation for language models",
+      "url": "https://aistudio.google.com/llms.txt"
+     },
+     {
+      "label": "Free CPU transcription tool for files and URLs",
+      "url": "https://github.com/kouhxp/yapsnap"
+     }
+    ],
+    "main_view": "Most commenters see the new Google transcription model as a step up in accuracy and speed. They say its per-hour price is hard to justify next to free open models like Parakeet and Cohere 2. Many note that the model is only available through Google's paid API.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que des modèles ouverts comme Parakeet et Cohere 2 peuvent servir au streaming, moyennant quelques réglages. Le streaming permet d'afficher le texte pendant que l'orateur parle encore.",
+      "Un commentateur, qui dit avoir testé le modèle via un routeur tiers, fait état de temps de réponse lents, avec une attente d'environ 4,5 secondes au 90e centile. Selon lui, le service de Mistral était bien plus rapide.",
+      "Des commentateurs indiquent que le modèle en direct ne prend pas en charge l'identification des locuteurs, appelée diarisation, qui permet de distinguer qui parle."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment le coût raisonnable. Selon eux, un agent vocal qui remplace un employé payé environ 20 dollars de l'heure peut justifier 0,38 dollar de plus par heure pour une transcription en direct plus rapide.",
+     "links": [
+      {
+       "label": "Billet de blog présentant une transcription en direct fondée sur Cohere 2",
+       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+      },
+      {
+       "label": "Index de la documentation AI Studio de Google consacrée aux modèles de langage",
+       "url": "https://aistudio.google.com/llms.txt"
+      },
+      {
+       "label": "Outil gratuit de transcription sur processeur pour fichiers et URL",
+       "url": "https://github.com/kouhxp/yapsnap"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que le nouveau modèle de transcription de Google marque un progrès en précision et en rapidité. Selon eux, son prix à l'heure se justifie mal face à des modèles ouverts gratuits comme Parakeet et Cohere 2. Beaucoup relèvent que le modèle n'est accessible que par l'API payante de Google.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3e4988dcb207",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Google lance deux modèles Gemini de transcription de la parole",
      "links": [
@@ -7316,7 +7607,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50841026",
    "id": 50841026,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "score": 52,
+   "score": 240,
    "summary": {
     "article_type": "release",
     "headline": "Google releases two Gemini speech transcription models",
@@ -7346,6 +7637,423 @@
     "programming"
    ],
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  "50842022": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "anigbrowl",
+   "comments": 170,
+   "discussion": {
+    "additions": [
+     "A commenter who says they once worked with a firm that buys medical clinics says most deals happen because older owners are retiring. Younger vets often cannot afford to buy them.",
+     "A commenter says private equity buyers often take on large debt to buy a business. That debt can then be paid by the business's customers through higher fees.",
+     "A commenter who says they are a physician says vets and staff at these practices are often not to blame. They say the staff often burn out under pressure to make a profit."
+    ],
+    "comment_count": 170,
+    "comments_read": 118,
+    "disagreement": "A few commenters argue that private equity is not bad in itself. They say the real problem is the debt and financial tactics the firms are allowed to use, and that some buyouts do help businesses.",
+    "links": [
+     {
+      "label": "Map of vet clinics owned by private equity",
+      "url": "https://privateequityvet.org/vet-list/"
+     },
+     {
+      "label": "Independent vet directory and app by the map's creator",
+      "url": "https://independentvet.com"
+     }
+    ],
+    "main_view": "Most commenters say private equity buyers have bought many vet clinics and raised prices, and they blame the trend for worse care and higher bills. Several say the real driver is retiring owners selling to the highest bidder.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé pour un fonds rachetant des cliniques médicales, affirme que la plupart des transactions ont lieu parce que des propriétaires âgés partent à la retraite. Les jeunes vétérinaires n'ont souvent pas les moyens de les racheter.",
+      "Un commentateur explique que les fonds d'investissement s'endettent souvent lourdement pour acheter une entreprise. Cette dette peut ensuite être payée par les clients de l'entreprise, au moyen de tarifs plus élevés.",
+      "Un commentateur, qui se présente comme médecin, estime que les vétérinaires et le personnel de ces cliniques ne sont souvent pas en cause. Selon lui, le personnel s'épuise fréquemment sous la pression de la rentabilité."
+     ],
+     "disagreement": "Quelques commentateurs jugent que le capital-investissement n'est pas mauvais en soi. Selon eux, le vrai problème tient à la dette et aux montages financiers que ces fonds sont autorisés à utiliser. Ils ajoutent que certains rachats aident réellement les entreprises.",
+     "links": [
+      {
+       "label": "Carte des cliniques vétérinaires détenues par des fonds d'investissement",
+       "url": "https://privateequityvet.org/vet-list/"
+      },
+      {
+       "label": "Annuaire et application de vétérinaires indépendants, par l'auteur de la carte",
+       "url": "https://independentvet.com"
+      }
+     ],
+     "main_view": "La plupart des commentateurs affirment que des fonds d'investissement ont racheté de nombreuses cliniques vétérinaires et augmenté les prix. Ils accusent cette tendance de dégrader les soins et d'alourdir les factures. Plusieurs estiment que le vrai moteur est le départ à la retraite des propriétaires, qui vendent au plus offrant.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "0a9b84461962",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "À Berkeley, propriétaires d'animaux et vétérinaires accusent les fonds d'investissement de nuire aux soins",
+     "links": [
+      {
+       "text": "capital-investissement",
+       "title": "Capital-investissement",
+       "url": "https://fr.wikipedia.org/wiki/Capital-investissement"
+      },
+      {
+       "text": "accord de confidentialité",
+       "title": "Accord de non-divulgation",
+       "url": "https://fr.wikipedia.org/wiki/Accord_de_non-divulgation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des propriétaires d'animaux et des vétérinaires de Berkeley, en Californie, affirment que les cliniques rachetées par des fonds de capital-investissement ont augmenté leurs prix et réduit leurs services, selon un article de Berkeleyside. Ces fonds achètent des entreprises avec l'argent mis en commun par des investisseurs, dans le but de les revendre avec un bénéfice.",
+      "Francis Wong raconte que son teckel Pluto est mort en 2022 d'une hémorragie interne non détectée au Berkeley Dog & Cat Hospital. L'établissement appartient à PetVet Care Centers et au fonds KKR. Il a reçu une facture de 13 000 dollars. Selon lui, PetVet lui a proposé un remboursement s'il signait un accord de confidentialité, ce qu'il a refusé. L'entreprise affirme que des examens ont conclu que l'hôpital respectait les normes de soins.",
+      "La part des cabinets vétérinaires généralistes détenus par des groupes est passée de 9 % en 2015 à 25 % en 2025, selon l'article. Plus de 75 % des cliniques spécialisées appartiennent à des groupes. Les tarifs vétérinaires ont augmenté de 66,5 % sur cette décennie, contre environ 36 % pour l'inflation générale.",
+      "Francis Wong a depuis créé deux sites web, Private Equity Vet et Independent Vet, qui recensent sur une carte les cliniques détenues par des groupes et les cliniques indépendantes."
+     ],
+     "problems": [],
+     "source": "016d82c757b7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50842022",
+   "id": 50842022,
+   "image": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Francis-Wong-Pluto-scaled.jpg",
+   "score": 210,
+   "summary": {
+    "article_type": "news",
+    "headline": "Berkeley pet owners and vets say private equity has hurt animal care",
+    "links": [
+     {
+      "text": "Private equity",
+      "title": "Private equity",
+      "url": "https://en.wikipedia.org/wiki/Private_equity"
+     },
+     {
+      "text": "non-disclosure agreement",
+      "title": "Non-disclosure agreement",
+      "url": "https://en.wikipedia.org/wiki/Non-disclosure_agreement"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Pet owners and veterinarians in Berkeley, California, say clinics bought by private equity firms have raised prices and cut service, according to a report by Berkeleyside. Private equity firms buy companies with pooled investor money, aiming to resell them at a profit.",
+     "Francis Wong says his dachshund Pluto died of undetected internal bleeding in 2022 at Berkeley Dog & Cat Hospital, owned by PetVet Care Centers and the firm KKR. He received a $13,000 bill. PetVet offered a refund if he signed a non-disclosure agreement, he says, and he refused. The company says reviews found the hospital met the standard of care.",
+     "Corporate ownership of general vet practices rose from 9% in 2015 to 25% in 2025, the report says. More than 75% of specialty clinics are corporate-owned. Veterinary prices rose 66.5% over that decade, against about 36% general inflation.",
+     "Wong has since built two websites, Private Equity Vet and Independent Vet, that map corporate-owned and independent clinics."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796927125,
+   "title": "Private equity is making pet care worse, vets and owners say",
+   "topics": [
+    "business",
+    "culture"
+   ],
+   "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
+  },
+  "50842243": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "ChrisArchitect",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "L'équipe Chrome de Google recense 33 nouveautés du web ajoutées en 2026",
+     "links": [
+      {
+       "text": "CSS",
+       "title": "Feuilles de style en cascade",
+       "url": "https://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade"
+      },
+      {
+       "text": "JavaScript",
+       "title": "JavaScript",
+       "url": "https://fr.wikipedia.org/wiki/JavaScript"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'équipe de relations avec les développeurs de Chrome, chez Google, a publié CSS Wrapped 2026. C'est son quatrième bilan annuel des nouvelles fonctions de conception web ajoutées au navigateur Chrome. CSS est le langage qui détermine l'apparence des pages web.",
+      "L'édition de cette année présente 33 ajouts, contre 22 en 2025 et 17 en 2024. Selon l'équipe, il ne s'agit encore que d'une sélection de l'ensemble des nouveautés publiées.",
+      "Les fonctions sont réparties en cinq catégories. La première porte sur des éléments d'interface de base comme les contrôles de formulaire. Selon l'équipe, ils réduisent la dépendance à JavaScript, le principal langage de programmation des pages web. Les autres portent sur les effets interactifs liés au défilement et aux transitions, ainsi que sur le contrôle du texte et de la mise en page. Elles couvrent aussi des outils qui rendent CSS plus expressif et de nouvelles façons de diffuser les pages.",
+      "L'article lui-même donne peu de détails sur chaque fonction. Des exemples de code et des démonstrations pour les 33 nouveautés figurent sur un site interactif distinct, chrome.dev/css-wrapped-2026."
+     ],
+     "problems": [],
+     "source": "346e36984a15",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50842243",
+   "id": 50842243,
+   "image": "https://developer.chrome.com/static/blog/css-wrapped-2026/image/cover.jpg",
+   "score": 20,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google's Chrome team lists 33 new web features added in 2026",
+    "links": [
+     {
+      "text": "CSS",
+      "title": "CSS",
+      "url": "https://en.wikipedia.org/wiki/CSS"
+     },
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google's Chrome developer relations team has published CSS Wrapped 2026, its fourth yearly roundup of new web design features added to the Chrome browser. CSS is the language that controls how web pages look.",
+     "This year's edition features 33 additions, up from 22 in 2025 and 17 in 2024. The team says even that is only a selection of everything that shipped.",
+     "The features are grouped into five categories. One covers basic interface parts such as form controls, which the team says reduce reliance on JavaScript, the main programming language of web pages. Others cover interactive effects tied to scrolling and transitions, text and layout control, tools that make CSS more expressive, and new ways of delivering pages.",
+     "The post itself gives few details on individual features. Code examples and demos for all 33 are on a separate interactive site, chrome.dev/css-wrapped-2026."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796928158,
+   "title": "CSS Wrapped 2026",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://developer.chrome.com/blog/css-wrapped-2026"
+  },
+  "50842439": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "DeepLogin",
+   "comments": 2,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50842439",
+   "id": 50842439,
+   "image": "https://image.theregister.com/259713.jpg?imageId=259713&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 26,
+   "time": 1796928946,
+   "title": "Claude likes to silently change your contracts",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165"
+  },
+  "50842509": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "bigwheels",
+   "comments": 13,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50842509",
+   "id": 50842509,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/superalesha/status/2130956967006908910",
+   "score": 44,
+   "time": 1796929151,
+   "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "topics": [
+    "ai",
+    "policy"
+   ],
+   "url": "https://twitter.com/superalesha/status/2130956967006908910"
+  },
+  "50842707": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "theanonymousone",
+   "comments": 30,
+   "discussion": {
+    "additions": [
+     "A commenter points out that the company is listed under Shanghai's STAR Market, which is generally closed to most non-Chinese retail investors. They ask whether that limits its growth.",
+     "A commenter says the Reuters report says a filing could come by early February. The report cites people familiar with the matter, not an official company statement.",
+     "The source of the first link appears to be a marketing agency that also sells AI summaries. One commenter says the thread may include fake accounts boosting the post."
+    ],
+    "comment_count": 30,
+    "comments_read": 27,
+    "disagreement": "One commenter argues the gap is driven by US politics rather than technology, since DeepSeek is banned by the US government and Anthropic has close political ties. Another replies that Anthropic's revenue run rate, meaning its current annual pace of sales, is more than 80 times DeepSeek's, so the higher value follows from that.",
+    "links": [
+     {
+      "label": "Reuters report on DeepSeek's IPO valuation and filing timing",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+     },
+     {
+      "label": "DeepSeek's inference framework on GitHub, cited as evidence of openness",
+      "url": "https://github.com/deepseek-ai/deepinfer"
+     }
+    ],
+    "main_view": "Most commenters doubt a $250 billion value is reasonable for DeepSeek, citing its much smaller revenue than rival Anthropic. Several praise its cheap models and engineering, but say that does not justify the price.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur relève que l'entreprise est cotée sur le STAR Market de Shanghai, généralement fermé à la plupart des petits investisseurs non chinois. Il se demande si cela limite sa croissance.",
+      "Un commentateur indique que, selon l'article de Reuters, un dépôt de dossier pourrait intervenir d'ici début février. L'article cite des personnes proches du dossier, et non une déclaration officielle de l'entreprise.",
+      "Le premier lien semble provenir d'une agence de marketing qui vend aussi des résumés produits par IA. Un commentateur estime que la discussion pourrait compter de faux comptes chargés de promouvoir la publication."
+     ],
+     "disagreement": "Un commentateur affirme que l'écart tient à la politique américaine plutôt qu'à la technologie. DeepSeek est en effet interdit par le gouvernement américain, et Anthropic entretient des liens politiques étroits. Un autre répond que le rythme annuel actuel des ventes d'Anthropic est plus de 80 fois supérieur à celui de DeepSeek, ce qui explique sa valorisation plus élevée.",
+     "links": [
+      {
+       "label": "Article de Reuters sur la valorisation de DeepSeek en vue de son introduction en Bourse et le calendrier du dépôt",
+       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+      },
+      {
+       "label": "Le logiciel d'inférence de DeepSeek sur GitHub, cité comme preuve de son ouverture",
+       "url": "https://github.com/deepseek-ai/deepinfer"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent qu'une valorisation de 250 milliards de dollars soit raisonnable pour DeepSeek. Ils invoquent son chiffre d'affaires bien inférieur à celui de son concurrent Anthropic. Plusieurs saluent ses modèles bon marché et son ingénierie, mais estiment que cela ne justifie pas ce prix.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b3a9af156f0c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "DeepSeek viserait une valorisation de 250 milliards de dollars pour son entrée en Bourse",
+     "links": [
+      {
+       "text": "introduction en Bourse",
+       "title": "Introduction en bourse",
+       "url": "https://fr.wikipedia.org/wiki/Introduction_en_bourse"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "DeepSeek, l'entreprise chinoise d'intelligence artificielle installée à Hangzhou, vise une valorisation d'environ 250 milliards de dollars à Shanghai, a rapporté Reuters le 10 décembre 2026. Cet objectif concerne une introduction en Bourse, sa première vente d'actions sur un marché boursier, selon deux personnes au fait du dossier.",
+      "Selon ces sources, DeepSeek compte déposer son dossier d'ici le 6 février 2027 et voir ses titres cotés vers la mi-2027 sur le STAR Market, le compartiment technologique de la Bourse de Shanghai. Elles précisent que le calendrier et la valorisation peuvent encore évoluer. DeepSeek n'a pas répondu à Reuters.",
+      "Cet objectif représente près du triple de la valorisation de 600 milliards de yuans (90 milliards de dollars) obtenue lors d'une levée de fonds bouclée en octobre 2026, selon des personnes citées par Reuters. En juin, un tour de table avait valorisé l'entreprise à environ 52 milliards de dollars.",
+      "Selon une source, DeepSeek compte sur des hausses de prix et sur un usage accru par les entreprises et les organismes publics pour augmenter son chiffre d'affaires. DeepSeek facture les développeurs au token, une unité de texte lue ou produite par un modèle. Son modèle V4 Pro coûte 3,96 dollars par million de tokens produits aux heures de plus forte demande."
+     ],
+     "problems": [],
+     "source": "cd8ab40392b5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50842707",
+   "id": 50842707,
+   "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-deepseek-ipo-250-billion-en.jpg",
+   "score": 83,
+   "summary": {
+    "article_type": "news",
+    "headline": "DeepSeek reportedly seeks $250 billion valuation in Shanghai share listing",
+    "links": [
+     {
+      "text": "initial public offering",
+      "title": "Initial public offering",
+      "url": "https://en.wikipedia.org/wiki/Initial_public_offering"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "DeepSeek, the Chinese artificial intelligence company based in Hangzhou, is seeking a valuation of about $250 billion in Shanghai, Reuters reported on December 10, 2026. The target is for an initial public offering, its first sale of shares on a stock exchange, two people with knowledge of the matter said.",
+     "The people said DeepSeek aims to file its application by February 6, 2027, and start trading around mid-2027 on the STAR Market, the Shanghai Stock Exchange's technology board. They said the timetable and valuation could still change. DeepSeek did not respond to Reuters.",
+     "The target is nearly three times the 600 billion yuan ($90 billion) valuation from a funding round that closed in October 2026, according to people cited by Reuters. In June, a round valued the company at about $52 billion.",
+     "One source said DeepSeek expects price hikes and wider use by companies and public bodies to lift revenue. DeepSeek charges developers by the token, a unit of text a model reads or writes. Its V4 Pro model costs $3.96 per million output tokens at peak hours."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796929905,
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+  },
+  "50842801": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "u1hcw9nx",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Pour Eugene Spafford, les failles trouvées par l'IA révèlent des décennies de négligence délibérée",
+     "links": [
+      {
+       "text": "CVE",
+       "title": "Common Vulnerabilities and Exposures",
+       "url": "https://fr.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+      },
+      {
+       "text": "erreurs de sécurité mémoire",
+       "title": "Memory safety",
+       "url": "https://en.wikipedia.org/wiki/Memory_safety"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai publié dans IEEE Security & Privacy, Eugene Spafford, informaticien à l'université Purdue, affirme que la multiplication actuelle des failles de sécurité logicielles relève d'un audit, et non d'une crise de l'IA.",
+      "Les outils d'IA mettent au jour des défauts que les éditeurs ont livrés et choisi de ne pas corriger pendant des décennies, écrit-il. Microsoft a corrigé au moins 570 vulnérabilités le 14 juillet 2026, un record mensuel, puis plus de 950 en septembre. Le nombre de CVE, le catalogue public des failles connues, a dépassé 51 000 pour 2026 dès la mi-août.",
+      "Eugene Spafford parle de « dette volontaire ». Il rappelle que Microsoft indiquait en 2019 qu'environ 70 % de ses failles étaient des erreurs de sécurité mémoire, que des langages plus sûrs permettent d'éviter. Google a basculé le nouveau code d'Android vers Rust, un langage conçu pour empêcher ces erreurs. Selon l'entreprise, leur part dans les failles d'Android est passée de 76 % en 2019 à 24 % en 2024.",
+      "Il appelle les éditeurs à utiliser l'IA pour réécrire le code ancien plutôt que de le corriger, et les acheteurs à juger les éditeurs sur leur historique de défauts. Selon lui, les nouvelles règles européennes affaiblissent les clauses qui exonèrent les fabricants de logiciels de leur responsabilité."
+     ],
+     "problems": [],
+     "source": "328bfb7a9245",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50842801",
+   "id": 50842801,
+   "score": 8,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Spafford says AI-found software flaws reveal decades of deliberate neglect",
+    "links": [
+     {
+      "text": "CVEs",
+      "title": "Common Vulnerabilities and Exposures",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+     },
+     {
+      "text": "memory-safety bugs",
+      "title": "Memory safety",
+      "url": "https://en.wikipedia.org/wiki/Memory_safety"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay in IEEE Security & Privacy, Purdue computer scientist Eugene Spafford argues that the current surge in software security flaws is an audit, not an AI crisis.",
+     "AI tools are finding defects that vendors shipped and chose not to fix for decades, he writes. Microsoft fixed at least 570 vulnerabilities on July 14, 2026, a monthly record, then over 950 in September. The 2026 count of CVEs, the public catalog of known flaws, passed 51,000 by mid-August.",
+     "Spafford calls this \"willful debt\". He notes that Microsoft reported in 2019 that about 70 percent of its flaws were memory-safety bugs, errors that safer programming languages prevent. Google moved new Android code to Rust, a language designed to prevent such bugs. It says the memory-safety share of Android flaws fell from 76 percent in 2019 to 24 percent in 2024.",
+     "He urges vendors to use AI to rewrite old code rather than patch it, and buyers to judge vendors by their defect records. He says new European rules are eroding the legal disclaimers that shield software makers from liability."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796930227,
+   "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+   "topics": [
+    "security",
+    "ai"
+   ],
+   "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
   }
  }
 }
