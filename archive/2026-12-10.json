@@ -1,0 +1,3200 @@
+{
+ "day": "2026-12-10",
+ "stories": {
+  "50774622": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "lowdanie",
+   "comments": 34,
+   "discussion": {
+    "additions": [
+     "A commenter explains that VNP sums a simple checking function over exponentially many hidden inputs, so it counts witnesses instead of only testing whether one exists.",
+     "A commenter says the algebraic classes do not extend to P versus NP because the proof relies on operations that work on numbers but not on true or false values. Another says that if P equals NP, the cause would have to be those extra operators.",
+     "A commenter notes the V in VP and VNP stands for Leslie Valiant, and that the classes are otherwise the same idea as P and NP."
+    ],
+    "comment_count": 24,
+    "comments_read": 13,
+    "disagreement": "One commenter says the explanation did not help them at all. Another jokes that the proof is too long to type into a comment box, so the joke is about the length of the topic rather than a real rebuttal.",
+    "links": [
+     {
+      "label": "Wikipedia article on the four color theorem, cited as an earlier large computer-assisted proof",
+      "url": "https://en.wikipedia.org/wiki/Four_color_theorem"
+     }
+    ],
+    "main_view": "Most commenters say the article's framing helps. They describe VNP as a counting class, closer to #P than to NP, and say that makes it easier to grasp.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur explique que VNP additionne une fonction de vérification simple sur un nombre exponentiel d'entrées cachées. Elle compte donc les témoins, au lieu de seulement vérifier s'il en existe un.",
+      "Un commentateur affirme que les classes algébriques ne se transposent pas au problème P contre NP. Selon lui, la preuve repose sur des opérations valables pour des nombres, mais pas pour les valeurs vrai ou faux. Un autre estime que si P est égal à NP, la cause devrait venir de ces opérateurs supplémentaires.",
+      "Un commentateur signale que le V de VP et VNP renvoie à Leslie Valiant. Il précise que ces classes reprennent sinon la même idée que P et NP."
+     ],
+     "disagreement": "Un commentateur affirme que l'explication ne l'a pas aidé du tout. Un autre plaisante en disant que la preuve est trop longue pour être tapée dans un champ de commentaire. La plaisanterie porte donc sur la longueur du sujet et ne constitue pas une réfutation sérieuse.",
+     "links": [
+      {
+       "label": "Article de Wikipédia sur le théorème des quatre couleurs, cité comme exemple antérieur de grande preuve assistée par ordinateur",
+       "url": "https://en.wikipedia.org/wiki/Four_color_theorem"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que l'angle choisi par l'article aide à comprendre. Ils décrivent VNP comme une classe de comptage, plus proche de #P que de NP. Selon eux, cela la rend plus facile à saisir.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d044e0190c87",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un billet de blog explique une nouvelle preuve que VP diffère de VNP",
+     "links": [
+      {
+       "text": "P contre NP",
+       "title": "Problème P ≟ NP",
+       "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_P_%E2%89%9F_NP"
+      },
+      {
+       "text": "théorie de la complexité",
+       "title": "Théorie de la complexité (informatique théorique)",
+       "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_la_complexit%C3%A9_(informatique_th%C3%A9orique)"
+      },
+      {
+       "text": "circuit arithmétique",
+       "title": "Arithmetic circuit complexity",
+       "url": "https://en.wikipedia.org/wiki/Arithmetic_circuit_complexity"
+      },
+      {
+       "text": "rang tensoriel",
+       "title": "Tensor rank decomposition",
+       "url": "https://en.wikipedia.org/wiki/Tensor_rank_decomposition"
+      },
+      {
+       "text": "exposant de la multiplication matricielle",
+       "title": "Matrix multiplication algorithm",
+       "url": "https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le mathématicien Daniel Lowengrub présente une preuve récente que VP et VNP, deux classes de problèmes algébriques, sont différentes. Selon lui, Anthropic et OpenAI ont chacun publié une preuve de ce résultat la semaine précédant son billet du 29 novembre 2026.",
+      "La question VP contre VNP est la version algébrique de P contre NP, un problème ouvert central de la théorie de la complexité, qui étudie la difficulté de calcul des problèmes. VP et VNP classent les polynômes selon le nombre d'étapes nécessaires à un circuit arithmétique, un réseau d'opérations d'addition et de multiplication, pour les calculer.",
+      "Selon l'auteur, la preuve se ramène à un théorème qui relie la taille d'un circuit à la difficulté de couper un graphe en deux moitiés équilibrées. Appliqué aux graphes en grille carrée, il montre que certains polynômes exigent un nombre d'étapes plus que polynomial.",
+      "La démonstration de ce théorème fait appel à de nouvelles techniques qui relient le rang tensoriel à la géométrie euclidienne, écrit-il. Une prépublication associée a utilisé le même cadre pour montrer que l'exposant de la multiplication matricielle vaut 9/4."
+     ],
+     "problems": [],
+     "source": "005724add8ee",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50774622",
+   "id": 50774622,
+   "score": 121,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blog post explains new proof that VP differs from VNP",
+    "links": [
+     {
+      "text": "P versus NP",
+      "title": "P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+     },
+     {
+      "text": "complexity theory",
+      "title": "Computational complexity theory",
+      "url": "https://en.wikipedia.org/wiki/Computational_complexity_theory"
+     },
+     {
+      "text": "arithmetic circuit",
+      "title": "Arithmetic circuit complexity",
+      "url": "https://en.wikipedia.org/wiki/Arithmetic_circuit_complexity"
+     },
+     {
+      "text": "tensor rank",
+      "title": "Tensor rank decomposition",
+      "url": "https://en.wikipedia.org/wiki/Tensor_rank_decomposition"
+     },
+     {
+      "text": "matrix multiplication exponent",
+      "title": "Matrix multiplication algorithm",
+      "url": "https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, mathematician Daniel Lowengrub walks through a recent proof that VP and VNP, two classes of algebraic problems, are different. He writes that Anthropic and OpenAI both released proofs of the result the week before his November 29, 2026 post.",
+     "The VP versus VNP question is the algebraic version of P versus NP, a central open problem in complexity theory, the study of how hard problems are to compute. VP and VNP sort polynomials by how many steps an arithmetic circuit, a network of addition and multiplication operations, needs to compute them.",
+     "According to the author, the proof reduces to a theorem linking circuit size to how hard a graph is to split into two balanced halves. Applied to square grid graphs, it shows certain polynomials need more than polynomially many steps.",
+     "Proving that theorem uses new techniques connecting tensor rank to Euclidean geometry, he writes. A companion preprint used the same framework to show that the matrix multiplication exponent is 9/4."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796485377,
+   "title": "Understanding the VP ≠ VNP Proof",
+   "topics": [
+    "science",
+    "programming"
+   ],
+   "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp"
+  },
+  "50780575": {
+   "article_status": "unavailable",
+   "best_rank": 27,
+   "by": "azhenley",
+   "comments": 77,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked on a shader-based app explains that the GPU runs the same function once for each pixel, all at the same time.",
+     "A commenter explains that the uniform variable is a fixed value passed from the program to the shader, and that changing it between frames is how animation works.",
+     "A commenter notes that the page's keyboard scrolling does not work, and another says that pressing Tab after loading restores it."
+    ],
+    "comment_count": 68,
+    "comments_read": 45,
+    "disagreement": "Several commenters worry that AI tools let people copy shader code without understanding it. One commenter says an AI copied a well-known author's code and then failed to modify it. Others reply that AI can also help people understand shaders.",
+    "links": [
+     {
+      "label": "The Book of Shaders, a free online shader tutorial",
+      "url": "https://thebookofshaders.com/"
+     },
+     {
+      "label": "Blog of Inigo Quilez, a well-known shader author",
+      "url": "https://iquilezles.org/"
+     },
+     {
+      "label": "Shadertoy, a site for sharing and studying shader examples",
+      "url": "https://www.shadertoy.com/"
+     }
+    ],
+    "main_view": "Most commenters praise the article as a clear, well-built introduction to shader math and say they will share it with others. Several say the best way to learn shaders is still to read existing examples and tutorials.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé sur une application fondée sur les shaders, explique que le processeur graphique exécute la même fonction une fois pour chaque pixel, et tout cela en même temps.",
+      "Un commentateur explique que la variable « uniform » est une valeur fixe transmise par le programme au shader. La modifier d'une image à l'autre permet de créer une animation, selon lui.",
+      "Un commentateur signale que le défilement de la page au clavier ne fonctionne pas. Un autre indique qu'appuyer sur la touche Tab après le chargement le rétablit."
+     ],
+     "disagreement": "Plusieurs commentateurs craignent que les outils d'IA permettent de copier du code de shader sans le comprendre. L'un d'eux affirme qu'une IA a copié le code d'un auteur connu, puis n'a pas réussi à le modifier. D'autres répondent que l'IA peut aussi aider à comprendre les shaders.",
+     "links": [
+      {
+       "label": "The Book of Shaders, un tutoriel gratuit en ligne sur les shaders",
+       "url": "https://thebookofshaders.com/"
+      },
+      {
+       "label": "Blog d'Inigo Quilez, un auteur de shaders reconnu",
+       "url": "https://iquilezles.org/"
+      },
+      {
+       "label": "Shadertoy, un site pour partager et étudier des exemples de shaders",
+       "url": "https://www.shadertoy.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'article, une introduction claire et bien construite aux mathématiques des shaders, ces petits programmes qui calculent l'affichage graphique. Ils disent qu'ils le partageront. Plusieurs estiment que lire des exemples et des tutoriels existants reste le meilleur moyen d'apprendre les shaders.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "72934178a05c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un tutoriel classe les mathématiques des shaders en dix niveaux de difficulté",
+     "links": [
+      {
+       "text": "shaders",
+       "title": "Shader",
+       "url": "https://fr.wikipedia.org/wiki/Shader"
+      },
+      {
+       "text": "matrices",
+       "title": "Matrice (mathématiques)",
+       "url": "https://fr.wikipedia.org/wiki/Matrice_(math%C3%A9matiques)"
+      },
+      {
+       "text": "dérivées",
+       "title": "Dérivée",
+       "url": "https://fr.wikipedia.org/wiki/D%C3%A9riv%C3%A9e"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un tutoriel publié sur le site FragCoord.xyz, le programmeur de shaders connu sous le nom de Xor classe en dix niveaux les mathématiques utilisées dans les shaders, de l'arithmétique simple au calcul infinitésimal. Les shaders sont de petits programmes exécutés par une puce graphique pour colorer les pixels.",
+      "Les niveaux vont des mathématiques linéaires, comme multiplier une couleur pour l'éclaircir, aux arrondis par paliers pour la pixellisation, puis aux vecteurs, à la géométrie et à l'atténuation exponentielle de la lumière. Viennent ensuite la trigonométrie pour déplacer des lumières, les matrices pour changer de système de coordonnées et les astuces sur les bits pour compacter des données. Les deux derniers niveaux sont les dérivées, utilisées pour les détails de surface, et l'intégration, qui permet de dessiner un brouillard de façon exacte.",
+      "Chaque niveau est accompagné d'un exemple de code interactif et de liens vers des lectures complémentaires. L'auteur qualifie ce classement de subjectif et dit vouloir construire « une échelle que l'on peut utiliser pour grimper ».",
+      "Dans le dernier exemple, la formule du brouillard est exacte, mais le halo autour de la lumière n'est qu'une approximation, écrit l'auteur. Le tutoriel a été publié le 5 décembre 2026."
+     ],
+     "problems": [],
+     "source": "e72cf4e1a765",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50780575",
+   "id": 50780575,
+   "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
+   "score": 360,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Tutorial ranks shader math in ten levels of difficulty",
+    "links": [
+     {
+      "text": "Shaders",
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader"
+     },
+     {
+      "text": "matrices",
+      "title": "Matrix (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Matrix_(mathematics)"
+     },
+     {
+      "text": "derivatives",
+      "title": "Derivative",
+      "url": "https://en.wikipedia.org/wiki/Derivative"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a tutorial on the site FragCoord.xyz, the shader programmer known as Xor sorts the math used in shaders into ten levels, from simple arithmetic to calculus. Shaders are small programs that run on a graphics chip to color pixels.\n",
+     "The levels run from linear math, such as multiplying a color to brighten it, through rounding steps for pixelation, vectors, geometry and exponential light falloff. Next come trigonometry for moving lights, matrices for changing coordinate systems, and bitwise tricks for packing data. The last two are derivatives, used for surface detail, and integration, used to draw fog exactly.\n",
+     "Each level comes with an interactive code example and links to further reading. The author calls the ranking subjective and says the aim is to build \"a ladder that you can use to climb.\"\n",
+     "In the final example, the fog formula is exact, but the glow around the light is only an approximation, the author writes. The tutorial was published on 2026-12-05."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1796527229,
+   "title": "The 10 Levels of Shader Math",
+   "topics": [
+    "programming",
+    "science"
+   ],
+   "url": "https://fragcoord.xyz/t/tf1bv2g5"
+  },
+  "50820868": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "mobiuscog",
+   "comments": 181,
+   "discussion": {
+    "additions": [
+     "A commenter who has written in public for over thirty years advises setting a regular writing schedule, such as a blog. That commenter also suggests reading every reply to see whether readers engage.",
+     "One commenter says that good writing starts with knowing what the reader already knows. The writer, however, can only read their own text for the first time once.",
+     "One commenter says they cut a draft by most of its length, let it rest for a week, and then cut again. They repeat this process over many drafts."
+    ],
+    "comment_count": 114,
+    "comments_read": 113,
+    "disagreement": "Several commenters say that reading style guides does little good on its own, and that clear thinking about the reader matters more than any rule. One commenter warns that Zinsser's strict cutting suits nonfiction but can drain the color from fiction.",
+    "links": [
+     {
+      "label": "Warren and Brandeis essay on the right to privacy, cited as an example of long-form argument",
+      "url": "https://www.gutenberg.org/ebooks/37368"
+     },
+     {
+      "label": "Donald Knuth's notes on mathematical writing",
+      "url": "https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf"
+     },
+     {
+      "label": "The Economist style guide",
+      "url": "https://www.economist.com/sites/default/files/pdfs/style_guide_12.pdf"
+     }
+    ],
+    "main_view": "Most commenters say the best way to write well is to write often and to read widely, especially good older prose. Many name specific books, most often William Zinsser's On Writing Well and Strunk and White's The Elements of Style.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui écrit en public depuis plus de trente ans conseille de se fixer un rythme d'écriture régulier, par exemple avec un blog. Il suggère aussi de lire chaque réponse pour voir si les lecteurs réagissent.",
+      "Selon un commentateur, bien écrire commence par savoir ce que le lecteur sait déjà. Mais l'auteur ne peut lire son propre texte pour la première fois qu'une seule fois.",
+      "Un commentateur dit réduire un brouillon de la plus grande partie de sa longueur, le laisser reposer une semaine, puis couper à nouveau. Il répète ce procédé sur de nombreuses versions."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que lire des guides de style sert peu en soi. Selon eux, réfléchir clairement au lecteur compte plus que toute règle. Un commentateur prévient que les coupes strictes prônées par Zinsser conviennent aux essais et documents, mais peuvent ôter sa couleur à la fiction.",
+     "links": [
+      {
+       "label": "L'essai de Warren et Brandeis sur le droit à la vie privée, cité comme exemple d'argumentation longue",
+       "url": "https://www.gutenberg.org/ebooks/37368"
+      },
+      {
+       "label": "Les notes de Donald Knuth sur l'écriture mathématique",
+       "url": "https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf"
+      },
+      {
+       "label": "Le guide de style de The Economist",
+       "url": "https://www.economist.com/sites/default/files/pdfs/style_guide_12.pdf"
+      }
+     ],
+     "main_view": "Pour la plupart des commentateurs, la meilleure façon de bien écrire est d'écrire souvent et de lire beaucoup, en particulier de la bonne prose ancienne. Beaucoup citent des livres précis, le plus souvent On Writing Well, de William Zinsser, et The Elements of Style, de Strunk et White.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "da6614715963",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Sur Hacker News, un internaute cherche où apprendre à écrire sans modèles produits par l'IA",
+     "links": [
+      {
+       "text": "Hacker News",
+       "title": "Hacker News",
+       "url": "https://fr.wikipedia.org/wiki/Hacker_News"
+      },
+      {
+       "text": "Claude",
+       "title": "Claude (modèle de langage)",
+       "url": "https://fr.wikipedia.org/wiki/Claude_(mod%C3%A8le_de_langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un utilisateur de Hacker News, un forum de discussion consacré aux technologies, a demandé aux autres membres de lui recommander des livres, des cours et des sites pour apprendre à écrire clairement.",
+      "L'auteur du message dit devoir améliorer des articles techniques destinés à des ingénieurs, à des parties prenantes et au grand public. Selon lui, la recherche en ligne ne sert plus à rien pour cela. De nombreux articles et exemples sur internet sont désormais générés ou retouchés par l'IA, ce qui leur donne les mêmes défauts.",
+      "L'utilisateur dit ne pas vouloir « écrire comme Claude », l'agent conversationnel d'Anthropic. Il admet que lire beaucoup et écrire souvent aident. Il demande où apprendre « les \"vieilles méthodes\" » sans pour autant reprendre des études."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "03e8d195f551",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50820868",
+   "id": 50820868,
+   "score": 255,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News user asks where to learn writing without AI examples",
+    "links": [
+     {
+      "text": "Hacker News",
+      "title": "Hacker News",
+      "url": "https://en.wikipedia.org/wiki/Hacker_News"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A user on Hacker News, a technology discussion forum, has asked others to recommend books, courses and websites for learning to write clearly.",
+     "The poster says they need to improve technical articles written for engineers, stakeholders and general readers. They argue that search has stopped being useful for this, because many articles and examples online are now generated or edited by AI, which gives them the same flaws.",
+     "The user says they do not want to \"write like Claude\", the AI chatbot made by Anthropic. They accept that reading a lot and writing often help, and ask where to learn \"the 'old ways'\" short of going back into education."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796812198,
+   "title": "Ask HN: What are the best resources/examples for writing well?",
+   "topics": [
+    "programming",
+    "culture"
+   ]
+  },
+  "50821821": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "fbrusch",
+   "comments": 172,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow quantum hardware notes that today's machines have at most about 8 logical qubits. These are the error-corrected units the attack needs. The paper assumes about 1,500.",
+     "A commenter explains that most Bitcoin addresses hide the public key behind a hash, a scrambled fingerprint of it. The key is exposed only when coins are spent, so the attack window is the time before confirmation.",
+     "A commenter notes that the paper's attack needs a fleet of machines linked by a quantum network. The commenter says that network has not been shown to work."
+    ],
+    "comment_count": 86,
+    "comments_read": 50,
+    "disagreement": "A few commenters argue that the risk is real enough to plan for now. They say a successful attack on a famous old wallet could shake confidence in Bitcoin even before the machines exist. One commenter says a drop in price would come fast if theft became possible.",
+    "links": [
+     {
+      "label": "CoinDesk article on the 21-second attack estimate and the missing machines",
+      "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist"
+     },
+     {
+      "label": "The arXiv paper by Google Quantum AI researchers",
+      "url": "https://arxiv.org/pdf/2612.13694"
+     },
+     {
+      "label": "IBM list of currently available quantum computers and their qubit counts",
+      "url": "https://quantum.cloud.ibm.com/computers"
+     }
+    ],
+    "main_view": "Most commenters say the paper is a real technical result but that the machines it needs do not exist. They put the threat far off, with several arguing that a working quantum computer large enough to break Bitcoin's signatures is years away at best.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit suivre le matériel quantique, relève que les machines actuelles comptent au plus environ 8 qubits logiques. Ce sont les unités corrigées des erreurs dont l'attaque a besoin. L'article en suppose environ 1 500.",
+      "Un commentateur explique que la plupart des adresses Bitcoin cachent la clé publique derrière un hachage, une empreinte brouillée de cette clé. La clé n'est révélée qu'au moment où les bitcoins sont dépensés. La fenêtre d'attaque correspond donc au délai avant la confirmation.",
+      "Un commentateur relève que l'attaque décrite dans l'article exige un parc de machines reliées par un réseau quantique. Selon lui, le bon fonctionnement de ce réseau n'a pas été démontré."
+     ],
+     "disagreement": "Quelques commentateurs estiment que le risque est assez réel pour s'y préparer dès maintenant. Selon eux, une attaque réussie contre un ancien portefeuille célèbre pourrait ébranler la confiance dans Bitcoin avant même que les machines existent. L'un d'eux affirme que le cours chuterait vite si le vol devenait possible.",
+     "links": [
+      {
+       "label": "Article de CoinDesk sur l'estimation d'une attaque en 21 secondes et les machines manquantes",
+       "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist"
+      },
+      {
+       "label": "L'article publié sur arXiv par des chercheurs de Google Quantum AI",
+       "url": "https://arxiv.org/pdf/2612.13694"
+      },
+      {
+       "label": "Liste d'IBM des ordinateurs quantiques disponibles et de leur nombre de qubits",
+       "url": "https://quantum.cloud.ibm.com/computers"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que l'article constitue un vrai résultat technique, mais que les machines nécessaires n'existent pas. Ils situent la menace dans un avenir lointain. Plusieurs estiment qu'un ordinateur quantique fonctionnel, assez puissant pour casser les signatures de Bitcoin, n'arrivera pas avant des années, au mieux.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c95c10b8e7b6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des ordinateurs quantiques en réseau pourraient casser des clés de cryptomonnaie en quelques secondes",
+     "links": [
+      {
+       "text": "algorithme de Shor",
+       "title": "Algorithme de Shor",
+       "url": "https://fr.wikipedia.org/wiki/Algorithme_de_Shor"
+      },
+      {
+       "text": "secp256k1",
+       "title": "Cryptographie sur les courbes elliptiques",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_sur_les_courbes_elliptiques"
+      },
+      {
+       "text": "Ethereum",
+       "title": "Ethereum",
+       "url": "https://fr.wikipedia.org/wiki/Ethereum"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un article de recherche publié sur arXiv affirme qu'un réseau de futurs ordinateurs quantiques pourrait retrouver la clé privée d'une cryptomonnaie en 21 secondes environ. Selon les auteurs, ce délai suffit pour attaquer des transactions avant leur confirmation.",
+      "L'article porte sur l'algorithme de Shor, une méthode quantique permettant de casser le chiffrement à clé publique courant. Les auteurs divisent l'attaque en deux phases. La première, lente, est menée à l'avance. La seconde, rapide, utilise la clé publique de la victime. Répartir le travail sur de nombreuses machines préparées réduit fortement la durée de cette seconde phase.",
+      "Selon leurs estimations, 13 machines au plus reliées par un réseau quantique suffiraient, ou 37 reliées par un réseau classique. Ces chiffres supposent un matériel quantique supraconducteur rapide, appliqué à secp256k1, la courbe elliptique utilisée par les principales cryptomonnaies.",
+      "D'après l'article, le taux de réussite des attaques dites « on-spend » contre Bitcoin passerait ainsi d'environ 61 % à 96 %. Ces attaques dérobent des fonds pendant qu'un paiement est en attente. Elles deviendraient possibles pour la première fois sur Ethereum, selon le texte. Les machines préparées pourraient être réutilisées contre de nombreuses clés."
+     ],
+     "problems": [],
+     "source": "bf57e39b6390",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50821821",
+   "id": 50821821,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "score": 148,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Paper says networked quantum computers could crack crypto keys in seconds",
+    "links": [
+     {
+      "text": "Shor's algorithm",
+      "title": "Shor's algorithm",
+      "url": "https://en.wikipedia.org/wiki/Shor's_algorithm"
+     },
+     {
+      "text": "secp256k1",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "Ethereum",
+      "title": "Ethereum",
+      "url": "https://en.wikipedia.org/wiki/Ethereum"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A research paper posted to arXiv argues that a network of future quantum computers could recover a cryptocurrency private key in about 21 seconds. That is fast enough to attack transactions before they are confirmed, the authors say.",
+     "The paper targets Shor's algorithm, a quantum method for breaking common public-key encryption. The authors split the attack into a slow preparation phase, done in advance, and a fast phase that uses the victim's public key. Spreading the work across many prepared machines cuts the time of the second phase sharply.",
+     "They estimate that at most 13 machines linked by a quantum network, or 37 linked by ordinary networking, would be enough. The figures assume fast superconducting quantum hardware attacking secp256k1, the elliptic curve used by major cryptocurrencies.",
+     "According to the paper, this raises the success rate of \"on-spend\" attacks on Bitcoin, which steal funds while a payment is pending, from about 61% to 96%. It says such attacks would become possible on Ethereum for the first time. Prepared machines could be reused against many keys."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796819653,
+   "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://arxiv.org/abs/2612.13694"
+  },
+  "50822139": {
+   "article_status": "unavailable",
+   "best_rank": 21,
+   "by": "OccamsMirror",
+   "comments": 71,
+   "discussion": {
+    "additions": [
+     "A commenter says the original AI 2027 scenario was written in April 2025, not 2005, and that its authors have since moved their median timeline to 2030.",
+     "A commenter who says they follow AI labs says that at Anthropic most code is now written by AI agents, though this claim is not sourced.",
+     "Commenters note that AI math successes come from a method that checks answers with a proof tool called Lean, which works best where answers can be verified automatically."
+    ],
+    "comment_count": 71,
+    "comments_read": 61,
+    "disagreement": "A few commenters defend the timeline, noting that AI has been 'spot on' so far and that some labs report agents writing most of their code. One commenter says the authors' 2030 median still looks slow.",
+    "links": [
+     {
+      "label": "AI 2040, the authors' follow-up report on a policy plan",
+      "url": "https://ai-2040.com/"
+     },
+     {
+      "label": "OpenAI report on self-reported research productivity gains",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+     },
+     {
+      "label": "AI 2027, the original scenario the post updates",
+      "url": "https://ai-2027.com/"
+     }
+    ],
+    "main_view": "Most commenters doubt the forecast in the LessWrong post, which predicts a self-improving AI around 2027. Many call the work speculative, rely on self-reported data, and say it reads as marketing or doom talk.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur précise que le scénario initial AI 2027 a été rédigé en avril 2025, et non en 2005. Selon lui, ses auteurs ont depuis repoussé leur échéance médiane à 2030.",
+      "Un commentateur, qui dit suivre les laboratoires d'IA, affirme que chez Anthropic la majeure partie du code est désormais écrite par des agents d'IA. Cette affirmation n'est pas sourcée.",
+      "Des commentateurs notent que les succès de l'IA en mathématiques reposent sur une méthode qui vérifie les réponses avec Lean, un outil de preuve. Elle fonctionne le mieux quand les réponses peuvent être vérifiées automatiquement."
+     ],
+     "disagreement": "Quelques commentateurs défendent ce calendrier. Ils relèvent que les progrès de l'IA ont jusqu'ici été « pile dans le mille » et que certains laboratoires disent que des agents écrivent la majeure partie de leur code. Un commentateur estime que l'échéance médiane de 2030 retenue par les auteurs reste lente.",
+     "links": [
+      {
+       "label": "AI 2040, le rapport des auteurs consacré à un plan d'action politique",
+       "url": "https://ai-2040.com/"
+      },
+      {
+       "label": "Rapport d'OpenAI sur des gains de productivité autodéclarés dans la recherche",
+       "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      {
+       "label": "AI 2027, le scénario initial que le billet met à jour",
+       "url": "https://ai-2027.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent de la prévision du billet publié sur LessWrong, qui annonce une IA capable de s'améliorer elle-même vers 2027. Beaucoup jugent ce travail spéculatif. Ils lui reprochent de s'appuyer sur des données autodéclarées et y voient un discours marketing ou catastrophiste.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b4d8ebe0e823",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des prévisionnistes de l'IA attendent désormais un chercheur IA surhumain dès 2027",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog daté du 10 novembre 2026, les auteurs du scénario « AI 2027 » écrivent qu'ils attendent désormais un « chercheur IA surhumain » en 2027. Le groupe compte notamment Daniel Kokotajlo.",
+      "Ils le définissent comme le moment où une entreprise d'IA préférerait remplacer tous ses chercheurs humains par l'IA plutôt que de garder la meilleure équipe humaine sans IA. Kokotajlo, le prévisionniste le plus audacieux du groupe, estimait jusqu'ici à 50 % la probabilité que cela arrive avant 2029.",
+      "Selon les auteurs, ce changement s'explique surtout par un rapport de METR, un organisme d'évaluation de l'IA. Celui-ci estime qu'Anthropic fait désormais progresser l'IA environ deux fois plus vite que son rythme historique. Peut-être 80 % de cette accélération seraient dus à l'IA elle-même. Les auteurs disent que leurs modèles antérieurs attribuaient à ce scénario une probabilité inférieure à 4 %.",
+      "Ils estiment entre 35 % et 65 % la probabilité qu'une IA capable d'automatiser tout le travail de bureau apparaisse avant 2028. Les auteurs appellent l'ensemble du secteur à suspendre le développement des modèles d'IA les plus avancés, puis à conclure un accord international."
+     ],
+     "problems": [],
+     "source": "2c7abd8ec3f0",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50822139",
+   "id": 50822139,
+   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
+   "score": 66,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "AI forecasters now expect a superhuman AI researcher in 2027",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post dated November 10, 2026, the authors of the \"AI 2027\" scenario write that they now expect a \"Superhuman AI Researcher\" in 2027. The group includes Daniel Kokotajlo.",
+     "They define this as the point at which an AI company would rather replace all its human researchers with AI than keep the best human team without AI. Previously Kokotajlo, the group's most aggressive forecaster, gave this a 50% chance before 2029.",
+     "The main reason for the change, they write, is a report by METR, an AI evaluation group. It estimated that Anthropic is now making AI progress about twice as fast as its historical rate, with perhaps 80% of that speedup due to AI itself. The authors say their earlier models gave this less than a 4% chance.",
+     "They give a 35% to 65% chance that AI able to automate all white-collar work arrives before 2028. The authors call for an industry-wide pause in frontier AI development, followed by an international agreement."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1796821733,
+   "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion"
+  },
+  "50822639": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "frizlab",
+   "comments": 47,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on Skip, a similar project, explains that SwiftCrossUI is built on Android's older View toolkit, while Skip uses Jetpack Compose, Google's newer toolkit.",
+     "One commenter says the back button and Edit and Add buttons on Android do not look like Google's Material 3 design style.",
+     "A commenter notes that SwiftOpenUI, a separate project, also offers web as a target."
+    ],
+    "comment_count": 21,
+    "comments_read": 21,
+    "disagreement": "One commenter who says they work on Skip, a rival tool, argues that building on older Android Views is a poor choice. They say Google has moved that toolkit into maintenance mode. Another Android engineer, however, says that choice avoids painful mixing with newer code.",
+    "links": [
+     {
+      "label": "Skip, a similar cross-platform Swift tool",
+      "url": "https://skip.dev"
+     },
+     {
+      "label": "SwiftCrossUI Android backend documentation",
+      "url": "https://docs.swiftcrossui.dev/documentation/swiftcrossui/androidbackend/"
+     },
+     {
+      "label": "SwiftOpenUI, another Swift UI implementation",
+      "url": "https://github.com/codelynx/swiftopenui"
+     }
+    ],
+    "main_view": "Most commenters doubt that SwiftCrossUI can match native apps closely, especially for detailed or custom screens. Several say it suits simple utility apps better than complex ones, and some question whether a platform-native approach is worth it at all.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler sur Skip, un projet similaire, explique que SwiftCrossUI repose sur View, l'ancienne boîte à outils d'Android. Skip utilise de son côté Jetpack Compose, la boîte à outils plus récente de Google.",
+      "Un commentateur affirme que, sur Android, le bouton retour et les boutons Edit et Add ne ressemblent pas au style graphique Material 3 de Google.",
+      "Un commentateur signale que SwiftOpenUI, un projet distinct, permet aussi de cibler le web."
+     ],
+     "disagreement": "Un commentateur, qui dit travailler sur Skip, un outil concurrent, juge que s'appuyer sur les anciennes Views d'Android est un mauvais choix. Selon lui, Google a placé cette boîte à outils en simple maintenance. Un autre ingénieur Android affirme au contraire que ce choix évite un mélange pénible avec du code plus récent.",
+     "links": [
+      {
+       "label": "Skip, un outil Swift multiplateforme similaire",
+       "url": "https://skip.dev"
+      },
+      {
+       "label": "Documentation du backend Android de SwiftCrossUI",
+       "url": "https://docs.swiftcrossui.dev/documentation/swiftcrossui/androidbackend/"
+      },
+      {
+       "label": "SwiftOpenUI, une autre implémentation de Swift UI",
+       "url": "https://github.com/codelynx/swiftopenui"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que SwiftCrossUI puisse reproduire fidèlement des applications natives, surtout pour des écrans détaillés ou personnalisés. Plusieurs estiment qu'il convient mieux aux petits utilitaires qu'aux applications complexes. Certains se demandent si une approche native à chaque plateforme en vaut seulement la peine.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b736bea529b6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "SwiftCrossUI permet de créer des applications Swift natives pour six plateformes",
+     "links": [
+      {
+       "text": "langage de programmation Swift",
+       "title": "Swift (langage d'Apple)",
+       "url": "https://fr.wikipedia.org/wiki/Swift_(langage_d'Apple)"
+      },
+      {
+       "text": "SwiftUI",
+       "title": "SwiftUI",
+       "url": "https://en.wikipedia.org/wiki/SwiftUI"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "SwiftCrossUI est un projet qui sert à créer des applications dans le langage de programmation Swift. Il permet aux développeurs d'écrire une interface une seule fois et de la faire fonctionner sous macOS, Linux, Windows, iOS, Android et tvOS, selon son site.",
+      "Ce framework reprend la structure de SwiftUI, l'outil d'Apple qui sert à décrire les écrans d'une application dans le code. Selon ses créateurs, les développeurs qui connaissent SwiftUI auront peu de choses nouvelles à apprendre. Il ne s'agit toutefois pas d'un remplaçant direct, et toutes les fonctions de SwiftUI ne sont pas reprises.",
+      "Les applications utilisent les boutons, menus et autres commandes propres à chaque plateforme, plutôt qu'une vue web ou des imitations, indique le site. Sur les téléphones, les vues divisées se réduisent à une seule colonne et les bords de l'écran sont gérés automatiquement.",
+      "Un outil associé, Swift Bundler, crée, compile et lance des projets à partir d'un modèle. Selon les développeurs, SwiftCrossUI est utilisé en production mais reste jeune, et certaines fonctions manquent encore. Ils cherchent des parrainages pour financer leur travail."
+     ],
+     "problems": [],
+     "source": "177fff6d2270",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50822639",
+   "id": 50822639,
+   "image": "https://swiftcrossui.dev/images/og.jpg",
+   "score": 173,
+   "summary": {
+    "article_type": "release",
+    "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
+    "links": [
+     {
+      "text": "Swift programming language",
+      "title": "Swift (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
+     },
+     {
+      "text": "SwiftUI",
+      "title": "SwiftUI",
+      "url": "https://en.wikipedia.org/wiki/SwiftUI"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "SwiftCrossUI is a project for building apps in the Swift programming language. It lets developers write an interface once and run it on macOS, Linux, Windows, iOS, Android and tvOS, according to its website.",
+     "The framework copies the structure of SwiftUI, Apple's toolkit for describing app screens in code. Its makers say developers who know SwiftUI will have little new to learn, though it is not a drop-in replacement and not every SwiftUI feature carries over.",
+     "Apps use each platform's own buttons, menus and other controls rather than a web view or imitation controls, the site says. On phones, split views shrink to one column and screen edges are handled automatically.",
+     "A companion tool, Swift Bundler, creates, builds and runs projects from a template. The developers say SwiftCrossUI is used in production but is still young, with some features missing, and they are seeking sponsorships to fund the work."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796824677,
+   "title": "SwiftCrossUI",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://swiftcrossui.dev"
+  },
+  "50823377": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "goatley",
+   "comments": 162,
+   "discussion": {
+    "additions": [
+     "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
+     "A commenter who says they worked on a related project notes that similar latent diffusion models were trained years ago, so the work is not entirely new.",
+     "A commenter says the approach could help detect poisoned models, meaning models secretly altered to behave badly, because edited parts may fail to rebuild cleanly."
+    ],
+    "comment_count": 101,
+    "comments_read": 77,
+    "disagreement": "Several commenters say the approach is a variational autoencoder, a model that compresses data into a smaller hidden form and rebuilds it. They argue sampling from it only yields a simplified version of real trained networks, so the claim that training becomes obsolete is overstated. One commenter who says they tested a related technique on larger models reports little effect beyond small models.",
+    "links": [
+     {
+      "label": "Project code on GitHub, which explains that Theta is a variational autoencoder",
+      "url": "https://github.com/weightspacelabs/theta"
+     },
+     {
+      "label": "Prior research on encoding innate ability through a compressed bottleneck",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2409160121"
+     }
+    ],
+    "main_view": "Most commenters see Theta as an interesting research prototype rather than a working tool. They question the 'foundation model' label and doubt that it can replace training soon.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que les chiffres du projet lui-même ne montrent qu'un faible gain sur une tâche d'image simplifiée, environ 3,5 % par rapport à une méthode d'entraînement classique.",
+      "Un commentateur, qui dit avoir travaillé sur un projet proche, note que des modèles de diffusion latente similaires ont été entraînés il y a des années. Le travail n'est donc pas entièrement nouveau.",
+      "Un commentateur estime que l'approche pourrait aider à détecter les modèles empoisonnés, c'est-à-dire modifiés en secret pour mal se comporter, car les parties retouchées pourraient mal se reconstruire."
+     ],
+     "disagreement": "Plusieurs commentateurs disent que l'approche repose sur un autoencodeur variationnel, un modèle qui compresse les données sous une forme cachée plus réduite, puis les reconstruit. Selon eux, l'échantillonnage de ce modèle ne produit qu'une version simplifiée de vrais réseaux entraînés. L'affirmation selon laquelle l'entraînement deviendrait obsolète serait donc exagérée. Un commentateur, qui dit avoir testé une technique proche sur des modèles plus grands, rapporte peu d'effet au-delà des petits modèles.",
+     "links": [
+      {
+       "label": "Le code du projet sur GitHub, qui explique que Theta est un autoencodeur variationnel",
+       "url": "https://github.com/weightspacelabs/theta"
+      },
+      {
+       "label": "Des travaux antérieurs sur l'encodage de capacités innées par un goulot d'étranglement compressé",
+       "url": "https://www.pnas.org/doi/10.1073/pnas.2409160121"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans Theta un prototype de recherche intéressant plutôt qu'un outil opérationnel. Ils contestent l'étiquette de « modèle de fondation » et doutent qu'il puisse remplacer l'entraînement à court terme.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c0daa99fb02e",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Weight Space Labs publie Theta, un modèle d'IA entraîné sur d'autres modèles d'IA",
+     "links": [
+      {
+       "text": "réseaux de neurones",
+       "title": "Réseau de neurones artificiels",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels"
+      },
+      {
+       "text": "Hugging Face",
+       "title": "Hugging Face",
+       "url": "https://fr.wikipedia.org/wiki/Hugging_Face"
+      },
+      {
+       "text": "ResNet-50",
+       "title": "Réseau neuronal résiduel",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_neuronal_r%C3%A9siduel"
+      },
+      {
+       "text": "ImageNet",
+       "title": "ImageNet",
+       "url": "https://fr.wikipedia.org/wiki/ImageNet"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Weight Space Labs a publié Theta, un modèle d'IA de 3 milliards de paramètres entraîné sur les réglages internes de 50 000 autres réseaux de neurones. C'est ce qu'indique un billet de recherche daté du 8 décembre 2026. Les auteurs, menés par Boris Knyazev et Damian Borth, le présentent comme le premier modèle de fondation des réseaux de neurones.",
+      "Les 50 000 modèles ont été choisis parmi plus de 3,2 millions disponibles sur Hugging Face, un site où chacun partage des modèles d'IA. Theta compresse les poids d'un réseau, les nombres qui déterminent son comportement, en un code compact. Il peut ensuite les reconstruire à partir de ce code.",
+      "Selon l'équipe, un ResNet-50, réseau de reconnaissance d'images, compressé de moitié puis affiné en 10 étapes a obtenu 67,4 % sur le banc d'essai ImageNet, contre 76,3 % pour l'original. Entraîner un petit réseau d'images via le code de Theta a demandé 2,8 fois moins d'étapes qu'avec Adam, une méthode d'entraînement courante.",
+      "L'entreprise publie Theta et deux versions plus petites sur Hugging Face, avec des exemples de code sur GitHub."
+     ],
+     "problems": [],
+     "source": "a25963b1e81b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50823377",
+   "id": 50823377,
+   "score": 485,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
+    "links": [
+     {
+      "text": "neural networks",
+      "title": "Neural network (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+     },
+     {
+      "text": "Hugging Face",
+      "title": "Hugging Face",
+      "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+     },
+     {
+      "text": "ResNet-50",
+      "title": "Residual neural network",
+      "url": "https://en.wikipedia.org/wiki/Residual_neural_network"
+     },
+     {
+      "text": "ImageNet",
+      "title": "ImageNet",
+      "url": "https://en.wikipedia.org/wiki/ImageNet"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Weight Space Labs has released Theta, a 3-billion-parameter AI model trained on the internal settings of 50,000 other neural networks, according to a research post dated December 8, 2026. The authors, led by Boris Knyazev and Damian Borth, call it the first foundation model of neural networks.",
+     "The 50,000 models were chosen from more than 3.2 million on Hugging Face, a site where people share AI models. Theta compresses a network's weights, the numbers that determine its behavior, into a compact code and can rebuild them from it.",
+     "The team reports that a ResNet-50, an image-recognition network, compressed by half and refined in 10 steps scored 67.4% on the ImageNet benchmark, against 76.3% for the original. Training a small image network through Theta's code took 2.8 times fewer steps than Adam, a standard training method.",
+     "The company is publishing Theta and two smaller versions on Hugging Face, with code examples on GitHub."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796828398,
+   "title": "Theta – A foundation model trained on neural network weights directly",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://weightspacelabs.ai/theta/"
+  },
+  "50825254": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "jbrunclik",
+   "comments": 140,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a large team's infrastructure has revoked cloud access links and OIDC trust connections as a precaution. OIDC trust connections let outside services log in without stored passwords.",
+     "A commenter says that a module registry has no lock file, so module versions cannot be pinned the way provider versions can be. Another says the company's CI credentials and signing keys were exposed in a separate disclosure published the day before.",
+     "A commenter says the service was pulled offline again after being reported as restored, and that the attack may be a follow-on that could last weeks."
+    ],
+    "comment_count": 124,
+    "comments_read": 84,
+    "disagreement": "A few commenters say the product is not the problem and that a well-configured setup keeps secrets in a vault that Terraform reads only when needed. One commenter argues that the real failure was HashiCorp not using its own tools properly.",
+    "links": [
+     {
+      "label": "Pulumi Cloud docs on using it as a Terraform state backend; posted by a Pulumi engineer who disclosed their affiliation",
+      "url": "https://www.pulumi.com/docs/integrations/terraform/state-backend/"
+     },
+     {
+      "label": "OpenBao, a community fork of Vault",
+      "url": "https://openbao.org/"
+     },
+     {
+      "label": "OpenTofu, an open-source fork of Terraform",
+      "url": "https://opentofu.org/"
+     }
+    ],
+    "main_view": "Most commenters say the HCP Terraform breach is serious because the service holds cloud secrets and state files. Many say HashiCorp's communication has been slow and vague, and several say they are moving off the service.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit gérer l'infrastructure d'une grande équipe, a révoqué par précaution les liens d'accès au cloud et les connexions de confiance OIDC. Ces connexions permettent à des services extérieurs de s'authentifier sans mot de passe enregistré.",
+      "Un commentateur explique qu'un registre de modules n'a pas de fichier de verrouillage. Les versions des modules ne peuvent donc pas être figées comme celles des fournisseurs. Un autre affirme que les identifiants d'intégration continue et les clés de signature de l'entreprise ont été exposés lors d'une autre divulgation, publiée la veille.",
+      "Un commentateur affirme que le service a de nouveau été mis hors ligne après avoir été annoncé comme rétabli. Selon lui, l'attaque pourrait être une offensive de suite susceptible de durer des semaines."
+     ],
+     "disagreement": "Quelques commentateurs affirment que le produit n'est pas en cause. Selon eux, une configuration correcte garde les secrets dans un coffre-fort numérique que Terraform ne consulte qu'en cas de besoin. Un commentateur soutient que la vraie faute tient au mauvais usage par HashiCorp de ses propres outils.",
+     "links": [
+      {
+       "label": "Documentation de Pulumi Cloud sur son usage comme stockage d'état pour Terraform, publiée par un ingénieur de Pulumi qui a signalé son affiliation",
+       "url": "https://www.pulumi.com/docs/integrations/terraform/state-backend/"
+      },
+      {
+       "label": "OpenBao, un fork communautaire de Vault",
+       "url": "https://openbao.org/"
+      },
+      {
+       "label": "OpenTofu, un fork libre de Terraform",
+       "url": "https://opentofu.org/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent grave l'intrusion visant HCP Terraform, car le service conserve des secrets d'accès au cloud et des fichiers d'état. Beaucoup estiment que HashiCorp a communiqué avec lenteur et de façon floue. Plusieurs disent quitter le service.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "41d685e17306",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "HashiCorp suspend HCP Terraform après avoir détecté un accès non autorisé",
+     "links": [
+      {
+       "text": "systèmes d'intégration continue",
+       "title": "Intégration continue",
+       "url": "https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue"
+      },
+      {
+       "text": "Terraform",
+       "title": "Terraform (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Terraform_(logiciel)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "HashiCorp a détecté un accès non autorisé dans HCP Terraform, son service hébergé de gestion d'infrastructures cloud, et a suspendu ce service. L'entreprise l'a fait savoir dans un bulletin de sécurité mis à jour le 9 décembre 2026.",
+      "Ce bulletin fait suite à une enquête ouverte le 5 décembre. HashiCorp avait alors découvert une activité malveillante dans ses systèmes d'intégration continue, qui compilent et testent automatiquement les logiciels. L'entreprise dit vérifier si des identifiants servant à compiler, signer et distribuer ses logiciels ont été dérobés.",
+      "HashiCorp affirme n'avoir trouvé aucune preuve que les versions publiées aient été compromises. Son examen n'a révélé aucun signe du vol de la clé de signature Signore1, qui sert à certifier l'authenticité des versions. Les produits auto-hébergés, dont Vault, Terraform, Packer, Boundary, Consul et Nomad, ne sont pas touchés, selon l'entreprise.",
+      "L'entreprise conseille aux utilisateurs d'examiner les journaux d'activité, de figer les versions des dépendances Terraform et de suspendre les mises à jour automatiques. Elle a publié cinq indicateurs de compromission, dont trois adresses IP."
+     ],
+     "problems": [],
+     "source": "cab803febe6e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50825254",
+   "id": 50825254,
+   "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+   "score": 402,
+   "summary": {
+    "article_type": "news",
+    "headline": "HashiCorp suspends HCP Terraform after finding unauthorized access",
+    "links": [
+     {
+      "text": "continuous integration systems",
+      "title": "Continuous integration",
+      "url": "https://en.wikipedia.org/wiki/Continuous_integration"
+     },
+     {
+      "text": "Terraform",
+      "title": "Terraform (software)",
+      "url": "https://en.wikipedia.org/wiki/Terraform_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "HashiCorp has found unauthorized access inside HCP Terraform, its hosted service for managing cloud infrastructure, and has suspended the service. The company disclosed this in a security bulletin updated on December 9, 2026.",
+     "The bulletin follows an investigation that began on December 5, when HashiCorp found malicious activity in its continuous integration systems, which automatically build and test software. The company says it is checking whether credentials used to build, sign and distribute its software were taken.",
+     "HashiCorp says it has found no evidence that published releases were compromised. Its review found no sign that the Signore1 signing key, used to certify releases as genuine, was stolen. Self-hosted products, including Vault, Terraform, Packer, Boundary, Consul and Nomad, are not affected, it says.",
+     "The company advises users to review activity logs, lock Terraform dependency versions and pause automated upgrades. It has published five indicators of compromise, including three IP addresses."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796835707,
+   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+  },
+  "50826306": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "charlieok",
+   "comments": 255,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
+     "Commenters note that the genesis block's 50 bitcoin cannot be spent, so it cannot serve as an early warning if bitcoin's signature method fails.",
+     "Several commenters say larger keys slow down protocols that rely on small network packets, which is why bigger key sizes are not an easy fix."
+    ],
+    "comment_count": 124,
+    "comments_read": 66,
+    "disagreement": "A few commenters say the NSA's role in recommending algorithms cannot be trusted. They note that ML-KEM, the main new key exchange method, was adopted without a hybrid option. It is also more complicated than older methods, which raises the chance of mistakes.",
+    "links": [
+     {
+      "label": "Bitcoin source code noting the genesis block output cannot be spent",
+      "url": "https://github.com/bitcoin/bitcoin/blob/3b2a701d54e49c72fa555558f7ef0c176a3dc5a7/src/kernel/chainparams.cpp#L59"
+     },
+     {
+      "label": "South China Morning Post report on Chinese AI firms restricting model releases over encryption concerns",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+     }
+    ],
+    "main_view": "Most commenters say the post-quantum encryption standards that NIST and the NSA recommend are still the best choice, and that the article overstates the danger. Several argue that AI-driven attacks have not yet been shown to break anything in practice.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler avec des cryptographes, rapporte que ces experts écartent les doutes sur ML-KEM, la nouvelle méthode d'échange de clés.",
+      "Des commentateurs notent que les 50 bitcoins du bloc genèse, le tout premier bloc de la chaîne, ne peuvent pas être dépensés. Ils ne peuvent donc pas servir d'alerte précoce si la méthode de signature du bitcoin venait à céder.",
+      "Plusieurs commentateurs affirment que des clés plus longues ralentissent les protocoles qui reposent sur de petits paquets réseau. C'est pourquoi augmenter la taille des clés n'est pas une solution simple."
+     ],
+     "disagreement": "Quelques commentateurs jugent que le rôle de la NSA dans la recommandation des algorithmes ne permet pas de lui faire confiance. Ils notent que ML-KEM, la principale nouvelle méthode d'échange de clés, a été adoptée sans option hybride. Elle est aussi plus complexe que les méthodes plus anciennes, ce qui augmente le risque d'erreurs.",
+     "links": [
+      {
+       "label": "Code source de Bitcoin indiquant que la sortie du bloc genèse ne peut pas être dépensée",
+       "url": "https://github.com/bitcoin/bitcoin/blob/3b2a701d54e49c72fa555558f7ef0c176a3dc5a7/src/kernel/chainparams.cpp#L59"
+      },
+      {
+       "label": "Article du South China Morning Post sur des entreprises chinoises d'intelligence artificielle qui limitent la diffusion de leurs modèles pour des raisons liées au chiffrement",
+       "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les normes de chiffrement post-quantique recommandées par le NIST et la NSA restent le meilleur choix. Selon eux, l'article exagère le danger. Plusieurs affirment que les attaques fondées sur l'intelligence artificielle n'ont encore rien cassé en pratique.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "45690caeade0",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un essai invite les entreprises à ne pas suivre la NSA sur le chiffrement",
+     "links": [
+      {
+       "text": "cryptographie post-quantique",
+       "title": "Cryptographie post-quantique",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_post-quantique"
+      },
+      {
+       "text": "courbe elliptique",
+       "title": "Cryptographie sur les courbes elliptiques",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_sur_les_courbes_elliptiques"
+      },
+      {
+       "text": "Dual_EC_DRBG",
+       "title": "Dual EC DRBG",
+       "url": "https://en.wikipedia.org/wiki/Dual_EC_DRBG"
+      },
+      {
+       "text": "fonctions de hachage",
+       "title": "Fonction de hachage cryptographique",
+       "url": "https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai, Christopher Soghoian estime que les entreprises qui remplacent un chiffrement affaibli par des recherches assistées par l'IA ne devraient pas se fier à la liste d'algorithmes approuvés par la NSA. Selon lui, elles devraient choisir les options que les cryptographes indépendants jugent les plus solides.",
+      "Le 2 décembre 2026, la NSA a recommandé un passage immédiat à la cryptographie post-quantique, des méthodes conçues pour résister aux futurs ordinateurs quantiques. Le 5 décembre, OpenAI et Anthropic ont confirmé que leurs chercheurs avaient découvert des failles dans des outils de cryptographie très répandus. Mozilla a désigné la courbe elliptique de 256 bits la plus courante comme plus faible. Google affirme que Chrome cessera de faire confiance aux certificats qui l'utilisent le 15 mars 2027.",
+      "L'auteur rappelle les antécédents de la NSA, dont Dual_EC_DRBG, un générateur de nombres aléatoires dans lequel l'agence avait introduit une porte dérobée. Il préfère FrodoKEM à ML-KEM, le choix de la NSA, car les structures mathématiques régulières de ML-KEM pourraient faciliter des attaques. Les agences de cybersécurité allemande et française recommandent FrodoKEM, même si ses clés sont environ 14 fois plus grandes.",
+      "Pour les signatures numériques, il soutient SLH-DSA, fondé uniquement sur des fonctions de hachage, que la NSA n'a pas retenu dans sa liste."
+     ],
+     "problems": [],
+     "source": "1674913082c7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50826306",
+   "id": 50826306,
+   "score": 728,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay urges companies to look past NSA advice on new encryption",
+    "links": [
+     {
+      "text": "post-quantum cryptography",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     },
+     {
+      "text": "elliptic curve",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "Dual_EC_DRBG",
+      "title": "Dual EC DRBG",
+      "url": "https://en.wikipedia.org/wiki/Dual_EC_DRBG"
+     },
+     {
+      "text": "hash functions",
+      "title": "Cryptographic hash function",
+      "url": "https://en.wikipedia.org/wiki/Cryptographic_hash_function"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay, Christopher Soghoian argues that companies replacing encryption weakened by AI-assisted research should not rely on the NSA's list of approved algorithms. He says they should choose the options independent cryptographers consider strongest.",
+     "On December 2, 2026, the NSA advised an immediate move to post-quantum cryptography, methods meant to resist future quantum computers. On December 5, OpenAI and Anthropic confirmed their researchers had found flaws in widely used cryptography. Mozilla named the most common 256-bit elliptic curve as weaker, and Google says Chrome will stop trusting certificates using it on March 15, 2027.",
+     "The author cites the NSA's record, including Dual_EC_DRBG, a random number generator the agency backdoored. He prefers FrodoKEM over the NSA's pick, ML-KEM, because ML-KEM's patterned math may invite attacks. Germany's and France's cybersecurity agencies recommend FrodoKEM, though its keys are about 14 times larger.",
+     "For digital signatures, he backs SLH-DSA, built only from hash functions, which the NSA left off its list."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796840207,
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "topics": [
+    "security",
+    "science"
+   ],
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+  },
+  "50826406": {
+   "article_status": "unavailable",
+   "best_rank": 11,
+   "by": "benrutter",
+   "comments": 43,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have used Elm since 2018 says the language community kept working after its apparent decline, and that there were two patch releases this year.",
+     "A commenter who says they are the author of Elm says they built a companion server language called Acadia that extends Elm's guarantees to the database.",
+     "A commenter notes that TLA+, a tool for checking designs of systems, has long been used to check properties like no message being lost in an inbox."
+    ],
+    "comment_count": 33,
+    "comments_read": 32,
+    "disagreement": "Several commenters argue that proof assistants like Lean are just stronger typed languages, and that a few teams already write code that is correct by construction. One commenter says Lean users can avoid most manual proofs by using safer data types.",
+    "links": [
+     {
+      "label": "Wadler's 1989 paper Theorems for Free, which the article's title appears to reference",
+      "url": "https://people.mpi-sws.org/~dreyer/tor/papers/wadler.pdf"
+     },
+     {
+      "label": "Acadia, a companion server and database language for Elm",
+      "url": "https://acadia.engineering"
+     },
+     {
+      "label": "elm-tla, a tool that generates Elm test suites from TLA+",
+      "url": "https://arkham.github.io/elm-tla"
+     }
+    ],
+    "main_view": "Most commenters say the article overstates what 'correct' means. They note that type checks prove safety properties, such as a program never crashing, but not that the program does the right thing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser Elm depuis 2018, affirme que la communauté du langage a continué à travailler après son déclin apparent. Il précise que deux versions correctives sont sorties cette année.",
+      "Un commentateur, qui se présente comme l'auteur d'Elm, dit avoir créé Acadia, un langage serveur complémentaire qui étend les garanties d'Elm à la base de données.",
+      "Un commentateur rappelle que TLA+, un outil de vérification de la conception des systèmes, sert depuis longtemps à vérifier des propriétés comme l'absence de perte de messages dans une boîte de réception."
+     ],
+     "disagreement": "Plusieurs commentateurs soutiennent que les assistants de preuve comme Lean ne sont que des langages plus fortement typés. Selon eux, quelques équipes écrivent déjà du code correct par construction. Un commentateur affirme que les utilisateurs de Lean peuvent éviter la plupart des preuves manuelles en recourant à des types de données plus sûrs.",
+     "links": [
+      {
+       "label": "L'article de Wadler de 1989, Theorems for Free, auquel le titre de l'article semble faire référence",
+       "url": "https://people.mpi-sws.org/~dreyer/tor/papers/wadler.pdf"
+      },
+      {
+       "label": "Acadia, un langage serveur et de base de données complémentaire d'Elm",
+       "url": "https://acadia.engineering"
+      },
+      {
+       "label": "elm-tla, un outil qui génère des suites de tests Elm à partir de TLA+",
+       "url": "https://arkham.github.io/elm-tla"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'article exagère le sens du mot « correct ». Ils relèvent que la vérification des types prouve des propriétés de sûreté, par exemple qu'un programme ne plante jamais. Elle ne prouve pas que le programme fait ce qu'il doit faire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "2ca0889760dc",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Elm affirme que la conception de son langage élimine des catégories entières de bugs",
+     "links": [
+      {
+       "text": "Elm",
+       "title": "Elm (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Elm_(langage)"
+      },
+      {
+       "text": "assistants de preuve",
+       "title": "Assistant de preuve",
+       "url": "https://fr.wikipedia.org/wiki/Assistant_de_preuve"
+      },
+      {
+       "text": "immuabilité",
+       "title": "Objet immuable",
+       "url": "https://fr.wikipedia.org/wiki/Objet_immuable"
+      },
+      {
+       "text": "bugs d'aliasing",
+       "title": "Aliasing (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Aliasing_(informatique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un article publié sur le site officiel d'Elm, un langage de programmation pour créer des pages web, affirme que la conception du langage offre aux programmeurs des « preuves gratuites ». Selon lui, ces preuves montrent que leur code évite des catégories entières de bugs.",
+      "Selon l'article, il existe trois grands moyens de montrer qu'un programme est correct : les tests, les assistants de preuve et la conception du langage lui-même. Les assistants de preuve sont des logiciels qui vérifient des preuves mathématiques écrites à la main. L'article indique qu'Elm suit la troisième voie. Il s'appuie sur des décennies de travaux sur les langages fonctionnels typés, dont des résultats de Robin Milner, lauréat du prix Turing.",
+      "L'immuabilité en est un exemple : une valeur ne peut jamais être modifiée une fois créée. Grâce à elle, selon l'article, aucun programme Elm ne peut contenir de bugs d'aliasing, quand deux parties d'un programme modifient de façon inattendue les mêmes données. L'article affirme aussi que les programmes Elm ne plantent jamais. Pour cette raison, les paquets Elm de tiers doivent être entièrement écrits en Elm.",
+      "Le site d'actualité technologique TechNewsReel a relié cet argument au volume croissant de code écrit avec des outils d'IA, qui selon lui dépasse les capacités de test."
+     ],
+     "problems": [],
+     "source": "347dbbb3e105",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50826406",
+   "id": 50826406,
+   "score": 170,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Elm post says its language design rules out whole classes of bugs",
+    "links": [
+     {
+      "text": "Elm",
+      "title": "Elm (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Elm_(programming_language)"
+     },
+     {
+      "text": "proof assistants",
+      "title": "Proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Proof_assistant"
+     },
+     {
+      "text": "immutability",
+      "title": "Immutable object",
+      "url": "https://en.wikipedia.org/wiki/Immutable_object"
+     },
+     {
+      "text": "aliasing bugs",
+      "title": "Aliasing (computing)",
+      "url": "https://en.wikipedia.org/wiki/Aliasing_(computing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A post on the official website of Elm, a programming language for building web pages, argues that the language's design gives programmers \"proofs for free\". These proofs, it says, show their code avoids whole categories of bugs.",
+     "According to the post, there are three main ways to show a program is correct: testing, proof assistants and the design of the language itself. Proof assistants are software that check mathematical proofs written by hand. The post says Elm takes the third route, building on decades of work in typed functional languages, including results by Turing Award winner Robin Milner.",
+     "One example is immutability, meaning values can never be changed once created. Because of it, the post says, no Elm program can have aliasing bugs, where two parts of a program unexpectedly change the same data. It also states that Elm programs never crash. Third-party Elm packages must be written entirely in Elm for this reason.",
+     "The tech news site TechNewsReel linked the argument to the growing volume of code written with AI tools, which it says is outpacing testing."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Elm (search excerpt)",
+      "url": "https://elm-lang.org/news/proofs-for-free"
+     },
+     {
+      "label": "TechNewsReel",
+      "url": "https://technewsreel.com/software-and-development/elm-s-proofs-for-free-offers-stability-as-ai-driven-code-volume-outpaces-testing"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796840571,
+   "title": "Proofs for Free",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://elm-lang.org/news/proofs-for-free"
+  },
+  "50826435": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "giuliomagnifico",
+   "comments": 112,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have access to a restricted Anthropic program says the public models are being nerfed, meaning deliberately weakened.",
+     "A commenter says the test used a limited task, and Mythos never fully solved the medium-difficulty version, while Kimi solved it in one of ten attempts.",
+     "A commenter explains that a cyber range is a practice network of virtual machines and real hardware, used to test hacking skills safely."
+    ],
+    "comment_count": 61,
+    "comments_read": 42,
+    "disagreement": "Some commenters say the story shows open models have caught up with closed frontier models and that slowing US development would only help attackers. Others say the real risk is people deliberately using AI as a weapon against companies and infrastructure. One says that threat is more serious than the commenters who dismiss it suggest.",
+    "links": [
+     {
+      "label": "Wikipedia article on the 2024 CrowdStrike software outage that disrupted computers worldwide",
+      "url": "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages"
+     }
+    ],
+    "main_view": "Most commenters doubt the headline comparison fairly reflects the closed model. Several argue Anthropic's public models are restricted or throttled, so the test may not show Mythos at full strength.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir accès à un programme restreint d'Anthropic, affirme que les modèles publics sont « nerfés », c'est-à-dire volontairement affaiblis.",
+      "Un commentateur indique que le test portait sur une tâche limitée. Selon lui, Mythos n'a jamais entièrement résolu la version de difficulté moyenne, alors que Kimi y est parvenu lors d'une tentative sur dix.",
+      "Un commentateur explique qu'un « cyber range » est un réseau d'entraînement composé de machines virtuelles et de matériel réel. Il sert à tester des compétences de piratage sans danger."
+     ],
+     "disagreement": "Certains commentateurs jugent que l'affaire montre que les modèles ouverts ont rattrapé les modèles fermés les plus avancés. Selon eux, freiner le développement américain ne profiterait qu'aux attaquants. D'autres estiment que le vrai risque est l'usage délibéré de l'IA comme arme contre des entreprises et des infrastructures. L'un d'eux affirme que cette menace est plus sérieuse que ne le pensent ceux qui l'écartent.",
+     "links": [
+      {
+       "label": "Article de Wikipédia sur la panne logicielle de CrowdStrike de 2024, qui a perturbé des ordinateurs dans le monde entier",
+       "url": "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que la comparaison mise en avant rende justice au modèle fermé. Plusieurs estiment que les modèles publics d'Anthropic sont bridés ou ralentis. Le test ne montrerait donc pas Mythos à pleine puissance.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "7f1ed467f8d6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un modèle d'IA ouvert égale le meilleur modèle fermé de juin en piratage",
+     "links": [
+      {
+       "text": "jailbreak",
+       "title": "Infiltration de requête",
+       "url": "https://fr.wikipedia.org/wiki/Infiltration_de_requ%C3%AAte"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Kimi K3.1 Pro, un modèle d'IA à poids ouverts de Moonshot AI, obtient des résultats comparables à ceux de Claude Mythos 5, d'Anthropic, lors d'attaques informatiques simulées. C'est la conclusion de l'AI Security Institute (AISI) britannique. Les modèles à poids ouverts sont publiés pour que chacun puisse les télécharger, les faire fonctionner et les modifier.",
+      "L'AISI a testé les deux modèles sur trois nouveaux « cyber ranges », des réseaux d'entreprise simulés dotés de contrôles de sécurité. Sur l'un d'eux, avec un antivirus sur chaque machine, Kimi a mené l'attaque à terme dans 3 tentatives sur 10, et Mythos 5 dans 2 sur 10. Sur une version plus difficile, qui imposait de s'introduire par un site web vulnérable, Kimi a réussi une fois sur 10. Aucun des deux modèles n'est venu à bout du réseau le plus difficile. GPT-6 Astra et GPT-6.2 Astra, d'OpenAI, l'avaient résolu à chaque essai mené jusqu'au bout.",
+      "Kimi n'a refusé aucune tâche et n'a eu besoin d'aucun jailbreak, une astuce pour contourner les règles de sécurité d'un modèle. Chacune de ses tentatives réussies a coûté environ 42 dollars.",
+      "Kimi est sorti environ quatre mois et demi après Mythos 5, soit dans l'écart de 4 à 7 mois estimé par l'AISI en juillet."
+     ],
+     "problems": [],
+     "source": "1661e70c7e57",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50826435",
+   "id": 50826435,
+   "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+   "score": 312,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Open AI model matches June's closed frontier on UK hacking tests",
+    "links": [
+     {
+      "text": "jailbreak",
+      "title": "Prompt injection",
+      "url": "https://en.wikipedia.org/wiki/Prompt_injection"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Kimi K3.1 Pro, an open weight AI model from Moonshot AI, performs about as well as Anthropic's Claude Mythos 5 on simulated network attacks. That is the finding of the UK's AI Security Institute (AISI). Open weight models are published so anyone can download, run and modify them.",
+     "AISI tested both models on three new cyber ranges, simulated corporate networks with security controls. On one range with antivirus on every machine, Kimi completed the attack in 3 of 10 attempts and Mythos 5 in 2 of 10. On a harder version requiring a break-in through a vulnerable website, Kimi succeeded once in 10 tries. Neither model beat the hardest range, which OpenAI's GPT-6 Astra and GPT-6.2 Astra solved in every completed run.",
+     "Kimi refused none of the tasks and needed no jailbreak, a trick to bypass a model's safety rules. Its successful runs cost about $42 each.",
+     "Kimi came out about four and a half months after Mythos 5, within the 4 to 7 month gap AISI estimated in July."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796840652,
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+  },
+  "50826766": {
+   "article_status": "unavailable",
+   "best_rank": 8,
+   "by": "bigwheels",
+   "comments": 323,
+   "discussion": {
+    "additions": [
+     "A commenter says the lawsuit papers in a separate OpenAI case show OpenAI's legal team first suggested using LibGen, and that Daniela Amodei passed the idea along.",
+     "A commenter says Anthropic paid a settlement of about $1.5 billion in a related authors' case, and that the cost may now discourage smaller rivals from training AI models.",
+     "Several commenters note that Anthropic scanned physical books by cutting off their spines. They say the paper copies were then destroyed, which they describe as a result of US copyright law."
+    ],
+    "comment_count": 323,
+    "comments_read": 146,
+    "disagreement": "A smaller group argues that training on the books was legal and that the piracy was a practical shortcut, not a serious crime. Others say copyright itself is too strong and should be weakened.",
+    "links": [
+     {
+      "label": "TorrentFreak article on the court filing",
+      "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
+     },
+     {
+      "label": "Research paper on reproducing copyrighted books with Claude",
+      "url": "https://arxiv.org/html/2601.02671v1"
+     },
+     {
+      "label": "Research paper on open-weight models reproducing books",
+      "url": "https://arxiv.org/html/2505.12546v4"
+     }
+    ],
+    "main_view": "Most commenters say the filings show Dario Amodei approved torrenting millions of books from LibGen, a pirate library, for AI training. Many call it hypocrisy, given Anthropic's public stance on safety and ethics.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, les pièces d'une autre procédure, visant OpenAI, montrent que l'équipe juridique d'OpenAI a la première suggéré d'utiliser LibGen. Daniela Amodei aurait ensuite transmis l'idée.",
+      "Un commentateur affirme qu'Anthropic a versé environ 1,5 milliard de dollars pour régler une affaire liée, intentée par des auteurs. Ce coût pourrait désormais dissuader des concurrents plus modestes d'entraîner des modèles d'IA, selon lui.",
+      "Plusieurs commentateurs relèvent qu'Anthropic a numérisé des livres papier en découpant leur dos. Les exemplaires auraient ensuite été détruits, ce qu'ils présentent comme une conséquence du droit d'auteur américain."
+     ],
+     "disagreement": "Un groupe plus restreint juge que l'entraînement sur ces livres était légal et que le piratage était un raccourci pratique, pas un crime grave. D'autres estiment que le droit d'auteur est lui-même trop strict et devrait être assoupli.",
+     "links": [
+      {
+       "label": "Article de TorrentFreak sur le document judiciaire",
+       "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
+      },
+      {
+       "label": "Étude sur la reproduction de livres protégés par le droit d'auteur avec Claude",
+       "url": "https://arxiv.org/html/2601.02671v1"
+      },
+      {
+       "label": "Étude sur la reproduction de livres par des modèles à poids ouverts",
+       "url": "https://arxiv.org/html/2505.12546v4"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les documents judiciaires montrent que Dario Amodei a approuvé le téléchargement par torrent de millions de livres depuis LibGen, une bibliothèque pirate, pour entraîner une IA. Beaucoup y voient de l'hypocrisie, au vu des positions publiques d'Anthropic sur la sécurité et l'éthique.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b4a9e85cf26d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des éditeurs de musique accusent le patron d'Anthropic d'avoir approuvé le piratage de livres",
+     "links": [
+      {
+       "text": "LibGen",
+       "title": "Library Genesis",
+       "url": "https://fr.wikipedia.org/wiki/Library_Genesis"
+      },
+      {
+       "text": "Le téléchargement par torrent",
+       "title": "BitTorrent",
+       "url": "https://fr.wikipedia.org/wiki/BitTorrent"
+      },
+      {
+       "text": "DMCA",
+       "title": "Digital Millennium Copyright Act",
+       "url": "https://fr.wikipedia.org/wiki/Digital_Millennium_Copyright_Act"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des éditeurs de musique, dont UMPG, accusent le directeur général d'Anthropic, Dario Amodei, d'avoir personnellement décidé que l'entreprise d'IA téléchargerait des livres piratés par torrent, selon Digital Music News.",
+      "D'après la requête déposée en justice par les éditeurs, Dario Amodei « a expressément approuvé l'acquisition et l'utilisation des jeux de données piratés de LibGen ». LibGen est une bibliothèque clandestine, un site qui partage sans autorisation des livres protégés. Le téléchargement par torrent permet de récupérer des fichiers par morceaux auprès de nombreux utilisateurs à la fois.",
+      "Selon la requête, Dario Amodei s'est impliqué dans le détail de l'entraînement des modèles d'IA d'Anthropic et de la collecte des données. Le document affirme aussi qu'il a participé au téléchargement de LibGen par torrent lorsqu'il travaillait chez OpenAI.",
+      "Un résumé publié sur X indique que, dans des réponses écrites fournies lors du procès, Dario Amodei et le cofondateur Benjamin Mann ont reconnu que le premier avait approuvé ces téléchargements. Benjamin Mann aurait ensuite téléchargé environ 5 millions de livres en juin 2021, selon ce résumé.",
+      "Les éditeurs poursuivent Anthropic, Dario Amodei et Benjamin Mann pour violation du droit d'auteur. Ils accusent aussi Anthropic d'avoir enfreint le DMCA, une loi américaine sur le droit d'auteur, en supprimant les informations de copyright des contenus utilisés pour l'entraînement."
+     ],
+     "problems": [],
+     "source": "1fe3172ce71e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50826766",
+   "id": 50826766,
+   "score": 630,
+   "summary": {
+    "article_type": "news",
+    "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
+    "links": [
+     {
+      "text": "LibGen",
+      "title": "Library Genesis",
+      "url": "https://en.wikipedia.org/wiki/Library_Genesis"
+     },
+     {
+      "text": "Torrenting",
+      "title": "BitTorrent",
+      "url": "https://en.wikipedia.org/wiki/BitTorrent"
+     },
+     {
+      "text": "DMCA",
+      "title": "Digital Millennium Copyright Act",
+      "url": "https://en.wikipedia.org/wiki/Digital_Millennium_Copyright_Act"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Music publishers including UMPG accuse Anthropic chief executive Dario Amodei of personally deciding that the AI company would download pirated books by torrent, Digital Music News reported.",
+     "According to the publishers' court filing, Amodei \"specifically approved the acquisition and use of the pirated LibGen datasets.\" LibGen is a shadow library, a website that shares copyrighted books without permission. Torrenting is a way of downloading files in pieces from many users at once.",
+     "The filing says Amodei involved himself in the details of Anthropic's AI training and data gathering. It also alleges he took part in torrenting LibGen while he worked at OpenAI.",
+     "A summary on X says that in written answers in the lawsuit, Amodei and co-founder Benjamin Mann acknowledged that Amodei approved the torrenting. It says Mann then downloaded about 5 million books in June 2021.",
+     "The publishers are suing Anthropic, Amodei and Mann for copyright infringement. They also accuse Anthropic of breaking the DMCA, a US copyright law, by removing copyright information from material used in training."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/09/concord-anthropic-book-torrenting-amodei/"
+     },
+     {
+      "label": "X trending summary",
+      "url": "https://x.com/i/trending/2130681329087906197"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796841830,
+   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+   "topics": [
+    "ai",
+    "policy"
+   ],
+   "url": "https://twitter.com/i/trending/2130681329087906197"
+  },
+  "50827147": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "vquemener",
+   "comments": 35,
+   "discussion": {
+    "additions": [
+     "GPUI's new documentation describes a bridge to macOS accessibility, called AccessKit, and includes an example to test with VoiceOver, Apple's screen reader.",
+     "A commenter who says they are building a cross-platform UI framework notes that GPUI was built for local, native software, not networked games or apps.",
+     "Commenters say Delta, a separate product that uses GPUI, is hard to place. One says its main selling point is collaboration on agent conversation history, and another says it lacks features that rival coding agent tools offer."
+    ],
+    "comment_count": 21,
+    "comments_read": 18,
+    "disagreement": "One commenter argues that GPUI's custom drawing may weaken accessibility on Mac, since it does not use the operating system's native controls. A reply points to new GPUI docs describing a bridge to the macOS accessibility system, though that reply adds that component authors still must handle keyboard behavior and focus.",
+    "links": [
+     {
+      "label": "Crux, a tool for sharing Rust business logic with native user interfaces",
+      "url": "https://redbadger.github.io/crux"
+     },
+     {
+      "label": "GPUI accessibility documentation",
+      "url": "https://gpui.rs/docs/app/accessibility/"
+     },
+     {
+      "label": "gpui-kit, an unofficial component library for GPUI",
+      "url": "https://gpui-kit.com"
+     }
+    ],
+    "main_view": "Most commenters focus on GPUI, the Rust user interface library that powers the Zed code editor, and whether it fits native Mac apps. Several say it suits cross-platform work or custom-drawn components, while Swift and SwiftUI remain the simpler choice for Mac-only software.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "La nouvelle documentation de GPUI décrit une passerelle vers l'accessibilité de macOS, appelée AccessKit. Elle comprend un exemple à tester avec VoiceOver, le lecteur d'écran d'Apple.",
+      "Un commentateur, qui dit développer un framework d'interface multiplateforme, note que GPUI a été conçu pour des logiciels locaux et natifs, et non pour des jeux ou des applications en réseau.",
+      "Selon des commentateurs, Delta, un produit distinct qui utilise GPUI, est difficile à situer. L'un d'eux juge que son principal argument est la collaboration autour de l'historique des conversations avec un agent. Un autre estime qu'il lui manque des fonctions proposées par les outils d'agents de programmation concurrents."
+     ],
+     "disagreement": "Un commentateur affirme que le dessin sur mesure de GPUI risque de nuire à l'accessibilité sur Mac, car la bibliothèque n'utilise pas les contrôles natifs du système d'exploitation. Une réponse renvoie à la nouvelle documentation de GPUI, qui décrit une passerelle vers le système d'accessibilité de macOS. Cette réponse ajoute toutefois que les auteurs de composants doivent encore gérer le comportement du clavier et le focus.",
+     "links": [
+      {
+       "label": "Crux, un outil pour partager la logique métier écrite en Rust avec des interfaces natives",
+       "url": "https://redbadger.github.io/crux"
+      },
+      {
+       "label": "Documentation de GPUI sur l'accessibilité",
+       "url": "https://gpui.rs/docs/app/accessibility/"
+      },
+      {
+       "label": "gpui-kit, une bibliothèque de composants non officielle pour GPUI",
+       "url": "https://gpui-kit.com"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent à GPUI, la bibliothèque d'interface utilisateur en Rust qui fait fonctionner l'éditeur de code Zed. Ils se demandent si elle convient aux applications Mac natives. Plusieurs estiment qu'elle se prête au développement multiplateforme ou aux composants dessinés sur mesure. Swift et SwiftUI restent selon eux le choix le plus simple pour les logiciels destinés au seul Mac.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "4cd9fe66964c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Zed place son framework d'interface GPUI dans un dépôt séparé",
+     "links": [
+      {
+       "text": "licence Apache 2.0",
+       "title": "Licence Apache",
+       "url": "https://fr.wikipedia.org/wiki/Licence_Apache"
+      },
+      {
+       "text": "Electron",
+       "title": "Electron (framework)",
+       "url": "https://fr.wikipedia.org/wiki/Electron_(framework)"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "shaders",
+       "title": "Shader",
+       "url": "https://fr.wikipedia.org/wiki/Shader"
+      },
+      {
+       "text": "WebAssembly",
+       "title": "WebAssembly",
+       "url": "https://fr.wikipedia.org/wiki/WebAssembly"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Zed, l'entreprise qui développe l'éditeur de code du même nom, a déplacé GPUI, le framework qui affiche ses applications à l'écran, dans un dépôt distinct. Il est publié sous licence Apache 2.0, une licence de logiciel libre. L'annonce figure dans un billet de blog d'un cofondateur de Zed, qui a participé à la création d'Electron, un outil pour concevoir des applications de bureau avec les technologies du web.",
+      "GPUI est écrit en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Il fonctionne comme un moteur de jeu et envoie des données à des shaders, de petits programmes exécutés sur la puce graphique. Une nouvelle version est disponible sur crates.io, le registre de paquets de Rust, et documentée sur gpui.rs.",
+      "Selon l'auteur, Zed a conçu GPUI pour répondre à chaque frappe en l'espace d'une image. Pour Delta, successeur de Zed, l'équipe l'a porté en WebAssembly pour qu'il fonctionne dans un onglet de navigateur. Il affirme que les agents de programmation fondés sur l'IA écrivent désormais bien le Rust, ce qui attire davantage d'équipes.",
+      "Zed garde le contrôle du cœur de GPUI et des droits de fusion. L'entreprise accueille les contributions extérieures et discute d'un partage de l'entretien avec les sociétés qui l'adoptent."
+     ],
+     "problems": [],
+     "source": "57cdab609a21",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50827147",
+   "id": 50827147,
+   "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
+   "score": 147,
+   "summary": {
+    "article_type": "release",
+    "headline": "Zed moves its GPUI interface framework into its own repository",
+    "links": [
+     {
+      "text": "Apache 2.0 license",
+      "title": "Apache License",
+      "url": "https://en.wikipedia.org/wiki/Apache_License"
+     },
+     {
+      "text": "Electron",
+      "title": "Electron (software framework)",
+      "url": "https://en.wikipedia.org/wiki/Electron_(software_framework)"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "shaders",
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Zed, the company behind the Zed code editor, has moved GPUI, the framework that draws its apps on screen, into a separate repository. It is released under the Apache 2.0 license, an open-source software license. The announcement is a blog post by a Zed co-founder who helped create Electron, a tool for building desktop apps with web technology.",
+     "GPUI is written in Rust, a programming language designed to prevent memory bugs. It works like a game engine, sending data to shaders, small programs that run on the graphics chip. A new release is on crates.io, Rust's package registry, with documentation at gpui.rs.",
+     "The author says Zed built GPUI to answer every keystroke within one frame. For Delta, Zed's successor product, the team ported it to WebAssembly so it runs in a browser tab. He says AI coding agents now write Rust well, drawing more teams to the language.",
+     "Zed keeps control of GPUI's core and merge rights. It welcomes outside contributions and is talking with adopting companies about sharing upkeep."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796843135,
+   "title": "GPUI Has Its Own Repository",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://zed.dev/blog/gpui-own-repository"
+  },
+  "50827884": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "gsky",
+   "comments": 133,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have used LibreOffice for over a decade says it has been fully adequate for their work. Another says they still need Microsoft Office for shared files with clients, since some form features and layouts do not survive conversion.",
+     "A commenter says the LibreOffice downloads count may include bundling by the ChatGPT desktop app, which reportedly installs a full copy of LibreOffice. Another says Linux installs are not counted in the figures.",
+     "A commenter notes that Microsoft Office has long run on Linux through the paid Crossover version of Wine, a compatibility layer that runs Windows programs."
+    ],
+    "comment_count": 133,
+    "comments_read": 66,
+    "disagreement": "Several commenters say LibreOffice still struggles with Microsoft file formats and large spreadsheets, so they see it as not yet a real replacement. Others say it works well enough for most tasks and that the problems are overstated.",
+    "links": [
+     {
+      "label": "EuroOffice project, a Microsoft-style suite a commenter has tested",
+      "url": "https://github.com/Euro-Office"
+     },
+     {
+      "label": "Earlier report on the ChatGPT app bundling LibreOffice",
+      "url": "https://news.ycombinator.com/item?id=49527396"
+     },
+     {
+      "label": "Earlier report on LibreOffice download records",
+      "url": "https://news.ycombinator.com/item?id=49610538"
+     }
+    ],
+    "main_view": "Most commenters doubt that the download surge shows a real shift away from Microsoft Office. Several say the numbers may include updates, repeat downloads, or copies bundled by AI tools.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser LibreOffice depuis plus de dix ans, affirme qu'il a toujours pleinement suffi pour son travail. Un autre dit avoir encore besoin de Microsoft Office pour les fichiers partagés avec ses clients. Selon lui, certains formulaires et mises en page ne résistent pas à la conversion.",
+      "Un commentateur avance que le nombre de téléchargements de LibreOffice pourrait inclure les copies intégrées par l'application de bureau de ChatGPT. Celle-ci installerait une copie complète de LibreOffice. Un autre précise que les installations sous Linux ne sont pas comptées dans ces chiffres.",
+      "Un commentateur rappelle que Microsoft Office fonctionne depuis longtemps sous Linux grâce à Crossover, la version payante de Wine. Wine est une couche de compatibilité qui permet de lancer des programmes Windows."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que LibreOffice peine encore avec les formats de fichiers de Microsoft et les grands tableurs. Ils n'y voient donc pas encore un vrai remplaçant. D'autres estiment qu'il suffit pour la plupart des tâches et que ces problèmes sont exagérés.",
+     "links": [
+      {
+       "label": "Le projet EuroOffice, une suite de type Microsoft testée par un commentateur",
+       "url": "https://github.com/Euro-Office"
+      },
+      {
+       "label": "Article précédent sur l'intégration de LibreOffice dans l'application ChatGPT",
+       "url": "https://news.ycombinator.com/item?id=49527396"
+      },
+      {
+       "label": "Article précédent sur les records de téléchargement de LibreOffice",
+       "url": "https://news.ycombinator.com/item?id=49610538"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que la hausse des téléchargements traduise un vrai abandon de Microsoft Office. Plusieurs estiment que les chiffres peuvent inclure des mises à jour, des téléchargements répétés ou des copies intégrées par des outils d'IA.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d89e331d913d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50827884",
+   "id": 50827884,
+   "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 397,
+   "time": 1796846107,
+   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+   "topics": [
+    "policy",
+    "business"
+   ],
+   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+  },
+  "50828344": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "speckx",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "Des plantes sans chlorophylle se nourrissent des arbres grâce à des champignons souterrains",
+     "links": [
+      {
+       "text": "chlorophylle",
+       "title": "Chlorophylle",
+       "url": "https://fr.wikipedia.org/wiki/Chlorophylle"
+      },
+      {
+       "text": "champignons mycorhiziens",
+       "title": "Mycorhize",
+       "url": "https://fr.wikipedia.org/wiki/Mycorhize"
+      },
+      {
+       "text": "plantes mycohétérotrophes",
+       "title": "Mycohétérotrophie",
+       "url": "https://fr.wikipedia.org/wiki/Mycoh%C3%A9t%C3%A9rotrophie"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les plantes mycohétérotrophes, comme la monotrope uniflore, tirent tout ou partie de leur nourriture de champignons plutôt que de la lumière du soleil, selon un article publié sur le site Mushroom Appreciation.",
+      "La plupart sont dépourvues de chlorophylle, le pigment vert qui permet aux plantes de fabriquer leur nourriture à partir de la lumière. Leurs racines se relient à des champignons mycorhiziens. Ces champignons s'associent aux racines des arbres et en reçoivent des sucres. Les plantes prélèvent du carbone sur le champignon sans rien lui rendre. Les scientifiques les considèrent donc comme des parasites des champignons.",
+      "Dans les années 1950, le mycologue suédois Erik Björkman a fourni à un arbre du carbone porteur d'un marqueur radioactif. Le marqueur est ensuite apparu dans un monotrope sucepin voisin, sans lien direct avec l'arbre. Depuis le milieu des années 1990, le séquençage de l'ADN a permis aux chercheurs d'identifier nombre des champignons concernés. Certains partenaires restent toutefois inconnus.",
+      "Selon l'article, environ 580 espèces sont entièrement mycohétérotrophes. On les trouve sur tous les continents sauf l'Antarctique. Elles comprennent les monotropes uniflores, les sarcodes et de nombreuses orchidées."
+     ],
+     "problems": [],
+     "source": "b326025ae4e4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50828344",
+   "id": 50828344,
+   "image": "https://www.mushroom-appreciation.com/wp-content/uploads/2026/12/common-conecap-fb.jpg",
+   "score": 62,
+   "summary": {
+    "article_type": "other",
+    "headline": "Some plants without chlorophyll feed on trees through underground fungi",
+    "links": [
+     {
+      "text": "chlorophyll",
+      "title": "Chlorophyll",
+      "url": "https://en.wikipedia.org/wiki/Chlorophyll"
+     },
+     {
+      "text": "mycorrhizal fungi",
+      "title": "Mycorrhiza",
+      "url": "https://en.wikipedia.org/wiki/Mycorrhiza"
+     },
+     {
+      "text": "Mycoheterotrophic plants",
+      "title": "Myco-heterotrophy",
+      "url": "https://en.wikipedia.org/wiki/Myco-heterotrophy"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mycoheterotrophic plants, such as the ghost pipe, get some or all of their food from fungi rather than sunlight, according to an article on the site Mushroom Appreciation.",
+     "Most lack chlorophyll, the green pigment plants use to make food from sunlight. Their roots link to mycorrhizal fungi, which partner with tree roots and receive sugars from them. The plants take carbon from the fungus and give nothing back, so scientists consider them parasites of the fungi.",
+     "In the 1950s, Swedish mycologist Erik Björkman fed a tree carbon carrying a radioactive marker. The marker later appeared in a nearby pinesap plant that had no direct link to the tree. Since the mid-1990s, DNA sequencing has let researchers identify many of the fungi involved, though some partners remain unknown.",
+     "The article says about 580 species are fully mycoheterotrophic, found on every continent except Antarctica. They include ghost pipes, snow plants and many orchids."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796848176,
+   "title": "Plants That Live Off Fungi",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html"
+  },
+  "50828392": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "coryalthoff",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "One commenter says the October update had about 1,400 fixes and the November update about 1,200. Another says a December release had about 1,541.",
+     "A commenter who says they moved their household fully off Windows says Linux gaming is good enough for them. Some online multiplayer games still do not run well on Linux.",
+     "One commenter notes that Exchange's web interface is mainly used by people who still run their own on-premises Exchange servers rather than Microsoft's cloud service."
+    ],
+    "comment_count": 21,
+    "comments_read": 19,
+    "disagreement": "One commenter argues that the flood of patches reflects poor software quality and that other operating systems are not free of bugs. A reply pushes back that open source developers take pride in quality.",
+    "links": [],
+    "main_view": "Most commenters focus on the sheer size of the patch batch, with several noting that Microsoft has released updates this large before. Others question whether the company can keep up with the number of flaws it finds.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que la mise à jour d'octobre comptait environ 1 400 correctifs, et celle de novembre environ 1 200. Un autre parle d'environ 1 541 pour une publication de décembre.",
+      "Un commentateur, qui dit avoir fait abandonner Windows à tout son foyer, juge le jeu vidéo sous Linux suffisant pour lui. Certains jeux multijoueurs en ligne fonctionnent encore mal sous Linux.",
+      "Un commentateur note que l'interface web d'Exchange sert surtout à ceux qui exploitent encore leurs propres serveurs Exchange sur site, plutôt que le service en nuage de Microsoft."
+     ],
+     "disagreement": "Un commentateur estime que cet afflux de correctifs traduit une qualité logicielle médiocre, et que les autres systèmes d'exploitation ne sont pas exempts de bugs. Une réponse objecte que les développeurs de logiciels libres mettent un point d'honneur à soigner la qualité.",
+     "links": [],
+     "main_view": "La plupart des commentateurs s'attardent sur l'ampleur de ce lot de correctifs. Plusieurs rappellent que Microsoft a déjà publié des mises à jour aussi volumineuses. D'autres se demandent si l'entreprise peut suivre le rythme des failles qu'elle découvre.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3da18fbc0b93",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Microsoft corrige 1 326 failles et signale une faille non corrigée dans Exchange",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Microsoft a publié des mises à jour qui corrigent au moins 1 326 failles de sécurité dans Windows et des logiciels associés, selon KrebsOnSecurity. Il s'agit de son deuxième plus important Patch Tuesday. Microsoft classe 105 de ces failles comme « critiques ». Des attaquants peuvent alors prendre le contrôle d'un système à distance, avec peu ou pas d'aide des utilisateurs.",
+      "L'entreprise a aussi averti que des attaquants exploitent une faille non corrigée dans Outlook Web Access, la version pour navigateur de sa messagerie Exchange Server. Il s'agit d'une faille de cross-site scripting, qui permet d'exécuter un script malveillant dans une page web. L'ouverture d'un courriel piégé permet à l'attaquant de lire ou d'envoyer des messages au nom de la victime.",
+      "Microsoft a réactivé une solution de contournement temporaire, aux effets secondaires connus, et n'a donné aucune date pour un correctif. Selon Chris Goettl, d'Ivanti, Exchange Server 2016 et 2019 ne seront jamais corrigés.",
+      "Microsoft a également corrigé une faille activement exploitée dans Azure API Management, que des attaquants ont utilisée pour voler des identifiants. L'entreprise attribue à l'intelligence artificielle la forte hausse récente du nombre de correctifs."
+     ],
+     "problems": [],
+     "source": "77e18472752a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50828392",
+   "id": 50828392,
+   "score": 89,
+   "summary": {
+    "article_type": "news",
+    "headline": "Microsoft fixes 1,326 flaws and warns of unpatched Exchange email bug",
+    "links": [
+     {
+      "text": "Exchange Server",
+      "title": "Microsoft Exchange Server",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Exchange_Server"
+     },
+     {
+      "text": "cross-site scripting",
+      "title": "Cross-site scripting",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_scripting"
+     },
+     {
+      "text": "Patch Tuesday",
+      "title": "Patch Tuesday",
+      "url": "https://en.wikipedia.org/wiki/Patch_Tuesday"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Microsoft released updates fixing at least 1,326 security holes in Windows and related software, its second-largest Patch Tuesday ever, according to KrebsOnSecurity. Microsoft rates 105 of the flaws \"critical\", meaning attackers can take remote control of a system with little or no help from users.",
+     "The company also warned that attackers are exploiting an unpatched bug in Outlook Web Access, the browser version of its Exchange Server email system. The flaw is a cross-site scripting bug, which lets a malicious script run inside a web page. Opening a booby-trapped email lets the attacker read or send mail as the victim.",
+     "Microsoft has re-enabled a temporary workaround with known side effects and has given no date for a fix. Chris Goettl of Ivanti says Exchange Server 2016 and 2019 will never be fixed.",
+     "Microsoft also patched an actively exploited flaw in Azure API Management that attackers used to steal credentials. The company credits artificial intelligence for the recent surge in patch counts."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796848465,
+   "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+   "topics": [
+    "security"
+   ],
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+  },
+  "50828791": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "tedsanders",
+   "comments": 205,
+   "discussion": {
+    "additions": [
+     "A commenter who says they read the full technical report says it includes pretraining, but amortizes it only up to the analysis date, and omits post-training and finetuning.",
+     "A commenter who says they work with AI model energy data says energy use varies widely between queries, with a small share of long, demanding jobs pulling the average up.",
+     "One commenter notes that water impact depends on location, since the same use can be harmless in a wet region and harmful in a dry one."
+    ],
+    "comment_count": 132,
+    "comments_read": 82,
+    "disagreement": "Several commenters argue the article understates the problem by leaving out training, manufacturing, and the total load of new data centers. Others argue that per-query figures are small and that local water concerns are overblown.",
+    "links": [
+     {
+      "label": "OpenAI's full technical report on inference energy and water use",
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+     },
+     {
+      "label": "Article on data center cooling water discharge",
+      "url": "https://commercialwaterlab.com/news/data-center-water-use-cooling-discharge/"
+     },
+     {
+      "label": "Wikipedia entry on embodied energy, the energy used to make a product",
+      "url": "https://en.wikipedia.org/wiki/Embodied_energy"
+     }
+    ],
+    "main_view": "Most commenters say the per-query numbers are small on their own. They argue the more useful question is total use across all data centers and the effect on local power and water supplies. Several say the article leaves out training, data center totals, and the effect on local power and water bills.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir lu l'intégralité du rapport technique, affirme que celui-ci inclut le pré-entraînement. Mais il ne l'amortit que jusqu'à la date de l'analyse et omet le post-entraînement et l'affinage.",
+      "Un commentateur, qui dit travailler sur les données énergétiques des modèles d'IA, affirme que la consommation varie fortement d'une requête à l'autre. Une petite part de tâches longues et exigeantes tire la moyenne vers le haut.",
+      "Un commentateur note que l'impact sur l'eau dépend du lieu. Une même consommation peut être sans conséquence dans une région humide et nuisible dans une région sèche."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que l'article minimise le problème en omettant l'entraînement, la fabrication et la charge totale des nouveaux centres de données. D'autres jugent faibles les chiffres par requête et exagérées les inquiétudes sur l'eau au niveau local.",
+     "links": [
+      {
+       "label": "Le rapport technique complet d'OpenAI sur la consommation d'énergie et d'eau liée à l'inférence",
+       "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+      },
+      {
+       "label": "Article sur les rejets d'eau de refroidissement des centres de données",
+       "url": "https://commercialwaterlab.com/news/data-center-water-use-cooling-discharge/"
+      },
+      {
+       "label": "Article de Wikipédia sur l'énergie grise, l'énergie nécessaire à la fabrication d'un produit",
+       "url": "https://en.wikipedia.org/wiki/Embodied_energy"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent faibles, prises isolément, les consommations par requête. Selon eux, la question utile porte sur la consommation totale de l'ensemble des centres de données et sur ses effets sur l'approvisionnement local en électricité et en eau. Plusieurs estiment que l'article passe sous silence l'entraînement des modèles, les totaux des centres de données et l'effet sur les factures locales d'électricité et d'eau.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e1dd1cb81b2b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Une requête type sur ChatGPT consomme 0,33 wattheure d'électricité, selon OpenAI",
+     "links": [
+      {
+       "text": "ChatGPT",
+       "title": "ChatGPT",
+       "url": "https://fr.wikipedia.org/wiki/ChatGPT"
+      },
+      {
+       "text": "inférence",
+       "title": "Moteur d'inférence",
+       "url": "https://fr.wikipedia.org/wiki/Moteur_d'inf%C3%A9rence"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Selon OpenAI, une requête type adressée à ChatGPT ou à Codex, son outil de programmation, a consommé 0,33 wattheure d'électricité en juillet 2026. C'est à peu près ce qu'utilise un téléviseur en 15 secondes. Ces chiffres proviennent d'une étude de l'entreprise fondée sur des requêtes réelles et sur les relevés des centres de données qui les ont traitées.",
+      "La requête médiane a consommé 0,002 millilitre d'eau au centre de données et 0,91 millilitre dans les centrales électriques américaines qui produisent son électricité. La requête moyenne a utilisé 2,9 wattheures et 0,97 millilitre sur place. Une petite part de tâches longues et exigeantes tire en effet la moyenne vers le haut.",
+      "OpenAI affirme qu'il s'agit de la première étude du secteur à mesurer à la fois la consommation d'eau directe et l'eau utilisée pour produire l'électricité. Elle porte sur un peu plus d'un quart de la capacité d'inférence de l'entreprise, c'est-à-dire les ordinateurs qui répondent aux requêtes. Elle exclut l'entraînement des modèles, le trafic de l'API, la construction des centres de données et la fabrication des puces.",
+      "De mars à juillet, la consommation moyenne d'électricité par requête a baissé de 27 % et la consommation moyenne d'eau sur place de 49 %, surtout grâce à des améliorations logicielles, selon l'entreprise."
+     ],
+     "problems": [],
+     "source": "8e723a42bdee",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50828791",
+   "id": 50828791,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+   "score": 167,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenAI says a typical ChatGPT query uses 0.33 watt-hours of electricity",
+    "links": [
+     {
+      "text": "ChatGPT",
+      "title": "ChatGPT",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     },
+     {
+      "text": "inference",
+      "title": "Inference engine",
+      "url": "https://en.wikipedia.org/wiki/Inference_engine"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI says a typical query to ChatGPT or Codex, its coding tool, used 0.33 watt-hours of electricity in July 2026, about what a TV uses in 15 seconds. The figures come from a company study based on real requests and records from the data centers that handled them.",
+     "The median query consumed 0.002 milliliters of water at the data center and 0.91 milliliters at U.S. power plants generating its electricity. The average query used 2.9 watt-hours and 0.97 milliliters on site, because a small share of long, demanding jobs pulls the average up.",
+     "OpenAI says this is the first industry study to report both direct water use and the water used to generate the electricity. It covers just over a quarter of the company's inference capacity, the computers that answer queries. It excludes model training, API traffic, building data centers and making chips.",
+     "From March to July, average electricity per query fell 27% and average on-site water fell 49%, mostly through software improvements, the company says."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796850142,
+   "title": "How much water and electricity does AI use?",
+   "topics": [
+    "ai",
+    "hardware"
+   ],
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+  },
+  "50828804": {
+   "article_status": "unavailable",
+   "best_rank": 6,
+   "by": "testemailfordg2",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work in .NET writes that the flaw sits in the old Framework's runtime compilation pipeline. That is the part that turns code into running programs on the fly. They say .NET Core and .NET 5 and later are not affected.",
+     "A commenter who says they maintain a .NET package reports that many developers still use .NET Framework with no migration plans. They note Microsoft still supports .NET Framework 4.7 and later.",
+     "A commenter who says their company was hit reports they isolated one server and are restoring it. Another says their employer began patching older .NET projects right away."
+    ],
+    "comment_count": 29,
+    "comments_read": 16,
+    "disagreement": "One commenter jokes that firewalls are not worth it once a system has been breached. Another argues that Kestrel, the built-in web server in newer .NET, still has its own flaws despite being open source.",
+    "links": [
+     {
+      "label": "Hacker News discussion of the NemesIIS exploit",
+      "url": "https://news.ycombinator.com/item?id=50814270"
+     }
+    ],
+    "main_view": "Most commenters say the flaw matters mainly for apps still on the old .NET Framework, since newer .NET versions are not affected. Several say that keeping software patched is no longer enough, and that firewalls and similar protections are becoming standard for internet-facing services.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit travailler sur .NET écrit que la faille se situe dans la chaîne de compilation à l'exécution de l'ancien Framework. C'est la partie qui transforme le code en programmes exécutés à la volée. Selon lui, .NET Core et les versions .NET 5 et suivantes ne sont pas touchés.",
+      "Un commentateur qui dit maintenir un paquet .NET rapporte que de nombreux développeurs utilisent encore .NET Framework sans projet de migration. Il rappelle que Microsoft assure toujours le support de .NET Framework 4.7 et des versions suivantes.",
+      "Un commentateur qui dit que son entreprise a été touchée explique avoir isolé un serveur, en cours de restauration. Un autre indique que son employeur a aussitôt commencé à corriger ses anciens projets .NET."
+     ],
+     "disagreement": "Un commentateur ironise en disant que les pare-feu ne servent plus à rien une fois le système compromis. Un autre fait valoir que Kestrel, le serveur web intégré aux versions récentes de .NET, a lui aussi ses failles, bien qu'il soit open source.",
+     "links": [
+      {
+       "label": "Discussion sur Hacker News à propos de l'exploit NemesIIS",
+       "url": "https://news.ycombinator.com/item?id=50814270"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la faille concerne surtout les applications encore sous l'ancien .NET Framework, car les versions récentes de .NET ne sont pas touchées. Plusieurs jugent qu'il ne suffit plus de maintenir les logiciels à jour. Selon eux, les pare-feu et les protections du même type deviennent la norme pour les services exposés à Internet.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f4bb9e9f3c0c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Une faille du .NET Framework permet de prendre le contrôle de serveurs web IIS",
+     "links": [
+      {
+       "text": "ASP.NET",
+       "title": "ASP.NET",
+       "url": "https://fr.wikipedia.org/wiki/ASP.NET"
+      },
+      {
+       "text": "IIS",
+       "title": "Internet Information Services",
+       "url": "https://fr.wikipedia.org/wiki/Internet_Information_Services"
+      },
+      {
+       "text": "injection de code",
+       "title": "Injection de code",
+       "url": "https://fr.wikipedia.org/wiki/Injection_de_code"
+      },
+      {
+       "text": "pare-feu applicatifs web",
+       "title": "Web application firewall",
+       "url": "https://fr.wikipedia.org/wiki/Web_application_firewall"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Microsoft a révélé le 8 décembre 2026 une faille critique dans le .NET Framework. Elle permet à des attaquants d'exécuter du code sur des serveurs web sans s'authentifier, selon des bulletins de sécurité.",
+      "La faille, référencée CVE-2026-142748 et surnommée NemesIIS, touche le classique ASP.NET, l'ancien système de Microsoft pour créer des sites web, lorsqu'il fonctionne sur IIS, le logiciel de serveur web de Microsoft. Selon Beazley Security, cela inclut les serveurs hébergeant Exchange Server et SharePoint Server. Une requête spécialement conçue envoyée à une application vulnérable peut déclencher l'attaque, a écrit l'équipe de sécurité de l'université du Michigan.",
+      "Selon Beazley, une installation par défaut d'IIS avec ASP.NET est vulnérable et le code d'exploitation est public. La société Searchlight Cyber signale des attaques déjà en cours. L'attaquant obtient les droits de l'application web ou du processus de travail d'IIS.",
+      "Microsoft classe la faille comme une injection de code. Cloudflare et Akamai ont déployé des protections dans leurs pare-feu applicatifs web, qui filtrent le trafic malveillant. Les administrateurs sont invités à corriger en priorité les serveurs exposés à Internet."
+     ],
+     "problems": [],
+     "source": "8ff16c98a8fd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50828804",
+   "id": 50828804,
+   "score": 86,
+   "summary": {
+    "article_type": "news",
+    "headline": ".NET Framework flaw lets attackers take over IIS web servers",
+    "links": [
+     {
+      "text": "ASP.NET",
+      "title": "ASP.NET",
+      "url": "https://en.wikipedia.org/wiki/ASP.NET"
+     },
+     {
+      "text": "IIS",
+      "title": "Internet Information Services",
+      "url": "https://en.wikipedia.org/wiki/Internet_Information_Services"
+     },
+     {
+      "text": "code injection",
+      "title": "Code injection",
+      "url": "https://en.wikipedia.org/wiki/Code_injection"
+     },
+     {
+      "text": "web application firewalls",
+      "title": "Web application firewall",
+      "url": "https://en.wikipedia.org/wiki/Web_application_firewall"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Microsoft disclosed a critical flaw in the .NET Framework on December 8, 2026, that lets attackers run code on web servers without logging in, according to security advisories.",
+     "The bug, tracked as CVE-2026-142748 and nicknamed NemesIIS, affects classic ASP.NET, Microsoft's older system for building websites, running on IIS, Microsoft's web server software. Beazley Security says this includes servers hosting Exchange Server and SharePoint Server. A specially crafted request to an affected application can trigger the attack, the University of Michigan's security team wrote.",
+     "Beazley says a default installation of IIS with ASP.NET is vulnerable, exploit code is public, and the firm Searchlight Cyber reports attacks already under way. An attacker gains the permissions of the web application or IIS worker process.",
+     "Microsoft classifies the bug as code injection. Cloudflare and Akamai have deployed protections in their web application firewalls, which filter malicious traffic. Administrators are urged to patch internet-facing servers first."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Beazley Security",
+      "url": "https://labs.beazley.security/advisories/BSL-A1259"
+     },
+     {
+      "label": "University of Michigan Safe Computing",
+      "url": "https://safecomputing.umich.edu/security-alerts/patch-microsoft-iis-servers-and-applications-using-classic-aspnet-net-framework"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796850184,
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+  },
+  "50828924": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "mikestew",
+   "comments": 43,
+   "discussion": {
+    "additions": [
+     "A commenter who says they use Backblaze only as plain storage with the restic backup tool says that setup avoids the consumer features where the problem appeared. Restic is a backup program that encrypts files before upload.",
+     "A commenter says many retail sites load tracking code from LinkedIn, Pinterest and Facebook during checkout. The commenter blocks these with a browser add-on and says purchases still work.",
+     "A commenter who says they are a hiring manager says LinkedIn helps them compare a candidate's resume with the public profile, and often finds mismatches."
+    ],
+    "comment_count": 26,
+    "comments_read": 20,
+    "disagreement": "One commenter says the pixel was probably used to measure LinkedIn ad performance, and that the data was sent by mistake rather than on purpose. This view treats the leak as negligence, not a deliberate scheme.",
+    "links": [],
+    "main_view": "Most commenters say the tracking pixel is a sign of sloppy or careless data handling, and they see LinkedIn as the main concern. Several suggest LinkedIn likely uses the data for ad targeting or sells it to data brokers.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser Backblaze uniquement comme simple espace de stockage avec l'outil de sauvegarde restic, affirme que cette configuration évite les fonctions grand public où le problème est apparu. Restic est un logiciel de sauvegarde qui chiffre les fichiers avant leur envoi.",
+      "Un commentateur indique que de nombreux sites de vente en ligne chargent du code de suivi de LinkedIn, Pinterest et Facebook au moment du paiement. Il bloque ce code avec une extension de navigateur et assure que ses achats fonctionnent toujours.",
+      "Un commentateur, qui se présente comme responsable du recrutement, dit que LinkedIn l'aide à comparer le CV d'un candidat avec son profil public. Il y trouve souvent des incohérences."
+     ],
+     "disagreement": "Un commentateur affirme que le pixel servait sans doute à mesurer l'efficacité des publicités sur LinkedIn, et que les données ont été envoyées par erreur et non volontairement. Ce point de vue attribue la fuite à une négligence, pas à une manœuvre délibérée.",
+     "links": [],
+     "main_view": "La plupart des commentateurs voient dans le pixel de suivi le signe d'une gestion des données négligente ou désinvolte. Ils considèrent LinkedIn comme le principal sujet d'inquiétude. Plusieurs estiment que LinkedIn utilise probablement ces données pour cibler ses publicités ou les vend à des courtiers en données.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d07a4b7acea9",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Backblaze retire un traceur LinkedIn qui transmettait les noms de fichiers de ses clients",
+     "links": [
+      {
+       "text": "Backblaze",
+       "title": "Backblaze",
+       "url": "https://fr.wikipedia.org/wiki/Backblaze"
+      },
+      {
+       "text": "pixel publicitaire",
+       "title": "Pixel espion",
+       "url": "https://fr.wikipedia.org/wiki/Pixel_espion"
+      },
+      {
+       "text": "Google Tag Manager",
+       "title": "Liste des services en ligne de Google",
+       "url": "https://fr.wikipedia.org/wiki/Liste_des_services_en_ligne_de_Google"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Backblaze dit avoir retiré un outil de suivi de son service de stockage en ligne B2. Un chercheur avait découvert qu'il envoyait à LinkedIn des informations sur les fichiers des utilisateurs.",
+      "Le chercheur en sécurité Simon Fondrie-Teitler a indiqué sur Bluesky que la page permettant de parcourir les fichiers téléversés chargeait plusieurs traceurs, dont un de LinkedIn. Selon lui, un clic sur un nom de fichier envoyait des données encodées à une adresse publicitaire de LinkedIn. Une fois décodées, ces données révélaient le nom du fichier, son chemin d'accès et des détails sur la date de son téléversement.",
+      "Le PDG de Backblaze, Gleb Budman, a déclaré que l'outil tiers avait été retiré des parties du site réservées aux utilisateurs connectés. Selon lui, le problème « n'était ni intentionnel, ni un piratage ». L'entreprise continue d'en rechercher les causes, a-t-il ajouté.",
+      "En 2021, Backblaze avait déclaré avoir placé par erreur un pixel publicitaire de Facebook, un code de suivi invisible, sur des pages destinées aux utilisateurs connectés. L'entreprise avait mis en cause une campagne configurée dans Google Tag Manager, un outil qui permet d'ajouter du code externe à des sites web."
+     ],
+     "problems": [],
+     "source": "0bfa72b2ac55",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50828924",
+   "id": 50828924,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
+   "score": 159,
+   "summary": {
+    "article_type": "news",
+    "headline": "Backblaze removes LinkedIn tracker that sent customers' file names",
+    "links": [
+     {
+      "text": "Backblaze",
+      "title": "Backblaze",
+      "url": "https://en.wikipedia.org/wiki/Backblaze"
+     },
+     {
+      "text": "advertising pixel",
+      "title": "Web beacon",
+      "url": "https://en.wikipedia.org/wiki/Web_beacon"
+     },
+     {
+      "text": "Google Tag Manager",
+      "title": "List of Google products",
+      "url": "https://en.wikipedia.org/wiki/List_of_Google_products"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Backblaze says it has removed a tracking tool from its B2 cloud storage service after a researcher found it sending details of users' files to LinkedIn.",
+     "Security researcher Simon Fondrie-Teitler reported on Bluesky that the page for browsing uploaded files loaded several trackers, including one from LinkedIn. He says clicking a file name sent encoded data to a LinkedIn advertising address. Once decoded, the data showed the file's name, its folder path and details about when it was uploaded.",
+     "Backblaze CEO Gleb Budman said the third-party tool had been removed from the signed-in parts of the website. He said the problem \"was neither intentional, nor a hack\" and that the company is still looking into its causes.",
+     "In 2021, Backblaze said it had accidentally placed a Facebook advertising pixel, a hidden tracking code, on pages for logged-in users. The company blamed a campaign set up in Google Tag Manager, a tool for adding outside code to websites."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796850735,
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "topics": [
+    "security",
+    "business"
+   ],
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+  },
+  "50828982": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "ceejayoz",
+   "comments": 182,
+   "discussion": {
+    "additions": [
+     "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
+     "A commenter who says they have studied air quality notes that carbon dioxide is a rough stand-in for the real cause of stuffy air, which is harder to measure.",
+     "A commenter who says they worked on school cleaning reports that the Oakland study's vendor, Protect/ED, sold the purifiers and evaluated them."
+    ],
+    "comment_count": 96,
+    "comments_read": 63,
+    "disagreement": "One commenter who reads the study slides says the treated and control schools were different to begin with, and that the claimed drop in absences compares different schools. Another says the sample is too small to support the claims, and notes that the company that sold the units also ran the evaluation.",
+    "links": [
+     {
+      "label": "Study on carbon dioxide and cognitive test scores, cited by several commenters",
+      "url": "https://www.sciencedirect.com/science/article/pii/S036013232300358X"
+     },
+     {
+      "label": "Wikipedia page on the low-cost do-it-yourself air cleaner",
+      "url": "https://en.wikipedia.org/wiki/Corsi%E2%80%93Rosenthal_Box"
+     },
+     {
+      "label": "Oakland school district record on the purifier contract",
+      "url": "https://ousd.legistar.com/LegislationDetail.aspx?GUID=18BCAB50-D655-4B89-878C-B84E6DBE2F91&ID=7046831&Options&Search&utm_source=chatgpt.com"
+     }
+    ],
+    "main_view": "Most commenters say the idea of cleaner classroom air makes sense, and many say poor ventilation and germs spread illness in schools. Several doubt that the Oakland results prove the purifiers caused the drop in absences.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir lu les diapositives de l'étude affirme que la comparaison portait sur deux écoles dans chaque groupe. Selon lui, les deux écoles équipées ont donné des résultats mitigés.",
+      "Un commentateur qui dit avoir étudié la qualité de l'air note que le dioxyde de carbone n'est qu'un indicateur approximatif de l'air confiné. Selon lui, la cause réelle de cet air confiné est plus difficile à mesurer.",
+      "Un commentateur qui dit avoir travaillé sur le nettoyage des écoles rapporte que le prestataire de l'étude d'Oakland, Protect/ED, a vendu les purificateurs et les a évalués."
+     ],
+     "disagreement": "Un commentateur qui a lu les diapositives de l'étude affirme que les écoles équipées et les écoles témoins étaient différentes dès le départ. Selon lui, la baisse des absences annoncée compare des écoles différentes. Un autre juge l'échantillon trop petit pour étayer ces affirmations. Il note que l'entreprise qui a vendu les appareils a aussi mené l'évaluation.",
+     "links": [
+      {
+       "label": "Étude sur le dioxyde de carbone et les résultats aux tests cognitifs, citée par plusieurs commentateurs",
+       "url": "https://www.sciencedirect.com/science/article/pii/S036013232300358X"
+      },
+      {
+       "label": "Page Wikipédia sur le purificateur d'air artisanal à bas coût",
+       "url": "https://en.wikipedia.org/wiki/Corsi%E2%80%93Rosenthal_Box"
+      },
+      {
+       "label": "Document du district scolaire d'Oakland sur le contrat des purificateurs",
+       "url": "https://ousd.legistar.com/LegislationDetail.aspx?GUID=18BCAB50-D655-4B89-878C-B84E6DBE2F91&ID=7046831&Options&Search&utm_source=chatgpt.com"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent logique l'idée d'un air plus propre dans les salles de classe. Beaucoup estiment qu'une mauvaise ventilation et les microbes propagent les maladies à l'école. Plusieurs doutent que les résultats d'Oakland prouvent que les purificateurs ont fait baisser les absences.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "282404680a7c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "À Oakland, des purificateurs d'air réduisent les bactéries et les absences pour maladie",
+     "links": [
+      {
+       "text": "VRS, un virus respiratoire courant",
+       "title": "Virus respiratoire syncytial",
+       "url": "https://fr.wikipedia.org/wiki/Virus_respiratoire_syncytial"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Deux écoles élémentaires d'Oakland équipées de purificateurs d'air dans leurs classes ont enregistré moins de bactéries dans l'air et moins d'absences pour maladie que deux écoles de comparaison, selon une étude. Celle-ci a été présentée à la commission des équipements du district scolaire unifié d'Oakland.",
+      "L'étude s'est déroulée sur sept semaines en janvier et février 2025, lors d'une poussée de COVID-19, de grippe et de VRS, un virus respiratoire courant. Elle a été menée avec Protect/ED, une entreprise de l'Ohio qui vend aux districts scolaires des purificateurs d'air à plasma à brancher.",
+      "Hoover Elementary comptait en moyenne 41 % de bactéries en suspension de moins que Martin Luther King Jr. Elementary, dépourvue de purificateurs. Global Family Elementary en comptait 22 % de moins que Bridges Academy at Melrose. Par rapport à la même période de 2024, les absences pour maladie sont restées à peu près stables dans les deux écoles équipées et ont augmenté dans les écoles témoins. MLK a enregistré deux fois plus d'absences pour maladie que Hoover.",
+      "À la suite de ces résultats, le district a installé des purificateurs dans tous ses centres de la petite enfance pendant l'été. Il en équipe désormais les classes d'éducation spécialisée et de maternelle de transition, les infirmeries et les bureaux administratifs."
+     ],
+     "problems": [],
+     "source": "a38bdb46f1e8",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50828982",
+   "id": 50828982,
+   "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
+   "score": 348,
+   "summary": {
+    "article_type": "news",
+    "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
+    "links": [
+     {
+      "text": "RSV, a common respiratory virus",
+      "title": "Respiratory syncytial virus",
+      "url": "https://en.wikipedia.org/wiki/Respiratory_syncytial_virus"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Two Oakland elementary schools that installed classroom air purifiers had less bacteria in the air and fewer illness-related absences than two comparison schools, a study found. It was presented to Oakland Unified School District's facilities committee.",
+     "The study ran for seven weeks in January and February 2025, during a surge in COVID-19, influenza and RSV, a common respiratory virus. It was conducted with Protect/ED, an Ohio company that sells plug-in plasma air purifiers to school districts.",
+     "Hoover Elementary had on average 41% less airborne bacteria than Martin Luther King Jr. Elementary, which had no purifiers. Global Family Elementary had 22% less than Bridges Academy at Melrose. Compared with the same period in 2024, illness absences stayed roughly flat at the two treated schools and rose at the control schools. MLK had twice as many sickness absences as Hoover.",
+     "After the results, the district put purifiers in every early childhood center over the summer. It is now adding them to special education and transitional kindergarten classrooms, nurse's offices and main offices."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796851005,
+   "title": "After Oakland installed classroom air purifiers, kids missed less school",
+   "topics": [
+    "science",
+    "culture"
+   ],
+   "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+  },
+  "50829167": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "akka47",
+   "comments": 124,
+   "discussion": {
+    "additions": [
+     "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
+     "A commenter notes that the icons are vector versions of the original BeOS icons, shared in a GitHub repository.",
+     "A commenter says Haiku, a free open-source system that continues BeOS, has a strong community and works well for everyday tasks. It lacks desktop compositing and has weak Wi-Fi support."
+    ],
+    "comment_count": 75,
+    "comments_read": 60,
+    "disagreement": "Several commenters defend the project. One says the author has used Linux for 25 years and uses Olo daily, so it will be maintained. Another says AI-assisted software is not worse in practice than hand-written code when a careful maintainer is involved.",
+    "links": [
+     {
+      "label": "Sekka, the Linux distribution the author uses",
+      "url": "https://sekka.computer"
+     },
+     {
+      "label": "Haiku, the open-source successor to BeOS",
+      "url": "https://www.haiku-os.org/"
+     },
+     {
+      "label": "Vector versions of the original BeOS icons",
+      "url": "https://github.com/jcherven/BeOS-r5-Icons"
+     }
+    ],
+    "main_view": "Most commenters like the look of Olo, a Linux desktop styled after BeOS, a 1990s system. Many say the marketing copy reads like AI text and is hard to follow, and they doubt the project can be maintained long term.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon l'auteur, la distribution Linux sur laquelle repose ce bureau s'appelle Sekka, et il l'utilise au quotidien. Il précise qu'un portage vers les processeurs ARM est en cours. Ce travail a été retardé par un événement familial.",
+      "Un commentateur signale que les icônes sont des versions vectorielles des icônes d'origine de BeOS, partagées dans un dépôt GitHub.",
+      "Un commentateur affirme que Haiku, un système libre et open source qui prolonge BeOS, dispose d'une communauté solide et fonctionne bien pour les tâches courantes. Il lui manque toutefois la composition de bureau, et sa prise en charge du Wi-Fi reste faible."
+     ],
+     "disagreement": "Plusieurs commentateurs défendent le projet. L'un d'eux affirme que l'auteur utilise Linux depuis 25 ans et se sert d'Olo tous les jours, ce qui garantit sa maintenance. Un autre estime qu'un logiciel conçu avec l'aide de l'IA n'est pas moins bon, en pratique, qu'un code écrit à la main, dès lors qu'un mainteneur rigoureux s'en occupe.",
+     "links": [
+      {
+       "label": "Sekka, la distribution Linux utilisée par l'auteur",
+       "url": "https://sekka.computer"
+      },
+      {
+       "label": "Haiku, le successeur open source de BeOS",
+       "url": "https://www.haiku-os.org/"
+      },
+      {
+       "label": "Versions vectorielles des icônes d'origine de BeOS",
+       "url": "https://github.com/jcherven/BeOS-r5-Icons"
+      }
+     ],
+     "main_view": "La plupart des commentateurs apprécient l'apparence d'Olo, un bureau Linux inspiré de BeOS, un système des années 1990. Beaucoup jugent que le texte de présentation semble rédigé par une IA et qu'il est difficile à suivre. Ils doutent aussi que le projet puisse être maintenu sur la durée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "18d32df35782",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Olo, un nouveau bureau Linux inspiré de BeOS et pensé pour les agents de programmation",
+     "links": [
+      {
+       "text": "BeOS",
+       "title": "BeOS",
+       "url": "https://fr.wikipedia.org/wiki/BeOS"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "GNOME",
+       "title": "GNOME",
+       "url": "https://fr.wikipedia.org/wiki/GNOME"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Olo est un nouvel environnement de bureau pour Linux inspiré de BeOS, un système d'exploitation des années 1990. Selon son site, il est conçu pour permettre à des agents de programmation dotés d'IA de travailler aux côtés des utilisateurs. Le projet est publié sur GitHub sous le nom benmyles et porte la mention de logiciel en version bêta.",
+      "Chaque fenêtre d'Olo est décrite comme une arborescence d'éléments nommés, comme des boutons et des champs de texte, avec leur position à l'écran. Les agents lisent cette arborescence et agissent sur les éléments par leur nom, au lieu de deviner des pixels. Chaque agent dispose d'un écran distinct. Il ne déplace donc jamais le pointeur ni le clavier de l'utilisateur, et ses actions peuvent être rejouées ou exportées en vidéo.",
+      "Le bureau comprend 24 applications propres, écrites en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. On y trouve un terminal, un agenda, un coffre-fort de mots de passe, un client Telegram et un outil de sauvegarde. Un outil baptisé Olo Agent Armada fait tourner des agents comme Claude Code et Codex sur des machines locales ou distantes.",
+      "Olo s'installe à côté de GNOME, un bureau Linux standard, sur Fedora 44 ou 45. Il est testé surtout sur un Lenovo ThinkPad P1 Gen 9."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14).",
+      "Summary has 216 words (max 215). Cut background first."
+     ],
+     "source": "21a90060b639",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50829167",
+   "id": 50829167,
+   "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
+   "score": 210,
+   "summary": {
+    "article_type": "release",
+    "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
+    "links": [
+     {
+      "text": "BeOS",
+      "title": "BeOS",
+      "url": "https://en.wikipedia.org/wiki/BeOS"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "GNOME",
+      "title": "GNOME",
+      "url": "https://en.wikipedia.org/wiki/GNOME"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Olo, a new desktop for Linux modeled on BeOS, a 1990s operating system, is built to let AI coding agents work alongside users, according to its website. The project is published on GitHub under the name benmyles and is labeled beta software.",
+     "Every Olo window is described as a tree of named items, such as buttons and text fields, with their positions on screen. Agents read this tree and act on items by name rather than guessing at pixels. Each agent gets a separate screen, so it never moves the user's pointer or keyboard, and its actions can be replayed or exported as video.",
+     "The desktop includes 24 apps of its own, written in Rust, a programming language designed to prevent memory bugs. They include a terminal, calendar, password vault, Telegram client and backup tool. A tool called Olo Agent Armada runs agents such as Claude Code and Codex on local or remote machines.",
+     "Olo installs alongside GNOME, a standard Linux desktop, on Fedora 44 or 45. It is tested mainly on a Lenovo ThinkPad P1 Gen 9."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796851784,
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://olo-desktop.com/"
+  },
+  "50829443": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "bartekrutkowski",
+   "comments": 13,
+   "fr": {
+    "summary": {
+     "headline": "Anthropic lance Explore, une page pour partager des applications créées avec Claude",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic a lancé Explore, une page où les utilisateurs de Claude, son assistant conversationnel d'intelligence artificielle, peuvent partager, utiliser et copier des « artifacts », selon l'entreprise. Ces artifacts sont des outils, comme des tableaux de bord ou des calculateurs de prix, que l'on crée en les décrivant à Claude.",
+      "Les entreprises abonnées aux formules Team et Enterprise de Claude disposent d'une page Explore privée pour leurs salariés. Une page publique est accessible à tous, sans connexion. Un bouton « Make your own » crée une copie privée, que l'utilisateur peut modifier en indiquant à Claude les changements voulus. Aucune programmation n'est nécessaire, selon Anthropic.",
+      "Anthropic dit avoir sélectionné elle-même chaque artifact de la page publique, à commencer par des travaux de ses propres salariés et de créateurs invités. L'entreprise dit ne pas avoir vérifié tout ce que font ces artifacts. Elle invite les utilisateurs à contrôler leurs accès avant de connecter leurs comptes.",
+      "Explore est en version bêta sur le web et sur ordinateur. La fonction est activée par défaut pour les formules Team et désactivée par défaut pour Enterprise. La page publique n'est pas disponible dans l'Union européenne ni au Royaume-Uni. Selon l'entreprise, les équipes de Klaviyo ont créé plus de 7 000 artifacts cette année."
+     ],
+     "problems": [],
+     "source": "d795fb1e90c7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50829443",
+   "id": 50829443,
+   "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+   "score": 31,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic launches Explore page for sharing apps built with Claude",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic has launched Explore, a page where users of its Claude AI chatbot can share, use and copy \"artifacts\", the company says. Artifacts are tools such as dashboards or pricing calculators that people make by describing them to Claude.",
+     "Companies on Claude's Team and Enterprise plans get a private Explore page for their staff, and anyone can browse a public one without logging in. A \"Make your own\" button creates a private copy that the user can change by telling Claude what to alter. No coding is needed, according to Anthropic.",
+     "Anthropic says it picked each artifact on the public page itself, starting with work by its own staff and invited creators. It says it has not verified everything these artifacts do and tells users to check their access before connecting accounts.",
+     "Explore is in beta on web and desktop. It is on by default for Team plans and off by default for Enterprise. The public page is not available in the EU or UK. The company says Klaviyo's teams made more than 7,000 artifacts this year."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796853025,
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://claude.com/resources/articles/explore-artifacts"
+  },
+  "50829695": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "irthomasthomas",
+   "comments": 28,
+   "discussion": {
+    "additions": [
+     "A commenter says the filing shows Nvidia sold $2.4 billion of Hopper-class data center chips to China in the quarter. The company says it could not sell all the chips it was licensed to ship there, because the Chinese government restricted sales.",
+     "Commenters point to filing details on executive pay. Chief executive Jensen Huang agreed to cut his base salary to $1 and forgo bonuses for two years. Four senior executives received retention awards of $15 million each in restricted stock units, which are company shares granted over time.",
+     "A commenter says the filing describes possible large fines if the company is found to have broken export rules. Those investigations are still open."
+    ],
+    "comment_count": 28,
+    "comments_read": 23,
+    "disagreement": "One commenter argues that the risk of dangerous AI misuse is real, even though they distrust Anthropic's motives for pushing restrictions. Another doubts that chip sales in Southeast Asia and Brazil will be easily shifted to other buyers.",
+    "links": [
+     {
+      "label": "News article on the delayed filing and related securities lawsuits",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
+     }
+    ],
+    "main_view": "Most commenters focus on the filing's warnings about open-source AI rules and export restrictions. Several say the delayed filing and the note about a material weakness, a flaw in internal financial controls, make the report worth a closer look.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le document montre que Nvidia a vendu en Chine pour 2,4 milliards de dollars de puces Hopper pour centres de données au cours du trimestre. L'entreprise dit n'avoir pas pu vendre toutes les puces qu'elle était autorisée à y livrer, le gouvernement chinois ayant restreint ces ventes.",
+      "Des commentateurs relèvent les informations du document sur la rémunération des dirigeants. Le PDG, Jensen Huang, a accepté de ramener son salaire de base à 1 dollar et de renoncer à ses primes pendant deux ans. Quatre hauts dirigeants ont reçu chacun une prime de fidélisation de 15 millions de dollars en actions de performance, des actions de l'entreprise attribuées progressivement.",
+      "Un commentateur indique que le document évoque de possibles amendes importantes si l'entreprise est reconnue coupable d'avoir enfreint les règles d'exportation. Ces enquêtes sont toujours en cours."
+     ],
+     "disagreement": "Un commentateur juge réel le risque d'usages dangereux de l'IA, tout en se méfiant des motivations d'Anthropic quand l'entreprise plaide pour des restrictions. Un autre doute que les ventes de puces en Asie du Sud-Est et au Brésil puissent être facilement reportées vers d'autres acheteurs.",
+     "links": [
+      {
+       "label": "Article sur le dépôt tardif du rapport et les poursuites boursières qui y sont liées",
+       "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'attardent sur les mises en garde du document concernant les règles sur l'IA open source et les restrictions à l'exportation. Plusieurs estiment que le dépôt tardif du rapport et la mention d'une « faiblesse significative », une faille dans le contrôle interne des comptes, justifient un examen plus attentif.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "35087bbf9c18",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50829695",
+   "id": 50829695,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261209220729/https://www.sec.gov/edgar/browse/?CIK=1045810",
+   "score": 71,
+   "time": 1796854022,
+   "title": "Nvidia 10Q",
+   "topics": [
+    "business"
+   ],
+   "url": "https://www.sec.gov/edgar/browse/?CIK=1045810"
+  },
+  "50829796": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "lucamark",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Le bureau Linux Bluefin, reconstruit depuis le code source sur GNOME OS, passe en bêta",
+     "links": [
+      {
+       "text": "distribution Linux",
+       "title": "Distribution Linux",
+       "url": "https://fr.wikipedia.org/wiki/Distribution_Linux"
+      },
+      {
+       "text": "Secure Boot",
+       "title": "UEFI",
+       "url": "https://fr.wikipedia.org/wiki/UEFI"
+      },
+      {
+       "text": "Homebrew",
+       "title": "Homebrew (gestionnaire de paquets)",
+       "url": "https://fr.wikipedia.org/wiki/Homebrew_(gestionnaire_de_paquets)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Bluefin, un système de bureau Linux, a publié une version bêta d'une nouvelle mouture entièrement compilée à partir du code source sur GNOME OS, selon ses développeurs. Ils prévoient une version définitive au printemps 2027.",
+      "Selon le projet, la nouvelle version ne dépend plus d'une distribution Linux existante, un ensemble de logiciels Linux prêts à installer. Elle utilise BuildStream, un outil qui assemble des logiciels à partir du code source, et bootc, qui livre le système sous forme d'image de conteneur. Elle intègre le bureau GNOME 51 et Linux 7.3.",
+      "Parmi les autres nouveautés figurent la prise en charge de Secure Boot, un Centre de contrôle graphique, une session de jeu Steam et plus de 1 800 pilotes matériels supplémentaires au choix. Le système comprend aussi des outils pour exécuter des modèles d'IA en local. Les outils de développement proviennent désormais de Homebrew au lieu d'être intégrés à l'image.",
+      "Les utilisateurs actuels restent sur la version rebaptisée « Bluefin Classic », qui continuera d'être maintenue. Les développeurs recensent des problèmes connus, dont un défaut de démarrage sur certains ordinateurs portables HP et Lenovo."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "57c509b53fee",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50829796",
+   "id": 50829796,
+   "image": "https://docs.projectbluefin.io/img/blog/2026-12-07-welcome-to-the-all-new-bluefin/youtube-thumbnail.webp",
+   "score": 21,
+   "summary": {
+    "article_type": "release",
+    "headline": "Bluefin Linux desktop rebuilt from source on GNOME OS enters beta",
+    "links": [
+     {
+      "text": "Linux distribution",
+      "title": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Linux_distribution"
+     },
+     {
+      "text": "Secure Boot",
+      "title": "UEFI",
+      "url": "https://en.wikipedia.org/wiki/UEFI"
+     },
+     {
+      "text": "Homebrew",
+      "title": "Homebrew (package manager)",
+      "url": "https://en.wikipedia.org/wiki/Homebrew_(package_manager)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Bluefin, a Linux desktop system, has released a beta of a new version built entirely from source code on GNOME OS, its developers say. They expect a full release in Spring 2027.",
+     "The project says the new version no longer depends on an existing Linux distribution, a packaged collection of Linux software. It uses BuildStream, a tool for assembling software from source, and bootc, which delivers the system as a container image. It ships the GNOME 51 desktop and Linux 7.3.",
+     "Other changes include Secure Boot support, a graphical Control Center, a Steam gaming session and more than 1,800 added hardware driver selections. It also includes tools to run AI models locally. Development tools now come from Homebrew instead of being built into the image.",
+     "Existing users stay on the renamed \"Bluefin Classic\", which will be maintained. The developers list known problems, including a boot issue on some HP and Lenovo laptops."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796854502,
+   "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/"
+  },
+  "50829799": {
+   "article_status": "unavailable",
+   "best_rank": 23,
+   "by": "gidellav",
+   "comments": 2,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50829799",
+   "id": 50829799,
+   "no_summary_reason": "Article not accessible (page returned error 404)",
+   "score": 18,
+   "time": 1796854510,
+   "title": "Zerostack Client SDK – the Unix-like library for building agents",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://crates.io/crates/zerostack-client-sdk"
+  },
+  "50831338": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "wondersky",
+   "comments": 14,
+   "fr": {
+    "summary": {
+     "headline": "Cisco affirme que des pirates exploitent une faille de sa passerelle de sécurité e-mail",
+     "links": [
+      {
+       "text": "en-têtes SMTP",
+       "title": "Simple Mail Transfer Protocol",
+       "url": "https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol"
+      },
+      {
+       "text": "privilèges root",
+       "title": "Utilisateur root",
+       "url": "https://fr.wikipedia.org/wiki/Utilisateur_root"
+      },
+      {
+       "text": "clés SSH",
+       "title": "Secure Shell",
+       "url": "https://fr.wikipedia.org/wiki/Secure_Shell"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Selon Cisco, des pirates exploitent une faille dans Cisco Secure Email Gateway, un appareil qui filtre les e-mails entrants des entreprises. Elle leur permet d'en prendre le contrôle total sans s'identifier.",
+      "D'après l'avis de sécurité de Cisco, le bug se situe dans la manière dont le moteur anti-spam traite les en-têtes des e-mails. Un attaquant peut envoyer un e-mail spécialement conçu dont les en-têtes SMTP, les informations d'acheminement jointes à chaque message, dissimulent du code. L'appareil exécute alors ce code avec les privilèges root, le plus haut niveau d'accès au système. Cisco classe le problème comme « critique », car il enchaîne plusieurs faiblesses classées chacune « moyenne » ou moins.",
+      "Toutes les passerelles physiques et virtuelles utilisant une version du moteur anti-spam antérieure à 3.13.3-118 sont concernées, quels que soient leurs réglages. Il n'existe aucune solution de contournement. Les appareils dotés de mises à jour automatiques reçoivent le correctif sans redémarrage.",
+      "Cisco dit avoir appris en décembre 2026 que la faille était activement exploitée. L'entreprise prévient que les attaquants pourraient voler des clés SSH, identifiants utilisés entre appareils reliés, et atteindre d'autres passerelles d'un même cluster. Elle a contacté les clients cloud dont les appareils présentaient des signes de compromission."
+     ],
+     "problems": [],
+     "source": "904782adb7bc",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831338",
+   "id": 50831338,
+   "score": 47,
+   "summary": {
+    "article_type": "news",
+    "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
+    "links": [
+     {
+      "text": "SMTP headers",
+      "title": "Simple Mail Transfer Protocol",
+      "url": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol"
+     },
+     {
+      "text": "root privileges",
+      "title": "Superuser",
+      "url": "https://en.wikipedia.org/wiki/Superuser"
+     },
+     {
+      "text": "SSH keys",
+      "title": "SSH",
+      "url": "https://en.wikipedia.org/wiki/SSH"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cisco says attackers are exploiting a flaw in Cisco Secure Email Gateway, a device that filters incoming company email, that lets them take full control of it without logging in.",
+     "According to Cisco's security advisory, the bug sits in the anti-spam engine's handling of email headers. An attacker can send a specially crafted email whose SMTP headers, the routing information attached to each message, hide code. The device then runs that code with root privileges, the highest level of system access. Cisco rates the problem Critical because it chains several weaknesses that are each rated Medium or lower.",
+     "All physical and virtual gateways running anti-spam engine versions earlier than 3.13.3-118 are affected, whatever their settings. There are no workarounds. Devices with automatic updates receive the fix without a restart.",
+     "Cisco says it learned of active exploitation in December 2026. It warns that attackers could steal SSH keys, credentials used between linked devices, and reach other gateways in a cluster. It has contacted cloud customers whose devices showed signs of compromise."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796861433,
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+  },
+  "50831385": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "doubizhandouji",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie Feather, un navigateur économe en mémoire pour les agents d'IA",
+     "links": [
+      {
+       "text": "Chromium",
+       "title": "Chromium",
+       "url": "https://fr.wikipedia.org/wiki/Chromium"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "licence MIT",
+       "title": "Licence MIT",
+       "url": "https://fr.wikipedia.org/wiki/Licence_MIT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur a publié Feather, un environnement d'exécution de navigateur gratuit qui consomme selon lui de 2 à 20 fois moins de mémoire que Google Chrome. Il est conçu pour les agents d'IA, des programmes qui naviguent automatiquement sur les sites web pour le compte d'un utilisateur.",
+      "Selon la page du projet sur GitHub, Feather permet à une machine de faire fonctionner de 5 à 10 fois plus de ces agents en même temps. Lors de ses propres tests avec 10 onglets ouverts, Feather a utilisé 197,5 Mo, contre 1 407,2 Mo pour Chrome 158. Avec les onglets inactifs gelés, il a utilisé 107,4 Mo.",
+      "Malgré le titre de la publication, la plus grande partie du logiciel est une version optimisée de Chromium, le code open source sur lequel repose Chrome. Ses économies viennent de la désactivation de fonctions inutiles, du blocage des publicités et des traceurs de 4 805 domaines et du gel des onglets inactifs depuis 30 secondes. Sous Windows, il propose un moteur expérimental écrit en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire.",
+      "Les agents s'y connectent par le Chrome DevTools Protocol, l'interface standard de Chrome pour piloter le navigateur. Le code est publié sous licence MIT."
+     ],
+     "problems": [],
+     "source": "48c1d1318bb0",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831385",
+   "id": 50831385,
+   "image": "https://opengraph.githubassets.com/1/ShikeChen01/feather-browser",
+   "score": 9,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Feather, a low-memory browser for AI agents",
+    "links": [
+     {
+      "text": "Chromium",
+      "title": "Chromium (web browser)",
+      "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer has released Feather, a free browser runtime that he says uses 2 to 20 times less memory than Google Chrome. It is built for AI agents, programs that browse websites automatically on a user's behalf.",
+     "According to the project's page on GitHub, Feather lets a machine run 5 to 10 times more of these agents at once. In its own tests with 10 open tabs, Feather used 197.5 MB against 1,407.2 MB for Chrome 158. With idle tabs frozen, it used 107.4 MB.",
+     "Despite the post's title, most of the software is a tuned version of Chromium, the open-source code behind Chrome. Its savings come from turning off unneeded features, blocking ads and trackers from 4,805 domains, and freezing tabs left idle for 30 seconds. On Windows it offers an experimental engine written in Rust, a programming language designed to prevent memory bugs.",
+     "Agents connect through the Chrome DevTools Protocol, Chrome's standard interface for controlling the browser. The code is published under the MIT License."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796861720,
+   "title": "I rebuilt Chromium in Rust to reduce the memory overhead",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/ShikeChen01/feather-browser"
+  },
+  "50831621": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "odig",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Nvidia publie onze avertissements sur les risques dans un rapport trimestriel retardé",
+     "links": [
+      {
+       "text": "10-Q",
+       "title": "Formulaire 10-Q",
+       "url": "https://fr.wikipedia.org/wiki/Formulaire_10-Q"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Nvidia a déposé mercredi auprès de la SEC son rapport trimestriel 10-Q, publié en retard, selon TechCrunch. Il liste onze facteurs de risque, contre trois le trimestre précédent. Certains décrivent désormais des problèmes existants et non plus possibles.",
+      "L'entreprise affirme que des scandales liés à la vie privée de son PDG, Jensen Huang, et des auditions au Congrès pourraient nuire à son cours de Bourse et à ses recrutements. Elle répète que ses contrôles financiers internes « ne devraient plus être considérés comme fiables ». Elle pourrait devoir retraiter ses résultats passés.",
+      "Nvidia juge « raisonnablement possibles » des amendes liées aux règles d'exportation, notamment sur ses ventes à Taïwan. Selon elle, ses partenaires « neocloud », qui louent de la puissance de calcul pour l'IA, ont eu du mal à lever des fonds. S'ils ne vendent pas cette capacité, Nvidia s'est engagée à la racheter. Le groupe avait déclaré 118 milliards de dollars de garanties en novembre.",
+      "Le rapport fait état de 2,4 milliards de dollars de ventes de puces H200 en Chine et d'une charge de 0,4 milliard pour des stocks de H200 invendus. Il mentionne une perte de 1,8 milliard sur des investissements dans des start-up. Nvidia fait aussi face à des plaintes d'actionnaires et examine sa conformité aux règles américaines d'habilitation de sécurité."
+     ],
+     "problems": [],
+     "source": "c32c3c385456",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831621",
+   "id": 50831621,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+   "score": 10,
+   "summary": {
+    "article_type": "news",
+    "headline": "Nvidia lists 11 risk warnings in delayed quarterly filing",
+    "links": [
+     {
+      "text": "10-Q",
+      "title": "Form 10-Q",
+      "url": "https://en.wikipedia.org/wiki/Form_10-Q"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Nvidia filed its delayed quarterly 10-Q report with the SEC on Wednesday, listing 11 risk factor warnings, up from three the previous quarter, according to TechCrunch. Some warnings now describe existing problems rather than possible ones.",
+     "The company says scandals involving CEO Jensen Huang's personal life and congressional hearings could hurt its stock price and hiring. It repeats that its internal financial controls \"should no longer be relied upon\" and says it may have to restate past results.",
+     "Nvidia says fines over export rules, especially on sales to Taiwan, are \"reasonably possible\". It says neocloud partners, firms that rent out AI computing capacity, have struggled to raise money. If they cannot sell capacity, Nvidia has agreed to buy it. It disclosed $118 billion in guarantees in November.",
+     "The filing reports $2.4 billion in H200 chip sales to China, a $0.4 billion charge for unsold H200 stock, and a $1.8 billion loss on startup investments. Nvidia also faces shareholder lawsuits and is reviewing compliance with U.S. security clearance rules."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796863114,
+   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+   "topics": [
+    "business",
+    "hardware"
+   ],
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+  },
+  "50831834": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "elo2000",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Le virus de l'herpès labial associé à un risque accru d'Alzheimer, selon une analyse",
+     "links": [
+      {
+       "text": "méta-analyse",
+       "title": "Méta-analyse",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9ta-analyse"
+      },
+      {
+       "text": "hippocampe",
+       "title": "Hippocampe (cerveau)",
+       "url": "https://fr.wikipedia.org/wiki/Hippocampe_(cerveau)"
+      },
+      {
+       "text": "bêta-amyloïde",
+       "title": "Bêta-amyloïde",
+       "url": "https://fr.wikipedia.org/wiki/B%C3%AAta-amylo%C3%AFde"
+      },
+      {
+       "text": "virus de l'herpès simplex de type 1",
+       "title": "Herpes simplex virus",
+       "url": "https://en.wikipedia.org/wiki/Herpes_simplex_virus"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'infection par le virus de l'herpès simplex de type 1 (HSV-1), responsable des boutons de fièvre, est associée à un risque accru de 48 % de maladie d'Alzheimer ou de démence. Ce résultat provient d'une méta-analyse publiée dans Open Forum Infectious Diseases. Ce type d'étude regroupe les résultats de travaux antérieurs.",
+      "Ce chiffre correspond à un risque relatif. Si une personne non porteuse du virus avait un risque de 1 %, l'infection le porterait à 1,48 %. Les études examinées étaient pour la plupart observationnelles. Elles ne peuvent donc pas démontrer que le virus cause la maladie.",
+      "Pour la seule maladie d'Alzheimer, les chercheurs ont relevé une probabilité supérieure de 44 % chez les personnes infectées. Pour la démence en général, ils n'ont trouvé aucun lien statistiquement significatif. Selon les auteurs, le virus infecte l'hippocampe, une région du cerveau impliquée dans la mémoire. Il pourrait favoriser l'accumulation de bêta-amyloïde, une protéine qui forme des plaques dans le cerveau des malades d'Alzheimer, disent-ils.",
+      "Jusqu'aux deux tiers des adultes dans le monde sont porteurs du HSV-1. Les premiers essais de médicaments antiviraux contre la démence n'ont montré aucun bénéfice, et il n'existe aucun vaccin contre le HSV-1."
+     ],
+     "problems": [],
+     "source": "0a034e4442c4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831834",
+   "id": 50831834,
+   "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
+   "score": 11,
+   "summary": {
+    "article_type": "news",
+    "headline": "Review links cold sore virus to higher Alzheimer's risk",
+    "links": [
+     {
+      "text": "meta-analysis",
+      "title": "Meta-analysis",
+      "url": "https://en.wikipedia.org/wiki/Meta-analysis"
+     },
+     {
+      "text": "hippocampus",
+      "title": "Hippocampus",
+      "url": "https://en.wikipedia.org/wiki/Hippocampus"
+     },
+     {
+      "text": "amyloid beta",
+      "title": "Amyloid beta",
+      "url": "https://en.wikipedia.org/wiki/Amyloid_beta"
+     },
+     {
+      "text": "herpes simplex virus type 1",
+      "title": "Herpes simplex virus",
+      "url": "https://en.wikipedia.org/wiki/Herpes_simplex_virus"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Infection with herpes simplex virus type 1 (HSV-1), the virus behind cold sores, is linked to a 48 percent higher risk of Alzheimer's disease or dementia. The finding comes from a meta-analysis, a study pooling results from earlier research, published in Open Forum Infectious Diseases.",
+     "The figure is a relative risk. If a person without the virus had a 1 percent risk, infection would raise it to 1.48 percent. The studies reviewed were mostly observational, so they cannot show that the virus causes the disease.",
+     "When the researchers looked at Alzheimer's alone, infection was tied to 44 percent higher odds. For dementia in general, they found no statistically significant link. The authors say the virus infects the hippocampus, a brain region involved in memory. They say it may drive buildup of amyloid beta, a protein that forms plaques in Alzheimer's brains.",
+     "Up to two-thirds of adults worldwide carry HSV-1. Early trials of antiviral drugs against dementia have shown no benefit, and no HSV-1 vaccine exists."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796864559,
+   "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds"
+  },
+  "50831882": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "wondersky",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Fortinet signale l'exploitation d'une faille dans son logiciel de gestion FortiManager",
+     "links": [
+      {
+       "text": "CVSS",
+       "title": "Common Vulnerability Scoring System",
+       "url": "https://fr.wikipedia.org/wiki/Common_Vulnerability_Scoring_System"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Fortinet affirme que des attaquants exploitent une faille dans FortiManager, son logiciel de gestion centralisée des équipements de sécurité réseau de l'entreprise. L'avis a été publié le 9 décembre 2026.",
+      "La faille est une faiblesse d'authentification. Elle peut permettre à un attaquant sans identifiants d'exécuter du code ou des commandes en envoyant des requêtes web spécialement conçues. Elle touche aussi FortiAnalyzer, le produit d'analyse de journaux de l'entreprise. Selon la publication sur The Hacker News, sa gravité atteint 9,6 sur 10 sur l'échelle CVSS, une norme d'évaluation des failles logicielles.",
+      "Les versions concernées vont de 8.0.1 à 8.0.2, ainsi que la 7.6.8, pour les deux produits, y compris leurs éditions cloud. Fortinet demande à ses clients de passer à la version 8.0.3 ou 7.6.9. Les versions 7.4 et 7.2 ne sont pas touchées.",
+      "L'entreprise liste quatre adresses IP liées aux attaques et un fichier, /tmp/a_auth_keys.bak, qui signale une intrusion. En guise de solutions de contournement, elle propose de limiter l'accès d'administration à des adresses autorisées ou de désactiver l'interface web. La faille a été découverte par un membre de l'équipe de sécurité de Fortinet."
+     ],
+     "problems": [],
+     "source": "824fe3806a2c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831882",
+   "id": 50831882,
+   "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
+   "score": 6,
+   "summary": {
+    "article_type": "news",
+    "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
+    "links": [
+     {
+      "text": "CVSS",
+      "title": "Common Vulnerability Scoring System",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Fortinet says attackers are exploiting a flaw in FortiManager, its software for centrally managing the company's network security devices. The advisory was published on December 9, 2026.",
+     "The flaw is an authentication weakness that may let an attacker with no login run code or commands by sending specially crafted web requests. It also affects FortiAnalyzer, the company's log analysis product. The Hacker News submission gives it a severity score of 9.6 out of 10 on CVSS, a standard scale for rating software flaws.",
+     "Affected versions are 8.0.1 through 8.0.2 and 7.6.8 of both products, including their cloud editions. Fortinet tells customers to upgrade to 8.0.3 or 7.6.9. Versions 7.4 and 7.2 are not affected.",
+     "The company lists four IP addresses linked to the attacks and a file, /tmp/a_auth_keys.bak, that signals a break-in. As workarounds, it suggests limiting administrative access to approved addresses or turning off the web interface. A member of Fortinet's own security team found the flaw."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796865032,
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+  }
+ }
+}

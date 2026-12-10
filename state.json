@@ -1,39 +1,40 @@
 {
  "front_page": [
   50826306,
-  50828982,
   50829167,
-  50828791,
-  50825254,
+  50831338,
+  50828982,
   50823377,
-  50827147,
-  50827884,
-  50826406,
-  50826766,
   50828804,
+  50827147,
+  50826766,
+  50827884,
+  50829443,
+  50826406,
   50828344,
-  50829555,
-  50828924,
+  50825254,
+  50831882,
   50820868,
+  50828924,
   50822639,
+  50831385,
   50826435,
+  50828791,
+  50822139,
   50828392,
   50829799,
-  50829695,
   50774622,
   50821821,
+  50831621,
   50780575,
-  50822260,
-  50830140,
-  50810026,
-  50783705,
-  50820041,
-  50818064,
-  50829150
+  50829796,
+  50829695,
+  50831834
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
-  "2026-12-09": 7.834678
+  "2026-12-09": 7.834678,
+  "2026-12-10": 0.656016
  },
  "stories": {
   "50729107": {
@@ -846,7 +847,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "lowdanie",
-   "comments": 30,
+   "comments": 34,
    "discussion": {
     "additions": [
      "A commenter explains that VNP sums a simple checking function over exponentially many hidden inputs, so it counts witnesses instead of only testing whether one exists.",
@@ -932,12 +933,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50774622",
    "id": 50774622,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 111,
+   "score": 121,
    "summary": {
     "article_type": "opinion",
     "headline": "Blog post explains new proof that VP differs from VNP",
@@ -1435,12 +1436,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50780575",
    "id": 50780575,
    "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 348,
+   "score": 360,
    "summary": {
     "article_type": "tutorial",
     "headline": "Tutorial ranks shader math in ten levels of difficulty",
@@ -7902,7 +7903,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "mobiuscog",
-   "comments": 169,
+   "comments": 181,
    "discussion": {
     "additions": [
      "A commenter who has written in public for over thirty years advises setting a regular writing schedule, such as a blog. That commenter also suggests reading every reply to see whether readers engage.",
@@ -7990,12 +7991,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50820868",
    "id": 50820868,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 230,
+   "score": 255,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News user asks where to learn writing without AI examples",
@@ -8034,7 +8035,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "fbrusch",
-   "comments": 162,
+   "comments": 172,
    "discussion": {
     "additions": [
      "A commenter who says they follow quantum hardware notes that today's machines have at most about 8 logical qubits. These are the error-corrected units the attack needs. The paper assumes about 1,500.",
@@ -8127,12 +8128,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50821821",
    "id": 50821821,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 137,
+   "score": 148,
    "summary": {
     "article_type": "paper",
     "headline": "Paper says networked quantum computers could crack crypto keys in seconds",
@@ -8172,6 +8173,117 @@
     "hardware"
    ],
    "url": "https://arxiv.org/abs/2612.13694"
+  },
+  "50822139": {
+   "article_status": "unavailable",
+   "best_rank": 21,
+   "by": "OccamsMirror",
+   "comments": 71,
+   "discussion": {
+    "additions": [
+     "A commenter says the original AI 2027 scenario was written in April 2025, not 2005, and that its authors have since moved their median timeline to 2030.",
+     "A commenter who says they follow AI labs says that at Anthropic most code is now written by AI agents, though this claim is not sourced.",
+     "Commenters note that AI math successes come from a method that checks answers with a proof tool called Lean, which works best where answers can be verified automatically."
+    ],
+    "comment_count": 71,
+    "comments_read": 61,
+    "disagreement": "A few commenters defend the timeline, noting that AI has been 'spot on' so far and that some labs report agents writing most of their code. One commenter says the authors' 2030 median still looks slow.",
+    "links": [
+     {
+      "label": "AI 2040, the authors' follow-up report on a policy plan",
+      "url": "https://ai-2040.com/"
+     },
+     {
+      "label": "OpenAI report on self-reported research productivity gains",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+     },
+     {
+      "label": "AI 2027, the original scenario the post updates",
+      "url": "https://ai-2027.com/"
+     }
+    ],
+    "main_view": "Most commenters doubt the forecast in the LessWrong post, which predicts a self-improving AI around 2027. Many call the work speculative, rely on self-reported data, and say it reads as marketing or doom talk.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur précise que le scénario initial AI 2027 a été rédigé en avril 2025, et non en 2005. Selon lui, ses auteurs ont depuis repoussé leur échéance médiane à 2030.",
+      "Un commentateur, qui dit suivre les laboratoires d'IA, affirme que chez Anthropic la majeure partie du code est désormais écrite par des agents d'IA. Cette affirmation n'est pas sourcée.",
+      "Des commentateurs notent que les succès de l'IA en mathématiques reposent sur une méthode qui vérifie les réponses avec Lean, un outil de preuve. Elle fonctionne le mieux quand les réponses peuvent être vérifiées automatiquement."
+     ],
+     "disagreement": "Quelques commentateurs défendent ce calendrier. Ils relèvent que les progrès de l'IA ont jusqu'ici été « pile dans le mille » et que certains laboratoires disent que des agents écrivent la majeure partie de leur code. Un commentateur estime que l'échéance médiane de 2030 retenue par les auteurs reste lente.",
+     "links": [
+      {
+       "label": "AI 2040, le rapport des auteurs consacré à un plan d'action politique",
+       "url": "https://ai-2040.com/"
+      },
+      {
+       "label": "Rapport d'OpenAI sur des gains de productivité autodéclarés dans la recherche",
+       "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      },
+      {
+       "label": "AI 2027, le scénario initial que le billet met à jour",
+       "url": "https://ai-2027.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent de la prévision du billet publié sur LessWrong, qui annonce une IA capable de s'améliorer elle-même vers 2027. Beaucoup jugent ce travail spéculatif. Ils lui reprochent de s'appuyer sur des données autodéclarées et y voient un discours marketing ou catastrophiste.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b4d8ebe0e823",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des prévisionnistes de l'IA attendent désormais un chercheur IA surhumain dès 2027",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog daté du 10 novembre 2026, les auteurs du scénario « AI 2027 » écrivent qu'ils attendent désormais un « chercheur IA surhumain » en 2027. Le groupe compte notamment Daniel Kokotajlo.",
+      "Ils le définissent comme le moment où une entreprise d'IA préférerait remplacer tous ses chercheurs humains par l'IA plutôt que de garder la meilleure équipe humaine sans IA. Kokotajlo, le prévisionniste le plus audacieux du groupe, estimait jusqu'ici à 50 % la probabilité que cela arrive avant 2029.",
+      "Selon les auteurs, ce changement s'explique surtout par un rapport de METR, un organisme d'évaluation de l'IA. Celui-ci estime qu'Anthropic fait désormais progresser l'IA environ deux fois plus vite que son rythme historique. Peut-être 80 % de cette accélération seraient dus à l'IA elle-même. Les auteurs disent que leurs modèles antérieurs attribuaient à ce scénario une probabilité inférieure à 4 %.",
+      "Ils estiment entre 35 % et 65 % la probabilité qu'une IA capable d'automatiser tout le travail de bureau apparaisse avant 2028. Les auteurs appellent l'ensemble du secteur à suspendre le développement des modèles d'IA les plus avancés, puis à conclure un accord international."
+     ],
+     "problems": [],
+     "source": "2c7abd8ec3f0",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50822139",
+   "id": 50822139,
+   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
+   "last_seen": 1796867011.5868933,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 66,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "AI forecasters now expect a superhuman AI researcher in 2027",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post dated November 10, 2026, the authors of the \"AI 2027\" scenario write that they now expect a \"Superhuman AI Researcher\" in 2027. The group includes Daniel Kokotajlo.",
+     "They define this as the point at which an AI company would rather replace all its human researchers with AI than keep the best human team without AI. Previously Kokotajlo, the group's most aggressive forecaster, gave this a 50% chance before 2029.",
+     "The main reason for the change, they write, is a report by METR, an AI evaluation group. It estimated that Anthropic is now making AI progress about twice as fast as its historical rate, with perhaps 80% of that speedup due to AI itself. The authors say their earlier models gave this less than a 4% chance.",
+     "They give a 35% to 65% chance that AI able to automate all white-collar work arrives before 2028. The authors call for an industry-wide pause in frontier AI development, followed by an international agreement."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1796821733,
+   "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion"
   },
   "50822260": {
    "article_status": "unavailable",
@@ -8283,7 +8395,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "frizlab",
-   "comments": 44,
+   "comments": 47,
    "discussion": {
     "additions": [
      "A commenter who says they work on Skip, a similar project, explains that SwiftCrossUI is built on Android's older View toolkit, while Skip uses Jetpack Compose, Google's newer toolkit.",
@@ -8371,12 +8483,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822639",
    "id": 50822639,
    "image": "https://swiftcrossui.dev/images/og.jpg",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 157,
+   "score": 173,
    "summary": {
     "article_type": "release",
     "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
@@ -8713,7 +8825,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "goatley",
-   "comments": 155,
+   "comments": 162,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -8802,12 +8914,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 457,
+   "score": 485,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -8953,7 +9065,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "jbrunclik",
-   "comments": 124,
+   "comments": 140,
    "discussion": {
     "additions": [
      "A commenter who says they run a large team's infrastructure has revoked cloud access links and OIDC trust connections as a precaution. OIDC trust connections let outside services log in without stored passwords.",
@@ -9041,12 +9153,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50825254",
    "id": 50825254,
    "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 362,
+   "score": 402,
    "summary": {
     "article_type": "news",
     "headline": "HashiCorp suspends HCP Terraform after finding unauthorized access",
@@ -9330,7 +9442,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 189,
+   "comments": 255,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -9419,12 +9531,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 622,
+   "score": 728,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -9474,7 +9586,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "benrutter",
-   "comments": 41,
+   "comments": 43,
    "discussion": {
     "additions": [
      "A commenter who says they have used Elm since 2018 says the language community kept working after its apparent decline, and that there were two patch releases this year.",
@@ -9571,12 +9683,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826406",
    "id": 50826406,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 145,
+   "score": 170,
    "summary": {
     "article_type": "opinion",
     "headline": "Elm post says its language design rules out whole classes of bugs",
@@ -9634,7 +9746,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "giuliomagnifico",
-   "comments": 93,
+   "comments": 112,
    "discussion": {
     "additions": [
      "A commenter who says they have access to a restricted Anthropic program says the public models are being nerfed, meaning deliberately weakened.",
@@ -9701,12 +9813,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50826435",
    "id": 50826435,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 259,
+   "score": 312,
    "summary": {
     "article_type": "paper",
     "headline": "Open AI model matches June's closed frontier on UK hacking tests",
@@ -9741,33 +9853,33 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "bigwheels",
-   "comments": 227,
+   "comments": 323,
    "discussion": {
     "additions": [
-     "A commenter notes the filing describes the events at OpenAI in June 2021, before Anthropic existed, so the title may be misleading. Others reply that the title identifies the person and is common in news reports.",
-     "A commenter says the company destroyed millions of physical books after scanning them, and says U.S. copyright law effectively required the destruction. Another commenter says scanning methods that do not cut the spine exist.",
-     "A commenter argues that the $1.5 billion Bartz v. Anthropic settlement makes it harder for smaller rivals to enter the market, since they would need deep funding to face similar costs."
+     "A commenter says the lawsuit papers in a separate OpenAI case show OpenAI's legal team first suggested using LibGen, and that Daniela Amodei passed the idea along.",
+     "A commenter says Anthropic paid a settlement of about $1.5 billion in a related authors' case, and that the cost may now discourage smaller rivals from training AI models.",
+     "Several commenters note that Anthropic scanned physical books by cutting off their spines. They say the paper copies were then destroyed, which they describe as a result of US copyright law."
     ],
-    "comment_count": 89,
-    "comments_read": 56,
-    "disagreement": "A few commenters argue that pirated material used for training is acceptable under fair use, and that the reproduction of text is the real legal question. Others argue that keeping profits from piracy should not be allowed at all.",
+    "comment_count": 323,
+    "comments_read": 146,
+    "disagreement": "A smaller group argues that training on the books was legal and that the piracy was a practical shortcut, not a serious crime. Others say copyright itself is too strong and should be weakened.",
     "links": [
      {
       "label": "TorrentFreak article on the court filing",
       "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
      },
      {
-      "label": "Ars Technica report on destroyed print books",
-      "url": "https://arstechnica.com/ai/2025/06/anthropic-destroyed-millions-of-print-books-to-build-its-ai-models/"
+      "label": "Research paper on reproducing copyrighted books with Claude",
+      "url": "https://arxiv.org/html/2601.02671v1"
      },
      {
-      "label": "Authors Guild page on its lawsuit against OpenAI",
-      "url": "https://authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai/"
+      "label": "Research paper on open-weight models reproducing books",
+      "url": "https://arxiv.org/html/2505.12546v4"
      }
     ],
-    "main_view": "Most commenters say the report shows Anthropic's chief executive approved downloading pirated books from LibGen, a shadow library, to train its AI models. Many treat this as hypocrisy, since the company has pushed for AI regulation and complained when rivals copy its models.",
+    "main_view": "Most commenters say the filings show Dario Amodei approved torrenting millions of books from LibGen, a pirate library, for AI training. Many call it hypocrisy, given Anthropic's public stance on safety and ethics.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -9775,29 +9887,29 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur relève que le document judiciaire décrit des faits survenus chez OpenAI en juin 2021, avant la création d'Anthropic. Le titre pourrait donc être trompeur, selon lui. D'autres répondent que le titre désigne la personne et que cette pratique est courante dans la presse.",
-      "Un commentateur affirme que l'entreprise a détruit des millions de livres papier après les avoir numérisés. Il ajoute que le droit d'auteur américain imposait de fait cette destruction. Un autre commentateur répond qu'il existe des méthodes de numérisation qui ne coupent pas le dos des livres.",
-      "Un commentateur estime que l'accord de 1,5 milliard de dollars conclu dans l'affaire Bartz v. Anthropic rend plus difficile l'entrée de petits concurrents sur le marché. Ceux-ci auraient besoin de financements importants pour faire face à des coûts similaires."
+      "Selon un commentateur, les pièces d'une autre procédure, visant OpenAI, montrent que l'équipe juridique d'OpenAI a la première suggéré d'utiliser LibGen. Daniela Amodei aurait ensuite transmis l'idée.",
+      "Un commentateur affirme qu'Anthropic a versé environ 1,5 milliard de dollars pour régler une affaire liée, intentée par des auteurs. Ce coût pourrait désormais dissuader des concurrents plus modestes d'entraîner des modèles d'IA, selon lui.",
+      "Plusieurs commentateurs relèvent qu'Anthropic a numérisé des livres papier en découpant leur dos. Les exemplaires auraient ensuite été détruits, ce qu'ils présentent comme une conséquence du droit d'auteur américain."
      ],
-     "disagreement": "Quelques commentateurs jugent que l'usage de contenus piratés pour l'entraînement est acceptable au titre du « fair use », une exception au droit d'auteur américain. Selon eux, la vraie question juridique porte sur la reproduction du texte. D'autres estiment qu'il ne devrait pas du tout être permis de conserver les profits tirés du piratage.",
+     "disagreement": "Un groupe plus restreint juge que l'entraînement sur ces livres était légal et que le piratage était un raccourci pratique, pas un crime grave. D'autres estiment que le droit d'auteur est lui-même trop strict et devrait être assoupli.",
      "links": [
       {
        "label": "Article de TorrentFreak sur le document judiciaire",
        "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
       },
       {
-       "label": "Article d'Ars Technica sur les livres papier détruits",
-       "url": "https://arstechnica.com/ai/2025/06/anthropic-destroyed-millions-of-print-books-to-build-its-ai-models/"
+       "label": "Étude sur la reproduction de livres protégés par le droit d'auteur avec Claude",
+       "url": "https://arxiv.org/html/2601.02671v1"
       },
       {
-       "label": "Page de l'Authors Guild sur sa plainte contre OpenAI",
-       "url": "https://authorsguild.org/advocacy/artificial-intelligence/authors-guild-v-openai/"
+       "label": "Étude sur la reproduction de livres par des modèles à poids ouverts",
+       "url": "https://arxiv.org/html/2505.12546v4"
       }
      ],
-     "main_view": "La plupart des commentateurs estiment que le rapport montre que le directeur général d'Anthropic a approuvé le téléchargement de livres piratés sur LibGen, une bibliothèque clandestine, pour entraîner les modèles d'IA de l'entreprise. Beaucoup y voient de l'hypocrisie. L'entreprise a en effet plaidé pour une régulation de l'IA et s'est plainte quand des concurrents copiaient ses modèles.",
+     "main_view": "La plupart des commentateurs estiment que les documents judiciaires montrent que Dario Amodei a approuvé le téléchargement par torrent de millions de livres depuis LibGen, une bibliothèque pirate, pour entraîner une IA. Beaucoup y voient de l'hypocrisie, au vu des positions publiques d'Anthropic sur la sécurité et l'éthique.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "dcb50e528978",
+     "source": "b4a9e85cf26d",
      "unchecked": false
     },
     "summary": {
@@ -9834,12 +9946,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826766",
    "id": 50826766,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 477,
+   "score": 630,
    "summary": {
     "article_type": "news",
     "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
@@ -10050,7 +10162,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 21,
+   "comments": 35,
    "discussion": {
     "additions": [
      "GPUI's new documentation describes a bridge to macOS accessibility, called AccessKit, and includes an example to test with VoiceOver, Apple's screen reader.",
@@ -10153,12 +10265,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 104,
+   "score": 147,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -10212,20 +10324,33 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "gsky",
-   "comments": 96,
+   "comments": 133,
    "discussion": {
     "additions": [
-     "A commenter who says they paid for CrossOver, a commercial version of Wine that runs Windows software on Linux, says Office ran better there than on Windows. They later moved to LibreOffice.",
-     "A commenter notes that Microsoft gave free copies of Office to students, which built loyalty that carried into paid use after graduation.",
-     "A commenter says the Microsoft Office file format is hard to reproduce, and that Microsoft's own web versions sometimes display files incorrectly."
+     "A commenter who says they have used LibreOffice for over a decade says it has been fully adequate for their work. Another says they still need Microsoft Office for shared files with clients, since some form features and layouts do not survive conversion.",
+     "A commenter says the LibreOffice downloads count may include bundling by the ChatGPT desktop app, which reportedly installs a full copy of LibreOffice. Another says Linux installs are not counted in the figures.",
+     "A commenter notes that Microsoft Office has long run on Linux through the paid Crossover version of Wine, a compatibility layer that runs Windows programs."
     ],
-    "comment_count": 43,
-    "comments_read": 30,
-    "disagreement": "Several commenters say LibreOffice still fails on compatibility with Microsoft Word and Excel files, so it is not yet a real replacement. One commenter argues that true tech sovereignty is impossible because every hardware and software stack is global.",
-    "links": [],
-    "main_view": "Most commenters doubt the surge reflects a shift away from US tech. They note the download numbers are small next to Microsoft Office's user base and that the reasons for downloading are unknown.",
+    "comment_count": 133,
+    "comments_read": 66,
+    "disagreement": "Several commenters say LibreOffice still struggles with Microsoft file formats and large spreadsheets, so they see it as not yet a real replacement. Others say it works well enough for most tasks and that the problems are overstated.",
+    "links": [
+     {
+      "label": "EuroOffice project, a Microsoft-style suite a commenter has tested",
+      "url": "https://github.com/Euro-Office"
+     },
+     {
+      "label": "Earlier report on the ChatGPT app bundling LibreOffice",
+      "url": "https://news.ycombinator.com/item?id=49527396"
+     },
+     {
+      "label": "Earlier report on LibreOffice download records",
+      "url": "https://news.ycombinator.com/item?id=49610538"
+     }
+    ],
+    "main_view": "Most commenters doubt that the download surge shows a real shift away from Microsoft Office. Several say the numbers may include updates, repeat downloads, or copies bundled by AI tools.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -10233,29 +10358,42 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit avoir payé CrossOver, une version commerciale de Wine permettant de faire tourner des logiciels Windows sous Linux, affirme qu'Office y fonctionnait mieux que sous Windows. Il est ensuite passé à LibreOffice.",
-      "Un commentateur rappelle que Microsoft offrait Office aux étudiants. Cette pratique a créé une fidélité qui s'est prolongée en usage payant après leurs études.",
-      "Un commentateur dit que le format de fichier de Microsoft Office est difficile à reproduire. Selon lui, les versions web de Microsoft elles-mêmes affichent parfois mal les fichiers."
+      "Un commentateur, qui dit utiliser LibreOffice depuis plus de dix ans, affirme qu'il a toujours pleinement suffi pour son travail. Un autre dit avoir encore besoin de Microsoft Office pour les fichiers partagés avec ses clients. Selon lui, certains formulaires et mises en page ne résistent pas à la conversion.",
+      "Un commentateur avance que le nombre de téléchargements de LibreOffice pourrait inclure les copies intégrées par l'application de bureau de ChatGPT. Celle-ci installerait une copie complète de LibreOffice. Un autre précise que les installations sous Linux ne sont pas comptées dans ces chiffres.",
+      "Un commentateur rappelle que Microsoft Office fonctionne depuis longtemps sous Linux grâce à Crossover, la version payante de Wine. Wine est une couche de compatibilité qui permet de lancer des programmes Windows."
      ],
-     "disagreement": "Plusieurs commentateurs estiment que LibreOffice reste peu compatible avec les fichiers Microsoft Word et Excel. Selon eux, il ne peut donc pas encore les remplacer. Un commentateur juge toute souveraineté technologique impossible, car l'ensemble du matériel et des logiciels repose sur des chaînes mondiales.",
-     "links": [],
-     "main_view": "La plupart des commentateurs doutent que cette hausse traduise un éloignement des technologies américaines. Ils soulignent que le nombre de téléchargements reste faible au regard des utilisateurs de Microsoft Office. Les raisons de ces téléchargements sont en outre inconnues, disent-ils.",
+     "disagreement": "Plusieurs commentateurs jugent que LibreOffice peine encore avec les formats de fichiers de Microsoft et les grands tableurs. Ils n'y voient donc pas encore un vrai remplaçant. D'autres estiment qu'il suffit pour la plupart des tâches et que ces problèmes sont exagérés.",
+     "links": [
+      {
+       "label": "Le projet EuroOffice, une suite de type Microsoft testée par un commentateur",
+       "url": "https://github.com/Euro-Office"
+      },
+      {
+       "label": "Article précédent sur l'intégration de LibreOffice dans l'application ChatGPT",
+       "url": "https://news.ycombinator.com/item?id=49527396"
+      },
+      {
+       "label": "Article précédent sur les records de téléchargement de LibreOffice",
+       "url": "https://news.ycombinator.com/item?id=49610538"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que la hausse des téléchargements traduise un vrai abandon de Microsoft Office. Plusieurs estiment que les chiffres peuvent inclure des mises à jour, des téléchargements répétés ou des copies intégrées par des outils d'IA.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "06b10a96a22e",
+     "source": "d89e331d913d",
      "unchecked": false
     }
    },
    "hn_url": "https://news.ycombinator.com/item?id=50827884",
    "id": 50827884,
    "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 302,
+   "score": 397,
    "time": 1796846107,
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
    "topics": [
@@ -10268,7 +10406,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "speckx",
-   "comments": 2,
+   "comments": 3,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -10305,12 +10443,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828344",
    "id": 50828344,
    "image": "https://www.mushroom-appreciation.com/wp-content/uploads/2026/12/common-conecap-fb.jpg",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 40,
+   "score": 62,
    "summary": {
     "article_type": "other",
     "headline": "Some plants without chlorophyll feed on trees through underground fungi",
@@ -10354,7 +10492,7 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "coryalthoff",
-   "comments": 21,
+   "comments": 29,
    "discussion": {
     "additions": [
      "One commenter says the October update had about 1,400 fixes and the November update about 1,200. Another says a December release had about 1,541.",
@@ -10404,12 +10542,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828392",
    "id": 50828392,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 61,
+   "score": 89,
    "summary": {
     "article_type": "news",
     "headline": "Microsoft fixes 1,326 flaws and warns of unpatched Exchange email bug",
@@ -10478,7 +10616,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "tedsanders",
-   "comments": 132,
+   "comments": 205,
    "discussion": {
     "additions": [
      "A commenter who says they read the full technical report says it includes pretraining, but amortizes it only up to the analysis date, and omits post-training and finetuning.",
@@ -10566,12 +10704,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828791",
    "id": 50828791,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 103,
+   "score": 167,
    "summary": {
     "article_type": "release",
     "headline": "OpenAI says a typical ChatGPT query uses 0.33 watt-hours of electricity",
@@ -10609,11 +10747,51 @@
   },
   "50828804": {
    "article_status": "unavailable",
-   "best_rank": 11,
+   "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 8,
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work in .NET writes that the flaw sits in the old Framework's runtime compilation pipeline. That is the part that turns code into running programs on the fly. They say .NET Core and .NET 5 and later are not affected.",
+     "A commenter who says they maintain a .NET package reports that many developers still use .NET Framework with no migration plans. They note Microsoft still supports .NET Framework 4.7 and later.",
+     "A commenter who says their company was hit reports they isolated one server and are restoring it. Another says their employer began patching older .NET projects right away."
+    ],
+    "comment_count": 29,
+    "comments_read": 16,
+    "disagreement": "One commenter jokes that firewalls are not worth it once a system has been breached. Another argues that Kestrel, the built-in web server in newer .NET, still has its own flaws despite being open source.",
+    "links": [
+     {
+      "label": "Hacker News discussion of the NemesIIS exploit",
+      "url": "https://news.ycombinator.com/item?id=50814270"
+     }
+    ],
+    "main_view": "Most commenters say the flaw matters mainly for apps still on the old .NET Framework, since newer .NET versions are not affected. Several say that keeping software patched is no longer enough, and that firewalls and similar protections are becoming standard for internet-facing services.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit travailler sur .NET écrit que la faille se situe dans la chaîne de compilation à l'exécution de l'ancien Framework. C'est la partie qui transforme le code en programmes exécutés à la volée. Selon lui, .NET Core et les versions .NET 5 et suivantes ne sont pas touchés.",
+      "Un commentateur qui dit maintenir un paquet .NET rapporte que de nombreux développeurs utilisent encore .NET Framework sans projet de migration. Il rappelle que Microsoft assure toujours le support de .NET Framework 4.7 et des versions suivantes.",
+      "Un commentateur qui dit que son entreprise a été touchée explique avoir isolé un serveur, en cours de restauration. Un autre indique que son employeur a aussitôt commencé à corriger ses anciens projets .NET."
+     ],
+     "disagreement": "Un commentateur ironise en disant que les pare-feu ne servent plus à rien une fois le système compromis. Un autre fait valoir que Kestrel, le serveur web intégré aux versions récentes de .NET, a lui aussi ses failles, bien qu'il soit open source.",
+     "links": [
+      {
+       "label": "Discussion sur Hacker News à propos de l'exploit NemesIIS",
+       "url": "https://news.ycombinator.com/item?id=50814270"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la faille concerne surtout les applications encore sous l'ancien .NET Framework, car les versions récentes de .NET ne sont pas touchées. Plusieurs jugent qu'il ne suffit plus de maintenir les logiciels à jour. Selon eux, les pare-feu et les protections du même type deviennent la norme pour les services exposés à Internet.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f4bb9e9f3c0c",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Une faille du .NET Framework permet de prendre le contrôle de serveurs web IIS",
      "links": [
@@ -10652,12 +10830,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 28,
+   "score": 86,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -10841,7 +11019,7 @@
    "article_status": "full",
    "best_rank": 14,
    "by": "mikestew",
-   "comments": 26,
+   "comments": 43,
    "discussion": {
     "additions": [
      "A commenter who says they use Backblaze only as plain storage with the restic backup tool says that setup avoids the consumer features where the problem appeared. Restic is a backup program that encrypts files before upload.",
@@ -10908,12 +11086,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828924",
    "id": 50828924,
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 110,
+   "score": 159,
    "summary": {
     "article_type": "news",
     "headline": "Backblaze removes LinkedIn tracker that sent customers' file names",
@@ -10958,7 +11136,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "ceejayoz",
-   "comments": 96,
+   "comments": 182,
    "discussion": {
     "additions": [
      "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
@@ -11041,12 +11219,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
    "id": 50828982,
    "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 191,
+   "score": 348,
    "summary": {
     "article_type": "news",
     "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
@@ -11104,9 +11282,9 @@
   },
   "50829167": {
    "article_status": "full",
-   "best_rank": 3,
+   "best_rank": 2,
    "by": "akka47",
-   "comments": 75,
+   "comments": 124,
    "discussion": {
     "additions": [
      "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
@@ -11202,12 +11380,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 131,
+   "score": 210,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -11247,6 +11425,61 @@
     "ai"
    ],
    "url": "https://olo-desktop.com/"
+  },
+  "50829443": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "bartekrutkowski",
+   "comments": 13,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Anthropic lance Explore, une page pour partager des applications créées avec Claude",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic a lancé Explore, une page où les utilisateurs de Claude, son assistant conversationnel d'intelligence artificielle, peuvent partager, utiliser et copier des « artifacts », selon l'entreprise. Ces artifacts sont des outils, comme des tableaux de bord ou des calculateurs de prix, que l'on crée en les décrivant à Claude.",
+      "Les entreprises abonnées aux formules Team et Enterprise de Claude disposent d'une page Explore privée pour leurs salariés. Une page publique est accessible à tous, sans connexion. Un bouton « Make your own » crée une copie privée, que l'utilisateur peut modifier en indiquant à Claude les changements voulus. Aucune programmation n'est nécessaire, selon Anthropic.",
+      "Anthropic dit avoir sélectionné elle-même chaque artifact de la page publique, à commencer par des travaux de ses propres salariés et de créateurs invités. L'entreprise dit ne pas avoir vérifié tout ce que font ces artifacts. Elle invite les utilisateurs à contrôler leurs accès avant de connecter leurs comptes.",
+      "Explore est en version bêta sur le web et sur ordinateur. La fonction est activée par défaut pour les formules Team et désactivée par défaut pour Enterprise. La page publique n'est pas disponible dans l'Union européenne ni au Royaume-Uni. Selon l'entreprise, les équipes de Klaviyo ont créé plus de 7 000 artifacts cette année."
+     ],
+     "problems": [],
+     "source": "d795fb1e90c7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50829443",
+   "id": 50829443,
+   "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+   "last_seen": 1796867011.5868933,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 31,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic launches Explore page for sharing apps built with Claude",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic has launched Explore, a page where users of its Claude AI chatbot can share, use and copy \"artifacts\", the company says. Artifacts are tools such as dashboards or pricing calculators that people make by describing them to Claude.",
+     "Companies on Claude's Team and Enterprise plans get a private Explore page for their staff, and anyone can browse a public one without logging in. A \"Make your own\" button creates a private copy that the user can change by telling Claude what to alter. No coding is needed, according to Anthropic.",
+     "Anthropic says it picked each artifact on the public page itself, starting with work by its own staff and invited creators. It says it has not verified everything these artifacts do and tells users to check their access before connecting accounts.",
+     "Explore is in beta on web and desktop. It is on by default for Team plans and off by default for Enterprise. The public page is not available in the EU or UK. The company says Klaviyo's teams made more than 7,000 artifacts this year."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796853025,
+   "title": "Anthropic announces Explore, a Claude artifacts app store",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://claude.com/resources/articles/explore-artifacts"
   },
   "50829555": {
    "article_status": "full",
@@ -11351,18 +11584,59 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "irthomasthomas",
-   "comments": 16,
+   "comments": 28,
+   "discussion": {
+    "additions": [
+     "A commenter says the filing shows Nvidia sold $2.4 billion of Hopper-class data center chips to China in the quarter. The company says it could not sell all the chips it was licensed to ship there, because the Chinese government restricted sales.",
+     "Commenters point to filing details on executive pay. Chief executive Jensen Huang agreed to cut his base salary to $1 and forgo bonuses for two years. Four senior executives received retention awards of $15 million each in restricted stock units, which are company shares granted over time.",
+     "A commenter says the filing describes possible large fines if the company is found to have broken export rules. Those investigations are still open."
+    ],
+    "comment_count": 28,
+    "comments_read": 23,
+    "disagreement": "One commenter argues that the risk of dangerous AI misuse is real, even though they distrust Anthropic's motives for pushing restrictions. Another doubts that chip sales in Southeast Asia and Brazil will be easily shifted to other buyers.",
+    "links": [
+     {
+      "label": "News article on the delayed filing and related securities lawsuits",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
+     }
+    ],
+    "main_view": "Most commenters focus on the filing's warnings about open-source AI rules and export restrictions. Several say the delayed filing and the note about a material weakness, a flaw in internal financial controls, make the report worth a closer look.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 2,
-   "fr": {},
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le document montre que Nvidia a vendu en Chine pour 2,4 milliards de dollars de puces Hopper pour centres de données au cours du trimestre. L'entreprise dit n'avoir pas pu vendre toutes les puces qu'elle était autorisée à y livrer, le gouvernement chinois ayant restreint ces ventes.",
+      "Des commentateurs relèvent les informations du document sur la rémunération des dirigeants. Le PDG, Jensen Huang, a accepté de ramener son salaire de base à 1 dollar et de renoncer à ses primes pendant deux ans. Quatre hauts dirigeants ont reçu chacun une prime de fidélisation de 15 millions de dollars en actions de performance, des actions de l'entreprise attribuées progressivement.",
+      "Un commentateur indique que le document évoque de possibles amendes importantes si l'entreprise est reconnue coupable d'avoir enfreint les règles d'exportation. Ces enquêtes sont toujours en cours."
+     ],
+     "disagreement": "Un commentateur juge réel le risque d'usages dangereux de l'IA, tout en se méfiant des motivations d'Anthropic quand l'entreprise plaide pour des restrictions. Un autre doute que les ventes de puces en Asie du Sud-Est et au Brésil puissent être facilement reportées vers d'autres acheteurs.",
+     "links": [
+      {
+       "label": "Article sur le dépôt tardif du rapport et les poursuites boursières qui y sont liées",
+       "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'attardent sur les mises en garde du document concernant les règles sur l'IA open source et les restrictions à l'exportation. Plusieurs estiment que le dépôt tardif du rapport et la mention d'une « faiblesse significative », une faille dans le contrôle interne des comptes, justifient un examen plus attentif.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "35087bbf9c18",
+     "unchecked": false
+    }
+   },
    "hn_url": "https://news.ycombinator.com/item?id=50829695",
    "id": 50829695,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261209220729/https://www.sec.gov/edgar/browse/?CIK=1045810",
    "reader_version": 2,
-   "score": 39,
+   "score": 71,
    "time": 1796854022,
    "title": "Nvidia 10Q",
    "topics": [
@@ -11370,22 +11644,110 @@
    ],
    "url": "https://www.sec.gov/edgar/browse/?CIK=1045810"
   },
+  "50829796": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "lucamark",
+   "comments": 5,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Le bureau Linux Bluefin, reconstruit depuis le code source sur GNOME OS, passe en bêta",
+     "links": [
+      {
+       "text": "distribution Linux",
+       "title": "Distribution Linux",
+       "url": "https://fr.wikipedia.org/wiki/Distribution_Linux"
+      },
+      {
+       "text": "Secure Boot",
+       "title": "UEFI",
+       "url": "https://fr.wikipedia.org/wiki/UEFI"
+      },
+      {
+       "text": "Homebrew",
+       "title": "Homebrew (gestionnaire de paquets)",
+       "url": "https://fr.wikipedia.org/wiki/Homebrew_(gestionnaire_de_paquets)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Bluefin, un système de bureau Linux, a publié une version bêta d'une nouvelle mouture entièrement compilée à partir du code source sur GNOME OS, selon ses développeurs. Ils prévoient une version définitive au printemps 2027.",
+      "Selon le projet, la nouvelle version ne dépend plus d'une distribution Linux existante, un ensemble de logiciels Linux prêts à installer. Elle utilise BuildStream, un outil qui assemble des logiciels à partir du code source, et bootc, qui livre le système sous forme d'image de conteneur. Elle intègre le bureau GNOME 51 et Linux 7.3.",
+      "Parmi les autres nouveautés figurent la prise en charge de Secure Boot, un Centre de contrôle graphique, une session de jeu Steam et plus de 1 800 pilotes matériels supplémentaires au choix. Le système comprend aussi des outils pour exécuter des modèles d'IA en local. Les outils de développement proviennent désormais de Homebrew au lieu d'être intégrés à l'image.",
+      "Les utilisateurs actuels restent sur la version rebaptisée « Bluefin Classic », qui continuera d'être maintenue. Les développeurs recensent des problèmes connus, dont un défaut de démarrage sur certains ordinateurs portables HP et Lenovo."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "57c509b53fee",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50829796",
+   "id": 50829796,
+   "image": "https://docs.projectbluefin.io/img/blog/2026-12-07-welcome-to-the-all-new-bluefin/youtube-thumbnail.webp",
+   "last_seen": 1796867011.5868933,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 21,
+   "summary": {
+    "article_type": "release",
+    "headline": "Bluefin Linux desktop rebuilt from source on GNOME OS enters beta",
+    "links": [
+     {
+      "text": "Linux distribution",
+      "title": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Linux_distribution"
+     },
+     {
+      "text": "Secure Boot",
+      "title": "UEFI",
+      "url": "https://en.wikipedia.org/wiki/UEFI"
+     },
+     {
+      "text": "Homebrew",
+      "title": "Homebrew (package manager)",
+      "url": "https://en.wikipedia.org/wiki/Homebrew_(package_manager)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Bluefin, a Linux desktop system, has released a beta of a new version built entirely from source code on GNOME OS, its developers say. They expect a full release in Spring 2027.",
+     "The project says the new version no longer depends on an existing Linux distribution, a packaged collection of Linux software. It uses BuildStream, a tool for assembling software from source, and bootc, which delivers the system as a container image. It ships the GNOME 51 desktop and Linux 7.3.",
+     "Other changes include Secure Boot support, a graphical Control Center, a Steam gaming session and more than 1,800 added hardware driver selections. It also includes tools to run AI models locally. Development tools now come from Homebrew instead of being built into the image.",
+     "Existing users stay on the renamed \"Bluefin Classic\", which will be maintained. The developers list known problems, including a boot issue on some HP and Lenovo laptops."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796854502,
+   "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/"
+  },
   "50829799": {
    "article_status": "unavailable",
    "best_rank": 19,
    "by": "gidellav",
    "comments": 2,
-   "fetch_attempts": 1,
+   "fetch_attempts": 2,
    "fr": {},
    "hn_url": "https://news.ycombinator.com/item?id=50829799",
    "id": 50829799,
-   "last_seen": 1796859800.6710858,
+   "last_seen": 1796867011.5868933,
    "media_checked": true,
    "no_summary_reason": "Article not accessible (page returned error 404)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 12,
+   "score": 18,
    "time": 1796854510,
    "title": "Zerostack Client SDK – the Unix-like library for building agents",
    "topics": [
@@ -11459,6 +11821,409 @@
     "ai"
    ],
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  "50831338": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "wondersky",
+   "comments": 14,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Cisco affirme que des pirates exploitent une faille de sa passerelle de sécurité e-mail",
+     "links": [
+      {
+       "text": "en-têtes SMTP",
+       "title": "Simple Mail Transfer Protocol",
+       "url": "https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol"
+      },
+      {
+       "text": "privilèges root",
+       "title": "Utilisateur root",
+       "url": "https://fr.wikipedia.org/wiki/Utilisateur_root"
+      },
+      {
+       "text": "clés SSH",
+       "title": "Secure Shell",
+       "url": "https://fr.wikipedia.org/wiki/Secure_Shell"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Selon Cisco, des pirates exploitent une faille dans Cisco Secure Email Gateway, un appareil qui filtre les e-mails entrants des entreprises. Elle leur permet d'en prendre le contrôle total sans s'identifier.",
+      "D'après l'avis de sécurité de Cisco, le bug se situe dans la manière dont le moteur anti-spam traite les en-têtes des e-mails. Un attaquant peut envoyer un e-mail spécialement conçu dont les en-têtes SMTP, les informations d'acheminement jointes à chaque message, dissimulent du code. L'appareil exécute alors ce code avec les privilèges root, le plus haut niveau d'accès au système. Cisco classe le problème comme « critique », car il enchaîne plusieurs faiblesses classées chacune « moyenne » ou moins.",
+      "Toutes les passerelles physiques et virtuelles utilisant une version du moteur anti-spam antérieure à 3.13.3-118 sont concernées, quels que soient leurs réglages. Il n'existe aucune solution de contournement. Les appareils dotés de mises à jour automatiques reçoivent le correctif sans redémarrage.",
+      "Cisco dit avoir appris en décembre 2026 que la faille était activement exploitée. L'entreprise prévient que les attaquants pourraient voler des clés SSH, identifiants utilisés entre appareils reliés, et atteindre d'autres passerelles d'un même cluster. Elle a contacté les clients cloud dont les appareils présentaient des signes de compromission."
+     ],
+     "problems": [],
+     "source": "904782adb7bc",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831338",
+   "id": 50831338,
+   "last_seen": 1796867011.5868933,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 47,
+   "summary": {
+    "article_type": "news",
+    "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
+    "links": [
+     {
+      "text": "SMTP headers",
+      "title": "Simple Mail Transfer Protocol",
+      "url": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol"
+     },
+     {
+      "text": "root privileges",
+      "title": "Superuser",
+      "url": "https://en.wikipedia.org/wiki/Superuser"
+     },
+     {
+      "text": "SSH keys",
+      "title": "SSH",
+      "url": "https://en.wikipedia.org/wiki/SSH"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cisco says attackers are exploiting a flaw in Cisco Secure Email Gateway, a device that filters incoming company email, that lets them take full control of it without logging in.",
+     "According to Cisco's security advisory, the bug sits in the anti-spam engine's handling of email headers. An attacker can send a specially crafted email whose SMTP headers, the routing information attached to each message, hide code. The device then runs that code with root privileges, the highest level of system access. Cisco rates the problem Critical because it chains several weaknesses that are each rated Medium or lower.",
+     "All physical and virtual gateways running anti-spam engine versions earlier than 3.13.3-118 are affected, whatever their settings. There are no workarounds. Devices with automatic updates receive the fix without a restart.",
+     "Cisco says it learned of active exploitation in December 2026. It warns that attackers could steal SSH keys, credentials used between linked devices, and reach other gateways in a cluster. It has contacted cloud customers whose devices showed signs of compromise."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796861433,
+   "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+  },
+  "50831385": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "doubizhandouji",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie Feather, un navigateur économe en mémoire pour les agents d'IA",
+     "links": [
+      {
+       "text": "Chromium",
+       "title": "Chromium",
+       "url": "https://fr.wikipedia.org/wiki/Chromium"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "licence MIT",
+       "title": "Licence MIT",
+       "url": "https://fr.wikipedia.org/wiki/Licence_MIT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur a publié Feather, un environnement d'exécution de navigateur gratuit qui consomme selon lui de 2 à 20 fois moins de mémoire que Google Chrome. Il est conçu pour les agents d'IA, des programmes qui naviguent automatiquement sur les sites web pour le compte d'un utilisateur.",
+      "Selon la page du projet sur GitHub, Feather permet à une machine de faire fonctionner de 5 à 10 fois plus de ces agents en même temps. Lors de ses propres tests avec 10 onglets ouverts, Feather a utilisé 197,5 Mo, contre 1 407,2 Mo pour Chrome 158. Avec les onglets inactifs gelés, il a utilisé 107,4 Mo.",
+      "Malgré le titre de la publication, la plus grande partie du logiciel est une version optimisée de Chromium, le code open source sur lequel repose Chrome. Ses économies viennent de la désactivation de fonctions inutiles, du blocage des publicités et des traceurs de 4 805 domaines et du gel des onglets inactifs depuis 30 secondes. Sous Windows, il propose un moteur expérimental écrit en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire.",
+      "Les agents s'y connectent par le Chrome DevTools Protocol, l'interface standard de Chrome pour piloter le navigateur. Le code est publié sous licence MIT."
+     ],
+     "problems": [],
+     "source": "48c1d1318bb0",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831385",
+   "id": 50831385,
+   "image": "https://opengraph.githubassets.com/1/ShikeChen01/feather-browser",
+   "last_seen": 1796867011.5868933,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 9,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Feather, a low-memory browser for AI agents",
+    "links": [
+     {
+      "text": "Chromium",
+      "title": "Chromium (web browser)",
+      "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer has released Feather, a free browser runtime that he says uses 2 to 20 times less memory than Google Chrome. It is built for AI agents, programs that browse websites automatically on a user's behalf.",
+     "According to the project's page on GitHub, Feather lets a machine run 5 to 10 times more of these agents at once. In its own tests with 10 open tabs, Feather used 197.5 MB against 1,407.2 MB for Chrome 158. With idle tabs frozen, it used 107.4 MB.",
+     "Despite the post's title, most of the software is a tuned version of Chromium, the open-source code behind Chrome. Its savings come from turning off unneeded features, blocking ads and trackers from 4,805 domains, and freezing tabs left idle for 30 seconds. On Windows it offers an experimental engine written in Rust, a programming language designed to prevent memory bugs.",
+     "Agents connect through the Chrome DevTools Protocol, Chrome's standard interface for controlling the browser. The code is published under the MIT License."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796861720,
+   "title": "I rebuilt Chromium in Rust to reduce the memory overhead",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/ShikeChen01/feather-browser"
+  },
+  "50831621": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "odig",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Nvidia publie onze avertissements sur les risques dans un rapport trimestriel retardé",
+     "links": [
+      {
+       "text": "10-Q",
+       "title": "Formulaire 10-Q",
+       "url": "https://fr.wikipedia.org/wiki/Formulaire_10-Q"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Nvidia a déposé mercredi auprès de la SEC son rapport trimestriel 10-Q, publié en retard, selon TechCrunch. Il liste onze facteurs de risque, contre trois le trimestre précédent. Certains décrivent désormais des problèmes existants et non plus possibles.",
+      "L'entreprise affirme que des scandales liés à la vie privée de son PDG, Jensen Huang, et des auditions au Congrès pourraient nuire à son cours de Bourse et à ses recrutements. Elle répète que ses contrôles financiers internes « ne devraient plus être considérés comme fiables ». Elle pourrait devoir retraiter ses résultats passés.",
+      "Nvidia juge « raisonnablement possibles » des amendes liées aux règles d'exportation, notamment sur ses ventes à Taïwan. Selon elle, ses partenaires « neocloud », qui louent de la puissance de calcul pour l'IA, ont eu du mal à lever des fonds. S'ils ne vendent pas cette capacité, Nvidia s'est engagée à la racheter. Le groupe avait déclaré 118 milliards de dollars de garanties en novembre.",
+      "Le rapport fait état de 2,4 milliards de dollars de ventes de puces H200 en Chine et d'une charge de 0,4 milliard pour des stocks de H200 invendus. Il mentionne une perte de 1,8 milliard sur des investissements dans des start-up. Nvidia fait aussi face à des plaintes d'actionnaires et examine sa conformité aux règles américaines d'habilitation de sécurité."
+     ],
+     "problems": [],
+     "source": "c32c3c385456",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831621",
+   "id": 50831621,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+   "last_seen": 1796867011.5868933,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 10,
+   "summary": {
+    "article_type": "news",
+    "headline": "Nvidia lists 11 risk warnings in delayed quarterly filing",
+    "links": [
+     {
+      "text": "10-Q",
+      "title": "Form 10-Q",
+      "url": "https://en.wikipedia.org/wiki/Form_10-Q"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Nvidia filed its delayed quarterly 10-Q report with the SEC on Wednesday, listing 11 risk factor warnings, up from three the previous quarter, according to TechCrunch. Some warnings now describe existing problems rather than possible ones.",
+     "The company says scandals involving CEO Jensen Huang's personal life and congressional hearings could hurt its stock price and hiring. It repeats that its internal financial controls \"should no longer be relied upon\" and says it may have to restate past results.",
+     "Nvidia says fines over export rules, especially on sales to Taiwan, are \"reasonably possible\". It says neocloud partners, firms that rent out AI computing capacity, have struggled to raise money. If they cannot sell capacity, Nvidia has agreed to buy it. It disclosed $118 billion in guarantees in November.",
+     "The filing reports $2.4 billion in H200 chip sales to China, a $0.4 billion charge for unsold H200 stock, and a $1.8 billion loss on startup investments. Nvidia also faces shareholder lawsuits and is reviewing compliance with U.S. security clearance rules."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796863114,
+   "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+   "topics": [
+    "business",
+    "hardware"
+   ],
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+  },
+  "50831834": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "elo2000",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Le virus de l'herpès labial associé à un risque accru d'Alzheimer, selon une analyse",
+     "links": [
+      {
+       "text": "méta-analyse",
+       "title": "Méta-analyse",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9ta-analyse"
+      },
+      {
+       "text": "hippocampe",
+       "title": "Hippocampe (cerveau)",
+       "url": "https://fr.wikipedia.org/wiki/Hippocampe_(cerveau)"
+      },
+      {
+       "text": "bêta-amyloïde",
+       "title": "Bêta-amyloïde",
+       "url": "https://fr.wikipedia.org/wiki/B%C3%AAta-amylo%C3%AFde"
+      },
+      {
+       "text": "virus de l'herpès simplex de type 1",
+       "title": "Herpes simplex virus",
+       "url": "https://en.wikipedia.org/wiki/Herpes_simplex_virus"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'infection par le virus de l'herpès simplex de type 1 (HSV-1), responsable des boutons de fièvre, est associée à un risque accru de 48 % de maladie d'Alzheimer ou de démence. Ce résultat provient d'une méta-analyse publiée dans Open Forum Infectious Diseases. Ce type d'étude regroupe les résultats de travaux antérieurs.",
+      "Ce chiffre correspond à un risque relatif. Si une personne non porteuse du virus avait un risque de 1 %, l'infection le porterait à 1,48 %. Les études examinées étaient pour la plupart observationnelles. Elles ne peuvent donc pas démontrer que le virus cause la maladie.",
+      "Pour la seule maladie d'Alzheimer, les chercheurs ont relevé une probabilité supérieure de 44 % chez les personnes infectées. Pour la démence en général, ils n'ont trouvé aucun lien statistiquement significatif. Selon les auteurs, le virus infecte l'hippocampe, une région du cerveau impliquée dans la mémoire. Il pourrait favoriser l'accumulation de bêta-amyloïde, une protéine qui forme des plaques dans le cerveau des malades d'Alzheimer, disent-ils.",
+      "Jusqu'aux deux tiers des adultes dans le monde sont porteurs du HSV-1. Les premiers essais de médicaments antiviraux contre la démence n'ont montré aucun bénéfice, et il n'existe aucun vaccin contre le HSV-1."
+     ],
+     "problems": [],
+     "source": "0a034e4442c4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831834",
+   "id": 50831834,
+   "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
+   "last_seen": 1796867011.5868933,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 11,
+   "summary": {
+    "article_type": "news",
+    "headline": "Review links cold sore virus to higher Alzheimer's risk",
+    "links": [
+     {
+      "text": "meta-analysis",
+      "title": "Meta-analysis",
+      "url": "https://en.wikipedia.org/wiki/Meta-analysis"
+     },
+     {
+      "text": "hippocampus",
+      "title": "Hippocampus",
+      "url": "https://en.wikipedia.org/wiki/Hippocampus"
+     },
+     {
+      "text": "amyloid beta",
+      "title": "Amyloid beta",
+      "url": "https://en.wikipedia.org/wiki/Amyloid_beta"
+     },
+     {
+      "text": "herpes simplex virus type 1",
+      "title": "Herpes simplex virus",
+      "url": "https://en.wikipedia.org/wiki/Herpes_simplex_virus"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Infection with herpes simplex virus type 1 (HSV-1), the virus behind cold sores, is linked to a 48 percent higher risk of Alzheimer's disease or dementia. The finding comes from a meta-analysis, a study pooling results from earlier research, published in Open Forum Infectious Diseases.",
+     "The figure is a relative risk. If a person without the virus had a 1 percent risk, infection would raise it to 1.48 percent. The studies reviewed were mostly observational, so they cannot show that the virus causes the disease.",
+     "When the researchers looked at Alzheimer's alone, infection was tied to 44 percent higher odds. For dementia in general, they found no statistically significant link. The authors say the virus infects the hippocampus, a brain region involved in memory. They say it may drive buildup of amyloid beta, a protein that forms plaques in Alzheimer's brains.",
+     "Up to two-thirds of adults worldwide carry HSV-1. Early trials of antiviral drugs against dementia have shown no benefit, and no HSV-1 vaccine exists."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796864559,
+   "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds"
+  },
+  "50831882": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "wondersky",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Fortinet signale l'exploitation d'une faille dans son logiciel de gestion FortiManager",
+     "links": [
+      {
+       "text": "CVSS",
+       "title": "Common Vulnerability Scoring System",
+       "url": "https://fr.wikipedia.org/wiki/Common_Vulnerability_Scoring_System"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Fortinet affirme que des attaquants exploitent une faille dans FortiManager, son logiciel de gestion centralisée des équipements de sécurité réseau de l'entreprise. L'avis a été publié le 9 décembre 2026.",
+      "La faille est une faiblesse d'authentification. Elle peut permettre à un attaquant sans identifiants d'exécuter du code ou des commandes en envoyant des requêtes web spécialement conçues. Elle touche aussi FortiAnalyzer, le produit d'analyse de journaux de l'entreprise. Selon la publication sur The Hacker News, sa gravité atteint 9,6 sur 10 sur l'échelle CVSS, une norme d'évaluation des failles logicielles.",
+      "Les versions concernées vont de 8.0.1 à 8.0.2, ainsi que la 7.6.8, pour les deux produits, y compris leurs éditions cloud. Fortinet demande à ses clients de passer à la version 8.0.3 ou 7.6.9. Les versions 7.4 et 7.2 ne sont pas touchées.",
+      "L'entreprise liste quatre adresses IP liées aux attaques et un fichier, /tmp/a_auth_keys.bak, qui signale une intrusion. En guise de solutions de contournement, elle propose de limiter l'accès d'administration à des adresses autorisées ou de désactiver l'interface web. La faille a été découverte par un membre de l'équipe de sécurité de Fortinet."
+     ],
+     "problems": [],
+     "source": "824fe3806a2c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50831882",
+   "id": 50831882,
+   "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
+   "last_seen": 1796867011.5868933,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 6,
+   "summary": {
+    "article_type": "news",
+    "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
+    "links": [
+     {
+      "text": "CVSS",
+      "title": "Common Vulnerability Scoring System",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Fortinet says attackers are exploiting a flaw in FortiManager, its software for centrally managing the company's network security devices. The advisory was published on December 9, 2026.",
+     "The flaw is an authentication weakness that may let an attacker with no login run code or commands by sending specially crafted web requests. It also affects FortiAnalyzer, the company's log analysis product. The Hacker News submission gives it a severity score of 9.6 out of 10 on CVSS, a standard scale for rating software flaws.",
+     "Affected versions are 8.0.1 through 8.0.2 and 7.6.8 of both products, including their cloud editions. Fortinet tells customers to upgrade to 8.0.3 or 7.6.9. Versions 7.4 and 7.2 are not affected.",
+     "The company lists four IP addresses linked to the attacks and a file, /tmp/a_auth_keys.bak, that signals a break-in. As workarounds, it suggests limiting administrative access to approved addresses or turning off the web interface. A member of Fortinet's own security team found the flaw."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796865032,
+   "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
   }
  },
  "today": {
@@ -11657,6 +12422,144 @@
      ],
      "url": "https://en.wiktionary.org/wiki/gelt#English",
      "word": "gelt"
+    }
+   }
+  },
+  "2026-12-10": {
+   "day": "2026-12-10",
+   "fr": {
+    "art.headline": {
+     "en": "A painted Greek fish plate made around 340 to 330 BCE",
+     "fr": "Un plat à poissons grec peint vers 340-330 av. J.-C."
+    },
+    "art.text": {
+     "en": "The ceramic plate shows octopuses, mullet, bream and several kinds of shellfish. It uses the red-figure style, with figures left in red clay against a black background. It came from the workshop of the painters Asteas and Python. Fish plates began in Athens but became popular in South Italy and Sicily in the 300s BC. The museum says this workshop made the largest and most ornate ones. Archaeologists have matched many creatures to species still found, and eaten, in the Mediterranean.",
+     "fr": "Ce plat en céramique représente des poulpes, des mulets, des brèmes et plusieurs sortes de coquillages. Il suit la technique de la figure rouge : les motifs gardent la couleur de l'argile rouge sur un fond noir. Il provient de l'atelier des peintres Astéas et Python. Les plats à poissons sont apparus à Athènes. Ils se sont répandus en Italie du Sud et en Sicile au IVe siècle av. J.-C. Selon le musée, cet atelier produisait les plus grands et les plus ornés. Les archéologues ont identifié de nombreux animaux à des espèces encore présentes en Méditerranée, et encore consommées."
+    },
+    "art.title": {
+     "en": "Red-Figure Fish Plate: Octopi, Mullet, Bream, Shellfish",
+     "fr": "Plat à poissons à figures rouges : poulpes, mulets, brèmes, coquillages"
+    },
+    "chart.text.0": {
+     "en": "High-income countries spend, on average, $66 per person per year on mental health care, while low-income countries spend just four cents.",
+     "fr": "Les pays à revenu élevé consacrent en moyenne 66 dollars par habitant et par an aux soins de santé mentale. Les pays à faible revenu n'y consacrent que quatre cents."
+    },
+    "chart.text.1": {
+     "en": "This translates into a huge gap in care for people with mental health problems. In the chart, you can see the number of mental health workers per 100,000 people across country income groups. This comes from the World Health Organization’s latest Mental Health Atlas. It includes trained psychiatrists and psychologists, as well as peer support workers.",
+     "fr": "Il en résulte un écart considérable dans la prise en charge des personnes souffrant de troubles mentaux. Le graphique montre le nombre de professionnels de santé mentale pour 100 000 habitants, selon le niveau de revenu des pays. Ces données proviennent du dernier Atlas de la santé mentale de l'Organisation mondiale de la santé. Elles incluent les psychiatres et psychologues formés, ainsi que les pairs aidants."
+    },
+    "chart.title": {
+     "en": "Low-income countries have just one mental health worker for every 100,000 people",
+     "fr": "Les pays à faible revenu ne comptent qu'un professionnel de santé mentale pour 100 000 habitants"
+    },
+    "nature.headline": {
+     "en": "Eugnophomyia elegans",
+     "fr": "Eugnophomyia elegans"
+    },
+    "nature.text": {
+     "en": "Eugnophomyia elegans is an insect, a member of the class Insecta. Insects are animals with six legs and a body in three parts. This species has no common English name. Its scientific name has two parts. Eugnophomyia is the genus, a group of closely related species, and elegans names the species itself.",
+     "fr": "Eugnophomyia elegans est un insecte, membre de la classe des Insecta. Les insectes sont des animaux à six pattes, dont le corps se divise en trois parties. Cette espèce n'a pas de nom commun en anglais. Son nom scientifique compte deux parties. Eugnophomyia désigne le genre, un groupe d'espèces proches, et elegans désigne l'espèce elle-même."
+    },
+    "word.0.0": {
+     "en": "Exactly, precisely, specifically.",
+     "fr": "Exactement, précisément, spécifiquement."
+    },
+    "word.0.1": {
+     "en": "Really, truly, very.",
+     "fr": "Vraiment, réellement, très."
+    }
+   },
+   "note_tries": {
+    "art": 1,
+    "nature": 1
+   },
+   "sections": {
+    "art": {
+     "about": "Although first developed in Athens, red-figure fish plates became especially popular in South Italy and Sicily in the 300s BC. All feature a short foot and a small central depression, but those produced in the workshop of Asteas and Python, like this one, are the largest and most ornate. Archaeologists have closely studied the fish and other sea creatures represented, identifying many of them with species still found (and eaten) in the Mediterranean; included here are octopi, mullet, bream, and various shellfish.",
+     "alt": "Red-Figure Fish Plate: Octopi, Mullet, Bream, Shellfish",
+     "artist": "Asteas/Python Workshop",
+     "date": "c. 340–330 BCE",
+     "id": 152699,
+     "image": "https://openaccess-cdn.clevelandart.org/1985.50/1985.50_web.jpg",
+     "medium": "Ceramic",
+     "museum": "cleveland",
+     "note": {
+      "found": true,
+      "headline": "A painted Greek fish plate made around 340 to 330 BCE",
+      "text": "The ceramic plate shows octopuses, mullet, bream and several kinds of shellfish. It uses the red-figure style, with figures left in red clay against a black background. It came from the workshop of the painters Asteas and Python. Fish plates began in Athens but became popular in South Italy and Sicily in the 300s BC. The museum says this workshop made the largest and most ornate ones. Archaeologists have matched many creatures to species still found, and eaten, in the Mediterranean.",
+      "unchecked": false
+     },
+     "place": "",
+     "title": "Red-Figure Fish Plate: Octopi, Mullet, Bream, Shellfish",
+     "url": "https://clevelandart.org/art/1985.50"
+    },
+    "chart": {
+     "alt": "Bar chart of the median number of mental health workers per 100,000 people by country income group, where high-income countries have about 67 workers compared with just 1.1 in low-income countries. Lower-middle-income countries have 2.4 and upper-middle-income countries have 19. Source: WHO Mental Health Atlas (2024). License: CC BY to Our World in Data.",
+     "authors": [
+      "Hannah Ritchie"
+     ],
+     "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/a15ca1ba-d748-4d23-7386-f4eef98dbb00/w=1350",
+     "published": "2026-12-10",
+     "text": [
+      "High-income countries spend, on average, $66 per person per year on mental health care, while low-income countries spend just four cents.",
+      "This translates into a huge gap in care for people with mental health problems. In the chart, you can see the number of mental health workers per 100,000 people across country income groups. This comes from the World Health Organization’s latest Mental Health Atlas. It includes trained psychiatrists and psychologists, as well as peer support workers."
+     ],
+     "title": "Low-income countries have just one mental health worker for every 100,000 people",
+     "url": "https://ourworldindata.org/data-insights/low-income-countries-have-just-one-mental-health-worker-for-every-100000-people"
+    },
+    "chess": {
+     "fen": "5k2/R2B4/1R1p4/3Pp3/4bp2/3r4/P4Pr1/5K2 b - - 0 1",
+     "id": "DNaRN",
+     "last_move": "b2b6",
+     "rating": 1990,
+     "solution": [
+      "g2g1",
+      "f1g1",
+      "d3d1",
+      "g1h2",
+      "d1h1"
+     ],
+     "themes": [
+      "endgame",
+      "operaMate",
+      "attraction",
+      "long",
+      "mateIn3",
+      "sacrifice"
+     ],
+     "url": "https://lichess.org/training/DNaRN"
+    },
+    "nature": {
+     "common": "",
+     "credit": "(c) dombaker, some rights reserved (CC BY-NC)",
+     "group": "Insecta",
+     "id": 415392018,
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/764886119/large.jpg",
+     "name": "Eugnophomyia elegans",
+     "note": {
+      "found": true,
+      "headline": "Eugnophomyia elegans",
+      "text": "Eugnophomyia elegans is an insect, a member of the class Insecta. Insects are animals with six legs and a body in three parts. This species has no common English name. Its scientific name has two parts. Eugnophomyia is the genus, a group of closely related species, and elegans names the species itself.",
+      "unchecked": false
+     },
+     "observed": "2026-11-18",
+     "place": "Ballito, South Africa",
+     "url": "https://www.inaturalist.org/observations/415392018",
+     "wiki_extract": "",
+     "wikipedia": ""
+    },
+    "word": {
+     "senses": [
+      {
+       "definitions": [
+        "Exactly, precisely, specifically.",
+        "Really, truly, very."
+       ],
+       "pos": "adverb"
+      }
+     ],
+     "url": "https://en.wiktionary.org/wiki/mamash#English",
+     "word": "mamash"
     }
    }
   }
