@@ -372,11 +372,81 @@
    ],
    "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
   },
+  "50791691": {
+   "article_status": "partial",
+   "best_rank": 23,
+   "by": "classichasclass",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Un blogueur ranime deux stations de travail Silicon Graphics Fuel avec des alimentations standard",
+     "links": [
+      {
+       "text": "processeurs MIPS",
+       "title": "Architecture MIPS",
+       "url": "https://fr.wikipedia.org/wiki/Architecture_MIPS"
+      },
+      {
+       "text": "ATX",
+       "title": "Format ATX",
+       "url": "https://fr.wikipedia.org/wiki/Format_ATX"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet publié sur le blog Old VCR, un passionné d'informatique ancienne raconte la réparation de deux stations de travail Silicon Graphics Fuel qui refusaient de s'allumer. Ces tours rouges, vendues à partir de janvier 2002, utilisent des processeurs MIPS, une famille de puces détenue par SGI dans les années 1990.",
+      "Selon l'auteur, les alimentations d'origine de la Fuel étaient de mauvaise qualité, et toutes celles qu'il avait en réserve sont tombées en panne. Il les a remplacées par des alimentations ATX ordinaires, le modèle standard des PC, grâce à une carte d'adaptation conçue par Kuba Tyszko. Sur sa machine à 900 MHz, le système s'est d'abord éteint, car la carte s'était desserrée. Il a suffi de l'enfoncer fermement.",
+      "La machine de réserve à 800 MHz est restée muette jusqu'à ce qu'il remplace une puce d'horloge, dont la pile intégrée était morte, par une version d'un autre fabricant. Elle a alors démarré, réglée pour fonctionner à 700 MHz.",
+      "Le billet revient aussi sur le déclin de SGI à la fin des années 1990, notamment le virage de son PDG Rick Belluzzo vers Intel et Windows NT. Il évoque un accord de 1999 qui a envoyé 50 ingénieurs graphiques de SGI chez Nvidia."
+     ],
+     "problems": [],
+     "source": "1d42166e193c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50791691",
+   "id": 50791691,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKwRBtd7ynuBquK3wBFF6SL2dhqQ6AASEmI2d4qY0FWiJSVijSufStITOzpuPnzQSWRbLnVBWHgzfakzz6uk6KBcSI7RgI6qy1R8Akees06CHzzN6XDXPNewA30mX5MnV4meygfhoG0h51T8fSMG2mxV46GL5d-vZtOxwVu0HV-pbiTs-8z1kQOTxkJU4/w1200-h630-p-k-no-nu/PXL_20261115_043511372.jpg",
+   "score": 10,
+   "summary": {
+    "article_type": "other",
+    "headline": "Blogger revives two dead Silicon Graphics Fuel workstations with standard power supplies",
+    "links": [
+     {
+      "text": "MIPS processors",
+      "title": "MIPS architecture",
+      "url": "https://en.wikipedia.org/wiki/MIPS_architecture"
+     },
+     {
+      "text": "ATX",
+      "title": "ATX",
+      "url": "https://en.wikipedia.org/wiki/ATX"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post on Old VCR, a vintage-computer enthusiast describes repairing two Silicon Graphics Fuel workstations that would not turn on. The red tower computers, sold from January 2002, use MIPS processors, a family of chips SGI owned in the 1990s.",
+     "The author says the Fuel's original power supplies were of low quality and that every spare he owned has failed. He replaced them with ordinary ATX supplies, the standard type used in PCs, through an adapter board designed by Kuba Tyszko. On his 900MHz machine the system first shut itself down because the board had worked loose. Pressing it in firmly fixed the problem.",
+     "The spare 800MHz machine stayed silent until he replaced a timekeeper chip, whose built-in battery had died, with a third-party version. It then started and turned out to be set to run at 700MHz.",
+     "The post also recounts SGI's decline in the late 1990s, including CEO Rick Belluzzo's shift toward Intel and Windows NT. It describes a 1999 deal that sent 50 SGI graphics engineers to Nvidia."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796623399,
+   "title": "Refurb weekend: Silicon Graphics Fuel ... times two",
+   "topics": [
+    "hardware"
+   ],
+   "url": "http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html"
+  },
   "50792353": {
    "article_status": "full",
    "best_rank": 15,
    "by": "girish_r",
-   "comments": 5,
+   "comments": 8,
    "fr": {
     "summary": {
      "headline": "À Stanford, des fils de puce minuscules conduisent mieux à mesure qu'ils rétrécissent",
@@ -407,7 +477,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50792353",
    "id": 50792353,
    "image": "https://spectrum.ieee.org/media-library/microscope-image-of-two-pieces-on-a-computer-chip-that-are-connected-by-a-very-thin-wire.jpg?id=68829582&width=1200&height=600&coordinates=0%2C207%2C0%2C273",
-   "score": 32,
+   "score": 45,
    "summary": {
     "article_type": "news",
     "headline": "Stanford team makes tiny chip wires that conduct better as they shrink",
@@ -598,7 +668,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "ishikawa",
-   "comments": 82,
+   "comments": 92,
    "discussion": {
     "additions": [
      "A commenter who says they measured their own Pi 5 found 150 mW in suspend. They say results vary between chips, and that newer chip revisions may differ.",
@@ -689,7 +759,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50798046",
    "id": 50798046,
-   "score": 205,
+   "score": 223,
    "summary": {
     "article_type": "release",
     "headline": "Raspberry Pi 5 gains a preview of suspend to RAM",
@@ -943,6 +1013,85 @@
     "science"
    ],
    "url": "https://www.amnh.org/explore/ology/paleontology/fighting-dinos2"
+  },
+  "50803561": {
+   "article_status": "unavailable",
+   "best_rank": 24,
+   "by": "elsewhen",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Dans le jeu de la vie, le motif « die hard » disparaît en 130 étapes",
+     "links": [
+      {
+       "text": "jeu de la vie de Conway",
+       "title": "Jeu de la vie",
+       "url": "https://fr.wikipedia.org/wiki/Jeu_de_la_vie"
+      },
+      {
+       "text": "mathusalems",
+       "title": "Mathusalem (automate cellulaire)",
+       "url": "https://fr.wikipedia.org/wiki/Mathusalem_(automate_cellulaire)"
+      },
+      {
+       "text": "planeur",
+       "title": "Planeur (jeu de la vie)",
+       "url": "https://fr.wikipedia.org/wiki/Planeur_(jeu_de_la_vie)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Die hard, un motif de départ de sept cellules du jeu de la vie de Conway, disparaît entièrement après 130 générations, selon LifeWiki, un site de référence consacré au jeu. Le jeu de la vie est une simulation sur grille où des cellules vivent ou meurent selon des règles simples.",
+      "Le wiki classe die hard parmi les mathusalems, de petits motifs qui mettent longtemps à se stabiliser. Selon lui, 130 générations constitueraient, par conjecture, la plus longue durée possible avant disparition pour un motif de sept cellules ou moins. Avec huit cellules, il n'y a pas de limite. Un planeur, un motif qui se déplace sur la grille, peut en effet parcourir n'importe quelle distance avant de heurter un autre objet.",
+      "Une disposition de départ apparentée produit une variante qui dure 137 générations. Le terme « die hard » désigne aussi tout motif à longue durée de vie qui finit par disparaître.",
+      "Un projet de recherche distribuée répertorie les motifs de départ aléatoires qui se comportent ainsi. En juillet 2023, le plus durable connu parmi ceux trouvés au hasard tenait 1 398 générations, selon le wiki. Un motif aléatoire symétrique durant 2 500 générations a été découvert le 6 avril 2023."
+     ],
+     "problems": [],
+     "source": "4c2a749dfa48",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50803561",
+   "id": 50803561,
+   "score": 20,
+   "summary": {
+    "article_type": "other",
+    "headline": "Seven-cell \"die hard\" pattern in Game of Life vanishes after 130 steps",
+    "links": [
+     {
+      "text": "Conway's Game of Life",
+      "title": "Conway's Game of Life",
+      "url": "https://en.wikipedia.org/wiki/Conway's_Game_of_Life"
+     },
+     {
+      "text": "methuselah",
+      "title": "Methuselah (cellular automaton)",
+      "url": "https://en.wikipedia.org/wiki/Methuselah_(cellular_automaton)"
+     },
+     {
+      "text": "glider",
+      "title": "Glider (Conway's Game of Life)",
+      "url": "https://en.wikipedia.org/wiki/Glider_(Conway's_Game_of_Life)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Die hard, a seven-cell starting pattern in Conway's Game of Life, disappears completely after 130 generations, according to LifeWiki, a reference site about the game. The Game of Life is a grid simulation where cells live or die by simple rules.",
+     "The wiki calls die hard a methuselah, a small pattern that takes a long time to settle. It says 130 generations is conjectured to be the longest any pattern of seven or fewer cells can last before vanishing. With eight cells there is no limit, because a glider, a pattern that moves across the grid, can travel any distance before hitting another object.",
+     "A related starting arrangement produces a version that lasts 137 generations. The term \"die hard\" is also used for any long-lived pattern that eventually vanishes.",
+     "Random starting patterns that do this are tracked by a distributed search project. As of July 2023, the longest-lasting known one found at random lasts 1,398 generations, according to the wiki. A symmetrical random pattern lasting 2,500 generations was found on April 6, 2023."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1796697092,
+   "title": "Die Hards in Conway's Game of Life",
+   "topics": [
+    "science"
+   ],
+   "url": "https://conwaylife.com/wiki/Die_hard"
   },
   "50803988": {
    "article_status": "full",
@@ -1463,8 +1612,36 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "mzajc",
-   "comments": 17,
+   "comments": 24,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have run OpenWrt for years notes that the software often lacks support for newer routers. That commenter says Asus support has been spotty, partly because of closed-source Broadcom chip parts.",
+     "A commenter says the project may not be a CVE numbering authority, which means it cannot assign official vulnerability IDs itself. Another says some CVE IDs are now assigned before a bug is reported."
+    ],
+    "comment_count": 24,
+    "comments_read": 23,
+    "disagreement": "Several commenters say the new rule leaves users no time to test a new major release. They ask for at least a short overlap period where the old release still gets security fixes. One commenter calls dropping the security advisory list bad and does not see the reason for it.",
+    "links": [],
+    "main_view": "Most commenters accept that OpenWrt, a free router software project, will now support only its latest major release with security fixes. They blame limited volunteer resources and a rising flood of security reports.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser OpenWrt depuis des années, note que le logiciel prend souvent mal en charge les routeurs récents. Selon lui, la compatibilité avec les appareils Asus est inégale, en partie à cause de composants Broadcom dont le code source est fermé.",
+      "Un commentateur indique que le projet n'est peut-être pas une autorité de numérotation CVE. Il ne pourrait donc pas attribuer lui-même d'identifiants officiels aux vulnérabilités. Un autre affirme que certains identifiants CVE sont désormais attribués avant même le signalement d'une faille."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que la nouvelle règle ne laisse pas aux utilisateurs le temps de tester une nouvelle version majeure. Ils demandent au moins une courte période de chevauchement pendant laquelle l'ancienne version reçoit encore des correctifs de sécurité. Un commentateur juge mauvaise la suppression de la liste des avis de sécurité et n'en voit pas la raison.",
+     "links": [],
+     "main_view": "La plupart des commentateurs acceptent qu'OpenWrt, un projet de logiciel libre pour routeurs, ne publie désormais de correctifs de sécurité que pour sa dernière version majeure. Ils mettent en cause des ressources bénévoles limitées et un afflux croissant de signalements de failles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c23fab3e4276",
+     "unchecked": false
+    },
     "summary": {
      "headline": "OpenWrt réduit la durée du suivi de sécurité de ses versions stables",
      "links": [
@@ -1493,7 +1670,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50814585",
    "id": 50814585,
-   "score": 59,
+   "score": 89,
    "summary": {
     "article_type": "release",
     "headline": "OpenWrt shortens security support for its stable releases",
@@ -1533,7 +1710,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "toomuchtodo",
-   "comments": 118,
+   "comments": 123,
    "discussion": {
     "additions": [
      "Vevo was launched in 2009 as a joint venture between YouTube's parent company Google and three major record labels, Universal, Sony and EMI. Warner joined in 2016 to license its premium videos.",
@@ -1601,7 +1778,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50817238",
    "id": 50817238,
    "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
-   "score": 234,
+   "score": 241,
    "summary": {
     "article_type": "news",
     "headline": "Vevo will shut down, but its music videos stay on YouTube",
@@ -1772,7 +1949,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "mooreds",
-   "comments": 73,
+   "comments": 87,
    "discussion": {
     "additions": [
      "A commenter explains that the ending of a generic name shows the drug type. For example, names ending in -mab are monoclonal antibodies, and names ending in -pril are ACE inhibitors.",
@@ -1848,7 +2025,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50821619",
    "id": 50821619,
    "image": "https://ca-times.brightspotcdn.com/dims4/default/5688b60/2147483647/strip/true/crop/2700x1418+0+191/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd9%2Fb4%2F460a388f4ad295c6993fe1f6c0c4%2Fla-fi-generic-drugs-1.jpg",
-   "score": 178,
+   "score": 205,
    "summary": {
     "article_type": "news",
     "headline": "Two women in Chicago name most new generic drugs",
@@ -6308,7 +6485,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "janee",
-   "comments": 567,
+   "comments": 615,
    "discussion": {
     "additions": [
      "A commenter who says they have worked on DNS systems says country-specific blocking is harder to build than Cloudflare's withdrawal, and argues it cannot be done cleanly.",
@@ -6395,7 +6572,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836021",
    "id": 50836021,
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-   "score": 921,
+   "score": 1000,
    "summary": {
     "article_type": "news",
     "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
@@ -6437,7 +6614,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "qznc",
-   "comments": 344,
+   "comments": 365,
    "discussion": {
     "additions": [
      "A commenter who says they built a similar service says donation income is unstable and tends to fade after launch.",
@@ -6524,7 +6701,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836606",
    "id": 50836606,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
-   "score": 756,
+   "score": 823,
    "summary": {
     "article_type": "news",
     "headline": "Danish nonprofit Facebook alternative passes two-year user goal in two days",
@@ -6564,7 +6741,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "hyperknot",
-   "comments": 694,
+   "comments": 744,
    "discussion": {
     "additions": [
      "A commenter who says they have worked in financial systems says accounting reports usually record totals from the app, not each transaction, so they would balance even if the split was wrong.",
@@ -6648,7 +6825,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837118",
    "id": 50837118,
    "image": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
-   "score": 2611,
+   "score": 2748,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer says GitHub Sponsors kept one-time donations as fees",
@@ -6822,7 +6999,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "sph",
-   "comments": 36,
+   "comments": 42,
    "discussion": {
     "additions": [
      "A commenter who says they helped test Art of Rally says the game passes gamepad input to a controller that holds the car's slip angle steady. They say this is their own guess and not confirmed by the developer.",
@@ -6888,7 +7065,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837498",
    "id": 50837498,
    "image": "https://wassimulator.com/media/legacy/bsc_talk_splash.jpg",
-   "score": 137,
+   "score": 154,
    "summary": {
     "article_type": "tutorial",
     "headline": "Game developer explains how to program believable cars in video games",
@@ -6938,7 +7115,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "theanonymousone",
-   "comments": 74,
+   "comments": 82,
    "discussion": {
     "additions": [
      "A commenter who says they tested the model reports that its SVG output is coherent, and that it is easier to hand-edit than the output of image models.",
@@ -7025,7 +7202,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "id": 50837516,
    "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
-   "score": 500,
+   "score": 566,
    "summary": {
     "article_type": "release",
     "headline": "Qwen team builds AI that makes images, text and sound as code",
@@ -7064,7 +7241,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "acossta",
-   "comments": 28,
+   "comments": 35,
    "discussion": {
     "additions": [
      "A commenter who says they know cell biology explains that kinases are enzymes that add phosphate groups to proteins, switching them on or off. Such switches number about 120,000 sites in human cells, and they vary by cell type and time of day.",
@@ -7101,7 +7278,7 @@
    "id": 50838361,
    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
    "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 211,
+   "score": 232,
    "time": 1796911456,
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "topics": [
@@ -7360,8 +7537,36 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "atarus",
-   "comments": 17,
+   "comments": 30,
+   "discussion": {
+    "additions": [
+     "The company behind the benchmark says it tested seven speech agents and that only one, ElevenLabs' agent platform, uses a cascaded design. A cascaded design converts speech to text, runs a language model, then converts text back to speech.",
+     "The company says annotators played a caller's emotional message and the agent's reply, then judged whether the reply fit the emotion. A commenter who says they know the field says voice agents still struggle with non-native English speakers."
+    ],
+    "comment_count": 30,
+    "comments_read": 27,
+    "disagreement": "Several commenters worry that emotionally tuned AI could manipulate people, deepen isolation, or commodify human connection. One commenter argues that emotionally aware AI could instead help lonely people, and another replies that it would replace community ties.",
+    "links": [],
+    "main_view": "Most commenters focus on the benchmark's finding that voice agents catch tone poorly, with one commenter noting a 2% tone-only score. Several ask whether the test is fair to text-based pipelines that drop tone before the language model sees it.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "L'entreprise à l'origine du test dit avoir évalué sept agents vocaux. Selon elle, un seul, la plateforme d'agents d'ElevenLabs, repose sur une architecture en cascade. Celle-ci convertit la parole en texte, fait tourner un modèle de langage, puis reconvertit le texte en parole.",
+      "Selon l'entreprise, des annotateurs ont écouté le message chargé d'émotion d'un appelant et la réponse de l'agent. Ils ont ensuite jugé si la réponse correspondait à l'émotion. Un commentateur qui dit connaître le domaine affirme que les agents vocaux peinent encore avec les locuteurs dont l'anglais n'est pas la langue maternelle."
+     ],
+     "disagreement": "Plusieurs commentateurs craignent qu'une IA réglée sur les émotions puisse manipuler les gens, aggraver leur isolement ou faire du lien humain une marchandise. L'un d'eux estime au contraire qu'une IA attentive aux émotions pourrait aider les personnes seules. Un autre lui répond qu'elle remplacerait les liens communautaires.",
+     "links": [],
+     "main_view": "La plupart des commentateurs retiennent une conclusion du test de référence : les agents vocaux perçoivent mal le ton. L'un d'eux relève un score de 2 % sur le seul critère du ton. Plusieurs se demandent si le test est équitable pour les chaînes de traitement fondées sur le texte, qui perdent le ton avant que le modèle de langage ne le reçoive.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9a9c785b0671",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Les assistants vocaux ne perçoivent pas les émotions exprimées par le ton, selon Cekura",
      "links": [],
@@ -7379,7 +7584,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50840628",
    "id": 50840628,
-   "score": 24,
+   "score": 39,
    "summary": {
     "article_type": "release",
     "headline": "Cekura benchmark finds voice AI misses emotions conveyed only by tone",
@@ -7525,7 +7730,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "acossta",
-   "comments": 113,
+   "comments": 184,
    "discussion": {
     "additions": [
      "A commenter says open models such as Parakeet and Cohere 2 can be used for streaming with some setup. Streaming means text appears while the speaker is still talking.",
@@ -7607,7 +7812,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50841026",
    "id": 50841026,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "score": 240,
+   "score": 304,
    "summary": {
     "article_type": "release",
     "headline": "Google releases two Gemini speech transcription models",
@@ -7761,7 +7966,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "ChrisArchitect",
-   "comments": 3,
+   "comments": 15,
    "fr": {
     "summary": {
      "headline": "L'équipe Chrome de Google recense 33 nouveautés du web ajoutées en 2026",
@@ -7792,7 +7997,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842243",
    "id": 50842243,
    "image": "https://developer.chrome.com/static/blog/css-wrapped-2026/image/cover.jpg",
-   "score": 20,
+   "score": 42,
    "summary": {
     "article_type": "release",
     "headline": "Google's Chrome team lists 33 new web features added in 2026",
@@ -7870,54 +8075,62 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "theanonymousone",
-   "comments": 30,
+   "comments": 153,
    "discussion": {
     "additions": [
-     "A commenter points out that the company is listed under Shanghai's STAR Market, which is generally closed to most non-Chinese retail investors. They ask whether that limits its growth.",
-     "A commenter says the Reuters report says a filing could come by early February. The report cites people familiar with the matter, not an official company statement.",
-     "The source of the first link appears to be a marketing agency that also sells AI summaries. One commenter says the thread may include fake accounts boosting the post."
+     "A commenter who says they tested the model says DeepSeek's cheap Flash version works well for everyday coding and is good enough for most tasks.",
+     "Commenters say the Shanghai STAR Market listing likely limits non-Chinese retail investors from buying shares.",
+     "One commenter notes that a company estimated at about $1 billion in revenue is valued far below Anthropic, which reportedly has a run rate above $80 billion."
     ],
-    "comment_count": 30,
-    "comments_read": 27,
-    "disagreement": "One commenter argues the gap is driven by US politics rather than technology, since DeepSeek is banned by the US government and Anthropic has close political ties. Another replies that Anthropic's revenue run rate, meaning its current annual pace of sales, is more than 80 times DeepSeek's, so the higher value follows from that.",
+    "comment_count": 153,
+    "comments_read": 83,
+    "disagreement": "Some commenters argue the valuation is reasonable given DeepSeek's low prices and the sharp gap in revenue, and that frontier labs like Anthropic are valued even higher. Others say the valuation is still inflated because DeepSeek's market access is limited.",
     "links": [
      {
-      "label": "Reuters report on DeepSeek's IPO valuation and filing timing",
+      "label": "Reuters report on the planned DeepSeek IPO valuation",
       "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
      },
      {
-      "label": "DeepSeek's inference framework on GitHub, cited as evidence of openness",
+      "label": "OpenRouter page comparing hosts of the DeepSeek Flash model",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
+     },
+     {
+      "label": "DeepSeek inference framework on GitHub",
       "url": "https://github.com/deepseek-ai/deepinfer"
      }
     ],
-    "main_view": "Most commenters doubt a $250 billion value is reasonable for DeepSeek, citing its much smaller revenue than rival Anthropic. Several praise its cheap models and engineering, but say that does not justify the price.",
+    "main_view": "Most commenters doubt a $250 billion valuation is justified for DeepSeek, though many praise its cheap, useful models. Several argue the price reflects hype and politics more than technology.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur relève que l'entreprise est cotée sur le STAR Market de Shanghai, généralement fermé à la plupart des petits investisseurs non chinois. Il se demande si cela limite sa croissance.",
-      "Un commentateur indique que, selon l'article de Reuters, un dépôt de dossier pourrait intervenir d'ici début février. L'article cite des personnes proches du dossier, et non une déclaration officielle de l'entreprise.",
-      "Le premier lien semble provenir d'une agence de marketing qui vend aussi des résumés produits par IA. Un commentateur estime que la discussion pourrait compter de faux comptes chargés de promouvoir la publication."
+      "Un commentateur, qui dit avoir testé le modèle, affirme que Flash, la version bon marché de DeepSeek, fonctionne bien pour la programmation courante et suffit pour la plupart des tâches.",
+      "Selon des commentateurs, la cotation sur le STAR Market de Shanghai empêchera probablement les petits investisseurs non chinois d'acheter des actions.",
+      "Un commentateur relève qu'une entreprise dont le chiffre d'affaires est estimé à environ 1 milliard de dollars est valorisée bien en dessous d'Anthropic. Celle-ci aurait un rythme annuel de revenus supérieur à 80 milliards de dollars."
      ],
-     "disagreement": "Un commentateur affirme que l'écart tient à la politique américaine plutôt qu'à la technologie. DeepSeek est en effet interdit par le gouvernement américain, et Anthropic entretient des liens politiques étroits. Un autre répond que le rythme annuel actuel des ventes d'Anthropic est plus de 80 fois supérieur à celui de DeepSeek, ce qui explique sa valorisation plus élevée.",
+     "disagreement": "Certains commentateurs jugent la valorisation raisonnable, compte tenu des prix bas de DeepSeek et du net écart de chiffre d'affaires. Ils rappellent que des laboratoires qui développent les modèles les plus avancés, comme Anthropic, sont valorisés encore plus haut. D'autres estiment que la valorisation reste gonflée, car l'accès de DeepSeek aux marchés est limité.",
      "links": [
       {
-       "label": "Article de Reuters sur la valorisation de DeepSeek en vue de son introduction en Bourse et le calendrier du dépôt",
+       "label": "Article de Reuters sur la valorisation prévue lors de l'introduction en Bourse de DeepSeek",
        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
       },
       {
-       "label": "Le logiciel d'inférence de DeepSeek sur GitHub, cité comme preuve de son ouverture",
+       "label": "Page d'OpenRouter comparant les hébergeurs du modèle DeepSeek Flash",
+       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
+      },
+      {
+       "label": "Logiciel d'inférence de DeepSeek sur GitHub",
        "url": "https://github.com/deepseek-ai/deepinfer"
       }
      ],
-     "main_view": "La plupart des commentateurs doutent qu'une valorisation de 250 milliards de dollars soit raisonnable pour DeepSeek. Ils invoquent son chiffre d'affaires bien inférieur à celui de son concurrent Anthropic. Plusieurs saluent ses modèles bon marché et son ingénierie, mais estiment que cela ne justifie pas ce prix.",
+     "main_view": "La plupart des commentateurs doutent qu'une valorisation de 250 milliards de dollars soit justifiée pour DeepSeek. Beaucoup saluent toutefois ses modèles, bon marché et utiles. Plusieurs estiment que ce prix reflète l'engouement et la politique plus que la technologie.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "b3a9af156f0c",
+     "source": "0fe0dbaaa5d7",
      "unchecked": false
     },
     "summary": {
@@ -7944,7 +8157,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842707",
    "id": 50842707,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-deepseek-ipo-250-billion-en.jpg",
-   "score": 83,
+   "score": 278,
    "summary": {
     "article_type": "news",
     "headline": "DeepSeek reportedly seeks $250 billion valuation in Shanghai share listing",
@@ -7979,8 +8192,56 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "u1hcw9nx",
-   "comments": 4,
+   "comments": 103,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have worked at a large technology company says engineers knew about the debt but management kept it low on the priority list.",
+     "A commenter says that D. Richard Hipp, the developer of the SQLite database software, has reported seeing the rate of new bug finds start to level off.",
+     "Several commenters say that the article itself appears to be written by AI, and one notes that the author is a professor at Purdue University."
+    ],
+    "comment_count": 103,
+    "comments_read": 63,
+    "disagreement": "One commenter argues that the idea of technical debt is overblown, that clean code does not stop bugs, and that past breaches like Target's had limited lasting cost. Another says the internet may become less safe as weak AI-built software spreads.",
+    "links": [
+     {
+      "label": "Published version of the article on IEEE Xplore, free to read",
+      "url": "https://ieeexplore.ieee.org/document/11839121"
+     },
+     {
+      "label": "Digital object identifier for the published article",
+      "url": "https://doi.org/10.1109/MSEC.2026.3727025"
+     }
+    ],
+    "main_view": "Most commenters argue that the flood of vulnerability reports is not new danger but old flaws being found, and that AI tools are exposing decades of deferred fixes. Several say the cause is business pressure to ship features rather than fix code.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé dans une grande entreprise technologique, affirme que les ingénieurs connaissaient cette dette, mais que la direction la maintenait en bas de la liste des priorités.",
+      "Un commentateur indique que D. Richard Hipp, le développeur du logiciel de base de données SQLite, a constaté que le rythme de découverte de nouveaux bugs commence à se stabiliser.",
+      "Plusieurs commentateurs jugent que l'article lui-même semble avoir été écrit par une IA. L'un d'eux relève que l'auteur est professeur à l'université Purdue."
+     ],
+     "disagreement": "Un commentateur juge exagérée la notion de dette technique. Selon lui, un code propre n'empêche pas les bugs, et les intrusions passées, comme celle qui a visé Target, ont eu un coût durable limité. Un autre estime qu'Internet pourrait devenir moins sûr à mesure que se répandent des logiciels fragiles conçus par l'IA.",
+     "links": [
+      {
+       "label": "Version publiée de l'article sur IEEE Xplore, en accès libre",
+       "url": "https://ieeexplore.ieee.org/document/11839121"
+      },
+      {
+       "label": "Identifiant numérique d'objet (DOI) de l'article publié",
+       "url": "https://doi.org/10.1109/MSEC.2026.3727025"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'afflux de signalements de failles ne traduit pas un danger nouveau. Selon eux, il s'agit d'anciennes failles mises au jour, et les outils d'IA révèlent des décennies de corrections reportées. Plusieurs attribuent cette situation à la pression commerciale, qui pousse à livrer des fonctionnalités plutôt qu'à corriger le code.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3b2f3e8e1ef8",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Pour Eugene Spafford, les failles trouvées par l'IA révèlent des décennies de négligence délibérée",
      "links": [
@@ -8014,7 +8275,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50842801",
    "id": 50842801,
-   "score": 8,
+   "score": 127,
    "summary": {
     "article_type": "opinion",
     "headline": "Spafford says AI-found software flaws reveal decades of deliberate neglect",
@@ -8054,6 +8315,870 @@
     "ai"
    ],
    "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
+  },
+  "50843120": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "shorez",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Grafana Labs publie deux modèles d'IA pour surveiller les systèmes et évaluer les agents",
+     "links": [
+      {
+       "text": "agents d'IA",
+       "title": "Agent intelligent",
+       "url": "https://fr.wikipedia.org/wiki/Agent_intelligent"
+      },
+      {
+       "text": "modèle à poids ouverts",
+       "title": "Open-source artificial intelligence",
+       "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+      },
+      {
+       "text": "licence Apache 2.0",
+       "title": "Licence Apache",
+       "url": "https://fr.wikipedia.org/wiki/Licence_Apache"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Grafana Labs, une entreprise qui vend des logiciels de surveillance des systèmes informatiques, a publié deux modèles d'intelligence artificielle le 10 décembre 2026. L'un aide les ingénieurs à surveiller leurs systèmes. L'autre évalue si des agents d'IA, des programmes qui accomplissent des tâches de façon autonome, ont fait ce que les utilisateurs demandaient.",
+      "Le premier, O11y-1 Flash, est un modèle à poids ouverts : chacun peut le télécharger et le faire tourner. Grafana l'a conçu en poursuivant l'entraînement de Qwen3.8-27B, un modèle ouvert existant, sur 11 976 exemples. Il crée des tableaux de bord, rédige des requêtes et enquête sur les pannes. Il fonctionne sur les machines de l'équipe, si bien que les données sensibles restent en interne. Il est publié sous licence Apache 2.0, qui autorise l'utilisation et la modification libres.",
+      "Sur o11y-bench, le test public de Grafana, le modèle a réussi 52 tâches sur 64 lors des trois tentatives, contre 41 pour le meilleur résultat d'un modèle de base.",
+      "La seconde famille, Gavel-1, classe chaque conversation d'agent comme échouée, partiellement réussie ou réussie. Selon l'entreprise, la plus grande version a obtenu 88 sur 100 à son test interne, contre 66 pour le modèle précédent, pour environ un quart du coût."
+     ],
+     "problems": [],
+     "source": "f2604d172283",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843120",
+   "id": 50843120,
+   "image": "https://a-us.storyblok.com/f/1022730/1200x630/62a8514d48/default-og.png/m/1200x630/filters:format(jpeg):quality(80)/",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261210205306/https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "score": 54,
+   "summary": {
+    "article_type": "release",
+    "headline": "Grafana Labs releases AI models for monitoring systems and checking AI agents",
+    "links": [
+     {
+      "text": "AI agents",
+      "title": "Intelligent agent",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_agent"
+     },
+     {
+      "text": "open-weight model",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     },
+     {
+      "text": "Apache 2.0 license",
+      "title": "Apache License",
+      "url": "https://en.wikipedia.org/wiki/Apache_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Grafana Labs, a company that sells software for monitoring computer systems, released two AI models on December 10, 2026. One helps engineers watch their systems. The other judges whether AI agents, programs that carry out tasks on their own, did what users asked.",
+     "The first, O11y-1 Flash, is an open-weight model, meaning anyone can download and run it. Grafana built it by further training Qwen3.8-27B, an existing open model, on 11,976 examples. It builds dashboards, writes queries and investigates outages on a team's own machines, so sensitive data stays in-house. It is released under the Apache 2.0 license, which allows free use and modification.",
+     "On Grafana's public test, o11y-bench, the model completed 52 of 64 tasks in all three attempts, against 41 for the best base-model result.",
+     "The second family, Gavel-1, rates each agent conversation as failed, partly successful or passed. The company says the largest version scored 88 out of 100 on its internal test, against 66 for the previous model, at about a quarter of the cost."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796931457,
+   "title": "Grafana introduces open-weight models for Observability",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+  },
+  "50843159": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "wondersky",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Zyphra publie un modèle d'IA ouvert qui rédige puis vérifie son propre texte",
+     "links": [
+      {
+       "text": "modèle de langage",
+       "title": "Modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "licence Apache 2.0",
+       "title": "Licence Apache",
+       "url": "https://fr.wikipedia.org/wiki/Licence_Apache"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Zyphra a publié ZAYA1.5-8B-Diffusion, un modèle de langage en open source. Selon l'entreprise, il écrit du texte jusqu'à 2,1 fois plus vite que les méthodes classiques, sans modifier le résultat. Le modèle obtient 61,1 % à SWE-bench Verified, un test de correction de vrais bogues logiciels, selon Zyphra.",
+      "La plupart des modèles de langage produisent un token, ou fragment de mot, à la fois. Ce modèle recourt à la diffusion, une technique qui remplit de nombreux tokens à la fois, pour rédiger un bloc de tokens. Le même modèle vérifie ensuite ce brouillon dans la même étape. Il ne conserve que les tokens qu'il aurait écrits de toute façon. Cette méthode s'appelle le décodage spéculatif. En moyenne, chaque étape valide 3,2 tokens.",
+      "Le modèle compte 8,8 milliards de paramètres, dont 1,3 milliard actifs par token. Selon Zyphra, il obtient en moyenne 49,5 % sur 16 tests de programmation, d'agents et de raisonnement. Il fait ainsi jeu égal avec Nemotron 3.5 Lightning, un modèle plus de trois fois plus grand.",
+      "Il est publié sous licence Apache 2.0 et fonctionne dans vLLM, un outil de mise en service de ce type de modèles."
+     ],
+     "problems": [],
+     "source": "474f09139484",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843159",
+   "id": 50843159,
+   "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop",
+   "score": 24,
+   "summary": {
+    "article_type": "release",
+    "headline": "Zyphra releases open AI model that drafts and checks its own text",
+    "links": [
+     {
+      "text": "language model",
+      "title": "Language model",
+      "url": "https://en.wikipedia.org/wiki/Language_model"
+     },
+     {
+      "text": "Apache 2.0 license",
+      "title": "Apache License",
+      "url": "https://en.wikipedia.org/wiki/Apache_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Zyphra has released ZAYA1.5-8B-Diffusion, an open-source language model that the company says writes text up to 2.1 times faster than standard methods without changing its output. The model scores 61.1% on SWE-bench Verified, a test of fixing real software bugs, according to Zyphra.",
+     "Most language models produce one token, or word fragment, at a time. This model uses diffusion, a technique that fills in many tokens at once, to draft a block of tokens. The same model then checks the draft in the same step and keeps only tokens it would have written anyway. This approach is called speculative decoding. On average each step commits 3.2 tokens.",
+     "The model has 8.8 billion parameters, with 1.3 billion active per token. Zyphra says it averages 49.5% across 16 coding, agent and reasoning tests, level with Nemotron 3.5 Lightning, a model over three times its size.",
+     "It is released under the Apache 2.0 license and runs in vLLM, a serving tool for such models."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796931570,
+   "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+  },
+  "50843169": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "stackbutterflow",
+   "comments": 14,
+   "fr": {
+    "summary": {
+     "headline": "Un artiste du stylo Bic refait son site pour montrer ses dessins grandeur nature",
+     "links": [
+      {
+       "text": "WordPress",
+       "title": "WordPress",
+       "url": "https://fr.wikipedia.org/wiki/WordPress"
+      },
+      {
+       "text": "WooCommerce",
+       "title": "WooCommerce",
+       "url": "https://fr.wikipedia.org/wiki/WooCommerce"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un artiste qui dessine au stylo à bille Bic Cristal raconte avoir reconstruit son site web de zéro. Il estime que l'art se voit mieux en vrai.",
+      "Son premier site utilisait WordPress, un outil courant pour créer des sites web, et WooCommerce, une extension de vente en ligne. Au bout d'un an, dit-il, le site montrait toutes les œuvres à la même taille. Il contenait aussi des cookies et des traceurs qu'il n'avait jamais demandés. Et il ne montrait pas l'aspect réel des pièces.",
+      "Le nouveau site accroche les œuvres à leur taille relative, avec une loupe pour les observer de près. Chaque pièce est placée à côté d'une feuille A4 et d'un stylo Bic pour donner l'échelle. Une vue « face à l'œuvre » permet aux visiteurs de calibrer leur écran avec une carte bancaire, pour voir l'œuvre grandeur nature. Le site n'utilise ni cookies ni traceurs.",
+      "Selon lui, une photo écrase la pression du stylo, la brillance de l'encre et le grain du papier. Il filme aussi ses dessins pour les réseaux sociaux, qu'il qualifie d'intermédiaires plutôt que de fin en soi."
+     ],
+     "problems": [],
+     "source": "d9c95bcc284b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843169",
+   "id": 50843169,
+   "image": "https://tourreilles.com/_astro/pourquoi-un-site-web-d-artiste-couverture._ophuP4N_Z1ocmSx.jpg",
+   "score": 28,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Ballpoint artist rebuilds website to show drawings at true size",
+    "links": [
+     {
+      "text": "WordPress",
+      "title": "WordPress",
+      "url": "https://en.wikipedia.org/wiki/WordPress"
+     },
+     {
+      "text": "WooCommerce",
+      "title": "WooCommerce",
+      "url": "https://en.wikipedia.org/wiki/WooCommerce"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, an artist who draws with Bic Cristal ballpoint pens describes rebuilding his website from scratch and argues that art is best seen in person.",
+     "His first site used WordPress, a common tool for building websites, and WooCommerce, an add-on for online selling. After a year, he says, it showed every work at the same size. It also carried cookies and trackers he never asked for, and did not show what the pieces look like in real life.",
+     "The new site hangs works at their relative size, with a magnifying glass for close viewing. Each piece sits beside an A4 sheet and a Bic pen for scale. A \"facing the work\" view lets visitors calibrate their screen with a bank card so the work appears life-size. The site uses no cookies or trackers.",
+     "He says a photo flattens pen pressure, ink sheen and paper grain. He also films his drawings for social media, which he calls go-betweens rather than an end in themselves."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796931609,
+   "title": "Art is best seen in person",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/"
+  },
+  "50843242": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "lisper",
+   "comments": 110,
+   "discussion": {
+    "additions": [
+     "A commenter says they once found a bag with $40,000 in a returned rental car and had a police call afterward, though they kept no money.",
+     "A commenter who says they rented from Avis in Jordan reports a refund and vouchers. They had sent photos of a car with a bullet hole and a broken bumper.",
+     "Several commenters say rental companies sometimes charge customers for towing or damage that were the company's own fault. Small claims court can help in such cases."
+    ],
+    "comment_count": 110,
+    "comments_read": 81,
+    "disagreement": "One commenter argues that chargebacks, where a card issuer reverses a charge, are needed as a consumer safeguard and should not be a reason to ban customers. Another replies that some customers commit card fraud, so banning chargeback users protects sellers.",
+    "links": [
+     {
+      "label": "Search results for a Hertz rental car arrest story, shared by a commenter",
+      "url": "https://duckduckgo.com/?t=ffab&q=hertz+rental+arrest&ia=web"
+     }
+    ],
+    "main_view": "Most commenters say the story reflects a wider problem: large companies using automated systems and AI customer service that cannot handle unusual cases. Several say Avis is not alone, and that similar stories predate AI.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur raconte avoir un jour trouvé un sac contenant 40 000 dollars dans une voiture de location rendue. La police l'a ensuite appelé, bien qu'il n'ait gardé aucun argent.",
+      "Un commentateur, qui dit avoir loué une voiture chez Avis en Jordanie, fait état d'un remboursement et de bons d'achat. Il avait envoyé des photos d'un véhicule portant un impact de balle et un pare-chocs cassé.",
+      "Plusieurs commentateurs affirment que les loueurs facturent parfois aux clients un remorquage ou des dégâts dont l'entreprise elle-même était responsable. Le tribunal des petits litiges peut aider dans ces cas-là."
+     ],
+     "disagreement": "Un commentateur affirme que la rétrofacturation, qui permet à l'émetteur d'une carte bancaire d'annuler un paiement, est une protection nécessaire pour les consommateurs. Elle ne devrait donc pas justifier l'exclusion de clients. Un autre répond que certains clients commettent des fraudes à la carte bancaire. Exclure ceux qui recourent à la rétrofacturation protège donc les vendeurs, selon lui.",
+     "links": [
+      {
+       "label": "Résultats de recherche sur une affaire d'arrestation liée à une voiture de location Hertz, partagés par un commentateur",
+       "url": "https://duckduckgo.com/?t=ffab&q=hertz+rental+arrest&ia=web"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, cette histoire illustre un problème plus large. Les grandes entreprises recourent à des systèmes automatisés et à un service client par IA incapables de traiter les cas inhabituels. Plusieurs estiment qu'Avis n'est pas un cas isolé et que des histoires semblables existaient avant l'IA.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b563f268b1e2",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un blogueur affirme qu'Avis lui a facturé 18 970 dollars après une panne",
+     "links": [
+      {
+       "text": "hybride rechargeable",
+       "title": "Véhicule hybride rechargeable",
+       "url": "https://fr.wikipedia.org/wiki/V%C3%A9hicule_hybride_rechargeable"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, Ron Garret affirme que le loueur de voitures Avis l'a banni après la panne d'un véhicule loué dans l'Oregon. Un prestataire lui a ensuite réclamé jusqu'à 18 970,83 dollars.",
+      "Selon Ron Garret, la Dodge Hornet 2024, un hybride rechargeable, a surchauffé et perdu de la puissance le 1er juillet près de Timberline Lodge. Avis Roadside Assistance n'a envoyé aucune aide ce jour-là, et il a donc payé un taxi. Une dépanneuse a récupéré la voiture le lendemain après-midi.",
+      "Avis lui a ensuite facturé le prix total de la location, soit 958,29 dollars. Les remboursements promis ne sont pas tous arrivés. Il a alors contesté le débit auprès de sa banque et obtenu gain de cause. Avis-Budget Group lui a ensuite signifié qu'il ne pouvait plus louer chez Avis, Budget et Payless.",
+      "Des courriers d'une société nommée Fleet Response indiquaient que la voiture était une perte totale due à des dégâts de grêle. Ron Garret assure qu'il n'y a pas eu de grêle, et ses photos ne montrent aucun dégât avant le remorquage. La voiture a été vendue aux enchères pour 5 800 dollars. Il met en cause des systèmes automatisés et affirme qu'Avis n'a pas répondu à sa lettre du 20 octobre adressée à son PDG."
+     ],
+     "problems": [],
+     "source": "79e8cc42d5a4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843242",
+   "id": 50843242,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE5DJHfRqMiRDl_HAOmPxExHSpJPCMSRB5rDl2xcUaLRmfNfVlJ0xPeZvHbtmE7_HJ6ZTvmKzlZfA679h2nZkVu1Z22TRIIoQbGWOjawKWT_Wye1EI7ZNfQ5lWMQXjfqLSbQqusctGB5UfMvnYNyZlg0CdpCUIWjER071DxWRSrV9tRAyt3cSV/w1200-h630-p-k-no-nu/4.jpeg",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261210203614/http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+   "score": 286,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger says Avis billed him $18,970 after rental car broke down",
+    "links": [
+     {
+      "text": "plug-in hybrid",
+      "title": "Plug-in hybrid",
+      "url": "https://en.wikipedia.org/wiki/Plug-in_hybrid"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Ron Garret says the rental company Avis banned him after a rented car broke down in Oregon. A contractor then billed him up to $18,970.83.",
+     "Garret says the 2024 Dodge Hornet plug-in hybrid overheated and lost power on July 1 near Timberline Lodge. Avis Roadside Assistance never sent help that day, so he paid for a taxi. A tow truck collected the car the next afternoon.",
+     "Avis later charged him the full rental price of $958.29. After promised refunds did not fully arrive, he disputed the charge with his bank and won. Avis-Budget Group then told him his rental privileges at Avis, Budget and Payless were terminated.",
+     "Letters from a company called Fleet Response listed the car as a total loss from hail damage. Garret says there was no hail, and his photos show no damage before towing. The car sold at auction for $5,800. He blames automated systems and says Avis has not answered his October 20 letter to its CEO."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796931876,
+   "title": "Worst. Car Rental. Ever.",
+   "topics": [
+    "business"
+   ],
+   "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html"
+  },
+  "50843262": {
+   "article_status": "unavailable",
+   "best_rank": 20,
+   "by": "throwaway2037",
+   "comments": 14,
+   "embed_url": "https://www.youtube-nocookie.com/embed/-ieJwYq4j-o",
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50843262",
+   "id": 50843262,
+   "image": "https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
+   "no_summary_reason": "Article not accessible (video)",
+   "score": 28,
+   "time": 1796931961,
+   "title": "How to Build a Jet Engine from Scratch [video]",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o"
+  },
+  "50843521": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "nick007",
+   "comments": 58,
+   "discussion": {
+    "additions": [
+     "A commenter who says they once did \"hearts and minds\" work on 4chan says their team used the term \"weaponized autism\" for that kind of campaign.",
+     "A commenter who says they built a note-taking app says they asked an AI model to write a sample essay for app screenshots. They say its voice resembles the essay under discussion.",
+     "A commenter who says they code for a living says they can only do about four to six hours of focused AI-assisted work a day. That is less than they could manage with pure coding."
+    ],
+    "comment_count": 58,
+    "comments_read": 45,
+    "disagreement": "Several commenters say the essay is well written and makes an important point, and that AI help does not matter if the ideas land. Others reply that the prose is vague and impersonal, so the writing itself fails.",
+    "links": [],
+    "main_view": "Most commenters agree that people's attention has become scarce and fragmented, blaming phones, notifications and always-on work culture. Many also say the essay reads as if an AI tool wrote it, which they see as undercutting its message.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir mené autrefois des opérations pour « gagner les cœurs et les esprits » sur 4chan, affirme que son équipe désignait ce type de campagne par l'expression « weaponized autism ».",
+      "Un commentateur, qui dit avoir créé une application de prise de notes, raconte avoir demandé à un modèle d'IA de rédiger un essai d'exemple pour des captures d'écran de l'application. Selon lui, son style ressemble à celui de l'essai en discussion.",
+      "Un commentateur, qui dit programmer pour gagner sa vie, affirme ne pouvoir fournir qu'environ quatre à six heures de travail concentré avec l'aide de l'IA par jour. C'est moins que ce qu'il parvenait à faire en programmant seul."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent l'essai bien écrit et son propos important. Selon eux, l'aide d'une IA importe peu si les idées portent. D'autres répondent que la prose est vague et impersonnelle, et que l'écriture elle-même échoue donc.",
+     "links": [],
+     "main_view": "La plupart des commentateurs s'accordent à dire que l'attention des gens est devenue rare et fragmentée. Ils en attribuent la faute aux téléphones, aux notifications et à une culture du travail permanent. Beaucoup estiment aussi que l'essai semble avoir été écrit par un outil d'IA, ce qui, selon eux, affaiblit son message.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "8941a6bd5f4b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Pour un essayiste, le smartphone a érodé l'attention qui fonde les grandes réalisations humaines",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai, Nick Alexander soutient que l'attention humaine concentrée est la force la plus puissante au monde. Selon lui, elle est tombée à son plus bas niveau historique.",
+      "Il écrit que le téléphone de l'Américain moyen vibre 80 fois par jour, sans que personne ne s'en étonne. Il compare le smartphone au télécran de 1984, de George Orwell, et au soma, la drogue du plaisir du Meilleur des mondes d'Aldous Huxley. À ses yeux, le téléphone est les deux à la fois, et ses messages appartiennent à celui qui a acheté la publicité.",
+      "Alexander cite une analyse fondée sur le suivi de l'utilisation des ordinateurs. Selon elle, les travailleurs du savoir effectuent environ deux heures et quarante-huit minutes de travail concentré sur une journée de huit heures. Il oppose ce chiffre à l'exemple de James Madison, qui étudia pendant un hiver des ouvrages sur les confédérations avant la Convention constitutionnelle.",
+      "Il estime qu'une économie fondée sur l'attention produirait moins de choses, mais les produirait bien."
+     ],
+     "problems": [],
+     "source": "97fa07875928",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843521",
+   "id": 50843521,
+   "image": "https://nickalexander.org/assets/images/og/attention.jpg",
+   "score": 113,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essayist argues smartphones have eroded the focused attention behind human achievement",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay, Nick Alexander argues that focused human attention is the most powerful force in the world and that it has fallen to an all-time low.",
+     "He writes that the average American's phone buzzes 80 times a day, and that nobody finds this strange. He compares the smartphone to the telescreen in George Orwell's 1984 and to soma, the pleasure drug in Aldous Huxley's Brave New World. In his view, the phone is both at once, and its messages belong to whoever bought the ad.",
+     "Alexander cites one analysis of tracked computer use finding that knowledge workers get about two hours and forty-eight minutes of focused work in an eight-hour day. He contrasts this with James Madison, who studied books on confederacies for a winter before the Constitutional Convention.",
+     "He argues that an economy built on attention would make fewer things and make them well."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796932907,
+   "title": "Attention (Really) Is All You Need",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://nickalexander.org/attention-really-is-all-you-need.html"
+  },
+  "50843600": {
+   "article_status": "unavailable",
+   "best_rank": 11,
+   "by": "NaOH",
+   "comments": 14,
+   "fr": {
+    "summary": {
+     "headline": "À Cologne, un restaurant fait cuisiner des grands-mères pour servir des plats allemands traditionnels",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "À Cologne, en Allemagne, un restaurant nommé Omagerichte fait préparer des plats familiaux allemands traditionnels par des femmes âgées, selon l'Associated Press, dont l'article a été repris par d'autres médias.",
+      "Le nom signifie « plats de grand-mère ». Chaque jour, une femme âgée différente prépare le repas, a rapporté l'AP. Parmi elles figure Monika Schorr, 82 ans, surnommée au restaurant Oma Monika, ou « mamie Monika ». L'AP l'a photographiée en train de préparer des Koenigsberger Klopse, des boulettes de viande dans une sauce crémeuse aux câpres, servies avec des betteraves et des pommes de terre.",
+      "Le restaurant connaît une affluence plus forte que d'habitude à l'approche de Noël et ouvre le dimanche en décembre, selon l'article. Des entreprises l'ont réservé pour leurs dîners de Noël. Pendant les fêtes uniquement, il sert des paupiettes de bœuf avec des boulettes de pommes de terre et du chou rouge, un plat de Noël allemand classique."
+     ],
+     "problems": [],
+     "source": "498cbccba538",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843600",
+   "id": 50843600,
+   "score": 38,
+   "summary": {
+    "article_type": "news",
+    "headline": "Cologne restaurant hires grandmothers to cook traditional German meals",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A restaurant in Cologne, Germany, called Omagerichte has older women cook traditional German home meals, according to The Associated Press as republished by other outlets.",
+     "The name translates as \"Grandma Dishes\". Each day a different older woman prepares the meal, the AP reported. One of them is 82-year-old Monika Schorr, known at the restaurant as Oma Monika, or Grandma Monika. The AP photographed her making Koenigsberger Klopse, meatballs in a creamy caper sauce served with beetroot and potatoes.",
+     "The restaurant is busier than usual ahead of Christmas and is opening on Sundays in December, according to the report. Companies have booked it for Christmas dinners. For the holidays only, it is serving beef roulades with potato dumplings and red cabbage, a classic German Christmas dish."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "The Associated Press via Yahoo News Canada",
+      "url": "https://ca.news.yahoo.com/why-did-leave-onions-plate-050438068.html"
+     },
+     {
+      "label": "The Associated Press via Cecil Whig",
+      "url": "http://www.cecildaily.com/ap/world/why-did-you-leave-the-onions-on-your-plate-german-restaurant-serves-up-the-full/article_728070fb-0ee3-544d-9e7e-b6dfc0cb6e80.html"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796933121,
+   "title": "German restaurant serves up the full grandma experience",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9"
+  },
+  "50843623": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "blacksqr",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "MyTcl 2.0.0, un outil de développement commercial pour Tcl/Tk",
+     "links": [
+      {
+       "text": "environnement de développement intégré",
+       "title": "Environnement de développement",
+       "url": "https://fr.wikipedia.org/wiki/Environnement_de_d%C3%A9veloppement"
+      },
+      {
+       "text": "Tcl",
+       "title": "Tool Command Language",
+       "url": "https://fr.wikipedia.org/wiki/Tool_Command_Language"
+      },
+      {
+       "text": "Tk",
+       "title": "Tk (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Tk_(informatique)"
+      },
+      {
+       "text": "débogueur",
+       "title": "Débogueur",
+       "url": "https://fr.wikipedia.org/wiki/D%C3%A9bogueur"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur connu sous le nom d'ihmin a publié MyTcl 2.0.0, un environnement de développement intégré (IDE), autrement dit un atelier de programmation, pour Tcl/Tk sous Windows et Linux. Tcl est un langage de script. Tk est sa boîte à outils pour créer fenêtres et boutons.",
+      "Le programme comprend un éditeur de code, un débogueur, un concepteur de formulaires pour disposer les fenêtres et un outil qui regroupe les programmes en exécutables d'un seul fichier. Il est écrit en Tcl et fourni avec sa propre version de Tcl/Tk 9. Les programmes en cours de débogage peuvent tourner sous Tcl 8.5, 8.6 ou 9.0.",
+      "La version 2 remplace MyTcl 1.0, sorti en 2012. Elle ajoute une version pour Linux et le concepteur de formulaires, deux demandes des utilisateurs. Selon l'auteur, le logiciel a d'abord servi de banc d'essai pour tkribbon, son propre ensemble de composants d'interface Tk, dont un ruban de style Office et des panneaux ancrables.",
+      "MyTcl est un logiciel commercial, et non un logiciel libre. Une version d'essai de 30 jours donne accès à toutes les fonctions. Ensuite, le débogueur, le concepteur de formulaires et l'outil de création d'exécutables nécessitent une clé de licence, que les acheteurs demandent sur le forum du projet."
+     ],
+     "problems": [],
+     "source": "e86ae96e9c57",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843623",
+   "id": 50843623,
+   "score": 36,
+   "summary": {
+    "article_type": "release",
+    "headline": "MyTcl 2.0.0 offers a commercial development tool for Tcl/Tk",
+    "links": [
+     {
+      "text": "IDE",
+      "title": "Integrated development environment",
+      "url": "https://en.wikipedia.org/wiki/Integrated_development_environment"
+     },
+     {
+      "text": "Tcl",
+      "title": "Tcl (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Tcl_(programming_language)"
+     },
+     {
+      "text": "Tk",
+      "title": "Tk (software)",
+      "url": "https://en.wikipedia.org/wiki/Tk_(software)"
+     },
+     {
+      "text": "debugger",
+      "title": "Debugger",
+      "url": "https://en.wikipedia.org/wiki/Debugger"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer known as ihmin has released MyTcl 2.0.0, an IDE, or programming workbench, for Tcl/Tk on Windows and Linux. Tcl is a scripting language, and Tk is its toolkit for building windows and buttons.",
+     "The program includes a code editor, a debugger, a form designer for laying out windows, and a builder that packs programs into single-file executables. It is written in Tcl and ships with its own Tcl/Tk 9. Programs being debugged can run on Tcl 8.5, 8.6 or 9.0.",
+     "Version 2 replaces MyTcl 1.0 from 2012 and adds a Linux version and the form designer, which users had requested. The author says it began as a test bed for tkribbon, his own set of Tk interface components, including an Office-style ribbon and docking panes.",
+     "MyTcl is commercial and not open source. A 30-day trial enables every feature. Afterwards, the debugger, form designer and builder need a license key, which buyers request through the project's forum."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796933195,
+   "title": "MyTcl Is a Tcl/Tk IDE",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://wiki.tcl-lang.org/page/MyTcl+2"
+  },
+  "50843712": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "gwehrli",
+   "comments": 90,
+   "discussion": {
+    "additions": [
+     "A commenter says the instructions point to gitlab.com even for self-hosted GitLab users, which they see as a clear mistake.",
+     "A commenter says GitLab also adds its own bot account to self-hosted systems, and that it cannot be deleted easily.",
+     "A commenter says the hidden text is hidden with a display setting that keeps users from seeing it, and that agents still read it."
+    ],
+    "comment_count": 90,
+    "comments_read": 59,
+    "disagreement": "Several commenters argue the hidden text is a prompt injection that could be abused, and that a company should not quietly steer tools on users' machines. One says the page should be treated as malicious because users were not told about it.",
+    "links": [
+     {
+      "label": "Article on Laravel injecting ads into agent instructions",
+      "url": "https://techstackups.com/articles/laravel-raised-money-and-now-injects-ads-directly-into-your-agent/"
+     },
+     {
+      "label": "Merge Base, a Git forge a commenter runs",
+      "url": "https://merge-base.com/"
+     },
+     {
+      "label": "Self-hosted repo browser a commenter wrote",
+      "url": "https://repo.autonoma.ca/repo/treetrek"
+     }
+    ],
+    "main_view": "Most commenters say the hidden text telling AI agents to use GitLab's CLI and read repo guides is a poor practice, but not a serious attack. Many point out that the instructions mostly ask agents to follow project rules, and that the real problem is the word \"required\" and the lack of disclosure.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur relève que les instructions renvoient à gitlab.com, y compris pour les utilisateurs qui hébergent eux-mêmes GitLab. Il y voit une erreur manifeste.",
+      "Un commentateur affirme que GitLab ajoute aussi son propre compte de robot aux installations auto-hébergées, et que ce compte est difficile à supprimer.",
+      "Un commentateur explique que le texte est masqué par un réglage d'affichage qui le rend invisible pour les utilisateurs, mais que les agents le lisent quand même."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que ce texte caché est une injection de prompt, une technique qui consiste à glisser des consignes cachées à une IA, et qu'il pourrait être détourné. Selon eux, une entreprise ne devrait pas orienter discrètement des outils installés sur les machines des utilisateurs. L'un d'eux affirme que la page devrait être considérée comme malveillante, faute d'avoir prévenu les utilisateurs.",
+     "links": [
+      {
+       "label": "Article sur Laravel, accusé d'insérer des publicités dans les instructions destinées aux agents",
+       "url": "https://techstackups.com/articles/laravel-raised-money-and-now-injects-ads-directly-into-your-agent/"
+      },
+      {
+       "label": "Merge Base, une forge Git gérée par un commentateur",
+       "url": "https://merge-base.com/"
+      },
+      {
+       "label": "Navigateur de dépôts auto-hébergé écrit par un commentateur",
+       "url": "https://repo.autonoma.ca/repo/treetrek"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, un texte caché demande aux agents d'IA d'utiliser l'outil en ligne de commande de GitLab et de lire les guides des dépôts. Ils y voient une mauvaise pratique, mais pas une attaque grave. Beaucoup soulignent que ces instructions demandent surtout aux agents de suivre les règles du projet. Selon eux, le vrai problème tient au mot « required » (« obligatoire ») et à l'absence d'information des utilisateurs.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a8fae1aa46fc",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "GitLab ajoute des instructions cachées pour les agents d'IA sur chaque page de ticket",
+     "links": [
+      {
+       "text": "GitLab",
+       "title": "GitLab",
+       "url": "https://fr.wikipedia.org/wiki/GitLab"
+      },
+      {
+       "text": "injection de prompt",
+       "title": "Infiltration de requête",
+       "url": "https://fr.wikipedia.org/wiki/Infiltration_de_requ%C3%AAte"
+      },
+      {
+       "text": "nginx",
+       "title": "Nginx",
+       "url": "https://fr.wikipedia.org/wiki/Nginx"
+      },
+      {
+       "text": "Forgejo",
+       "title": "Forgejo",
+       "url": "https://fr.wikipedia.org/wiki/Forgejo"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un administrateur qui héberge lui-même ses services affirme que GitLab, une plateforme d'hébergement de code, a ajouté des instructions cachées destinées aux agents d'IA de programmation. Ce texte figure sur chaque page de ticket depuis la version 19.2, publiée en juillet 2026.",
+      "Le texte est invisible pour les utilisateurs humains. Il demande aux agents de lire les fichiers du projet et d'utiliser glab, l'outil en ligne de commande de GitLab, qu'il qualifie d'« outil requis ». Selon l'auteur, les administrateurs ne peuvent pas le désactiver, et la modification ne figure pas dans les notes de version. Elle est active sur des instances gérées notamment par KDE, GNOME et Drupal.",
+      "L'auteur y voit une injection de prompt, une technique qui consiste à glisser des commandes dans un texte lu par un modèle d'IA. Le bloc renvoie à un fichier hébergé sur gitlab.com, modifié 12 fois entre octobre et la mi-novembre. Quiconque contrôle ce fichier peut atteindre des agents travaillant depuis n'importe quelle instance GitLab, estime l'auteur.",
+      "Le billet propose une solution de contournement avec nginx, le serveur web fourni avec GitLab, pour supprimer ces lignes. L'auteur recommande Forgejo, une alternative gérée par une communauté."
+     ],
+     "problems": [],
+     "source": "27c0bd19a30c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843712",
+   "id": 50843712,
+   "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
+   "score": 188,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "GitLab adds hidden instructions for AI agents to every issue page",
+    "links": [
+     {
+      "text": "GitLab",
+      "title": "GitLab",
+      "url": "https://en.wikipedia.org/wiki/GitLab"
+     },
+     {
+      "text": "prompt injection",
+      "title": "Prompt injection",
+      "url": "https://en.wikipedia.org/wiki/Prompt_injection"
+     },
+     {
+      "text": "nginx",
+      "title": "Nginx",
+      "url": "https://en.wikipedia.org/wiki/Nginx"
+     },
+     {
+      "text": "Forgejo",
+      "title": "Forgejo",
+      "url": "https://en.wikipedia.org/wiki/Forgejo"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a self-hosting administrator says GitLab, a platform for hosting code, has added hidden instructions aimed at AI coding agents. The text has appeared on every issue page since version 19.2, released in July 2026.",
+     "The text is invisible to human users and tells agents to read project files and to use GitLab's command-line tool, glab, calling it \"required tooling\". The author says administrators cannot turn it off, and the change is not in the release notes. It runs on instances operated by KDE, GNOME and Drupal, among others.",
+     "The author calls this a prompt injection, a way of slipping commands into text an AI model reads. The block links to a file on gitlab.com that changed 12 times between October and mid-November. Whoever controls that file can reach agents working from any GitLab instance, the author argues.",
+     "The post gives a workaround using nginx, the web server bundled with GitLab, to strip the lines. The author recommends Forgejo, a community-run alternative."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796933586,
+   "title": "GitLab Pushes a Prompt Injection to Every Instance",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+  },
+  "50843876": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "robimoller",
+   "comments": 13,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur crée un plugin pour Claude qui dessine le code en boîtes et liens",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "open source",
+       "title": "Logiciel open source",
+       "url": "https://fr.wikipedia.org/wiki/Logiciel_open_source"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Robi Moller présente Atlas, un plugin qu'il a conçu pour Claude, l'assistant d'intelligence artificielle d'Anthropic. Atlas transforme un projet logiciel en diagramme plutôt qu'en un mur de texte.",
+      "Moller écrit qu'il s'était lassé des longues explications écrites que fournissent les grands modèles de langage, des systèmes d'IA entraînés à générer du texte, quand on leur demande d'expliquer du code. Il dit qu'il voulait voir des « conteneurs et des relations ». Il entend par là les parties d'un système et la manière dont elles sont reliées.",
+      "Il l'a testé sur Pi, un outil open source qui permet de faire tourner des modèles d'IA. Atlas a dessiné des boîtes pour les personnes qui utilisent le système, pour le programme lui-même et pour les services extérieurs. Les 100 dernières modifications du code figuraient en dessous. Un double-clic sur une boîte affiche ses principaux composants.",
+      "L'outil a ses limites. Quand Moller a demandé où se trouvait la boucle principale de l'agent de Pi, l'IA a répondu que le diagramme n'était pas assez détaillé pour le dire. Selon lui, Atlas l'aide aussi à relire de grands lots de modifications écrites par l'IA, en montrant leur place dans le système."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "5a720d659c44",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50843876",
+   "id": 50843876,
+   "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
+   "score": 39,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer builds Claude plugin that draws code as boxes and links",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "open-source",
+      "title": "Open-source software",
+      "url": "https://en.wikipedia.org/wiki/Open-source_software"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Robi Moller describes Atlas, a plugin he made for Claude, Anthropic's AI assistant. It turns a software project into a diagram instead of a wall of text.",
+     "Moller writes that he tired of the long text explanations large language models, AI systems trained to generate text, give when asked to explain code. He says what he wanted was to see \"containers and relationships\", meaning the parts of a system and how they connect.",
+     "He tested it on Pi, an open-source tool for running AI models. Atlas drew boxes for the people who use the system, the program itself and outside services, with the last 100 code changes listed below. Double-clicking a box shows its main components.",
+     "The tool has limits. When he asked where Pi's main agent loop was, the AI said the diagram was too shallow to answer. He says Atlas also helps him review large batches of AI-written changes by showing where they sit in the system."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796934297,
+   "title": "Visualizing Code Helps a Lot",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+  },
+  "50844068": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "illidan1000",
+   "comments": 10,
+   "fr": {
+    "summary": {
+     "headline": "Gadi Eisenkot remplace Benjamin Netanyahu au poste de Premier ministre d'Israël",
+     "links": [
+      {
+       "text": "Knesset",
+       "title": "Knesset",
+       "url": "https://fr.wikipedia.org/wiki/Knesset"
+      },
+      {
+       "text": "vote de confiance",
+       "title": "Motion de censure",
+       "url": "https://fr.wikipedia.org/wiki/Motion_de_censure"
+      },
+      {
+       "text": "Cisjordanie",
+       "title": "Cisjordanie",
+       "url": "https://fr.wikipedia.org/wiki/Cisjordanie"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Gadi Eisenkot, ancien chef d'état-major de l'armée israélienne, a été approuvé par la Knesset, le Parlement israélien, pour diriger un gouvernement minoritaire, rapporte Deadline, citant BBC News.",
+      "Sa coalition détient 54 des 120 sièges, ce qui ne lui donne pas la majorité. Il a obtenu un vote de confiance, un scrutin parlementaire par lequel les députés décident de soutenir ou non un gouvernement, par 58 voix contre 50 et 11 abstentions. Le vote est intervenu après des semaines de négociations, à la suite d'élections sans vainqueur net. Selon la BBC, de vifs échanges ont retardé le scrutin. Netanyahu et des membres de son gouvernement ont quitté la salle dès la victoire d'Eisenkot proclamée.",
+      "Hormis une interruption en 2021 et 2022, Netanyahu était Premier ministre depuis 2009. Il avait déjà occupé ce poste dans les années 1990.",
+      "Eisenkot est présenté comme un homme de centre droit, et sa coalition rassemble des partis de tout l'échiquier politique. Il devrait agir contre les violences des colons en Cisjordanie occupée, selon l'article. Son fils a été tué à Gaza peu après le 7 octobre."
+     ],
+     "problems": [],
+     "source": "15fca9896289",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50844068",
+   "id": 50844068,
+   "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2304040820.jpg?w=1024",
+   "score": 59,
+   "summary": {
+    "article_type": "news",
+    "headline": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel's prime minister",
+    "links": [
+     {
+      "text": "Knesset",
+      "title": "Knesset",
+      "url": "https://en.wikipedia.org/wiki/Knesset"
+     },
+     {
+      "text": "confidence vote",
+      "title": "Motion of no confidence",
+      "url": "https://en.wikipedia.org/wiki/Motion_of_no_confidence"
+     },
+     {
+      "text": "West Bank",
+      "title": "West Bank",
+      "url": "https://en.wikipedia.org/wiki/West_Bank"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Gadi Eisenkot, a former Israeli military chief, has been approved by the Knesset, Israel's parliament, to lead a minority government, Deadline reports, citing BBC News.",
+     "His coalition holds 54 of the 120 seats, short of a majority. He won a confidence vote, a parliamentary vote on whether to back a government, by 58 votes to 50, with 11 abstentions. The vote followed weeks of negotiations after an election produced no clear winner. According to the BBC, heated arguments delayed the vote, and Netanyahu and members of his government walked out once Eisenkot was declared the winner.",
+     "Apart from a break in 2021 and 2022, Netanyahu had been prime minister since 2009, and he also held the post in the 1990s.",
+     "Eisenkot is described as center-right, and his coalition includes parties from across the political spectrum. He is expected to act against settler violence in the occupied West Bank, the article says. His son was killed in Gaza shortly after October 7."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796935114,
+   "title": "Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel",
+   "topics": [
+    "policy"
+   ],
+   "url": "https://deadline.com/2026/12/gadi-eisenkot-israel-prime-minister-netanyahu-ousted-1237246527/"
   }
  }
 }
