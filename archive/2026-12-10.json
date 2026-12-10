@@ -319,7 +319,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50784972",
    "id": 50784972,
-   "score": 28,
+   "score": 33,
    "summary": {
     "article_type": "news",
     "headline": "Seafarers carried live wallabies to an Indonesian island 42,000 years ago",
@@ -372,11 +372,92 @@
    ],
    "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
   },
+  "50803988": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "gmays",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un essai interactif explique comment l'écran tactile d'un téléphone repère un doigt",
+     "links": [
+      {
+       "text": "écrans résistifs",
+       "title": "Resistive touchscreen",
+       "url": "https://en.wikipedia.org/wiki/Resistive_touchscreen"
+      },
+      {
+       "text": "écrans capacitifs",
+       "title": "Capacitive sensing",
+       "url": "https://en.wikipedia.org/wiki/Capacitive_sensing"
+      },
+      {
+       "text": "électrodes",
+       "title": "Électrode",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89lectrode"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un article interactif publié sur le site Per Thirty Six décrit le fonctionnement des écrans tactiles, des anciens écrans sensibles à la pression aux écrans capacitifs des téléphones modernes.",
+      "Les écrans résistifs, qui détectent la pression, utilisent deux couches conductrices séparées par de minuscules plots d'espacement. Une pression les fait se toucher en un point, et la tension mesurée à cet endroit indique la position. Ils fonctionnent avec un stylet ou une main gantée, mais ne peuvent pas lire deux doigts à la fois.",
+      "Les écrans capacitifs, qui détectent la charge électrique du corps, utilisent une grille d'électrodes transparentes placée sous le verre. Un doigt capte une partie d'un champ électrique, et le téléphone repère le signal manquant. Selon l'auteur, un téléphone ne compte que quelques centaines d'intersections sur cette grille. Il fait la moyenne des mesures voisines pour localiser un doigt avec précision.",
+      "L'article rappelle qu'en 2010, des Sud-Coréens se servaient de saucisses apéritives comme stylets. Il indique que le premier écran capacitif a été construit en 1965 pour le contrôle aérien britannique."
+     ],
+     "problems": [],
+     "source": "2da2034d1e5b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50803988",
+   "id": 50803988,
+   "image": "https://perthirtysix.com/img/touchscreen-cover.png",
+   "score": 13,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Interactive essay explains how phone touchscreens find a finger",
+    "links": [
+     {
+      "text": "Resistive screens",
+      "title": "Resistive touchscreen",
+      "url": "https://en.wikipedia.org/wiki/Resistive_touchscreen"
+     },
+     {
+      "text": "Capacitive screens",
+      "title": "Capacitive sensing",
+      "url": "https://en.wikipedia.org/wiki/Capacitive_sensing"
+     },
+     {
+      "text": "electrodes",
+      "title": "Electrode",
+      "url": "https://en.wikipedia.org/wiki/Electrode"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An interactive explainer on the site Per Thirty Six describes how touchscreens work, from older pressure-based screens to the capacitive screens in modern phones.",
+     "Resistive screens, which sense pressure, use two conductive layers separated by tiny spacer dots. Pressing joins them at one point, and the voltage there shows the position. They work with a stylus or gloved hand but cannot read two fingers at once.",
+     "Capacitive screens, which sense the body's electrical charge, use a grid of transparent electrodes under the glass. A finger draws away part of an electric field, and the phone notices the missing signal. The author says a phone has only a few hundred grid crossings and averages nearby readings to locate a finger precisely.",
+     "The piece notes that South Koreans used snack sausages as styluses in 2010. It says the first capacitive screen was built in 1965 for British air traffic control."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796701574,
+   "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://perthirtysix.com/how-the-heck-do-touchscreens-work"
+  },
   "50804005": {
    "article_status": "full",
-   "best_rank": 8,
+   "best_rank": 7,
    "by": "Aryon111",
-   "comments": 2,
+   "comments": 5,
    "fr": {
     "summary": {
      "headline": "Toaster transforme la musique jouée en code Strudel en direct avec des visuels",
@@ -407,7 +488,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804005",
    "id": 50804005,
    "image": "https://toaster.locust.lol/preview-sharks.jpg",
-   "score": 20,
+   "score": 32,
    "summary": {
     "article_type": "other",
     "headline": "Toaster turns playing music into live Strudel code with visuals",
@@ -447,7 +528,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "LaurensBER",
-   "comments": 11,
+   "comments": 12,
    "fr": {
     "summary": {
      "headline": "Des outils Linux peuvent remplacer un coûteux ajout de mémoire vive, selon un blogueur",
@@ -488,7 +569,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807851",
    "id": 50807851,
    "image": "https://blog.bosscher.ch/nano.png",
-   "score": 44,
+   "score": 63,
    "summary": {
     "article_type": "opinion",
     "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
@@ -538,7 +619,7 @@
    "article_status": "full",
    "best_rank": 18,
    "by": "bookofjoe",
-   "comments": 10,
+   "comments": 13,
    "fr": {
     "summary": {
      "headline": "Les premiers humains gardaient peut-être des souvenirs il y a 500 000 ans",
@@ -573,7 +654,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50808547",
    "id": 50808547,
    "image": "https://cdn.sci.news/images/2026/12/image_15229-Paleolithic-Keepsakes.jpg",
-   "score": 29,
+   "score": 33,
    "summary": {
     "article_type": "paper",
     "headline": "Early humans may have kept souvenirs 500,000 years ago, researchers propose",
@@ -703,7 +784,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50820868",
    "id": 50820868,
-   "score": 320,
+   "score": 325,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News user asks where to learn writing without AI examples",
@@ -878,7 +959,7 @@
    "article_status": "unavailable",
    "best_rank": 21,
    "by": "OccamsMirror",
-   "comments": 175,
+   "comments": 194,
    "discussion": {
     "additions": [
      "A commenter says the original AI 2027 scenario was written in April 2025, not 2005, and that its authors have since moved their median timeline to 2030.",
@@ -954,7 +1035,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822139",
    "id": 50822139,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
-   "score": 137,
+   "score": 143,
    "summary": {
     "article_type": "opinion",
     "headline": "AI forecasters now expect a superhuman AI researcher in 2027",
@@ -983,7 +1064,7 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "frizlab",
-   "comments": 71,
+   "comments": 72,
    "discussion": {
     "additions": [
      "A project creator says the project began in December 2021 as a hobby and that every control is a native widget under the hood.",
@@ -1197,7 +1278,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "score": 521,
+   "score": 523,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -1246,7 +1327,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "jbrunclik",
-   "comments": 154,
+   "comments": 155,
    "discussion": {
     "additions": [
      "A commenter who says they run a large team's infrastructure has revoked cloud access links and OIDC trust connections as a precaution. OIDC trust connections let outside services log in without stored passwords.",
@@ -1333,7 +1414,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50825254",
    "id": 50825254,
    "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
-   "score": 448,
+   "score": 451,
    "summary": {
     "article_type": "news",
     "headline": "HashiCorp suspends HCP Terraform after finding unauthorized access",
@@ -1373,7 +1454,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 355,
+   "comments": 361,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -1461,7 +1542,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "score": 905,
+   "score": 920,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -1511,7 +1592,7 @@
    "article_status": "unavailable",
    "best_rank": 11,
    "by": "benrutter",
-   "comments": 53,
+   "comments": 54,
    "discussion": {
     "additions": [
      "A commenter who says they have used Elm since 2018 says the language community kept working after its apparent decline, and that there were two patch releases this year.",
@@ -1607,7 +1688,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826406",
    "id": 50826406,
-   "score": 193,
+   "score": 198,
    "summary": {
     "article_type": "opinion",
     "headline": "Elm post says its language design rules out whole classes of bugs",
@@ -1731,7 +1812,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50826435",
    "id": 50826435,
    "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
-   "score": 388,
+   "score": 394,
    "summary": {
     "article_type": "paper",
     "headline": "Open AI model matches June's closed frontier on UK hacking tests",
@@ -1766,7 +1847,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "bigwheels",
-   "comments": 449,
+   "comments": 460,
    "discussion": {
     "additions": [
      "A commenter says the lawsuit papers in a separate OpenAI case show OpenAI's legal team first suggested using LibGen, and that Daniela Amodei passed the idea along.",
@@ -1858,7 +1939,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826766",
    "id": 50826766,
-   "score": 815,
+   "score": 834,
    "summary": {
     "article_type": "news",
     "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
@@ -1913,7 +1994,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 51,
+   "comments": 53,
    "discussion": {
     "additions": [
      "GPUI's new documentation describes a bridge to macOS accessibility, called AccessKit, and includes an example to test with VoiceOver, Apple's screen reader.",
@@ -2015,7 +2096,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "score": 197,
+   "score": 203,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -2069,7 +2150,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "gsky",
-   "comments": 181,
+   "comments": 184,
    "discussion": {
     "additions": [
      "A commenter who says they have used LibreOffice for over a decade says it has been fully adequate for their work. Another says they still need Microsoft Office for shared files with clients, since some form features and layouts do not survive conversion.",
@@ -2132,7 +2213,7 @@
    "id": 50827884,
    "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
    "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 481,
+   "score": 491,
    "time": 1796846107,
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
    "topics": [
@@ -2181,7 +2262,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828344",
    "id": 50828344,
    "image": "https://www.mushroom-appreciation.com/wp-content/uploads/2026/12/common-conecap-fb.jpg",
-   "score": 88,
+   "score": 89,
    "summary": {
     "article_type": "other",
     "headline": "Some plants without chlorophyll feed on trees through underground fungi",
@@ -2445,7 +2526,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 66,
+   "comments": 69,
    "discussion": {
     "additions": [
      "A commenter who says they work in .NET writes that the flaw sits in the old Framework's runtime compilation pipeline. That is the part that turns code into running programs on the fly. They say .NET Core and .NET 5 and later are not affected.",
@@ -2525,7 +2606,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "score": 167,
+   "score": 175,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -2584,7 +2665,7 @@
    "article_status": "full",
    "best_rank": 16,
    "by": "mikestew",
-   "comments": 60,
+   "comments": 61,
    "discussion": {
     "additions": [
      "A commenter who says they use Backblaze only as plain storage with the restic backup tool says that setup avoids the consumer features where the problem appeared. Restic is a backup program that encrypts files before upload.",
@@ -2650,7 +2731,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828924",
    "id": 50828924,
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
-   "score": 240,
+   "score": 251,
    "summary": {
     "article_type": "news",
     "headline": "Backblaze removes LinkedIn tracker that sent customers' file names",
@@ -2695,7 +2776,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "ceejayoz",
-   "comments": 250,
+   "comments": 254,
    "discussion": {
     "additions": [
      "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
@@ -2777,7 +2858,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
    "id": 50828982,
    "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
-   "score": 505,
+   "score": 517,
    "summary": {
     "article_type": "news",
     "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
@@ -2812,7 +2893,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 160,
+   "comments": 163,
    "discussion": {
     "additions": [
      "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
@@ -2907,7 +2988,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "score": 320,
+   "score": 335,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -2952,7 +3033,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "bartekrutkowski",
-   "comments": 67,
+   "comments": 70,
    "discussion": {
     "additions": [
      "A commenter notes that the article's title is about finding and building on artifacts that coworkers share, not an app store. Another says the headline was likely written by the person who posted it.",
@@ -3028,7 +3109,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829443",
    "id": 50829443,
    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
-   "score": 103,
+   "score": 106,
    "summary": {
     "article_type": "release",
     "headline": "Anthropic launches Explore page for sharing apps built with Claude",
@@ -3217,7 +3298,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "wondersky",
-   "comments": 61,
+   "comments": 62,
    "discussion": {
     "additions": [
      "Commenters say the flaw lets an attacker send specially built email headers that the device runs as the root administrator account, the highest level of control. Root means full control of the system.",
@@ -3282,7 +3363,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50831338",
    "id": 50831338,
-   "score": 128,
+   "score": 139,
    "summary": {
     "article_type": "news",
     "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
@@ -3434,7 +3515,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831582",
    "id": 50831582,
    "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
-   "score": 41,
+   "score": 46,
    "summary": {
     "article_type": "news",
     "headline": "Los Angeles hides oil wells behind fake buildings and walls",
@@ -3584,7 +3665,7 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "elo2000",
-   "comments": 54,
+   "comments": 58,
    "discussion": {
     "additions": [
      "Commenters note that a blood test for herpes simplex virus type 1 costs about $111 and that official health agencies do not recommend routine testing. Antibody tests are described as unreliable.",
@@ -3681,7 +3762,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831834",
    "id": 50831834,
    "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
-   "score": 113,
+   "score": 119,
    "summary": {
     "article_type": "news",
     "headline": "Review links cold sore virus to higher Alzheimer's risk",
@@ -3730,7 +3811,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "wondersky",
-   "comments": 24,
+   "comments": 26,
    "discussion": {
     "additions": [
      "A commenter who says they have deployed many FortiManager systems says only a small share were properly isolated, mostly in heavily regulated fields like healthcare.",
@@ -3786,7 +3867,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "score": 117,
+   "score": 125,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -3821,7 +3902,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "wondersky",
-   "comments": 57,
+   "comments": 75,
    "discussion": {
     "additions": [
      "A commenter who says they used to do EEG research on seizure detection says brain signals are noisy and models often fail on new data. They think large brain models could help them generalise.",
@@ -3913,7 +3994,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50832741",
    "id": 50832741,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
-   "score": 128,
+   "score": 157,
    "summary": {
     "article_type": "release",
     "headline": "Meta releases one AI model for five kinds of brain recordings",
@@ -3958,7 +4039,7 @@
    "article_status": "partial",
    "best_rank": 9,
    "by": "freakynit",
-   "comments": 25,
+   "comments": 65,
    "discussion": {
     "additions": [
      "A commenter says the bill would hold developers of open weight models liable for damages. The liability applies if a certain level of computing power or funding was used for training.",
@@ -4023,7 +4104,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50833479",
    "id": 50833479,
-   "score": 91,
+   "score": 133,
    "summary": {
     "article_type": "other",
     "headline": "House draft bill would create federal oversight of frontier AI models",
@@ -4056,9 +4137,9 @@
   },
   "50833569": {
    "article_status": "full",
-   "best_rank": 7,
+   "best_rank": 2,
    "by": "jeswin",
-   "comments": 0,
+   "comments": 11,
    "fr": {
     "summary": {
      "headline": "L'application libre iDroid fait tourner iOS non modifié sur des téléphones Android",
@@ -4099,7 +4180,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833569",
    "id": 50833569,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
-   "score": 10,
+   "score": 46,
    "summary": {
     "article_type": "release",
     "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
@@ -4147,9 +4228,9 @@
   },
   "50833907": {
    "article_status": "full",
-   "best_rank": 13,
+   "best_rank": 10,
    "by": "aaronw122",
-   "comments": 0,
+   "comments": 3,
    "embed_url": "https://awill.co/uwb-pt1",
    "fr": {
     "summary": {
@@ -4191,7 +4272,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833907",
    "id": 50833907,
    "image": "https://awill.co/images/upside_down.webp",
-   "score": 3,
+   "score": 8,
    "summary": {
     "article_type": "tutorial",
     "headline": "Developer explains how ultra-wideband radio measures distance",
