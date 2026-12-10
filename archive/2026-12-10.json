@@ -376,7 +376,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "notinvariant",
-   "comments": 0,
+   "comments": 2,
    "fr": {
     "summary": {
      "headline": "Causis Research présente un moteur qui extrait des équations de données bruitées sur processeur",
@@ -407,7 +407,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50793339",
    "id": 50793339,
    "image": "https://causisresearch.com/assets/og-image.png",
-   "score": 8,
+   "score": 30,
    "summary": {
     "article_type": "paper",
     "headline": "Causis Research describes engine that finds equations in noisy data on CPUs",
@@ -447,7 +447,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "aray07",
-   "comments": 1,
+   "comments": 2,
    "fr": {
     "summary": {
      "headline": "Un blogueur estime que les arbres LSM classiques fonctionnent mal en cas de suppressions",
@@ -477,7 +477,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50799357",
    "id": 50799357,
-   "score": 18,
+   "score": 34,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger argues common LSM tree designs break down when data is deleted",
@@ -511,6 +511,68 @@
     "programming"
    ],
    "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
+  },
+  "50803530": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "Eridanus2",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un musée explique le fossile de deux dinosaures ensevelis en plein combat",
+     "links": [
+      {
+       "text": "Crétacé",
+       "title": "Crétacé",
+       "url": "https://fr.wikipedia.org/wiki/Cr%C3%A9tac%C3%A9"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'American Museum of Natural History a publié un site destiné aux enfants consacré aux « Fighting Dinosaurs », un fossile de Velociraptor et de Protoceratops figés en plein combat.",
+      "Selon le musée, les deux animaux se sont affrontés il y a environ 80 millions d'années dans le désert de Gobi, au Crétacé. Cette période de l'histoire de la Terre s'est achevée avec l'extinction des dinosaures. Le Velociraptor, un carnivore, a planté la griffe de son orteil dans le cou du Protoceratops. Cet herbivore pesait jusqu'à 500 livres. Le Protoceratops a mordu le bras droit du prédateur avec son bec.",
+      "Selon la page, les cous et la queue recourbés laissent penser que les deux animaux ont été ensevelis vivants, car les muscles se relâchent et se redressent après la mort. Certains os du Protoceratops manquent. Ils ont pu disparaître sous l'effet de l'érosion. Certains scientifiques pensent toutefois que le Velociraptor dévorait un animal déjà mort.",
+      "Le musée affirme qu'il est impossible de savoir avec certitude comment ils sont morts. Il avance trois hypothèses : une tempête de sable, des sables mouvants ou l'effondrement d'une dune après une crue soudaine."
+     ],
+     "problems": [],
+     "source": "c38bb42f5a15",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50803530",
+   "id": 50803530,
+   "image": "https://www.amnh.org/var/ezflow_site/storage/images/media/amnh/images/explore/ology-images/paleontology/fighting-dinos/carousel-hero-fighting-dinos/5589810-1-eng-US/carousel-hero-fighting-dinos_facebookshare_1200.jpg",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261208230152/https://www.amnh.org/explore/ology/paleontology/fighting-dinos2",
+   "score": 10,
+   "summary": {
+    "article_type": "other",
+    "headline": "Museum explains fossil of two dinosaurs buried while fighting",
+    "links": [
+     {
+      "text": "Cretaceous Period",
+      "title": "Cretaceous",
+      "url": "https://en.wikipedia.org/wiki/Cretaceous"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The American Museum of Natural History has published a website for children about the \"Fighting Dinosaurs\", a fossil of a Velociraptor and a Protoceratops locked in combat.",
+     "According to the museum, the two animals fought about 80 million years ago in the Gobi Desert, during the Cretaceous Period, a span of Earth's history ending with dinosaur extinction. The Velociraptor, a meat eater, dug its toe-claw into the neck of the Protoceratops, a plant eater weighing up to 500 pounds. The Protoceratops bit the predator's right arm with its beak.",
+     "The page says the curved necks and tail suggest both were buried alive, because muscles relax and straighten after death. Some Protoceratops bones are missing. These may have eroded away, though some scientists think the Velociraptor was eating an already dead animal.",
+     "The museum says there is no way to know for sure how they died. It lists three ideas: a sandstorm, quicksand, or a sand dune collapsing after a flash flood."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796696696,
+   "title": "Fighting Dinos (website for kids from the American Museum of Natural History)",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.amnh.org/explore/ology/paleontology/fighting-dinos2"
   },
   "50803988": {
    "article_status": "full",
@@ -552,7 +614,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50803988",
    "id": 50803988,
    "image": "https://perthirtysix.com/img/touchscreen-cover.png",
-   "score": 47,
+   "score": 59,
    "summary": {
     "article_type": "tutorial",
     "headline": "Interactive essay explains how phone touchscreens find a finger",
@@ -597,7 +659,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "Aryon111",
-   "comments": 15,
+   "comments": 17,
    "fr": {
     "summary": {
      "headline": "Toaster transforme la musique jouée en code Strudel en direct avec des visuels",
@@ -628,7 +690,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804005",
    "id": 50804005,
    "image": "https://toaster.locust.lol/preview-sharks.jpg",
-   "score": 87,
+   "score": 104,
    "summary": {
     "article_type": "other",
     "headline": "Toaster turns playing music into live Strudel code with visuals",
@@ -668,67 +730,63 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "LaurensBER",
-   "comments": 42,
+   "comments": 63,
    "discussion": {
     "additions": [
-     "A commenter who says they worked on a product with no swap space says zram still helped, though mainly by reducing the waste from running programs.",
-     "A commenter says Fedora shipped with zram enabled by default. That user's memory problems were blamed on zswap by mistake. zram is a compressed block of memory used as a swap device, while zswap is a compressed cache in front of a swap file.",
-     "A commenter says they run zswap with zstd compression on a 16GB laptop and that it stays responsive, though they increased the swap file size to 16GB to do so."
+     "A commenter who says they work on Linux memory handling reports that a common memory breakdown in a popular chart does not add up, with an error near 2 GB. Another commenter reaches a similar conclusion, saying the numbers in standard tools are hard to reconcile.",
+     "A commenter who says they run a Framework laptop with 16 GB of RAM says that adding zswap with compression stopped out-of-memory crashes during development work.",
+     "Several commenters note that zswap, a compressed cache in front of a swap file on disk, differs from zram, which is a compressed swap device held entirely in memory. One commenter says a Fedora user confused the two, which caused a memory failure when loading a large language model."
     ],
-    "comment_count": 21,
-    "comments_read": 17,
-    "disagreement": "One commenter says Linux still lacks a clean way to compress memory and then write those pages straight to disk. Fixing this is hard work inside the kernel, the core of the operating system. Another asks why the system should spend CPU time compressing pages if they are going to disk anyway.",
+    "comment_count": 63,
+    "comments_read": 51,
+    "disagreement": "One commenter says zram and similar tweaks make their laptop browsing slower in both benchmarks and feel, and calls such advice harmful on desktops. Another says zram should only be used when no other swap exists, because a full zram device stops working well.",
     "links": [
      {
-      "label": "Flowchart of how Linux uses memory, shared by a commenter",
-      "url": "https://files.pf7.net/linux-memory-map.pdf"
+      "label": "Earlier blog post arguing for compressing RAM instead of buying more",
+      "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/"
      },
      {
-      "label": "Phoronix report on a virtual swap space proposal for Linux",
+      "label": "Phoronix report on a proposed virtual swap system for Linux",
       "url": "https://www.phoronix.com/news/Virtual-Swap-Space-Linux-v4"
      },
      {
-      "label": "Earlier article on compressing RAM instead of buying more",
-      "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/"
+      "label": "Swapspace, a tool that adds swap files on demand",
+      "url": "https://github.com/Tookmund/swapspace"
      }
     ],
-    "main_view": "Most commenters say compressed memory tools like zram and zswap help Linux machines with limited RAM, especially when the system is short on memory. Several say the tools are no substitute for buying more RAM or running lighter software.",
+    "main_view": "Most commenters say that swap tuning helps some setups, such as zswap or zram on machines with little RAM, but cannot fix apps that simply use too much memory. Several say the RAM shortage is largely a symptom of bloated software.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [
-     "Sentence of 34 words (max 30): \"That user's memory problems were blamed on zswap by mistake. zram is a compresse...\". Split it."
-    ],
-    "unchecked": true
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit avoir travaillé sur un produit sans espace d'échange, assure que zram restait utile, surtout en réduisant le gaspillage lié aux programmes en cours d'exécution.",
-      "Un commentateur indique que Fedora était livré avec zram activé par défaut. Les problèmes de mémoire de cet utilisateur ont été attribués à tort à zswap. zram est un bloc de mémoire compressé utilisé comme périphérique d'échange. zswap est, lui, un cache compressé placé devant un fichier d'échange.",
-      "Un commentateur dit utiliser zswap avec la compression zstd sur un ordinateur portable doté de 16 Go de mémoire, et assure que la machine reste réactive. Il a toutefois porté la taille du fichier d'échange à 16 Go pour y parvenir."
+      "Un commentateur qui dit travailler sur la gestion de la mémoire dans Linux indique que la répartition de la mémoire présentée dans un graphique populaire ne tombe pas juste, avec un écart d'environ 2 Go. Un autre commentateur arrive à une conclusion proche et juge difficile de faire concorder les chiffres des outils standards.",
+      "Un commentateur dit utiliser un ordinateur portable Framework doté de 16 Go de mémoire vive. Selon lui, l'ajout de zswap avec compression a mis fin aux plantages dus au manque de mémoire pendant son travail de développement.",
+      "Plusieurs commentateurs soulignent que zswap, un cache compressé placé devant un fichier d'échange sur disque, diffère de zram, un périphérique de swap compressé entièrement stocké en mémoire. Selon l'un d'eux, un utilisateur de Fedora a confondu les deux. Cette confusion a provoqué une panne de mémoire lors du chargement d'un grand modèle de langage."
      ],
-     "disagreement": "Un commentateur affirme que Linux ne dispose toujours pas d'un moyen propre de compresser la mémoire puis d'écrire ces pages directement sur le disque. Corriger ce point demande un travail difficile dans le noyau, le cœur du système d'exploitation. Un autre se demande pourquoi le système devrait consacrer du temps de processeur à compresser des pages si elles finissent de toute façon sur le disque.",
+     "disagreement": "Un commentateur affirme que zram et d'autres réglages du même type ralentissent la navigation sur son ordinateur portable, à la fois dans les tests de performance et à l'usage. Il juge ces conseils néfastes sur les ordinateurs de bureau. Un autre estime que zram ne doit servir qu'en l'absence de tout autre swap, car un périphérique zram plein fonctionne mal.",
      "links": [
       {
-       "label": "Schéma du fonctionnement de la mémoire sous Linux, partagé par un commentateur",
-       "url": "https://files.pf7.net/linux-memory-map.pdf"
+       "label": "Article de blog antérieur plaidant pour la compression de la mémoire vive plutôt que l'achat de mémoire supplémentaire",
+       "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/"
       },
       {
-       "label": "Article de Phoronix sur un projet d'espace d'échange virtuel pour Linux",
+       "label": "Article de Phoronix sur un projet de système de swap virtuel pour Linux",
        "url": "https://www.phoronix.com/news/Virtual-Swap-Space-Linux-v4"
       },
       {
-       "label": "Article précédent sur la compression de la mémoire vive plutôt que l'achat de mémoire supplémentaire",
-       "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/"
+       "label": "Swapspace, un outil qui ajoute des fichiers d'échange à la demande",
+       "url": "https://github.com/Tookmund/swapspace"
       }
      ],
-     "main_view": "La plupart des commentateurs estiment que les outils de compression de la mémoire comme zram et zswap aident les machines Linux disposant de peu de mémoire vive, surtout quand le système en manque. Plusieurs jugent toutefois qu'ils ne remplacent pas l'achat de mémoire supplémentaire ou l'usage de logiciels plus légers.",
+     "main_view": "La plupart des commentateurs estiment que le réglage du swap aide certaines configurations, comme zswap ou zram sur les machines dotées de peu de mémoire vive. Mais il ne peut rien contre les applications qui consomment simplement trop de mémoire. Plusieurs affirment que le manque de mémoire vive est surtout le symptôme de logiciels trop lourds.",
      "model": "claude-opus-5-5",
-     "problems": [
-      "Sentence of 36 words (max 35): \"Les problèmes de mémoire de cet utilisateur ont été attribués à tort à zswap. zr...\". Split it."
-     ],
-     "source": "67e448fc6174",
-     "unchecked": true
+     "problems": [],
+     "source": "2fa400f31aff",
+     "unchecked": false
     },
     "summary": {
      "headline": "Des outils Linux peuvent remplacer un coûteux ajout de mémoire vive, selon un blogueur",
@@ -769,7 +827,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807851",
    "id": 50807851,
    "image": "https://blog.bosscher.ch/nano.png",
-   "score": 155,
+   "score": 197,
    "summary": {
     "article_type": "opinion",
     "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
@@ -819,7 +877,7 @@
    "article_status": "full",
    "best_rank": 18,
    "by": "bookofjoe",
-   "comments": 27,
+   "comments": 33,
    "discussion": {
     "additions": [
      "A commenter notes that the word souvenir comes from a French word meaning to remember.",
@@ -884,7 +942,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50808547",
    "id": 50808547,
    "image": "https://cdn.sci.news/images/2026/12/image_15229-Paleolithic-Keepsakes.jpg",
-   "score": 61,
+   "score": 72,
    "summary": {
     "article_type": "paper",
     "headline": "Early humans may have kept souvenirs 500,000 years ago, researchers propose",
@@ -927,7 +985,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "toomuchtodo",
-   "comments": 36,
+   "comments": 54,
    "discussion": {
     "additions": [
      "A commenter notes that Vevo was a joint venture of three major record companies, with Warner Music joining later. The commenter says they had long suspected a link to Sony.",
@@ -1003,7 +1061,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50817238",
    "id": 50817238,
    "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
-   "score": 67,
+   "score": 107,
    "summary": {
     "article_type": "news",
     "headline": "Vevo will shut down, but its music videos stay on YouTube",
@@ -1027,6 +1085,23 @@
     "culture"
    ],
    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
+  },
+  "50817298": {
+   "article_status": "unavailable",
+   "best_rank": 21,
+   "by": "colinprince",
+   "comments": 1,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50817298",
+   "id": 50817298,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 5,
+   "time": 1796780509,
+   "title": "Oranges (2002)",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://zefrank.com/oranges/"
   },
   "50820868": {
    "article_status": "full",
@@ -1294,7 +1369,7 @@
    "article_status": "unavailable",
    "best_rank": 21,
    "by": "OccamsMirror",
-   "comments": 299,
+   "comments": 340,
    "discussion": {
     "additions": [
      "A commenter who says they work on the field notes that the METR study measuring AI productivity gains rests on self-reported figures. The figures come from one company's own model, which outsiders cannot test.",
@@ -1370,7 +1445,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822139",
    "id": 50822139,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
-   "score": 201,
+   "score": 223,
    "summary": {
     "article_type": "opinion",
     "headline": "AI forecasters now expect a superhuman AI researcher in 2027",
@@ -1525,7 +1600,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "goatley",
-   "comments": 178,
+   "comments": 182,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -1613,7 +1688,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "score": 551,
+   "score": 561,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -1789,7 +1864,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 419,
+   "comments": 437,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -1877,7 +1952,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "score": 1071,
+   "score": 1129,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -2182,7 +2257,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "bigwheels",
-   "comments": 526,
+   "comments": 552,
    "discussion": {
     "additions": [
      "A commenter says the lawsuit papers in a separate OpenAI case show OpenAI's legal team first suggested using LibGen, and that Daniela Amodei passed the idea along.",
@@ -2274,7 +2349,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826766",
    "id": 50826766,
-   "score": 962,
+   "score": 1023,
    "summary": {
     "article_type": "news",
     "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
@@ -2329,7 +2404,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 70,
+   "comments": 80,
    "discussion": {
     "additions": [
      "A commenter who says they build a native Mac app says GPUI's docs describe a bridge to macOS accessibility tools, but component authors still must handle focus and keyboard behavior.",
@@ -2431,7 +2506,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "score": 239,
+   "score": 257,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -2861,7 +2936,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 97,
+   "comments": 102,
    "discussion": {
     "additions": [
      "A commenter who says they work in .NET says the flaw is in the old Framework's runtime compilation pipeline, which turns code into running programs. Modern .NET Core and .NET 5 and later are not affected.",
@@ -2957,7 +3032,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "score": 241,
+   "score": 254,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -3127,62 +3202,62 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "ceejayoz",
-   "comments": 283,
+   "comments": 300,
    "discussion": {
     "additions": [
-     "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
-     "A commenter who says they have studied air quality notes that carbon dioxide is a rough stand-in for the real cause of stuffy air, which is harder to measure.",
-     "A commenter who says they worked on school cleaning reports that the Oakland study's vendor, Protect/ED, sold the purifiers and evaluated them."
+     "A commenter says that the Oakland district hired Protect/ED, the company that sells the purifiers, to evaluate them. Another says the district's contract includes a payment tied to the study showing a positive result.",
+     "A commenter who says they read the study slides says the drop in absences is smaller when the prior year is compared. They say the two schools in one pair had different absence rates before any purifiers were installed.",
+     "Several commenters link high carbon dioxide levels in classrooms to poorer thinking and sleepiness. One cites a meta-analysis that links carbon dioxide levels to weaker cognitive performance, though the commenter notes carbon dioxide may only be a proxy for other pollutants."
     ],
-    "comment_count": 96,
-    "comments_read": 63,
-    "disagreement": "One commenter who reads the study slides says the treated and control schools were different to begin with, and that the claimed drop in absences compares different schools. Another says the sample is too small to support the claims, and notes that the company that sold the units also ran the evaluation.",
+    "comment_count": 300,
+    "comments_read": 110,
+    "disagreement": "Several commenters say the study is too weak to trust. It had only two treated schools and two matched control schools, and the vendor that sold the purifiers also ran the evaluation. One commenter says the before-and-after numbers show pre-existing gaps between the schools, not a purifier effect.",
     "links": [
      {
-      "label": "Study on carbon dioxide and cognitive test scores, cited by several commenters",
+      "label": "Meta-analysis on carbon dioxide and cognitive performance, cited by several commenters",
       "url": "https://www.sciencedirect.com/science/article/pii/S036013232300358X"
      },
      {
-      "label": "Wikipedia page on the low-cost do-it-yourself air cleaner",
+      "label": "Wikipedia page on a low-cost do-it-yourself box air filter",
       "url": "https://en.wikipedia.org/wiki/Corsi%E2%80%93Rosenthal_Box"
      },
      {
-      "label": "Oakland school district record on the purifier contract",
-      "url": "https://ousd.legistar.com/LegislationDetail.aspx?GUID=18BCAB50-D655-4B89-878C-B84E6DBE2F91&ID=7046831&Options&Search&utm_source=chatgpt.com"
+      "label": "Wikipedia page on air purifiers, noting limited evidence for plasma models",
+      "url": "https://en.wikipedia.org/wiki/Air_purifier"
      }
     ],
-    "main_view": "Most commenters say the idea of cleaner classroom air makes sense, and many say poor ventilation and germs spread illness in schools. Several doubt that the Oakland results prove the purifiers caused the drop in absences.",
+    "main_view": "Most commenters welcome the result that classroom air purifiers in Oakland were linked to fewer missed school days. Many say cleaner air should be a standard part of school buildings, and they link poor ventilation to illness and sleepiness.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur qui dit avoir lu les diapositives de l'étude affirme que la comparaison portait sur deux écoles dans chaque groupe. Selon lui, les deux écoles équipées ont donné des résultats mitigés.",
-      "Un commentateur qui dit avoir étudié la qualité de l'air note que le dioxyde de carbone n'est qu'un indicateur approximatif de l'air confiné. Selon lui, la cause réelle de cet air confiné est plus difficile à mesurer.",
-      "Un commentateur qui dit avoir travaillé sur le nettoyage des écoles rapporte que le prestataire de l'étude d'Oakland, Protect/ED, a vendu les purificateurs et les a évalués."
+      "Selon un commentateur, le district d'Oakland a chargé Protect/ED, l'entreprise qui vend les purificateurs, de les évaluer. Un autre affirme que le contrat du district prévoit un paiement lié à un résultat positif de l'étude.",
+      "Un commentateur, qui dit avoir lu les diapositives de l'étude, affirme que la baisse des absences est plus faible quand on la compare à l'année précédente. Selon lui, les deux écoles d'une même paire avaient des taux d'absence différents avant toute installation de purificateurs.",
+      "Plusieurs commentateurs associent des taux élevés de dioxyde de carbone dans les classes à une réflexion moins efficace et à la somnolence. L'un d'eux cite une méta-analyse qui relie ces taux à de moindres performances cognitives. Il note toutefois que le dioxyde de carbone n'est peut-être qu'un indicateur d'autres polluants."
      ],
-     "disagreement": "Un commentateur qui a lu les diapositives de l'étude affirme que les écoles équipées et les écoles témoins étaient différentes dès le départ. Selon lui, la baisse des absences annoncée compare des écoles différentes. Un autre juge l'échantillon trop petit pour étayer ces affirmations. Il note que l'entreprise qui a vendu les appareils a aussi mené l'évaluation.",
+     "disagreement": "Plusieurs commentateurs jugent l'étude trop fragile pour être fiable. Elle ne portait que sur deux écoles équipées et deux écoles témoins comparables. L'entreprise qui vendait les purificateurs a aussi mené l'évaluation. Un commentateur affirme que les chiffres avant-après montrent des écarts qui existaient déjà entre les écoles, et non un effet des purificateurs.",
      "links": [
       {
-       "label": "Étude sur le dioxyde de carbone et les résultats aux tests cognitifs, citée par plusieurs commentateurs",
+       "label": "Méta-analyse sur le dioxyde de carbone et les performances cognitives, citée par plusieurs commentateurs",
        "url": "https://www.sciencedirect.com/science/article/pii/S036013232300358X"
       },
       {
-       "label": "Page Wikipédia sur le purificateur d'air artisanal à bas coût",
+       "label": "Page Wikipédia sur un filtre à air artisanal et peu coûteux en forme de boîte",
        "url": "https://en.wikipedia.org/wiki/Corsi%E2%80%93Rosenthal_Box"
       },
       {
-       "label": "Document du district scolaire d'Oakland sur le contrat des purificateurs",
-       "url": "https://ousd.legistar.com/LegislationDetail.aspx?GUID=18BCAB50-D655-4B89-878C-B84E6DBE2F91&ID=7046831&Options&Search&utm_source=chatgpt.com"
+       "label": "Page Wikipédia sur les purificateurs d'air, qui signale des preuves limitées pour les modèles à plasma",
+       "url": "https://en.wikipedia.org/wiki/Air_purifier"
       }
      ],
-     "main_view": "La plupart des commentateurs jugent logique l'idée d'un air plus propre dans les salles de classe. Beaucoup estiment qu'une mauvaise ventilation et les microbes propagent les maladies à l'école. Plusieurs doutent que les résultats d'Oakland prouvent que les purificateurs ont fait baisser les absences.",
+     "main_view": "La plupart des commentateurs saluent le résultat selon lequel les purificateurs d'air installés dans des salles de classe d'Oakland ont été associés à une baisse des journées d'absence. Beaucoup estiment qu'un air plus propre devrait faire partie des équipements standards des écoles. Ils associent une mauvaise ventilation aux maladies et à la somnolence.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "282404680a7c",
+     "source": "bfb7e760b41b",
      "unchecked": false
     },
     "summary": {
@@ -3209,7 +3284,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
    "id": 50828982,
    "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
-   "score": 594,
+   "score": 628,
    "summary": {
     "article_type": "news",
     "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
@@ -3244,62 +3319,62 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 205,
+   "comments": 228,
    "discussion": {
     "additions": [
-     "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
-     "A commenter notes that the icons are vector versions of the original BeOS icons, shared in a GitHub repository.",
-     "A commenter says Haiku, a free open-source system that continues BeOS, has a strong community and works well for everyday tasks. It lacks desktop compositing and has weak Wi-Fi support."
+     "The author says he built Olo mainly for himself, and he uses AI coding agents to fix bugs and add features. He says it is his daily desktop.",
+     "A commenter who says they have used Haiku, the open-source successor to BeOS, notes that it lacks desktop compositing, so windows can tear. Another says Haiku has a classic theme system that users can customize.",
+     "Several commenters say the ability for AI agents to read every window's contents is a useful idea that they would like to see in other desktops."
     ],
-    "comment_count": 75,
-    "comments_read": 60,
-    "disagreement": "Several commenters defend the project. One says the author has used Linux for 25 years and uses Olo daily, so it will be maintained. Another says AI-assisted software is not worse in practice than hand-written code when a careful maintainer is involved.",
+    "comment_count": 228,
+    "comments_read": 133,
+    "disagreement": "A few commenters defend the project, saying the copy is a small matter and the tool is useful. The author, who says he wrote it for himself and uses AI agents to change it, replies that maintenance is his own risk. Others argue that a one-person AI-built desktop will be hard to keep up over time.",
     "links": [
      {
-      "label": "Sekka, the Linux distribution the author uses",
-      "url": "https://sekka.computer"
-     },
-     {
-      "label": "Haiku, the open-source successor to BeOS",
+      "label": "Haiku, the open-source BeOS successor",
       "url": "https://www.haiku-os.org/"
      },
      {
-      "label": "Vector versions of the original BeOS icons",
+      "label": "Vector versions of original BeOS icons, though a commenter says they differ from Olo's",
       "url": "https://github.com/jcherven/BeOS-r5-Icons"
+     },
+     {
+      "label": "Aizome, a related Linux desktop inspired by Haiku and BeOS, from another commenter",
+      "url": "https://aizome.computer"
      }
     ],
-    "main_view": "Most commenters like the look of Olo, a Linux desktop styled after BeOS, a 1990s system. Many say the marketing copy reads like AI text and is hard to follow, and they doubt the project can be maintained long term.",
+    "main_view": "Most commenters admire the look of Olo, a Linux desktop copying the 1990s BeOS style, and praise its screenshots and user guide. Many, however, distrust the marketing copy, which they say reads as AI-written and hard to follow.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Selon l'auteur, la distribution Linux sur laquelle repose ce bureau s'appelle Sekka, et il l'utilise au quotidien. Il précise qu'un portage vers les processeurs ARM est en cours. Ce travail a été retardé par un événement familial.",
-      "Un commentateur signale que les icônes sont des versions vectorielles des icônes d'origine de BeOS, partagées dans un dépôt GitHub.",
-      "Un commentateur affirme que Haiku, un système libre et open source qui prolonge BeOS, dispose d'une communauté solide et fonctionne bien pour les tâches courantes. Il lui manque toutefois la composition de bureau, et sa prise en charge du Wi-Fi reste faible."
+      "L'auteur dit avoir conçu Olo surtout pour lui-même. Il utilise des agents de programmation à base d'IA pour corriger les bugs et ajouter des fonctions. Il affirme s'en servir comme bureau au quotidien.",
+      "Un commentateur qui dit avoir utilisé Haiku, le successeur libre de BeOS, relève qu'il ne gère pas la composition du bureau, si bien que l'affichage des fenêtres peut se déchirer. Un autre rappelle que Haiku dispose d'un système de thèmes classique que les utilisateurs peuvent personnaliser.",
+      "Plusieurs commentateurs jugent utile que les agents d'IA puissent lire le contenu de chaque fenêtre. Ils aimeraient retrouver cette possibilité sur d'autres bureaux."
      ],
-     "disagreement": "Plusieurs commentateurs défendent le projet. L'un d'eux affirme que l'auteur utilise Linux depuis 25 ans et se sert d'Olo tous les jours, ce qui garantit sa maintenance. Un autre estime qu'un logiciel conçu avec l'aide de l'IA n'est pas moins bon, en pratique, qu'un code écrit à la main, dès lors qu'un mainteneur rigoureux s'en occupe.",
+     "disagreement": "Quelques commentateurs défendent le projet. Selon eux, le texte de présentation compte peu et l'outil est utile. L'auteur dit l'avoir écrit pour lui-même et le faire évoluer avec des agents d'IA. Il répond que la maintenance est un risque qu'il assume seul. D'autres estiment qu'un bureau conçu par une seule personne avec l'IA sera difficile à entretenir dans la durée.",
      "links": [
       {
-       "label": "Sekka, la distribution Linux utilisée par l'auteur",
-       "url": "https://sekka.computer"
-      },
-      {
-       "label": "Haiku, le successeur open source de BeOS",
+       "label": "Haiku, le successeur libre de BeOS",
        "url": "https://www.haiku-os.org/"
       },
       {
-       "label": "Versions vectorielles des icônes d'origine de BeOS",
+       "label": "Versions vectorielles des icônes d'origine de BeOS, qui diffèrent de celles d'Olo selon un commentateur",
        "url": "https://github.com/jcherven/BeOS-r5-Icons"
+      },
+      {
+       "label": "Aizome, un bureau Linux apparenté inspiré de Haiku et de BeOS, signalé par un autre commentateur",
+       "url": "https://aizome.computer"
       }
      ],
-     "main_view": "La plupart des commentateurs apprécient l'apparence d'Olo, un bureau Linux inspiré de BeOS, un système des années 1990. Beaucoup jugent que le texte de présentation semble rédigé par une IA et qu'il est difficile à suivre. Ils doutent aussi que le projet puisse être maintenu sur la durée.",
+     "main_view": "La plupart des commentateurs apprécient l'apparence d'Olo, un bureau Linux qui reprend le style de BeOS, système des années 1990. Ils saluent ses captures d'écran et son guide d'utilisation. Beaucoup se méfient toutefois du texte de présentation, qui leur semble rédigé par une IA et difficile à suivre.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "18d32df35782",
+     "source": "09b8879431c3",
      "unchecked": false
     },
     "summary": {
@@ -3339,7 +3414,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "score": 423,
+   "score": 465,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -3649,7 +3724,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "wondersky",
-   "comments": 74,
+   "comments": 77,
    "discussion": {
     "additions": [
      "Commenters say the flaw lets an attacker send specially built email headers that the device runs as the root administrator account, the highest level of control. Root means full control of the system.",
@@ -3714,7 +3789,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50831338",
    "id": 50831338,
-   "score": 177,
+   "score": 187,
    "summary": {
     "article_type": "news",
     "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
@@ -3840,7 +3915,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "nixass",
-   "comments": 30,
+   "comments": 38,
    "discussion": {
     "additions": [
      "A commenter says the Beverly Hills High School site had a pump jack on campus, and that LA oil fields were common before the 1980s.",
@@ -3922,7 +3997,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831582",
    "id": 50831582,
    "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
-   "score": 73,
+   "score": 88,
    "summary": {
     "article_type": "news",
     "headline": "Los Angeles hides oil wells behind fake buildings and walls",
@@ -4218,7 +4293,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "wondersky",
-   "comments": 36,
+   "comments": 40,
    "discussion": {
     "additions": [
      "A commenter who says they have deployed many FortiManager systems says only a small share were properly isolated, mostly in heavily regulated fields like healthcare.",
@@ -4274,7 +4349,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "score": 169,
+   "score": 189,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -4309,7 +4384,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "wondersky",
-   "comments": 126,
+   "comments": 143,
    "discussion": {
     "additions": [
      "A commenter who says they used to do EEG research on seizure detection says brain signals are noisy and models often fail on new data. They think large brain models could help them generalise.",
@@ -4401,7 +4476,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50832741",
    "id": 50832741,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
-   "score": 220,
+   "score": 250,
    "summary": {
     "article_type": "release",
     "headline": "Meta releases one AI model for five kinds of brain recordings",
@@ -4446,7 +4521,7 @@
    "article_status": "partial",
    "best_rank": 7,
    "by": "freakynit",
-   "comments": 221,
+   "comments": 251,
    "discussion": {
     "additions": [
      "A commenter who says they used an AI tool to summarize the 108-page bill says the law covers developers whose training uses a large amount of computing power. The threshold is 10 to the 26th power operations.",
@@ -4529,7 +4604,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50833479",
    "id": 50833479,
-   "score": 330,
+   "score": 356,
    "summary": {
     "article_type": "other",
     "headline": "House draft bill would create federal oversight of frontier AI models",
@@ -4564,7 +4639,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "jeswin",
-   "comments": 88,
+   "comments": 120,
    "discussion": {
     "additions": [
      "A commenter who says they tested it reports that first boot is slow, but everyday speed is decent on a recent flagship phone. They add that older phones may struggle.",
@@ -4653,7 +4728,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833569",
    "id": 50833569,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
-   "score": 241,
+   "score": 321,
    "summary": {
     "article_type": "release",
     "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
@@ -4815,7 +4890,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50834275",
    "id": 50834275,
    "image": "https://opengraph.githubassets.com/1/apple-aiml-research/ml-simplefold",
-   "score": 17,
+   "score": 37,
    "summary": {
     "article_type": "release",
     "headline": "Apple researchers release SimpleFold2, a model that predicts molecular structures",
@@ -4914,6 +4989,569 @@
     "security"
    ],
    "url": "https://lapcatsoftware.com/articles/2026/12/3.html"
+  },
+  "50835309": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "romania1",
+   "comments": 12,
+   "fr": {
+    "summary": {
+     "headline": "Un blogueur installe OpenWrt sur cinq routeurs Google WiFi verrouillés grâce à un câble",
+     "links": [
+      {
+       "text": "OpenWrt",
+       "title": "OpenWrt",
+       "url": "https://fr.wikipedia.org/wiki/OpenWrt"
+      },
+      {
+       "text": "flashrom",
+       "title": "Mémoire flash",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_flash"
+      },
+      {
+       "text": "console série",
+       "title": "Terminal (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Terminal_(informatique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un particulier raconte comment il a installé OpenWrt, un logiciel libre de remplacement pour routeurs, sur cinq boîtiers Google WiFi jugés verrouillés sur les forums. Il a utilisé un câble de débogage à 7,32 dollars et l'assistant d'IA Claude.",
+      "Les six boîtiers, modèle AC-1304, ne sont plus pris en charge par Google. L'un d'eux a accepté OpenWrt normalement. Les cinq autres ont redémarré en cours d'installation. Selon les forums, un firmware Google plus récent rejetait les logiciels non signés. Ils recommandaient un programmateur de puces à 30 dollars.",
+      "L'auteur a trouvé une autre cause. Le firmware mis à jour ne contient pas flashrom, un outil qui lit et écrit les puces de firmware. Un script d'installation en a besoin. Il échoue sans le signaler et annonce malgré tout un succès.",
+      "Sa solution consiste à retirer une vis de protection en écriture sur la carte électronique. Il a pu ainsi saisir des commandes via une console série, une connexion texte de débogage. Il réinstalle ensuite le firmware d'origine de Google, qui contient flashrom, et active le démarrage par USB. Selon lui, cela prend une dizaine de minutes par boîtier. Il estime que Claude était prêt à abandonner trop tôt et que c'est aux humains de décider quand continuer à chercher."
+     ],
+     "problems": [],
+     "source": "b9578e052cd1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50835309",
+   "id": 50835309,
+   "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
+   "score": 40,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Blogger installs OpenWrt on five locked Google WiFi routers with a $7 cable",
+    "links": [
+     {
+      "text": "OpenWrt",
+      "title": "OpenWrt",
+      "url": "https://en.wikipedia.org/wiki/OpenWrt"
+     },
+     {
+      "text": "flashrom",
+      "title": "Flash memory",
+      "url": "https://en.wikipedia.org/wiki/Flash_memory"
+     },
+     {
+      "text": "serial console",
+      "title": "Computer terminal",
+      "url": "https://en.wikipedia.org/wiki/Computer_terminal"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a home user describes how he installed OpenWrt, free replacement software for routers, on five Google WiFi units that forums considered locked. He used a $7.32 debug cable and the AI assistant Claude to work through the problem.",
+     "The six discontinued units, model AC-1304, are no longer supported by Google. One accepted OpenWrt normally. The other five rebooted mid-install. Forum users blamed newer Google firmware that rejects unsigned software and recommended a $30 chip programmer.",
+     "The author found a different cause. The updated firmware lacks flashrom, a tool for reading and writing firmware chips. A setup script needs it, fails silently, and still reports success.",
+     "His fix is to remove a write-protect screw on the circuit board, which let him type commands over a serial console, a text connection for debugging. He then reinstalls Google's original firmware, which includes flashrom, and enables USB booting. He says it takes about ten minutes per unit. He argues that Claude was willing to give up too early, and that humans must decide when to keep looking."
+    ],
+    "problems": [
+     "Headline has 13 words (max 12)."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1796891640,
+   "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "topics": [
+    "hardware",
+    "ai"
+   ],
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/"
+  },
+  "50835779": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "mark_undoio",
+   "comments": 31,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a bike shop in Bratislava says they returned two bikes stolen near Rotterdam to their owners, after the manufacturer named the original seller.",
+     "A commenter who says a close relative is a police officer says funding pressure is real, but that police still have many easy cases they could handle.",
+     "One commenter says a bike thief gang stole about 400,000 euros of e-bikes in a few months in a German town, and that the cases slowed only after arrests."
+    ],
+    "comment_count": 31,
+    "comments_read": 22,
+    "disagreement": "Several commenters argue that police lack staff and must focus on violent crime, so bike theft is low priority. A few others say police are wrong to ignore clear cases, and they blame poor priorities as well as a lack of money.",
+    "links": [
+     {
+      "label": "German news report on a bike theft gang in Ergolding",
+      "url": "https://www.idowa.de/regionen/landshut/landkreis-landshut/seit-september-80-gestohlene-raeder-in-ergolding-gefunden-art-367933"
+     }
+    ],
+    "main_view": "Most commenters say the FLIT story shows a good outcome, but they focus on how hard it is to get police help with bike theft. One commenter describes police in the UK saying they no longer recover stolen bikes.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit tenir un magasin de vélos à Bratislava, affirme avoir rendu à leurs propriétaires deux vélos volés près de Rotterdam, après que le fabricant a identifié le vendeur d'origine.",
+      "Un commentateur, qui dit avoir un proche policier, reconnaît que la pression budgétaire est réelle. Selon lui, la police a pourtant de nombreuses affaires simples qu'elle pourrait traiter.",
+      "Un commentateur affirme qu'une bande de voleurs a dérobé en quelques mois environ 400 000 euros de vélos électriques dans une ville allemande. Selon lui, les vols n'ont ralenti qu'après des arrestations."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que la police manque d'effectifs et doit se concentrer sur les violences, ce qui relègue le vol de vélo au second plan. D'autres, moins nombreux, estiment que la police a tort d'ignorer les cas évidents. Ils mettent en cause de mauvaises priorités autant que le manque d'argent.",
+     "links": [
+      {
+       "label": "Article de presse allemand sur une bande de voleurs de vélos à Ergolding",
+       "url": "https://www.idowa.de/regionen/landshut/landkreis-landshut/seit-september-80-gestohlene-raeder-in-ergolding-gefunden-art-367933"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'histoire de FLIT se termine bien. Mais ils insistent sur la difficulté d'obtenir l'aide de la police en cas de vol de vélo. L'un d'eux raconte qu'au Royaume-Uni, la police dit ne plus rechercher les vélos volés.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b6e5ca3fb825",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un fabricant de vélos électriques piège l'acheteur d'un vélo volé pour le récupérer",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "FLIT, fabricant de vélos électriques pliants installé à Cambridge, dit avoir récupéré un vélo volé en simulant un rappel de sécurité. L'entreprise a envoyé le propriétaire d'origine le chercher.",
+      "Le vélo utilise une batterie sur mesure dotée d'un port de recharge inhabituel. Les chargeurs de remplacement ne sont donc vendus que par FLIT. En mai, un homme que l'entreprise surnomme « le Suspect » en a commandé un. FLIT lui a demandé des photos. Le numéro de série correspondait à un vélo déclaré volé à Londres en octobre 2023.",
+      "Plutôt que de le confronter, FLIT lui a dit que le vélo était dangereux. L'entreprise lui a proposé une mise à niveau gratuite de la batterie, un entretien et un enlèvement par coursier. Le propriétaire d'origine, ami de longue date d'un employé de FLIT, s'est fait passer pour le coursier, un ami attendant à proximité. L'homme a remis le vélo sans faire d'histoires.",
+      "Quand FLIT lui a ensuite dit la vérité, il a affirmé l'avoir acheté de bonne foi dans un vide-grenier. L'entreprise lui a communiqué le numéro de référence de la plainte. Selon elle, la police ne s'était pas intéressée à environ six cas précédents. FLIT déconseille aux autres de reproduire la méthode."
+     ],
+     "problems": [],
+     "source": "cb2c21294723",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50835779",
+   "id": 50835779,
+   "image": "https://flit.bike/wp-content/uploads/2026/12/Folded-Sheffield-1024x696-1.jpg",
+   "score": 35,
+   "summary": {
+    "article_type": "other",
+    "headline": "Ebike maker tricks buyer of stolen bike into returning it",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "FLIT, a maker of folding electric bikes in Cambridge, says it recovered a stolen bike by posing as a safety recall and sending the original owner to collect it.",
+     "The bike uses a custom battery with an unusual charging port, so replacement chargers are sold only by FLIT. In May, a man the company calls The Suspect ordered one. FLIT asked for photos, and the serial number matched a bike reported stolen in London in October 2023.",
+     "Instead of confronting him, FLIT told him the bike was unsafe and offered a free battery upgrade, service and courier pickup. The original owner, a longtime friend of a FLIT employee, posed as the courier with a friend waiting nearby. The man handed over the bike without a fuss.",
+     "When FLIT later told him the truth, he said he had bought it in good faith at a car boot sale. The company gave him the police crime reference number. It says police had shown no interest in about six earlier cases and warns others not to copy the approach."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796895458,
+   "title": "Stolen ebike recovery, the FLIT way",
+   "topics": [
+    "business",
+    "hardware"
+   ],
+   "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/"
+  },
+  "50835942": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "walterbell",
+   "comments": 32,
+   "discussion": {
+    "additions": [
+     "A commenter says mobile carriers can already cut mobile data for unpaid bills, and that blocking social apps over Wi-Fi would be a more effective lock.",
+     "A commenter says Apple keeps serial numbers for replacement parts, so loaned phones can be tracked.",
+     "A commenter recalls a local internet provider that cut off outbound calls after a missed payment, leaving the customer unable to call to arrange payment."
+    ],
+    "comment_count": 32,
+    "comments_read": 24,
+    "disagreement": "One commenter says the feature is only an app layered on top of iOS, so it is less serious than first feared. Another notes that car makers already disable vehicles over missed payments, so the practice is not new.",
+    "links": [
+     {
+      "label": "9to5Mac report on Apple's Managed Financing program",
+      "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
+     },
+     {
+      "label": "CBS News on devices that disable cars over missed payments",
+      "url": "https://www.cbsnews.com/news/car-repossession-device-starter-interrupter-auto-dealer-car-credit-city/"
+     }
+    ],
+    "main_view": "Most commenters see the feature as a step toward devices that can be controlled remotely by sellers. Several say the phone is effectively a lease, not something the buyer owns outright.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur rappelle que les opérateurs mobiles peuvent déjà couper les données mobiles en cas de factures impayées. Selon lui, bloquer les applications de réseaux sociaux en Wi-Fi serait un verrou plus efficace.",
+      "Un commentateur affirme qu'Apple conserve les numéros de série des pièces de rechange, ce qui permet de suivre les téléphones prêtés.",
+      "Un commentateur se souvient d'un fournisseur d'accès à Internet local qui avait coupé les appels sortants après un impayé. Le client ne pouvait alors plus appeler pour organiser le paiement."
+     ],
+     "disagreement": "Un commentateur affirme que cette fonction n'est qu'une application ajoutée à iOS et qu'elle est donc moins grave qu'on ne le craignait. Un autre rappelle que les constructeurs automobiles bloquent déjà des véhicules en cas d'impayés, et que la pratique n'a donc rien de nouveau.",
+     "links": [
+      {
+       "label": "Article de 9to5Mac sur le programme Managed Financing d'Apple",
+       "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
+      },
+      {
+       "label": "CBS News sur les dispositifs qui bloquent les voitures en cas d'impayés",
+       "url": "https://www.cbsnews.com/news/car-repossession-device-starter-interrupter-auto-dealer-car-credit-city/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette fonction un pas vers des appareils que les vendeurs pourraient contrôler à distance. Plusieurs estiment que le téléphone relève en fait de la location et que l'acheteur n'en est pas pleinement propriétaire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f04d70c14882",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Apple teste un financement d'iPhone laissant les prêteurs bloquer des apps après un impayé",
+     "links": [
+      {
+       "text": "iOS",
+       "title": "IOS",
+       "url": "https://fr.wikipedia.org/wiki/IOS"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Apple teste un plan de financement baptisé Managed Financing. Il permet aux prêteurs de restreindre des applications et des fonctions d'un iPhone si l'acheteur manque un paiement. Apple a décrit ce dispositif dans un document d'assistance publié le 7 décembre.",
+      "Le dispositif ne fonctionne que sur un iPhone 15 ou plus récent équipé d'iOS 27.2, le système d'exploitation des téléphones d'Apple, ou d'une version ultérieure. Un revendeur participant inscrit le téléphone avant sa première utilisation. L'acheteur doit installer des applications qui contrôlent l'accord. Elles ne peuvent pas être supprimées tant que le téléphone n'est pas entièrement payé.",
+      "Après un paiement manqué, le téléphone peut passer en « mode restreint ». Les applications concernées y apparaissent grisées ou affichent le message « App Not Allowed ». Selon Apple, Téléphone, Messages, Réglages, Santé, Cartes (Wallet), Horloge et plusieurs autres applications restent accessibles. Calendrier, Appareil photo, Mail, Plans, Photos et Safari pourraient être bloqués. Les utilisateurs peuvent demander un accès temporaire à certaines applications.",
+      "Le programme n'est pour l'instant disponible qu'en Afrique du Sud. Apple affirme qu'il sera étendu à d'autres pays, sans les nommer ni préciser les conditions de remboursement."
+     ],
+     "problems": [],
+     "source": "bfcf3d0db4c9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50835942",
+   "id": 50835942,
+   "image": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-scaled.jpg",
+   "score": 44,
+   "summary": {
+    "article_type": "news",
+    "headline": "Apple tests iPhone financing that lets lenders block apps after missed payments",
+    "links": [
+     {
+      "text": "iOS",
+      "title": "IOS",
+      "url": "https://en.wikipedia.org/wiki/IOS"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Apple is testing a financing plan called Managed Financing that lets lenders restrict apps and features on an iPhone if the buyer misses a payment. Apple described the plan in a support document released on December 7.",
+     "The plan works only on an iPhone 15 or newer running iOS 27.2, Apple's phone operating system, or later. A participating reseller enrolls the phone before first use, and the buyer must install apps that control the arrangement. These cannot be deleted until the phone is paid off.",
+     "After a missed payment, the phone can enter Restricted Mode, where affected apps appear dimmed or show an \"App Not Allowed\" message. Apple says Phone, Messages, Settings, Health, Wallet, Clock and several other apps stay available. Calendar, Camera, Mail, Maps, Photos and Safari could be blocked. Users may request temporary access to some apps.",
+     "The program is available only in South Africa for now. Apple says it will expand to other countries but has not named them or given repayment terms."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796896828,
+   "title": "Apple tests locking iPhone apps over missed device payments",
+   "topics": [
+    "business",
+    "hardware"
+   ],
+   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/"
+  },
+  "50835970": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "tee-es-gee",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "ClickHouse propose Postgres sans perte de données avec un seul serveur de secours",
+     "links": [
+      {
+       "text": "journal d'écriture anticipée",
+       "title": "Write-ahead logging",
+       "url": "https://fr.wikipedia.org/wiki/Write-ahead_logging"
+      },
+      {
+       "text": "NVMe",
+       "title": "NVM Express",
+       "url": "https://fr.wikipedia.org/wiki/NVM_Express"
+      },
+      {
+       "text": "Postgres",
+       "title": "PostgreSQL",
+       "url": "https://fr.wikipedia.org/wiki/PostgreSQL"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "ClickHouse a lancé en bêta publique une nouvelle configuration pour son service Postgres géré. Elle garantit qu'aucune donnée validée n'est perdue entre centres de données. Elle utilise un serveur principal et un seul serveur de secours, au lieu des deux habituels.",
+      "Postgres est une base de données libre très répandue. Le troisième élément s'appelle WalListener. Ce petit conteneur stocke le WAL, ou journal d'écriture anticipée, un registre de chaque modification de la base. Il enregistre chaque entrée sur disque avant la confirmation d'une validation, sans faire tourner une copie complète de Postgres. Selon l'entreprise, il consomme en général environ 1/16 de la puissance de calcul du serveur principal, jusqu'à 2 processeurs virtuels.",
+      "En temps normal, une validation est confirmée dès que le serveur de secours ou WalListener en accuse réception. Si le serveur principal tombe en panne alors que le serveur de secours est en retard, WalListener transmet son journal. Le serveur de secours peut ainsi rattraper son retard avant de prendre le relais. Selon ClickHouse, les validations restent sous la milliseconde sur des disques NVMe locaux, un stockage SSD rapide.",
+      "L'entreprise recommande toujours deux serveurs de secours pour les charges critiques. L'option est disponible sur AWS et GCP. ClickHouse prévoit de publier le code de WalListener en logiciel libre."
+     ],
+     "problems": [],
+     "source": "1edc019aac48",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50835970",
+   "id": 50835970,
+   "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2FWhy_Postgres_synchronous_replication_doesn_t_have_to_cost_3x_e39a5dc1f2.png&w=1200&h=630&q=75",
+   "score": 14,
+   "summary": {
+    "article_type": "release",
+    "headline": "ClickHouse offers zero-data-loss Postgres with one standby instead of two",
+    "links": [
+     {
+      "text": "write-ahead log",
+      "title": "Write-ahead logging",
+      "url": "https://en.wikipedia.org/wiki/Write-ahead_logging"
+     },
+     {
+      "text": "NVMe",
+      "title": "NVM Express",
+      "url": "https://en.wikipedia.org/wiki/NVM_Express"
+     },
+     {
+      "text": "Postgres",
+      "title": "PostgreSQL",
+      "url": "https://en.wikipedia.org/wiki/PostgreSQL"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "ClickHouse has released in public beta a new setup for its managed Postgres service. It promises that no committed data is lost across data centers, using one primary server and one standby instead of the usual two standbys.",
+     "Postgres is a widely used open-source database. The setup's third component is WalListener, a small container that stores the WAL, or write-ahead log, a running record of every database change. It saves each record to disk before a commit is confirmed but does not run a full copy of Postgres. The company says it typically uses about 1/16 of the primary's processing power, up to 2 virtual CPUs.",
+     "In normal operation, a commit is confirmed once either the standby or WalListener acknowledges it. If the primary fails while the standby lags behind, WalListener uploads its stored log so the standby can catch up before taking over. ClickHouse says commits stay under 1 millisecond on local NVMe drives, a fast type of solid-state storage.",
+     "The company still recommends two standbys for business-critical workloads. The option is available on AWS and GCP, and ClickHouse plans to release WalListener's code as open source."
+    ],
+    "problems": [
+     "Summary has 189 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1796897047,
+   "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x"
+  },
+  "50836021": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "janee",
+   "comments": 165,
+   "discussion": {
+    "additions": [
+     "DNS is the system that turns website names into addresses. A commenter who says they know DNS well says country-specific blocking is hard to build because resolvers cannot reliably tell where a user is.",
+     "A commenter says Spain's court-ordered IP blocks during football matches have also caused outages for unrelated Cloudflare sites.",
+     "A commenter says the French court order also forced the EU-funded DNS4EU service to block the same sites, applied globally."
+    ],
+    "comment_count": 165,
+    "comments_read": 108,
+    "disagreement": "One commenter argues Cloudflare is protecting its own business, since it earns money from pirate sites that use its network, and says it is not fighting for internet freedom. Another says the blame belongs as much to US and UK companies like DAZN as to European courts.",
+    "links": [
+     {
+      "label": "TorrentFreak report on DNS4EU being ordered to block pirate sites",
+      "url": "https://torrentfreak.com/eu-funded-dns-provider-must-block-pirate-sites-french-court-rules/"
+     },
+     {
+      "label": "DNS4EU, an EU-funded public DNS service suggested as an alternative",
+      "url": "https://joindns4.eu"
+     },
+     {
+      "label": "Wikipedia article on EDNS Client Subnet, a way resolvers learn client location",
+      "url": "https://en.wikipedia.org/wiki/EDNS_Client_Subnet"
+     }
+    ],
+    "main_view": "Most commenters see the withdrawal as a bad result of court orders that force DNS providers to block pirate sports streams. Many blame Belgian and EU courts and the sports companies that asked for the blocks. Several say the blocking is easy to get around and will mostly hurt ordinary users.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Le DNS est le système qui convertit les noms de sites web en adresses. Un commentateur, qui dit bien connaître le DNS, affirme qu'un blocage par pays est difficile à mettre en place. Selon lui, les résolveurs ne peuvent pas déterminer de manière fiable où se trouve un utilisateur.",
+      "Selon un commentateur, les blocages d'adresses IP ordonnés par la justice espagnole pendant les matchs de football ont aussi provoqué des pannes sur des sites Cloudflare sans rapport.",
+      "Un commentateur affirme que la décision de justice française a aussi obligé DNS4EU, un service financé par l'Union européenne, à bloquer les mêmes sites, avec une application mondiale."
+     ],
+     "disagreement": "Un commentateur estime que Cloudflare protège ses propres intérêts commerciaux, puisqu'elle gagne de l'argent grâce aux sites pirates qui utilisent son réseau. Selon lui, l'entreprise ne se bat pas pour la liberté d'internet. Un autre juge que la responsabilité revient autant aux entreprises américaines et britanniques comme DAZN qu'aux tribunaux européens.",
+     "links": [
+      {
+       "label": "Article de TorrentFreak sur l'obligation faite à DNS4EU de bloquer des sites pirates",
+       "url": "https://torrentfreak.com/eu-funded-dns-provider-must-block-pirate-sites-french-court-rules/"
+      },
+      {
+       "label": "DNS4EU, un service DNS public financé par l'Union européenne, proposé comme solution de rechange",
+       "url": "https://joindns4.eu"
+      },
+      {
+       "label": "Article de Wikipédia sur EDNS Client Subnet, un moyen pour les résolveurs de connaître la localisation des utilisateurs",
+       "url": "https://en.wikipedia.org/wiki/EDNS_Client_Subnet"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ce retrait une conséquence fâcheuse des décisions de justice qui obligent les fournisseurs de DNS à bloquer les retransmissions sportives pirates. Beaucoup mettent en cause les tribunaux belges et européens, ainsi que les entreprises sportives qui ont demandé ces blocages. Plusieurs estiment que le blocage est facile à contourner et qu'il pénalisera surtout les utilisateurs ordinaires.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9601eb8430e8",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Cloudflare va couper son service DNS 1.1.1.1 en Belgique",
+     "links": [
+      {
+       "text": "résolveur DNS",
+       "title": "Domain Name System",
+       "url": "https://fr.wikipedia.org/wiki/Domain_Name_System"
+      },
+      {
+       "text": "adresses IP",
+       "title": "Adresse IP",
+       "url": "https://fr.wikipedia.org/wiki/Adresse_IP"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Cloudflare cessera de proposer son résolveur DNS public 1.1.1.1 en Belgique le 2 janvier 2027, selon l'entreprise. Cette décision fait suite à une injonction d'un tribunal de Bruxelles de bloquer des sites accusés de piratage. Un résolveur DNS traduit les noms de sites en adresses numériques utilisées par les ordinateurs.",
+      "Le tribunal de l'entreprise francophone de Bruxelles, saisi par les ayants droit DAZN et The 12th Player, a ordonné à Cloudflare, Google et Cisco de bloquer ces sites via leurs résolveurs. Il a fixé des astreintes de 100 000 euros par jour de non-respect. Selon Cloudflare, ce blocage exigerait des modifications irréalisables, d'où le retrait. L'entreprise a fait appel, mais les amendes courront avant l'examen de l'appel.",
+      "Après la coupure, les utilisateurs dont les adresses IP sont situées en Belgique recevront des erreurs, et des sites et applications ne se chargeront plus. Selon Cloudflare, des hôpitaux, des universités, des banques et des institutions de l'UE utilisent ce service. Certains routeurs et capteurs intègrent 1.1.1.1 et pourraient cesser de fonctionner.",
+      "Les utilisateurs peuvent vérifier sur one.one.one.one/help. Les services Zero Trust et WARP de Cloudflare ne sont pas concernés. Quad9, un autre résolveur, a récemment quitté la France."
+     ],
+     "problems": [],
+     "source": "6de53318f95d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50836021",
+   "id": 50836021,
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
+   "score": 258,
+   "summary": {
+    "article_type": "news",
+    "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
+    "links": [
+     {
+      "text": "DNS resolver",
+      "title": "Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+     },
+     {
+      "text": "IP addresses",
+      "title": "IP address",
+      "url": "https://en.wikipedia.org/wiki/IP_address"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium on January 2, 2027, the company says. The move follows a Brussels court order to block websites accused of piracy. A DNS resolver translates website names into the numeric addresses computers use.",
+     "The French-speaking Commercial Court of Brussels, acting for rightsholders DAZN and The 12th Player, told Cloudflare, Google and Cisco to block the sites through their resolvers. It set penalties of €100,000 per day of noncompliance. Cloudflare says blocking would require unworkable changes, so withdrawal is its only option. It has appealed, but fines start before the appeal can be heard.",
+     "After the cutoff, users with IP addresses located in Belgium will get errors, and websites and apps will fail to load. Cloudflare says hospitals, universities, banks and EU institutions use the service. Some routers and sensors have 1.1.1.1 built in and may stop working.",
+     "Users can check at one.one.one.one/help. Cloudflare's Zero Trust and WARP services are not affected. Quad9, another resolver, recently left France."
+    ],
+    "problems": [
+     "Headline has 13 words (max 12)."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1796897433,
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "topics": [
+    "policy",
+    "programming"
+   ],
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  },
+  "50836606": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "qznc",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Une alternative danoise à Facebook atteint en deux jours son objectif de deux ans",
+     "links": [
+      {
+       "text": "open source",
+       "title": "Open source",
+       "url": "https://fr.wikipedia.org/wiki/Open_source"
+      },
+      {
+       "text": "MitID",
+       "title": "MitID",
+       "url": "https://en.wikipedia.org/wiki/MitID"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Theta, un réseau social danois à but non lucratif conçu comme une alternative à Facebook, comptait 86 000 utilisateurs deux jours après son lancement, selon l'agence de presse Ritzau. Son opérateur visait 50 000 utilisateurs d'ici fin 2028.",
+      "Theta est géré par Os & Data, une coopérative danoise. Il est financé à hauteur de plus de 25 millions de couronnes sur deux ans par huit fondations danoises. Mikkeline Thomsen, associée, a déclaré à l'AFP que le compteur atteignait 98 000 et continuait de progresser. Les deux chiffres proviennent de l'opérateur et portent sur les comptes créés, non sur les utilisateurs actifs.",
+      "Les utilisateurs confirment leur identité via MitID, l'identité numérique nationale du Danemark, ou par appel vidéo. Theta mise sur les groupes, les événements et les messages privés. Il ne diffuse pas de publicité à son lancement et stocke les données au Danemark. Son code est en open source : chacun peut le lire et le réutiliser.",
+      "Le 9 décembre, le groupe audiovisuel DR a rapporté qu'une émission de radio avait créé un faux profil au nom de Mikkeline Thomsen. Theta a ensuite annoncé qu'il ajouterait une vérification facultative du nom réel. Facebook compte environ 4,7 millions d'utilisateurs danois, selon DR."
+     ],
+     "problems": [],
+     "source": "a2abb6ec238e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50836606",
+   "id": 50836606,
+   "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
+   "score": 47,
+   "summary": {
+    "article_type": "news",
+    "headline": "Danish nonprofit Facebook alternative passes two-year user goal in two days",
+    "links": [
+     {
+      "text": "open source",
+      "title": "Open source",
+      "url": "https://en.wikipedia.org/wiki/Open_source"
+     },
+     {
+      "text": "MitID",
+      "title": "MitID",
+      "url": "https://en.wikipedia.org/wiki/MitID"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Theta, a nonprofit Danish social network built as an alternative to Facebook, had 86,000 users two days after going live, the news agency Ritzau reported. Its operator had set a goal of 50,000 users by the end of 2028.",
+     "Theta is run by Os & Data, a Danish cooperative, and funded by eight Danish foundations with more than 25 million kroner for two years. Partner Mikkeline Thomsen told AFP the count had reached 98,000 and was still growing. Both figures come from the operator and count accounts created, not active users.",
+     "Users confirm their identity through MitID, Denmark's national digital ID, or a video call. Theta focuses on groups, events and private messages, has no ads at launch and stores data in Denmark. Its code is open source, meaning anyone can read and reuse it.",
+     "On December 9, broadcaster DR reported that a radio show created a fake profile in Thomsen's name. Theta then said it would add voluntary real-name verification. Facebook has about 4.7 million Danish users, according to DR."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796901294,
+   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+   "topics": [
+    "culture",
+    "business"
+   ],
+   "url": "https://maccus.fr/en/theta-danish-social-network/"
   }
  }
 }
