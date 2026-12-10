@@ -319,7 +319,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50784972",
    "id": 50784972,
-   "score": 33,
+   "score": 45,
    "summary": {
     "article_type": "news",
     "headline": "Seafarers carried live wallabies to an Indonesian island 42,000 years ago",
@@ -376,7 +376,7 @@
    "article_status": "full",
    "best_rank": 15,
    "by": "gmays",
-   "comments": 1,
+   "comments": 3,
    "fr": {
     "summary": {
      "headline": "Un essai interactif explique comment l'écran tactile d'un téléphone repère un doigt",
@@ -412,7 +412,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50803988",
    "id": 50803988,
    "image": "https://perthirtysix.com/img/touchscreen-cover.png",
-   "score": 13,
+   "score": 33,
    "summary": {
     "article_type": "tutorial",
     "headline": "Interactive essay explains how phone touchscreens find a finger",
@@ -455,9 +455,9 @@
   },
   "50804005": {
    "article_status": "full",
-   "best_rank": 7,
+   "best_rank": 6,
    "by": "Aryon111",
-   "comments": 5,
+   "comments": 10,
    "fr": {
     "summary": {
      "headline": "Toaster transforme la musique jouée en code Strudel en direct avec des visuels",
@@ -488,7 +488,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804005",
    "id": 50804005,
    "image": "https://toaster.locust.lol/preview-sharks.jpg",
-   "score": 32,
+   "score": 63,
    "summary": {
     "article_type": "other",
     "headline": "Toaster turns playing music into live Strudel code with visuals",
@@ -526,10 +526,70 @@
   },
   "50807851": {
    "article_status": "full",
-   "best_rank": 5,
+   "best_rank": 3,
    "by": "LaurensBER",
-   "comments": 12,
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked on a product with no swap space says zram still helped, though mainly by reducing the waste from running programs.",
+     "A commenter says Fedora shipped with zram enabled by default. That user's memory problems were blamed on zswap by mistake. zram is a compressed block of memory used as a swap device, while zswap is a compressed cache in front of a swap file.",
+     "A commenter says they run zswap with zstd compression on a 16GB laptop and that it stays responsive, though they increased the swap file size to 16GB to do so."
+    ],
+    "comment_count": 21,
+    "comments_read": 17,
+    "disagreement": "One commenter says Linux still lacks a clean way to compress memory and then write those pages straight to disk. Fixing this is hard work inside the kernel, the core of the operating system. Another asks why the system should spend CPU time compressing pages if they are going to disk anyway.",
+    "links": [
+     {
+      "label": "Flowchart of how Linux uses memory, shared by a commenter",
+      "url": "https://files.pf7.net/linux-memory-map.pdf"
+     },
+     {
+      "label": "Phoronix report on a virtual swap space proposal for Linux",
+      "url": "https://www.phoronix.com/news/Virtual-Swap-Space-Linux-v4"
+     },
+     {
+      "label": "Earlier article on compressing RAM instead of buying more",
+      "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/"
+     }
+    ],
+    "main_view": "Most commenters say compressed memory tools like zram and zswap help Linux machines with limited RAM, especially when the system is short on memory. Several say the tools are no substitute for buying more RAM or running lighter software.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 34 words (max 30): \"That user's memory problems were blamed on zswap by mistake. zram is a compresse...\". Split it."
+    ],
+    "unchecked": true
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé sur un produit sans espace d'échange, assure que zram restait utile, surtout en réduisant le gaspillage lié aux programmes en cours d'exécution.",
+      "Un commentateur indique que Fedora était livré avec zram activé par défaut. Les problèmes de mémoire de cet utilisateur ont été attribués à tort à zswap. zram est un bloc de mémoire compressé utilisé comme périphérique d'échange. zswap est, lui, un cache compressé placé devant un fichier d'échange.",
+      "Un commentateur dit utiliser zswap avec la compression zstd sur un ordinateur portable doté de 16 Go de mémoire, et assure que la machine reste réactive. Il a toutefois porté la taille du fichier d'échange à 16 Go pour y parvenir."
+     ],
+     "disagreement": "Un commentateur affirme que Linux ne dispose toujours pas d'un moyen propre de compresser la mémoire puis d'écrire ces pages directement sur le disque. Corriger ce point demande un travail difficile dans le noyau, le cœur du système d'exploitation. Un autre se demande pourquoi le système devrait consacrer du temps de processeur à compresser des pages si elles finissent de toute façon sur le disque.",
+     "links": [
+      {
+       "label": "Schéma du fonctionnement de la mémoire sous Linux, partagé par un commentateur",
+       "url": "https://files.pf7.net/linux-memory-map.pdf"
+      },
+      {
+       "label": "Article de Phoronix sur un projet d'espace d'échange virtuel pour Linux",
+       "url": "https://www.phoronix.com/news/Virtual-Swap-Space-Linux-v4"
+      },
+      {
+       "label": "Article précédent sur la compression de la mémoire vive plutôt que l'achat de mémoire supplémentaire",
+       "url": "https://curiousbits.nl/blog/do-not-buy-ram-compress/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les outils de compression de la mémoire comme zram et zswap aident les machines Linux disposant de peu de mémoire vive, surtout quand le système en manque. Plusieurs jugent toutefois qu'ils ne remplacent pas l'achat de mémoire supplémentaire ou l'usage de logiciels plus légers.",
+     "model": "claude-opus-5-5",
+     "problems": [
+      "Sentence of 36 words (max 35): \"Les problèmes de mémoire de cet utilisateur ont été attribués à tort à zswap. zr...\". Split it."
+     ],
+     "source": "67e448fc6174",
+     "unchecked": true
+    },
     "summary": {
      "headline": "Des outils Linux peuvent remplacer un coûteux ajout de mémoire vive, selon un blogueur",
      "links": [
@@ -569,7 +629,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807851",
    "id": 50807851,
    "image": "https://blog.bosscher.ch/nano.png",
-   "score": 63,
+   "score": 96,
    "summary": {
     "article_type": "opinion",
     "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
@@ -619,7 +679,7 @@
    "article_status": "full",
    "best_rank": 18,
    "by": "bookofjoe",
-   "comments": 13,
+   "comments": 19,
    "fr": {
     "summary": {
      "headline": "Les premiers humains gardaient peut-être des souvenirs il y a 500 000 ans",
@@ -654,7 +714,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50808547",
    "id": 50808547,
    "image": "https://cdn.sci.news/images/2026/12/image_15229-Paleolithic-Keepsakes.jpg",
-   "score": 33,
+   "score": 46,
    "summary": {
     "article_type": "paper",
     "headline": "Early humans may have kept souvenirs 500,000 years ago, researchers propose",
@@ -693,11 +753,60 @@
    ],
    "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html"
   },
+  "50817238": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "toomuchtodo",
+   "comments": 9,
+   "fr": {
+    "summary": {
+     "headline": "Vevo va fermer, mais ses clips musicaux resteront sur YouTube",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Vevo, la société qui a aidé les grandes maisons de disques à diffuser leurs clips musicaux sur YouTube, cessera ses activités d'ici au 30 mars, a annoncé mardi son conseil d'administration. Toutes les vidéos diffusées par Vevo resteront visibles sur YouTube après la dissolution de l'entreprise.",
+      "Les activités commerciales et vidéo de Vevo seront transférées à Sony et Universal. Selon Music Business Worldwide, chaque maison de disques travaillera séparément avec Vevo et YouTube sur cette transition.",
+      "Vevo a été lancé le 8 décembre 2009. Il s'agissait d'une coentreprise entre Google, propriétaire de YouTube, et les maisons de disques Universal Music Group, Sony Music Entertainment et EMI. Universal a racheté EMI en 2012. Warner Music Group a signé un accord de licence en 2016, sans jamais détenir de participation.",
+      "L'entreprise exploitait son propre site web et sa propre application, mais servait surtout d'intermédiaire entre les maisons de disques et YouTube. Elle affirme que ses vidéos ont totalisé environ 250 milliards de vues. Selon le Financial Times, Vevo était à l'équilibre en 2017, dernière année pour laquelle des chiffres sont publics, avec un chiffre d'affaires de 650 millions de dollars."
+     ],
+     "problems": [],
+     "source": "fe6241abefd4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50817238",
+   "id": 50817238,
+   "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
+   "score": 20,
+   "summary": {
+    "article_type": "news",
+    "headline": "Vevo will shut down, but its music videos stay on YouTube",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Vevo, the company that helped major record labels distribute music videos on YouTube, will end operations by March 30, its board of directors announced on Tuesday. All the videos Vevo distributed will remain viewable on YouTube after the company dissolves.",
+     "Vevo's sales and video operations will move to Sony and Universal. According to Music Business Worldwide, each label will work separately with Vevo and YouTube on the transition.",
+     "Vevo launched on Dec. 8, 2009, as a joint venture between Google, which owns YouTube, and the labels Universal Music Group, Sony Music Entertainment and EMI. Universal bought EMI in 2012. Warner Music Group signed a licensing deal in 2016 but never owned a stake.",
+     "The company ran its own website and app but worked mainly as a link between the labels and YouTube. It says its videos drew about 250 billion views. The Financial Times reports that in 2017, the last year with public figures, Vevo broke even on $650 million in revenue."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796780073,
+   "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+   "topics": [
+    "business",
+    "culture"
+   ],
+   "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
+  },
   "50820868": {
    "article_status": "full",
    "best_rank": 15,
    "by": "mobiuscog",
-   "comments": 215,
+   "comments": 219,
    "discussion": {
     "additions": [
      "A commenter who has written in public for over thirty years advises setting a regular writing schedule, such as a blog. That commenter also suggests reading every reply to see whether readers engage.",
@@ -784,7 +893,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50820868",
    "id": 50820868,
-   "score": 325,
+   "score": 346,
    "summary": {
     "article_type": "other",
     "headline": "Hacker News user asks where to learn writing without AI examples",
@@ -959,62 +1068,62 @@
    "article_status": "unavailable",
    "best_rank": 21,
    "by": "OccamsMirror",
-   "comments": 194,
+   "comments": 229,
    "discussion": {
     "additions": [
-     "A commenter says the original AI 2027 scenario was written in April 2025, not 2005, and that its authors have since moved their median timeline to 2030.",
-     "A commenter who says they follow AI labs says that at Anthropic most code is now written by AI agents, though this claim is not sourced.",
-     "Commenters note that AI math successes come from a method that checks answers with a proof tool called Lean, which works best where answers can be verified automatically."
+     "A commenter who says they work on the field notes that the METR study measuring AI productivity gains rests on self-reported figures. The figures come from one company's own model, which outsiders cannot test.",
+     "A commenter says the math-solving systems generate many candidate answers. They check each one with a formal proof tool called Lean, so the method works best where answers can be verified automatically.",
+     "A commenter notes that the report's term \"labor uplift\" appears to mean ordinary productivity gains. It does not match the labor-law meaning the word has in the UK."
     ],
-    "comment_count": 71,
-    "comments_read": 61,
-    "disagreement": "A few commenters defend the timeline, noting that AI has been 'spot on' so far and that some labs report agents writing most of their code. One commenter says the authors' 2030 median still looks slow.",
+    "comment_count": 229,
+    "comments_read": 106,
+    "disagreement": "Several commenters say the forecast has already been borne out, since AI labs report agents writing most of their code and fast gains in research. One commenter says the rapid gains in math and coding have repeatedly beaten skeptics' predictions.",
     "links": [
      {
-      "label": "AI 2040, the authors' follow-up report on a policy plan",
+      "label": "AI 2040, the follow-up report by the same authors proposing a policy plan",
       "url": "https://ai-2040.com/"
      },
      {
-      "label": "OpenAI report on self-reported research productivity gains",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+      "label": "Supplement explaining the authors' timeline assumptions",
+      "url": "https://ai-2040.com/supplements/plan-a-assumptions#timelines"
      },
      {
-      "label": "AI 2027, the original scenario the post updates",
-      "url": "https://ai-2027.com/"
+      "label": "OpenAI report on its own research productivity gains",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
      }
     ],
-    "main_view": "Most commenters doubt the forecast in the LessWrong post, which predicts a self-improving AI around 2027. Many call the work speculative, rely on self-reported data, and say it reads as marketing or doom talk.",
+    "main_view": "Most commenters doubt the AI 2027 forecast and its authors' timeline. Many say the authors misunderstand social and political life, and some call the report more fiction than research.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur précise que le scénario initial AI 2027 a été rédigé en avril 2025, et non en 2005. Selon lui, ses auteurs ont depuis repoussé leur échéance médiane à 2030.",
-      "Un commentateur, qui dit suivre les laboratoires d'IA, affirme que chez Anthropic la majeure partie du code est désormais écrite par des agents d'IA. Cette affirmation n'est pas sourcée.",
-      "Des commentateurs notent que les succès de l'IA en mathématiques reposent sur une méthode qui vérifie les réponses avec Lean, un outil de preuve. Elle fonctionne le mieux quand les réponses peuvent être vérifiées automatiquement."
+      "Un commentateur qui dit travailler dans ce domaine relève que l'étude de METR sur les gains de productivité liés à l'IA repose sur des chiffres déclarés par l'entreprise elle-même. Ces chiffres proviennent du modèle d'une seule entreprise, que des chercheurs extérieurs ne peuvent pas tester.",
+      "Un commentateur explique que les systèmes qui résolvent des problèmes de mathématiques produisent de nombreuses réponses possibles. Ils vérifient chacune d'elles avec Lean, un outil de preuve formelle. La méthode fonctionne donc mieux là où les réponses peuvent être vérifiées automatiquement.",
+      "Un commentateur note que l'expression « labor uplift » employée dans le rapport semble désigner de simples gains de productivité. Elle ne correspond pas au sens que ce terme a en droit du travail au Royaume-Uni."
      ],
-     "disagreement": "Quelques commentateurs défendent ce calendrier. Ils relèvent que les progrès de l'IA ont jusqu'ici été « pile dans le mille » et que certains laboratoires disent que des agents écrivent la majeure partie de leur code. Un commentateur estime que l'échéance médiane de 2030 retenue par les auteurs reste lente.",
+     "disagreement": "Plusieurs commentateurs affirment que les prévisions se vérifient déjà. Selon eux, les laboratoires d'IA indiquent que des agents écrivent la majeure partie de leur code et que la recherche progresse vite. Un commentateur dit que les progrès rapides en mathématiques et en programmation ont démenti à plusieurs reprises les prédictions des sceptiques.",
      "links": [
       {
-       "label": "AI 2040, le rapport des auteurs consacré à un plan d'action politique",
+       "label": "AI 2040, le rapport suivant des mêmes auteurs, qui propose un plan d'action politique",
        "url": "https://ai-2040.com/"
       },
       {
-       "label": "Rapport d'OpenAI sur des gains de productivité autodéclarés dans la recherche",
-       "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+       "label": "Annexe expliquant les hypothèses des auteurs sur le calendrier",
+       "url": "https://ai-2040.com/supplements/plan-a-assumptions#timelines"
       },
       {
-       "label": "AI 2027, le scénario initial que le billet met à jour",
-       "url": "https://ai-2027.com/"
+       "label": "Rapport d'OpenAI sur ses propres gains de productivité en recherche",
+       "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
       }
      ],
-     "main_view": "La plupart des commentateurs doutent de la prévision du billet publié sur LessWrong, qui annonce une IA capable de s'améliorer elle-même vers 2027. Beaucoup jugent ce travail spéculatif. Ils lui reprochent de s'appuyer sur des données autodéclarées et y voient un discours marketing ou catastrophiste.",
+     "main_view": "La plupart des commentateurs doutent des prévisions d'AI 2027 et du calendrier de ses auteurs. Beaucoup estiment que ces derniers comprennent mal la vie sociale et politique. Certains jugent le rapport plus proche de la fiction que de la recherche.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "b4d8ebe0e823",
+     "source": "995df6b18198",
      "unchecked": false
     },
     "summary": {
@@ -1035,7 +1144,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822139",
    "id": 50822139,
    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/f9PajMLmBYzmWzyDv/zr1kswltxwetuwrnqpyc",
-   "score": 143,
+   "score": 169,
    "summary": {
     "article_type": "opinion",
     "headline": "AI forecasters now expect a superhuman AI researcher in 2027",
@@ -1064,7 +1173,7 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "frizlab",
-   "comments": 72,
+   "comments": 77,
    "discussion": {
     "additions": [
      "A project creator says the project began in December 2021 as a hobby and that every control is a native widget under the hood.",
@@ -1151,7 +1260,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50822639",
    "id": 50822639,
    "image": "https://swiftcrossui.dev/images/og.jpg",
-   "score": 197,
+   "score": 207,
    "summary": {
     "article_type": "release",
     "headline": "SwiftCrossUI lets developers build native Swift apps for six platforms",
@@ -1190,7 +1299,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "goatley",
-   "comments": 173,
+   "comments": 176,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -1278,7 +1387,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "score": 523,
+   "score": 534,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -1454,7 +1563,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 361,
+   "comments": 391,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -1542,7 +1651,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "score": 920,
+   "score": 981,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -1592,7 +1701,7 @@
    "article_status": "unavailable",
    "best_rank": 11,
    "by": "benrutter",
-   "comments": 54,
+   "comments": 58,
    "discussion": {
     "additions": [
      "A commenter who says they have used Elm since 2018 says the language community kept working after its apparent decline, and that there were two patch releases this year.",
@@ -1688,7 +1797,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826406",
    "id": 50826406,
-   "score": 198,
+   "score": 203,
    "summary": {
     "article_type": "opinion",
     "headline": "Elm post says its language design rules out whole classes of bugs",
@@ -1847,7 +1956,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "bigwheels",
-   "comments": 460,
+   "comments": 482,
    "discussion": {
     "additions": [
      "A commenter says the lawsuit papers in a separate OpenAI case show OpenAI's legal team first suggested using LibGen, and that Daniela Amodei passed the idea along.",
@@ -1939,7 +2048,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826766",
    "id": 50826766,
-   "score": 834,
+   "score": 881,
    "summary": {
     "article_type": "news",
     "headline": "Music publishers say Anthropic's CEO approved torrenting pirated books",
@@ -1994,62 +2103,62 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 53,
+   "comments": 63,
    "discussion": {
     "additions": [
-     "GPUI's new documentation describes a bridge to macOS accessibility, called AccessKit, and includes an example to test with VoiceOver, Apple's screen reader.",
-     "A commenter who says they are building a cross-platform UI framework notes that GPUI was built for local, native software, not networked games or apps.",
-     "Commenters say Delta, a separate product that uses GPUI, is hard to place. One says its main selling point is collaboration on agent conversation history, and another says it lacks features that rival coding agent tools offer."
+     "A commenter who says they build a native Mac app says GPUI's docs describe a bridge to macOS accessibility tools, but component authors still must handle focus and keyboard behavior.",
+     "A commenter notes that NSH, a separate app, uses GPUI but has no ties to Zed, and that one of its authors contributed to GPUI.",
+     "A commenter says the hard parts of desktop toolkits are operating system details such as input method support for Asian languages and system file dialogs, not frame rate."
     ],
-    "comment_count": 21,
-    "comments_read": 18,
-    "disagreement": "One commenter argues that GPUI's custom drawing may weaken accessibility on Mac, since it does not use the operating system's native controls. A reply points to new GPUI docs describing a bridge to the macOS accessibility system, though that reply adds that component authors still must handle keyboard behavior and focus.",
+    "comment_count": 63,
+    "comments_read": 36,
+    "disagreement": "One commenter argues that a second real app depending on GPUI is a good sign, since it forces the toolkit to be cleanly separated from the Zed editor. Others say accessibility support, such as screen readers, remains a weak point for custom-drawn interfaces.",
     "links": [
      {
-      "label": "Crux, a tool for sharing Rust business logic with native user interfaces",
-      "url": "https://redbadger.github.io/crux"
-     },
-     {
-      "label": "GPUI accessibility documentation",
+      "label": "GPUI accessibility docs with a VoiceOver example",
       "url": "https://gpui.rs/docs/app/accessibility/"
      },
      {
-      "label": "gpui-kit, an unofficial component library for GPUI",
-      "url": "https://gpui-kit.com"
+      "label": "Gallery of apps built with GPUI",
+      "url": "https://nsh.dev/gallery/"
+     },
+     {
+      "label": "Crux, shared Rust logic with native interfaces",
+      "url": "https://redbadger.github.io/crux"
      }
     ],
-    "main_view": "Most commenters focus on GPUI, the Rust user interface library that powers the Zed code editor, and whether it fits native Mac apps. Several say it suits cross-platform work or custom-drawn components, while Swift and SwiftUI remain the simpler choice for Mac-only software.",
+    "main_view": "Most commenters focus on whether GPUI, the Rust toolkit that draws user interfaces, suits real apps. Many want screenshots and examples first, and several say it fits native Mac apps less well than Swift does.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "La nouvelle documentation de GPUI décrit une passerelle vers l'accessibilité de macOS, appelée AccessKit. Elle comprend un exemple à tester avec VoiceOver, le lecteur d'écran d'Apple.",
-      "Un commentateur, qui dit développer un framework d'interface multiplateforme, note que GPUI a été conçu pour des logiciels locaux et natifs, et non pour des jeux ou des applications en réseau.",
-      "Selon des commentateurs, Delta, un produit distinct qui utilise GPUI, est difficile à situer. L'un d'eux juge que son principal argument est la collaboration autour de l'historique des conversations avec un agent. Un autre estime qu'il lui manque des fonctions proposées par les outils d'agents de programmation concurrents."
+      "Un commentateur, qui dit développer une application native pour Mac, explique que la documentation de GPUI décrit une passerelle vers les outils d'accessibilité de macOS. Les auteurs de composants doivent toutefois gérer eux-mêmes le focus et le comportement du clavier, selon lui.",
+      "Un commentateur signale que NSH, une application distincte, utilise GPUI sans avoir de lien avec Zed, et que l'un de ses auteurs a contribué à GPUI.",
+      "Selon un commentateur, les difficultés des boîtes à outils pour ordinateur ne tiennent pas au nombre d'images par seconde. Elles tiennent aux détails du système d'exploitation, comme les méthodes de saisie des langues asiatiques et les fenêtres de fichiers du système."
      ],
-     "disagreement": "Un commentateur affirme que le dessin sur mesure de GPUI risque de nuire à l'accessibilité sur Mac, car la bibliothèque n'utilise pas les contrôles natifs du système d'exploitation. Une réponse renvoie à la nouvelle documentation de GPUI, qui décrit une passerelle vers le système d'accessibilité de macOS. Cette réponse ajoute toutefois que les auteurs de composants doivent encore gérer le comportement du clavier et le focus.",
+     "disagreement": "Un commentateur juge qu'une deuxième application réelle reposant sur GPUI est un bon signe, car elle oblige à séparer proprement la boîte à outils de l'éditeur Zed. D'autres affirment que l'accessibilité, comme les lecteurs d'écran, reste un point faible des interfaces dessinées sur mesure.",
      "links": [
       {
-       "label": "Crux, un outil pour partager la logique métier écrite en Rust avec des interfaces natives",
-       "url": "https://redbadger.github.io/crux"
-      },
-      {
-       "label": "Documentation de GPUI sur l'accessibilité",
+       "label": "Documentation de GPUI sur l'accessibilité, avec un exemple VoiceOver",
        "url": "https://gpui.rs/docs/app/accessibility/"
       },
       {
-       "label": "gpui-kit, une bibliothèque de composants non officielle pour GPUI",
-       "url": "https://gpui-kit.com"
+       "label": "Galerie d'applications conçues avec GPUI",
+       "url": "https://nsh.dev/gallery/"
+      },
+      {
+       "label": "Crux, une logique commune en Rust avec des interfaces natives",
+       "url": "https://redbadger.github.io/crux"
       }
      ],
-     "main_view": "La plupart des commentateurs s'intéressent à GPUI, la bibliothèque d'interface utilisateur en Rust qui fait fonctionner l'éditeur de code Zed. Ils se demandent si elle convient aux applications Mac natives. Plusieurs estiment qu'elle se prête au développement multiplateforme ou aux composants dessinés sur mesure. Swift et SwiftUI restent selon eux le choix le plus simple pour les logiciels destinés au seul Mac.",
+     "main_view": "La plupart des commentateurs se demandent si GPUI, la boîte à outils en Rust qui dessine les interfaces utilisateur, convient à de vraies applications. Beaucoup veulent d'abord voir des captures d'écran et des exemples. Plusieurs estiment qu'elle se prête moins bien que Swift aux applications natives pour Mac.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "4cd9fe66964c",
+     "source": "34cc0cfc5ed4",
      "unchecked": false
     },
     "summary": {
@@ -2096,7 +2205,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "score": 203,
+   "score": 218,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -2150,7 +2259,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "gsky",
-   "comments": 184,
+   "comments": 195,
    "discussion": {
     "additions": [
      "A commenter who says they have used LibreOffice for over a decade says it has been fully adequate for their work. Another says they still need Microsoft Office for shared files with clients, since some form features and layouts do not survive conversion.",
@@ -2213,7 +2322,7 @@
    "id": 50827884,
    "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
    "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 491,
+   "score": 525,
    "time": 1796846107,
    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
    "topics": [
@@ -2262,7 +2371,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828344",
    "id": 50828344,
    "image": "https://www.mushroom-appreciation.com/wp-content/uploads/2026/12/common-conecap-fb.jpg",
-   "score": 89,
+   "score": 96,
    "summary": {
     "article_type": "other",
     "headline": "Some plants without chlorophyll feed on trees through underground fungi",
@@ -2526,7 +2635,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 69,
+   "comments": 84,
    "discussion": {
     "additions": [
      "A commenter who says they work in .NET writes that the flaw sits in the old Framework's runtime compilation pipeline. That is the part that turns code into running programs on the fly. They say .NET Core and .NET 5 and later are not affected.",
@@ -2606,7 +2715,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "score": 175,
+   "score": 210,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -2776,7 +2885,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "ceejayoz",
-   "comments": 254,
+   "comments": 267,
    "discussion": {
     "additions": [
      "A commenter who says they read the study slides says the comparison used two schools in each group, and that the two treated schools showed mixed results.",
@@ -2858,7 +2967,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
    "id": 50828982,
    "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
-   "score": 517,
+   "score": 555,
    "summary": {
     "article_type": "news",
     "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
@@ -2893,7 +3002,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 163,
+   "comments": 177,
    "discussion": {
     "additions": [
      "The author says the Linux distribution under the desktop is Sekka, and that the author uses it daily. The author also says a port to ARM chips is in progress and was delayed by a family event.",
@@ -2988,7 +3097,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "score": 335,
+   "score": 365,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -3033,7 +3142,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "bartekrutkowski",
-   "comments": 70,
+   "comments": 73,
    "discussion": {
     "additions": [
      "A commenter notes that the article's title is about finding and building on artifacts that coworkers share, not an app store. Another says the headline was likely written by the person who posted it.",
@@ -3109,7 +3218,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829443",
    "id": 50829443,
    "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
-   "score": 106,
+   "score": 126,
    "summary": {
     "article_type": "release",
     "headline": "Anthropic launches Explore page for sharing apps built with Claude",
@@ -3298,7 +3407,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "wondersky",
-   "comments": 62,
+   "comments": 66,
    "discussion": {
     "additions": [
      "Commenters say the flaw lets an attacker send specially built email headers that the device runs as the root administrator account, the highest level of control. Root means full control of the system.",
@@ -3363,7 +3472,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50831338",
    "id": 50831338,
-   "score": 139,
+   "score": 161,
    "summary": {
     "article_type": "news",
     "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
@@ -3489,8 +3598,64 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "nixass",
-   "comments": 15,
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter says the Beverly Hills High School site had a pump jack on campus, and that LA oil fields were common before the 1980s.",
+     "A commenter who says they once drove La Cienega Boulevard describes passing through a large oil field on the way from the airport area to Beverly Hills and Hollywood.",
+     "A commenter says the Long Beach islands use tall towers that hide drilling rigs mounted on rail platforms, so the rigs seem to move between wells."
+    ],
+    "comment_count": 22,
+    "comments_read": 17,
+    "disagreement": "One commenter notes the irony of a hospital-decorated derrick, pointing to lawsuits over cancer claims that were dismissed or settled. Another replies that petroleum is used in hospital equipment, so the irony is weaker than it first seems.",
+    "links": [
+     {
+      "label": "Wikipedia page on the Inglewood Oil Field",
+      "url": "https://en.wikipedia.org/wiki/Inglewood_Oil_Field"
+     },
+     {
+      "label": "Article on the THUMS hidden oil islands in Long Beach",
+      "url": "https://aoghs.org/technology/thums-california-hidden-oil-islands/"
+     },
+     {
+      "label": "99% Invisible article with historical photos of LA oil wells",
+      "url": "https://99percentinvisible.org/article/hollywood-worthy-camouflage-uncovering-the-urban-oil-derricks-of-los-angeles/"
+     }
+    ],
+    "main_view": "Most commenters say the article's point is old news, since oil wells in Los Angeles were visible for decades before they were disguised. They point to a few well-known sites, such as the Beverly Hills High School derrick and the Long Beach islands.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que le site du lycée de Beverly Hills comptait une pompe à balancier sur son campus. Selon lui, les champs pétroliers étaient courants à Los Angeles avant les années 1980.",
+      "Un commentateur, qui dit avoir emprunté La Cienega Boulevard, raconte avoir traversé un vaste champ pétrolier entre le secteur de l'aéroport et Beverly Hills ou Hollywood.",
+      "Un commentateur explique que les îles de Long Beach abritent de hautes tours. Celles-ci cachent des appareils de forage montés sur des plateformes à rails, qui semblent ainsi se déplacer d'un puits à l'autre."
+     ],
+     "disagreement": "Un commentateur relève l'ironie d'un derrick décoré aux couleurs d'un hôpital. Il rappelle des procès sur des cas de cancer, qui ont été classés ou réglés à l'amiable. Un autre lui répond que le pétrole entre dans la fabrication du matériel hospitalier, et que l'ironie est donc moins forte qu'il n'y paraît.",
+     "links": [
+      {
+       "label": "Page Wikipédia sur le champ pétrolier d'Inglewood",
+       "url": "https://en.wikipedia.org/wiki/Inglewood_Oil_Field"
+      },
+      {
+       "label": "Article sur les îles pétrolières camouflées THUMS à Long Beach",
+       "url": "https://aoghs.org/technology/thums-california-hidden-oil-islands/"
+      },
+      {
+       "label": "Article de 99% Invisible avec des photos d'archives des puits de pétrole de Los Angeles",
+       "url": "https://99percentinvisible.org/article/hollywood-worthy-camouflage-uncovering-the-urban-oil-derricks-of-los-angeles/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que l'idée de l'article n'a rien de nouveau. Selon eux, les puits de pétrole de Los Angeles sont restés visibles pendant des décennies avant d'être dissimulés. Ils citent quelques sites connus, comme le derrick du lycée de Beverly Hills et les îles de Long Beach.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3b1cace18eee",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Los Angeles cache ses puits de pétrole derrière de faux bâtiments et des murs",
      "links": [
@@ -3515,7 +3680,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831582",
    "id": 50831582,
    "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
-   "score": 46,
+   "score": 55,
    "summary": {
     "article_type": "news",
     "headline": "Los Angeles hides oil wells behind fake buildings and walls",
@@ -3665,7 +3830,7 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "elo2000",
-   "comments": 58,
+   "comments": 67,
    "discussion": {
     "additions": [
      "Commenters note that a blood test for herpes simplex virus type 1 costs about $111 and that official health agencies do not recommend routine testing. Antibody tests are described as unreliable.",
@@ -3762,7 +3927,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831834",
    "id": 50831834,
    "image": "https://www.sciencealert.com/images/2026/11/GettyImages-1328334845-2560x1440-1.jpg",
-   "score": 119,
+   "score": 142,
    "summary": {
     "article_type": "news",
     "headline": "Review links cold sore virus to higher Alzheimer's risk",
@@ -3811,7 +3976,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "wondersky",
-   "comments": 26,
+   "comments": 30,
    "discussion": {
     "additions": [
      "A commenter who says they have deployed many FortiManager systems says only a small share were properly isolated, mostly in heavily regulated fields like healthcare.",
@@ -3867,7 +4032,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "score": 125,
+   "score": 147,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -3902,7 +4067,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "wondersky",
-   "comments": 75,
+   "comments": 108,
    "discussion": {
     "additions": [
      "A commenter who says they used to do EEG research on seizure detection says brain signals are noisy and models often fail on new data. They think large brain models could help them generalise.",
@@ -3994,7 +4159,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50832741",
    "id": 50832741,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
-   "score": 157,
+   "score": 188,
    "summary": {
     "article_type": "release",
     "headline": "Meta releases one AI model for five kinds of brain recordings",
@@ -4037,46 +4202,64 @@
   },
   "50833479": {
    "article_status": "partial",
-   "best_rank": 9,
+   "best_rank": 7,
    "by": "freakynit",
-   "comments": 65,
+   "comments": 158,
    "discussion": {
     "additions": [
-     "A commenter says the bill would hold developers of open weight models liable for damages. The liability applies if a certain level of computing power or funding was used for training.",
-     "The damages apply if someone later misuses the model for harm. A commenter notes that the official title of the bill is broader than the Hacker News title, which focuses on open weights. The bill is titled to provide for federal oversight of frontier artificial intelligence."
+     "A commenter who says they used an AI tool to summarize the 108-page bill says the law covers developers whose training uses a large amount of computing power. The threshold is 10 to the 26th power operations.",
+     "The same commenter says one of the three bill authors has computer science training. The commenter also says another is a billionaire's granddaughter.",
+     "A commenter notes that the bill's definition of artificial intelligence is so broad it could cover ordinary software such as ad systems and game matchmaking."
     ],
-    "comment_count": 25,
-    "comments_read": 19,
-    "disagreement": "One commenter argues the bill's definition of artificial intelligence is so broad that it could cover ordinary software. Another points out that a bill cannot reach foreign companies without a legal basis for jurisdiction, so the reach is limited.",
+    "comment_count": 158,
+    "comments_read": 86,
+    "disagreement": "Several commenters argue that a model is a tool, like a gun or a programming language, so its maker should not be liable for how users misuse it. One commenter says the liability rule in Section 802 applies to closed and open models alike.",
     "links": [
      {
-      "label": "ModelScope, a Chinese platform for sharing AI models, suggested as an alternative",
+      "label": "US Congress site, where readers can contact their representatives",
+      "url": "https://www.congress.gov/"
+     },
+     {
+      "label": "ModelScope, a Chinese platform for sharing AI models",
       "url": "https://www.modelscope.cn/"
+     },
+     {
+      "label": "Site a commenter shared as an alternative source for models",
+      "url": "https://pirateface.co/"
      }
     ],
-    "main_view": "Most commenters think the bill would hurt US open weights AI models, which are published model files anyone can download and run. Several say it would be hard to enforce and would mainly help large US AI companies.",
+    "main_view": "Most commenters see the draft as a threat to open-weight AI models, which publish their trained model files for anyone to download. Many suspect AI companies such as Anthropic are behind it, and several doubt it could be enforced.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Selon un commentateur, le projet de loi rendrait les développeurs de modèles à poids ouverts responsables des dommages. Cette responsabilité s'appliquerait si un certain niveau de puissance de calcul ou de financement a servi à l'entraînement.",
-      "Les dommages sont en cause si quelqu'un détourne ensuite le modèle pour nuire. Un commentateur relève que l'intitulé officiel du texte est plus large que le titre sur Hacker News, centré sur les poids ouverts. Le projet de loi vise à instaurer une supervision fédérale de l'intelligence artificielle dite « frontière », c'est-à-dire des modèles les plus avancés."
+      "Un commentateur, qui dit avoir utilisé un outil d'IA pour résumer le projet de loi de 108 pages, affirme que le texte vise les développeurs dont l'entraînement mobilise une grande puissance de calcul. Le seuil est fixé à 10 puissance 26 opérations.",
+      "Le même commentateur affirme que l'un des trois auteurs du texte a une formation en informatique. Selon lui, une autre est la petite-fille d'un milliardaire.",
+      "Un commentateur relève que la définition de l'intelligence artificielle retenue par le texte est si large qu'elle pourrait englober des logiciels ordinaires, comme les systèmes publicitaires ou l'appariement des joueurs dans les jeux vidéo."
      ],
-     "disagreement": "Un commentateur affirme que la définition de l'intelligence artificielle retenue par le texte est si large qu'elle pourrait englober des logiciels ordinaires. Un autre souligne qu'une loi ne peut pas viser des entreprises étrangères sans base juridique de compétence. Sa portée serait donc limitée.",
+     "disagreement": "Plusieurs commentateurs estiment qu'un modèle est un outil, comme une arme à feu ou un langage de programmation. Son concepteur ne devrait donc pas être tenu responsable de l'usage abusif qu'en font les utilisateurs. Un commentateur affirme que la règle de responsabilité de la section 802 s'applique aussi bien aux modèles fermés qu'aux modèles ouverts.",
      "links": [
       {
-       "label": "ModelScope, une plateforme chinoise de partage de modèles d'IA, proposée comme solution de rechange",
+       "label": "Site du Congrès américain, où les lecteurs peuvent contacter leurs élus",
+       "url": "https://www.congress.gov/"
+      },
+      {
+       "label": "ModelScope, plateforme chinoise de partage de modèles d'IA",
        "url": "https://www.modelscope.cn/"
+      },
+      {
+       "label": "Site partagé par un commentateur comme source alternative de modèles",
+       "url": "https://pirateface.co/"
       }
      ],
-     "main_view": "La plupart des commentateurs estiment que le projet de loi nuirait aux modèles d'IA américains à poids ouverts, des fichiers de modèles publiés que chacun peut télécharger et faire tourner. Plusieurs jugent le texte difficile à appliquer. Selon eux, il profiterait surtout aux grandes entreprises américaines d'IA.",
+     "main_view": "La plupart des commentateurs voient dans ce projet une menace pour les modèles d'IA à poids ouverts, dont les fichiers entraînés sont publiés et téléchargeables par tous. Beaucoup soupçonnent des entreprises d'IA comme Anthropic d'en être à l'origine. Plusieurs doutent qu'il puisse être appliqué.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "7fa3b14eac65",
+     "source": "4f2f071f5381",
      "unchecked": false
     },
     "summary": {
@@ -4104,7 +4287,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50833479",
    "id": 50833479,
-   "score": 133,
+   "score": 249,
    "summary": {
     "article_type": "other",
     "headline": "House draft bill would create federal oversight of frontier AI models",
@@ -4137,10 +4320,58 @@
   },
   "50833569": {
    "article_status": "full",
-   "best_rank": 2,
+   "best_rank": 1,
    "by": "jeswin",
-   "comments": 11,
+   "comments": 43,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested it reports that first boot is slow, but everyday speed is decent on a recent flagship phone. They add that older phones may struggle.",
+     "A commenter says the project's large storage need comes mostly from extracting firmware files and caching compiled binaries. They say the raw firmware archive can be deleted after installation.",
+     "Several commenters say the project builds on Apple's XNU kernel, the core code shared by its operating systems. They list earlier projects that ran Apple software on other hardware."
+    ],
+    "comment_count": 43,
+    "comments_read": 24,
+    "disagreement": "One commenter argues that Android's back button is a better design than iOS's hidden edge swipes, which many users find hard to discover or reach.",
+    "links": [
+     {
+      "label": "Project that runs Apple's XNU kernel in Linux user space, cited as an earlier example",
+      "url": "https://github.com/AFK-surf/xnulinux"
+     },
+     {
+      "label": "Reddit community for running macOS on non-Apple computers",
+      "url": "https://www.reddit.com/r/hackintosh/"
+     }
+    ],
+    "main_view": "Most commenters say the project runs iOS on Android, but it is buggy. Swipe gestures, the camera and Wi-Fi reportedly fail, so they call it a demo rather than a usable system.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit l'avoir testé indique que le premier démarrage est lent. La vitesse au quotidien reste correcte sur un téléphone haut de gamme récent, ajoute-t-il, mais les modèles plus anciens risquent d'avoir du mal.",
+      "Selon un commentateur, l'espace de stockage important exigé par le projet sert surtout à extraire les fichiers du firmware et à garder en cache les programmes compilés. L'archive brute du firmware peut être supprimée après l'installation, dit-il.",
+      "Plusieurs commentateurs rappellent que le projet s'appuie sur XNU, le noyau d'Apple, c'est-à-dire le code central commun à ses systèmes d'exploitation. Ils citent des projets antérieurs qui faisaient tourner des logiciels Apple sur d'autres appareils."
+     ],
+     "disagreement": "Un commentateur estime que le bouton retour d'Android est mieux conçu que les balayages depuis le bord de l'écran sur iOS. Selon lui, beaucoup d'utilisateurs ont du mal à les découvrir ou à les atteindre.",
+     "links": [
+      {
+       "label": "Projet qui fait tourner XNU, le noyau d'Apple, dans l'espace utilisateur de Linux, cité comme précédent",
+       "url": "https://github.com/AFK-surf/xnulinux"
+      },
+      {
+       "label": "Communauté Reddit consacrée à l'installation de macOS sur des ordinateurs non fabriqués par Apple",
+       "url": "https://www.reddit.com/r/hackintosh/"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, le projet fait bien tourner iOS sur Android, mais il reste instable. Les gestes de balayage, l'appareil photo et le Wi-Fi ne fonctionneraient pas. Ils y voient donc une démonstration plutôt qu'un système utilisable.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "51db9fd06277",
+     "unchecked": false
+    },
     "summary": {
      "headline": "L'application libre iDroid fait tourner iOS non modifié sur des téléphones Android",
      "links": [
@@ -4180,7 +4411,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833569",
    "id": 50833569,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
-   "score": 46,
+   "score": 145,
    "summary": {
     "article_type": "release",
     "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
@@ -4230,7 +4461,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "aaronw122",
-   "comments": 3,
+   "comments": 8,
    "embed_url": "https://awill.co/uwb-pt1",
    "fr": {
     "summary": {
@@ -4272,7 +4503,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833907",
    "id": 50833907,
    "image": "https://awill.co/images/upside_down.webp",
-   "score": 8,
+   "score": 18,
    "summary": {
     "article_type": "tutorial",
     "headline": "Developer explains how ultra-wideband radio measures distance",
@@ -4317,6 +4548,130 @@
     "science"
    ],
    "url": "https://awill.co/uwb-pt1"
+  },
+  "50834275": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "ai2l",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Des chercheurs d'Apple publient SimpleFold2, un modèle qui prédit la structure des molécules",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs d'Apple ont publié SimpleFold2, un modèle d'IA qui prédit la forme en trois dimensions des protéines et des molécules auxquelles elles se lient, selon la page GitHub du projet.",
+      "Le modèle pratique le « co-folding », c'est-à-dire qu'il prédit comment plusieurs molécules s'assemblent, par exemple un anticorps et sa cible ou une protéine et de l'ADN. Il repose uniquement sur des transformers, l'architecture de réseau de neurones généraliste utilisée par la plupart des chatbots. Selon les auteurs, il se passe des composants spécialisés des modèles de type AlphaFold. Il hérite ainsi de l'efficacité et de la capacité de montée en échelle des transformers ordinaires.",
+      "Le code est publié sous licence MIT en cinq tailles, de 155 millions à 3,3 milliards de paramètres. Il fonctionne sur des processeurs graphiques et sur les Mac équipés des puces conçues par Apple. Sur un MacBook Pro doté d'une puce M2 Max, la prédiction de la structure d'une kinase a pris environ 85 secondes.",
+      "Un modèle distinct de 3,5 milliards de paramètres évalue le degré de confiance de chaque prédiction. Les auteurs sont Yuyang Wang, Rohit Dilip, Joshua M. Susskind et Miguel Ángel Bautista."
+     ],
+     "problems": [],
+     "source": "60de1d7c27a0",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50834275",
+   "id": 50834275,
+   "image": "https://opengraph.githubassets.com/1/apple-aiml-research/ml-simplefold",
+   "score": 3,
+   "summary": {
+    "article_type": "release",
+    "headline": "Apple researchers release SimpleFold2, a model that predicts molecular structures",
+    "links": [
+     {
+      "text": "transformers",
+      "title": "Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+     },
+     {
+      "text": "AlphaFold",
+      "title": "AlphaFold",
+      "url": "https://en.wikipedia.org/wiki/AlphaFold"
+     },
+     {
+      "text": "kinase",
+      "title": "Kinase",
+      "url": "https://en.wikipedia.org/wiki/Kinase"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers at Apple have released SimpleFold2, an AI model that predicts the 3D shapes of proteins and the molecules they bind to, according to the project's GitHub page.",
+     "The model handles \"co-folding\", predicting how several molecules fit together, such as an antibody and its target or a protein with DNA. It is built only from transformers, the general-purpose neural network design behind most chatbots. The authors say it drops the specialized components used in AlphaFold-style models, so it inherits the efficiency and scaling of ordinary transformers.",
+     "The code is released under the MIT license in five sizes, from 155 million to 3.3 billion parameters. It runs on graphics processors and on Macs with Apple's own chips. On a MacBook Pro with an M2 Max chip, predicting one kinase structure took about 85 seconds.",
+     "A separate 3.5-billion-parameter model scores how confident each prediction is. The authors are Yuyang Wang, Rohit Dilip, Joshua M. Susskind and Miguel Ángel Bautista."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796883601,
+   "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://github.com/apple-aiml-research/ml-simplefold"
+  },
+  "50834526": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "HotGarbage",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Le nouveau macOS tente d'envoyer des données d'analyse malgré le refus des utilisateurs",
+     "links": [
+      {
+       "text": "épinglage de certificat",
+       "title": "HTTP Public Key Pinning",
+       "url": "https://fr.wikipedia.org/wiki/HTTP_Public_Key_Pinning"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur de Lapcat Software affirme que macOS Golden Gate (27.2.1) tente à plusieurs reprises d'envoyer des données d'analyse à Apple. Il le fait alors que le réglage « Partager les analyses du Mac » est désactivé.",
+      "L'auteur a repéré ces tentatives grâce à Little Snitch, une application Mac qui avertit l'utilisateur quand un programme tente de se connecter à Internet. Les connexions provenaient de SubmitDiagInfo, le processus système qui envoie à Apple les rapports de diagnostic et d'utilisation. Selon le manuel d'Apple, il n'envoie rien sans l'accord de l'utilisateur.",
+      "Sur l'autre Mac de l'auteur, équipé de la version précédente Sequoia, le processus ne se connecte que lorsqu'il envoie lui-même un rapport de plantage. Sous Golden Gate, il a tenté de se connecter spontanément, y compris à la sortie de veille de l'ordinateur, sans qu'aucun rapport de plantage n'existe.",
+      "L'auteur n'a pas examiné les données envoyées par le processus. L'une des raisons est qu'Apple recourt parfois à l'épinglage de certificat, une technique qui bloque les outils d'inspection du trafic. Il pense qu'il s'agit d'un bogue plutôt que d'un choix délibéré. Il précise que les développeurs de Little Snitch lui ont fourni une licence gratuite pour ses tests."
+     ],
+     "problems": [],
+     "source": "42b6f631ce9e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50834526",
+   "id": 50834526,
+   "score": 18,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer says new macOS tries to send analytics after users opt out",
+    "links": [
+     {
+      "text": "certificate pinning",
+      "title": "HTTP Public Key Pinning",
+      "url": "https://en.wikipedia.org/wiki/HTTP_Public_Key_Pinning"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the developer behind Lapcat Software says macOS Golden Gate (27.2.1) repeatedly tries to send analytics data to Apple. It does so even though its \"Share Mac Analytics\" setting is turned off.",
+     "The author noticed the attempts using Little Snitch, a Mac app that alerts users when programs try to connect to the internet. The connections came from SubmitDiagInfo, the system process that sends diagnostic and usage reports to Apple. According to Apple's own manual, it sends nothing unless the user has opted in.",
+     "On the author's other Mac, running the older Sequoia, the process connects only when he manually submits a crash report. On Golden Gate it tried to connect spontaneously, including when the computer woke from sleep, though no crash reports existed.",
+     "The author has not examined what data the process sends, partly because Apple sometimes uses certificate pinning, a technique that blocks traffic-inspection tools. He believes it is a bug rather than deliberate. He says Little Snitch's developers gave him a free license for testing."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796885464,
+   "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+   "topics": [
+    "security"
+   ],
+   "url": "https://lapcatsoftware.com/articles/2026/12/3.html"
   }
  }
 }
