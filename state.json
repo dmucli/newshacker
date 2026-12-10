@@ -1,40 +1,40 @@
 {
  "front_page": [
+  50837118,
   50836606,
+  50837516,
+  50798046,
   50836021,
+  50837498,
   50835942,
   50833569,
   50826306,
   50817238,
   50835779,
-  50835309,
-  50832741,
-  50807851,
   50835970,
-  50831882,
+  50835309,
+  50807851,
+  50832741,
   50829167,
+  50831882,
+  50837317,
   50804005,
+  50812380,
   50793339,
   50834275,
   50828804,
-  50831338,
-  50823377,
   50799357,
-  50817298,
+  50823377,
+  50831338,
   50828982,
-  50833479,
-  50803988,
-  50803530,
+  50817298,
   50827147,
-  50831582,
-  50826766,
-  50808547,
-  50822139
+  50831582
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
-  "2026-12-10": 4.368165
+  "2026-12-10": 4.984132
  },
  "stories": {
   "50729107": {
@@ -2274,7 +2274,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "notinvariant",
-   "comments": 2,
+   "comments": 3,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -2306,12 +2306,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50793339",
    "id": 50793339,
    "image": "https://causisresearch.com/assets/og-image.png",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 30,
+   "score": 49,
    "summary": {
     "article_type": "paper",
     "headline": "Causis Research describes engine that finds equations in noisy data on CPUs",
@@ -2539,6 +2539,104 @@
    "title": "Ask HN: Is learning a waste of time?",
    "url": null
   },
+  "50798046": {
+   "article_status": "unavailable",
+   "best_rank": 4,
+   "by": "ishikawa",
+   "comments": 6,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Le Raspberry Pi 5 reçoit une préversion de la mise en veille en mémoire",
+     "links": [
+      {
+       "text": "Raspberry Pi 5",
+       "title": "Raspberry Pi",
+       "url": "https://fr.wikipedia.org/wiki/Raspberry_Pi"
+      },
+      {
+       "text": "pilote",
+       "title": "Pilote informatique",
+       "url": "https://fr.wikipedia.org/wiki/Pilote_informatique"
+      },
+      {
+       "text": "chargeur d'amorçage",
+       "title": "Chargeur d'amorçage",
+       "url": "https://fr.wikipedia.org/wiki/Chargeur_d'amor%C3%A7age"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Raspberry Pi a publié une préversion de la mise en veille en mémoire vive (suspend to RAM) pour le Raspberry Pi 5, un petit ordinateur bon marché, selon The Register et d'autres médias. La fonction marche aussi sur le Compute Module 5 et sur les ordinateurs-claviers Pi 500 et 500+.",
+      "La mise en veille en mémoire vive est un état de sommeil intermédiaire entre marche et arrêt. L'ordinateur coupe son processeur et d'autres composants mais garde sa mémoire alimentée. Les programmes ouverts sont ainsi conservés. Selon XDA Developers, un Pi en veille se réveille en 3 secondes environ, contre 25 secondes environ pour un démarrage complet.",
+      "Tim Gover, responsable de l'ingénierie logicielle chez Raspberry Pi, a dit à Hackster.io que l'entreprise avait mesuré une consommation de 230 à 370 mW en veille. Un stagiaire de Raspberry Pi, Peter Bailey, a vérifié que chaque pilote, le logiciel qui commande un composant matériel, savait gérer cet état.",
+      "La préversion ne fonctionne que sur la version 64 bits de Raspberry Pi OS, selon un site d'actualité consacré à Linux. Elle exige aussi une mise à jour du chargeur d'amorçage, le programme qui démarre l'ordinateur. Selon Tim Gover, cité par The Register, les modèles plus anciens n'ont pas le matériel nécessaire à cet état de sommeil profond."
+     ],
+     "problems": [],
+     "source": "abeb75da68dc",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50798046",
+   "id": 50798046,
+   "last_seen": 1796910278.5068517,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 34,
+   "summary": {
+    "article_type": "release",
+    "headline": "Raspberry Pi 5 gains a preview of suspend to RAM",
+    "links": [
+     {
+      "text": "Raspberry Pi 5",
+      "title": "Raspberry Pi",
+      "url": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+     },
+     {
+      "text": "driver",
+      "title": "Device driver",
+      "url": "https://en.wikipedia.org/wiki/Device_driver"
+     },
+     {
+      "text": "bootloader",
+      "title": "Bootloader",
+      "url": "https://en.wikipedia.org/wiki/Bootloader"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Raspberry Pi has released a preview of suspend to RAM for the Raspberry Pi 5, a small low-cost computer, The Register and other outlets reported. The feature also works on the Compute Module 5 and the Pi 500 and 500+ keyboard computers.",
+     "Suspend to RAM is a sleep state between on and off. The computer switches off its processor and other parts but keeps power to its memory, so open programs survive. According to XDA Developers, a suspended Pi wakes in about 3 seconds, against about 25 seconds for a full start.",
+     "Tim Gover, a software engineering manager at Raspberry Pi, told Hackster.io the company measured 230mW to 370mW in suspend. A Raspberry Pi intern, Peter Bailey, checked that each driver, the software that controls a piece of hardware, could handle it.",
+     "The preview runs only on the 64-bit Raspberry Pi OS, a Linux news site reported. It also needs an update to the bootloader, the program that starts the computer. Gover told The Register that older models lack the hardware for this deep sleep state."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "The Register",
+      "url": "https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242"
+     },
+     {
+      "label": "Hackster.io",
+      "url": "https://www.hackster.io/news/the-raspberry-pi-5-finally-gets-a-much-requested-power-saving-feature-suspend-to-ram-9525d6d58903"
+     },
+     {
+      "label": "XDA Developers",
+      "url": "https://www.xda-developers.com/suspend-to-ram-is-coming-to-raspberry-pi-boards-but-not-every-board-will-get-it/"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796665380,
+   "title": "Raspberry Pi 5 sees suspend to RAM support",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/"
+  },
   "50798828": {
    "article_status": "full",
    "best_rank": 9,
@@ -2678,7 +2776,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "aray07",
-   "comments": 2,
+   "comments": 3,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -2709,12 +2807,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50799357",
    "id": 50799357,
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 34,
+   "score": 49,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger argues common LSM tree designs break down when data is deleted",
@@ -3553,7 +3651,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "Aryon111",
-   "comments": 17,
+   "comments": 19,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -3585,12 +3683,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50804005",
    "id": 50804005,
    "image": "https://toaster.locust.lol/preview-sharks.jpg",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 104,
+   "score": 126,
    "summary": {
     "article_type": "other",
     "headline": "Toaster turns playing music into live Strudel code with visuals",
@@ -4334,7 +4432,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "LaurensBER",
-   "comments": 63,
+   "comments": 76,
    "discussion": {
     "additions": [
      "A commenter who says they work on Linux memory handling reports that a common memory breakdown in a popular chart does not add up, with an error near 2 GB. Another commenter reaches a similar conclusion, saying the numbers in standard tools are hard to reconcile.",
@@ -4432,12 +4530,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50807851",
    "id": 50807851,
    "image": "https://blog.bosscher.ch/nano.png",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 197,
+   "score": 225,
    "summary": {
     "article_type": "opinion",
     "headline": "Linux memory tools can stand in for costly RAM upgrades, blogger argues",
@@ -6601,6 +6699,72 @@
    ],
    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
   },
+  "50812380": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "NaOH",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un essai explique pourquoi les pages culinaires de Wikipédia sont minces et mal sourcées",
+     "links": [
+      {
+       "text": "éditathons",
+       "title": "Edit-a-thon",
+       "url": "https://fr.wikipedia.org/wiki/Edit-a-thon"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai publié par le magazine Kernel, Sophie Wu, doctorante à l'université Columbia, affirme que Wikipédia couvre mal l'alimentation parce que les savoirs culinaires sont depuis longtemps sous-estimés.",
+      "Selon Sophie Wu, les plats courants sont difficiles à sourcer. L'article anglais « Fried egg » (œuf au plat) ne cite presque aucune source, alors que Wikipédia exige que les affirmations s'appuient sur des sources publiées et fiables. Environ 1 000 pages figurent dans la catégorie « Food and drink stubs », réservée aux articles très courts, dont « Canned Beans » et « Corn Snack ».",
+      "Le contributeur Timothy Meeker raconte avoir inventé un nom anglais pour le « Rolled Flour Porridge », une bouillie originaire d'Afrique de l'Ouest et du Soudan du Sud. Il a fouillé des livres de pêche des XVIIIe et XIXe siècles pour écrire sur la langue de morue. « Personne ne veut écrire sur la bouillie », dit-il.",
+      "Roberta Wedge, qui organise des éditathons culinaires, des séances collectives de rédaction d'une journée, relie ce manque au profil des contributeurs. Neuf contributeurs sur dix sont des hommes. Wikipédia compte plus de vingt fois plus de pages militaires labellisées « Featured » que de pages culinaires. Sophie Wu note que les consultations ont baissé de 9 % depuis 2016, et les nouvelles inscriptions de plus d'un tiers."
+     ],
+     "problems": [],
+     "source": "2622204ce2e2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50812380",
+   "id": 50812380,
+   "image": "https://substackcdn.com/image/fetch/$s_!cQkr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4562!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdb4ee138-8b9b-420e-8d67-7c6c53545238_1200x1827.png",
+   "last_seen": 1796910278.5068517,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 16,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay examines why Wikipedia's food pages are thin and poorly sourced",
+    "links": [
+     {
+      "text": "edit-a-thons",
+      "title": "Edit-a-thon",
+      "url": "https://en.wikipedia.org/wiki/Edit-a-thon"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay for Kernel magazine, Columbia University PhD student Sophie Wu argues that Wikipedia covers food poorly because food knowledge has long been undervalued.",
+     "Wu writes that common dishes are hard to source. The English \"Fried egg\" article cites almost nothing, and Wikipedia requires claims to be backed by reliable published sources. About 1,000 pages sit in the \"Food and drink stubs\" category, for articles that are very short, including \"Canned Beans\" and \"Corn Snack\".",
+     "Editor Timothy Meeker describes inventing an English name for \"Rolled Flour Porridge\" from West Africa and South Sudan. He searched 18th- and 19th-century fishing books to write about cod tongue. \"No one wants to write about porridge,\" he says.",
+     "Roberta Wedge, who runs food edit-a-thons, day-long group editing sessions, links the gap to editor demographics. Nine in ten editors are male, and Wikipedia has more than twenty times as many military \"Featured\" pages as food ones. Wu notes that page views have fallen 9% since 2016 and new registrations by over a third."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796754841,
+   "title": "How to Cite a Fried Egg",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg"
+  },
   "50812735": {
    "article_status": "unavailable",
    "best_rank": 21,
@@ -7870,7 +8034,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "toomuchtodo",
-   "comments": 54,
+   "comments": 62,
    "discussion": {
     "additions": [
      "A commenter notes that Vevo was a joint venture of three major record companies, with Warner Music joining later. The commenter says they had long suspected a link to Sony.",
@@ -7947,12 +8111,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50817238",
    "id": 50817238,
    "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/vevo-is-done.jpg?crop=0px%2C77px%2C1800px%2C1015px&resize=1600%2C900",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 107,
+   "score": 146,
    "summary": {
     "article_type": "news",
     "headline": "Vevo will shut down, but its music videos stay on YouTube",
@@ -7981,18 +8145,18 @@
    "article_status": "unavailable",
    "best_rank": 21,
    "by": "colinprince",
-   "comments": 1,
+   "comments": 2,
    "fetch_attempts": 2,
    "fr": {},
    "hn_url": "https://news.ycombinator.com/item?id=50817298",
    "id": 50817298,
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "no_summary_reason": "Article not accessible (too little text on the page)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 5,
+   "score": 12,
    "time": 1796780509,
    "title": "Oranges (2002)",
    "topics": [
@@ -9708,7 +9872,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "goatley",
-   "comments": 182,
+   "comments": 185,
    "discussion": {
     "additions": [
      "A commenter says the project's own figures show only a small gain on a toy image task, about 3.5 percent over a standard training method.",
@@ -9797,12 +9961,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823377",
    "id": 50823377,
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 561,
+   "score": 570,
    "summary": {
     "article_type": "paper",
     "headline": "Weight Space Labs releases Theta, an AI model trained on AI models",
@@ -10325,7 +10489,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "charlieok",
-   "comments": 437,
+   "comments": 465,
    "discussion": {
     "additions": [
      "A commenter who says they work with cryptographers reports that those experts dismiss doubts about ML-KEM, the new key exchange method.",
@@ -10414,12 +10578,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50826306",
    "id": 50826306,
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 1129,
+   "score": 1185,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay urges companies to look past NSA advice on new encryption",
@@ -11045,7 +11209,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "vquemener",
-   "comments": 80,
+   "comments": 88,
    "discussion": {
     "additions": [
      "A commenter who says they build a native Mac app says GPUI's docs describe a bridge to macOS accessibility tools, but component authors still must handle focus and keyboard behavior.",
@@ -11148,12 +11312,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50827147",
    "id": 50827147,
    "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 257,
+   "score": 268,
    "summary": {
     "article_type": "release",
     "headline": "Zed moves its GPUI interface framework into its own repository",
@@ -11632,7 +11796,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "testemailfordg2",
-   "comments": 102,
+   "comments": 110,
    "discussion": {
     "additions": [
      "A commenter who says they work in .NET says the flaw is in the old Framework's runtime compilation pipeline, which turns code into running programs. Modern .NET Core and .NET 5 and later are not affected.",
@@ -11729,12 +11893,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50828804",
    "id": 50828804,
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 254,
+   "score": 281,
    "summary": {
     "article_type": "news",
     "headline": ".NET Framework flaw lets attackers take over IIS web servers",
@@ -12035,7 +12199,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "ceejayoz",
-   "comments": 300,
+   "comments": 310,
    "discussion": {
     "additions": [
      "A commenter says that the Oakland district hired Protect/ED, the company that sells the purifiers, to evaluate them. Another says the district's contract includes a payment tied to the study showing a positive result.",
@@ -12118,12 +12282,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50828982",
    "id": 50828982,
    "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 628,
+   "score": 659,
    "summary": {
     "article_type": "news",
     "headline": "Oakland schools with air purifiers saw less bacteria and fewer sick days",
@@ -12183,7 +12347,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "akka47",
-   "comments": 228,
+   "comments": 233,
    "discussion": {
     "additions": [
      "The author says he built Olo mainly for himself, and he uses AI coding agents to fix bugs and add features. He says it is his daily desktop.",
@@ -12279,12 +12443,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50829167",
    "id": 50829167,
    "image": "https://olo-desktop.com/assets/img/desktop-1280.webp",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 465,
+   "score": 494,
    "summary": {
     "article_type": "release",
     "headline": "Olo is a new BeOS-style Linux desktop built around coding agents",
@@ -12781,7 +12945,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "wondersky",
-   "comments": 77,
+   "comments": 80,
    "discussion": {
     "additions": [
      "Commenters say the flaw lets an attacker send specially built email headers that the device runs as the root administrator account, the highest level of control. Root means full control of the system.",
@@ -12847,12 +13011,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50831338",
    "id": 50831338,
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 187,
+   "score": 197,
    "summary": {
     "article_type": "news",
     "headline": "Cisco says attackers are exploiting flaw in its email security gateway",
@@ -12984,7 +13148,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "nixass",
-   "comments": 38,
+   "comments": 41,
    "discussion": {
     "additions": [
      "A commenter says the Beverly Hills High School site had a pump jack on campus, and that LA oil fields were common before the 1980s.",
@@ -13067,12 +13231,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831582",
    "id": 50831582,
    "image": "https://lamag.com/wp-content/uploads/2023/04/hiddenmain.jpg",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 88,
+   "score": 102,
    "summary": {
     "article_type": "news",
     "headline": "Los Angeles hides oil wells behind fake buildings and walls",
@@ -13386,7 +13550,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "wondersky",
-   "comments": 40,
+   "comments": 45,
    "discussion": {
     "additions": [
      "A commenter who says they have deployed many FortiManager systems says only a small share were properly isolated, mostly in heavily regulated fields like healthcare.",
@@ -13443,12 +13607,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50831882",
    "id": 50831882,
    "image": "https://filestore.fortinet.com/fortiguard/static/images/fortiguard-logo-dark-theme.svg?v=62181",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 189,
+   "score": 197,
    "summary": {
     "article_type": "news",
     "headline": "Fortinet says attackers are exploiting flaw in FortiManager management software",
@@ -13483,7 +13647,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "wondersky",
-   "comments": 143,
+   "comments": 161,
    "discussion": {
     "additions": [
      "A commenter who says they used to do EEG research on seizure detection says brain signals are noisy and models often fail on new data. They think large brain models could help them generalise.",
@@ -13576,12 +13740,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50832741",
    "id": 50832741,
    "image": "https://opengraph.githubassets.com/1/facebookresearch/universal-brain",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 250,
+   "score": 271,
    "summary": {
     "article_type": "release",
     "headline": "Meta releases one AI model for five kinds of brain recordings",
@@ -13750,29 +13914,25 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "jeswin",
-   "comments": 120,
+   "comments": 133,
    "discussion": {
     "additions": [
-     "A commenter who says they tested it reports that first boot is slow, but everyday speed is decent on a recent flagship phone. They add that older phones may struggle.",
-     "A commenter says the project's large storage need comes mostly from extracting firmware files and caching compiled binaries. They say the raw firmware archive can be deleted after installation.",
-     "Several commenters say the project builds on Apple's XNU kernel, the core code shared by its operating systems. They list earlier projects that ran Apple software on other hardware."
+     "A commenter who says they tested it on a recent Android phone reports slow first boot and some graphics glitches, but says it is usable.",
+     "A commenter notes that a similar approach has already been used to run Apple software on other devices, including Apple TV software on a Xiaomi TV box.",
+     "Several commenters say the project's readme admits it is a work in progress, though its gesture claims were not clear to some readers."
     ],
-    "comment_count": 43,
-    "comments_read": 24,
-    "disagreement": "One commenter argues that Android's back button is a better design than iOS's hidden edge swipes, which many users find hard to discover or reach.",
+    "comment_count": 133,
+    "comments_read": 50,
+    "disagreement": "A few commenters say the project is a useful demo and that running iOS software on Android has real uses, such as app testing. Others call it a proof of concept that should not be judged as a finished product.",
     "links": [
      {
-      "label": "Project that runs Apple's XNU kernel in Linux user space, cited as an earlier example",
+      "label": "Project running macOS in Linux user space, shared as an earlier example",
       "url": "https://github.com/AFK-surf/xnulinux"
-     },
-     {
-      "label": "Reddit community for running macOS on non-Apple computers",
-      "url": "https://www.reddit.com/r/hackintosh/"
      }
     ],
-    "main_view": "Most commenters say the project runs iOS on Android, but it is buggy. Swipe gestures, the camera and Wi-Fi reportedly fail, so they call it a demo rather than a usable system.",
+    "main_view": "Most commenters say the project boots iOS on Android but works poorly. Swipe gestures, the camera, and Wi-Fi often fail, and performance is usable only on fast phones.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -13780,25 +13940,21 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur qui dit l'avoir testé indique que le premier démarrage est lent. La vitesse au quotidien reste correcte sur un téléphone haut de gamme récent, ajoute-t-il, mais les modèles plus anciens risquent d'avoir du mal.",
-      "Selon un commentateur, l'espace de stockage important exigé par le projet sert surtout à extraire les fichiers du firmware et à garder en cache les programmes compilés. L'archive brute du firmware peut être supprimée après l'installation, dit-il.",
-      "Plusieurs commentateurs rappellent que le projet s'appuie sur XNU, le noyau d'Apple, c'est-à-dire le code central commun à ses systèmes d'exploitation. Ils citent des projets antérieurs qui faisaient tourner des logiciels Apple sur d'autres appareils."
+      "Un commentateur qui dit l'avoir testé sur un téléphone Android récent signale un premier démarrage lent et quelques défauts graphiques. Il le juge toutefois utilisable.",
+      "Un commentateur rappelle qu'une méthode similaire a déjà permis de faire tourner des logiciels Apple sur d'autres appareils, dont le logiciel de l'Apple TV sur un boîtier TV Xiaomi.",
+      "Plusieurs commentateurs notent que le fichier de présentation du projet reconnaît qu'il s'agit d'un travail en cours. Certains lecteurs ont toutefois trouvé peu claires ses affirmations sur les gestes."
      ],
-     "disagreement": "Un commentateur estime que le bouton retour d'Android est mieux conçu que les balayages depuis le bord de l'écran sur iOS. Selon lui, beaucoup d'utilisateurs ont du mal à les découvrir ou à les atteindre.",
+     "disagreement": "Quelques commentateurs jugent le projet utile comme démonstration. Faire tourner des logiciels iOS sur Android a selon eux des usages concrets, comme le test d'applications. D'autres y voient une preuve de concept qui ne doit pas être jugée comme un produit fini.",
      "links": [
       {
-       "label": "Projet qui fait tourner XNU, le noyau d'Apple, dans l'espace utilisateur de Linux, cité comme précédent",
+       "label": "Projet faisant tourner macOS dans l'espace utilisateur de Linux, cité comme exemple antérieur",
        "url": "https://github.com/AFK-surf/xnulinux"
-      },
-      {
-       "label": "Communauté Reddit consacrée à l'installation de macOS sur des ordinateurs non fabriqués par Apple",
-       "url": "https://www.reddit.com/r/hackintosh/"
       }
      ],
-     "main_view": "Selon la plupart des commentateurs, le projet fait bien tourner iOS sur Android, mais il reste instable. Les gestes de balayage, l'appareil photo et le Wi-Fi ne fonctionneraient pas. Ils y voient donc une démonstration plutôt qu'un système utilisable.",
+     "main_view": "Selon la plupart des commentateurs, le projet parvient à démarrer iOS sur Android mais fonctionne mal. Les gestes de balayage, l'appareil photo et le Wi-Fi échouent souvent. Les performances ne sont acceptables que sur des téléphones rapides.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "51db9fd06277",
+     "source": "702bd7c8d9c3",
      "unchecked": false
     },
     "summary": {
@@ -13840,12 +13996,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50833569",
    "id": 50833569,
    "image": "https://opengraph.githubassets.com/1/tiann/iDroid",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 321,
+   "score": 370,
    "summary": {
     "article_type": "release",
     "headline": "Open-source iDroid app runs unmodified iOS on Android phones",
@@ -14014,12 +14170,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50834275",
    "id": 50834275,
    "image": "https://opengraph.githubassets.com/1/apple-aiml-research/ml-simplefold",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 37,
+   "score": 52,
    "summary": {
     "article_type": "release",
     "headline": "Apple researchers release SimpleFold2, a model that predicts molecular structures",
@@ -14129,9 +14285,65 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "romania1",
-   "comments": 12,
+   "comments": 30,
+   "discussion": {
+    "additions": [
+     "A commenter says Google still supports controlling these devices through the Google Home app, so they are not end-of-life for that purpose.",
+     "A commenter who says they tried to free a Google Home Mini from Google's cloud with an AI model reports no success yet.",
+     "A commenter says the EU has right-to-repair rules, but they do not require manufacturers to hand over unlimited information."
+    ],
+    "comment_count": 30,
+    "comments_read": 28,
+    "disagreement": "One commenter says Claude has been reliable for debugging, and that the complaints about it are overstated. Another replies that it gives generic fixes unless fed the full logs and raw data.",
+    "links": [
+     {
+      "label": "Google support page on continued device control in the Google Home app",
+      "url": "https://support.google.com/googlehome/answer/7183148"
+     },
+     {
+      "label": "human.json protocol, a way to mark a website as human-written",
+      "url": "https://codeberg.org/robida/human.json"
+     },
+     {
+      "label": "Reddit post on running a voice assistant on older Amazon Echo Dot models",
+      "url": "https://www.reddit.com/r/homeautomation/comments/1v5zd07/echomuse_echo_dot_gen_2_voice_assistant/"
+     }
+    ],
+    "main_view": "Most commenters say the write-up reads like AI-generated text, and they wish the author had kept the raw details instead. Many still admire the hack itself, which turned six discarded Google WiFi devices into working access points for $7.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur indique que Google permet toujours de contrôler ces appareils avec l'application Google Home. Ils ne sont donc pas en fin de vie pour cet usage.",
+      "Un commentateur dit avoir tenté de libérer un Google Home Mini du cloud de Google à l'aide d'un modèle d'IA. Il n'y est pas encore parvenu, selon lui.",
+      "Un commentateur rappelle que l'Union européenne dispose de règles sur le droit à la réparation. Elles n'obligent toutefois pas les fabricants à fournir des informations sans limite."
+     ],
+     "disagreement": "Un commentateur affirme que Claude s'est montré fiable pour le débogage et que les critiques à son égard sont exagérées. Un autre lui répond que l'outil propose des corrections génériques s'il ne reçoit pas l'intégralité des journaux et des données brutes.",
+     "links": [
+      {
+       "label": "Page d'assistance de Google sur le contrôle des appareils dans l'application Google Home",
+       "url": "https://support.google.com/googlehome/answer/7183148"
+      },
+      {
+       "label": "Protocole human.json, un moyen d'indiquer qu'un site web a été écrit par un humain",
+       "url": "https://codeberg.org/robida/human.json"
+      },
+      {
+       "label": "Message sur Reddit sur l'utilisation d'un assistant vocal sur d'anciens modèles d'Amazon Echo Dot",
+       "url": "https://www.reddit.com/r/homeautomation/comments/1v5zd07/echomuse_echo_dot_gen_2_voice_assistant/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le compte rendu ressemble à un texte généré par une IA. Ils auraient préféré que l'auteur garde les détails bruts. Beaucoup saluent toutefois le bricolage lui-même, qui a transformé six appareils Google WiFi mis au rebut en points d'accès fonctionnels pour 7 dollars.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f442891e1faa",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un blogueur installe OpenWrt sur cinq routeurs Google WiFi verrouillés grâce à un câble",
      "links": [
@@ -14166,12 +14378,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835309",
    "id": 50835309,
    "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 40,
+   "score": 88,
    "summary": {
     "article_type": "tutorial",
     "headline": "Blogger installs OpenWrt on five locked Google WiFi routers with a $7 cable",
@@ -14218,7 +14430,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "mark_undoio",
-   "comments": 31,
+   "comments": 57,
    "discussion": {
     "additions": [
      "A commenter who says they run a bike shop in Bratislava says they returned two bikes stolen near Rotterdam to their owners, after the manufacturer named the original seller.",
@@ -14279,12 +14491,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835779",
    "id": 50835779,
    "image": "https://flit.bike/wp-content/uploads/2026/12/Folded-Sheffield-1024x696-1.jpg",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 35,
+   "score": 92,
    "summary": {
     "article_type": "other",
     "headline": "Ebike maker tricks buyer of stolen bike into returning it",
@@ -14313,7 +14525,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "walterbell",
-   "comments": 32,
+   "comments": 69,
    "discussion": {
     "additions": [
      "A commenter says mobile carriers can already cut mobile data for unpaid bills, and that blocking social apps over Wi-Fi would be a more effective lock.",
@@ -14388,12 +14600,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835942",
    "id": 50835942,
    "image": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-scaled.jpg",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 44,
+   "score": 111,
    "summary": {
     "article_type": "news",
     "headline": "Apple tests iPhone financing that lets lenders block apps after missed payments",
@@ -14428,7 +14640,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "tee-es-gee",
-   "comments": 1,
+   "comments": 11,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -14465,12 +14677,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50835970",
    "id": 50835970,
    "image": "https://clickhouse.com/_next/image?url=%2Fuploads%2FWhy_Postgres_synchronous_replication_doesn_t_have_to_cost_3x_e39a5dc1f2.png&w=1200&h=630&q=75",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 14,
+   "score": 40,
    "summary": {
     "article_type": "release",
     "headline": "ClickHouse offers zero-data-loss Postgres with one standby instead of two",
@@ -14516,7 +14728,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "janee",
-   "comments": 165,
+   "comments": 294,
    "discussion": {
     "additions": [
      "DNS is the system that turns website names into addresses. A commenter who says they know DNS well says country-specific blocking is hard to build because resolvers cannot reliably tell where a user is.",
@@ -14604,12 +14816,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836021",
    "id": 50836021,
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 258,
+   "score": 487,
    "summary": {
     "article_type": "news",
     "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
@@ -14651,9 +14863,65 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "qznc",
-   "comments": 6,
+   "comments": 149,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a similar service says donation income is unstable and tends to fade after launch.",
+     "Commenters say the platform requires users to verify identity with Denmark's digital ID or a video call, which they say should limit bots and fake accounts.",
+     "Another commenter says the article's claims about advertising-free status and data storage in Denmark are not confirmed, and that some data is processed by US and German services."
+    ],
+    "comment_count": 149,
+    "comments_read": 83,
+    "disagreement": "Several commenters doubt the nonprofit can pay its costs on donations over time. Others argue that government funding, such as a public broadcasting-style tax, would be a better model, though some reject that idea as a risk to privacy.",
+    "links": [
+     {
+      "label": "Theta source code on GitHub",
+      "url": "https://github.com/osogdata/theta"
+     },
+     {
+      "label": "Danish broadcaster DR report on the launch",
+      "url": "https://www.dr.dk/nyheder/indland/nyt-dansk-socialt-medie-ser-dagens-lys-det-er-et-demokratiprojekt"
+     },
+     {
+      "label": "Copenhagen Post article on the 86,000 sign-ups",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/"
+     }
+    ],
+    "main_view": "Most commenters say the sign-up figure is impressive but says little about whether the network will last. Many point to retention and the difficulty of moving existing groups off Facebook.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir créé un service similaire, affirme que les revenus issus des dons sont instables et tendent à s'épuiser après le lancement.",
+      "Selon des commentateurs, la plateforme exige que les utilisateurs vérifient leur identité avec l'identifiant numérique danois ou par appel vidéo. Cela devrait selon eux limiter les bots et les faux comptes.",
+      "Un autre commentateur affirme que les déclarations de l'article sur l'absence de publicité et le stockage des données au Danemark ne sont pas confirmées. Selon lui, une partie des données est traitée par des services américains et allemands."
+     ],
+     "disagreement": "Plusieurs commentateurs doutent que l'association puisse couvrir ses coûts grâce aux dons sur la durée. D'autres estiment qu'un financement public, par exemple une taxe sur le modèle de la redevance audiovisuelle, serait préférable. Certains rejettent cette idée, qu'ils jugent risquée pour la vie privée.",
+     "links": [
+      {
+       "label": "Code source de Theta sur GitHub",
+       "url": "https://github.com/osogdata/theta"
+      },
+      {
+       "label": "Reportage de la radio-télévision danoise DR sur le lancement",
+       "url": "https://www.dr.dk/nyheder/indland/nyt-dansk-socialt-medie-ser-dagens-lys-det-er-et-demokratiprojekt"
+      },
+      {
+       "label": "Article du Copenhagen Post sur les 86 000 inscriptions",
+       "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent le nombre d'inscriptions élevé, mais estiment qu'il en dit peu sur la survie du réseau. Beaucoup évoquent la fidélisation des utilisateurs et la difficulté de faire quitter Facebook aux groupes existants.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "af659e1e943e",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Une alternative danoise à Facebook atteint en deux jours son objectif de deux ans",
      "links": [
@@ -14683,12 +14951,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836606",
    "id": 50836606,
    "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
-   "last_seen": 1796903064.8328989,
+   "last_seen": 1796910278.5068517,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 47,
+   "score": 302,
    "summary": {
     "article_type": "news",
     "headline": "Danish nonprofit Facebook alternative passes two-year user goal in two days",
@@ -14723,6 +14991,366 @@
     "business"
    ],
    "url": "https://maccus.fr/en/theta-danish-social-network/"
+  },
+  "50837118": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "hyperknot",
+   "comments": 104,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked at a federal bank says money goes missing there too, mostly through honest mistakes, and accountants rarely check the underlying numbers.",
+     "Commenters note that the books could balance perfectly even with the error, because the $1,000 fee and $60 payment together equal the $1,060 received.",
+     "One commenter says a GitHub support ticket they opened was closed twice by automatic inactivity rules, and their billing problem remained unresolved."
+    ],
+    "comment_count": 104,
+    "comments_read": 81,
+    "disagreement": "One commenter argues that donors cannot check how the money was split, so asking them to dispute the charges would hurt them. Another replies that the donor screenshots in the post show the split, so donors can see it.",
+    "links": [
+     {
+      "label": "Related bug report from December 2024, posted in GitHub's community forum",
+      "url": "https://github.com/orgs/community/discussions/146835"
+     },
+     {
+      "label": "Ars Technica article on a 2021 Citibank error that cost the bank $500 million",
+      "url": "https://arstechnica.com/tech-policy/2021/02/citibank-just-got-a-500-million-lesson-in-the-importance-of-ui-design/"
+     }
+    ],
+    "main_view": "Most commenters say the fee error is serious and should be fixed and repaid, with several calling it possible fraud. Many doubt it went unnoticed for years and suspect it affected only some accounts or regions.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé dans une banque fédérale, affirme que de l'argent y disparaît aussi, surtout à cause d'erreurs de bonne foi, et que les comptables vérifient rarement les chiffres de base.",
+      "Des commentateurs soulignent que les comptes pouvaient être parfaitement équilibrés malgré l'erreur. Les frais de 1 000 dollars et le paiement de 60 dollars font en effet ensemble les 1 060 dollars reçus.",
+      "Un commentateur raconte qu'un ticket ouvert auprès du support de GitHub a été fermé deux fois par des règles automatiques d'inactivité. Son problème de facturation n'a pas été résolu."
+     ],
+     "disagreement": "Un commentateur estime que les donateurs ne peuvent pas vérifier la répartition de l'argent. Leur demander de contester les prélèvements leur nuirait donc. Un autre répond que les captures d'écran de donateurs publiées dans le message montrent cette répartition, et que les donateurs peuvent donc la voir.",
+     "links": [
+      {
+       "label": "Signalement d'un bug similaire publié en décembre 2024 sur le forum communautaire de GitHub",
+       "url": "https://github.com/orgs/community/discussions/146835"
+      },
+      {
+       "label": "Article d'Ars Technica sur une erreur de Citibank en 2021 qui a coûté 500 millions de dollars à la banque",
+       "url": "https://arstechnica.com/tech-policy/2021/02/citibank-just-got-a-500-million-lesson-in-the-importance-of-ui-design/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent l'erreur de frais grave. Selon eux, elle doit être corrigée et les sommes remboursées. Plusieurs y voient une possible fraude. Beaucoup doutent qu'elle soit passée inaperçue pendant des années et soupçonnent qu'elle n'ait touché que certains comptes ou certaines régions.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "375e36b94d59",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur accuse GitHub Sponsors d'avoir gardé des dons ponctuels comme frais",
+     "links": [
+      {
+       "text": "GitHub Sponsors",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur d'OpenFreeMap, un service gratuit d'hébergement de cartes, affirme que GitHub Sponsors a conservé les dons ponctuels du projet au titre de frais pendant environ deux ans.",
+      "Selon le billet, GitHub semble avoir inversé le don et les frais. Pour un don de 1 000 dollars d'une organisation, le donateur a été débité de 1 060 dollars, mais le projet n'a reçu que 60 dollars, soit les frais de 6 %. Les dons de particuliers, qui ne sont soumis à aucun frais, ont rapporté 0 dollar. L'auteur estime que le projet aurait dû recevoir plus de 4 200 dollars de la part de particuliers.",
+      "Il affirme que GitHub a conservé environ 5 400 dollars au total, depuis le premier parrainage ponctuel en septembre 2024. Un reçu partagé par un donateur particulier indiquait un montant de parrainage de 0,00 dollar et des frais de 200,00 dollars.",
+      "L'auteur a ouvert une demande d'assistance. Il invite les autres développeurs à comparer leur fil d'activité avec l'export de leurs transactions. Il demande aussi aux donateurs de privilégier les parrainages mensuels jusqu'à la résolution du problème. Les parrainages mensuels d'OpenFreeMap s'élèvent à environ 1 100 euros."
+     ],
+     "problems": [],
+     "source": "d25cd42e33c9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50837118",
+   "id": 50837118,
+   "image": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
+   "last_seen": 1796910278.5068517,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 679,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer says GitHub Sponsors kept one-time donations as fees",
+    "links": [
+     {
+      "text": "GitHub Sponsors",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the developer of OpenFreeMap, a free map hosting service, says GitHub Sponsors has kept the project's one-time donations as fees for about two years.",
+     "According to the post, GitHub appears to have swapped the donation and the fee. For a $1,000 donation from an organization, the sponsor was charged $1,060, but the project received only $60, the 6% fee. Personal donations, which carry no fee, paid out $0. The author says the project should have received over $4,200 from personal donors.",
+     "He says GitHub kept about $5,400 in total, starting with the first one-time sponsorship in September 2024. A receipt shared by one personal donor listed a sponsorship amount of $0.00 and fees of $200.00.",
+     "The author has filed a support ticket. He asks other developers to compare their activity feed with their transaction export. He also asks donors to use monthly sponsorships until the problem is fixed. OpenFreeMap's monthly sponsorships total about 1,100 euros."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796904695,
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "topics": [
+    "business",
+    "programming"
+   ],
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+  },
+  "50837317": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "ingve",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Une société de sécurité signale des failles non corrigées dans orjson, une bibliothèque Python",
+     "links": [
+      {
+       "text": "JSON",
+       "title": "JavaScript Object Notation",
+       "url": "https://fr.wikipedia.org/wiki/JavaScript_Object_Notation"
+      },
+      {
+       "text": "Python",
+       "title": "Python (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Python_(langage)"
+      },
+      {
+       "text": "cache",
+       "title": "Mémoire cache",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_cache"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Trail of Bits, une société de recherche en sécurité, affirme que des failles non corrigées dans orjson, une bibliothèque Python très utilisée, permettent à des attaquants d'exécuter leur propre code sur les systèmes touchés. OpenAI a découvert ces failles de son côté. Les deux équipes ont réussi à exécuter du code lors de tests.",
+      "Orjson lit et écrit du JSON, un format texte courant pour échanger des données entre programmes. Selon la société, environ 3 000 paquets en dépendent directement et 17 000 indirectement. L'une des failles permet d'empoisonner un cache et de falsifier des données, comme un jeton de connexion d'administrateur.",
+      "Selon la société, le mainteneur n'a ni accusé réception des signalements ni corrigé les failles. Trail of Bits, OpenAI, le CERT et la Python Software Foundation l'ont pourtant contacté à plusieurs reprises depuis le 6 août 2026. Le mainteneur a publié deux nouvelles versions sans correctif.",
+      "Les versions touchées vont au moins de la 3.10.6 à la plus récente, la 3.13.0. Trail of Bits conseille de passer au module json intégré à Python ou à pydantic_core. La société a aussi publié meteorjson, une copie corrigée temporaire, qu'elle maintiendra jusqu'au 31 mai 2027."
+     ],
+     "problems": [],
+     "source": "33798f9714fd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50837317",
+   "id": 50837317,
+   "image": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png",
+   "last_seen": 1796910278.5068517,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 7,
+   "summary": {
+    "article_type": "news",
+    "headline": "Security firm reports unpatched flaws in popular Python library orjson",
+    "links": [
+     {
+      "text": "JSON",
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON"
+     },
+     {
+      "text": "Python",
+      "title": "Python (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+     },
+     {
+      "text": "cache",
+      "title": "Cache (computing)",
+      "url": "https://en.wikipedia.org/wiki/Cache_(computing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Trail of Bits, a security research firm, says unpatched flaws in orjson, a widely used Python library, can let attackers run their own code on affected systems. OpenAI found the flaws independently, and both teams demonstrated code execution in tests.",
+     "Orjson reads and writes JSON, a common text format for exchanging data between programs. According to the firm, about 3,000 packages depend on it directly and 17,000 indirectly. One flaw lets attackers poison a cache and forge data, such as an administrator login token.",
+     "The firm says the maintainer did not acknowledge or fix the reports despite repeated contact from Trail of Bits, OpenAI, CERT and the Python Software Foundation since August 6, 2026. The maintainer shipped two new releases without fixes.",
+     "Affected versions run from at least 3.10.6 to the latest, 3.13.0. Trail of Bits advises switching to Python's built-in json module or pydantic_core. It has also released meteorjson, a temporary fixed copy, which it will maintain until May 31, 2027."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796905936,
+   "title": "Unpatched Critical Vulnerabilities in Orjson",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+  },
+  "50837498": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "sph",
+   "comments": 3,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur de jeux vidéo explique comment programmer des voitures crédibles",
+     "links": [
+      {
+       "text": "couple",
+       "title": "Moment d'une force",
+       "url": "https://fr.wikipedia.org/wiki/Moment_d'une_force"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un article tiré d'une conférence donnée le 13 juillet 2025 à la Better Software Conference, le développeur de jeux vidéo Wassim explique comment simuler des voitures dans les jeux vidéo. Selon lui, les jeux sont des expériences, pas des moteurs physiques. Les développeurs doivent d'abord décider des sensations de conduite recherchées.",
+      "Son premier jeu, AV Racer, reposait sur des raccourcis ajustés plutôt que sur une physique réelle. Cela fonctionnait, dit-il, mais le système cédait dans les situations inhabituelles. Il a donc étudié la dynamique réelle des véhicules pour son moteur suivant.",
+      "Il divise une voiture en trois parties : le moteur et la boîte de vitesses, les pneus, et le châssis, le corps rigide qui se déplace. Le moteur est modélisé par une courbe qui donne le couple, ou force de rotation, à chaque régime. Le régime du moteur et la vitesse des roues tendent sans cesse l'un vers l'autre pour s'équilibrer.",
+      "Selon lui, les pneus sont l'élément le plus important. Leur adhérence dépend du taux de glissement et de l'angle de dérive. Il les convertit en forces grâce à la « Magic Formula » de Pacejka, une équation d'adhérence des pneus. Il limite ensuite les forces combinées avec un cercle de friction, un plafond d'adhérence totale."
+     ],
+     "problems": [],
+     "source": "694063317ab3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50837498",
+   "id": 50837498,
+   "image": "https://wassimulator.com/media/legacy/bsc_talk_splash.jpg",
+   "last_seen": 1796910278.5068517,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 27,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Game developer explains how to program believable cars in video games",
+    "links": [
+     {
+      "text": "torque",
+      "title": "Torque",
+      "url": "https://en.wikipedia.org/wiki/Torque"
+     },
+     {
+      "text": "slip angle",
+      "title": "Slip angle",
+      "url": "https://en.wikipedia.org/wiki/Slip_angle"
+     },
+     {
+      "text": "Pacejka \"Magic Formula\"",
+      "title": "Hans B. Pacejka",
+      "url": "https://en.wikipedia.org/wiki/Hans_B._Pacejka"
+     },
+     {
+      "text": "friction circle",
+      "title": "Circle of forces",
+      "url": "https://en.wikipedia.org/wiki/Circle_of_forces"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an article based on a talk at the Better Software Conference on July 13, 2025, game developer Wassim explains how to simulate cars in video games. He argues that games are experiences, not physics engines, and that developers should first decide what driving should feel like.",
+     "His first game, AV Racer, used tuned shortcuts rather than real physics. He says it worked but broke in unusual situations, so he studied real vehicle dynamics for his next engine.",
+     "He splits a car into three parts: the engine and gearbox, the tires, and the chassis, the rigid body that moves. The engine is modeled as a curve giving torque, or turning force, at each engine speed. Engine speed and wheel speed constantly pull each other toward balance.",
+     "He calls the tires the most important part. Their grip depends on slip ratio and slip angle, which he converts into forces using the Pacejka \"Magic Formula\", a tire grip equation. He then limits the combined forces with a friction circle, a cap on total grip."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796906931,
+   "title": "Programming Vehicles in Games",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://wassimulator.com/blog/programming-vehicles-in-games"
+  },
+  "50837516": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "theanonymousone",
+   "comments": 17,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "L'équipe Qwen crée une IA qui produit images, texte et son en code",
+     "links": [
+      {
+       "text": "SVG",
+       "title": "Scalable Vector Graphics",
+       "url": "https://fr.wikipedia.org/wiki/Scalable_Vector_Graphics"
+      },
+      {
+       "text": "transformée en cosinus discrète modifiée",
+       "title": "Modified discrete cosine transform",
+       "url": "https://en.wikipedia.org/wiki/Modified_discrete_cosine_transform"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs de l'équipe Qwen d'Alibaba ont publié Qwen-SVG, un modèle d'IA qui génère images, vidéos, texte et audio sous un seul type de code. Le résultat est au format SVG, un format texte que les navigateurs utilisent pour dessiner des graphismes.",
+      "Selon les auteurs, les modèles d'IA stockent d'ordinaire images et sons sous des formes internes cachées, difficiles à interpréter. Tout écrire sous forme de code rend le résultat lisible et modifiable, disent-ils. Les images sont construites à partir de formes et de dégradés de couleurs. La vidéo naît de mouvements minutés de ces formes. Le texte est soit composé typographiquement, soit tracé trait par trait comme une calligraphie.",
+      "Le son est stocké sous forme de listes de nombres décrivant des fréquences sur de courtes tranches de temps qui se chevauchent. Ce codage repose sur la transformée en cosinus discrète modifiée, une technique utilisée dans la compression audio. Un petit programme JavaScript reconstitue le son. Dans un exemple, 107 lignes de code reconstruisent 73 168 échantillons audio.",
+      "Selon l'équipe, les limites du format SVG empêchent encore le modèle de saisir toute la complexité du monde réel."
+     ],
+     "problems": [],
+     "source": "91d75d55fac5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50837516",
+   "id": 50837516,
+   "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
+   "last_seen": 1796910278.5068517,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 83,
+   "summary": {
+    "article_type": "release",
+    "headline": "Qwen team builds AI that makes images, text and sound as code",
+    "links": [
+     {
+      "text": "SVG",
+      "title": "SVG",
+      "url": "https://en.wikipedia.org/wiki/SVG"
+     },
+     {
+      "text": "modified discrete cosine transform",
+      "title": "Modified discrete cosine transform",
+      "url": "https://en.wikipedia.org/wiki/Modified_discrete_cosine_transform"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers on Alibaba's Qwen team have released Qwen-SVG, an AI model that generates images, video, text and audio as a single type of code. The output is SVG, a text-based format browsers use to draw graphics.",
+     "The authors argue that AI models usually store pictures and sound in hidden internal forms that are hard to interpret. Writing everything as code makes the output readable and editable, they say. Images are built from shapes and color gradients, and video comes from timed movements of those shapes. Text is either typeset or drawn stroke by stroke as calligraphy.",
+     "Sound is stored as lists of numbers describing frequencies over short, overlapping slices of time. The encoding is based on the modified discrete cosine transform, a technique used in audio compression. A small JavaScript program rebuilds the sound. In one example, 107 lines of code reconstruct 73,168 audio samples.",
+     "The team says the limits of SVG mean the model cannot yet capture the full complexity of the real world."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796907021,
+   "title": "Qwen-SVG",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://github.com/QwenLM/Qwen-SVG"
   }
  },
  "today": {
