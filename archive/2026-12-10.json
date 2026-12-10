@@ -668,7 +668,7 @@
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "ishikawa",
-   "comments": 93,
+   "comments": 96,
    "discussion": {
     "additions": [
      "A commenter who says they measured their own Pi 5 found 150 mW in suspend. They say results vary between chips, and that newer chip revisions may differ.",
@@ -759,7 +759,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50798046",
    "id": 50798046,
-   "score": 233,
+   "score": 240,
    "summary": {
     "article_type": "release",
     "headline": "Raspberry Pi 5 gains a preview of suspend to RAM",
@@ -1018,7 +1018,7 @@
    "article_status": "unavailable",
    "best_rank": 24,
    "by": "elsewhen",
-   "comments": 6,
+   "comments": 7,
    "fr": {
     "summary": {
      "headline": "Dans le jeu de la vie, le motif « die hard » disparaît en 130 étapes",
@@ -1053,7 +1053,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50803561",
    "id": 50803561,
-   "score": 27,
+   "score": 32,
    "summary": {
     "article_type": "other",
     "headline": "Seven-cell \"die hard\" pattern in Game of Life vanishes after 130 steps",
@@ -1612,7 +1612,7 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "mzajc",
-   "comments": 28,
+   "comments": 29,
    "discussion": {
     "additions": [
      "A commenter who says they have run OpenWrt for years notes that the software often lacks support for newer routers. That commenter says Asus support has been spotty, partly because of closed-source Broadcom chip parts.",
@@ -1670,7 +1670,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50814585",
    "id": 50814585,
-   "score": 107,
+   "score": 111,
    "summary": {
     "article_type": "release",
     "headline": "OpenWrt shortens security support for its stable releases",
@@ -1824,7 +1824,7 @@
    "article_status": "full",
    "best_rank": 18,
    "by": "zdw",
-   "comments": 0,
+   "comments": 1,
    "fr": {
     "summary": {
      "headline": "Un programmeur mesure le fonctionnement réel des demandes de transfert de la puce RP2350",
@@ -1859,7 +1859,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50818409",
    "id": 50818409,
-   "score": 21,
+   "score": 23,
    "summary": {
     "article_type": "opinion",
     "headline": "Programmer measures how RP2350 chip's data transfer requests really work",
@@ -2029,7 +2029,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "mooreds",
-   "comments": 95,
+   "comments": 98,
    "discussion": {
     "additions": [
      "A commenter explains that the ending of a generic name shows the drug type. For example, names ending in -mab are monoclonal antibodies, and names ending in -pril are ACE inhibitors.",
@@ -2105,7 +2105,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50821619",
    "id": 50821619,
    "image": "https://ca-times.brightspotcdn.com/dims4/default/5688b60/2147483647/strip/true/crop/2700x1418+0+191/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd9%2Fb4%2F460a388f4ad295c6993fe1f6c0c4%2Fla-fi-generic-drugs-1.jpg",
-   "score": 221,
+   "score": 229,
    "summary": {
     "article_type": "news",
     "headline": "Two women in Chicago name most new generic drugs",
@@ -2592,6 +2592,83 @@
     "programming"
    ],
    "url": "https://swiftcrossui.dev"
+  },
+  "50823234": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "gjvc",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie Romacs, une version d'Emacs réécrite en Rust et multithread",
+     "links": [
+      {
+       "text": "Emacs",
+       "title": "Emacs",
+       "url": "https://fr.wikipedia.org/wiki/Emacs"
+      },
+      {
+       "text": "Rust, un langage de programmation conçu pour éviter les erreurs de mémoire",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "Emacs Lisp",
+       "title": "Emacs Lisp",
+       "url": "https://fr.wikipedia.org/wiki/Emacs_Lisp"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur qui signe Thanos Apollo a publié Romacs 0.1.0, une reconstruction de l'éditeur de texte Emacs en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Dans un billet de blog, il explique que GNU Emacs ne suivait plus sa charge de travail. Selon lui, l'affichage, le nettoyage de la mémoire et le code Lisp y tournent tous sur un seul fil d'exécution.",
+      "Romacs confie à Rust les tâches fréquentes, comme la saisie, l'analyse du texte et l'affichage. Il conserve Emacs Lisp, le langage qui sert à personnaliser Emacs, pour les commandes et les réglages. Les travaux lourds tournent dans des processus séparés. Selon l'auteur, une tâche de vérification syntaxique sur un fichier de 40 000 lignes est passée de 108 millisecondes à 594 microsecondes, soit 181 fois plus vite.",
+      "L'éditeur intègre un navigateur web, un lecteur PDF, un terminal, un client de messagerie et des outils pour faire tourner des agents de programmation à base d'IA, comme Claude Code et Codex. Il abandonne plus de 600 000 lignes d'ancien code Lisp et ne fonctionne que sous Linux. L'auteur reconnaît que GNU Emacs reste environ trois fois plus rapide sur les boucles serrées en Lisp pur."
+     ],
+     "problems": [],
+     "source": "6689b441d5be",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50823234",
+   "id": 50823234,
+   "score": 23,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Romacs, a Rust rebuild of Emacs that uses multiple threads",
+    "links": [
+     {
+      "text": "Emacs",
+      "title": "Emacs",
+      "url": "https://en.wikipedia.org/wiki/Emacs"
+     },
+     {
+      "text": "Rust, a programming language designed to prevent memory bugs",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "Emacs Lisp",
+      "title": "Emacs Lisp",
+      "url": "https://en.wikipedia.org/wiki/Emacs_Lisp"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer who writes as Thanos Apollo has released Romacs 0.1.0, a rebuild of the Emacs text editor in Rust, a programming language designed to prevent memory bugs. In a blog post, he says GNU Emacs could not keep up with his workload because its display, memory cleanup and Lisp code all run on one thread.",
+     "Romacs moves frequent work such as typing, parsing and drawing into Rust and keeps Emacs Lisp, the language used to customize Emacs, for commands and settings. Heavy jobs run in separate worker processes. The author reports that one syntax-checking task on a 40,000-line file fell from 108 milliseconds to 594 microseconds, 181 times faster.",
+     "The editor bundles a web browser, PDF reader, terminal, mail client and tools for running AI coding agents such as Claude Code and Codex. It drops over 600,000 lines of old Lisp and runs only on Linux. The author says GNU Emacs remains about three times faster on tight pure-Lisp loops."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796827734,
+   "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://thanosapollo.org/posts/romacs-intro/"
   },
   "50823377": {
    "article_status": "full",
@@ -6565,7 +6642,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "janee",
-   "comments": 637,
+   "comments": 647,
    "discussion": {
     "additions": [
      "A commenter who says they have worked on DNS systems says country-specific blocking is harder to build than Cloudflare's withdrawal, and argues it cannot be done cleanly.",
@@ -6652,7 +6729,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836021",
    "id": 50836021,
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-   "score": 1041,
+   "score": 1060,
    "summary": {
     "article_type": "news",
     "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
@@ -6821,7 +6898,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "hyperknot",
-   "comments": 775,
+   "comments": 779,
    "discussion": {
     "additions": [
      "A commenter who says they have worked in financial systems says accounting reports usually record totals from the app, not each transaction, so they would balance even if the split was wrong.",
@@ -6905,7 +6982,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837118",
    "id": 50837118,
    "image": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
-   "score": 2816,
+   "score": 2852,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer says GitHub Sponsors kept one-time donations as fees",
@@ -7079,7 +7156,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "sph",
-   "comments": 42,
+   "comments": 45,
    "discussion": {
     "additions": [
      "A commenter who says they helped test Art of Rally says the game passes gamepad input to a controller that holds the car's slip angle steady. They say this is their own guess and not confirmed by the developer.",
@@ -7145,7 +7222,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837498",
    "id": 50837498,
    "image": "https://wassimulator.com/media/legacy/bsc_talk_splash.jpg",
-   "score": 154,
+   "score": 168,
    "summary": {
     "article_type": "tutorial",
     "headline": "Game developer explains how to program believable cars in video games",
@@ -7195,7 +7272,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "theanonymousone",
-   "comments": 82,
+   "comments": 86,
    "discussion": {
     "additions": [
      "A commenter who says they tested the model reports that its SVG output is coherent, and that it is easier to hand-edit than the output of image models.",
@@ -7282,7 +7359,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "id": 50837516,
    "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
-   "score": 599,
+   "score": 613,
    "summary": {
     "article_type": "release",
     "headline": "Qwen team builds AI that makes images, text and sound as code",
@@ -7358,7 +7435,7 @@
    "id": 50838361,
    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
    "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 251,
+   "score": 257,
    "time": 1796911456,
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "topics": [
@@ -7810,7 +7887,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "acossta",
-   "comments": 206,
+   "comments": 215,
    "discussion": {
     "additions": [
      "A commenter says open models such as Parakeet and Cohere 2 can be used for streaming with some setup. Streaming means text appears while the speaker is still talking.",
@@ -7892,7 +7969,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50841026",
    "id": 50841026,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "score": 353,
+   "score": 376,
    "summary": {
     "article_type": "release",
     "headline": "Google releases two Gemini speech transcription models",
@@ -7925,9 +8002,9 @@
   },
   "50842022": {
    "article_status": "full",
-   "best_rank": 20,
+   "best_rank": 19,
    "by": "anigbrowl",
-   "comments": 242,
+   "comments": 258,
    "discussion": {
     "additions": [
      "A commenter who says they once worked with a firm that buys medical clinics says most deals happen because older owners are retiring. Younger vets often cannot afford to buy them.",
@@ -8006,7 +8083,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842022",
    "id": 50842022,
    "image": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Francis-Wong-Pluto-scaled.jpg",
-   "score": 293,
+   "score": 333,
    "summary": {
     "article_type": "news",
     "headline": "Berkeley pet owners and vets say private equity has hurt animal care",
@@ -8044,9 +8121,9 @@
   },
   "50842081": {
    "article_status": "full",
-   "best_rank": 9,
+   "best_rank": 6,
    "by": "frownyface",
-   "comments": 28,
+   "comments": 33,
    "discussion": {
     "additions": [
      "One commenter says the interface was built with an AI coding assistant, and that the look relies on fonts the commenter calls typical of AI-made designs.",
@@ -8127,7 +8204,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842081",
    "id": 50842081,
    "image": "https://www.ff.bio/eva-ui/og/home.jpg",
-   "score": 98,
+   "score": 154,
    "summary": {
     "article_type": "release",
     "headline": "Evangelion UI offers 41 interface components styled after the anime",
@@ -8171,7 +8248,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "ChrisArchitect",
-   "comments": 22,
+   "comments": 23,
    "discussion": {
     "additions": [
      "A commenter notes that contrast-color is already Baseline, meaning it works across major browsers, so it need not wait years.",
@@ -8250,7 +8327,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842243",
    "id": 50842243,
    "image": "https://developer.chrome.com/static/blog/css-wrapped-2026/image/cover.jpg",
-   "score": 55,
+   "score": 59,
    "summary": {
     "article_type": "release",
     "headline": "Google's Chrome team lists 33 new web features added in 2026",
@@ -8445,7 +8522,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "u1hcw9nx",
-   "comments": 129,
+   "comments": 138,
    "discussion": {
     "additions": [
      "A commenter who says they have worked at a large technology company says engineers knew about the debt but management kept it low on the priority list.",
@@ -8528,7 +8605,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50842801",
    "id": 50842801,
-   "score": 153,
+   "score": 175,
    "summary": {
     "article_type": "opinion",
     "headline": "Spafford says AI-found software flaws reveal decades of deliberate neglect",
@@ -8573,7 +8650,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "shorez",
-   "comments": 7,
+   "comments": 9,
    "fr": {
     "summary": {
      "headline": "Grafana Labs publie deux modèles d'IA pour surveiller les systèmes et évaluer les agents",
@@ -8611,7 +8688,7 @@
    "image": "https://a-us.storyblok.com/f/1022730/1200x630/62a8514d48/default-og.png/m/1200x630/filters:format(jpeg):quality(80)/",
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210205306/https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-   "score": 109,
+   "score": 126,
    "summary": {
     "article_type": "release",
     "headline": "Grafana Labs releases AI models for monitoring systems and checking AI agents",
@@ -8655,7 +8732,7 @@
    "article_status": "full",
    "best_rank": 14,
    "by": "wondersky",
-   "comments": 9,
+   "comments": 10,
    "fr": {
     "summary": {
      "headline": "Zyphra publie un modèle d'IA ouvert qui rédige puis vérifie son propre texte",
@@ -8686,7 +8763,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843159",
    "id": 50843159,
    "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop",
-   "score": 49,
+   "score": 62,
    "summary": {
     "article_type": "release",
     "headline": "Zyphra releases open AI model that drafts and checks its own text",
@@ -8725,7 +8802,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "stackbutterflow",
-   "comments": 31,
+   "comments": 39,
    "discussion": {
     "additions": [
      "A commenter who says they visited Italy describes seeing famous works on screens first, then in person, and says the scale and brush strokes were the main difference.",
@@ -8796,7 +8873,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843169",
    "id": 50843169,
    "image": "https://tourreilles.com/_astro/pourquoi-un-site-web-d-artiste-couverture._ophuP4N_Z1ocmSx.jpg",
-   "score": 50,
+   "score": 59,
    "summary": {
     "article_type": "opinion",
     "headline": "Ballpoint artist rebuilds website to show drawings at true size",
@@ -8835,7 +8912,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "lisper",
-   "comments": 240,
+   "comments": 267,
    "discussion": {
     "additions": [
      "A commenter says they once found a bag with $40,000 in a returned rental car and had a police call afterward, though they kept no money.",
@@ -8903,7 +8980,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE5DJHfRqMiRDl_HAOmPxExHSpJPCMSRB5rDl2xcUaLRmfNfVlJ0xPeZvHbtmE7_HJ6ZTvmKzlZfA679h2nZkVu1Z22TRIIoQbGWOjawKWT_Wye1EI7ZNfQ5lWMQXjfqLSbQqusctGB5UfMvnYNyZlg0CdpCUIWjER071DxWRSrV9tRAyt3cSV/w1200-h630-p-k-no-nu/4.jpeg",
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210203614/http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-   "score": 491,
+   "score": 509,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger says Avis billed him $18,970 after rental car broke down",
@@ -8937,7 +9014,7 @@
    "article_status": "unavailable",
    "best_rank": 19,
    "by": "throwaway2037",
-   "comments": 26,
+   "comments": 36,
    "discussion": {
     "additions": [
      "A commenter who says they are an engineer finds it surprising that these engines cost about as much to run as a diesel engine for ground use. Weight does not matter for that use.",
@@ -9001,7 +9078,7 @@
    "id": 50843262,
    "image": "https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
    "no_summary_reason": "Article not accessible (video)",
-   "score": 40,
+   "score": 46,
    "time": 1796931961,
    "title": "How Boom Supersonic is building a jet engine from scratch [video]",
    "topics": [
@@ -9013,7 +9090,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "nick007",
-   "comments": 85,
+   "comments": 101,
    "discussion": {
     "additions": [
      "A commenter who says they once did \"hearts and minds\" work on 4chan says their team used the term \"weaponized autism\" for that kind of campaign.",
@@ -9063,7 +9140,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843521",
    "id": 50843521,
    "image": "https://nickalexander.org/assets/images/og/attention.jpg",
-   "score": 194,
+   "score": 235,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist argues smartphones have eroded the focused attention behind human achievement",
@@ -9091,7 +9168,7 @@
    "article_status": "unavailable",
    "best_rank": 10,
    "by": "NaOH",
-   "comments": 29,
+   "comments": 38,
    "discussion": {
     "additions": [
      "A commenter who says they have eaten at the restaurant in Cologne reports a warm evening and a chance meeting with other diners.",
@@ -9155,7 +9232,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50843600",
    "id": 50843600,
-   "score": 59,
+   "score": 75,
    "summary": {
     "article_type": "news",
     "headline": "Cologne restaurant hires grandmothers to cook traditional German meals",
@@ -9191,7 +9268,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "blacksqr",
-   "comments": 16,
+   "comments": 18,
    "fr": {
     "summary": {
      "headline": "MyTcl 2.0.0, un outil de développement commercial pour Tcl/Tk",
@@ -9231,7 +9308,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50843623",
    "id": 50843623,
-   "score": 69,
+   "score": 76,
    "summary": {
     "article_type": "release",
     "headline": "MyTcl 2.0.0 offers a commercial development tool for Tcl/Tk",
@@ -9280,7 +9357,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "gwehrli",
-   "comments": 146,
+   "comments": 182,
    "discussion": {
     "additions": [
      "A commenter says the instructions point to gitlab.com even for self-hosted GitLab users, which they see as a clear mistake.",
@@ -9377,7 +9454,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843712",
    "id": 50843712,
    "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
-   "score": 282,
+   "score": 313,
    "summary": {
     "article_type": "opinion",
     "headline": "GitLab adds hidden instructions for AI agents to every issue page",
@@ -9427,7 +9504,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "robimoller",
-   "comments": 43,
+   "comments": 45,
    "discussion": {
     "additions": [
      "A commenter who says they built a similar tool for code review says boxes and arrows became hard to arrange, and they went back to reading code in their editor.",
@@ -9508,7 +9585,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843876",
    "id": 50843876,
    "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
-   "score": 83,
+   "score": 103,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer builds Claude plugin that draws code as boxes and links",
@@ -9548,7 +9625,7 @@
    "article_status": "full",
    "best_rank": 25,
    "by": "illidan1000",
-   "comments": 103,
+   "comments": 116,
    "discussion": {
     "additions": [
      "A commenter says the new prime minister, Gadi Eisenkot, created the Dahiya doctrine, a military strategy that targets buildings and infrastructure in densely populated areas. Critics call it a serious human rights violation.",
@@ -9624,7 +9701,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50844068",
    "id": 50844068,
    "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2304040820.jpg?w=1024",
-   "score": 195,
+   "score": 230,
    "summary": {
     "article_type": "news",
     "headline": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel's prime minister",
@@ -9666,9 +9743,9 @@
   },
   "50844197": {
    "article_status": "full",
-   "best_rank": 6,
+   "best_rank": 4,
    "by": "speckx",
-   "comments": 78,
+   "comments": 98,
    "discussion": {
     "additions": [
      "A commenter who says they worked at a company with loaner netbooks says the machines were slow and unpopular with staff. Another replies that the poor results came from cheap work hardware, not the device itself.",
@@ -9760,7 +9837,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50844197",
    "id": 50844197,
    "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp",
-   "score": 64,
+   "score": 90,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger asks manufacturers to bring back small netbook laptops",
@@ -9803,9 +9880,9 @@
   },
   "50845570": {
    "article_status": "full",
-   "best_rank": 28,
+   "best_rank": 26,
    "by": "LelouBil",
-   "comments": 2,
+   "comments": 9,
    "fr": {
     "summary": {
      "headline": "Des pirates étrangers ont infiltré deux réseaux du Cyber Command américain, selon NBC",
@@ -9833,7 +9910,7 @@
    "image": "https://imageio.forbes.com/specials-images/imageserve/6b1ae4e38c0a4a383ef4bd6e/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210210434/https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/",
-   "score": 24,
+   "score": 45,
    "summary": {
     "article_type": "news",
     "headline": "Foreign hackers breached two U.S. Cyber Command networks, NBC reports",
