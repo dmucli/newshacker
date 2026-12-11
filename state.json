@@ -1,40 +1,41 @@
 {
  "front_page": [
   50843712,
+  50823234,
+  50844197,
   50841026,
   50843521,
-  50844197,
-  50843876,
   50842081,
-  50823234,
-  50843623,
+  50846306,
+  50846892,
+  50843876,
   50837516,
   50843120,
-  50844617,
+  50843623,
   50843600,
-  50843169,
   50843159,
-  50843242,
+  50844617,
+  50843169,
   50836021,
   50842801,
+  50822150,
   50838361,
-  50842022,
+  50843242,
   50798046,
+  50842022,
+  50787075,
   50837118,
-  50843262,
-  50818409,
-  50842243,
   50821619,
-  50845570,
+  50840628,
   50844068,
-  50803561,
-  50814585,
-  50837498
+  50843262,
+  50847102
  ],
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
-  "2026-12-10": 8.124568
+  "2026-12-10": 8.124568,
+  "2026-12-11": 0.927321
  },
  "stories": {
   "50729107": {
@@ -2116,6 +2117,30 @@
    ],
    "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea"
   },
+  "50787075": {
+   "article_status": "unavailable",
+   "best_rank": 24,
+   "by": "owenlacey",
+   "comments": 0,
+   "fetch_attempts": 2,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50787075",
+   "id": 50787075,
+   "image": "https://owenlacey.dev/img/uploads/christmas-carol-analysis/hero.png",
+   "last_seen": 1796953544.3125327,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 5,
+   "time": 1796586975,
+   "title": "A Quantitative Analysis of Workload Distribution in Christmas Cracker Orchestras",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://owenlacey.dev/christmas-carol-analysis/"
+  },
   "50788503": {
    "article_status": "full",
    "best_rank": 21,
@@ -2874,12 +2899,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50798046",
    "id": 50798046,
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 240,
+   "score": 254,
    "summary": {
     "article_type": "release",
     "headline": "Raspberry Pi 5 gains a preview of suspend to RAM",
@@ -9769,7 +9794,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "mooreds",
-   "comments": 98,
+   "comments": 100,
    "discussion": {
     "additions": [
      "A commenter explains that the ending of a generic name shows the drug type. For example, names ending in -mab are monoclonal antibodies, and names ending in -pril are ACE inhibitors.",
@@ -9846,12 +9871,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50821619",
    "id": 50821619,
    "image": "https://ca-times.brightspotcdn.com/dims4/default/5688b60/2147483647/strip/true/crop/2700x1418+0+191/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd9%2Fb4%2F460a388f4ad295c6993fe1f6c0c4%2Fla-fi-generic-drugs-1.jpg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 229,
+   "score": 244,
    "summary": {
     "article_type": "news",
     "headline": "Two women in Chicago name most new generic drugs",
@@ -10230,6 +10255,103 @@
     "science"
    ],
    "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion"
+  },
+  "50822150": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "vinczefarkascso",
+   "comments": 3,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un ingénieur conçoit un dispositif optique bon marché pour la caméra d'un ballon stratosphérique",
+     "links": [
+      {
+       "text": "autocollimateur",
+       "title": "Lunette autocollimatrice",
+       "url": "https://fr.wikipedia.org/wiki/Lunette_autocollimatrice"
+      },
+      {
+       "text": "séparateur de faisceau",
+       "title": "Miroir semi-réfléchissant",
+       "url": "https://fr.wikipedia.org/wiki/Miroir_semi-r%C3%A9fl%C3%A9chissant"
+      },
+      {
+       "text": "doublet achromatique",
+       "title": "Doublet achromatique",
+       "url": "https://fr.wikipedia.org/wiki/Doublet_achromatique"
+      },
+      {
+       "text": "Raspberry Pi",
+       "title": "Raspberry Pi",
+       "url": "https://fr.wikipedia.org/wiki/Raspberry_Pi"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un ingénieur décrit la construction d'un dispositif pour régler la mise au point d'une caméra. Celle-ci est embarquée sur des ballons de haute altitude par Resoloon, qui les fait voler à 30 kilomètres au-dessus de la Terre.",
+      "Les ballons ne peuvent pas emporter d'autofocus en raison de contraintes de poids, d'énergie et d'espace. La mise au point de la caméra doit donc se faire au sol avant le lancement. À 30 km, le sol se trouve en pratique à l'infini, et le dispositif doit produire des rayons lumineux parallèles. Les outils commerciaux prévus pour cela coûtent environ 10 000 dollars, écrit l'auteur.",
+      "L'équipe a construit une version d'autocollimateur, un instrument qui maintient parallèles les rayons lumineux qui le traversent. La lumière passe par une mire, puis par un séparateur de faisceau, qui divise la lumière en deux trajets. Elle traverse ensuite un doublet achromatique, deux lentilles qui limitent le flou coloré, avant d'atteindre un miroir légèrement incliné. Quand l'image réfléchie de la mire apparaît nette, les rayons sont parallèles.",
+      "La caméra, une Raspberry Pi HQ équipée d'un objectif de 75 mm, prend alors la place du miroir et est mise au point sur la mire. Il a fallu plusieurs nuits dans les locaux de Resoloon pour faire fonctionner l'ensemble."
+     ],
+     "problems": [],
+     "source": "14577adb7cc9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50822150",
+   "id": 50822150,
+   "image": "https://www.growmesh.io/og.jpg",
+   "last_seen": 1796953544.3125327,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 16,
+   "summary": {
+    "article_type": "other",
+    "headline": "Engineer builds low-cost optical rig to focus a high-altitude balloon camera",
+    "links": [
+     {
+      "text": "autocollimator",
+      "title": "Autocollimator",
+      "url": "https://en.wikipedia.org/wiki/Autocollimator"
+     },
+     {
+      "text": "beamsplitter",
+      "title": "Beam splitter",
+      "url": "https://en.wikipedia.org/wiki/Beam_splitter"
+     },
+     {
+      "text": "achromatic doublet",
+      "title": "Achromatic lens",
+      "url": "https://en.wikipedia.org/wiki/Achromatic_lens"
+     },
+     {
+      "text": "Raspberry Pi",
+      "title": "Raspberry Pi",
+      "url": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, an engineer describes building a device to set the focus of a camera flown on high-altitude balloons by Resoloon, which flies them 30 kilometres above Earth.",
+     "The balloons cannot carry autofocus because of weight, power and space limits, so the camera must be focused on the ground before launch. At 30 km, the ground is effectively at infinity, so the device has to produce parallel light rays. Commercial tools for this cost around $10,000, the author writes.",
+     "The team built a version of an autocollimator, an instrument that keeps light rays inside it parallel. Light shines through a patterned target, a beamsplitter, which divides light into two paths, and an achromatic doublet, a two-lens unit that limits colour blurring, onto a slightly tilted mirror. When the reflected image of the target appears sharp, the rays are parallel.",
+     "The camera, a Raspberry Pi HQ camera with a 75 mm lens, then replaces the mirror and is focused on the target. Getting it working took several nights in Resoloon's office."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796821800,
+   "title": "Building an optical device to set high altitude balloon's camera",
+   "topics": [
+    "hardware",
+    "science"
+   ],
+   "url": "https://www.growmesh.io/posts/balloon-camera-focus"
   },
   "50822260": {
    "article_status": "unavailable",
@@ -10769,11 +10891,67 @@
   },
   "50823234": {
    "article_status": "full",
-   "best_rank": 7,
+   "best_rank": 2,
    "by": "gjvc",
-   "comments": 3,
+   "comments": 54,
+   "discussion": {
+    "additions": [
+     "A commenter points out that the 180x figure is a mean skewed by keep-lines special cases, with a median near 2.4x and everyday tasks nearer 1.4x.",
+     "A commenter who says they have used Emacs for years notes that most common actions take about 10 milliseconds, and much of the lag comes from plugins and language servers.",
+     "A commenter says Emacs already supports asynchronous network and subprocess calls, but merging results back into the editor is still awkward."
+    ],
+    "comment_count": 54,
+    "comments_read": 42,
+    "disagreement": "Some commenters defend the project's choices. One argues that Lisp is not essential and that Rust suits the task better. Another says a multi-threaded design would help background work like network fetches.",
+    "links": [
+     {
+      "label": "Neomacs, a similar Emacs rewrite that one commenter says runs their existing setup",
+      "url": "https://github.com/eval-exec/neomacs"
+     },
+     {
+      "label": "Romacs project repository",
+      "url": "https://github.com/romacs-org/romacs"
+     },
+     {
+      "label": "Guide to compiling Emacs for faster startup",
+      "url": "https://www.jamescherti.com/compiling-emacs/"
+     }
+    ],
+    "main_view": "Most commenters doubt the speed claims matter for everyday use. Several say the headline 180x figure comes from rare special cases, while typical tasks improve far less.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur souligne que le chiffre de 180 fois est une moyenne faussée par des cas particuliers liés à la commande keep-lines. La médiane se situe autour de 2,4 fois, et les tâches courantes plutôt vers 1,4 fois.",
+      "Un commentateur, qui dit utiliser Emacs depuis des années, note que la plupart des actions courantes prennent environ 10 millisecondes. Selon lui, une grande partie des lenteurs vient des extensions et des serveurs de langage.",
+      "Un commentateur affirme qu'Emacs prend déjà en charge les appels réseau et les sous-processus asynchrones. Mais réintégrer leurs résultats dans l'éditeur reste malcommode, selon lui."
+     ],
+     "disagreement": "Certains commentateurs défendent les choix du projet. L'un estime que Lisp n'est pas indispensable et que Rust convient mieux à la tâche. Un autre juge qu'une architecture multi-thread, capable d'exécuter plusieurs tâches en parallèle, aiderait les travaux en arrière-plan comme les téléchargements réseau.",
+     "links": [
+      {
+       "label": "Neomacs, une réécriture similaire d'Emacs qui, selon un commentateur, fait tourner sa configuration existante",
+       "url": "https://github.com/eval-exec/neomacs"
+      },
+      {
+       "label": "Dépôt du projet Romacs",
+       "url": "https://github.com/romacs-org/romacs"
+      },
+      {
+       "label": "Guide pour compiler Emacs afin d'accélérer son démarrage",
+       "url": "https://www.jamescherti.com/compiling-emacs/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que les gains de vitesse annoncés comptent dans l'usage quotidien. Plusieurs affirment que le chiffre phare d'une accélération de 180 fois provient de cas particuliers rares, alors que les tâches courantes progressent beaucoup moins.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "638868f55de3",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un développeur publie Romacs, une version d'Emacs réécrite en Rust et multithread",
      "links": [
@@ -10806,12 +10984,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823234",
    "id": 50823234,
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 23,
+   "score": 109,
    "summary": {
     "article_type": "release",
     "headline": "Developer releases Romacs, a Rust rebuild of Emacs that uses multiple threads",
@@ -15879,7 +16057,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "janee",
-   "comments": 647,
+   "comments": 666,
    "discussion": {
     "additions": [
      "A commenter who says they have worked on DNS systems says country-specific blocking is harder to build than Cloudflare's withdrawal, and argues it cannot be done cleanly.",
@@ -15967,12 +16145,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50836021",
    "id": 50836021,
    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 1060,
+   "score": 1098,
    "summary": {
     "article_type": "news",
     "headline": "Cloudflare to shut off its 1.1.1.1 DNS service in Belgium",
@@ -16147,7 +16325,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "hyperknot",
-   "comments": 779,
+   "comments": 801,
    "discussion": {
     "additions": [
      "A commenter who says they have worked in financial systems says accounting reports usually record totals from the app, not each transaction, so they would balance even if the split was wrong.",
@@ -16232,12 +16410,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837118",
    "id": 50837118,
    "image": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 2852,
+   "score": 2904,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer says GitHub Sponsors kept one-time donations as fees",
@@ -16539,7 +16717,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "theanonymousone",
-   "comments": 86,
+   "comments": 91,
    "discussion": {
     "additions": [
      "A commenter who says they tested the model reports that its SVG output is coherent, and that it is easier to hand-edit than the output of image models.",
@@ -16627,12 +16805,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50837516",
    "id": 50837516,
    "image": "https://opengraph.githubassets.com/1/QwenLM/Qwen-SVG",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 613,
+   "score": 652,
    "summary": {
     "article_type": "release",
     "headline": "Qwen team builds AI that makes images, text and sound as code",
@@ -16671,7 +16849,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "acossta",
-   "comments": 39,
+   "comments": 41,
    "discussion": {
     "additions": [
      "A commenter who says they know cell biology explains that kinases are enzymes that add phosphate groups to proteins, switching them on or off. Such switches number about 120,000 sites in human cells, and they vary by cell type and time of day.",
@@ -16708,13 +16886,13 @@
    "hn_url": "https://news.ycombinator.com/item?id=50838361",
    "id": 50838361,
    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 257,
+   "score": 274,
    "time": 1796911456,
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "topics": [
@@ -17040,12 +17218,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50840628",
    "id": 50840628,
-   "last_seen": 1796944064.37242,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 44,
+   "score": 48,
    "summary": {
     "article_type": "release",
     "headline": "Cekura benchmark finds voice AI misses emotions conveyed only by tone",
@@ -17205,7 +17383,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "acossta",
-   "comments": 215,
+   "comments": 236,
    "discussion": {
     "additions": [
      "A commenter says open models such as Parakeet and Cohere 2 can be used for streaming with some setup. Streaming means text appears while the speaker is still talking.",
@@ -17288,12 +17466,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50841026",
    "id": 50841026,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 376,
+   "score": 414,
    "summary": {
     "article_type": "release",
     "headline": "Google releases two Gemini speech transcription models",
@@ -17328,7 +17506,7 @@
    "article_status": "full",
    "best_rank": 19,
    "by": "anigbrowl",
-   "comments": 258,
+   "comments": 297,
    "discussion": {
     "additions": [
      "A commenter who says they once worked with a firm that buys medical clinics says most deals happen because older owners are retiring. Younger vets often cannot afford to buy them.",
@@ -17408,12 +17586,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842022",
    "id": 50842022,
    "image": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Francis-Wong-Pluto-scaled.jpg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 333,
+   "score": 402,
    "summary": {
     "article_type": "news",
     "headline": "Berkeley pet owners and vets say private equity has hurt animal care",
@@ -17453,7 +17631,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "frownyface",
-   "comments": 33,
+   "comments": 56,
    "discussion": {
     "additions": [
      "One commenter says the interface was built with an AI coding assistant, and that the look relies on fonts the commenter calls typical of AI-made designs.",
@@ -17535,12 +17713,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842081",
    "id": 50842081,
    "image": "https://www.ff.bio/eva-ui/og/home.jpg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 154,
+   "score": 283,
    "summary": {
     "article_type": "release",
     "headline": "Evangelion UI offers 41 interface components styled after the anime",
@@ -17880,7 +18058,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "u1hcw9nx",
-   "comments": 138,
+   "comments": 170,
    "discussion": {
     "additions": [
      "A commenter who says they have worked at a large technology company says engineers knew about the debt but management kept it low on the priority list.",
@@ -17964,12 +18142,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50842801",
    "id": 50842801,
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 175,
+   "score": 220,
    "summary": {
     "article_type": "opinion",
     "headline": "Spafford says AI-found software flaws reveal decades of deliberate neglect",
@@ -18014,7 +18192,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "shorez",
-   "comments": 9,
+   "comments": 10,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -18051,12 +18229,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843120",
    "id": 50843120,
    "image": "https://a-us.storyblok.com/f/1022730/1200x630/62a8514d48/default-og.png/m/1200x630/filters:format(jpeg):quality(80)/",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210205306/https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
    "reader_version": 2,
-   "score": 126,
+   "score": 158,
    "summary": {
     "article_type": "release",
     "headline": "Grafana Labs releases AI models for monitoring systems and checking AI agents",
@@ -18100,7 +18278,7 @@
    "article_status": "full",
    "best_rank": 14,
    "by": "wondersky",
-   "comments": 10,
+   "comments": 14,
    "fetch_attempts": 1,
    "fr": {
     "summary": {
@@ -18132,12 +18310,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843159",
    "id": 50843159,
    "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 62,
+   "score": 88,
    "summary": {
     "article_type": "release",
     "headline": "Zyphra releases open AI model that drafts and checks its own text",
@@ -18176,7 +18354,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "stackbutterflow",
-   "comments": 39,
+   "comments": 47,
    "discussion": {
     "additions": [
      "A commenter who says they visited Italy describes seeing famous works on screens first, then in person, and says the scale and brush strokes were the main difference.",
@@ -18248,12 +18426,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843169",
    "id": 50843169,
    "image": "https://tourreilles.com/_astro/pourquoi-un-site-web-d-artiste-couverture._ophuP4N_Z1ocmSx.jpg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 59,
+   "score": 75,
    "summary": {
     "article_type": "opinion",
     "headline": "Ballpoint artist rebuilds website to show drawings at true size",
@@ -18292,7 +18470,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "lisper",
-   "comments": 267,
+   "comments": 327,
    "discussion": {
     "additions": [
      "A commenter says they once found a bag with $40,000 in a returned rental car and had a police call afterward, though they kept no money.",
@@ -18359,12 +18537,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843242",
    "id": 50843242,
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE5DJHfRqMiRDl_HAOmPxExHSpJPCMSRB5rDl2xcUaLRmfNfVlJ0xPeZvHbtmE7_HJ6ZTvmKzlZfA679h2nZkVu1Z22TRIIoQbGWOjawKWT_Wye1EI7ZNfQ5lWMQXjfqLSbQqusctGB5UfMvnYNyZlg0CdpCUIWjER071DxWRSrV9tRAyt3cSV/w1200-h630-p-k-no-nu/4.jpeg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210203614/http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
    "reader_version": 2,
-   "score": 509,
+   "score": 559,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger says Avis billed him $18,970 after rental car broke down",
@@ -18398,7 +18576,7 @@
    "article_status": "unavailable",
    "best_rank": 19,
    "by": "throwaway2037",
-   "comments": 36,
+   "comments": 47,
    "discussion": {
     "additions": [
      "A commenter who says they are an engineer finds it surprising that these engines cost about as much to run as a diesel engine for ground use. Weight does not matter for that use.",
@@ -18462,13 +18640,13 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843262",
    "id": 50843262,
    "image": "https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "no_summary_reason": "Article not accessible (video)",
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 46,
+   "score": 54,
    "time": 1796931961,
    "title": "How Boom Supersonic is building a jet engine from scratch [video]",
    "topics": [
@@ -18480,7 +18658,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "nick007",
-   "comments": 101,
+   "comments": 131,
    "discussion": {
     "additions": [
      "A commenter who says they once did \"hearts and minds\" work on 4chan says their team used the term \"weaponized autism\" for that kind of campaign.",
@@ -18531,12 +18709,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843521",
    "id": 50843521,
    "image": "https://nickalexander.org/assets/images/og/attention.jpg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 235,
+   "score": 327,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist argues smartphones have eroded the focused attention behind human achievement",
@@ -18564,7 +18742,7 @@
    "article_status": "unavailable",
    "best_rank": 10,
    "by": "NaOH",
-   "comments": 38,
+   "comments": 53,
    "discussion": {
     "additions": [
      "A commenter who says they have eaten at the restaurant in Cologne reports a warm evening and a chance meeting with other diners.",
@@ -18629,12 +18807,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50843600",
    "id": 50843600,
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 75,
+   "score": 97,
    "summary": {
     "article_type": "news",
     "headline": "Cologne restaurant hires grandmothers to cook traditional German meals",
@@ -18670,9 +18848,39 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "blacksqr",
-   "comments": 18,
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter who says they moved a team from Tcl to Python says the tooling for Tcl is poor, though coding assistants are starting to help. The language itself is very simple, with about a dozen syntax rules.",
+     "A commenter who says they used Tk in the 1990s says its layout system could resize windows automatically, which was rare for its time. Windows dialog boxes at that time were usually placed at fixed positions.",
+     "One commenter notes that ActiveState, a company that sold a commercial Tcl product, dropped it several years ago."
+    ],
+    "comment_count": 21,
+    "comments_read": 21,
+    "disagreement": "One commenter who says they worked with Tcl for years argues that Python is the better choice for new work, and that Tcl is slow outside of multithreaded tasks. Another says Tcl is still used on Cisco network devices.",
+    "links": [],
+    "main_view": "Most commenters treat the story as a reminder that Tcl, a simple scripting language, still exists and is still in use. Several say the Tk toolkit used for the interface looks far better than its old reputation suggests.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir fait passer une équipe de Tcl à Python, juge les outils de développement pour Tcl médiocres, même si les assistants de programmation commencent à aider. Le langage lui-même est très simple, avec une douzaine de règles de syntaxe environ.",
+      "Un commentateur, qui dit avoir utilisé Tk dans les années 1990, explique que son système de mise en page permettait de redimensionner les fenêtres automatiquement, ce qui était rare à l'époque. Les boîtes de dialogue de Windows étaient alors généralement placées à des positions fixes.",
+      "Un commentateur signale qu'ActiveState, une entreprise qui vendait un produit commercial basé sur Tcl, l'a abandonné il y a plusieurs années."
+     ],
+     "disagreement": "Un commentateur, qui dit avoir travaillé avec Tcl pendant des années, juge Python préférable pour les nouveaux projets. Selon lui, Tcl est lent en dehors des tâches multithread. Un autre affirme que Tcl est toujours utilisé sur les équipements réseau de Cisco.",
+     "links": [],
+     "main_view": "La plupart des commentateurs voient dans cet article un rappel que Tcl, un langage de script simple, existe toujours et reste utilisé. Plusieurs estiment que Tk, la boîte à outils employée pour l'interface, a bien meilleure allure que ne le laisse penser sa vieille réputation.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3a7bb10400b6",
+     "unchecked": false
+    },
     "summary": {
      "headline": "MyTcl 2.0.0, un outil de développement commercial pour Tcl/Tk",
      "links": [
@@ -18711,12 +18919,12 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50843623",
    "id": 50843623,
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 76,
+   "score": 87,
    "summary": {
     "article_type": "release",
     "headline": "MyTcl 2.0.0 offers a commercial development tool for Tcl/Tk",
@@ -18765,7 +18973,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "gwehrli",
-   "comments": 182,
+   "comments": 236,
    "discussion": {
     "additions": [
      "A commenter says the instructions point to gitlab.com even for self-hosted GitLab users, which they see as a clear mistake.",
@@ -18863,12 +19071,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843712",
    "id": 50843712,
    "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 313,
+   "score": 394,
    "summary": {
     "article_type": "opinion",
     "headline": "GitLab adds hidden instructions for AI agents to every issue page",
@@ -18918,7 +19126,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "robimoller",
-   "comments": 45,
+   "comments": 58,
    "discussion": {
     "additions": [
      "A commenter who says they built a similar tool for code review says boxes and arrows became hard to arrange, and they went back to reading code in their editor.",
@@ -19000,12 +19208,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843876",
    "id": 50843876,
    "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 103,
+   "score": 142,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer builds Claude plugin that draws code as boxes and links",
@@ -19045,7 +19253,7 @@
    "article_status": "full",
    "best_rank": 25,
    "by": "illidan1000",
-   "comments": 116,
+   "comments": 210,
    "discussion": {
     "additions": [
      "A commenter says the new prime minister, Gadi Eisenkot, created the Dahiya doctrine, a military strategy that targets buildings and infrastructure in densely populated areas. Critics call it a serious human rights violation.",
@@ -19122,12 +19330,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50844068",
    "id": 50844068,
    "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2304040820.jpg?w=1024",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 230,
+   "score": 301,
    "summary": {
     "article_type": "news",
     "headline": "Gadi Eisenkot replaces Benjamin Netanyahu as Israel's prime minister",
@@ -19169,9 +19377,9 @@
   },
   "50844197": {
    "article_status": "full",
-   "best_rank": 4,
+   "best_rank": 3,
    "by": "speckx",
-   "comments": 98,
+   "comments": 198,
    "discussion": {
     "additions": [
      "A commenter who says they worked at a company with loaner netbooks says the machines were slow and unpopular with staff. Another replies that the poor results came from cheap work hardware, not the device itself.",
@@ -19264,12 +19472,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=50844197",
    "id": 50844197,
    "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp",
-   "last_seen": 1796946338.116917,
+   "last_seen": 1796953544.3125327,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 90,
+   "score": 181,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger asks manufacturers to bring back small netbook laptops",
@@ -19376,6 +19584,267 @@
     "policy"
    ],
    "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/10/foreign-hackers-reportedly-breached-us-cyber-command/"
+  },
+  "50846306": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "piotrgrabowski",
+   "comments": 17,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un chercheur découvre des clés HDCP 2.x divulguées dans des firmwares d'écrans",
+     "links": [
+      {
+       "text": "HDCP",
+       "title": "High-bandwidth Digital Content Protection",
+       "url": "https://fr.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection"
+      },
+      {
+       "text": "TEE",
+       "title": "Trusted execution environment",
+       "url": "https://en.wikipedia.org/wiki/Trusted_execution_environment"
+      },
+      {
+       "text": "FPGA",
+       "title": "FPGA",
+       "url": "https://fr.wikipedia.org/wiki/FPGA"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un chercheur en sécurité affirme sur le blog de Binary Ninja avoir trouvé 12 identités de récepteurs HDCP 2.x et leurs clés privées. Elles figuraient dans des mises à jour de firmware publiques pour 303 modèles d'écrans de 31 marques. HDCP est la protection anti-copie qui chiffre la vidéo transmise en HDMI entre un ordinateur et un écran.",
+      "Selon l'auteur, un agent d'IA a d'abord repéré l'un de ces secrets en examinant un firmware pour une autre raison. Il a ensuite fouillé 814 images de firmware. Parmi les marques concernées figurent Samsung, LG, ASUS et Sony. Le chercheur a confirmé que des écrans Pixio et Samsung vendus dans le commerce utilisent des identités divulguées lors d'échanges réels.",
+      "Il a aussi récupéré LC128, un secret partagé de 128 bits utilisé par HDCP, en exploitant un téléphone OnePlus 7 Pro et son TEE, une zone sécurisée et isolée du processeur. À l'aide d'un FPGA, une puce reprogrammable, il a construit un récepteur capable de déchiffrer une vidéo HDMI protégée.",
+      "Pixio et LG disent travailler à des correctifs. L'organisme qui gère les licences HDCP peut révoquer les identités compromises. Mais sa liste de révocation publiée ne contient aucun identifiant de récepteur révoqué, selon l'auteur."
+     ],
+     "problems": [],
+     "source": "a91039e3346d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50846306",
+   "id": 50846306,
+   "image": "https://binary.ninja/blog/images/hdcp-2x/aeon-lc128-assembly.png",
+   "last_seen": 1796953544.3125327,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 51,
+   "summary": {
+    "article_type": "other",
+    "headline": "Researcher finds HDCP 2.x keys leaked in public monitor firmware",
+    "links": [
+     {
+      "text": "HDCP",
+      "title": "High-bandwidth Digital Content Protection",
+      "url": "https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection"
+     },
+     {
+      "text": "TEE",
+      "title": "Trusted execution environment",
+      "url": "https://en.wikipedia.org/wiki/Trusted_execution_environment"
+     },
+     {
+      "text": "FPGA",
+      "title": "Field-programmable gate array",
+      "url": "https://en.wikipedia.org/wiki/Field-programmable_gate_array"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A security researcher writing on the Binary Ninja blog says he found 12 HDCP 2.x receiver identities and their private keys. They sat in public firmware updates for 303 monitor models from 31 brands. HDCP is the copy protection that encrypts video between a computer and a display over HDMI.",
+     "The author says an AI agent first spotted one of the secrets while inspecting firmware for another reason, then searched 814 firmware images. Affected brands include Samsung, LG, ASUS and Sony. He confirmed that retail Pixio and Samsung monitors use leaked identities during live handshakes.",
+     "He also recovered LC128, a shared 128-bit secret in HDCP, by exploiting a OnePlus 7 Pro phone and its TEE, a sealed-off secure area of the processor. Using an FPGA, a reprogrammable chip, he built a receiver that decrypted protected HDMI video.",
+     "Pixio and LG say they are working on fixes. HDCP's licensing body can revoke compromised identities, but its published revocation list contains no revoked receiver IDs, the author says."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796945555,
+   "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+  },
+  "50846892": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "lobo_tuerto",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "ARTEX propose des agents d'IA auto-hébergés pour les tests d'intrusion",
+     "links": [
+      {
+       "text": "tests d'intrusion",
+       "title": "Test d'intrusion",
+       "url": "https://fr.wikipedia.org/wiki/Test_d'intrusion"
+      },
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "injection de prompt",
+       "title": "Infiltration de requête",
+       "url": "https://fr.wikipedia.org/wiki/Infiltration_de_requ%C3%AAte"
+      },
+      {
+       "text": "AGPL-3.0",
+       "title": "GNU Affero General Public License",
+       "url": "https://fr.wikipedia.org/wiki/GNU_Affero_General_Public_License"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "ARTEX est une plateforme open source qui utilise des grands modèles de langage, des systèmes d'IA entraînés sur d'immenses volumes de texte, pour mener des tests d'intrusion automatisés. Ces attaques simulées cherchent les failles de sécurité des systèmes. Les utilisateurs l'installent sur leurs propres machines, avec des fournisseurs d'IA comme Anthropic, OpenAI ou des modèles locaux via Ollama.",
+      "Un agent planificateur découpe un objectif en étapes, tandis que des agents exécutants lancent de vrais outils de sécurité comme nmap et sqlmap. Les résultats alimentent deux graphes reliés. L'un recense ce que l'on sait de la cible, l'autre ce qui a été tenté. Chaque découverte est rattachée au trafic réseau enregistré qui l'étaye.",
+      "Une validation humaine peut être exigée pour toute action d'un outil. Des règles de périmètre limitent les cibles explorées, et des budgets de jetons plafonnent les dépenses. Selon la documentation, les sorties des outils sont présentées de façon à limiter l'injection de prompt, une technique où un texte malveillant pousse le modèle à suivre des instructions.",
+      "Le projet prolonge ARTEX, créé à l'origine par le développeur Autumn-27, sous la licence open source AGPL-3.0. Ses mainteneurs précisent qu'il ne doit servir que sur des systèmes appartenant à l'utilisateur ou qu'il est autorisé à tester."
+     ],
+     "problems": [],
+     "source": "0670bed917dd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50846892",
+   "id": 50846892,
+   "image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
+   "last_seen": 1796953544.3125327,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 18,
+   "summary": {
+    "article_type": "release",
+    "headline": "ARTEX offers self-hosted AI agents for penetration testing",
+    "links": [
+     {
+      "text": "penetration tests",
+      "title": "Penetration test",
+      "url": "https://en.wikipedia.org/wiki/Penetration_test"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "prompt injection",
+      "title": "Prompt injection",
+      "url": "https://en.wikipedia.org/wiki/Prompt_injection"
+     },
+     {
+      "text": "AGPL-3.0",
+      "title": "GNU Affero General Public License",
+      "url": "https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "ARTEX is an open-source platform that uses large language models, AI systems trained on vast text, to run automated penetration tests, simulated attacks that probe systems for security flaws. Users run it on their own machines, with AI providers such as Anthropic, OpenAI or local models through Ollama.",
+     "A planner agent breaks a goal into steps, while worker agents run real security tools such as nmap and sqlmap. Results feed into two linked graphs: one tracking what is known about the target, another tracking what was tried. Each finding is tied to the captured network traffic that supports it.",
+     "Human approval can be required for any tool action, scope rules restrict which targets are explored, and token budgets cap spending. The documentation says tool output is framed to reduce prompt injection, where hostile text tricks the model into following instructions.",
+     "The project continues ARTEX, originally by the developer Autumn-27, under the AGPL-3.0 open-source license. The maintainers say it must only be used on systems the user owns or may test."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796949096,
+   "title": "Artex: AI autonomous penetration testing system",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://github.com/BaaRai/ARTEX"
+  },
+  "50847102": {
+   "article_status": "partial",
+   "best_rank": 30,
+   "by": "Bluestein",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie une réécriture en Rust de l'agent de programmation Pi",
+     "links": [
+      {
+       "text": "Rust, un langage de programmation conçu pour éviter les erreurs de mémoire",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "TypeScript",
+       "title": "TypeScript",
+       "url": "https://fr.wikipedia.org/wiki/TypeScript"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Pi Agent Rust, une réécriture complète de Pi, l'assistant de programmation de Mario Zechner, fonctionne comme un programme unique dans le terminal d'un ordinateur, selon sa page GitHub. Il fournit une aide à la programmation par IA. Le projet affirme que Mario Zechner a donné son accord.",
+      "Il est écrit en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Selon les auteurs, la version d'origine en TypeScript et les outils similaires démarrent lentement, reposent sur des environnements d'exécution lourds et plantent lors des longues sessions. La version Rust intègre 36 outils pour lire, modifier et rechercher des fichiers, exécuter des commandes shell et chercher sur le web.",
+      "Selon les développeurs, la sécurité est un objectif central. Les extensions doivent demander des autorisations explicites. Les commandes shell dangereuses, comme les suppressions récursives, sont bloquées par défaut. Les utilisateurs peuvent aussi plafonner en dollars leurs dépenses en modèles d'IA.",
+      "Selon la page, la dernière version stable au 21 novembre 2026 est la v0.9.0. Elle fonctionne avec les modèles d'Anthropic et de Google, et avec des modèles locaux via des outils comme Ollama, un logiciel qui fait tourner des modèles d'IA sur un ordinateur personnel. Les auteurs précisent que leurs chiffres de vitesse attendent de nouveaux tests."
+     ],
+     "problems": [],
+     "source": "41a6805d16fc",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50847102",
+   "id": 50847102,
+   "image": "https://opengraph.githubassets.com/1/Dicklesworthstone/pi_agent_rust",
+   "last_seen": 1796953544.3125327,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 4,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Rust rewrite of Pi AI coding agent",
+    "links": [
+     {
+      "text": "Rust, a programming language designed to prevent memory bugs",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "TypeScript",
+      "title": "TypeScript",
+      "url": "https://en.wikipedia.org/wiki/TypeScript"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Pi Agent Rust, a from-scratch rewrite of Mario Zechner's Pi coding assistant, runs AI coding help from a computer's terminal as a single program, according to its GitHub page. The project says Zechner gave his blessing.",
+     "It is written in Rust, a programming language designed to prevent memory bugs. The authors say the original TypeScript version and similar tools are slow to start, use heavy runtimes and break during long sessions. The Rust version ships 36 built-in tools for reading, editing and searching files, running shell commands and searching the web.",
+     "The developers say security is a core design goal. Add-on extensions must request explicit permissions, and dangerous shell commands such as recursive deletes are blocked by default. Users can also cap spending on AI models in US dollars.",
+     "The page says the latest stable release, as of November 21, 2026, is v0.9.0. It works with Anthropic and Google models and with local models through tools such as Ollama, software that runs AI models on a personal computer. The authors say current speed claims await fresh benchmark data."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796950509,
+   "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/Dicklesworthstone/pi_agent_rust"
   }
  },
  "today": {
@@ -19761,6 +20230,183 @@
      ],
      "url": "https://en.wiktionary.org/wiki/mamash#English",
      "word": "mamash"
+    }
+   }
+  },
+  "2026-12-11": {
+   "day": "2026-12-11",
+   "fr": {
+    "art.headline": {
+     "en": "A Japanese handscroll from the mid-1400s tells a satirical tale",
+     "fr": "Un rouleau japonais du milieu du XVe siècle raconte une histoire satirique"
+    },
+    "art.text": {
+     "en": "The handscroll, painted in ink and color on paper in Japan in the mid-1400s, shows the second half of The Story of Fukutomi. A man seeking quick fortune learns musical flatulence. Before a major performance, a rival mentor tells him to eat morning glory seeds, a laxative, and he fouls himself on stage. The museum compares its animated figures and dialogue to an early graphic novel. It says court officials who disliked common performers rising in rank likely commissioned it.",
+     "fr": "Ce rouleau horizontal, peint à l'encre et en couleurs sur papier au Japon vers le milieu du XVe siècle, montre la seconde moitié de L'Histoire de Fukutomi. Un homme en quête de fortune rapide apprend à péter en musique. Avant une grande représentation, un maître rival lui conseille de manger des graines de volubilis, un laxatif. Il se souille alors sur scène. Le musée compare ses personnages animés et ses dialogues à un ancêtre du roman graphique. Selon lui, l'œuvre a sans doute été commandée par des fonctionnaires de la cour hostiles à l'ascension sociale des artistes populaires."
+    },
+    "art.title": {
+     "en": "The Story of Fukutomi",
+     "fr": "L'Histoire de Fukutomi"
+    },
+    "chart.text.0": {
+     "en": "High-income countries spend, on average, $66 per person per year on mental health care, while low-income countries spend just four cents.",
+     "fr": "Les pays à revenu élevé dépensent en moyenne 66 dollars par habitant et par an pour la santé mentale. Les pays à faible revenu n'y consacrent que quatre cents."
+    },
+    "chart.text.1": {
+     "en": "This translates into a huge gap in care for people with mental health problems. In the chart, you can see the number of mental health workers per 100,000 people across country income groups. This comes from the World Health Organization’s latest Mental Health Atlas. It includes trained psychiatrists and psychologists, as well as peer support workers.",
+     "fr": "Il en résulte un écart considérable dans la prise en charge des personnes souffrant de troubles mentaux. Le graphique montre le nombre de professionnels de santé mentale pour 100 000 habitants selon le niveau de revenu des pays. Les données proviennent du dernier Atlas de la santé mentale de l'Organisation mondiale de la santé. Elles incluent les psychiatres et psychologues formés, ainsi que les pairs aidants."
+    },
+    "chart.title": {
+     "en": "Low-income countries have just one mental health worker for every 100,000 people",
+     "fr": "Les pays à faible revenu comptent un seul professionnel de santé mentale pour 100 000 habitants"
+    },
+    "history.headline": {
+     "en": "Stresemann walked out as arms talks in Geneva deadlocked",
+     "fr": "Stresemann quitte la réunion, les pourparlers de Genève sur l'armement dans l'impasse"
+    },
+    "history.text": {
+     "en": "The Evening Star reported from Geneva that German Foreign Minister Gustav Stresemann left a meeting of the Locarno powers angry. He refused to accept a ban on the commercial manufacture and export of arms and war materials. He also refused to dismantle fortifications on the Polish frontier. The paper said a week of talks had failed and nobody saw a way out. German circles accused England and France of using the Locarno pact to monopolize arms sales. Allied ministers hesitated to hand oversight of German armaments to the League of Nations, as Germany requested.",
+     "fr": "L'Evening Star rapportait de Genève que le ministre allemand des Affaires étrangères, Gustav Stresemann, avait quitté en colère une réunion des puissances de Locarno. Il refusait d'accepter une interdiction de la fabrication commerciale et de l'exportation d'armes et de matériel de guerre. Il refusait aussi de démanteler les fortifications de la frontière polonaise. Selon le journal, une semaine de discussions avait échoué et personne ne voyait d'issue. Dans les milieux allemands, on accusait l'Angleterre et la France d'utiliser le pacte de Locarno pour monopoliser la vente d'armes. Les ministres alliés hésitaient à confier le contrôle de l'armement allemand à la Société des Nations, comme le demandait l'Allemagne."
+    },
+    "nature.headline": {
+     "en": "Crested gecko",
+     "fr": "Gecko à crête"
+    },
+    "nature.text": {
+     "en": "The crested gecko, also called the eyelash gecko, is a lizard in the family Diplodactylidae. It is native to southern New Caledonia, a group of islands in the South Pacific. French zoologist Alphonse Guichenot described the species in 1866. It was later thought to be extinct until an expedition led by German herpetologist Robert Seipp rediscovered it in 1994. It is being considered for protection under the international treaty that regulates trade in endangered species.",
+     "fr": "Le gecko à crête, aussi appelé gecko à cils, est un lézard de la famille des Diplodactylidae. Il est originaire du sud de la Nouvelle-Calédonie, un archipel du Pacifique Sud. Le zoologiste français Alphonse Guichenot a décrit l'espèce en 1866. On l'a ensuite cru éteint, jusqu'à sa redécouverte en 1994 par une expédition menée par l'herpétologiste allemand Robert Seipp. Sa protection est à l'étude dans le cadre du traité international qui encadre le commerce des espèces menacées."
+    },
+    "space.headline": {
+     "en": "A replica spacesuit displayed at the Embassy of Italy in Washington",
+     "fr": "Une réplique de combinaison spatiale exposée à l'ambassade d'Italie à Washington"
+    },
+    "space.text": {
+     "en": "A replica of a spacesuit stood on display at the Embassy of Italy in Washington on Tuesday, Dec. 8, 2026. The suit was shown during Italian Space Day, an event held at the embassy. The NASA caption does not say which spacesuit the replica copies, who made it, or how the photograph was taken.",
+     "fr": "Une réplique de combinaison spatiale était exposée à l'ambassade d'Italie à Washington le mardi 8 décembre 2026. Elle a été présentée lors de la Journée italienne de l'espace, organisée à l'ambassade. La légende de la NASA ne précise pas quelle combinaison la réplique reproduit, qui l'a fabriquée, ni comment la photo a été prise."
+    },
+    "space.title": {
+     "en": "Replica Spacesuit at Embassy of Italy",
+     "fr": "Réplique de combinaison spatiale à l'ambassade d'Italie"
+    },
+    "word.0.0": {
+     "en": "A pancake fried in oil, usually made from potatoes and sometimes also onions, traditionally served during Hanukkah.",
+     "fr": "Galette frite dans l'huile, généralement à base de pommes de terre et parfois d'oignons, servie traditionnellement pendant Hanoukka."
+    }
+   },
+   "note_tries": {
+    "art": 1,
+    "history": 1,
+    "nature": 1,
+    "space": 1
+   },
+   "sections": {
+    "art": {
+     "about": "This handscroll shows the second half of an odd tale in which a ne’er-do-well seeks the path to quick fortune and learns the art of musical flatulence. Prior to a major performance, a mentor (and competitor) advises him to consume morning glory seeds, a laxative. Thus, while performing he fouls himself and ends his days in humiliation. \n\nThe audacious nature of this story and its presentation—well-animated figures with dialogue adjacent to the appropriate moments of action—create a primitive graphic novel. Japanese visual humor about farting preceded this story, but the satirical, mean-spirited twist in this tale suggests its intent was not merely to be humorous. The story was likely commissioned by court officials who disapproved of common performers rising to high positions, outflanking what was the accepted social order.",
+     "alt": "The Story of Fukutomi",
+     "artist": "Japan, Muromachi period (1392–1573)",
+     "date": "mid-1400s",
+     "id": 130638,
+     "image": "https://openaccess-cdn.clevelandart.org/1953.358/1953.358_web.jpg",
+     "medium": "Handscroll; ink and color on paper",
+     "museum": "cleveland",
+     "note": {
+      "found": true,
+      "headline": "A Japanese handscroll from the mid-1400s tells a satirical tale",
+      "text": "The handscroll, painted in ink and color on paper in Japan in the mid-1400s, shows the second half of The Story of Fukutomi. A man seeking quick fortune learns musical flatulence. Before a major performance, a rival mentor tells him to eat morning glory seeds, a laxative, and he fouls himself on stage. The museum compares its animated figures and dialogue to an early graphic novel. It says court officials who disliked common performers rising in rank likely commissioned it.",
+      "unchecked": false
+     },
+     "place": "",
+     "title": "The Story of Fukutomi",
+     "url": "https://clevelandart.org/art/1953.358"
+    },
+    "chart": {
+     "alt": "Bar chart of the median number of mental health workers per 100,000 people by country income group, where high-income countries have about 67 workers compared with just 1.1 in low-income countries. Lower-middle-income countries have 2.4 and upper-middle-income countries have 19. Source: WHO Mental Health Atlas (2024). License: CC BY to Our World in Data.",
+     "authors": [
+      "Hannah Ritchie"
+     ],
+     "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/a15ca1ba-d748-4d23-7386-f4eef98dbb00/w=1350",
+     "published": "2026-12-10",
+     "text": [
+      "High-income countries spend, on average, $66 per person per year on mental health care, while low-income countries spend just four cents.",
+      "This translates into a huge gap in care for people with mental health problems. In the chart, you can see the number of mental health workers per 100,000 people across country income groups. This comes from the World Health Organization’s latest Mental Health Atlas. It includes trained psychiatrists and psychologists, as well as peer support workers."
+     ],
+     "title": "Low-income countries have just one mental health worker for every 100,000 people",
+     "url": "https://ourworldindata.org/data-insights/low-income-countries-have-just-one-mental-health-worker-for-every-100000-people"
+    },
+    "chess": {
+     "fen": "r1b2rk1/1p2np1p/p3p1p1/3pn3/3q4/P1N5/1PB1QPPP/R1B2RK1 w - - 0 1",
+     "id": "OzLhC",
+     "last_move": "c6e5",
+     "rating": 1918,
+     "solution": [
+      "f1d1",
+      "d4b6",
+      "e2e5"
+     ],
+     "themes": [
+      "opening",
+      "advantage",
+      "short"
+     ],
+     "url": "https://lichess.org/training/OzLhC"
+    },
+    "history": {
+     "date": "1926-12-11",
+     "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_goodman_ver02:data:sn83045462:00280659198:1926121101:0002/full/pct:25/0/default.jpg",
+     "note": {
+      "found": true,
+      "headline": "Stresemann walked out as arms talks in Geneva deadlocked",
+      "text": "The Evening Star reported from Geneva that German Foreign Minister Gustav Stresemann left a meeting of the Locarno powers angry. He refused to accept a ban on the commercial manufacture and export of arms and war materials. He also refused to dismantle fortifications on the Polish frontier. The paper said a week of talks had failed and nobody saw a way out. German circles accused England and France of using the Locarno pact to monopolize arms sales. Allied ministers hesitated to hand oversight of German armaments to the League of Nations, as Germany requested.",
+      "unchecked": false
+     },
+     "paper": "Evening star (Washington, D.C.)",
+     "text": "WEATHER. <U. 8. WeHther Unman Forecast. 1 Cloudy, slightly colder tonight: min imum temperature about 30 degrees: tomorrow partly cloudy. Temperature—Highest. 45. at 3:30 p.m. yesterday; lowest, 33. at 1 1 p.m. yesterday. Full report on page 3. Closing N. Y. Stocks and Bonds, Page 24 No. 30,174. STRESEMANN QUITS PARLEY IN RAGE ON: ARMS EMI BAN Conference Deadlocked When j German Minister Refuses a to Accept Restrictions. INSISTS UPON EQUAL RIGHTS WITH 'OTHERS! England and France Accused of Using Locarno Pace for War Materials Monopoly. in 111 RAM K. MODERWELL. 8v table to The Star ;ci>! ihi.-axo Daily N'we. Copyright. 192 H. GENEVA. December 11. —When! Foreign Minister Streseruann of Ger- j many left the hotel Beau Rivage at noon today, his face was livid with anger and by-standers knew iinrae- dlately what had happened at this morning's meeting of the Locarno j powers discussing German military j control. Herr Stresemann had flatly refused j to accept prohibition of the coni-j mercial manufacture and export of irms and war materials, or to dis- j mantle fortifications on tlie Polish frontier. Thus, a whole week of peace-making by the nobel prize winners lias been fruitless. The im passe is complete. Nobody professes to see a way-out. In the meeting Herr Stresemann in-1 slated on Germany's right to compete i with other nations in arms commerce, j and said German industry would be j ruined if this were artifically pre- j vented. German circles accuse England and j France of seeking to use the Locarno j pact to obtain a monopoly on the sale j of war materials. They say the lortifi cations on the Polish frontier are wholly defensive, and that Poland cannot object unless she plans an at tack. AM IES ARE SKEPTICAL. Hesitate to Permit League Instead of Direct Control. GENEVA, December 11 (A 3 ).—The foreign minist’ers of the allies are hesitating to take the responsibility of substituting for interallied control of armaments in Germany direct juris diction over them by the League of Nations, as has been requested by Germany. This hesitancy was accentuated when the foreign ministers were ad vised Tty the council of ambassadors ot Paris that the ambasador and the German representatives discussing the question of armaments with them t •till were far apart. It is suspected by the allies that German war material is reaching China through Russia aud aiding the j bolshevization of China and virtually form tig a. Germano-Rusisian-Chinese collaboration. j Another obstacle in the way of an j agreement is the fortification of Koenigsberg in east Prussia, on the polish frontier. The French and Poles consider this an offensive work. Balk as More Concessions. The Germans are declared to be be ginning to assume an attitude that j they have reached the limit of conevh j sions to the allies and cannot realize j why their sincere assurances that they are carrying out the Versailles treaty are not considered sufficient. It is pointed out in League circles that Dr. Gustav Stresemann. head of the German delegation at the meet ing of the League Council, apparent ly is meeting with difficulty in ob- j tabling a cessation of the sending into j Russia of war and semi-war material, j as Russia, as far as Germany is con- j cerned, is a friendly nation. Tlie Ambassadors have been ada mant in refusing to certify that Ger- I many has fulfilled the conditions I requisite to the overturning of super vision of armament to the League of Nations. Hope is entertained that the skilled dip!* imacy of Aristide Briand, the French foreign minister, will find an amicable way out. AMERICAN WOMEN ISOLATED IN CHINA i Two Missionaries Unable to Leave Yunchang When Bandits Seize City. Bt the Associated Press. LONDON. December 1 L—Two Amer ican woman missionaries are report ed to be isolated in Yuncliang, Yun nan Province, through the capture of the city by Chinese bandits, who massacred many of the inhabitants. I Reports from China today said the I two missionaries were British, but I the China Inland Mission, to which j they are attached, said they were be lieved to be Americans.. They are Miss j A. Kratzer and Miss J. O. Jack, and were sent from the mission head quarters at Philadelphia. Missionary is. Released. A MOV, December 11 (A 3 ).—Reliable i sources at Foochow say Rev. B. G. j Parsons, Anglican missionary at Ku- j tiem. 80 miles northwest of there, who was kidnaped December 1. has.been j released. It was learned that the j missionary had been taken by bandits I at tlie instance of disgruntled stu-; dents. He reported that he had been j l treated kindly. No ransom was j asked. J Officials eof the Cantonese govern ment have telegraphed to Foochow a repudiation of the action of students there who overran the city last week after the northern forces had been dispersed, killing several northern officials and menacing those who at tempted to stop them. Prince Leaves Mexico. VERA CRUZ. December 11 OP).—I Prince Henry of Prussia, brother of former Empe. r William of Germany, after a short trip to Mexico, is re turning home. He embarked today for the return voyage on the German steamer Rio Bravo. v/ Entered as second class matter ;>qst office, Washington, L). C. ILEANA TO WED ITALIAN PRINCE j IN SIX MONTHS IF KINO LIVES 1 Bride-to-Be. 17; Humbert Is 22—Betrothal Plans Made in September. Princess Wears U. S. Sports Clothes on Principal Bucharest Street. I ISy the Associated Press. BUCHAREST. December 11.—Prin cess Ileana will marry Prince Hum bert, Crown Prince, of Italy, within six months if King Ferdinand lives, i or as soon thereafter as the period of mourning ceases, should the mon arch die. The Associated Press has been given this information in circles close to the royal palace. Ileana, youngest daughter of King Ferdinand and j Queen Marie, is 17 years old. Hum bert is 23. i The betrothal of the Princess and the Prince, so the story goes, was ar ranged at the time of tlie Italo-Ru mariian convention last September, j when, among other things, Rumania j obtained a credit of 200,000.000 lei from Italy. The convention at the time aroused great criticism in Rumania, j owing to the fact that the credit era braced mostly matei ia! for a railroad, j The government objected to taking j possession of it. declaring it old and i obsolete. When the criticism was at i its height. Premier Averescu is report- I ed to have said to one of his closest I friends: •‘Maybe they're light. 1 didn't get much from Italy, except a throne for a princess of Rumania.” Meantime, Ileana. who recently toured the United States with her mother and her brother. Prince Nico las. has introduced American styles in Bucharest, as far as sport clothes are concerned. She has been seen on the Boulevard Iviseleff—Bucharest's Ohamps-Elysees—wearing a woolen j ENGLISH CHARGES' DISMISSAL ASKED House Prosecutors Recom mend Case Be Ended. Judge Has Resigned. Formal recommendation that the im peachment case ot former Federal Judge George W. English of eastern Illinois, be dropped was laid before the House today by its prosecutors. Representative Michener. Republi can, Michigan, chairman of the man agers. explained that Judge English bad resigned on the eve of his trial by the Senate, and that it. would be of no public benefit to have the case pro longed. Charges against the jurist included irregularities in handling bankruptcy funds, use of profane language from the bench and other ‘‘misdemeanors.” Opening debate, Representative Li Gunrdia, Republican, New York, de manded that English be tried as an example to others. Impeachment Held Unnecessary. The resolution ordering dismissal of tlie proceedings read: “Resolved. That the managers on the part of the House in the im peachment proceedings now pending in the Senate against George W. English, late judge of the District Court of the United States for the Eastern District of Illinois, be in structed to appear before the Senate, sitting as a high court of impeach ment in said cause, and advise th",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-11/ed-1/?sp=1"
+    },
+    "nature": {
+     "common": "Crested Giant Gecko",
+     "credit": "(c) Carole BERNARD, some rights reserved (CC BY-NC)",
+     "group": "Reptilia",
+     "id": 412231215,
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/758294815/large.jpg",
+     "name": "Correlophus ciliatus",
+     "note": {
+      "found": true,
+      "headline": "Crested gecko",
+      "text": "The crested gecko, also called the eyelash gecko, is a lizard in the family Diplodactylidae. It is native to southern New Caledonia, a group of islands in the South Pacific. French zoologist Alphonse Guichenot described the species in 1866. It was later thought to be extinct until an expedition led by German herpetologist Robert Seipp rediscovered it in 1994. It is being considered for protection under the international treaty that regulates trade in endangered species.",
+      "unchecked": false
+     },
+     "observed": "2026-11-01",
+     "place": "Sud, NC",
+     "url": "https://www.inaturalist.org/observations/412231215",
+     "wiki_extract": "The crested gecko, also known commonly as the eyelash gecko, is a species of lizard in the family Diplodactylidae. The species is native to southern New Caledonia. Originally described in 1866 by French zoologist Alphonse Guichenot, the species was thought to be extinct until it was rediscovered in 1994 during an expedition led by German herpetologist Robert Seipp. Along with several other New Caledonian gecko species, it is being considered for protected status by the Convention on the International Trade in Endangered Species of Wild Flora and Fauna.",
+     "wikipedia": "http://en.wikipedia.org/wiki/Crested_gecko"
+    },
+    "space": {
+     "credit": "NASA",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
+     "note": {
+      "found": true,
+      "headline": "A replica spacesuit displayed at the Embassy of Italy in Washington",
+      "text": "A replica of a spacesuit stood on display at the Embassy of Italy in Washington on Tuesday, Dec. 8, 2026. The suit was shown during Italian Space Day, an event held at the embassy. The NASA caption does not say which spacesuit the replica copies, who made it, or how the photograph was taken.",
+      "unchecked": false
+     },
+     "source": "iotd",
+     "text": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.",
+     "title": "Replica Spacesuit at Embassy of Italy",
+     "url": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/"
+    },
+    "word": {
+     "senses": [
+      {
+       "definitions": [
+        "A pancake fried in oil, usually made from potatoes and sometimes also onions, traditionally served during Hanukkah."
+       ],
+       "pos": "noun"
+      }
+     ],
+     "url": "https://en.wiktionary.org/wiki/latke#English",
+     "word": "latke"
     }
    }
   }
