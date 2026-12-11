@@ -2,7 +2,7 @@
 
 {% block content %}
 <div class="prose">
-<p>newshacker reads two lists every couple of hours and explains what's on them in short, plain English, the way a news agency would.</p>
+<p>newshacker reads two lists twice a day and explains what's on them in short, plain English, the way a news agency would.</p>
 
 <h2>Hacker News</h2>
 <p><a href="https://news.ycombinator.com">Hacker News</a> is a site where programmers and people in tech post and vote on links. Its front page is a good gauge of what the industry is talking about. For each of the 30 stories on it, newshacker reads the linked page and writes a summary of 80 to 180 words. Technical terms are explained the first time they appear, with a link to Wikipedia. Once a story has more than 20 comments, it also summarizes what commenters say.</p>
@@ -34,6 +34,6 @@
 <p>No person reviews the summaries before they go up. They can contain mistakes, so check the original before relying on a detail.</p>
 
 <h2>Under the hood</h2>
-<p>Summaries are written by Anthropic's Claude models ({{ article_model }} for articles and Wikipedia, {{ discussion_model }} for discussions). The site is rebuilt every 2 hours by a scheduled job and keeps 7 days of history. "New" badges come from your own browser, which remembers what you've already seen; nothing is sent anywhere.</p>
+<p>Summaries are written by Anthropic's Claude models ({{ article_model }} for articles and Wikipedia, {{ discussion_model }} for discussions). The site is rebuilt at 7:00 and 19:00 Paris time by a scheduled job and keeps 7 days of history. "New" badges come from your own browser, which remembers what you've already seen; nothing is sent anywhere.</p>
 </div>
 {% endblock %}

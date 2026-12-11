@@ -11,6 +11,12 @@ ARCHIVE_DIR = ROOT / "archive"
 SITE_DIR = ROOT / "site"
 STATIC_DIR = ROOT / "static"     # fonts, icons and the offline script, copied into the site as is
 
+# When the page updates: these times in Paris, every day (see src/newshacker/schedule.py).
+# The cron lines in .github/workflows/update.yml must try a little before each of them.
+UPDATE_TIMES = ("07:00", "19:00")
+UPDATE_TIMEZONE = "Europe/Paris"
+UPDATE_EARLY_MINUTES = 10       # may start this much before, so the page is ready on time
+
 # Hacker News
 TOP_N = 30
 COMMENT_THRESHOLD = 20          # summarize the discussion once a thread has more comments than this

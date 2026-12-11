@@ -7,7 +7,7 @@ Tech and world news, explained in plain English. Two tabs:
 
 There is also a French edition at `/fr/`: the Hacker News summaries translated, and French Wikipedia's own most-read list written in French. The FR/EN button in the header switches between them.
 
-The page rebuilds itself every 2 hours on GitHub. Expect €5 to €9 a day in Claude API fees with both languages, with a hard stop at €10. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
+The page rebuilds itself twice a day on GitHub, at 7:00 and 19:00 Paris time. Expect about €4 to €5 a day in Claude API fees with both languages, with a hard stop at €10. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
 
 ## Put it online (one-time setup, about 15 minutes)
 
@@ -43,20 +43,13 @@ The code becomes visible to anyone. Your API key does not, because it goes in th
 2. Open the **Actions** tab, click **Update page** in the left column, then **Run workflow → Run workflow**.
 3. Wait 3 to 5 minutes. A green tick means it worked. Click the run, then the link under **deploy**. That's your page.
 
-After that it runs by itself every 2 hours. Your page address is `https://<your-github-username>.github.io/newshacker/`.
+After that it runs by itself at 7:00 and 19:00 Paris time. Your page address is `https://<your-github-username>.github.io/newshacker/`.
 
-### 6. Make the 2-hour clock reliable
+### 6. Clean up the old timer (only if you set it up before)
 
-GitHub's built-in schedule often skips runs on new or quiet repositories. A second workflow, **Timer**, works around that using only GitHub: it waits 2 hours, starts **Update page**, then starts itself again.
+Earlier versions used a second workflow called **Timer** and a `timer` environment to run every 2 hours. Both are gone. If you created the environment, you can delete it: **Settings → Environments → timer → Delete environment**. Leaving it there does no harm.
 
-The wait comes from a GitHub *environment*, which you create once:
-
-1. **Settings → Environments → New environment**.
-2. Name it `timer` and click **Configure environment**.
-3. Tick **Wait timer**, type `120`, then click **Save protection rules**.
-4. Open the **Actions** tab, click **Timer** in the left column, then **Run workflow → Run workflow**. This starts the chain.
-
-Each wait shows up as a "deployment" in the repository's sidebar. That's expected. If the `timer` environment ever loses its wait timer, the Timer run fails with a message saying so instead of starting updates back to back. Fix the setting and start Timer again. To stop the chain, click **Timer** in the Actions tab, then the **⋯** menu, then **Disable workflow**.
+GitHub's scheduled runs can start late, sometimes by half an hour or more. So each update time gets two tries, about 10 minutes before and 20 minutes after. A short first step checks the clock and the last update, and the second try stops after a few seconds if the first one already ran. Skipped tries show up in the Actions tab with a grey icon. That's expected.
 
 ### If something goes wrong
 
@@ -105,4 +98,4 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Icons, fonts and the offline script | `static/` (copied into the site as is) |
 | The site's address used in the RSS feed | `NEWSHACKER_SITE_URL` (only needed for a custom domain) |
 | How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories), `templates/wikipedia.html`, `templates/about.html` |
-| How often it runs | the **Wait timer** of the `timer` environment (Settings → Environments), and the `cron` line in `.github/workflows/update.yml` |
+| When it runs | `UPDATE_TIMES` and `UPDATE_TIMEZONE` in `src/newshacker/config.py`, and the two `cron` lines in `.github/workflows/update.yml` (in UTC, so change both together) |

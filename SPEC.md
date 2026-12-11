@@ -4,7 +4,7 @@ A web page that lists the Hacker News front page and, for each story, gives a sh
 
 ## 1. What the reader sees
 
-One page, refreshed every 2 hours. For each of the top 30 stories:
+One page, refreshed twice a day (7:00 and 19:00 Paris time). For each of the top 30 stories:
 
 ```
 OpenSSL flaw lets attackers read server memory                news.ycombinator.com · 812 points · 4 h
@@ -56,7 +56,7 @@ If the linter finds violations, the summary is regenerated once with the violati
 ## 3. How it works
 
 ```
- every 2 hours (GitHub Actions cron)
+ 7:00 and 19:00 Paris time (GitHub Actions cron)
         │
         ▼
  1. Fetch top 30 IDs  ──── HN Firebase API (free)
@@ -114,7 +114,7 @@ Each Claude call returns JSON validated against a schema:
 |---|---|---|
 | Language | Python 3.12 | readable for a beginner; best article-extraction library (trafilatura) |
 | LLM | Claude API, official `anthropic` SDK | structured outputs, prompt caching |
-| Scheduler | GitHub Actions cron, every 2 hours, plus a Timer workflow that waits 2 hours in a `timer` environment and starts the update | free on public repos, no server to run; the Timer covers the runs GitHub's cron skips |
+| Scheduler | GitHub Actions cron, two tries around 7:00 and 19:00 Paris time, with a short check job that lets only the first one run | free on public repos, no server to run; the second try covers late or skipped GitHub runs |
 | Hosting | GitHub Pages | free, deploys from the same repo |
 | Secrets | `ANTHROPIC_API_KEY` in GitHub repository secrets | never in code |
 
@@ -144,8 +144,7 @@ newshacker/
   state.json          created on first run: what's been summarized, spend per day
   archive/            one JSON file per day, last 7 days
   .github/workflows/
-    update.yml        every 2 hours: summarize, commit state.json, publish the page
-    timer.yml         backup clock: wait 2 hours, start update.yml, start itself again
+    update.yml        7:00 and 19:00 Paris: check the clock, summarize, commit state.json, publish the page
     tests.yml         runs the tests on every pull request
 ```
 
@@ -203,7 +202,7 @@ Steps 2 and 3 matter most. The prompts get tuned against your judgment of real o
 2. Language: English. Wikipedia links point to en.wikipedia.org.
 3. Repository: public, so GitHub Actions and Pages cost nothing.
 4. Scope: the top 30 only.
-5. Refresh: every 2 hours. A story that enters and leaves the top 30 between two runs is never summarized, so the real daily volume, and cost, should come in below the estimate in section 5.
+5. Refresh: every 2 hours at first, twice a day since v0.9 (section 14). A story that enters and leaves the top 30 between two runs is never summarized, so the real daily volume, and cost, should come in below the estimate in section 5.
 
 ## 8. Pictures, live previews and history (v0.3)
 
@@ -317,6 +316,16 @@ On 9 December 2026 a mixed front page was tried and then removed: the site opens
 The update downloads the artwork and the site serves its own copy (`today/media/`; the works are public domain). The first live runs showed that the Art Institute of Chicago's image server refuses both other sites and GitHub's servers (403), so the artwork now comes from the Cleveland Museum of Art, whose open-access pictures are CC0. Chicago stays as a fallback. If a download fails, the page uses the museum's address.
 
 The update workflow checks out the latest `main` rather than the commit it was queued on, so a run that waited behind another one starts from that run's saved state.
+
+## 14. Twice a day (v0.9)
+
+The page now updates at 7:00 and 19:00 Paris time instead of every 2 hours. The Timer workflow and its `timer` environment are removed.
+
+Why. Each story is summarized once, the first time a run sees it in the top 30. Fewer runs see fewer stories: about 45 to 55 a day instead of about 90. Spend in the first days was $7.80 to $8.10 on full days. Twice a day should come to about €4 to €5. Wikipedia and Today run once a day either way, about €1.50 together.
+
+The cost. A story that climbs and falls between 7:00 and 19:00 is never summarized. Discussion summaries are written earlier in a thread's life, so they draw on fewer comments.
+
+How. GitHub's cron runs in UTC and can start late. Paris is UTC+1 in winter and UTC+2 in summer, so `update.yml` has two cron lines that cover both: one try about 8 minutes before each time and a backup about 22 minutes after, plus spare tries the check skips. A small `check` job runs `newshacker.schedule`: it finds the latest update time that has passed (allowing 10 minutes early) and compares it with `last_update` in `state.json`. The update job runs only if no update has happened since that time. Runs started by hand always go ahead. Settings: `UPDATE_TIMES`, `UPDATE_TIMEZONE` and `UPDATE_EARLY_MINUTES` in `config.py`.
 
 ## Appendix: sample output
 
