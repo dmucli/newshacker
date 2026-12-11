@@ -2,9 +2,14 @@ name: Update page
 
 on:
   schedule:
-    # Every 2 hours, at 17 minutes past (GitHub's runners are busiest on the hour).
-    - cron: "17 */2 * * *"
-  workflow_dispatch: {}   # adds a "Run workflow" button in the Actions tab
+    # The page updates at 7:00 and 19:00 Paris time (UPDATE_TIMES in src/newshacker/config.py).
+    # GitHub's clock is UTC, often late and sometimes skips a run, so it tries several times:
+    # 8 minutes before the hour in both winter (UTC+1) and summer (UTC+2) time, then again
+    # 30 minutes later in case a try was skipped. The "check" job lets only the first try
+    # after each update time through; the others stop within seconds.
+    - cron: "52 4,5,16,17 * * *"
+    - cron: "22 5,6,17,18 * * *"
+  workflow_dispatch: {}   # adds a "Run workflow" button in the Actions tab; always runs
 
 permissions:
   contents: write   # to commit state.json
@@ -16,7 +21,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Scheduled tries only: is it time for an update, and has it not run yet?
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.when.outputs.due }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - id: when
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            PYTHONPATH=src python3 -m newshacker.schedule
+          else
+            echo "Started by hand: updating now."
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: check
+    if: needs.check.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

@@ -2,7 +2,7 @@
 
 {% block content %}
 <div class="prose">
-<p>newshacker lit deux listes toutes les deux heures et explique ce qu'elles contiennent, en phrases courtes et en mots simples, à la manière d'une agence de presse.</p>
+<p>newshacker lit deux listes deux fois par jour et explique ce qu'elles contiennent, en phrases courtes et en mots simples, à la manière d'une agence de presse.</p>
 
 <h2>Hacker News</h2>
 <p><a href="https://news.ycombinator.com">Hacker News</a> est un site où programmeurs et professionnels de la tech publient des liens et votent pour eux. Sa une donne une bonne idée de ce dont parle le secteur. Pour chacun des 30 articles en une, newshacker lit la page liée et en écrit un résumé. Les termes techniques sont expliqués à leur première apparition, avec un lien vers Wikipédia. Quand un article dépasse 20 commentaires, newshacker résume aussi ce qu'en disent les commentateurs.</p>
@@ -32,6 +32,6 @@
 <p>Personne ne relit les résumés avant publication. Ils peuvent contenir des erreurs : vérifiez l'original avant de vous fier à un détail.</p>
 
 <h2>Sous le capot</h2>
-<p>Les résumés sont écrits par les modèles Claude d'Anthropic ({{ article_model }} pour les articles, les traductions et Wikipédia, {{ discussion_model }} pour les discussions). Le site est reconstruit toutes les deux heures par une tâche planifiée et garde 7 jours d'historique. Les badges « Nouveau » viennent de votre propre navigateur, qui se souvient de ce que vous avez déjà vu ; rien n'est envoyé nulle part. Il en va de même pour le choix du mode clair ou sombre.</p>
+<p>Les résumés sont écrits par les modèles Claude d'Anthropic ({{ article_model }} pour les articles, les traductions et Wikipédia, {{ discussion_model }} pour les discussions). Le site est reconstruit à 7 h et à 19 h, heure de Paris, par une tâche planifiée et garde 7 jours d'historique. Les badges « Nouveau » viennent de votre propre navigateur, qui se souvient de ce que vous avez déjà vu ; rien n'est envoyé nulle part. Il en va de même pour le choix du mode clair ou sombre.</p>
 </div>
 {% endblock %}

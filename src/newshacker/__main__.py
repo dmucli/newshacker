@@ -544,6 +544,7 @@ def main(argv: list[str] | None = None) -> int:
     log(f"Spent today: ${spent:.2f} (about €{spent * config.EUR_PER_USD:.2f}) "
         f"of a €{config.DAILY_CAP_EUR:.0f} cap")
     if not args.dry_run:
+        data["last_update"] = time.time()   # read by schedule.py to skip extra scheduled tries
         state_store.save(data)
     return 0
 
