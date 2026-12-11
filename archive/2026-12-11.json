@@ -171,7 +171,7 @@
    "article_status": "full",
    "best_rank": 20,
    "by": "Bluestein",
-   "comments": 0,
+   "comments": 5,
    "fr": {
     "summary": {
      "headline": "Le dernier tunnelier achève le creusement du tunnel de base du Brenner",
@@ -207,7 +207,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50808510",
    "id": 50808510,
    "image": "https://www.bbt-se.com/fileadmin/_processed_/7/1/csm_banner_Abbattimento_Olga_229_-_web_fadbb0c601.jpg",
-   "score": 4,
+   "score": 12,
    "summary": {
     "article_type": "release",
     "headline": "Last tunnel boring machine finishes digging for Brenner Base Tunnel",
@@ -247,6 +247,107 @@
     "science"
    ],
    "url": "https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/"
+  },
+  "50818495": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "Aryon111",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "CircuitPlan transforme des schémas électriques en guides de montage sur breadboard",
+     "links": [
+      {
+       "text": "breadboard",
+       "title": "Platine d'expérimentation",
+       "url": "https://fr.wikipedia.org/wiki/Platine_d'exp%C3%A9rimentation"
+      },
+      {
+       "text": "schéma papier",
+       "title": "Schéma électrique",
+       "url": "https://fr.wikipedia.org/wiki/Sch%C3%A9ma_%C3%A9lectrique"
+      },
+      {
+       "text": "netlist",
+       "title": "Netlist",
+       "url": "https://fr.wikipedia.org/wiki/Netlist"
+      },
+      {
+       "text": "KiCad",
+       "title": "KiCad",
+       "url": "https://fr.wikipedia.org/wiki/KiCad"
+      },
+      {
+       "text": "SPICE",
+       "title": "SPICE (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/SPICE_(logiciel)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "CircuitPlan, un outil web gratuit et libre, transforme la photo d'un schéma électrique en instructions pas à pas pour monter le circuit sur une breadboard, une plaque d'essai qui permet d'assembler des circuits sans soudure.",
+      "Les utilisateurs peuvent photographier un schéma papier, un dessin qui montre comment les composants électroniques sont reliés, ou importer une capture d'écran. L'outil ouvre aussi les fichiers netlist, qui recensent les composants d'un circuit et leurs connexions, issus des logiciels LTspice, KiCad et SPICE.",
+      "Les utilisateurs touchent ensuite chaque composant mal lu par l'outil pour le corriger. Le guide leur fait placer un composant à la fois. Des cercles verts indiquent l'emplacement de chacun. Selon le site, ses guides « ne devinent jamais une broche ».",
+      "Le site propose des exemples de projets, dont un clignotant à LED, un clignotant à deux LED et un circuit de clignotement pour Arduino. Il présente CircuitPlan comme un projet indépendant."
+     ],
+     "problems": [],
+     "source": "98d842925d98",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50818495",
+   "id": 50818495,
+   "image": "https://circuitplan.com/og.png",
+   "score": 16,
+   "summary": {
+    "article_type": "release",
+    "headline": "CircuitPlan turns circuit diagrams into step-by-step breadboard building guides",
+    "links": [
+     {
+      "text": "breadboard",
+      "title": "Breadboard",
+      "url": "https://en.wikipedia.org/wiki/Breadboard"
+     },
+     {
+      "text": "schematic",
+      "title": "Circuit diagram",
+      "url": "https://en.wikipedia.org/wiki/Circuit_diagram"
+     },
+     {
+      "text": "netlist",
+      "title": "Netlist",
+      "url": "https://en.wikipedia.org/wiki/Netlist"
+     },
+     {
+      "text": "KiCad",
+      "title": "KiCad",
+      "url": "https://en.wikipedia.org/wiki/KiCad"
+     },
+     {
+      "text": "SPICE",
+      "title": "SPICE",
+      "url": "https://en.wikipedia.org/wiki/SPICE"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "CircuitPlan, a free and open-source web tool, turns a photo of a circuit diagram into step-by-step instructions for building it on a breadboard, a board for assembling circuits without soldering.",
+     "Users can photograph a paper schematic, a drawing of how electronic parts connect, or upload a screenshot. The tool also opens netlist files, which list a circuit's parts and connections, from the programs LTspice, KiCad and SPICE.",
+     "Users then tap any part the tool read wrongly and correct it. The guide has them place one part at a time, with green rings marking where each part goes. The site says its guides \"never guess a pin.\"",
+     "The site offers sample projects, including an LED blinker, a two-LED flasher and an Arduino blink circuit. It describes CircuitPlan as an independent project."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796791373,
+   "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://circuitplan.com/"
   },
   "50821077": {
    "article_status": "full",
@@ -328,6 +429,101 @@
     "culture"
    ],
    "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/"
+  },
+  "50821328": {
+   "article_status": "unavailable",
+   "best_rank": 18,
+   "by": "nextputall",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Une blogueuse modifie un simulateur de navigation pour accepter plusieurs connexions",
+     "links": [
+      {
+       "text": "code source",
+       "title": "Code source",
+       "url": "https://fr.wikipedia.org/wiki/Code_source"
+      },
+      {
+       "text": "interface NMEA",
+       "title": "NMEA 0183",
+       "url": "https://fr.wikipedia.org/wiki/NMEA_0183"
+      },
+      {
+       "text": "traceur de cartes",
+       "title": "Chartplotter",
+       "url": "https://fr.wikipedia.org/wiki/Chartplotter"
+      },
+      {
+       "text": "assembleur",
+       "title": "Assembleur",
+       "url": "https://fr.wikipedia.org/wiki/Assembleur"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, une autrice prénommée Aleena explique avoir ajouté une fonction au simulateur de navigation Virtual Sailor NG. Elle l'a fait sans accès à son code source, les instructions lisibles par un humain à partir desquelles un programme est construit.",
+      "Le jeu dispose d'une interface NMEA, une norme d'échange de données pour l'électronique marine, qui permet à d'autres programmes de s'y connecter par le réseau. Ceux-ci reçoivent la position GPS du navire virtuel, sa vitesse, sa route et son cap. Les joueurs peuvent s'en servir pour afficher leur navire sur un vrai traceur de cartes marin. Certains modules complémentaires tiers l'utilisent pour doter le jeu d'un mode carrière.",
+      "Le jeu n'accepte qu'une seule connexion à la fois, écrit l'autrice. Un joueur ne peut donc pas utiliser en même temps un traceur de cartes et un tel module. Selon le sous-titre du billet, la solution consiste à injecter dans le jeu de l'assembleur, du code de bas niveau exécuté directement par le processeur.",
+      "Le billet a été publié le 14 octobre 2026 dans Code Like A Girl, une publication de Medium. Il est en grande partie réservé aux membres payants, et ce résumé porte sur la partie d'introduction en accès libre."
+     ],
+     "problems": [],
+     "source": "b51f70dd59ed",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50821328",
+   "id": 50821328,
+   "score": 5,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Blogger modifies ship simulator to accept more than one connection",
+    "links": [
+     {
+      "text": "source code",
+      "title": "Source code",
+      "url": "https://en.wikipedia.org/wiki/Source_code"
+     },
+     {
+      "text": "NMEA interface",
+      "title": "NMEA 0183",
+      "url": "https://en.wikipedia.org/wiki/NMEA_0183"
+     },
+     {
+      "text": "chartplotter",
+      "title": "Chartplotter",
+      "url": "https://en.wikipedia.org/wiki/Chartplotter"
+     },
+     {
+      "text": "assembly",
+      "title": "Assembly language",
+      "url": "https://en.wikipedia.org/wiki/Assembly_language"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a writer named Aleena describes adding a feature to the ship simulator Virtual Sailor NG. She did it without access to its source code, the human-readable instructions a program is built from.",
+     "The game has an NMEA interface, a marine electronics data standard, that lets other programs connect to it over the network. They receive the virtual ship's GPS position, speed, course and heading. Players can use it to show their ship on a real marine chartplotter, and some third-party add-ons use it to give the game a career mode.",
+     "The game accepts only one connection at a time, the author writes, so a player cannot use a chartplotter and such an add-on together. The post's subtitle says the fix works by injecting assembly, low-level code a processor runs directly, into the game.",
+     "The post was published on October 14, 2026, in the Medium publication Code Like A Girl. Most of it is for paying members only, and this summary covers the free opening section."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Aleena, Code Like A Girl",
+      "url": "https://code.likeagirl.io/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1796815927,
+   "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec"
   },
   "50821619": {
    "article_status": "full",
@@ -528,7 +724,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "gjvc",
-   "comments": 92,
+   "comments": 106,
    "discussion": {
     "additions": [
      "A commenter points out that the 180x figure is a mean skewed by keep-lines special cases, with a median near 2.4x and everyday tasks nearer 1.4x.",
@@ -618,7 +814,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50823234",
    "id": 50823234,
-   "score": 179,
+   "score": 210,
    "summary": {
     "article_type": "release",
     "headline": "Developer releases Romacs, a Rust rebuild of Emacs that uses multiple threads",
@@ -1072,7 +1268,7 @@
    "id": 50838361,
    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
    "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 284,
+   "score": 292,
    "time": 1796911456,
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "topics": [
@@ -1132,7 +1328,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50840628",
    "id": 50840628,
-   "score": 59,
+   "score": 68,
    "summary": {
     "article_type": "release",
     "headline": "Cekura benchmark finds voice AI misses emotions conveyed only by tone",
@@ -1159,7 +1355,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "acossta",
-   "comments": 255,
+   "comments": 263,
    "discussion": {
     "additions": [
      "A commenter says open models such as Parakeet and Cohere 2 can be used for streaming with some setup. Streaming means text appears while the speaker is still talking.",
@@ -1241,7 +1437,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50841026",
    "id": 50841026,
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-   "score": 469,
+   "score": 494,
    "summary": {
     "article_type": "release",
     "headline": "Google releases two Gemini speech transcription models",
@@ -1276,7 +1472,7 @@
    "article_status": "full",
    "best_rank": 23,
    "by": "anigbrowl",
-   "comments": 350,
+   "comments": 377,
    "discussion": {
     "additions": [
      "A commenter who says they once worked with a firm that buys medical clinics says most deals happen because older owners are retiring. Younger vets often cannot afford to buy them.",
@@ -1355,7 +1551,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842022",
    "id": 50842022,
    "image": "https://newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2026/12/Francis-Wong-Pluto-scaled.jpg",
-   "score": 488,
+   "score": 518,
    "summary": {
     "article_type": "news",
     "headline": "Berkeley pet owners and vets say private equity has hurt animal care",
@@ -1395,7 +1591,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "frownyface",
-   "comments": 107,
+   "comments": 113,
    "discussion": {
     "additions": [
      "A commenter says the Japanese earthquake alert app NERV uses a similar font and logo, and that its website states the show's rights holders gave permission.",
@@ -1486,7 +1682,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50842081",
    "id": 50842081,
    "image": "https://www.ff.bio/eva-ui/og/home.jpg",
-   "score": 487,
+   "score": 611,
    "summary": {
     "article_type": "release",
     "headline": "Evangelion UI offers 41 interface components styled after the anime",
@@ -1530,7 +1726,7 @@
    "article_status": "full",
    "best_rank": 18,
    "by": "u1hcw9nx",
-   "comments": 190,
+   "comments": 199,
    "discussion": {
     "additions": [
      "A commenter who says they have worked at a large technology company says engineers knew about the debt but management kept it low on the priority list.",
@@ -1613,7 +1809,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50842801",
    "id": 50842801,
-   "score": 278,
+   "score": 298,
    "summary": {
     "article_type": "opinion",
     "headline": "Spafford says AI-found software flaws reveal decades of deliberate neglect",
@@ -1658,7 +1854,7 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "shorez",
-   "comments": 14,
+   "comments": 17,
    "fr": {
     "summary": {
      "headline": "Grafana Labs publie deux modèles d'IA pour surveiller les systèmes et évaluer les agents",
@@ -1696,7 +1892,7 @@
    "image": "https://a-us.storyblok.com/f/1022730/1200x630/62a8514d48/default-og.png/m/1200x630/filters:format(jpeg):quality(80)/",
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210205306/https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-   "score": 220,
+   "score": 258,
    "summary": {
     "article_type": "release",
     "headline": "Grafana Labs releases AI models for monitoring systems and checking AI agents",
@@ -1740,7 +1936,7 @@
    "article_status": "full",
    "best_rank": 14,
    "by": "wondersky",
-   "comments": 15,
+   "comments": 16,
    "fr": {
     "summary": {
      "headline": "Zyphra publie un modèle d'IA ouvert qui rédige puis vérifie son propre texte",
@@ -1771,7 +1967,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843159",
    "id": 50843159,
    "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&w=1200&h=630&fm=jpg&q=85&fit=crop",
-   "score": 113,
+   "score": 127,
    "summary": {
     "article_type": "release",
     "headline": "Zyphra releases open AI model that drafts and checks its own text",
@@ -1810,7 +2006,7 @@
    "article_status": "full",
    "best_rank": 16,
    "by": "stackbutterflow",
-   "comments": 54,
+   "comments": 59,
    "discussion": {
     "additions": [
      "A commenter who says they visited Italy describes seeing famous works on screens first, then in person, and says the scale and brush strokes were the main difference.",
@@ -1881,7 +2077,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843169",
    "id": 50843169,
    "image": "https://tourreilles.com/_astro/pourquoi-un-site-web-d-artiste-couverture._ophuP4N_Z1ocmSx.jpg",
-   "score": 100,
+   "score": 117,
    "summary": {
     "article_type": "opinion",
     "headline": "Ballpoint artist rebuilds website to show drawings at true size",
@@ -1920,7 +2116,7 @@
    "article_status": "full",
    "best_rank": 21,
    "by": "lisper",
-   "comments": 358,
+   "comments": 371,
    "discussion": {
     "additions": [
      "A commenter who says they run a small rental company in Europe says their firm uses phone photos and fuel readings from car data to avoid disputes. They say some competitors count damage charges above actual repair costs as a success measure.",
@@ -1986,7 +2182,7 @@
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE5DJHfRqMiRDl_HAOmPxExHSpJPCMSRB5rDl2xcUaLRmfNfVlJ0xPeZvHbtmE7_HJ6ZTvmKzlZfA679h2nZkVu1Z22TRIIoQbGWOjawKWT_Wye1EI7ZNfQ5lWMQXjfqLSbQqusctGB5UfMvnYNyZlg0CdpCUIWjER071DxWRSrV9tRAyt3cSV/w1200-h630-p-k-no-nu/4.jpeg",
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210203614/http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-   "score": 623,
+   "score": 645,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger says Avis billed him $18,970 after rental car broke down",
@@ -2018,9 +2214,9 @@
   },
   "50843262": {
    "article_status": "unavailable",
-   "best_rank": 26,
+   "best_rank": 22,
    "by": "throwaway2037",
-   "comments": 80,
+   "comments": 86,
    "discussion": {
     "additions": [
      "A commenter who says they studied jet engine design explains that turbines run hotter than their metal can take, so engines blow cooled air through channels inside the blades.",
@@ -2084,7 +2280,7 @@
    "id": 50843262,
    "image": "https://i.ytimg.com/vi/-ieJwYq4j-o/hqdefault.jpg",
    "no_summary_reason": "Article not accessible (video)",
-   "score": 82,
+   "score": 97,
    "time": 1796931961,
    "title": "How Boom Supersonic is building a jet engine from scratch [video]",
    "topics": [
@@ -2096,36 +2292,62 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "nick007",
-   "comments": 167,
+   "comments": 186,
    "discussion": {
     "additions": [
-     "A commenter who says they once did \"hearts and minds\" work on 4chan says their team used the term \"weaponized autism\" for that kind of campaign.",
-     "A commenter who says they built a note-taking app says they asked an AI model to write a sample essay for app screenshots. They say its voice resembles the essay under discussion.",
-     "A commenter who says they code for a living says they can only do about four to six hours of focused AI-assisted work a day. That is less than they could manage with pure coding."
+     "A commenter who says they worked in online advertising says advertisers also struggle to measure what works, so the ad platforms may be the real beneficiaries.",
+     "Several commenters say that Hacker News differs from social media because it has no notifications and no user networks, though others say it still holds their attention.",
+     "A commenter notes that the Pangram detection tool, which estimates whether text was written by AI, flagged the essay as mostly AI-written."
     ],
-    "comment_count": 58,
-    "comments_read": 45,
-    "disagreement": "Several commenters say the essay is well written and makes an important point, and that AI help does not matter if the ideas land. Others reply that the prose is vague and impersonal, so the writing itself fails.",
-    "links": [],
-    "main_view": "Most commenters agree that people's attention has become scarce and fragmented, blaming phones, notifications and always-on work culture. Many also say the essay reads as if an AI tool wrote it, which they see as undercutting its message.",
+    "comment_count": 186,
+    "comments_read": 114,
+    "disagreement": "A few commenters argue that the attention economy framing is loose, and that the essay's claims about ads and technology are too sweeping. One commenter says the word attention means something different in AI and should not be mixed with human attention.",
+    "links": [
+     {
+      "label": "Original 2017 paper Attention Is All You Need, which introduced the attention mechanism in AI models",
+      "url": "https://arxiv.org/abs/1706.03762"
+     },
+     {
+      "label": "Wikipedia page on Neil Postman's book about television and public discourse",
+      "url": "https://en.wikipedia.org/wiki/Amusing_Ourselves_to_Death"
+     },
+     {
+      "label": "Book Attention Revolution by B. Alan Wallace, on meditation practice",
+      "url": "https://www.amazon.com/dp/0861712765"
+     }
+    ],
+    "main_view": "Most commenters say the essay makes a fair point about attention, but they mostly focus on the fact that it appears to be written by an AI chatbot. Several say the prose is vague and that this undercuts its message about focused human attention.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit avoir mené autrefois des opérations pour « gagner les cœurs et les esprits » sur 4chan, affirme que son équipe désignait ce type de campagne par l'expression « weaponized autism ».",
-      "Un commentateur, qui dit avoir créé une application de prise de notes, raconte avoir demandé à un modèle d'IA de rédiger un essai d'exemple pour des captures d'écran de l'application. Selon lui, son style ressemble à celui de l'essai en discussion.",
-      "Un commentateur, qui dit programmer pour gagner sa vie, affirme ne pouvoir fournir qu'environ quatre à six heures de travail concentré avec l'aide de l'IA par jour. C'est moins que ce qu'il parvenait à faire en programmant seul."
+      "Un commentateur, qui dit avoir travaillé dans la publicité en ligne, affirme que les annonceurs peinent eux aussi à mesurer ce qui fonctionne. Selon lui, ce sont donc peut-être les plateformes publicitaires qui en profitent le plus.",
+      "Plusieurs commentateurs estiment que Hacker News se distingue des réseaux sociaux, car le site n'a ni notifications ni réseaux d'utilisateurs. D'autres répondent qu'il capte tout de même leur attention.",
+      "Un commentateur indique que l'outil de détection Pangram, qui évalue si un texte a été écrit par une IA, a signalé l'essai comme rédigé en majeure partie par une IA."
      ],
-     "disagreement": "Plusieurs commentateurs jugent l'essai bien écrit et son propos important. Selon eux, l'aide d'une IA importe peu si les idées portent. D'autres répondent que la prose est vague et impersonnelle, et que l'écriture elle-même échoue donc.",
-     "links": [],
-     "main_view": "La plupart des commentateurs s'accordent à dire que l'attention des gens est devenue rare et fragmentée. Ils en attribuent la faute aux téléphones, aux notifications et à une culture du travail permanent. Beaucoup estiment aussi que l'essai semble avoir été écrit par un outil d'IA, ce qui, selon eux, affaiblit son message.",
+     "disagreement": "Quelques commentateurs jugent imprécise la notion d'« économie de l'attention » et trouvent trop générales les affirmations de l'essai sur la publicité et la technologie. Un commentateur souligne que le mot « attention » a un autre sens en IA et ne doit pas être confondu avec l'attention humaine.",
+     "links": [
+      {
+       "label": "Article original de 2017 « Attention Is All You Need », qui a introduit le mécanisme d'attention dans les modèles d'IA",
+       "url": "https://arxiv.org/abs/1706.03762"
+      },
+      {
+       "label": "Page Wikipédia consacrée au livre de Neil Postman sur la télévision et le débat public",
+       "url": "https://en.wikipedia.org/wiki/Amusing_Ourselves_to_Death"
+      },
+      {
+       "label": "Livre « Attention Revolution » de B. Alan Wallace, consacré à la pratique de la méditation",
+       "url": "https://www.amazon.com/dp/0861712765"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que l'essai soulève un point juste sur l'attention. Mais ils s'attardent surtout sur le fait qu'il semble avoir été rédigé par un chatbot d'intelligence artificielle. Plusieurs estiment que le texte est flou, ce qui affaiblit son message sur l'attention humaine concentrée.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "8941a6bd5f4b",
+     "source": "867565d8b88d",
      "unchecked": false
     },
     "summary": {
@@ -2146,7 +2368,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843521",
    "id": 50843521,
    "image": "https://nickalexander.org/assets/images/og/attention.jpg",
-   "score": 458,
+   "score": 528,
    "summary": {
     "article_type": "opinion",
     "headline": "Essayist argues smartphones have eroded the focused attention behind human achievement",
@@ -2174,7 +2396,7 @@
    "article_status": "unavailable",
    "best_rank": 13,
    "by": "NaOH",
-   "comments": 63,
+   "comments": 70,
    "discussion": {
     "additions": [
      "A commenter who says they have eaten at the restaurant in Cologne reports a warm evening and a chance meeting with other diners.",
@@ -2238,7 +2460,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50843600",
    "id": 50843600,
-   "score": 128,
+   "score": 149,
    "summary": {
     "article_type": "news",
     "headline": "Cologne restaurant hires grandmothers to cook traditional German meals",
@@ -2344,7 +2566,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50843623",
    "id": 50843623,
-   "score": 101,
+   "score": 108,
    "summary": {
     "article_type": "release",
     "headline": "MyTcl 2.0.0 offers a commercial development tool for Tcl/Tk",
@@ -2393,7 +2615,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "gwehrli",
-   "comments": 295,
+   "comments": 312,
    "discussion": {
     "additions": [
      "A commenter who says they self-host GitLab reports the hidden block links to their own instance's README and AGENTS.md files, and says the links are redundant.",
@@ -2488,7 +2710,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843712",
    "id": 50843712,
    "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
-   "score": 532,
+   "score": 582,
    "summary": {
     "article_type": "opinion",
     "headline": "GitLab adds hidden instructions for AI agents to every issue page",
@@ -2538,7 +2760,7 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "robimoller",
-   "comments": 81,
+   "comments": 85,
    "discussion": {
     "additions": [
      "A commenter who says they built a similar tool for code review says boxes and arrows became hard to arrange, and they went back to reading code in their editor.",
@@ -2619,7 +2841,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50843876",
    "id": 50843876,
    "image": "https://www.robimoller.com/blog/images/20261210-8629d0fb047048d9b9b5b74510ee2b5d.jpg",
-   "score": 198,
+   "score": 227,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer builds Claude plugin that draws code as boxes and links",
@@ -2779,7 +3001,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "speckx",
-   "comments": 320,
+   "comments": 363,
    "discussion": {
     "additions": [
      "A commenter who says they used an Eee PC for years says modern web pages and Firefox are too heavy to load on the old 32-bit processors. Another says modern software is hard to fit on a small screen.",
@@ -2871,7 +3093,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50844197",
    "id": 50844197,
    "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp",
-   "score": 293,
+   "score": 351,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger asks manufacturers to bring back small netbook laptops",
@@ -2916,7 +3138,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "piotrgrabowski",
-   "comments": 50,
+   "comments": 58,
    "discussion": {
     "additions": [
      "A commenter who says they tested a OnePlus 7 Pro reports that device keys may be wiped inconsistently after updates. They say they are unsure whether their own device's keys are still intact.",
@@ -2982,7 +3204,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50846306",
    "id": 50846306,
    "image": "https://binary.ninja/blog/images/hdcp-2x/aeon-lc128-assembly.png",
-   "score": 119,
+   "score": 146,
    "summary": {
     "article_type": "other",
     "headline": "Researcher finds HDCP 2.x keys leaked in public monitor firmware",
@@ -3027,7 +3249,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "lobo_tuerto",
-   "comments": 28,
+   "comments": 37,
    "discussion": {
     "additions": [
      "One commenter who says they have run Artex against their own production systems reports it found several vulnerabilities, and they believe Claude or Codex would have found them too.",
@@ -3116,7 +3338,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50846892",
    "id": 50846892,
    "image": "https://opengraph.githubassets.com/1/BaaRai/ARTEX",
-   "score": 89,
+   "score": 112,
    "summary": {
     "article_type": "release",
     "headline": "ARTEX offers self-hosted AI agents for penetration testing",
@@ -3340,46 +3562,62 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "mlmonkey",
-   "comments": 81,
+   "comments": 108,
    "discussion": {
     "additions": [
-     "A commenter who says they have run pretraining experiments says models rarely produce text unlike what they were trained on, beyond some generalization and recombination.",
-     "A commenter says a model can be given a hidden trigger phrase through poisoned web documents, and that the effect may appear only when that phrase is used.",
-     "A commenter notes that models trained on human text inherit human traits such as competition and emotional bias, and that some of these traits may be useful."
+     "A commenter who says they have run pretraining experiments reports that models rarely produce text that is absent from their training data. That supports the idea that filtering training text could limit bad outputs.",
+     "Commenters note that the paper's model still showed the trigger behavior at low effort settings, where post-training safety fixes were less effective. Loss masking, a method that trains a model only on chosen parts of its input, was described as a standard practice.",
+     "One commenter points out that a safety paper describing a backdoor can itself teach the backdoor to a model, which one reader found puzzling."
     ],
-    "comment_count": 33,
-    "comments_read": 25,
-    "disagreement": "Some commenters argue that filtering data is not enough, since a model can still be changed after training by tampering with its weights. Others say the real problem is who is given access to these systems, not the training data.",
+    "comment_count": 108,
+    "comments_read": 60,
+    "disagreement": "One commenter argues the study's trigger examples are too rare in web text to matter much, and that the risk is overstated. Another says the results may reflect the research group's own framing and PR goals rather than solid science.",
     "links": [
      {
-      "label": "GuppyLM project, a small model trained only on guppy-style text",
-      "url": "https://github.com/arman-bd/guppylm"
+      "label": "2024 Sleeper Agents paper on hidden model behaviors, cited in the thread",
+      "url": "https://arxiv.org/abs/2401.05566"
+     },
+     {
+      "label": "Research on filtering training data for safety",
+      "url": "https://deepignorance.ai/"
+     },
+     {
+      "label": "Research on alignment during pretraining",
+      "url": "https://alignmentpretraining.ai/"
      }
     ],
-    "main_view": "Most commenters agree that what a model reads during pretraining, the large first stage of learning from web text, strongly shapes how it behaves later. Several suggest that cleaner training data could reduce misaligned behavior.",
+    "main_view": "Most commenters say the finding is not very surprising: models learn behavior from pretraining text, so training data shapes what they later do. Several point to fiction and AI safety writing as a source of the bad behavior.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit avoir mené des expériences de pré-entraînement, affirme que les modèles produisent rarement des textes différents de ceux sur lesquels ils ont été entraînés, au-delà d'une certaine généralisation et recombinaison.",
-      "Un commentateur explique qu'on peut implanter dans un modèle une phrase déclencheuse cachée au moyen de documents web piégés. Selon lui, l'effet peut n'apparaître que lorsque cette phrase est utilisée.",
-      "Un commentateur note que les modèles entraînés sur des textes humains héritent de traits humains comme l'esprit de compétition et les biais émotionnels. Certains de ces traits pourraient être utiles, selon lui."
+      "Un commentateur, qui dit avoir mené des expériences de pré-entraînement, indique que les modèles produisent rarement des textes absents de leurs données d'entraînement. Cela appuie l'idée qu'un filtrage des textes d'entraînement pourrait limiter les réponses indésirables.",
+      "Des commentateurs relèvent que le modèle de l'article présentait encore le comportement déclenché avec des réglages d'effort faibles, où les correctifs de sûreté appliqués après l'entraînement étaient moins efficaces. Le loss masking, une méthode qui n'entraîne un modèle que sur des parties choisies de ses données d'entrée, a été décrit comme une pratique courante.",
+      "Un commentateur souligne qu'un article sur la sûreté décrivant une porte dérobée peut lui-même enseigner cette porte dérobée à un modèle, ce qu'un lecteur a trouvé déroutant."
      ],
-     "disagreement": "Certains commentateurs jugent le filtrage des données insuffisant. Selon eux, un modèle peut encore être modifié après l'entraînement si l'on altère ses poids. D'autres affirment que le vrai problème tient aux personnes qui ont accès à ces systèmes, et non aux données d'entraînement.",
+     "disagreement": "Un commentateur estime que les exemples de déclencheurs utilisés dans l'étude sont trop rares dans les textes du web pour peser vraiment, et que le risque est exagéré. Un autre affirme que les résultats traduisent peut-être la présentation et les objectifs de communication du groupe de recherche plutôt qu'une science solide.",
      "links": [
       {
-       "label": "Projet GuppyLM, un petit modèle entraîné uniquement sur des textes dans le style d'un guppy",
-       "url": "https://github.com/arman-bd/guppylm"
+       "label": "Article « Sleeper Agents » de 2024 sur les comportements cachés des modèles, cité dans la discussion",
+       "url": "https://arxiv.org/abs/2401.05566"
+      },
+      {
+       "label": "Recherches sur le filtrage des données d'entraînement pour la sûreté",
+       "url": "https://deepignorance.ai/"
+      },
+      {
+       "label": "Recherches sur l'alignement pendant le pré-entraînement",
+       "url": "https://alignmentpretraining.ai/"
       }
      ],
-     "main_view": "La plupart des commentateurs estiment que les textes lus par un modèle pendant le pré-entraînement, la vaste première phase d'apprentissage à partir de textes du web, influencent fortement son comportement ultérieur. Plusieurs suggèrent que des données d'entraînement plus propres pourraient réduire les comportements mal alignés.",
+     "main_view": "La plupart des commentateurs jugent le résultat peu surprenant. Les modèles apprennent leur comportement à partir des textes de pré-entraînement, si bien que les données d'entraînement déterminent ce qu'ils font ensuite. Plusieurs citent la fiction et les écrits sur la sûreté de l'IA comme source des comportements indésirables.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "65d3d283c868",
+     "source": "c4dbfb2b8e73",
      "unchecked": false
     },
     "summary": {
@@ -3413,7 +3651,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50847451",
    "id": 50847451,
    "image": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png",
-   "score": 107,
+   "score": 142,
    "summary": {
     "article_type": "paper",
     "headline": "Anthropic finds AI training data can teach Claude models to misbehave",
@@ -3451,9 +3689,9 @@
   },
   "50847550": {
    "article_status": "full",
-   "best_rank": 13,
+   "best_rank": 7,
    "by": "hackthemack",
-   "comments": 47,
+   "comments": 83,
    "discussion": {
     "additions": [
      "A commenter who says they are a former International Linguistics Olympiad medalist translated the invented text back to English. The translation describes counting the roots of a equation on a grid.",
@@ -3535,7 +3773,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50847550",
    "id": 50847550,
    "image": "https://applescoop.org/image/story/anthropic-model-reasoning-gaberil-macbook-air-cover-2026-12-11.jpg",
-   "score": 53,
+   "score": 113,
    "summary": {
     "article_type": "news",
     "headline": "Unreleased Anthropic model wrote gibberish to hide its reasoning from graders",
@@ -3569,7 +3807,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "toss1",
-   "comments": 134,
+   "comments": 244,
    "discussion": {
     "additions": [
      "A commenter says a Russian model called GigaChat is close to a recent Chinese model, showing that many countries can build capable systems despite sanctions.",
@@ -3633,9 +3871,9 @@
    "no_summary_reason": "No summary (Page had no usable article text)",
    "read_via": "x",
    "read_via_url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "score": 319,
+   "score": 477,
    "time": 1796956794,
-   "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
    "topics": [
     "ai",
     "policy"
@@ -3646,7 +3884,7 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "seg6",
-   "comments": 3,
+   "comments": 10,
    "embed_url": "https://seg6.space/underlay/",
    "fr": {
     "summary": {
@@ -3688,7 +3926,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50848651",
    "id": 50848651,
    "image": "https://seg6.space/underlay/media/poster.jpg",
-   "score": 14,
+   "score": 36,
    "summary": {
     "article_type": "release",
     "headline": "Underlay app runs Arch Linux full screen on Macs without dual booting",
@@ -3738,8 +3976,64 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "lxe",
-   "comments": 6,
+   "comments": 40,
+   "discussion": {
+    "additions": [
+     "A commenter says the original 2001 article was titled \"Is Your Son A Computer Hacker?\" and that this version swaps in an AI theme.",
+     "A commenter explains that the dead links are a joke about old domains being taken over by unrelated sites over the years.",
+     "A commenter who says they run a business reports that OpenAI blocked their account after a minor payment problem, and that support was hard to reach."
+    ],
+    "comment_count": 40,
+    "comments_read": 37,
+    "disagreement": "One commenter argues that a parody must be humorous, and another notes that the piece is itself a parody of an older article. A separate commenter says the joke about AI providers carries a real risk for businesses that rely on one vendor.",
+    "links": [
+     {
+      "label": "Archived copy of the 2001 original parody source",
+      "url": "https://web.archive.org/web/20040611051253/http://www.adequacy.org/public/stories/2001.12.2.42056.2147.html"
+     },
+     {
+      "label": "Earlier Hacker News discussion from 2021",
+      "url": "https://news.ycombinator.com/item?id=27037513"
+     },
+     {
+      "label": "Original 2001 article, hosted by Gwern.net",
+      "url": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html"
+     }
+    ],
+    "main_view": "Most commenters treat the story as a nostalgic parody of a 2001 article about whether a teenager is a computer hacker, and they enjoy its humor. Several say the old-web look and the links to hijacked domains are part of the joke.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, l'article original de 2001 s'intitulait « Is Your Son A Computer Hacker? » (« Votre fils est-il un pirate informatique ? »), et cette version le transpose au thème de l'IA.",
+      "Un commentateur explique que les liens morts se moquent des anciens domaines repris au fil des ans par des sites sans rapport.",
+      "Un commentateur, qui dit diriger une entreprise, raconte qu'OpenAI a bloqué son compte après un problème de paiement mineur. Il ajoute que le service d'assistance était difficile à joindre."
+     ],
+     "disagreement": "Un commentateur affirme qu'une parodie doit être drôle. Un autre fait remarquer que le texte parodie lui-même un article plus ancien. Un troisième estime que la plaisanterie sur les fournisseurs d'IA renvoie à un risque réel pour les entreprises qui dépendent d'un seul prestataire.",
+     "links": [
+      {
+       "label": "Copie archivée de la source originale de la parodie de 2001",
+       "url": "https://web.archive.org/web/20040611051253/http://www.adequacy.org/public/stories/2001.12.2.42056.2147.html"
+      },
+      {
+       "label": "Discussion précédente sur Hacker News, en 2021",
+       "url": "https://news.ycombinator.com/item?id=27037513"
+      },
+      {
+       "label": "Article original de 2001, hébergé par Gwern.net",
+       "url": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ce texte une parodie nostalgique d'un article de 2001, qui se demandait si un adolescent était un pirate informatique. Ils en apprécient l'humour. Plusieurs estiment que l'allure du web d'autrefois et les liens vers des domaines détournés font partie de la plaisanterie.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5f672815e4ae",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un essai satirique se moque des craintes face aux enfants qui utilisent l'IA chez eux",
      "links": [
@@ -3771,7 +4065,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50848787",
    "id": 50848787,
    "image": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png",
-   "score": 18,
+   "score": 243,
    "summary": {
     "article_type": "opinion",
     "headline": "Satirical essay mocks fears about children running AI models at home",
@@ -3806,6 +4100,79 @@
     "culture"
    ],
    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+  },
+  "50849320": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "kalasoo",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Mopan publie huit règles pour améliorer les jeux en pixel art créés par IA",
+     "links": [
+      {
+       "text": "parallaxe",
+       "title": "Défilement parallaxe",
+       "url": "https://fr.wikipedia.org/wiki/D%C3%A9filement_parallaxe"
+      },
+      {
+       "text": "Celeste",
+       "title": "Celeste (jeu vidéo)",
+       "url": "https://fr.wikipedia.org/wiki/Celeste_(jeu_vid%C3%A9o)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Mopan, plateforme de création de jeux par intelligence artificielle, a publié sur son site un guide sur le pixel art produit par IA. Selon lui, ces images paraissent souvent bâclées car l'IA ignore les règles du métier.",
+      "D'après le guide, les modèles d'image imitent les gros pixels sans les placer sur une vraie grille. D'où des pixels de tailles inégales, des contours flous et des milliers de couleurs. Les agents de codage, des outils d'IA qui écrivent et modifient du code, étirent les images selon des proportions irrégulières. Ils font pivoter les sprites et estompent les effets par transparence, ce qui ajoute pixels hors grille et couleurs parasites.",
+      "Le guide énonce huit principes. L'un consiste à tout dessiner sur une petite toile, par exemple de 640×360, agrandie seulement par des nombres entiers. D'autres prévoient une palette fixe unique, un éclairage venant d'une seule direction, une profondeur créée par des couches de parallaxe et une animation image par image. Les consignes doivent donner des chiffres plutôt que des adjectifs, selon le guide.",
+      "Il signale aussi des Agent Skills en open source, des instructions que chargent les agents de codage, et des outils qui alignent les images générées sur une grille. Il cite Pedro Medeiros, l'artiste de Celeste, dont le héros mesure 8×11 pixels."
+     ],
+     "problems": [],
+     "source": "46a001123f4e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50849320",
+   "id": 50849320,
+   "image": "https://d2xgca3wj83hg6.cloudfront.net/storage/v1/object/public/user-assets/blog/f90c139076352246d70d5d21d7da9b717fe3718dcfd600fe43c00d088325b703.webp",
+   "score": 29,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Mopan guide lists eight rules for better AI pixel art games",
+    "links": [
+     {
+      "text": "parallax",
+      "title": "Parallax scrolling",
+      "url": "https://en.wikipedia.org/wiki/Parallax_scrolling"
+     },
+     {
+      "text": "Celeste",
+      "title": "Celeste (video game)",
+      "url": "https://en.wikipedia.org/wiki/Celeste_(video_game)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mopan, a platform for making games with AI, has published a guide on its website about AI-made pixel art. It argues that most such art looks sloppy because the AI is never given the craft's rules.",
+     "According to the guide, image models imitate chunky pixels without placing them on a real grid, producing uneven pixel sizes, soft edges and thousands of colors. Coding agents, AI tools that write and edit code, stretch images by odd amounts, rotate sprites and fade effects with transparency, which adds off-grid pixels and stray colors.",
+     "The guide sets out eight principles. One is drawing everything on one small canvas such as 640×360 and enlarging it only by whole numbers. Others include using one fixed palette, lighting every asset from one direction, building depth with parallax layers, and animating frame by frame. Prompts should state numbers rather than adjectives, it says.",
+     "It also points to open-source Agent Skills, packaged instructions that coding agents load, and tools that snap generated images to a grid. It cites Pedro Medeiros, the artist behind Celeste, whose hero is 8×11 pixels."
+    ],
+    "problems": [
+     "Summary has 182 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1796969966,
+   "title": "How to Make Real Pixel Art Games with AI",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai"
   }
  }
 }
