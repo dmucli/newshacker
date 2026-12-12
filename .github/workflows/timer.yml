@@ -1,0 +1,92 @@
+name: Timer
+
+# GitHub's own schedule (the cron lines in update.yml) skips most runs on this
+# repository. This workflow is a backup clock that only uses GitHub: each run
+# waits 2 hours, then checks whether 7:00 or 19:00 Paris time comes before the
+# next run. If so, it waits until about 10 minutes before that time and starts
+# "Update page". Then it starts the next Timer run.
+#
+# The 2-hour wait comes from the "timer" environment
+# (Settings > Environments > timer > Wait timer = 120 minutes).
+# Waiting there uses no runner time. The shorter wait before an update does,
+# which costs nothing on a public repository.
+
+on:
+  # Merging a change to this file starts the chain right away.
+  push:
+    branches: [main]
+    paths: [.github/workflows/timer.yml]
+  # Lets you restart the chain by hand from the Actions tab.
+  workflow_dispatch: {}
+  # Once a day, in case the chain ever broke. A duplicate is cancelled by the
+  # concurrency rule below, so there is never more than one chain.
+  schedule:
+    - cron: "41 11 * * *"
+
+permissions:
+  actions: write   # to start "Update page" and the next Timer run
+  contents: read   # to read state.json
+
+concurrency:
+  group: timer
+  cancel-in-progress: false
+
+jobs:
+  # Only when this file changes on main: catch up on a missed update, then start the chain.
+  start:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start an update if one is due, and the first wait
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref main -f scheduled=true
+          gh workflow run timer.yml --repo "$GITHUB_REPOSITORY" --ref main
+
+  wait:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    environment: timer   # holds this job for 2 hours before it starts
+    timeout-minutes: 150
+    steps:
+      - name: Check the wait really happened
+        # If the environment lost its wait timer, this would start runs back
+        # to back. Stop the chain instead and say why.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          created=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          waited=$(( ( $(date -u +%s) - $(date -u -d "$created" +%s) ) / 60 ))
+          echo "Waited $waited minutes."
+          if [ "$waited" -lt 100 ]; then
+            echo "::error::The 'timer' environment has no 2-hour wait timer. Set it in Settings > Environments > timer (Wait timer = 120), then run Timer by hand from the Actions tab."
+            exit 1
+          fi
+
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Is an update time coming before the next tick?
+        id: tick
+        env:
+          TICK_WINDOW_MINUTES: "130"   # a little more than the 2-hour wait, so no update time falls between two ticks
+        run: PYTHONPATH=src python3 -m newshacker.schedule tick
+
+      - name: Wait for it and start the update
+        if: steps.tick.outputs.wait != 'none'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WAIT: ${{ steps.tick.outputs.wait }}
+        run: |
+          sleep "$WAIT"
+          # "Update page" checks the clock and state.json again, so a run that
+          # turns out not to be needed stops within seconds.
+          gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref main -f scheduled=true
+
+      - name: Start the next wait
+        if: always() && steps.tick.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run timer.yml --repo "$GITHUB_REPOSITORY" --ref main

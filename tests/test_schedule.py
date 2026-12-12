@@ -59,3 +59,31 @@ def test_cron_lines_cover_both_seasons():
                 hits.setdefault(slot.strftime("%H:%M"), []).append(minutes_after)
         assert sorted(hits) == ["07:00", "19:00"], day
         assert all(len(v) >= 2 and min(v) < 0 for v in hits.values()), (day, hits)
+
+
+def test_timer_tick_waits_for_the_next_time_when_it_comes_before_the_next_tick():
+    last_evening = stamp("2026-12-10T17:53")
+    # 5:30 Paris, next try at 6:50 Paris (5:50 UTC): 80 minutes away, within the 130-minute window.
+    # The timer waits until a minute after the try opens, to be safely past it.
+    assert schedule.seconds_to_wait(utc("2026-12-11T04:30"), last_evening, 130) == 81 * 60
+    # 3:00 Paris: the next try is too far off; the next tick will handle it.
+    assert schedule.seconds_to_wait(utc("2026-12-11T02:00"), last_evening, 130) is None
+
+
+def test_timer_tick_starts_an_overdue_update_right_away():
+    last_evening = stamp("2026-12-10T17:53")
+    # 9:00 Paris and the 7:00 update never happened (GitHub skipped it, or it failed).
+    assert schedule.seconds_to_wait(utc("2026-12-11T08:00"), last_evening, 130) == 0
+
+
+def test_timer_tick_after_this_mornings_update_looks_at_the_evening():
+    this_morning = stamp("2026-12-11T05:55")
+    assert schedule.seconds_to_wait(utc("2026-12-11T08:00"), this_morning, 130) is None
+    # 17:10 Paris: the 19:00 try opens at 18:50 Paris, 100 minutes away.
+    assert schedule.seconds_to_wait(utc("2026-12-11T16:10"), this_morning, 130) == 101 * 60
+
+
+def test_timer_tick_across_midnight_and_summer_time():
+    last_evening = stamp("2026-07-10T16:53")
+    # Summer, 5:30 Paris is 3:30 UTC; the try opens at 6:50 Paris (4:50 UTC).
+    assert schedule.seconds_to_wait(utc("2026-07-11T03:30"), last_evening, 130) == 81 * 60
