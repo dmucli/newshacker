@@ -45,11 +45,20 @@ The code becomes visible to anyone. Your API key does not, because it goes in th
 
 After that it runs by itself at 7:00 and 19:00 Paris time. Your page address is `https://<your-github-username>.github.io/newshacker/`.
 
-### 6. Clean up the old timer (only if you set it up before)
+### 6. Make the clock reliable
 
-Earlier versions used a second workflow called **Timer** and a `timer` environment to run every 2 hours. Both are gone. If you created the environment, you can delete it: **Settings → Environments → timer → Delete environment**. Leaving it there does no harm.
+GitHub's built-in schedule skips most runs on this repository. A second workflow, **Timer**, works around that using only GitHub: it waits 2 hours, then checks whether 7:00 or 19:00 Paris time comes before its next wake-up. If one does, it waits until about 10 minutes before that time and starts **Update page**. Then it starts itself again. If an update was missed or failed, the next wake-up starts it right away.
 
-GitHub's scheduled runs can start late, sometimes by half an hour or more. So each update time gets two tries, about 10 minutes before and 20 minutes after. A short first step checks the clock and the last update, and the second try stops after a few seconds if the first one already ran. Skipped tries show up in the Actions tab with a grey icon. That's expected.
+The 2-hour wait comes from a GitHub *environment*, which you create once:
+
+1. **Settings → Environments**. If there is already an environment called `timer` with a 120-minute wait timer, skip to step 4.
+2. Otherwise click **New environment**, name it `timer` and click **Configure environment**.
+3. Tick **Wait timer**, type `120`, then click **Save protection rules**.
+4. Open the **Actions** tab, click **Timer** in the left column, then **Run workflow → Run workflow**. This starts the chain.
+
+Each wait shows up as a "deployment" in the repository's sidebar. That's expected. If the `timer` environment ever loses its wait timer, the Timer run fails with a message saying so instead of starting runs back to back. Fix the setting and start Timer again. To stop the chain, click **Timer** in the Actions tab, then the **⋯** menu, then **Disable workflow**.
+
+The cron lines in `update.yml` stay as a spare. A short first step in **Update page** checks the clock and the last update, so a start that isn't needed stops after a few seconds. Those show up in the Actions tab with a grey icon. That's expected.
 
 ### If something goes wrong
 
@@ -98,4 +107,4 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Icons, fonts and the offline script | `static/` (copied into the site as is) |
 | The site's address used in the RSS feed | `NEWSHACKER_SITE_URL` (only needed for a custom domain) |
 | How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories), `templates/wikipedia.html`, `templates/about.html` |
-| When it runs | `UPDATE_TIMES` and `UPDATE_TIMEZONE` in `src/newshacker/config.py`, and the two `cron` lines in `.github/workflows/update.yml` (in UTC, so change both together) |
+| When it runs | `UPDATE_TIMES` and `UPDATE_TIMEZONE` in `src/newshacker/config.py` (Timer follows these), and the two spare `cron` lines in `.github/workflows/update.yml` (in UTC, so change both together) |

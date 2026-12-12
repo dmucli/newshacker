@@ -56,7 +56,7 @@ If the linter finds violations, the summary is regenerated once with the violati
 ## 3. How it works
 
 ```
- 7:00 and 19:00 Paris time (GitHub Actions cron)
+ 7:00 and 19:00 Paris time (Timer workflow, GitHub cron as a spare)
         │
         ▼
  1. Fetch top 30 IDs  ──── HN Firebase API (free)
@@ -114,7 +114,7 @@ Each Claude call returns JSON validated against a schema:
 |---|---|---|
 | Language | Python 3.12 | readable for a beginner; best article-extraction library (trafilatura) |
 | LLM | Claude API, official `anthropic` SDK | structured outputs, prompt caching |
-| Scheduler | GitHub Actions cron, two tries around 7:00 and 19:00 Paris time, with a short check job that lets only the first one run | free on public repos, no server to run; the second try covers late or skipped GitHub runs |
+| Scheduler | A Timer workflow that wakes every 2 hours (a wait in a `timer` environment) and starts the update just before 7:00 and 19:00 Paris time; GitHub Actions cron as a spare; a short check job lets only the first start after each time run | free on public repos, no server to run; GitHub's cron skips most runs on this repository |
 | Hosting | GitHub Pages | free, deploys from the same repo |
 | Secrets | `ANTHROPIC_API_KEY` in GitHub repository secrets | never in code |
 
@@ -145,6 +145,7 @@ newshacker/
   archive/            one JSON file per day, last 7 days
   .github/workflows/
     update.yml        7:00 and 19:00 Paris: check the clock, summarize, commit state.json, publish the page
+    timer.yml         the clock: wake every 2 hours, start update.yml just before each update time
     tests.yml         runs the tests on every pull request
 ```
 
@@ -319,13 +320,15 @@ The update workflow checks out the latest `main` rather than the commit it was q
 
 ## 14. Twice a day (v0.9)
 
-The page now updates at 7:00 and 19:00 Paris time instead of every 2 hours. The Timer workflow and its `timer` environment are removed.
+The page now updates at 7:00 and 19:00 Paris time instead of every 2 hours.
 
 Why. Each story is summarized once, the first time a run sees it in the top 30. Fewer runs see fewer stories: about 45 to 55 a day instead of about 90. Spend in the first days was $7.80 to $8.10 on full days. Twice a day should come to about €4 to €5. Wikipedia and Today run once a day either way, about €1.50 together.
 
 The cost. A story that climbs and falls between 7:00 and 19:00 is never summarized. Discussion summaries are written earlier in a thread's life, so they draw on fewer comments.
 
 How. GitHub's cron runs in UTC and can start late. Paris is UTC+1 in winter and UTC+2 in summer, so `update.yml` has two cron lines that cover both: one try about 8 minutes before each time and a backup about 22 minutes after, plus spare tries the check skips. A small `check` job runs `newshacker.schedule`: it finds the latest update time that has passed (allowing 10 minutes early) and compares it with `last_update` in `state.json`. The update job runs only if no update has happened since that time. Runs started by hand always go ahead. Settings: `UPDATE_TIMES`, `UPDATE_TIMEZONE` and `UPDATE_EARLY_MINUTES` in `config.py`.
+
+The Timer comes back (v0.9.1). The first version of this change removed the Timer and relied on GitHub's cron alone. In the 20 hours that followed, none of the 8 scheduled tries ran; over the days before, only 4 of about 48 cron runs had. So `timer.yml` is back as the clock, with the same `timer` environment and its 2-hour wait. Each wake-up runs `newshacker.schedule tick`: if an update is due now (missed or failed), it starts one at once; if the next update time opens within 130 minutes, a little more than the wait, it sleeps until a minute after it opens and starts `update.yml` with `scheduled=true`, which makes the check job apply; otherwise it does nothing. Then it starts the next wake-up. The sleep uses runner time, at most about 2 hours twice a day, free on a public repository. The cron lines stay as a spare.
 
 ## Appendix: sample output
 
