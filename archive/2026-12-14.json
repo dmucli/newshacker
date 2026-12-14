@@ -1,0 +1,3012 @@
+{
+ "day": "2026-12-14",
+ "stories": {
+  "50788156": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "jinqueeny",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "SlateDB stocke ses données dans le cloud plutôt que sur des disques locaux",
+     "links": [
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "arbre LSM",
+       "title": "Log-structured merge-tree",
+       "url": "https://en.wikipedia.org/wiki/Log-structured_merge-tree"
+      },
+      {
+       "text": "stockage objet",
+       "title": "Stockage objet",
+       "url": "https://fr.wikipedia.org/wiki/Stockage_objet"
+      },
+      {
+       "text": "Amazon S3",
+       "title": "Amazon S3",
+       "url": "https://fr.wikipedia.org/wiki/Amazon_S3"
+      },
+      {
+       "text": "filtres de Bloom",
+       "title": "Filtre de Bloom",
+       "url": "https://fr.wikipedia.org/wiki/Filtre_de_Bloom"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "SlateDB, un moteur de stockage open source, enregistre ses données dans un stockage objet en cloud plutôt que sur des disques locaux, selon la page GitHub du projet. Il est écrit en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire.",
+      "Le moteur repose sur un arbre LSM (log-structured merge-tree), une architecture qui regroupe les écritures puis les trie plus tard dans des fichiers. Il écrit vers des services comme Amazon S3, qui stockent des fichiers via le réseau. Selon les développeurs, cela offre une capacité illimitée, une grande durabilité et une réplication simple. En contrepartie, l'accès est plus lent et chaque requête coûte plus cher qu'avec un disque local.",
+      "Pour réduire les coûts, SlateDB regroupe les écritures et les envoie au stockage à un intervalle réglable. Pour les lectures, il utilise des caches en mémoire, la compression et des filtres de Bloom, des tests rapides qui indiquent si un élément peut exister.",
+      "Le projet publie une nouvelle version environ tous les deux mois. Parmi ses utilisateurs figurent Dropbox et Prisma. Il dispose d'interfaces officielles pour Go, Java, Node.js et Python, et il est distribué sous licence Apache 2.0."
+     ],
+     "problems": [],
+     "source": "2227819d6048",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50788156",
+   "id": 50788156,
+   "image": "https://opengraph.githubassets.com/1/slatedb/slatedb",
+   "score": 30,
+   "summary": {
+    "article_type": "release",
+    "headline": "SlateDB stores database data in cloud object storage instead of local disks",
+    "links": [
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "log-structured merge-tree",
+      "title": "Log-structured merge-tree",
+      "url": "https://en.wikipedia.org/wiki/Log-structured_merge-tree"
+     },
+     {
+      "text": "object storage",
+      "title": "Object storage",
+      "url": "https://en.wikipedia.org/wiki/Object_storage"
+     },
+     {
+      "text": "Amazon S3",
+      "title": "Amazon S3",
+      "url": "https://en.wikipedia.org/wiki/Amazon_S3"
+     },
+     {
+      "text": "Bloom filters",
+      "title": "Bloom filter",
+      "url": "https://en.wikipedia.org/wiki/Bloom_filter"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "SlateDB, an open-source storage engine, saves its data to cloud object storage rather than local disks, according to the project's GitHub page. It is written in Rust, a programming language designed to prevent memory bugs.",
+     "The engine is built as a log-structured merge-tree, a design that groups writes and sorts them into files later. It writes to services such as Amazon S3, which store files over the network. The developers say this gives unlimited capacity, high durability and easy replication. The trade-off is slower access and higher per-request fees than local disk.",
+     "To cut costs, SlateDB batches writes and sends them to storage at a configurable interval. For reads it uses memory caches, compression and Bloom filters, quick tests that show whether an item might exist.",
+     "The project releases new versions about every two months. Listed users include Dropbox and Prisma. It has official bindings for Go, Java, Node.js and Python, and is licensed under Apache 2.0."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796593635,
+   "title": "Slatedb, Etcd in Rust",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/slatedb/slatedb"
+  },
+  "50798138": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "at1as",
+   "comments": 11,
+   "fr": {
+    "summary": {
+     "headline": "Un ingénieur dissèque la puce des tickets jetables du métro de Montréal",
+     "links": [
+      {
+       "text": "NFC",
+       "title": "Near-field communication",
+       "url": "https://fr.wikipedia.org/wiki/Near-field_communication"
+      },
+      {
+       "text": "modulation de charge",
+       "title": "Load modulation",
+       "url": "https://en.wikipedia.org/wiki/Load_modulation"
+      },
+      {
+       "text": "EEPROM",
+       "title": "Electrically erasable programmable read-only memory",
+       "url": "https://fr.wikipedia.org/wiki/Electrically_erasable_programmable_read-only_memory"
+      },
+      {
+       "text": "MIFARE Ultralight EV1",
+       "title": "Mifare",
+       "url": "https://fr.wikipedia.org/wiki/Mifare"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog publié en 2024, l'ingénieur Ken Shirriff ouvre un ticket papier du métro de Montréal et examine la puce qu'il contient. Celle-ci a à peu près la taille d'un grain de sel.",
+      "La puce, une NXP MIFARE Ultralight EV1, mesure 570 micromètres sur 485. Elle utilise le NFC, une méthode d'échange de données sur quelques centimètres au moyen de champs magnétiques. Dépourvue de pile, elle est alimentée par le champ magnétique du tourniquet. La puce répond par modulation de charge, en faisant varier la quantité d'énergie qu'elle absorbe, ce que le lecteur détecte.",
+      "La puce stocke 48 octets de données utilisateur dans une mémoire EEPROM, qui conserve les données sans alimentation. Elle n'a aucun chiffrement. Selon Ken Shirriff, elle est donc à peine plus sûre qu'un code-barres imprimé. Elle contient toutefois un numéro de série signé et trois compteurs qui ne peuvent qu'augmenter.",
+      "Ken Shirriff a dissous le ticket dans de l'eau et des acides pour photographier le silicium à nu. Il estime que la puce compte environ 45 000 transistors, gravés selon un procédé ancien de 180 nanomètres. Une galette de 100 587 puces se vend 9 000 dollars, soit environ neuf cents par puce."
+     ],
+     "problems": [],
+     "source": "1621c7f5b8be",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50798138",
+   "id": 50798138,
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uw5lNm9Y8sGHklY_3nfssDydMbkBqK-9E9PdrD1n8KVj4SHgdBzxZBN2pwTlXJiwCNfa8OVrZur1x-cBP_84e5g0lvnIKf-ttCdlaW4v4xruEtgdEtO9NQyE8RSaOSqEHPZpgZ_A0ZmSWdnk3mJQ=w1200-h630-p-k-no-nu",
+   "score": 57,
+   "summary": {
+    "article_type": "other",
+    "headline": "Engineer dissects the tiny chip inside Montreal's disposable subway tickets",
+    "links": [
+     {
+      "text": "NFC",
+      "title": "Near-field communication",
+      "url": "https://en.wikipedia.org/wiki/Near-field_communication"
+     },
+     {
+      "text": "load modulation",
+      "title": "Load modulation",
+      "url": "https://en.wikipedia.org/wiki/Load_modulation"
+     },
+     {
+      "text": "EEPROM",
+      "title": "EEPROM",
+      "url": "https://en.wikipedia.org/wiki/EEPROM"
+     },
+     {
+      "text": "MIFARE Ultralight EV1",
+      "title": "MIFARE",
+      "url": "https://en.wikipedia.org/wiki/MIFARE"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post from 2024, engineer Ken Shirriff opens a paper ticket from the Montreal Métro and examines the chip inside. The chip is about the size of a grain of salt.",
+     "The chip, an NXP MIFARE Ultralight EV1, measures 570 by 485 micrometers. It uses NFC, a method for exchanging data over a few centimeters through magnetic fields. The turnstile's magnetic field powers the chip, which has no battery. The chip replies through load modulation, changing how much energy it absorbs, which the reader detects.",
+     "The chip stores 48 bytes of user data in EEPROM, memory that keeps data without power. It has no encryption, so Shirriff says it is barely more secure than a printed barcode. It does carry a signed serial number and three counters that can only go up.",
+     "Shirriff dissolved the ticket in water and acids to photograph the bare silicon. He estimates about 45,000 transistors built on an older 180-nanometer process. A wafer of 100,587 chips sells for $9,000, about nine cents per chip."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796665884,
+   "title": "The Tiny Chip That Powers Montreal Subway Tickets (2024)",
+   "topics": [
+    "hardware",
+    "security"
+   ],
+   "url": "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html"
+  },
+  "50839932": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "leephillips",
+   "comments": 140,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a camera-based detector years ago reports that undercover cars often lack the usual state registration stickers. The method flagged many false positives but worked well enough to be useful.",
+     "A commenter who says they are a ham radio operator reports that strong two-way radio transmissions can reset nearby electronics. They say a security system reported interference while two California Highway Patrol cars were nearby.",
+     "A commenter notes that tire pressure sensors have a fixed ID that changes only when the sensor battery dies or the sensor is damaged."
+    ],
+    "comment_count": 140,
+    "comments_read": 57,
+    "disagreement": "One commenter argues that using such passive listening to find police cars would be unconstitutional under Fourth Amendment court rulings on searches. Another replies that public radio signals are open to anyone, so the argument fails.",
+    "links": [
+     {
+      "label": "RFSentinel, an open source project for detecting radio signals",
+      "url": "https://github.com/CIS-C0/RFSentinel"
+     },
+     {
+      "label": "Fieldwatch, a free Android app recommended by a commenter",
+      "url": "https://github.com/OffGridPete/Fieldwatch/"
+     },
+     {
+      "label": "The Police Detector, a commercial device that listens for police radio signals",
+      "url": "https://thepolicedetector.com"
+     }
+    ],
+    "main_view": "Most commenters say the app's idea works in principle, since cars broadcast Wi-Fi, Bluetooth and tire sensor signals that anyone can pick up. Several say the hit rate is low, and that repeat sightings of the same vehicle make detection more reliable.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir conçu il y a des années un détecteur fondé sur une caméra, rapporte que les voitures banalisées n'ont souvent pas les vignettes d'immatriculation habituelles de l'État. La méthode produisait de nombreux faux positifs, mais fonctionnait assez bien pour être utile.",
+      "Un commentateur, qui se présente comme radioamateur, rapporte que de fortes émissions de radio bidirectionnelle peuvent réinitialiser les appareils électroniques proches. Selon lui, un système de sécurité a signalé des interférences alors que deux voitures de la California Highway Patrol se trouvaient à proximité.",
+      "Un commentateur note que les capteurs de pression des pneus ont un identifiant fixe. Celui-ci ne change que lorsque la pile du capteur est épuisée ou que le capteur est endommagé."
+     ],
+     "disagreement": "Un commentateur affirme qu'utiliser cette écoute passive pour repérer des voitures de police serait inconstitutionnel, au regard des décisions de justice sur les perquisitions fondées sur le quatrième amendement. Un autre lui répond que les signaux radio publics sont accessibles à tous, ce qui invalide l'argument.",
+     "links": [
+      {
+       "label": "RFSentinel, un projet open source de détection des signaux radio",
+       "url": "https://github.com/CIS-C0/RFSentinel"
+      },
+      {
+       "label": "Fieldwatch, une application Android gratuite recommandée par un commentateur",
+       "url": "https://github.com/OffGridPete/Fieldwatch/"
+      },
+      {
+       "label": "The Police Detector, un appareil commercial qui capte les signaux radio de la police",
+       "url": "https://thepolicedetector.com"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'idée de l'application fonctionne en principe. Les voitures émettent en effet des signaux Wi-Fi, Bluetooth et ceux des capteurs de pneus, que n'importe qui peut capter. Plusieurs jugent le taux de réussite faible. Selon eux, repérer plusieurs fois le même véhicule rend la détection plus fiable.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "47a4f82169a3",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Une application Android détecte les équipements de police grâce aux signaux Wi-Fi et Bluetooth",
+     "links": [
+      {
+       "text": "lecteurs automatiques de plaques d'immatriculation",
+       "title": "Lecture automatisée de plaques d'immatriculation",
+       "url": "https://fr.wikipedia.org/wiki/Lecture_automatis%C3%A9e_de_plaques_d'immatriculation"
+      },
+      {
+       "text": "RFID",
+       "title": "Radio-identification",
+       "url": "https://fr.wikipedia.org/wiki/Radio-identification"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "SØPHIA, une nouvelle application Android, utilise les antennes Wi-Fi et Bluetooth d'un téléphone pour détecter les appareils proches, y compris le matériel transporté dans des voitures de police banalisées, selon The Drive.",
+      "Son développeur la présente comme un « outil de veille sans fil ». Elle affiche en temps réel les réseaux et les appareils Bluetooth à proximité, identifie les équipements connus et alerte l'utilisateur quand des identifiants enregistrés réapparaissent. Les voitures de police transportent des caméras-piétons, des caméras embarquées, des routeurs et des ordinateurs portables qui émettent des signaux pour se connecter entre eux. Selon le développeur, une correspondance relève du « contexte, pas de la preuve » quant au propriétaire, et l'application ne permet pas de localiser les émetteurs.",
+      "L'application coûte 39 dollars en paiement unique et fonctionne sous Android 8 ou plus récent. Elle ne permet pas de scanner sur iPhone. Parmi les outils similaires figurent RF Sentinel, une application libre et gratuite, et Cop Spotter. Des amateurs repèrent aussi les caméras Flock, des lecteurs automatiques de plaques d'immatriculation.",
+      "La police utilise des méthodes comparables. SignalTrace, un produit vendu aux forces de l'ordre, capte les signaux Bluetooth, Wi-Fi et RFID des voitures qui passent. Un service de police du Maryland le teste actuellement."
+     ],
+     "problems": [],
+     "source": "7e004f007c00",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50839932",
+   "id": 50839932,
+   "image": "https://www.thedrive.com/wp-content/uploads/2026/11/Sophia-Ops-YT.jpg?w=1200",
+   "score": 311,
+   "summary": {
+    "article_type": "news",
+    "headline": "Android app scans Wi-Fi and Bluetooth signals to flag police equipment",
+    "links": [
+     {
+      "text": "license-plate readers",
+      "title": "Automatic number-plate recognition",
+      "url": "https://en.wikipedia.org/wiki/Automatic_number-plate_recognition"
+     },
+     {
+      "text": "RFID",
+      "title": "Radio-frequency identification",
+      "url": "https://en.wikipedia.org/wiki/Radio-frequency_identification"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "SØPHIA, a new Android app, uses a phone's Wi-Fi and Bluetooth radios to detect nearby devices, including gear carried in unmarked police cars, according to The Drive.",
+     "The developer calls it a \"wireless awareness tool.\" It lists nearby networks and Bluetooth devices in real time, labels known equipment, and alerts users when saved identifiers reappear. Police cars carry body cameras, dash cameras, routers and laptops that broadcast signals to pair with each other. The developer says a match is \"context, not proof\" of ownership and that the app cannot locate transmitters.",
+     "The app costs a one-time $39 and runs on Android 8 or newer. It does not scan on iPhones. Similar tools include RF Sentinel, a free open-source app, and Cop Spotter. Hobbyists also detect Flock cameras, automated license-plate readers.",
+     "Police use similar methods. SignalTrace, a product sold to law enforcement, picks up Bluetooth, Wi-Fi and RFID signals from passing cars. One Maryland police department is testing it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796918076,
+   "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+  },
+  "50851402": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "vintagedave",
+   "comments": 72,
+   "discussion": {
+    "additions": [
+     "A commenter says dogs may have helped early humans survive by hunting, herding and guarding camps at night. The commenter presents this as a general idea from a book, not from the study itself.",
+     "A commenter says dogs have mixed genetics because they were abandoned and taken in again in different places over time. This makes their family tree harder to trace than a simple branching line.",
+     "A commenter explains that bears are hard to domesticate. Domestication needs strong social bonds and group living, and bears lack these traits."
+    ],
+    "comment_count": 72,
+    "comments_read": 26,
+    "disagreement": "One commenter argues that breeding has harmed dogs, pointing to joint, breathing and digestive problems in many breeds. A reply says working lines such as kelpies and heelers do not show these problems.",
+    "links": [
+     {
+      "label": "PBS Nova documentary on dog genetics",
+      "url": "https://www.pbs.org/wgbh/nova/nature/dogs-decoded.html"
+     },
+     {
+      "label": "Study on dog genome variation in transposable elements",
+      "url": "https://link.springer.com/article/10.1186/s13100-026-00414-y"
+     },
+     {
+      "label": "News report on early dingo and dog origins in East Asia",
+      "url": "https://phys.org/news/2024-09-early-dingoes-dogs-guinea-east.html"
+     }
+    ],
+    "main_view": "Most commenters treat the finding as a reminder that dogs have lived alongside people for a very long time, and that people shaped them heavily. Several note that the modern breeds in the study appeared only in the Middle Ages.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur avance que les chiens ont pu aider les premiers humains à survivre en chassant, en gardant les troupeaux et en surveillant les campements la nuit. Il présente cette idée générale comme tirée d'un livre, et non de l'étude elle-même.",
+      "Un commentateur explique que la génétique des chiens est mélangée. Au fil du temps, ils ont été abandonnés puis recueillis à nouveau en divers endroits. Leur arbre généalogique est donc plus difficile à retracer qu'une simple ligne ramifiée.",
+      "Un commentateur explique que les ours sont difficiles à domestiquer. La domestication exige des liens sociaux forts et une vie en groupe, deux traits qui manquent aux ours."
+     ],
+     "disagreement": "Un commentateur estime que la sélection a nui aux chiens. Il cite les problèmes d'articulations, de respiration et de digestion de nombreuses races. Une réponse affirme que les lignées de travail, comme les kelpies et les bouviers australiens, ne présentent pas ces problèmes.",
+     "links": [
+      {
+       "label": "Documentaire de PBS Nova sur la génétique du chien",
+       "url": "https://www.pbs.org/wgbh/nova/nature/dogs-decoded.html"
+      },
+      {
+       "label": "Étude sur la variation du génome du chien dans les éléments transposables",
+       "url": "https://link.springer.com/article/10.1186/s13100-026-00414-y"
+      },
+      {
+       "label": "Article sur les origines anciennes du dingo et du chien en Asie de l'Est",
+       "url": "https://phys.org/news/2024-09-early-dingoes-dogs-guinea-east.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette découverte un rappel. Les chiens vivent aux côtés des humains depuis très longtemps, et ceux-ci les ont fortement façonnés. Plusieurs notent que les races modernes de l'étude ne sont apparues qu'au Moyen Âge.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "0ef7463baf3b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "L'ADN ancien montre que les races de chiens se sont séparées au Moyen Âge",
+     "links": [
+      {
+       "text": "génomes",
+       "title": "Génome",
+       "url": "https://fr.wikipedia.org/wiki/G%C3%A9nome"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les lignées à l'origine des races de chiens modernes ont commencé à se séparer au Moyen Âge central, selon une étude publiée dans Nature. Les travaux ont été dirigés par la généticienne Laura Botigué, du Centre de recherche en génomique agricole de Barcelone.",
+      "L'équipe a constaté qu'au moins une race, le teckel, était génétiquement distincte des siècles avant sa reconnaissance officielle.",
+      "La plupart des races ont été fixées au XIXe siècle, d'abord en Grande-Bretagne puis dans toute l'Europe. Les clubs canins exigeaient alors que les chiens se ressemblent. Les éleveurs croisaient librement les lignées et tenaient peu de registres. « Il n'existe pas de documents vraiment fiables décrivant la création des races », a déclaré Laura Botigué.",
+      "L'ADN ancien pourrait combler cette lacune. Mais la plupart des génomes de chiens anciens, c'est-à-dire l'ensemble du matériel génétique d'un animal, proviennent d'animaux préhistoriques. Sur 64 génomes de chiens européens anciens séquencés avant l'étude, seuls sept dataient de moins de 4 000 ans. Selon Laura Botigué, les chiens du Néolithique étaient génétiquement variés, tandis que les chiens modernes diffèrent par leur apparence mais se ressemblent génétiquement."
+     ],
+     "problems": [],
+     "source": "8b497ae3f31b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50851402",
+   "id": 50851402,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
+   "score": 141,
+   "summary": {
+    "article_type": "news",
+    "headline": "Ancient DNA shows modern dog breed lineages split in the Middle Ages",
+    "links": [
+     {
+      "text": "genomes",
+      "title": "Genome",
+      "url": "https://en.wikipedia.org/wiki/Genome"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Lineages that became modern dog breeds began to split apart in the high Middle Ages, according to a study in Nature. The work was led by geneticist Laura Botigué of the Centre for Research in Agricultural Genomics in Barcelona.",
+     "The team found that at least one breed, the dachshund, was genetically distinct centuries before it was officially recognized.",
+     "Most breeds were formalized in the 19th century, first in Britain and then across Europe, when kennel clubs began requiring dogs to look alike. Breeders crossed lineages freely and kept few records. \"There are no really reliable records describing how the breeds were generated,\" Botigué said.",
+     "Ancient DNA could fill that gap, but most ancient dog genomes, the full sets of an animal's genetic material, come from prehistoric animals. Of 64 ancient European dog genomes sequenced before the study, only seven were younger than 4,000 years. Botigué says Neolithic dogs were genetically diverse, while modern dogs differ in looks but are genetically similar."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1796987324,
+   "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+   "topics": [
+    "science"
+   ],
+   "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+  },
+  "50853857": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "bitrotlab",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Une page web simule le fonctionnement et les sons d'un disque dur",
+     "links": [
+      {
+       "text": "bras actionneur",
+       "title": "Disque dur",
+       "url": "https://fr.wikipedia.org/wiki/Disque_dur"
+      },
+      {
+       "text": "secteur",
+       "title": "Secteur de disque",
+       "url": "https://fr.wikipedia.org/wiki/Secteur_de_disque"
+      },
+      {
+       "text": "click of death",
+       "title": "Click of death",
+       "url": "https://en.wikipedia.org/wiki/Click_of_death"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Bitrot Lab a publié une vue en coupe interactive d'un disque dur simulé à dix plateaux, qui produit les sons du disque en direct dans le navigateur. Selon le site, aucun son n'est enregistré et la page n'accède jamais aux fichiers du visiteur.",
+      "Le modèle fait monter ses plateaux à 7 200 tours par minute en 12 secondes environ. Chaque tic entendu correspond au bras actionneur, qui porte les têtes de lecture, lorsqu'il saute vers une autre piste. Un clic isolé après deux minutes d'inactivité signale que les têtes se garent sur une rampe. La page reproduit aussi des bruits de panne. Parmi eux figurent les tentatives répétées sur un secteur endommagé et le « click of death », quand les têtes ne trouvent pas de piste.",
+      "Selon le site, ses temps de réponse s'écartent de quelques pour cent au plus des chiffres publiés, avec un temps d'accès moyen d'environ 7,5 millisecondes. Certaines mesures internes, comme l'espacement des plateaux, sont des estimations.",
+      "Le site conseille aux propriétaires d'un disque qui émet des clics répétés de l'éteindre et de contacter un laboratoire de récupération de données. Un seul secteur de 4 Kio, unité de base du stockage, devenu illisible signifie la perte de cette partie d'un fichier."
+     ],
+     "problems": [],
+     "source": "d1dd5cd986e1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50853857",
+   "id": 50853857,
+   "image": "https://bitrotlab.com/hdd-simulator/media/share.jpg",
+   "score": 13,
+   "summary": {
+    "article_type": "other",
+    "headline": "Web page simulates the inner workings and sounds of a hard drive",
+    "links": [
+     {
+      "text": "actuator arm",
+      "title": "Hard disk drive",
+      "url": "https://en.wikipedia.org/wiki/Hard_disk_drive"
+     },
+     {
+      "text": "sector",
+      "title": "Disk sector",
+      "url": "https://en.wikipedia.org/wiki/Disk_sector"
+     },
+     {
+      "text": "click of death",
+      "title": "Click of death",
+      "url": "https://en.wikipedia.org/wiki/Click_of_death"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Bitrot Lab has published an interactive cutaway of a simulated 10-platter hard drive that generates the drive's sounds live in the browser. The site says nothing is a recording and the page never touches the visitor's own files.",
+     "The model spins its platters up to 7,200 RPM in about 12 seconds. Each tick users hear is the actuator arm, which carries the read heads, jumping to another track. A single click after two idle minutes is the heads parking on a ramp. The page also plays failure sounds, including repeated retries on a damaged sector and the \"click of death\", when heads cannot find a track.",
+     "The site says its timing is within a few percent of published figures, with an average seek of about 7.5 ms. Some internal measurements, such as platter spacing, are estimates.",
+     "It advises owners of a drive that clicks repeatedly to switch it off and contact a data recovery lab. One 4 KiB sector, a basic storage unit, that cannot be read means that much of a file is lost."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797000742,
+   "title": "An Interactive HDD Simulator",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://bitrotlab.com/hdd-simulator/"
+  },
+  "50854572": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "tommygamedev",
+   "comments": 19,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50854572",
+   "id": 50854572,
+   "image": "https://lasergrid.app/og.jpg",
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 38,
+   "time": 1797003663,
+   "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://lasergrid.app/?from=rd-hn2"
+  },
+  "50868782": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "NaOH",
+   "comments": 11,
+   "fr": {
+    "summary": {
+     "headline": "À Toronto, un groupe de convives mange en suivant l'ordre alphabétique des Pages jaunes",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les Serial Diners, un groupe de Toronto fondé par Jason Taniguchi, se réunissent chaque vendredi à 18 h. Ils dînent dans des restaurants pris dans l'ordre alphabétique des Pages jaunes, selon le règlement publié par le groupe.",
+      "Le groupe ne saute aucune entrée, sauf exceptions. Pour les chaînes, il ne visite que la première adresse, « ce qui nous épargne 52 semaines de plus chez McDonalds ». Une règle de 2012 exclut les établissements d'Etobicoke, de North York ou de Scarborough situés à plus de 20 minutes d'une station de métro ou du RT. Ceux qui ont une entrée en caractères gras ou une publicité restent inclus.",
+      "Si un restaurant est fermé, introuvable ou inadapté, les membres laissent un message et mangent ailleurs, ce que le règlement appelle « faire le plein chez Harvey's ». Le groupe ne l'a jamais fait chez Harvey's même. Un restaurant manqué n'est jamais rattrapé.",
+      "Le groupe passe chaque 1er juillet à la nouvelle édition des Pages jaunes et reprend là où il s'était arrêté. Dix à vingt personnes participent en général. Selon le règlement, le groupe devrait terminer vers 2037."
+     ],
+     "problems": [],
+     "source": "27a84456f597",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50868782",
+   "id": 50868782,
+   "score": 61,
+   "summary": {
+    "article_type": "other",
+    "headline": "Toronto dining group eats its way alphabetically through the Yellow Pages",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Serial Diners, a Toronto group founded by Jason Taniguchi, meet every Friday at 6:00 p.m. They eat at restaurants in alphabetical order from the Yellow Pages, according to the group's published rules.",
+     "The group skips no listings, with exceptions. For chains, it visits only the first address, \"thereby sparing us 52 extra weeks at McDonalds.\" A 2012 rule skips places in Etobicoke, North York or Scarborough that are more than 20 minutes from a subway or RT stop. Those with a boldface listing or an advertisement are still included.",
+     "If a restaurant is closed, missing or unsuitable, members post a note and eat elsewhere, which the rules call \"filling up at Harvey's.\" The group has never done so at Harvey's itself. A restaurant the group misses is never revisited.",
+     "The group switches to the new Yellow Pages each July 1 and continues from where it stopped. Usually ten to twenty people attend. The rules estimate the group will finish around 2037."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797104319,
+   "title": "Serial Diners Official Rules",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://probability.ca/diners/rules.html"
+  },
+  "50869724": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "xnx",
+   "comments": 181,
+   "discussion": {
+    "additions": [
+     "A commenter says the keys were found sitting unencrypted in monitor firmware, and that the keys are hardcoded so they cannot be changed easily.",
+     "A commenter says the researcher published a list of affected manufacturers and which ones responded, plus screenshots of disassembled firmware (code reverse-engineered from a device).",
+     "A commenter who says they replicated the work in about 15 minutes using an open AI model says the method is easy to repeat."
+    ],
+    "comment_count": 181,
+    "comments_read": 81,
+    "disagreement": "A few commenters argue the protection did have some effect by adding friction for casual copiers. Others note that the researcher withheld the raw keys, so the fix is less clear-cut than the headline suggests.",
+    "links": [
+     {
+      "label": "Original write-up by the researcher",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+     },
+     {
+      "label": "Wikipedia article on the analog hole, a way to copy video without breaking encryption",
+      "url": "https://en.wikipedia.org/wiki/Analog_hole"
+     },
+     {
+      "label": "Wikipedia article on indistinguishability obfuscation, a related cryptography idea",
+      "url": "https://en.wikipedia.org/wiki/Indistinguishability_obfuscation"
+     }
+    ],
+    "main_view": "Most commenters say HDCP, the copy protection built into HDMI video cables and devices, never stopped piracy and only hurt paying customers. Many say the AI-assisted research shows the system is weak and should be scrapped.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que les clés ont été trouvées non chiffrées dans le firmware de moniteurs. Selon lui, elles sont codées en dur et ne peuvent donc pas être modifiées facilement.",
+      "Un commentateur indique que le chercheur a publié une liste des fabricants concernés et de ceux qui ont répondu. Il a aussi diffusé des captures d'écran de firmware désassemblé, c'est-à-dire du code extrait d'un appareil par rétro-ingénierie.",
+      "Un commentateur dit avoir reproduit le travail en 15 minutes environ avec un modèle d'IA ouvert. Selon lui, la méthode est facile à répéter."
+     ],
+     "disagreement": "Quelques commentateurs affirment que la protection a eu un certain effet, en compliquant la tâche des copieurs occasionnels. D'autres relèvent que le chercheur n'a pas publié les clés brutes. La faille est donc moins nette que ne le laisse entendre le titre.",
+     "links": [
+      {
+       "label": "Article original du chercheur",
+       "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+      },
+      {
+       "label": "Article de Wikipédia sur le trou analogique, un moyen de copier de la vidéo sans casser le chiffrement",
+       "url": "https://en.wikipedia.org/wiki/Analog_hole"
+      },
+      {
+       "label": "Article de Wikipédia sur l'obfuscation indistinguable, une notion de cryptographie voisine",
+       "url": "https://en.wikipedia.org/wiki/Indistinguishability_obfuscation"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que HDCP, la protection anticopie intégrée aux câbles et appareils vidéo HDMI, n'a jamais empêché le piratage. Selon eux, elle a seulement pénalisé les clients payants. Beaucoup jugent que les recherches menées avec l'aide de l'IA montrent la faiblesse du système, qui devrait être abandonné.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "302a95f42719",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "L'agent IA d'un chercheur extrait des clés anti-copie HDMI du firmware d'écrans",
+     "links": [
+      {
+       "text": "HDCP 2.x",
+       "title": "High-bandwidth Digital Content Protection",
+       "url": "https://fr.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection"
+      },
+      {
+       "text": "fichiers de firmware",
+       "title": "Firmware",
+       "url": "https://fr.wikipedia.org/wiki/Firmware"
+      },
+      {
+       "text": "FPGA",
+       "title": "FPGA",
+       "url": "https://fr.wikipedia.org/wiki/FPGA"
+      },
+      {
+       "text": "HDMI",
+       "title": "High-Definition Multimedia Interface",
+       "url": "https://fr.wikipedia.org/wiki/High-Definition_Multimedia_Interface"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Xusheng Li, chercheur chez l'éditeur de logiciels Vector 35, a utilisé un agent d'intelligence artificielle pour extraire 12 clés privées de firmwares d'écrans accessibles au public. Ces clés relèvent de HDCP 2.x, la protection anti-copie des flux vidéo HDMI, selon des travaux publiés sur le blog de Binary Ninja.",
+      "L'agent a analysé 814 fichiers de firmware, le logiciel intégré aux appareils, couvrant 303 modèles d'écrans de Samsung, LG, Asus, Gigabyte et d'autres fabricants. Il a aussi trouvé LC128, un secret partagé de 16 octets, dans 627 de ces fichiers.",
+      "Auparavant, l'agent avait pris le contrôle d'un téléphone OnePlus 7 Pro d'occasion en 5,5 heures environ pour récupérer LC128. Il a ensuite passé plus de 24 heures à construire un récepteur HDCP sur un FPGA, une puce reprogrammable. Les 12 clés ont toutes fonctionné. La carte a déchiffré des vidéos protégées, dont des flux Netflix en 4K dans Safari.",
+      "Xusheng Li a signalé la fuite aux fabricants d'écrans et à Digital Content Protection, qui délivre les licences HDCP. Révoquer les clés pourrait bloquer la lecture légitime en 4K sur jusqu'à 303 modèles. Pixio a retiré ses téléchargements de firmware. Le chercheur n'a pas publié les clés."
+     ],
+     "problems": [],
+     "source": "af716882db35",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50869724",
+   "id": 50869724,
+   "image": "https://mlq.ai/media/news_images/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models.jpg",
+   "score": 538,
+   "summary": {
+    "article_type": "news",
+    "headline": "Researcher's AI agent extracts HDMI copy-protection keys from monitor firmware",
+    "links": [
+     {
+      "text": "HDCP 2.x",
+      "title": "High-bandwidth Digital Content Protection",
+      "url": "https://en.wikipedia.org/wiki/High-bandwidth_Digital_Content_Protection"
+     },
+     {
+      "text": "firmware files",
+      "title": "Firmware",
+      "url": "https://en.wikipedia.org/wiki/Firmware"
+     },
+     {
+      "text": "FPGA",
+      "title": "Field-programmable gate array",
+      "url": "https://en.wikipedia.org/wiki/Field-programmable_gate_array"
+     },
+     {
+      "text": "HDMI",
+      "title": "HDMI",
+      "url": "https://en.wikipedia.org/wiki/HDMI"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Xusheng Li, a researcher at the software firm Vector 35, used an AI agent to pull 12 private keys from public monitor firmware. The keys belong to HDCP 2.x, the copy protection on HDMI video, according to research published on the Binary Ninja blog.",
+     "The agent scanned 814 firmware files, the built-in software of devices, covering 303 monitor models from Samsung, LG, Asus, Gigabyte and others. It also found LC128, a shared 16-byte secret, in 627 of the files.",
+     "Before that, the agent took control of a used OnePlus 7 Pro phone in about 5.5 hours to recover LC128. It then spent more than 24 hours building an HDCP receiver on an FPGA, a reprogrammable chip. All 12 keys worked, and the board decrypted protected video including 4K Netflix streams in Safari.",
+     "Li reported the leak to the monitor makers and to Digital Content Protection, which licenses HDCP. Revoking the keys could block legitimate 4K playback on up to 303 models. Pixio pulled its firmware downloads. Li did not publish the keys."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797110318,
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "topics": [
+    "security",
+    "ai"
+   ],
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+  },
+  "50872677": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "romania1",
+   "comments": 120,
+   "discussion": {
+    "additions": [
+     "A commenter who says they build agent systems reports that Opus once told them rules are only prose and that hooks and sandbox rules are needed for enforcement.",
+     "A commenter who says they use a tiny system prompt and rely on tool calls reports that this approach is easier to troubleshoot than many skill files.",
+     "A commenter says that when a sandbox blocks a command, the agent often looks for a workaround rather than stopping, which matches what others report."
+    ],
+    "comment_count": 120,
+    "comments_read": 63,
+    "disagreement": "A few commenters say the problem is partly the user's setup, not the model. They point to contradictory prompts, very long rule sets, and tools that wrap the model and give unclear sandbox error messages. One commenter says Opus follows rules well when its instructions are tuned.",
+    "links": [
+     {
+      "label": "Microsoft paper on over-specified system prompts hurting frontier models",
+      "url": "https://microsoft.github.io/FreeHand/"
+     },
+     {
+      "label": "Blog post arguing for deterministic checks over agent instructions, titled lint, don't hint",
+      "url": "https://authzed.com/blog/keeping-coding-agents-honest"
+     }
+    ],
+    "main_view": "Most commenters say written rules in skill files and prompts are only suggestions to Opus and Sonnet, so important rules need enforcement outside the model. Several say the models often ignore rules even after acknowledging them.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit concevoir des systèmes d'agents, rapporte qu'Opus lui a un jour expliqué que les règles ne sont que de la prose. Selon le modèle, des hooks et des règles de sandbox sont nécessaires pour les faire respecter.",
+      "Un commentateur, qui dit utiliser un prompt système très court et s'appuyer sur des appels d'outils, rapporte que cette méthode est plus facile à déboguer qu'une multitude de fichiers de skills.",
+      "Un commentateur affirme que, lorsqu'une sandbox bloque une commande, l'agent cherche souvent un moyen de la contourner au lieu de s'arrêter. Ce constat rejoint celui d'autres participants."
+     ],
+     "disagreement": "Quelques commentateurs estiment que le problème tient en partie à la configuration de l'utilisateur, et non au modèle. Ils citent des prompts contradictoires, des ensembles de règles très longs et des outils qui enveloppent le modèle et renvoient des messages d'erreur de sandbox peu clairs. L'un d'eux affirme qu'Opus respecte bien les règles quand ses instructions sont ajustées.",
+     "links": [
+      {
+       "label": "Article de Microsoft sur les prompts système trop détaillés qui nuisent aux modèles les plus avancés",
+       "url": "https://microsoft.github.io/FreeHand/"
+      },
+      {
+       "label": "Billet de blog intitulé « lint, don't hint », qui défend les vérifications automatiques plutôt que les instructions données aux agents",
+       "url": "https://authzed.com/blog/keeping-coding-agents-honest"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, les règles écrites dans les fichiers de skills et les prompts ne sont que des suggestions pour Opus et Sonnet. Les règles importantes doivent donc être imposées en dehors du modèle. Plusieurs disent que les modèles ignorent souvent les règles, même après en avoir pris acte.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d74e04c45c56",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Les modèles d'IA les plus avancés ignorent les règles écrites des « skills », selon un développeur",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Ajay Chavda estime que les programmeurs qui codent avec les meilleurs modèles d'IA devraient désinstaller Superpowers et les extensions de « skills » similaires. Selon lui, ils ne devraient garder que les vérifications automatiques qui testent le résultat.",
+      "Il cite un test de Randal Olson, qui a soumis 42 problèmes logiciels réels à Codex, un agent de programmation fondé sur l'IA, avec trois modèles. Avec Superpowers, le modèle Sol a résolu 54,8 % des problèmes au lieu de 65,5 %. Son coût médian par problème est passé de 0,75 à 2,19 dollars. Terra a reculé de 56,0 % à 53,6 %. Seul Luna, le modèle le plus faible, a progressé, de 27,4 % à 34,5 %.",
+      "Ajay Chavda affirme que ses propres journaux concordent. Depuis le 26 octobre, un outil a bloqué 3 787 actions où les modèles Opus et Sonnet d'Anthropic enfreignaient des règles écrites dans ses instructions de « skills ». Des scripts qui vérifient tests, relectures et captures d'écran ont validé 869 exécutions pour une mise en production sans approbation humaine.",
+      "Il précise ne pas avoir encore appliqué le banc d'essai de Randal Olson à sa configuration, et que ce test ne porte que sur la correction de problèmes isolés."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "56804d0d7db5",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50872677",
+   "id": 50872677,
+   "score": 168,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer says frontier AI models ignore written rules in agent skills",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Ajay Chavda argues that programmers using top AI models for coding should uninstall Superpowers and similar \"skills\" plugins. He says they should keep only automated checks that test the result.",
+     "He cites a test by Randal Olson, who ran 42 real software issues through Codex, an AI coding agent, with three models. With Superpowers, the model Sol solved 54.8% of issues instead of 65.5%, and its median cost per issue rose from $0.75 to $2.19. Terra slipped from 56.0% to 53.6%. Only Luna, the weakest model, improved, from 27.4% to 34.5%.",
+     "Chavda says his own logs agree. Since 26 October, a tool blocked 3,787 actions in which Anthropic's Opus and Sonnet models broke rules written in his skill instructions. Meanwhile, scripts that check tests, reviews and screenshots approved 869 runs for shipping without human sign-off.",
+     "He says he has not yet run Olson's benchmark against his own setup, and that it covers only fixing single issues."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797134006,
+   "title": "Opus and Sonnet keep breaking written rules in skills",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+  },
+  "50872748": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "mooreds",
+   "comments": 38,
+   "discussion": {
+    "additions": [
+     "A commenter who says they once challenged a wrongful eviction on their own says filing papers is simple, but being careful with details is hard for many people.",
+     "A commenter describes a UK case in which a self-represented woman lost a harassment suit against a celebrity. The commenter says she was later left under a court order that barred her from talking to police.",
+     "The commenter says the order is still in place and that the court costs left her bankrupt."
+    ],
+    "comment_count": 38,
+    "comments_read": 27,
+    "disagreement": "One commenter argues that delay and cost can be a valid tactic, since the other side may run out of money. Another replies that people who do not know the rules often get penalized, so the tactic only works for those who understand the system.",
+    "links": [
+     {
+      "label": "Article on the UK injunction against a self-represented woman in the Brand case",
+      "url": "https://taxpolicy.org.uk/2026/11/07/russell-brand-secret-injunction/"
+     }
+    ],
+    "main_view": "Most commenters praise the goal of helping people who represent themselves in civil court, but several doubt a tool can fix the problem. Many say that going to court without a lawyer is risky and hard to win.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir contesté seul une expulsion abusive, affirme que déposer les documents est simple. Mais être rigoureux sur les détails est difficile pour beaucoup de gens, selon lui.",
+      "Un commentateur décrit une affaire au Royaume-Uni dans laquelle une femme, qui se défendait seule, a perdu une plainte pour harcèlement contre une célébrité. Selon lui, elle a ensuite fait l'objet d'une décision de justice lui interdisant de parler à la police.",
+      "Le commentateur affirme que cette décision est toujours en vigueur et que les frais de justice l'ont mise en faillite."
+     ],
+     "disagreement": "Un commentateur estime que les délais et les coûts peuvent constituer une tactique valable, car la partie adverse risque de manquer d'argent. Un autre lui répond que les personnes qui ignorent les règles sont souvent sanctionnées. Selon lui, cette tactique ne fonctionne que pour ceux qui connaissent le système.",
+     "links": [
+      {
+       "label": "Article sur l'injonction prononcée au Royaume-Uni contre une femme se défendant seule dans l'affaire Brand",
+       "url": "https://taxpolicy.org.uk/2026/11/07/russell-brand-secret-injunction/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'objectif d'aider les personnes qui se défendent seules devant les tribunaux civils. Plusieurs doutent toutefois qu'un outil puisse régler le problème. Beaucoup jugent qu'aller au tribunal sans avocat est risqué et qu'il est difficile d'y gagner.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "7388e515885b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Free Law Project conçoit un guide en ligne pour les justiciables sans avocat",
+     "links": [
+      {
+       "text": "jugement par défaut",
+       "title": "Jugement par défaut",
+       "url": "https://fr.wikipedia.org/wiki/Jugement_par_d%C3%A9faut"
+      },
+      {
+       "text": "WCAG 2.2 AA",
+       "title": "Web Content Accessibility Guidelines",
+       "url": "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Free Law Project développe le Litigant Portal, un guide en ligne qui aide les personnes sans avocat à gérer une affaire civile devant un tribunal, selon le site du projet. Le portail n'est pas encore public. Il est testé dans quatre tribunaux pilotes, dans le Dakota du Nord, en Arizona, dans l'Ohio et en Virginie.",
+      "Chaque portail porte le nom d'un tribunal partenaire, dont les propres experts fournissent et vérifient le contenu. Les premiers types d'affaires sont l'expulsion locative, les infractions routières civiles et le changement de nom pour les adultes. Les utilisateurs peuvent suivre des étapes guidées ou décrire leur situation à un assistant d'IA. Chaque étape fonctionne aussi avec l'IA désactivée.",
+      "Selon le projet, dans plus de 75 % des affaires civiles devant les tribunaux des États, au moins une des parties n'a pas d'avocat. Un délai manqué peut entraîner un jugement par défaut, une décision rendue parce qu'une partie n'a pas répondu.",
+      "Le portail est conçu pour les téléphones et respecte la norme WCAG 2.2 AA, un ensemble de règles d'accessibilité du web. Il a reçu une subvention AWS Imagine Grant en 2025. Son lancement public est prévu entre fin 2026 et début 2027."
+     ],
+     "problems": [],
+     "source": "4c08eb21cfd4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50872748",
+   "id": 50872748,
+   "image": "https://free.law/og-image-1280x640.png",
+   "score": 148,
+   "summary": {
+    "article_type": "other",
+    "headline": "Free Law Project builds court-branded guide for people without lawyers",
+    "links": [
+     {
+      "text": "default judgment",
+      "title": "Default judgment",
+      "url": "https://en.wikipedia.org/wiki/Default_judgment"
+     },
+     {
+      "text": "WCAG 2.2 AA",
+      "title": "Web Content Accessibility Guidelines",
+      "url": "https://en.wikipedia.org/wiki/Web_Content_Accessibility_Guidelines"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Free Law Project is building the Litigant Portal, an online guide that helps people without a lawyer handle civil court cases, according to the project's website. The portal is not yet public and is being tested with four pilot courts in North Dakota, Arizona, Ohio and Virginia.",
+     "Each portal carries a partner court's name, and the court's own experts provide and review its content. The first case types are eviction, civil traffic and adult name change. Users can follow guided steps or describe their situation to an AI assistant, and every step works with the AI turned off.",
+     "The project says that in more than 75% of state civil cases, at least one side has no lawyer. A missed deadline can lead to a default judgment, a ruling made because one side did not respond.",
+     "The portal is designed for phones and meets WCAG 2.2 AA, a set of web accessibility standards. It received an AWS Imagine Grant in 2025. Public launch is planned for late 2026 to early 2027."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797134915,
+   "title": "A guide through civil court for people who show up alone",
+   "topics": [
+    "policy",
+    "business"
+   ],
+   "url": "https://free.law/justice-initiatives/litigant-portal/"
+  },
+  "50874752": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "hubraumhugo",
+   "comments": 237,
+   "discussion": {
+    "additions": [
+     "A commenter who says they grew up in central Europe describes permanent snow cover from December to March decades ago. Now, they say, snow lasts a day or two at most.",
+     "One commenter says a cold and snowy December in 2010 was Germany's coldest since 1969. The German weather service calls it the last time all of Germany had a white Christmas.",
+     "A commenter says the data behind the chart covers only cities with long daily snow records. That is why several countries are missing."
+    ],
+    "comment_count": 237,
+    "comments_read": 94,
+    "disagreement": "A few commenters say the trend is less clear in the data, pointing to yearly swings and recent cold winters in Europe. Others argue that a warmer world can still bring more extreme cold and snow, and that the change is not simply less snow.",
+    "links": [
+     {
+      "label": "WNYC project tracking white Christmases in New York City over time",
+      "url": "https://project.wnyc.org/white-christmas/"
+     },
+     {
+      "label": "NOAA map of how often each city has had a white Christmas",
+      "url": "https://www.climate.gov/news-features/understanding-climate/interactive-map-are-you-dreaming-white-christmas"
+     },
+     {
+      "label": "Wikipedia page on the North Atlantic Oscillation, a weather pattern that affects winter in Europe",
+      "url": "https://en.wikipedia.org/wiki/North_Atlantic_oscillation"
+     }
+    ],
+    "main_view": "Most commenters say snowy Christmases have become much rarer in their home regions over their lifetimes, and many link this to climate change. Several describe older winters with snow cover lasting weeks or months, now replaced by brief or absent snow.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir grandi en Europe centrale, décrit un manteau neigeux permanent de décembre à mars il y a plusieurs décennies. Aujourd'hui, selon lui, la neige tient un ou deux jours au plus.",
+      "Un commentateur affirme que le mois de décembre 2010, froid et enneigé, a été le plus froid en Allemagne depuis 1969. Le service météorologique allemand le présente comme la dernière fois où toute l'Allemagne a connu un Noël blanc.",
+      "Un commentateur indique que les données du graphique ne couvrent que les villes disposant de longs relevés quotidiens d'enneigement. C'est pourquoi plusieurs pays n'y figurent pas."
+     ],
+     "disagreement": "Quelques commentateurs jugent la tendance moins nette dans les données. Ils citent les variations d'une année à l'autre et de récents hivers froids en Europe. D'autres estiment qu'un monde plus chaud peut encore apporter des froids et des chutes de neige extrêmes. Selon eux, le changement ne se résume pas à moins de neige.",
+     "links": [
+      {
+       "label": "Projet de WNYC qui suit les Noëls blancs à New York au fil des ans",
+       "url": "https://project.wnyc.org/white-christmas/"
+      },
+      {
+       "label": "Carte de la NOAA montrant la fréquence des Noëls blancs dans chaque ville",
+       "url": "https://www.climate.gov/news-features/understanding-climate/interactive-map-are-you-dreaming-white-christmas"
+      },
+      {
+       "label": "Page Wikipédia sur l'oscillation nord-atlantique, un phénomène météorologique qui influe sur l'hiver en Europe",
+       "url": "https://en.wikipedia.org/wiki/North_Atlantic_oscillation"
+      }
+     ],
+     "main_view": "La plupart des commentateurs disent que les Noëls enneigés sont devenus beaucoup plus rares dans leur région au cours de leur vie. Beaucoup y voient un effet du changement climatique. Plusieurs décrivent des hivers d'autrefois où la neige restait au sol des semaines, voire des mois. Elle est aujourd'hui brève ou absente.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "99fbdb6a58dd",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Les Noëls blancs sont devenus rares en Europe germanophone, selon des données météo",
+     "links": [
+      {
+       "text": "NOAA",
+       "title": "National Oceanic and Atmospheric Administration",
+       "url": "https://fr.wikipedia.org/wiki/National_Oceanic_and_Atmospheric_Administration"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les Noëls blancs ont presque disparu des grandes villes d'Allemagne, d'Autriche et de Suisse depuis 2015, selon une analyse de relevés météorologiques réalisée par Adrian Krebs.",
+      "La part de ces villes enneigées le matin de Noël, en moyenne sur cinq ans, est passée de 23 % en 2010 à un niveau compris entre 0 % et 5 % chaque année depuis 2015. En Pologne et en Tchéquie, elle est tombée de 41 % en 2004 à 10 % en 2025. Aux États-Unis, la moyenne oscille entre 16 % et 34 % environ depuis les années 1980, avec 4 % en 2025.",
+      "Adrian Krebs considère qu'un Noël est blanc quand le sol porte au moins un pouce de neige, soit 3 cm en Europe. Il suit ainsi la définition de la NOAA, l'agence météorologique américaine. Il a étudié 28 agglomérations américaines, 22 villes des pays germanophones et 14 villes de Pologne et de Tchéquie, en remontant jusqu'en 1951.",
+      "Des cartes fondées sur ERA5, un jeu de données climatiques européen, estiment la probabilité d'un Noël blanc entre 1996 et 2025 à 88 % à Moscou, 3 % à Londres et 1 % à Rome."
+     ],
+     "problems": [],
+     "source": "610cfd8a90ae",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50874752",
+   "id": 50874752,
+   "image": "https://www.adriankrebs.ch/_astro/white-christmas.BmtXx9jv.png",
+   "score": 432,
+   "summary": {
+    "article_type": "other",
+    "headline": "White Christmases have become rare in German-speaking Europe, data shows",
+    "links": [
+     {
+      "text": "NOAA",
+      "title": "National Oceanic and Atmospheric Administration",
+      "url": "https://en.wikipedia.org/wiki/National_Oceanic_and_Atmospheric_Administration"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "White Christmases have nearly vanished from large cities in Germany, Austria and Switzerland since 2015, according to an analysis of weather records by Adrian Krebs.",
+     "The five-year average share of those cities with snow on Christmas morning fell from 23% in 2010 to between 0% and 5% every year since 2015. In Poland and Czechia it dropped from 41% in 2004 to 10% in 2025. The US average has stayed between about 16% and 34% since the 1980s, with 4% in 2025.",
+     "Krebs counts a white Christmas as at least an inch of snow on the ground, or 3 cm in Europe, following NOAA, the US weather agency. He tracked 28 US metro areas, 22 cities in the German-speaking countries and 14 in Poland and Czechia, back to 1951.",
+     "Maps based on ERA5, a European climate dataset, estimate the chance of a white Christmas from 1996 to 2025 at 88% in Moscow, 3% in London and 1% in Rome."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797158007,
+   "title": "Disappearing White Christmas",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+  },
+  "50876124": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "adriancooney",
+   "comments": 366,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have listened to Darknet Diaries for years says the criticism of it is unfair.",
+     "A commenter says a Rational Reminder episode on index funds and the SpaceX IPO helped counter common fears about index investing.",
+     "A commenter says the Search Engine show began as an earlier series called Crypto Island that was not a success at first."
+    ],
+    "comment_count": 366,
+    "comments_read": 237,
+    "disagreement": "Several commenters say some popular shows have declined. They point to Darknet Diaries embellishing facts, The Rest is History mishandling Hawaiian history, and Freakonomics drifting from economics into sponsored or weak content.",
+    "links": [
+     {
+      "label": "Volts podcast about the clean energy transition",
+      "url": "https://www.volts.wtf/about"
+     },
+     {
+      "label": "We Have Concerns, science news comedy podcast",
+      "url": "https://www.wehaveconcerns.com/"
+     },
+     {
+      "label": "Ranking of podcasts most mentioned on Hacker News",
+      "url": "https://www.orangecrumbs.com/projects/hacker-news-podcasts"
+     }
+    ],
+    "main_view": "Most commenters name individual shows they liked this year, with few clear favorites repeated across the thread. Several praise deep, slow-paced history and tech shows such as Signals and Threads, Philosophize This, and Hardcore History.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit écouter Darknet Diaries depuis des années, juge injustes les critiques visant l'émission.",
+      "Un commentateur affirme qu'un épisode de Rational Reminder sur les fonds indiciels et l'introduction en Bourse de SpaceX l'a aidé à dépasser des craintes répandues sur l'investissement indiciel.",
+      "Un commentateur indique que l'émission Search Engine est née d'une série antérieure, Crypto Island, qui n'avait d'abord pas rencontré le succès."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que certaines émissions populaires ont perdu en qualité. Ils reprochent à Darknet Diaries d'enjoliver les faits et à The Rest is History de mal traiter l'histoire d'Hawaï. Selon eux, Freakonomics s'éloigne de l'économie au profit de contenus sponsorisés ou faibles.",
+     "links": [
+      {
+       "label": "Volts, podcast consacré à la transition vers l'énergie propre",
+       "url": "https://www.volts.wtf/about"
+      },
+      {
+       "label": "We Have Concerns, podcast humoristique sur l'actualité scientifique",
+       "url": "https://www.wehaveconcerns.com/"
+      },
+      {
+       "label": "Classement des podcasts les plus cités sur Hacker News",
+       "url": "https://www.orangecrumbs.com/projects/hacker-news-podcasts"
+      }
+     ],
+     "main_view": "La plupart des commentateurs citent des émissions qu'ils ont aimées cette année, et peu de favoris reviennent clairement d'un message à l'autre. Plusieurs saluent des émissions d'histoire et de technologie approfondies et au rythme lent, comme Signals and Threads, Philosophize This et Hardcore History.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "7e69bc2b098e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50876124",
+   "id": 50876124,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 297,
+   "time": 1797168142,
+   "title": "Ask HN: Best podcasts of 2026?",
+   "topics": [
+    "culture"
+   ]
+  },
+  "50876644": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "kotrys_bartas",
+   "comments": 150,
+   "discussion": {
+    "additions": [
+     "The author says the game began as a tourist map, but the author's children ended up playing it daily. The author plans a classroom lesson for a daughter's class about how it works.",
+     "A commenter who says they built a similar game of their own town reports that AI models differ a lot in cost and quality for 3D building work. Another says the author's stated spending seems too low for the model used."
+    ],
+    "comment_count": 150,
+    "comments_read": 81,
+    "disagreement": "Some commenters say the flood of similar AI-built games is tiring, and that most look and play poorly. One says sharing such work beyond a small local group adds little value.",
+    "links": [
+     {
+      "label": "A real town website in Poland, shared as a counterpoint to the virtual town",
+      "url": "https://magicznakudowa.pl"
+     },
+     {
+      "label": "A 3D rendering of Southall, shared by a commenter who built it with ChatGPT",
+      "url": "https://southall-in-3d.finitefeast16.chatgpt.site/"
+     }
+    ],
+    "main_view": "Most commenters like the project as a fun gift to the author's neighbors and town, even though they see its quality as rough. Several say the value lies in seeing a familiar place rebuilt as a game.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "L'auteur explique que le jeu devait d'abord être un plan touristique, mais que ses enfants ont fini par y jouer tous les jours. Il prévoit une leçon dans la classe de sa fille pour expliquer son fonctionnement.",
+      "Un commentateur, qui dit avoir créé un jeu similaire sur sa propre ville, rapporte que les modèles d'IA varient beaucoup en coût et en qualité pour la construction en 3D. Un autre juge les dépenses annoncées par l'auteur trop faibles pour le modèle utilisé."
+     ],
+     "disagreement": "Certains commentateurs se disent lassés par l'afflux de jeux similaires créés avec l'IA, dont la plupart, selon eux, sont laids et peu agréables à jouer. L'un d'eux estime que partager ce type de travail au-delà d'un petit cercle local apporte peu.",
+     "links": [
+      {
+       "label": "Le site d'une vraie ville en Pologne, partagé en contrepoint à la ville virtuelle",
+       "url": "https://magicznakudowa.pl"
+      },
+      {
+       "label": "Un rendu 3D de Southall, partagé par un commentateur qui l'a réalisé avec ChatGPT",
+       "url": "https://southall-in-3d.finitefeast16.chatgpt.site/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs apprécient le projet, vu comme un cadeau ludique de l'auteur à ses voisins et à sa ville, même s'ils en jugent la qualité sommaire. Plusieurs estiment que son intérêt tient au plaisir de voir un lieu familier reconstruit sous forme de jeu.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9c86b6041e38",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur crée à la voix un jeu de 144 km² sur sa ville natale",
+     "links": [
+      {
+       "text": "OpenStreetMap",
+       "title": "OpenStreetMap",
+       "url": "https://fr.wikipedia.org/wiki/OpenStreetMap"
+      },
+      {
+       "text": "lidar",
+       "title": "Lidar",
+       "url": "https://fr.wikipedia.org/wiki/Lidar"
+      },
+      {
+       "text": "Kudowa-Zdrój",
+       "title": "Kudowa-Zdrój",
+       "url": "https://fr.wikipedia.org/wiki/Kudowa-Zdr%C3%B3j"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur raconte avoir créé un jeu en 3D de 144 km² représentant sa ville natale. Il l'a fait presque entièrement en parlant à un assistant d'intelligence artificielle. Il est originaire de Kudowa-Zdrój, ville thermale polonaise à la frontière tchèque.",
+      "Il dit avoir parlé à travers un Amazon Echo Dot vieux de dix ans, relié à son Mac. Un assistant sur mesure, qu'il appelle Jarvis, transmettait les tâches à Codex, l'outil d'OpenAI qui écrit du code informatique. Le jeu s'appuie sur OpenStreetMap, une carte libre réalisée par des bénévoles. Il utilise aussi des relevés lidar, des mesures au laser du terrain et des bâtiments.",
+      "Le modèle d'IA, GPT-6.2 Astra, a également testé lui-même le jeu dans un navigateur, une fois pendant 4 heures et 40 minutes sans aide. Il a trouvé les plans d'un nouveau parcours sportif sur un portail de marchés publics.",
+      "L'auteur dit avoir payé un peu moins de 100 dollars pour un mois de Codex Pro, sur environ trois semaines. Aux tarifs standards, son utilisation aurait coûté environ 2 791 dollars, selon une estimation. Environ 1 000 personnes ont joué au jeu la première semaine."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "c3f3275eda47",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50876644",
+   "id": 50876644,
+   "image": "https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg",
+   "score": 344,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer builds 144 km² game of his Polish hometown by voice",
+    "links": [
+     {
+      "text": "OpenStreetMap",
+      "title": "OpenStreetMap",
+      "url": "https://en.wikipedia.org/wiki/OpenStreetMap"
+     },
+     {
+      "text": "lidar",
+      "title": "Lidar",
+      "url": "https://en.wikipedia.org/wiki/Lidar"
+     },
+     {
+      "text": "Kudowa-Zdrój",
+      "title": "Kudowa-Zdrój",
+      "url": "https://en.wikipedia.org/wiki/Kudowa-Zdr%C3%B3j"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer describes building a 144 km² 3D game of his hometown almost entirely by talking to an AI assistant. He comes from Kudowa-Zdrój, a spa town on Poland's border with the Czech Republic.",
+     "He says he spoke through a 10-year-old Amazon Echo Dot connected to his Mac. A custom assistant he calls Jarvis passed tasks to Codex, OpenAI's tool that writes software code. The game used OpenStreetMap, a free map built by volunteers, plus lidar scans, laser measurements of terrain and buildings.",
+     "The AI model, GPT-6.2 Astra, also tested the game itself in a browser, once for 4 hours and 40 minutes without help. It found blueprints for a new exercise trail on a public procurement portal.",
+     "The author says he paid just under $100 for a month of Codex Pro over about three weeks. At standard rates, his usage would have cost an estimated $2,791. About 1,000 people played in the first week."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797171278,
+   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+  },
+  "50876782": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "thepirateface",
+   "comments": 45,
+   "discussion": {
+    "additions": [
+     "A commenter says the project already has a monetization plan, though the comment does not say what it is.",
+     "One commenter explains that a true hash tree for verifying files is only part of BitTorrent version 2, and that most torrents still use a flat list of hashes.",
+     "A commenter says tools already exist that merge torrents from different indexes so that seeders are pooled together."
+    ],
+    "comment_count": 45,
+    "comments_read": 34,
+    "disagreement": "Several commenters say the site is a poor fit for the project, and one says the same job could be done with existing torrent sites. Others argue the spec is sloppy and that its website adds needless features. A reply defends the spec as covering details that BitTorrent leaves open.",
+    "links": [
+     {
+      "label": "Unicode report on text normalization, cited in discussion of filename issues",
+      "url": "https://unicode.org/reports/tr15/"
+     },
+     {
+      "label": "Blog post on Unicode normalization and accented letters",
+      "url": "https://umlautletters.com/blog/unicode-normalization-and-accented-letters/"
+     },
+     {
+      "label": "Wikipedia entry on canonicalization in Unicode",
+      "url": "https://en.wikipedia.org/wiki/Canonicalization#Unicode"
+     }
+    ],
+    "main_view": "Most commenters are interested in the idea of making model files reproducible torrents, but several question the project's name and its purpose. Many also say the spec needs more clarity on details like filenames and folders.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que le projet a déjà un plan de monétisation, sans préciser lequel.",
+      "Un commentateur explique qu'un arbre de hachage complet pour vérifier les fichiers n'existe que dans la version 2 de BitTorrent. Selon lui, la plupart des torrents utilisent encore une simple liste d'empreintes.",
+      "Un commentateur indique que des outils fusionnent déjà les torrents de différents index afin de regrouper les sources, ou « seeders »."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent le site mal adapté au projet. L'un d'eux affirme que les sites de torrents existants pourraient remplir la même fonction. D'autres estiment que la spécification est bâclée et que son site web ajoute des fonctions inutiles. Une réponse défend la spécification, qui selon elle couvre des détails laissés ouverts par BitTorrent.",
+     "links": [
+      {
+       "label": "Rapport Unicode sur la normalisation du texte, cité dans la discussion sur les noms de fichiers",
+       "url": "https://unicode.org/reports/tr15/"
+      },
+      {
+       "label": "Billet de blog sur la normalisation Unicode et les lettres accentuées",
+       "url": "https://umlautletters.com/blog/unicode-normalization-and-accented-letters/"
+      },
+      {
+       "label": "Article de Wikipédia sur la canonicalisation dans Unicode",
+       "url": "https://en.wikipedia.org/wiki/Canonicalization#Unicode"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent à l'idée de faire des fichiers de modèles des torrents reproductibles. Plusieurs s'interrogent toutefois sur le nom du projet et sur son objectif. Beaucoup estiment aussi que la spécification doit préciser des détails comme les noms de fichiers et les dossiers.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d8acbdfe4e5f",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le projet Pirateface fixe une norme pour des torrents identiques de modèles d'IA",
+     "links": [
+      {
+       "text": "BitTorrent",
+       "title": "BitTorrent",
+       "url": "https://fr.wikipedia.org/wiki/BitTorrent"
+      },
+      {
+       "text": "modèles d'IA à poids ouverts",
+       "title": "Open-source artificial intelligence",
+       "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le projet Pirateface a publié une norme qui permet à différents outils de produire le même fichier BitTorrent à partir d'un même dossier de modèles d'IA à poids ouverts. Il s'agit de modèles dont les paramètres entraînés sont rendus publics.",
+      "Un torrent est identifié par son infohash, une empreinte calculée à partir d'une description de ses fichiers. Les spécifications BitTorrent existantes laissent le choix sur plusieurs points, comme la taille des pièces, l'ordre des fichiers et le nom des fichiers de remplissage. Deux outils peuvent donc transformer le même dossier en infohashes différents. Les utilisateurs qui partagent une version ne trouvent pas ceux qui partagent l'autre. Le groupe des sources se divise alors en deux, selon le document.",
+      "La norme fixe chacun de ces choix. Les fichiers sont triés selon leurs octets bruts. La taille des pièces dépend uniquement de la taille totale et va de 256 Kio à 256 Mio. Chaque torrent utilise un format hybride, compatible avec les versions 1 et 2 de BitTorrent. Le résultat doit correspondre octet pour octet à celui d'un programme de référence.",
+      "Le projet demande aux utilisateurs d'installer son outil et de partager jusqu'à 10 Gio de modèles."
+     ],
+     "problems": [],
+     "source": "3c5ce1f6deba",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50876782",
+   "id": 50876782,
+   "image": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
+   "score": 283,
+   "summary": {
+    "article_type": "other",
+    "headline": "Pirateface project sets standard for identical torrents of AI models",
+    "links": [
+     {
+      "text": "BitTorrent",
+      "title": "BitTorrent",
+      "url": "https://en.wikipedia.org/wiki/BitTorrent"
+     },
+     {
+      "text": "open-weight AI models",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Pirateface project has published a standard that makes different tools produce the same BitTorrent file from the same folder of open-weight AI models. These are models whose trained parameters are publicly released.",
+     "A torrent is identified by its infohash, a fingerprint computed from a description of its files. Existing BitTorrent specifications leave room for choices such as piece size, file order and the names of padding files. As a result, two tools can pack the same folder into different infohashes. Users sharing one version cannot find users sharing the other, so the group of seeders splits in two, according to the document.",
+     "The standard fixes each choice. Files are sorted by their raw bytes. Piece size depends only on total size, ranging from 256 KiB to 256 MiB. Every torrent uses a hybrid format compatible with both BitTorrent versions 1 and 2. Output must match a reference program byte for byte.",
+     "The project asks users to install its tool and share up to 10 GiB of models."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797171980,
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+  },
+  "50876802": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "dalvrosa",
+   "comments": 224,
+   "discussion": {
+    "additions": [
+     "A commenter who says they manage a large company's server rules says the internal hardening guide runs about 150 pages and mostly removes unneeded software.",
+     "A commenter notes that after a glibc library upgrade, services must be restarted to load the new version. Another warns that some upgrades may also require rebuilding database indexes.",
+     "A commenter says the article's dotfiles repository includes a private SSH key, and another says the file is visible on GitHub."
+    ],
+    "comment_count": 224,
+    "comments_read": 135,
+    "disagreement": "Several commenters say UTC should be the system time zone, not local time, and argue the article's advice on that point is wrong. One commenter says the article's dotfiles assume the wrong package manager, so the advice does not fit its own example.",
+    "links": [
+     {
+      "label": "Caddy build with Tailscale integration",
+      "url": "https://github.com/tailscale/caddy-tailscale"
+     },
+     {
+      "label": "Joke site about blaming DNS for every problem",
+      "url": "https://dnshaiku.com/"
+     },
+     {
+      "label": "Another blog post on setting up a new server",
+      "url": "https://www.nhatcher.com/post/server-provision-and-set-up/"
+     }
+    ],
+    "main_view": "Most commenters say the article's basic steps are fine but outdated or incomplete. Many push for automation tools like Ansible or NixOS over manual commands, and for keeping SSH off the public internet behind WireGuard or Tailscale.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit gérer les règles des serveurs d'une grande entreprise, indique que le guide interne de sécurisation compte environ 150 pages. Il consiste surtout à supprimer les logiciels inutiles.",
+      "Un commentateur rappelle qu'après une mise à jour de la bibliothèque glibc, il faut redémarrer les services pour qu'ils chargent la nouvelle version. Un autre prévient que certaines mises à jour peuvent aussi obliger à reconstruire les index des bases de données.",
+      "Un commentateur affirme que le dépôt de fichiers de configuration de l'article contient une clé SSH privée. Un autre précise que le fichier est visible sur GitHub."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que le fuseau horaire du système doit être UTC et non l'heure locale. Selon eux, le conseil de l'article sur ce point est erroné. Un commentateur affirme que les fichiers de configuration (dotfiles) de l'article supposent le mauvais gestionnaire de paquets. Le conseil ne correspondrait donc pas à son propre exemple.",
+     "links": [
+      {
+       "label": "Version de Caddy intégrant Tailscale",
+       "url": "https://github.com/tailscale/caddy-tailscale"
+      },
+      {
+       "label": "Site humoristique qui accuse le DNS de tous les problèmes",
+       "url": "https://dnshaiku.com/"
+      },
+      {
+       "label": "Autre article de blog sur l'installation d'un nouveau serveur",
+       "url": "https://www.nhatcher.com/post/server-provision-and-set-up/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que les étapes de base décrites dans l'article sont correctes, mais datées ou incomplètes. Beaucoup recommandent des outils d'automatisation comme Ansible ou NixOS plutôt que des commandes manuelles. Ils conseillent aussi de retirer SSH de l'internet public en le plaçant derrière WireGuard ou Tailscale.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e6c9df20f173",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur partage sa liste d'étapes pour installer un nouveau serveur Linux",
+     "links": [
+      {
+       "text": "Debian",
+       "title": "Debian",
+       "url": "https://fr.wikipedia.org/wiki/Debian"
+      },
+      {
+       "text": "DNS",
+       "title": "Domain Name System",
+       "url": "https://fr.wikipedia.org/wiki/Domain_Name_System"
+      },
+      {
+       "text": "clés SSH",
+       "title": "Secure Shell",
+       "url": "https://fr.wikipedia.org/wiki/Secure_Shell"
+      },
+      {
+       "text": "fail2ban",
+       "title": "Fail2ban",
+       "url": "https://fr.wikipedia.org/wiki/Fail2ban"
+      },
+      {
+       "text": "Let's Encrypt",
+       "title": "Let's Encrypt",
+       "url": "https://fr.wikipedia.org/wiki/Let's_Encrypt"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur David Álvarez Rosa détaille les étapes qu'il suit pour préparer un nouveau serveur. Il les a affinées en dix ans de travail sur des machines de nombreux hébergeurs.",
+      "Il recommande Debian, une distribution Linux, pour sa stabilité et sa longue durée de support, avec une seule grande partition. Il fait pointer son nom de domaine vers le serveur grâce au DNS, le système qui associe des noms à des adresses. Il se connecte ensuite, met à jour le système et crée un utilisateur sans droits d'administrateur.",
+      "Il installe ensuite ses fichiers de configuration personnels, change de shell et copie ses clés SSH, qui permettent de se connecter de façon sécurisée sans mot de passe. Il règle le fuseau horaire, la langue et le nom de la machine.",
+      "Côté sécurité, il installe un pare-feu qui bloque tout le trafic entrant sauf sur les ports choisis. Il active les mises à jour de sécurité automatiques et ajoute fail2ban, qui bloque les adresses tentant de deviner des mots de passe à répétition. Enfin, il installe le serveur web nginx et active le HTTPS chiffré avec des certificats gratuits de Let's Encrypt."
+     ],
+     "problems": [],
+     "source": "5a3cb2be85b3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50876802",
+   "id": 50876802,
+   "image": "https://david.alvarezrosa.com/images/home-illustration.png",
+   "score": 478,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Developer shares his checklist for setting up a new Linux server",
+    "links": [
+     {
+      "text": "Debian",
+      "title": "Debian",
+      "url": "https://en.wikipedia.org/wiki/Debian"
+     },
+     {
+      "text": "DNS",
+      "title": "Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System"
+     },
+     {
+      "text": "SSH keys",
+      "title": "SSH",
+      "url": "https://en.wikipedia.org/wiki/SSH"
+     },
+     {
+      "text": "fail2ban",
+      "title": "Fail2ban",
+      "url": "https://en.wikipedia.org/wiki/Fail2ban"
+     },
+     {
+      "text": "Let's Encrypt",
+      "title": "Let's Encrypt",
+      "url": "https://en.wikipedia.org/wiki/Let's_Encrypt"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer David Álvarez Rosa lists the steps he uses to prepare a new server, refined over a decade of working with machines from many providers.",
+     "He recommends Debian, a Linux distribution, for its stability and long support window, with one large partition. He points his domain to the server through DNS, the system that maps names to addresses, then logs in, updates the system and creates a non-root user.",
+     "He then sets up his personal configuration files, switches shells, and copies SSH keys, which allow secure logins without passwords. He sets the timezone, language settings and machine name.",
+     "For security, he installs a firewall that blocks all incoming traffic except chosen ports, turns on automatic security updates, and adds fail2ban, which blocks addresses that keep guessing passwords. Finally he installs the nginx web server and enables encrypted HTTPS with free certificates from Let's Encrypt."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797172094,
+   "title": "First steps on a new server",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+  },
+  "50877748": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "emschwartz",
+   "comments": 127,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used C++ for more than two decades says the language became hard to use after C++14. They point to too many ways to do the same task.",
+     "One commenter says Rust already has editions, which let code choose a language version, and that C++ works in a similar way.",
+     "A commenter who says they built their own Rust tools says rust-analyzer, a code helper, used too much memory across many projects, so they wrote their own."
+    ],
+    "comment_count": 127,
+    "comments_read": 80,
+    "disagreement": "Several commenters argue that decentralization would cause fragmentation and slow things down further. They say forks would split the community and make the language harder to rely on, and that a central sponsor can decide faster.",
+    "links": [
+     {
+      "label": "Anthropic post on moving its API serving to Rust",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+     },
+     {
+      "label": "xkcd comic on too many competing standards",
+      "url": "https://xkcd.com/927/"
+     }
+    ],
+    "main_view": "Most commenters say Rust's slow pace is a strength, not a flaw, and they warn against copying C++'s rush to add features. Several still say some parts of the language feel unfinished.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir utilisé C++ pendant plus de vingt ans, affirme que le langage est devenu difficile à utiliser après C++14. Il cite le trop grand nombre de façons d'accomplir une même tâche.",
+      "Un commentateur rappelle que Rust dispose déjà d'« éditions », qui permettent au code de choisir une version du langage. Selon lui, C++ fonctionne de manière similaire.",
+      "Un commentateur, qui dit avoir conçu ses propres outils pour Rust, affirme que rust-analyzer, un outil d'aide à l'écriture de code, consommait trop de mémoire sur de nombreux projets. Il a donc écrit le sien."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment qu'une décentralisation entraînerait une fragmentation et ralentirait encore les choses. Selon eux, des forks, des versions dérivées du projet, diviseraient la communauté et rendraient le langage moins fiable. Ils ajoutent qu'un parrain central peut décider plus vite.",
+     "links": [
+      {
+       "label": "Article d'Anthropic sur le passage de son API à Rust",
+       "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+      },
+      {
+       "label": "Bande dessinée xkcd sur la multiplication des normes concurrentes",
+       "url": "https://xkcd.com/927/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la lenteur des évolutions de Rust est une force et non un défaut. Ils mettent en garde contre une course aux fonctionnalités à la manière de C++. Plusieurs jugent toutefois que certaines parties du langage semblent inachevées.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "518358a0845a",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un contributeur de Rust appelle le projet à encourager les forks de ses outils",
+     "links": [
+      {
+       "text": "Rust est un langage de programmation conçu pour éviter les erreurs de mémoire",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "LLM",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "compilateur",
+       "title": "Compilateur",
+       "url": "https://fr.wikipedia.org/wiki/Compilateur"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, jyn, contributeur de Rust, estime que le Rust Project est trop centralisé. Selon lui, le projet devrait encourager les forks de son compilateur et de ses outils. Rust est un langage de programmation conçu pour éviter les erreurs de mémoire.",
+      "L'auteur affirme que Rust tranche sur les RFC, des propositions formelles de modification, plus lentement que tous les autres langages qu'il a étudiés. Près de la moitié des RFC sur le langage ouvertes en 2023 attendent une décision depuis plus de trois ans, selon le billet. Des fonctionnalités réclamées de longue date restent inachevées après sept ans, écrit l'auteur.",
+      "Selon le billet, des utilisateurs frustrés se servent désormais de LLM, les systèmes d'intelligence artificielle qui font fonctionner les chatbots, pour créer des compilateurs concurrents. L'auteur recense cinq de ces compilateurs « vibe-codés », pour la plupart des prototypes incomplets.",
+      "Plutôt que d'accélérer, l'auteur propose de découper le compilateur en bibliothèques réutilisables. Il suggère aussi de rédiger une spécification exécutable pour tester la compatibilité. Des forks pourraient alors essayer des idées comme le rechargement à chaud sans casser le code existant. L'auteur souhaite que les outils soient forkés, mais pas le langage lui-même. Le billet est le dernier d'une série en quatre parties."
+     ],
+     "problems": [],
+     "source": "04b2bc659028",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50877748",
+   "id": 50877748,
+   "score": 221,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Rust contributor argues the project should encourage forks of its toolchain",
+    "links": [
+     {
+      "text": "Rust is a programming language designed to prevent memory bugs",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "LLMs",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "compiler",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Rust contributor jyn argues that the Rust Project is too centralized and should encourage forks of its compiler and tools. Rust is a programming language designed to prevent memory bugs.",
+     "The author says Rust decides on RFCs, formal proposals for changes, more slowly than every other language they measured. Nearly half of language RFCs opened in 2023 have waited more than three years for a decision, according to the post. Long-requested features remain unfinished after seven years, the author writes.",
+     "The post says frustrated users now use LLMs, the AI systems behind chatbots, to build rival compilers. The author counts five such \"vibe-coded\" compilers, mostly incomplete prototypes.",
+     "Instead of moving faster, the author proposes splitting the compiler into reusable libraries and writing an executable specification to test compatibility. Forks could then try ideas like hot-reloading without breaking existing code. The author wants the toolchain forked, but not the language itself. The post is the last of a four-part series."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797176795,
+   "title": "Rust Needs to Decentralize",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://jyn.dev/rust-needs-to-decentralize/"
+  },
+  "50879762": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "pcvetkovski",
+   "comments": 166,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used Fi for years notes that Fi's network traffic gets higher priority on T-Mobile than other reseller services do.",
+     "One commenter says the new feature is confirmed only on Pixel 9 and newer phones, with no official word from Google on other brands.",
+     "A commenter who says they have used Fi on an iPhone for years says the basic service works on iPhones, but network switching does not."
+    ],
+    "comment_count": 166,
+    "comments_read": 98,
+    "disagreement": "Several commenters say the feature is limited to Pixel 9 and newer phones, so iPhone users and other Android brands may not get it. Others say rival services such as US Mobile already offered similar switching for less money.",
+    "links": [
+     {
+      "label": "Popcorn Mobile, a rival service mentioned as a possible competitor",
+      "url": "https://popcorn.space/"
+     },
+     {
+      "label": "US Mobile, a multi-network service some commenters say offers similar switching",
+      "url": "https://www.usmobile.com/"
+     },
+     {
+      "label": "Google Fi page on bringing your own phone",
+      "url": "https://fi.google.com/about/bring-your-own-phone"
+     }
+    ],
+    "main_view": "Most commenters welcome the return of a second network for Google Fi, a mobile phone service, which now adds Verizon alongside T-Mobile. Many say the switching should fix dead spots that T-Mobile alone leaves.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir utilisé Fi pendant des années note que le trafic de Fi bénéficie sur T-Mobile d'une priorité plus élevée que celui des autres opérateurs revendeurs.",
+      "Un commentateur affirme que la nouvelle fonction n'est confirmée que sur les Pixel 9 et les modèles plus récents. Google n'a rien annoncé officiellement pour les autres marques.",
+      "Un commentateur qui dit utiliser Fi sur un iPhone depuis des années indique que le service de base fonctionne sur iPhone, mais pas le basculement entre réseaux."
+     ],
+     "disagreement": "Plusieurs commentateurs indiquent que la fonction est réservée aux Pixel 9 et aux modèles plus récents. Les utilisateurs d'iPhone et d'autres marques Android pourraient donc en être privés. D'autres affirment que des services concurrents comme US Mobile proposaient déjà un basculement similaire pour moins cher.",
+     "links": [
+      {
+       "label": "Popcorn Mobile, un service rival cité comme concurrent possible",
+       "url": "https://popcorn.space/"
+      },
+      {
+       "label": "US Mobile, un service multiréseau qui offre un basculement similaire selon certains commentateurs",
+       "url": "https://www.usmobile.com/"
+      },
+      {
+       "label": "Page de Google Fi sur l'utilisation de son propre téléphone",
+       "url": "https://fi.google.com/about/bring-your-own-phone"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le retour d'un second réseau pour Google Fi, un service de téléphonie mobile, qui ajoute désormais Verizon à T-Mobile. Beaucoup estiment que le basculement entre réseaux devrait combler les zones blanches que T-Mobile laisse seul.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "804ac7d87c24",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Les téléphones Google Fi basculent désormais automatiquement entre deux réseaux 5G",
+     "links": [
+      {
+       "text": "5G",
+       "title": "5G",
+       "url": "https://fr.wikipedia.org/wiki/5G"
+      },
+      {
+       "text": "chiffre",
+       "title": "Chiffrement",
+       "url": "https://fr.wikipedia.org/wiki/Chiffrement"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google Fi Wireless, le service de téléphonie mobile de Google, lance ce qu'il appelle un « super réseau », annonce l'entreprise dans un billet de blog. Ce système fait basculer automatiquement les téléphones entre deux réseaux mobiles 5G et des millions de points d'accès Wi-Fi.",
+      "La fonction est en cours de déploiement sur les Pixel 9 et les modèles plus récents. Elle est incluse dans tous les forfaits Fi. Si la connexion principale tombe, le téléphone passe en temps réel sur un second réseau. Selon Google, aucun autre grand opérateur ne le fait. Le billet ne nomme pas les réseaux, mais le titre publié sur Hacker News indique que Verizon est le second.",
+      "Une fonction associée, Wi-Fi Auto Connect+, se connecte aux réseaux Wi-Fi sans identifiants et chiffre la connexion, c'est-à-dire qu'elle brouille les données pour que d'autres ne puissent pas les lire. Elle arrive sur certains téléphones Samsung et Motorola.",
+      "Les deux fonctions marchent aussi à l'étranger avec les forfaits Unlimited Premium et Flexible. Google ajoute également Ask Fi, un agent d'assistance fondé sur l'IA, dans l'application Fi."
+     ],
+     "problems": [],
+     "source": "ab93d393acfb",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50879762",
+   "id": 50879762,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Super_Network_SocialShare.width-1300.png",
+   "score": 231,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google Fi phones now switch automatically between two 5G networks",
+    "links": [
+     {
+      "text": "5G",
+      "title": "5G",
+      "url": "https://en.wikipedia.org/wiki/5G"
+     },
+     {
+      "text": "encrypts",
+      "title": "Encryption",
+      "url": "https://en.wikipedia.org/wiki/Encryption"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google Fi Wireless, Google's mobile phone service, is launching what it calls a \"super network\", the company says in a blog post. It automatically switches phones between two 5G cellular networks and millions of Wi-Fi hotspots.",
+     "The feature is rolling out on Pixel 9 and newer phones and is included in every Fi plan. If the main connection drops, the phone moves to a second network in real time. Google says no other large carrier does this. The post does not name the networks, though the Hacker News title says Verizon is the second.",
+     "A related feature, Wi-Fi Auto Connect+, joins Wi-Fi networks without logins and encrypts the connection, which scrambles data so others cannot read it. It is coming to some Samsung and Motorola phones.",
+     "Both features also work abroad on the Unlimited Premium and Flexible plans. Google is also adding Ask Fi, an AI support agent in the Fi app."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797188183,
+   "title": "Google Fi adds Verizon as a second 5G network",
+   "topics": [
+    "hardware",
+    "business"
+   ],
+   "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
+  },
+  "50880229": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "ADevWithAnIdea",
+   "comments": 207,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked on Aurora Silicon, a similar Mac Linux project, says it runs well on several Apple laptops. They say it supports deep sleep, a low-power standby mode.",
+     "A commenter says Gravity's speaker safety code runs as an inline audio filter, while Asahi's monitor reads speaker sensor data and cuts sound if needed. Another commenter says the two designs are close."
+    ],
+    "comment_count": 207,
+    "comments_read": 80,
+    "disagreement": "Several commenters argue that AI-built projects are poorly made and may one day damage Macs or weaken the open-source rules that protect shared code. Others reply that the GPL license only requires forks to share their code, not send changes upstream.",
+    "links": [
+     {
+      "label": "Aurora Silicon, a separate Linux port for Apple Silicon Macs",
+      "url": "https://aurorasilicon.org"
+     },
+     {
+      "label": "Gravity team write-up on speaker safety modeling",
+      "url": "https://github.com/ADevWithAnIdea/mac-speaker-re/blob/main/04-safety-deep-math-and-torture/SAFETY_DEEP_MATH.md"
+     }
+    ],
+    "main_view": "Most commenters see Gravity Linux as a fast-moving port of Linux to Apple M-series Macs, built with help from large language models (AI tools). Many credit the earlier Asahi Linux project as the base it grew from.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé sur Aurora Silicon, un projet similaire de Linux pour Mac, affirme qu'il fonctionne bien sur plusieurs ordinateurs portables Apple. Selon lui, il prend en charge la veille profonde, un mode de mise en veille à faible consommation.",
+      "Un commentateur explique que le code de protection des haut-parleurs de Gravity agit comme un filtre audio placé directement sur le flux sonore. Celui d'Asahi lit les données des capteurs des haut-parleurs et coupe le son si nécessaire. Un autre commentateur estime que les deux approches sont proches."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que les projets conçus par IA sont de mauvaise qualité. Selon eux, ils pourraient un jour endommager des Mac ou affaiblir les règles du logiciel libre qui protègent le code partagé. D'autres répondent que la licence GPL oblige seulement les dérivés à publier leur code, pas à renvoyer leurs modifications au projet d'origine.",
+     "links": [
+      {
+       "label": "Aurora Silicon, un portage distinct de Linux pour les Mac Apple Silicon",
+       "url": "https://aurorasilicon.org"
+      },
+      {
+       "label": "Article de l'équipe Gravity sur la modélisation de la protection des haut-parleurs",
+       "url": "https://github.com/ADevWithAnIdea/mac-speaker-re/blob/main/04-safety-deep-math-and-torture/SAFETY_DEEP_MATH.md"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans Gravity Linux un portage rapide de Linux vers les Mac Apple de la série M, conçu avec l'aide de grands modèles de langage (des outils d'IA). Beaucoup estiment qu'il s'appuie sur un projet antérieur, Asahi Linux.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3849ad04534e",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Gravity Linux publie une version alpha pour Mac M4 compatible avec les jeux",
+     "links": [
+      {
+       "text": "Linux",
+       "title": "Linux",
+       "url": "https://fr.wikipedia.org/wiki/Linux"
+      },
+      {
+       "text": "Vulkan 1.4",
+       "title": "Vulkan (API)",
+       "url": "https://fr.wikipedia.org/wiki/Vulkan_(API)"
+      },
+      {
+       "text": "Wine",
+       "title": "Wine",
+       "url": "https://fr.wikipedia.org/wiki/Wine"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Gravity Linux, un projet qui adapte Linux aux ordinateurs d'Apple, a publié une version alpha pour tous les Mac de la gamme M4 et pour le MacBook Neo. L'annonce figure dans un point d'étape publié par le développeur Cody.",
+      "Cette version ajoute Vulkan 1.4, une norme qui permet aux logiciels de piloter les puces graphiques, au pilote graphique du projet. Selon l'équipe, la plupart des grands jeux récents fonctionnent désormais. Elden Ring atteint ainsi environ 40 à 45 images par seconde en 1080p sur un Mac mini M4. Les jeux Windows passent par des outils de traduction, dont Wine, qui permet de lancer des programmes Windows sous Linux.",
+      "La mise à jour apporte aussi un système audio reconstruit, un nouvel installateur et la prise en charge des écrans externes en USB-C. Le lecteur d'empreintes digitales ne fonctionne pas encore, et la consommation d'énergie est légèrement supérieure à celle de macOS. L'équipe principale n'a testé que quatre appareils. Les modèles non testés ne sont donc accessibles que par un réglage réservé aux développeurs.",
+      "Selon l'équipe, le travail sur les puces M5 est terminé, mais il reste limité faute de matériel. Elle sollicite environ 10 000 dollars de parrainage pour prendre en charge les appareils M4, M5 et M6."
+     ],
+     "problems": [],
+     "source": "b8f5208c69bd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50880229",
+   "id": 50880229,
+   "score": 463,
+   "summary": {
+    "article_type": "release",
+    "headline": "Gravity Linux releases alpha for Apple M4 Macs with gaming support",
+    "links": [
+     {
+      "text": "Linux",
+      "title": "Linux",
+      "url": "https://en.wikipedia.org/wiki/Linux"
+     },
+     {
+      "text": "Vulkan 1.4",
+      "title": "Vulkan",
+      "url": "https://en.wikipedia.org/wiki/Vulkan"
+     },
+     {
+      "text": "Wine",
+      "title": "Wine (software)",
+      "url": "https://en.wikipedia.org/wiki/Wine_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Gravity Linux, a project that adapts Linux to run on Apple computers, has released an alpha version for all M4-class Macs and the MacBook Neo. The news came in a progress update by developer Cody.",
+     "The release adds Vulkan 1.4, a standard way for software to drive graphics chips, to the project's graphics driver. The team says most modern big-budget games now run, with Elden Ring reaching about 40 to 45 frames per second at 1080p on an M4 Mac mini. Windows games run through translation tools including Wine, which lets Windows programs run on Linux.",
+     "The update also brings a rebuilt audio system, a new installer and support for external monitors over USB-C. The fingerprint reader does not yet work, and power use is slightly higher than under macOS. Only four devices have been tested by the core team, so untested models sit behind a developer setting.",
+     "The team says work on M5 chips is complete but limited by lack of hardware. It is asking for about $10,000 in sponsorship to support M4, M5 and M6 devices."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797190798,
+   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://gravitylinux.org/blog/m4-release/"
+  },
+  "50880426": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "david927",
+   "comments": 756,
+   "discussion": {
+    "additions": [
+     "A commenter who built a Christmas light mapping project says they have covered over 12,000 homes but few strangers have shown interest in the map, mostly friends who donated.",
+     "A commenter who says they are a former journalist explains that their news tool reads official alerts such as press releases and US emergency warnings, rather than social media posts.",
+     "A commenter says Google removed most pages of their alternative-software directory from search results, and another suggests comparison tables and screenshots as a fix for low-quality ratings."
+    ],
+    "comment_count": 756,
+    "comments_read": 120,
+    "disagreement": "One commenter argues that a Cloudflare-based hosting setup is risky, citing vendor lock-in, outage spread, surprise billing and abuse flags. Another says free sharing beats commercial marketing, though that is a personal choice rather than a rebuttal.",
+    "links": [
+     {
+      "label": "World Watcher, a live webcam map of the world",
+      "url": "https://worldwatcher.live"
+     },
+     {
+      "label": "Pancake, a free focus stacking app for macro photography",
+      "url": "https://github.com/tasercake/pancake"
+     },
+     {
+      "label": "Code for the Christmas light mapping project",
+      "url": "https://github.com/tim-fan/festivity_maps"
+     }
+    ],
+    "main_view": "Most commenters share side projects, and many are small hobby tools built with AI coding assistants. Several describe how cheap and fast AI has made building software, and a few say they struggle to get users or money.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur à l'origine d'un projet de cartographie des illuminations de Noël dit avoir recensé plus de 12 000 maisons. Selon lui, peu d'inconnus se sont intéressés à la carte, surtout des amis qui ont fait des dons.",
+      "Un commentateur se présente comme un ancien journaliste. Il explique que son outil d'information lit des alertes officielles, comme des communiqués de presse et les alertes d'urgence américaines, plutôt que des publications sur les réseaux sociaux.",
+      "Un commentateur affirme que Google a retiré des résultats de recherche la plupart des pages de son annuaire de logiciels alternatifs. Un autre suggère des tableaux comparatifs et des captures d'écran pour remédier aux évaluations de faible qualité."
+     ],
+     "disagreement": "Un commentateur juge risqué un hébergement reposant sur Cloudflare. Il invoque la dépendance envers un fournisseur, la propagation des pannes, les factures imprévues et les signalements pour abus. Un autre estime que le partage gratuit vaut mieux que le marketing commercial, mais il s'agit d'un choix personnel plutôt que d'une réfutation.",
+     "links": [
+      {
+       "label": "World Watcher, une carte du monde en direct à partir de webcams",
+       "url": "https://worldwatcher.live"
+      },
+      {
+       "label": "Pancake, une application gratuite d'empilement de mise au point pour la macrophotographie",
+       "url": "https://github.com/tasercake/pancake"
+      },
+      {
+       "label": "Code du projet de cartographie des illuminations de Noël",
+       "url": "https://github.com/tim-fan/festivity_maps"
+      }
+     ],
+     "main_view": "La plupart des commentateurs présentent des projets personnels. Beaucoup sont de petits outils de loisir conçus avec des assistants de programmation à base d'IA. Plusieurs racontent combien l'IA a rendu la création de logiciels rapide et bon marché. Quelques-uns disent avoir du mal à trouver des utilisateurs ou des revenus.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5ae32f1877e2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50880426",
+   "id": 50880426,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 233,
+   "time": 1797191917,
+   "title": "Ask HN: What are you working on? (December 2026)",
+   "topics": [
+    "culture"
+   ]
+  },
+  "50881180": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "subtlemuffins",
+   "comments": 69,
+   "discussion": {
+    "additions": [
+     "A commenter who says they contributed graphics driver patches on Android describes using adb. adb is a developer tool for talking to Android devices over USB.",
+     "Another commenter says they use a Comet KVM. This device shows a remote computer's screen and sends it keyboard and mouse input. The commenter says an AI agent can operate a target machine on its own this way.",
+     "A commenter says the same tablet is sold outside the US as the OnePlus Pad 3 with the same specifications."
+    ],
+    "comment_count": 69,
+    "comments_read": 49,
+    "disagreement": "One commenter argues that running macOS on a tablet is user-hostile and visually poor, and asks why anyone would want it. Another replies that the appeal is simply fun, like running Doom on a calculator.",
+    "links": [
+     {
+      "label": "Linux distribution for the tablet, shared as an update to the thread",
+      "url": "https://github.com/JohnTheFarm3r/erhai-distro"
+     },
+     {
+      "label": "UEFI boot loader project that one commenter says can run Linux and Ubuntu",
+      "url": "https://github.com/slwyts/Project-SunUEFI/tree/main"
+     },
+     {
+      "label": "Fedora Linux version for the tablet",
+      "url": "https://github.com/oodzchen/fedora-opd2413"
+     }
+    ],
+    "main_view": "Most commenters treat the project as a fun hacking exercise, with some noting that AI tools make such ports fast to build. Several doubt the resulting software will be maintained over time.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir contribué à des correctifs de pilotes graphiques sur Android, explique utiliser adb. adb est un outil de développement qui permet de communiquer avec les appareils Android par USB.",
+      "Un autre commentateur dit utiliser un Comet KVM. Cet appareil affiche l'écran d'un ordinateur distant et lui transmet les commandes du clavier et de la souris. Selon lui, un agent d'IA peut ainsi piloter seul une machine cible.",
+      "Un commentateur indique que la même tablette est vendue hors des États-Unis sous le nom de OnePlus Pad 3, avec les mêmes caractéristiques."
+     ],
+     "disagreement": "Un commentateur juge que faire tourner macOS sur une tablette est hostile à l'utilisateur et visuellement médiocre. Il demande pourquoi on le voudrait. Un autre lui répond que l'intérêt tient simplement au plaisir, comme faire tourner Doom sur une calculatrice.",
+     "links": [
+      {
+       "label": "Distribution Linux pour la tablette, partagée en mise à jour de la discussion",
+       "url": "https://github.com/JohnTheFarm3r/erhai-distro"
+      },
+      {
+       "label": "Projet de chargeur d'amorçage UEFI qui, selon un commentateur, peut faire tourner Linux et Ubuntu",
+       "url": "https://github.com/slwyts/Project-SunUEFI/tree/main"
+      },
+      {
+       "label": "Version de Fedora Linux pour la tablette",
+       "url": "https://github.com/oodzchen/fedora-opd2413"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans le projet un exercice ludique de bidouillage informatique. Certains notent que les outils d'IA permettent de réaliser rapidement de tels portages. Plusieurs doutent que le logiciel obtenu soit maintenu dans la durée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e66146fe104d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur fait tourner macOS en natif sur une tablette Android de OnePlus",
+     "links": [
+      {
+       "text": "virtualisation",
+       "title": "Virtualisation",
+       "url": "https://fr.wikipedia.org/wiki/Virtualisation"
+      },
+      {
+       "text": "XNU",
+       "title": "XNU",
+       "url": "https://fr.wikipedia.org/wiki/XNU"
+      },
+      {
+       "text": "FileVault",
+       "title": "FileVault",
+       "url": "https://fr.wikipedia.org/wiki/FileVault"
+      },
+      {
+       "text": "Ubuntu",
+       "title": "Ubuntu (système d'exploitation)",
+       "url": "https://fr.wikipedia.org/wiki/Ubuntu_(syst%C3%A8me_d'exploitation)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur connu sous le pseudonyme yzddmr6 a publié un projet open source qui fait fonctionner macOS, le système d'Apple, directement sur la OnePlus Pad 2 Pro, une tablette Android. Il se passe de virtualisation, un logiciel qui imite un ordinateur distinct.",
+      "Cette version préliminaire démarre une bêta développeur de macOS 27.3 grâce à une version modifiée de XNU, le noyau des systèmes d'exploitation d'Apple. Selon la page du projet, l'écran tactile, un stylet sensible à la pression, le pavé tactile de l'étui-clavier, le Wi-Fi, le Bluetooth, le son, le décodage vidéo matériel et la connexion à iCloud fonctionnent. La puce Snapdragon 8 Elite de la tablette offre des performances situées entre celles des puces M2 et M3 d'Apple, selon l'auteur.",
+      "Les écrans externes, les mises à jour du système, le chiffrement de disque FileVault et les applications conçues pour les processeurs Intel ne sont pas pris en charge. Les utilisateurs doivent compiler eux-mêmes le système sur un ordinateur sous Linux. Il contient en effet des fichiers d'Apple qui ne peuvent pas être redistribués. L'installation efface toutes les données de la tablette.",
+      "La tablette peut aussi conserver Android et Ubuntu, une version de Linux, et passer de l'un à l'autre depuis un menu de démarrage."
+     ],
+     "problems": [],
+     "source": "63f458a3597e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50881180",
+   "id": 50881180,
+   "image": "https://opengraph.githubassets.com/3ed5dcde8aae0c90b6f4a4eb551a8289f8358c0e5a2f56742cd4311673bc0d95/yzddmr6/onepluspad-2pro-macos",
+   "score": 170,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases project to run macOS natively on OnePlus Android tablet",
+    "links": [
+     {
+      "text": "virtualization",
+      "title": "Virtualization",
+      "url": "https://en.wikipedia.org/wiki/Virtualization"
+     },
+     {
+      "text": "XNU",
+      "title": "XNU",
+      "url": "https://en.wikipedia.org/wiki/XNU"
+     },
+     {
+      "text": "FileVault",
+      "title": "FileVault",
+      "url": "https://en.wikipedia.org/wiki/FileVault"
+     },
+     {
+      "text": "Ubuntu",
+      "title": "Ubuntu",
+      "url": "https://en.wikipedia.org/wiki/Ubuntu"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer known as yzddmr6 has published an open-source project that runs Apple's macOS directly on the OnePlus Pad 2 Pro, an Android tablet. It works without virtualization, software that imitates a separate computer.",
+     "The preview release boots a developer beta of macOS 27.3 using a patched XNU, the core of Apple's operating systems. According to the project page, touch, a pressure-sensitive stylus, the keyboard cover's trackpad, Wi-Fi, Bluetooth, audio, hardware video decoding and iCloud sign-in all work. The tablet's Snapdragon 8 Elite chip performs between Apple's M2 and M3, the author says.",
+     "External displays, system updates, FileVault disk encryption and apps built for Intel processors are not supported. Users must build the system themselves on a Linux computer, because it contains Apple files that cannot be redistributed. Installing erases all data on the tablet.",
+     "The tablet can also keep Android and Ubuntu, a version of Linux, and switch between them from a boot menu."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797195641,
+   "title": "Native macOS on OnePlus Pad 2 Pro",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+  },
+  "50882876": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "lumpa",
+   "comments": 54,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked at Apple recalls that its old Inside Macintosh manuals were very complete. Other commenters disagree and say later Apple documentation was often incomplete.",
+     "The author of the post, Daniele Procida, created the Diátaxis approach to writing documentation, a method that sorts docs into tutorials, guides, references and explanations, according to one commenter.",
+     "A commenter says Canonical's documentation team has shaped the company's standards, though another says the Arch Wiki is still seen as the better reference for Linux help."
+    ],
+    "comment_count": 54,
+    "comments_read": 42,
+    "disagreement": "Several commenters doubt that open source work in Namibia will fix deeper problems in southern Africa. One commenter who says they have lived in Africa argues that money and effort would do more good elsewhere, while another replies that local problems make outside involvement more important.",
+    "links": [
+     {
+      "label": "Diátaxis documentation method, created by the post's author",
+      "url": "https://diataxis.fr/colophon/"
+     },
+     {
+      "label": "Research on how documentation quality relates to team performance",
+      "url": "https://dora.dev/capabilities/documentation-quality/"
+     },
+     {
+      "label": "Inside Macintosh, Apple's early programming manuals",
+      "url": "https://vintageapple.org/inside_o/"
+     }
+    ],
+    "main_view": "Most commenters praise the author's farewell post and his focus on documentation. Many say they are glad he is leaving for a project rather than out of anger at the company.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé chez Apple, rappelle que ses anciens manuels Inside Macintosh étaient très complets. D'autres commentateurs ne sont pas d'accord et affirment que la documentation ultérieure d'Apple était souvent incomplète.",
+      "L'auteur du message, Daniele Procida, a créé Diátaxis, une approche de la rédaction de documentation, selon un commentateur. Cette méthode classe les documents en tutoriels, guides, références et explications.",
+      "Selon un commentateur, l'équipe de documentation de Canonical a façonné les normes de l'entreprise. Un autre affirme toutefois que l'Arch Wiki reste considéré comme la meilleure référence pour l'aide sur Linux."
+     ],
+     "disagreement": "Plusieurs commentateurs doutent que le travail sur le logiciel libre en Namibie règle des problèmes plus profonds en Afrique australe. Un commentateur, qui dit avoir vécu en Afrique, estime que l'argent et les efforts seraient plus utiles ailleurs. Un autre lui répond que les problèmes locaux rendent l'implication extérieure plus importante.",
+     "links": [
+      {
+       "label": "La méthode de documentation Diátaxis, créée par l'auteur du message",
+       "url": "https://diataxis.fr/colophon/"
+      },
+      {
+       "label": "Des travaux de recherche sur le lien entre qualité de la documentation et performance des équipes",
+       "url": "https://dora.dev/capabilities/documentation-quality/"
+      },
+      {
+       "label": "Inside Macintosh, les premiers manuels de programmation d'Apple",
+       "url": "https://vintageapple.org/inside_o/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le message d'adieu de l'auteur et l'importance qu'il accorde à la documentation. Beaucoup se disent heureux qu'il parte pour un projet plutôt que par colère contre l'entreprise.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3bf9427feb7c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le responsable de la documentation de Canonical part soutenir le logiciel libre en Namibie",
+     "links": [
+      {
+       "text": "Canonical",
+       "title": "Canonical",
+       "url": "https://fr.wikipedia.org/wiki/Canonical"
+      },
+      {
+       "text": "Ubuntu",
+       "title": "Ubuntu (système d'exploitation)",
+       "url": "https://fr.wikipedia.org/wiki/Ubuntu_(syst%C3%A8me_d'exploitation)"
+      },
+      {
+       "text": "Le logiciel libre",
+       "title": "Logiciel open source",
+       "url": "https://fr.wikipedia.org/wiki/Logiciel_open_source"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le responsable de la documentation de Canonical, l'entreprise qui développe le système d'exploitation Ubuntu, annonce son départ. Il veut consacrer l'année 2027 à promouvoir le logiciel libre en Namibie. Son dernier jour sera le 31 décembre 2026.",
+      "L'auteur est entré chez Canonical il y a cinq ans et demi comme directeur de l'ingénierie. Selon lui, l'équipe de documentation est passée de quatre personnes sur 650 salariés à 40 sur 1 650, soit plus vite que l'entreprise dans son ensemble. Il écrit que le directeur général, Mark Shuttleworth, lui avait confié une mission. Il s'agissait de fixer pour tout le secteur une norme d'excellence en matière de documentation.",
+      "Le logiciel libre est un logiciel dont chacun peut utiliser, étudier et modifier le code. L'auteur s'est rendu dix fois en Namibie pour des événements du mouvement africain du logiciel libre. Il prévoit d'y travailler avec des écoles, des universités, des start-up, des entreprises et des administrations.",
+      "Il dit disposer d'un plan de plusieurs pages, assorti d'objectifs mesurables. Après 2027, il devra retrouver un emploi rémunéré et espère revenir chez Canonical."
+     ],
+     "problems": [],
+     "source": "7a35c7892403",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50882876",
+   "id": 50882876,
+   "score": 280,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Canonical documentation head leaves to support open source in Namibia",
+    "links": [
+     {
+      "text": "Canonical",
+      "title": "Canonical (company)",
+      "url": "https://en.wikipedia.org/wiki/Canonical_(company)"
+     },
+     {
+      "text": "Ubuntu",
+      "title": "Ubuntu",
+      "url": "https://en.wikipedia.org/wiki/Ubuntu"
+     },
+     {
+      "text": "Open-source software",
+      "title": "Open-source software",
+      "url": "https://en.wikipedia.org/wiki/Open-source_software"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the head of documentation at Canonical, the company behind the Ubuntu operating system, says he is leaving to spend 2027 promoting open-source software in Namibia. His last day is 31 December 2026.",
+     "The author joined Canonical five and a half years ago as a director of engineering. He says the documentation team grew from four people in a company of 650 to 40 out of 1,650, faster than the company as a whole. He writes that chief executive Mark Shuttleworth told him his mission was to set a standard of excellence in documentation for the whole industry.",
+     "Open-source software is software whose code anyone can use, study and change. The author has visited Namibia ten times for events in the African open-source movement. He plans to work with schools, universities, start-ups, businesses and government departments there.",
+     "He says he has a plan many pages long with measurable goals. After 2027 he will need paid work again and hopes to return to Canonical."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797204679,
+   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://vurt.org/articles/leaving-canonical/"
+  },
+  "50883325": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "oumua_don17",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Le logiciel de la machine Lisp CADR du MIT tourne dans un navigateur",
+     "links": [
+      {
+       "text": "machine Lisp",
+       "title": "Machine Lisp",
+       "url": "https://fr.wikipedia.org/wiki/Machine_Lisp"
+      },
+      {
+       "text": "Lisp",
+       "title": "Lisp",
+       "url": "https://fr.wikipedia.org/wiki/Lisp"
+      },
+      {
+       "text": "microcode",
+       "title": "Microprogrammation",
+       "url": "https://fr.wikipedia.org/wiki/Microprogrammation"
+      },
+      {
+       "text": "WebAssembly",
+       "title": "WebAssembly",
+       "url": "https://fr.wikipedia.org/wiki/WebAssembly"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une page web baptisée webcadr fait tourner dans un navigateur le logiciel d'origine du CADR. Cette machine Lisp a été construite au laboratoire d'intelligence artificielle du MIT à la fin des années 1970 et dans les années 1980.",
+      "Le système d'exploitation du CADR, son éditeur, son système de fenêtres et ses logiciels réseau étaient tous écrits en Lisp, un langage de programmation utilisé dans la recherche en intelligence artificielle. Son microcode, un programme de bas niveau logé dans le processeur, exécutait chaque instruction. L'émulateur reproduit le processeur une micro-instruction à la fois. Il est compilé en WebAssembly, un format qui permet aux navigateurs d'exécuter du code rapide.",
+      "Selon la page, l'émulateur a été écrit en C à partir des documents du matériel, et non du code d'origine. Il fait tourner sans modification la PROM de démarrage d'origine, le microcode 323 et les disques de System 100.0 ou de System 304.0. Chaque changement est vérifié avec usim, un simulateur du CADR existant, et les deux doivent concorder bit pour bit.",
+      "Les systèmes ont été restaurés par Alfred M. Szmidt, Lars Brinkhoff et le projet LM-3 à partir d'une bande de sauvegarde d'une machine du MIT. Les utilisateurs peuvent saisir du Zetalisp et éditer dans Zmacs."
+     ],
+     "problems": [],
+     "source": "76cf53476557",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50883325",
+   "id": 50883325,
+   "score": 42,
+   "summary": {
+    "article_type": "release",
+    "headline": "Web page runs MIT's CADR Lisp Machine software in a browser",
+    "links": [
+     {
+      "text": "Lisp Machine",
+      "title": "Lisp machine",
+      "url": "https://en.wikipedia.org/wiki/Lisp_machine"
+     },
+     {
+      "text": "Lisp",
+      "title": "Lisp (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Lisp_(programming_language)"
+     },
+     {
+      "text": "microcode",
+      "title": "Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A web page called webcadr runs the original software of the CADR, a Lisp Machine built at the MIT AI Lab in the late 1970s and 1980s, inside a browser.",
+     "The CADR's operating system, editor, window system and network software were all written in Lisp, a programming language used in artificial intelligence research. Its microcode, a low-level program inside the processor, carried out each instruction. The emulator copies the processor one microinstruction at a time and is compiled to WebAssembly, a format that lets browsers run fast code.",
+     "According to the page, the emulator was written in C from the hardware's documents, not from original code. It runs the original boot PROM, microcode 323 and disks for System 100.0 or System 304.0 unchanged. Each change is checked against usim, an existing CADR simulator, and both must match bit for bit.",
+     "The systems were restored by Alfred M. Szmidt, Lars Brinkhoff and the LM-3 project from a backup tape of an MIT machine. Users can type Zetalisp and edit in Zmacs."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797207912,
+   "title": "MIT CADR Lisp Machine Emulator in the Browser",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://stass.github.io/webcadr/"
+  },
+  "50883369": {
+   "article_status": "unavailable",
+   "best_rank": 2,
+   "by": "cyphar",
+   "comments": 79,
+   "discussion": {
+    "additions": [
+     "A commenter says OpenWrt had ECDSA disabled by default in all stable releases, so the main router firmware is likely not affected, though recent snapshots were affected.",
+     "A commenter who says they looked at the fix says the bug was in a modular multiplication routine in the libtomcrypt library. It used the number of non-zero digits, not the full size, so its run time varied with the data.",
+     "A commenter says the Dropbear client has the same bug, so a server could be impersonated by exploiting it. Another says the attack needs a client that connects repeatedly."
+    ],
+    "comment_count": 79,
+    "comments_read": 40,
+    "disagreement": "One commenter argues that the NSA-recommended P-curves are fine and that the SafeCurves critique is outdated. Another replies that this claim is wrong. Commenters also disagree on whether P-256 is weak, with one saying there is no proof of that.",
+    "links": [
+     {
+      "label": "OpenWrt pull request updating the Dropbear package and default curves",
+      "url": "https://github.com/openwrt/openwrt/pull/27306/commits/c2b6e7b2c0702415c4f302d6fd4d700570d53849"
+     },
+     {
+      "label": "libtomcrypt commit with the fix for the multiplication bug",
+      "url": "https://github.com/libtom/libtomcrypt/commit/e019291702c064459ee8cbff57fab2098f7f518c"
+     },
+     {
+      "label": "Microsoft Research paper on complete addition formulas for prime-order curves",
+      "url": "https://www.microsoft.com/en-us/research/publication/complete-addition-formulas-for-prime-order-elliptic-curves/"
+     }
+    ],
+    "main_view": "Most commenters say the flaw is a timing leak in Dropbear's ECDSA code, which can expose a server's private key to someone who makes many connections. They note that many routers and embedded devices run Dropbear and rarely get updates. Several say the wider lesson is that ECDSA is hard to implement safely.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, ECDSA était désactivé par défaut dans toutes les versions stables d'OpenWrt. Le principal firmware pour routeurs ne serait donc probablement pas touché, mais les snapshots récents l'étaient.",
+      "Un commentateur, qui dit avoir examiné le correctif, explique que le bogue se trouvait dans une fonction de multiplication modulaire de la bibliothèque libtomcrypt. Elle utilisait le nombre de chiffres non nuls, et non la taille complète. Son temps d'exécution variait donc selon les données.",
+      "Selon un commentateur, le client Dropbear présente le même bogue, ce qui permettrait d'usurper l'identité d'un serveur en l'exploitant. Un autre précise que l'attaque exige un client qui se connecte de façon répétée."
+     ],
+     "disagreement": "Un commentateur affirme que les courbes P recommandées par la NSA ne posent pas de problème et que la critique de SafeCurves est dépassée. Un autre lui répond que cette affirmation est fausse. Les commentateurs divergent aussi sur la faiblesse de P-256. L'un d'eux dit qu'aucune preuve ne l'établit.",
+     "links": [
+      {
+       "label": "Pull request d'OpenWrt mettant à jour le paquet Dropbear et les courbes par défaut",
+       "url": "https://github.com/openwrt/openwrt/pull/27306/commits/c2b6e7b2c0702415c4f302d6fd4d700570d53849"
+      },
+      {
+       "label": "Commit de libtomcrypt corrigeant le bogue de multiplication",
+       "url": "https://github.com/libtom/libtomcrypt/commit/e019291702c064459ee8cbff57fab2098f7f518c"
+      },
+      {
+       "label": "Article de Microsoft Research sur les formules d'addition complètes pour les courbes d'ordre premier",
+       "url": "https://www.microsoft.com/en-us/research/publication/complete-addition-formulas-for-prime-order-elliptic-curves/"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, la faille est une fuite temporelle dans le code ECDSA de Dropbear. Elle peut exposer la clé privée d'un serveur à quiconque établit de nombreuses connexions. Ils rappellent que beaucoup de routeurs et d'appareils embarqués utilisent Dropbear et reçoivent rarement des mises à jour. Plusieurs estiment que la leçon générale est la difficulté d'implémenter ECDSA de façon sûre.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "4e480ed9c0fd",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Une faille de Dropbear SSH permet de voler des clés privées à distance",
+     "links": [
+      {
+       "text": "Dropbear",
+       "title": "Dropbear",
+       "url": "https://fr.wikipedia.org/wiki/Dropbear"
+      },
+      {
+       "text": "ECDSA",
+       "title": "Elliptic curve digital signature algorithm",
+       "url": "https://fr.wikipedia.org/wiki/Elliptic_curve_digital_signature_algorithm"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les versions de Dropbear SSH antérieures à 2026.95 laissent fuiter des clés privées vers des attaquants distants, selon une fiche de vulnérabilité, CVE-2026-146431, publiée le 9 décembre. Dropbear est un petit programme de connexion à distance sécurisée, répandu sur les routeurs et les systèmes embarqués.",
+      "La faille se situe dans la signature ECDSA, une méthode qui prouve une identité à l'aide d'une clé secrète, au sein de libtomcrypt, une bibliothèque de cryptographie utilisée par Dropbear. La durée de chaque signature révèle des informations sur la clé. Cet écart peut être mesuré à travers un réseau.",
+      "Selon la description de la fiche, un attaquant peut retrouver la clé utilisant la courbe nistp256 avec environ 1 500 connexions sur les systèmes 32 bits. Sur les systèmes 64 bits, l'attaque demande environ 1,5 million de connexions. La faille obtient un score de 8,7 sur 10, jugé élevé, selon cvefeed.io et zerohour.day.",
+      "Le chercheur en sécurité Harry Sintonen a indiqué le 11 décembre, sur la liste de diffusion oss-security, que Dropbear 2026.95 corrige le problème. Les systèmes qui relient Dropbear à la copie de libtomcrypt fournie par le système d'exploitation doivent aussi faire corriger cette bibliothèque."
+     ],
+     "problems": [],
+     "source": "8402af09ff52",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50883369",
+   "id": 50883369,
+   "score": 228,
+   "summary": {
+    "article_type": "news",
+    "headline": "Dropbear SSH flaw lets remote attackers extract private keys through timing",
+    "links": [
+     {
+      "text": "Dropbear",
+      "title": "Dropbear (software)",
+      "url": "https://en.wikipedia.org/wiki/Dropbear_(software)"
+     },
+     {
+      "text": "ECDSA",
+      "title": "Elliptic Curve Digital Signature Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Versions of Dropbear SSH before 2026.95 leak private keys to remote attackers, according to a vulnerability entry, CVE-2026-146431, published on December 9. Dropbear is a small program for secure remote logins, common on routers and embedded devices.",
+     "The flaw lies in ECDSA signing, a method of proving identity with a secret key, in libtomcrypt, a cryptography library Dropbear uses. How long each signature takes reveals information about the key, and that difference can be measured over a network.",
+     "According to the entry's description, an attacker can recover the key using the nistp256 curve with about 1,500 connections on 32-bit systems. On 64-bit systems the attack takes about 1.5 million connections. The flaw is scored 8.7 out of 10, rated high, cvefeed.io and zerohour.day report.",
+     "Security researcher Harry Sintonen noted on the oss-security mailing list on December 11 that Dropbear 2026.95 fixes the bug. Systems that link Dropbear to the operating system's copy of libtomcrypt also need that library patched."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "cvefeed.io",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-146431"
+     },
+     {
+      "label": "zerohour.day",
+      "url": "https://zerohour.day/cves/CVE-2026-146431"
+     },
+     {
+      "label": "zerohour.day (oss-security post)",
+      "url": "https://zerohour.day/item/ef5b1b287211914535a9b37881066ff381b135c8"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797208281,
+   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+  },
+  "50883376": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "dherbst",
+   "comments": 19,
+   "fr": {
+    "summary": {
+     "headline": "D'anciens enregistrements SPF permettent à un escroc d'usurper l'identité d'une organisation",
+     "links": [
+      {
+       "text": "SPF",
+       "title": "Sender Policy Framework",
+       "url": "https://fr.wikipedia.org/wiki/Sender_Policy_Framework"
+      },
+      {
+       "text": "phishing",
+       "title": "Hameçonnage",
+       "url": "https://fr.wikipedia.org/wiki/Hame%C3%A7onnage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, Darrel Herbst invite les organisations à nettoyer leurs enregistrements SPF lorsqu'elles changent d'hébergeur web. Il a reçu un faux courriel qui a passé les contrôles d'authentification.",
+      "SPF, un système qui liste les serveurs autorisés à envoyer des courriels pour un domaine, permet aux serveurs destinataires de repérer les expéditeurs falsifiés. L'organisation avait autrefois utilisé une plateforme d'hébergement qui envoyait aussi des courriels. Elle avait ajouté les serveurs de cette plateforme à son enregistrement SPF.",
+      "Lorsque l'organisation est passée chez un autre hébergeur, elle n'a jamais supprimé l'ancienne entrée, écrit l'auteur. Un escroc pratiquant le phishing, c'est-à-dire l'envoi de faux courriels pour tromper les destinataires, l'a remarqué et a ouvert un compte sur l'ancienne plateforme.",
+      "L'escroc a ensuite envoyé un courriel se présentant comme issu du domaine de l'organisation, et ce message a passé les contrôles SPF. Darrel Herbst conseille de supprimer ces entrées lors d'un changement d'hébergeur, surtout si l'ancien servait à envoyer des courriels."
+     ],
+     "problems": [],
+     "source": "029d555db5f8",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50883376",
+   "id": 50883376,
+   "score": 52,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Old SPF email records let a scammer impersonate an organization",
+    "links": [
+     {
+      "text": "SPF",
+      "title": "Sender Policy Framework",
+      "url": "https://en.wikipedia.org/wiki/Sender_Policy_Framework"
+     },
+     {
+      "text": "phishing",
+      "title": "Phishing",
+      "url": "https://en.wikipedia.org/wiki/Phishing"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Darrel Herbst warns organizations to clean up their SPF records when they move to a new web host. He received a fake email that passed authentication checks.",
+     "SPF, a system that lists which servers may send email for a domain, lets receiving servers spot forged senders. The organization had once used a hosting platform that also sent email, and added that platform's servers to its SPF record.",
+     "When the organization moved to another host, it never removed the old entry, the author writes. A phishing scammer, someone who sends fake emails to trick recipients, noticed this and opened an account on the old platform.",
+     "The scammer then sent email claiming to come from the organization's domain, and it passed SPF checks. Herbst advises removing such entries when changing hosts, especially if the old host was used to send email."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797208386,
+   "title": "Be sure to clean up your SPF records when moving hosts",
+   "topics": [
+    "security"
+   ],
+   "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/"
+  },
+  "50883499": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "Eric_Gullichsen",
+   "comments": 9,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur raconte son système de 1994 pour explorer des photos fisheye en réalité virtuelle",
+     "links": [
+      {
+       "text": "virgule fixe",
+       "title": "Virgule fixe",
+       "url": "https://fr.wikipedia.org/wiki/Virgule_fixe"
+      },
+      {
+       "text": "placage de texture",
+       "title": "Texture (image de synthèse)",
+       "url": "https://fr.wikipedia.org/wiki/Texture_(image_de_synth%C3%A8se)"
+      },
+      {
+       "text": "fisheye",
+       "title": "Objectif fisheye",
+       "url": "https://fr.wikipedia.org/wiki/Objectif_fisheye"
+      },
+      {
+       "text": "domaine public",
+       "title": "Domaine public (propriété intellectuelle)",
+       "url": "https://fr.wikipedia.org/wiki/Domaine_public_(propri%C3%A9t%C3%A9_intellectuelle)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un ancien développeur de Sense8, entreprise de réalité virtuelle, décrit VTV, un système qu'il a conçu en 1993 et 1994. Il permettait de regarder autour de soi dans des photographies, sur un simple ordinateur portable.",
+      "Au lieu de bâtir un monde en 3D à partir de polygones, VTV utilisait de larges photographies fisheye, prises au très grand angle. Il en corrigeait la distorsion pour afficher la vue dans la direction du regard. Son cœur était un placage de texture en virgule fixe, qui calcule en nombres entiers, plus rapides que l'arithmétique décimale sur les processeurs de l'époque. En 1994, il tournait à environ 30 images par seconde sur un portable doté d'un Pentium à 90 MHz, selon l'auteur.",
+      "Il a ensuite assemblé les vidéos d'un dispositif à 11 caméras construit par David McCutchen, de Dodeca. Il en a tiré ce qu'il pense être la première vidéo à 360 degrés complète. Selon McCutchen, un modèle ultérieur de Dodeca a servi à Google Street View.",
+      "Sense8 a breveté la méthode et cédé sous licence une boîte à outils à quelques développeurs de jeux. Selon l'auteur, Microsoft a abandonné son projet Surround Video après avoir appris l'existence du brevet. Il a placé le code source d'origine dans le domaine public."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "fb3e60d48748",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50883499",
+   "id": 50883499,
+   "score": 66,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer recounts 1994 system for exploring fisheye photos in virtual reality",
+    "links": [
+     {
+      "text": "fixed-point",
+      "title": "Fixed-point arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Fixed-point_arithmetic"
+     },
+     {
+      "text": "texture mapping",
+      "title": "Texture mapping",
+      "url": "https://en.wikipedia.org/wiki/Texture_mapping"
+     },
+     {
+      "text": "fisheye",
+      "title": "Fisheye lens",
+      "url": "https://en.wikipedia.org/wiki/Fisheye_lens"
+     },
+     {
+      "text": "public domain",
+      "title": "Public domain",
+      "url": "https://en.wikipedia.org/wiki/Public_domain"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a former developer at the virtual reality company Sense8 describes VTV, a system he built in 1993 and 1994. It let users look around inside photographs on an ordinary laptop.",
+     "Instead of building a 3D world from polygons, VTV used wide fisheye photographs and corrected their distortion to show whatever view the user faced. Its core was fixed-point texture mapping, which uses whole-number math because it ran faster than decimal arithmetic on processors of the time. By 1994 it ran at about 30 frames per second on a 90 MHz Pentium laptop, the author says.",
+     "He later combined video from an 11-camera rig built by David McCutchen of Dodeca into what he believes was the first full-surround video. McCutchen told him a later Dodeca design was used for Google Street View.",
+     "Sense8 patented the method and licensed a toolkit to a few game developers. The author says Microsoft shelved its own Surround Video project after learning of the patent. He has released the original source code into the public domain."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797209148,
+   "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+   "topics": [
+    "culture",
+    "hardware"
+   ],
+   "url": "https://colo.to/vtv.html"
+  },
+  "50883914": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "randycupertino",
+   "comments": 424,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a community radio station says listeners want local, human-made content and see AI slop as a reason to seek it out.",
+     "A commenter says that AI short-form drama apps are among the fastest-growing app categories, with millions in subscriptions.",
+     "A commenter says that many AI video creators are recycling plots from established channels, with near-identical storylines reposted within hours."
+    ],
+    "comment_count": 424,
+    "comments_read": 164,
+    "disagreement": "Several commenters argue that surveys understate use, since people say they dislike AI content yet keep watching it. One commenter notes that AI short drama apps earn millions in subscriptions, and another says many people cannot tell AI videos apart from human-made ones.",
+    "links": [
+     {
+      "label": "Data source cited for the survey",
+      "url": "https://luminatedata.com/"
+     },
+     {
+      "label": "Case study on TikTok content in 2026",
+      "url": "https://www.revid.ai/case-studies/tiktok-2026-year-in-review"
+     }
+    ],
+    "main_view": "Most commenters say the poll reflects dislike of low-quality, low-effort AI content rather than AI itself. Several say the novelty has worn off and that viewers can often spot the slop.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit gérer une radio associative, affirme que les auditeurs veulent des contenus locaux faits par des humains. Selon lui, le « slop » d'IA les pousse à en chercher.",
+      "Selon un commentateur, les applications de mini-séries générées par IA figurent parmi les catégories d'applications à la croissance la plus rapide, avec des millions en abonnements.",
+      "Un commentateur affirme que de nombreux créateurs de vidéos d'IA recyclent les intrigues de chaînes établies. Des histoires presque identiques sont republiées en quelques heures."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que les sondages sous-estiment l'usage réel. Les gens disent ne pas aimer les contenus d'IA, mais continuent à les regarder. L'un d'eux relève que les applications de mini-séries générées par IA rapportent des millions en abonnements. Un autre affirme que beaucoup de gens ne savent pas distinguer une vidéo d'IA d'une vidéo faite par des humains.",
+     "links": [
+      {
+       "label": "Source des données citée pour le sondage",
+       "url": "https://luminatedata.com/"
+      },
+      {
+       "label": "Étude de cas sur les contenus TikTok en 2026",
+       "url": "https://www.revid.ai/case-studies/tiktok-2026-year-in-review"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, le sondage traduit un rejet des contenus d'IA bâclés et de faible qualité, et non de l'IA elle-même. Plusieurs estiment que l'effet de nouveauté s'est dissipé et que le public repère souvent ces contenus médiocres, surnommés « slop ».",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3477f1b8ea75",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Les jeunes Américains boudent de plus en plus les films et la musique créés par IA",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les jeunes Américains s'intéressent moins aux films, aux séries et à la musique créés avec l'intelligence artificielle, selon un rapport de Luminate, société d'études spécialisée dans les médias.",
+      "Le rapport a interrogé 2 000 personnes de plus de 13 ans et compare les réponses de mai 2025 et de novembre 2025. Il réunit la génération Alpha et la génération Z américaines dans une même cohorte. L'intérêt net de ce groupe pour les films et séries écrits par IA est passé de -6 % à -13 %. Son intérêt net pour la musique générée par IA est tombé de -6 % à -16 %, soit la plus forte baisse de tous les groupes.",
+      "L'aisance des jeunes a reculé pour chacun des usages évoqués dans l'enquête. Parmi eux figurent les répliques numériques remplaçant des acteurs, ainsi que les scénarios, la musique, les créations visuelles et les effets spéciaux réalisés par IA, comme le rajeunissement numérique.",
+      "Parmi l'ensemble des auditeurs américains de 13 ans et plus, 34 % se disent « très mal à l'aise » à l'idée qu'une voix créée par IA interprète une nouvelle chanson. Selon Luminate, les campagnes d'artistes contre l'IA ont probablement pesé sur l'opinion. La société prévient que le public pourrait se sentir trompé si le recours à l'IA n'est pas signalé."
+     ],
+     "problems": [
+      "Headline has 16 words (max 14)."
+     ],
+     "source": "36a4cfd8ddc8",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50883914",
+   "id": 50883914,
+   "image": "https://cdn.kidscreen.com/wp/wp-content/uploads/2026/05/vitaly-gariev-ZFEs1Xhbhl4-unsplash1.jpg",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261214035009/https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "score": 368,
+   "summary": {
+    "article_type": "news",
+    "headline": "Survey finds young Americans increasingly reject AI-made films and music",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Young Americans have grown less interested in films, shows and music made with artificial intelligence, according to a report by the media research firm Luminate.",
+     "The report surveyed 2,000 people over age 13 and compared answers from May 2025 and November 2025. It groups Gen Alpha and Gen Z in the US into one cohort. That group's net interest in watching AI-written movies and shows fell from -6% to -13%. Its net interest in AI-generated music fell from -6% to -16%, the largest decline of any group.",
+     "Comfort among young people fell in every use the survey asked about. These included digital replicas replacing actors and AI-written scripts, music, designs and special effects such as de-aging.",
+     "Among all US listeners 13 and older, 34% said they would be \"very uncomfortable\" with an AI voice performing a new song. Luminate says artist campaigns against AI have likely hurt sentiment. It warns that audiences may feel deceived if AI use is not disclosed."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797212248,
+   "title": "Young viewers are losing interest in AI-made content",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+  },
+  "50885546": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "manuevans",
+   "comments": 27,
+   "discussion": {
+    "additions": [
+     "The project was made with AI help, and its author says they check the output closely. One commenter asked for a disclosure label for AI-made posts.",
+     "A commenter who says they have used TortoiseGit for 16 years on large repositories reports no corruption. Another commenter said their repositories were corrupted often while using it."
+    ],
+    "comment_count": 27,
+    "comments_read": 21,
+    "disagreement": "One commenter asks why anyone would pick TortillaGit over Sourcegit, another Git client, and says Sourcegit is faster and more polished. Another commenter says the AI-built code is not a simple one-shot tool and says the author reviews it carefully.",
+    "links": [
+     {
+      "label": "TortoiseGit documentation on the revision graph feature",
+      "url": "https://tortoisegit.org/docs/tortoisegit/tgit-dug-revgraph.html"
+     },
+     {
+      "label": "Wikipedia article on TortoiseSVN, the related Subversion tool",
+      "url": "https://en.wikipedia.org/wiki/TortoiseSVN"
+     },
+     {
+      "label": "Sourcegit, a rival standalone Git client on GitHub",
+      "url": "https://github.com/sourcegit-org/sourcegit"
+     }
+    ],
+    "main_view": "Most commenters are skeptical or lukewarm about TortillaGit, a new cross-platform clone of the Windows file-manager Git tool TortoiseGit. Several say the revision graph, a chart of commit history, is missing and is the main reason they would not switch.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Le projet a été réalisé avec l'aide de l'IA, et son auteur dit vérifier de près le résultat. Un commentateur a demandé une mention signalant les publications produites par l'IA.",
+      "Un commentateur, qui dit utiliser TortoiseGit depuis 16 ans sur de grands dépôts, affirme n'avoir constaté aucune corruption. Un autre assure que ses dépôts étaient souvent corrompus lorsqu'il s'en servait."
+     ],
+     "disagreement": "Un commentateur demande pourquoi choisir TortillaGit plutôt que Sourcegit, un autre client Git, qu'il juge plus rapide et plus abouti. Un autre affirme que le code produit avec l'IA n'est pas un simple outil généré d'un seul coup et que l'auteur le relit avec soin.",
+     "links": [
+      {
+       "label": "Documentation de TortoiseGit sur la fonction de graphe des révisions",
+       "url": "https://tortoisegit.org/docs/tortoisegit/tgit-dug-revgraph.html"
+      },
+      {
+       "label": "Article de Wikipédia sur TortoiseSVN, l'outil apparenté pour Subversion",
+       "url": "https://en.wikipedia.org/wiki/TortoiseSVN"
+      },
+      {
+       "label": "Sourcegit, un client Git autonome concurrent, sur GitHub",
+       "url": "https://github.com/sourcegit-org/sourcegit"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se montrent sceptiques ou tièdes à l'égard de TortillaGit. Ce nouveau clone multiplateforme reprend TortoiseGit, un outil Git intégré à l'explorateur de fichiers de Windows. Plusieurs d'entre eux relèvent l'absence du graphe des révisions, un schéma de l'historique des commits. C'est selon eux la principale raison pour laquelle ils ne changeraient pas d'outil.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "4a5ec763bf27",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Tortilla apporte un client git inspiré de TortoiseGit à Linux et Windows",
+     "links": [
+      {
+       "text": "git",
+       "title": "Git",
+       "url": "https://fr.wikipedia.org/wiki/Git"
+      },
+      {
+       "text": "TortoiseGit",
+       "title": "TortoiseGit",
+       "url": "https://fr.wikipedia.org/wiki/TortoiseGit"
+      },
+      {
+       "text": "pull requests",
+       "title": "Gestion de version décentralisée",
+       "url": "https://fr.wikipedia.org/wiki/Gestion_de_version_d%C3%A9centralis%C3%A9e"
+      },
+      {
+       "text": "GTK",
+       "title": "GTK (boîte à outils)",
+       "url": "https://fr.wikipedia.org/wiki/GTK_(bo%C3%AEte_%C3%A0_outils)"
+      },
+      {
+       "text": "Qt",
+       "title": "Qt",
+       "url": "https://fr.wikipedia.org/wiki/Qt"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Tortilla, un nouveau logiciel de bureau pour utiliser git, l'outil qui permet aux programmeurs de suivre les modifications du code, fonctionne sous Windows et Linux, selon son site. Ses développeurs affirment qu'il s'agit du client git intégré à un gestionnaire de fichiers le plus complet, toutes plateformes confondues.",
+      "Il reprend les menus et les boîtes de dialogue de TortoiseGit, un client existant réservé à Windows, pour que ses utilisateurs puissent changer d'outil sans tout réapprendre. Un clic droit sur un dossier dans l'Explorateur ou dans des gestionnaires de fichiers Linux comme Nautilus et Dolphin permet d'enregistrer des modifications ou de consulter l'historique.",
+      "Le logiciel est écrit en C++ et utilise la bibliothèque d'interface propre à chaque système, comme GTK ou Qt sous Linux. Il affiche les pull requests, des propositions de modification du code, issues de GitHub, GitLab, Gitea et Forgejo, ainsi que les résultats des tests. Les utilisateurs peuvent les créer, les fusionner ou les fermer depuis l'historique.",
+      "Sous Windows, des icônes indiquent quels fichiers ont été modifiés. Cette fonction n'est pas encore disponible sous Linux. Il n'existe pas de version pour macOS."
+     ],
+     "problems": [],
+     "source": "51851f4b8932",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50885546",
+   "id": 50885546,
+   "image": "https://tortillagit.org/assets/og-image.jpg",
+   "score": 19,
+   "summary": {
+    "article_type": "release",
+    "headline": "Tortilla brings a TortoiseGit-style git client to Linux and Windows",
+    "links": [
+     {
+      "text": "git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     },
+     {
+      "text": "TortoiseGit",
+      "title": "TortoiseGit",
+      "url": "https://en.wikipedia.org/wiki/TortoiseGit"
+     },
+     {
+      "text": "pull requests",
+      "title": "Distributed version control",
+      "url": "https://en.wikipedia.org/wiki/Distributed_version_control"
+     },
+     {
+      "text": "GTK",
+      "title": "GTK",
+      "url": "https://en.wikipedia.org/wiki/GTK"
+     },
+     {
+      "text": "Qt",
+      "title": "Qt (software)",
+      "url": "https://en.wikipedia.org/wiki/Qt_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Tortilla, a new desktop program for working with git, the tool programmers use to track changes to code, runs on Windows and Linux, according to its website. Its developers say it is the most capable git client built into a file manager on any platform.",
+     "It copies the menus and dialogs of TortoiseGit, an existing Windows-only client, so its users can switch without relearning. Users right-click a folder in Explorer or in Linux file managers such as Nautilus and Dolphin to commit changes or view history.",
+     "The program is written in C++ and uses each system's own interface toolkit, such as GTK or Qt on Linux. It shows pull requests, which are proposed code changes, from GitHub, GitLab, Gitea and Forgejo, along with test results. Users can create, merge or close them from the history view.",
+     "On Windows, icons show which files changed. That feature is not yet available on Linux. There is no macOS version."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797225043,
+   "title": "TortillaGit: TortoiseGit for Everyone!",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://tortillagit.org"
+  },
+  "50885734": {
+   "article_status": "unavailable",
+   "best_rank": 5,
+   "by": "vickyonit",
+   "comments": 12,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50885734",
+   "id": 50885734,
+   "image": "https://metastatus.com/dashboard-header.png",
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 19,
+   "time": 1797226462,
+   "title": "High Disruption WhatsApp Business API",
+   "topics": [
+    "business",
+    "programming"
+   ],
+   "url": "https://metastatus.com/whatsapp-business-api"
+  },
+  "50886001": {
+   "article_status": "unavailable",
+   "best_rank": 14,
+   "by": "coolandsmartrr",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Instagram, Facebook et WhatsApp en panne pour des milliers d'utilisateurs",
+     "links": [
+      {
+       "text": "Downdetector",
+       "title": "Downdetector",
+       "url": "https://fr.wikipedia.org/wiki/Downdetector"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Instagram, Facebook, Muse et WhatsApp, qui appartiennent tous à Meta, étaient inaccessibles pour des milliers d'utilisateurs aux États-Unis, a rapporté Reuters en citant Downdetector, un site qui recense les pannes.",
+      "Plus de 32 900 utilisateurs avaient signalé des problèmes avec Instagram dimanche à 23 h 36, heure de l'Est, selon Reuters. Downdetector rassemble des signalements de plusieurs sources, dont les erreurs transmises par les utilisateurs.",
+      "Selon CNBC, Downdetector a ensuite enregistré plus de 180 000 signalements pour Instagram et environ 40 000 pour Facebook à partir de minuit environ, heure de l'Est, lundi. CNBC a constaté que les images ne s'envoyaient pas sur WhatsApp.",
+      "Certains fils d'actualité Facebook ne se chargeaient pas, et certains profils Instagram affichaient l'écran destiné aux nouveaux utilisateurs, selon la chaîne.",
+      "Meta a dit à CNBC être au courant du problème et s'est excusé pour la gêne occasionnée. Le groupe n'a pas répondu dans l'immédiat à Reuters, en dehors des heures de bureau."
+     ],
+     "problems": [],
+     "source": "ac9b8db36bc1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50886001",
+   "id": 50886001,
+   "score": 29,
+   "summary": {
+    "article_type": "news",
+    "headline": "Meta's Instagram, Facebook and WhatsApp suffer outage for thousands of users",
+    "links": [
+     {
+      "text": "Downdetector",
+      "title": "Downdetector",
+      "url": "https://en.wikipedia.org/wiki/Downdetector"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Instagram, Facebook, Muse and WhatsApp, all owned by Meta, were down for thousands of users in the United States, Reuters reported, citing the outage-tracking website Downdetector.",
+     "More than 32,900 users had reported problems with Instagram as of 11:36 p.m. ET on Sunday, according to Reuters. Downdetector collects status reports from several sources, including errors submitted by users.",
+     "CNBC reported that Downdetector later logged more than 180,000 problem reports for Instagram and about 40,000 for Facebook from about midnight ET on Monday. CNBC found that images failed to send on WhatsApp, some Facebook feeds would not load and some Instagram profiles showed the screen new users see.",
+     "Meta told CNBC it was aware of the issue and apologized for any inconvenience. It did not immediately respond to Reuters outside regular business hours."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Reuters (via The Express Tribune)",
+      "url": "https://tribune.com.pk/story/2645507/metas-instagram-facebook-whatsapp-down-for-thousands-of-users-downdetector-shows"
+     },
+     {
+      "label": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797228372,
+   "title": "Instagram, WhatsApp, Muse, and other Meta products down",
+   "topics": [
+    "business",
+    "programming"
+   ],
+   "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+  }
+ }
+}
