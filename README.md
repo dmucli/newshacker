@@ -9,7 +9,7 @@ There is also a French edition at `/fr/`: the Hacker News summaries translated, 
 
 The page rebuilds itself twice a day on GitHub, at 7:00 and 19:00 Paris time. Expect about €4 to €5 a day in Claude API fees with both languages, with a hard stop at €10. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
 
-## Put it online (one-time setup, about 15 minutes)
+## Put it online (one-time setup, about 25 minutes)
 
 You do all of this in your web browser. No terminal needed.
 
@@ -45,16 +45,46 @@ The code becomes visible to anyone. Your API key does not, because it goes in th
 
 After that it runs by itself at 7:00 and 19:00 Paris time. Your page address is `https://<your-github-username>.github.io/newshacker/`.
 
-### 6. Clean up the old timer (only if you set it up before)
+### 6. Keep the time with Railway
 
-Earlier versions used a second workflow called **Timer** and a `timer` environment to run every 2 hours. Both are gone. If you created the environment, you can delete it: **Settings → Environments → timer → Delete environment**. Leaving it there does no harm.
+GitHub's own schedule runs late or skips runs on quiet repositories. Its "Run workflow" button, though, starts a run within seconds. So a small cron job on [Railway](https://railway.com) presses that button for you at 7:00 and 19:00 Paris time. The page itself stays on GitHub. The job is `railway/main.py`. It runs for about a second, four times a day, and should fit in Railway's free monthly credit.
 
-GitHub's scheduled runs can start late, sometimes by half an hour or more. So each update time gets two tries, about 10 minutes before and 20 minutes after. A short first step checks the clock and the last update, and the second try stops after a few seconds if the first one already ran. Skipped tries show up in the Actions tab with a grey icon. That's expected.
+**a. Make a GitHub token that can only start workflows**
+
+1. On GitHub, click your picture (top right) → **Settings** → **Developer settings** (bottom of the left column) → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+2. Name it `newshacker clock`. For **Expiration**, choose the longest option, and put a reminder in your calendar a week before that date.
+3. Under **Repository access**, choose **Only select repositories** and pick `newshacker`.
+4. Under **Permissions**, find **Actions** and set it to **Read and write**. Leave everything else alone.
+5. Click **Generate token** and copy it (it starts with `github_pat_`). GitHub shows it only once.
+
+**b. Create the job on Railway**
+
+1. Go to railway.com and sign in with GitHub.
+2. Click **New Project** → **Deploy from GitHub repo** and pick `newshacker`. If it isn't listed, click **Configure GitHub App** and give Railway access to that repository. The first build may fail. That's fine, the next steps fix it.
+3. Click the new service, then **Settings**, and set:
+   - **Root Directory**: `/railway`
+   - **Watch Paths**: `/railway/**` (so the twice-daily page updates don't rebuild the job)
+   - **Custom Start Command**: `python main.py`
+   - **Cron Schedule**: `0 5,6,17,18 * * *`
+   - **Restart Policy**: **Never**
+4. Open the **Variables** tab, click **New Variable**, name it `GITHUB_TOKEN` and paste the token from step a.
+5. Click **Deploy** (Railway collects your changes until you do).
+
+Railway's clock is UTC, so the job runs at 6:00, 7:00, 18:00 and 19:00 Paris time in winter (one hour later in summer). It starts the update only on the run that falls at 7:00 or 19:00 Paris time. At the other two it logs "not an update time".
+
+**c. Check it worked**
+
+After the next 7:00 or 19:00, open the service's **Deployments** or **Logs** in Railway. You should see "started the Update page workflow". On GitHub, the **Actions** tab shows a new **Update page** run from that minute.
+
+GitHub's own schedule stays on as a backup. A short first step checks the clock and the last update, so a late GitHub try after Railway already ran stops within seconds. Those skipped runs show a grey icon in Actions. That's expected.
+
+If you set up the old **Timer** and its `timer` environment from an earlier version, you can delete the environment: **Settings → Environments → timer → Delete environment**.
 
 ### If something goes wrong
 
 - **Red cross in Actions**: click the run, then the step with the red cross, and read the last lines. "authentication_error" means the secret is missing or mistyped (step 3). "Pages" errors usually mean step 4 wasn't done.
 - **Only the `deploy` job failed** ("No artifacts named github-pages" or similar): that's GitHub Pages having a hiccup. Open the run and click **Re-run failed jobs**. It republishes the page without summarizing again.
+- **No update at 7:00 or 19:00**: open the Railway service's logs. "GitHub refused (401)" means the token expired or was mistyped: make a new one (step 6a) and replace `GITHUB_TOKEN`. "(403)" means the token lacks **Actions: Read and write**. "(404)" means it can't see the `newshacker` repository.
 - **Stories say "No summary yet"**: the daily budget may be used up. The last line of the run's log shows what was spent today.
 
 ## Run it on your own computer (optional)
@@ -98,4 +128,4 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Icons, fonts and the offline script | `static/` (copied into the site as is) |
 | The site's address used in the RSS feed | `NEWSHACKER_SITE_URL` (only needed for a custom domain) |
 | How the page looks | `templates/base.html` (layout and colours), `templates/index.html` (stories), `templates/wikipedia.html`, `templates/about.html` |
-| When it runs | `UPDATE_TIMES` and `UPDATE_TIMEZONE` in `src/newshacker/config.py`, and the two `cron` lines in `.github/workflows/update.yml` (in UTC, so change both together) |
+| When it runs | `UPDATE_TIMES` in `src/newshacker/config.py` and in `railway/main.py` (keep them the same), the Cron Schedule in Railway (UTC), and the backup `cron` lines in `.github/workflows/update.yml` |

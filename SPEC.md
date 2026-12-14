@@ -56,7 +56,7 @@ If the linter finds violations, the summary is regenerated once with the violati
 ## 3. How it works
 
 ```
- 7:00 and 19:00 Paris time (GitHub Actions cron)
+ 7:00 and 19:00 Paris time (Railway cron starts the GitHub workflow)
         │
         ▼
  1. Fetch top 30 IDs  ──── HN Firebase API (free)
@@ -114,7 +114,7 @@ Each Claude call returns JSON validated against a schema:
 |---|---|---|
 | Language | Python 3.12 | readable for a beginner; best article-extraction library (trafilatura) |
 | LLM | Claude API, official `anthropic` SDK | structured outputs, prompt caching |
-| Scheduler | GitHub Actions cron, two tries around 7:00 and 19:00 Paris time, with a short check job that lets only the first one run | free on public repos, no server to run; the second try covers late or skipped GitHub runs |
+| Scheduler | A Railway cron job that starts the GitHub workflow at 7:00 and 19:00 Paris time, with GitHub's own cron as a backup and a short check job that lets only the first start run | GitHub's cron proved late and patchy; Railway only keeps time, so the site stays free on GitHub |
 | Hosting | GitHub Pages | free, deploys from the same repo |
 | Secrets | `ANTHROPIC_API_KEY` in GitHub repository secrets | never in code |
 
@@ -143,6 +143,7 @@ newshacker/
   tests/              run with `pytest`
   state.json          created on first run: what's been summarized, spend per day
   archive/            one JSON file per day, last 7 days
+  railway/main.py     Railway cron job: starts update.yml at 7:00 and 19:00 Paris time
   .github/workflows/
     update.yml        7:00 and 19:00 Paris: check the clock, summarize, commit state.json, publish the page
     tests.yml         runs the tests on every pull request
@@ -326,6 +327,14 @@ Why. Each story is summarized once, the first time a run sees it in the top 30. 
 The cost. A story that climbs and falls between 7:00 and 19:00 is never summarized. Discussion summaries are written earlier in a thread's life, so they draw on fewer comments.
 
 How. GitHub's cron runs in UTC and can start late. Paris is UTC+1 in winter and UTC+2 in summer, so `update.yml` has two cron lines that cover both: one try about 8 minutes before each time and a backup about 22 minutes after, plus spare tries the check skips. A small `check` job runs `newshacker.schedule`: it finds the latest update time that has passed (allowing 10 minutes early) and compares it with `last_update` in `state.json`. The update job runs only if no update has happened since that time. Runs started by hand always go ahead. Settings: `UPDATE_TIMES`, `UPDATE_TIMEZONE` and `UPDATE_EARLY_MINUTES` in `config.py`.
+
+## 15. A Railway clock (v0.10)
+
+GitHub's schedule did not hold up. In the first three days of the twice-daily setup, 2 of 6 updates ran: one 2.5 hours late, one 40 minutes late, and no evening update at all. Runs started through GitHub's API had been on time throughout the 2-hour Timer period.
+
+So the clock moved to Railway and the work stayed on GitHub. A Railway cron service (`railway/main.py`, standard library plus `tzdata`) runs at `0 5,6,17,18 * * *` UTC, which covers 7:00 and 19:00 Paris time in winter and summer. On the run that matches Paris time it calls GitHub's `workflow_dispatch` API with `source: clock`, using a fine-grained token limited to "Actions: Read and write" on this repository. That input sends the run through the same `check` job as scheduled tries, so a late GitHub try and a Railway start never update twice for one time. Starts by hand (`source: hand`, the default) always update.
+
+Moving the whole site to Railway was considered and set aside. It would need a paid always-on web service, a volume or git pushes for `state.json` and the archive, and a new address, for no gain in reliability over a clock that only presses GitHub's button. GitHub's own cron lines stay as a backup.
 
 ## Appendix: sample output
 
