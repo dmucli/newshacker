@@ -1,0 +1,3290 @@
+{
+ "day": "2026-12-15",
+ "stories": {
+  "50854178": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "weddpros",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they build Windows certificate tools says the Certify The Web program can request P-384 keys and some newer post-quantum key types.",
+     "A commenter says the Traefik web server defaults to RSA-4096 rather than P-256, so a default install does not face the P-256 browser rule that takes effect in March 2027.",
+     "A commenter shows a command-line method to check which curve a live site uses. The site news.ycombinator.com uses P-256 in their example."
+    ],
+    "comment_count": 29,
+    "comments_read": 13,
+    "disagreement": "One commenter says the claimed attack on elliptic curves is unconfirmed and cites a blog post whose source is weak. Another says RSA-4096 may be the better choice until the post-quantum picture is clearer.",
+    "links": [
+     {
+      "label": "Certify The Web, a Windows tool that can request P-384 certificates",
+      "url": "https://certifytheweb.com"
+     },
+     {
+      "label": "Blog post cited for the claimed weakening of elliptic curve keys; a commenter disputes its sourcing",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+     }
+    ],
+    "main_view": "Most commenters discuss how to get P-384 certificates, a stronger elliptic curve key type, from Let's Encrypt, and whether the switch is worth it. Several say RSA-4096 is a safe default for now because of uncertainty about elliptic curve security.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit concevoir des outils de certificats pour Windows, indique que le logiciel Certify The Web peut demander des clés P-384 et certains types de clés post-quantiques plus récents.",
+      "Un commentateur indique que le serveur web Traefik utilise par défaut RSA-4096 plutôt que P-256. Une installation par défaut n'est donc pas concernée par la règle des navigateurs sur P-256, qui entre en vigueur en mars 2027.",
+      "Un commentateur montre une méthode en ligne de commande pour vérifier quelle courbe utilise un site en service. Dans son exemple, le site news.ycombinator.com utilise P-256."
+     ],
+     "disagreement": "Un commentateur affirme que l'attaque présumée contre les courbes elliptiques n'est pas confirmée. Il cite un article de blog dont la source est fragile. Un autre juge que RSA-4096 pourrait être le meilleur choix tant que la situation post-quantique reste floue.",
+     "links": [
+      {
+       "label": "Certify The Web, un outil pour Windows capable de demander des certificats P-384",
+       "url": "https://certifytheweb.com"
+      },
+      {
+       "label": "Article de blog cité à propos de l'affaiblissement présumé des clés à courbe elliptique, dont un commentateur conteste les sources",
+       "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs expliquent comment obtenir auprès de Let's Encrypt des certificats P-384, un type de clé à courbe elliptique plus solide. Ils se demandent aussi si le changement en vaut la peine. Plusieurs estiment que RSA-4096 reste pour l'instant un choix sûr par défaut, faute de certitude sur la sécurité des courbes elliptiques.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "42a4691c3ede",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Les certificats Let's Encrypt peuvent passer aux clés P-384 avec un seul réglage",
+     "links": [
+      {
+       "text": "Let's Encrypt",
+       "title": "Let's Encrypt",
+       "url": "https://fr.wikipedia.org/wiki/Let's_Encrypt"
+      },
+      {
+       "text": "ECDSA",
+       "title": "Elliptic curve digital signature algorithm",
+       "url": "https://fr.wikipedia.org/wiki/Elliptic_curve_digital_signature_algorithm"
+      },
+      {
+       "text": "clients ACME",
+       "title": "ACME (protocole)",
+       "url": "https://fr.wikipedia.org/wiki/ACME_(protocole)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les gestionnaires de sites web peuvent obtenir des certificats P-384 auprès de Let's Encrypt, l'autorité de certification gratuite, en modifiant un seul réglage de leur logiciel. C'est ce qu'indique un guide de SSLBoard, un service d'analyse de certificats.",
+      "Ce guide fait suite à deux annonces publiées le 3 décembre 2026. Google a déclaré que Chrome cesserait de faire confiance, à partir du 15 mars 2027, aux clés d'autorités de certification utilisant ECDSA P-256, une méthode de signature courante fondée sur les courbes elliptiques. Let's Encrypt a demandé aux clients ACME, des programmes qui demandent et renouvellent automatiquement les certificats, d'utiliser par défaut des clés P-384.",
+      "Les clés de signature de Let's Encrypt utilisent déjà P-384. Ses certificats ne sont donc pas concernés par la règle de Chrome. Sur la plupart des serveurs, la clé P-256 est la clé propre du site, générée par le client ACME. Certbot, acme.sh, lego et instant-acme sont passés par défaut à P-384 début décembre 2026. Il faut encore modifier le réglage dans Caddy, Traefik et cert-manager, tandis qu'autocert, de Go, et rustls-acme ne le permettent pas.",
+      "Selon le guide, un réglage modifié ne s'applique qu'au renouvellement suivant. Les gestionnaires devraient donc en forcer un."
+     ],
+     "problems": [],
+     "source": "037579db54f3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50854178",
+   "id": 50854178,
+   "image": "https://sslboard.com/images/blog/p384-acme/hero-overview.jpg",
+   "score": 68,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Let's Encrypt certificates can switch to P-384 keys with one setting",
+    "links": [
+     {
+      "text": "Let's Encrypt",
+      "title": "Let's Encrypt",
+      "url": "https://en.wikipedia.org/wiki/Let's_Encrypt"
+     },
+     {
+      "text": "ECDSA",
+      "title": "Elliptic Curve Digital Signature Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+     },
+     {
+      "text": "ACME clients",
+      "title": "Automatic Certificate Management Environment",
+      "url": "https://en.wikipedia.org/wiki/Automatic_Certificate_Management_Environment"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Website operators can get P-384 certificates from Let's Encrypt, the free certificate authority, by changing one setting in their software, according to a guide from SSLBoard, a certificate-scanning service.",
+     "The guide follows two announcements on December 3, 2026. Google said Chrome will stop trusting certificate authority keys using ECDSA P-256, a common elliptic-curve signing method, from March 15, 2027. Let's Encrypt asked ACME clients, programs that request and renew certificates automatically, to default to P-384 keys.",
+     "Let's Encrypt's own signing keys already use P-384, so its certificates are not affected by Chrome's rule. The P-256 key on most servers is the site's own key, generated by the ACME client. Certbot, acme.sh, lego and instant-acme switched their default to P-384 in early December 2026. Caddy, Traefik and cert-manager still need the setting changed, and Go's autocert and rustls-acme cannot do it.",
+     "The guide says a changed setting takes effect only at the next renewal, so operators should force one."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797002080,
+   "title": "How to get P-384 certificates from Let's Encrypt",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/"
+  },
+  "50865370": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "wallflower",
+   "comments": 11,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur de produits d'Asda goûte jusqu'à 50 fromages par jour",
+     "links": [
+      {
+       "text": "Asda",
+       "title": "Asda",
+       "url": "https://fr.wikipedia.org/wiki/Asda"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Matt Forde, 36 ans, originaire de York, goûte des dizaines de fromages par jour en tant que responsable du développement de produits pour la chaîne de supermarchés Asda, rapporte la BBC. Il dit en avoir récemment goûté plus de 50 en une seule journée.",
+      "Matt Forde travaille à Leeds. Il parcourt le Royaume-Uni et l'Europe à la recherche de fromageries, de fermes et d'entreprises capables de fournir de nouveaux fromages. Selon lui, de nombreuses saveurs restent à découvrir, notamment des mélanges comme le wensleydale aux canneberges, qui se vend bien à Noël.",
+      "Pour éviter d'être rassasié, il utilise un crachoir, comme les dégustateurs de vin. Entre deux bouchées, il mange des fruits pour se nettoyer le palais. « Si je n'utilisais pas de crachoir, je ne pourrais plus quitter le bureau », dit-il.",
+      "Selon Matt Forde, une sortie scolaire dans une usine alimentaire lui a fait découvrir des métiers autres que la cuisine. Depuis deux ans, il juge les fromages locaux au Great Yorkshire Show. Il refuse de citer son fromage préféré."
+     ],
+     "problems": [],
+     "source": "d5262bea465e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50865370",
+   "id": 50865370,
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/acc5/live/b5304000-f3e3-11f1-ab1d-57e3d46bdf20.jpg",
+   "score": 36,
+   "summary": {
+    "article_type": "news",
+    "headline": "Asda product developer tastes up to 50 cheeses a day",
+    "links": [
+     {
+      "text": "Asda",
+      "title": "Asda",
+      "url": "https://en.wikipedia.org/wiki/Asda"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Matt Forde, a 36-year-old from York, tastes dozens of cheeses a day as a product development manager for the supermarket chain Asda, the BBC reports. He says he recently tried more than 50 in one day.",
+     "Forde works in Leeds and travels across the UK and Europe looking for creameries, farms and businesses to supply new cheeses. He says many flavours remain to be found, especially blends such as Wensleydale and cranberry, which sell well at Christmas.",
+     "To avoid getting full, he uses a spit cup, as wine tasters do, and eats fruit between bites to clear his palate. \"If I didn't use a cup, I wouldn't be able to leave the office,\" he says.",
+     "Forde says a school trip to a food factory showed him jobs beyond cooking. For the past two years he has judged local cheeses at the Great Yorkshire Show. He declines to name a favourite cheese."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797081644,
+   "title": "A man who tastes 50 types of cheese a day",
+   "topics": [
+    "culture",
+    "business"
+   ],
+   "url": "https://www.bbc.com/news/articles/ckvg2zlezq97o"
+  },
+  "50867333": {
+   "article_status": "unavailable",
+   "best_rank": 16,
+   "by": "ingve",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un site recense les conférences enregistrées consacrées au langage Go",
+     "links": [
+      {
+       "text": "Go",
+       "title": "Go (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Go_(langage)"
+      },
+      {
+       "text": "concurrence",
+       "title": "Programmation concurrente",
+       "url": "https://fr.wikipedia.org/wiki/Programmation_concurrente"
+      },
+      {
+       "text": "flux RSS",
+       "title": "RSS",
+       "url": "https://fr.wikipedia.org/wiki/RSS"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un site baptisé Go Talks rassemble dans un catalogue consultable les interventions enregistrées lors de conférences sur Go, un langage de programmation créé chez Google.",
+      "Le site est hébergé sur antonz.org, le domaine du développeur Anton Zhiyanov. Les visiteurs peuvent parcourir les interventions les plus récentes ou une liste des plus populaires. Ils peuvent aussi filtrer par événement, par intervenant ou par thème, comme la performance, la concurrence ou les outils. La concurrence désigne la capacité d'un programme à mener plusieurs tâches à la fois. Un flux RSS, un moyen de suivre les mises à jour d'un site, signale les nouveaux ajouts.",
+      "Chaque fiche indique les intervenants, les thèmes, l'événement, la durée et le nombre de vues. La page d'accueil recense 52 interventions de 2026 et 128 de 2025. Elles proviennent notamment de GopherCon EU, GopherCon UK, GopherCon Singapore, GopherCon Africa et GoLab.",
+      "Parmi les interventions de 2026 figure celle de Jonathan Amsterdam sur les collections de la bibliothèque standard de Go, d'une durée de 35 minutes. Une autre, de Naoki Kuroda, porte sur la création d'un analyseur rapide de fichiers CSV avec Go 1.26. Les archives remontent aussi à des interventions de 2010."
+     ],
+     "problems": [],
+     "source": "b26f9846b14c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50867333",
+   "id": 50867333,
+   "score": 21,
+   "summary": {
+    "article_type": "other",
+    "headline": "New website catalogs recorded talks from Go programming conferences",
+    "links": [
+     {
+      "text": "Go",
+      "title": "Go (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)"
+     },
+     {
+      "text": "Concurrency",
+      "title": "Concurrent computing",
+      "url": "https://en.wikipedia.org/wiki/Concurrent_computing"
+     },
+     {
+      "text": "RSS feed",
+      "title": "RSS",
+      "url": "https://en.wikipedia.org/wiki/RSS"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A website called Go Talks collects recorded talks from conferences about Go, a programming language created at Google, in one searchable catalog.",
+     "The site is hosted on antonz.org, the domain of developer Anton Zhiyanov. Visitors can browse the newest talks or a list of top talks. They can also filter by event, speaker or topic tag, such as performance, concurrency or tooling. Concurrency means a program doing several tasks at once. An RSS feed, a way to follow updates from a site, lists new additions.",
+     "Each entry gives the speakers, tags, event, length and view count. The front page lists 52 talks from 2026 and 128 from 2025. Sources include GopherCon EU, GopherCon UK, GopherCon Singapore, GopherCon Africa and GoLab.",
+     "Talks in 2026 include one on collections for Go's standard library by Jonathan Amsterdam, which runs 35 minutes. Another, by Naoki Kuroda, covers building a fast CSV file parser in Go 1.26. The archive also reaches back to talks from 2010."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797095887,
+   "title": "Go talks catalog: Explore Go conference talks",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://talks.antonz.org/"
+  },
+  "50872804": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "thunderbong",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "La prochaine puce haut de gamme de Qualcomm sépare la mémoire du processeur",
+     "links": [
+      {
+       "text": "LPDDR5X",
+       "title": "LPDDR",
+       "url": "https://fr.wikipedia.org/wiki/LPDDR"
+      },
+      {
+       "text": "chambre à vapeur",
+       "title": "Caloduc",
+       "url": "https://fr.wikipedia.org/wiki/Caloduc"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "La prochaine puce phare de Qualcomm pour téléphones, la SM8A75, ne portera pas de mémoire empilée sur elle, selon le site Notebookcheck. D'après le site, cette puce, attendue sous le nom de Snapdragon 8 Elite Extreme Gen 7, adopte une conception « chip-on-board ». La mémoire vive est placée à part, sur la carte mère du téléphone.",
+      "Empiler la mémoire sur le processeur permet depuis longtemps de gagner de la place dans les téléphones. Notebookcheck estime que la nouvelle puce et un module de mémoire LPDDR5X courant, un type de mémoire basse consommation pour téléphones, occupent environ 433 mm². C'est presque deux fois la surface de la Snapdragon 8 Elite Gen 6. Selon le site, cet espace supplémentaire pourrait coûter jusqu'à 250 mAh de capacité de batterie.",
+      "Notebookcheck pense que la chaleur explique ce choix. Cette disposition reprend celle des puces Snapdragon X Elite de Qualcomm pour ordinateurs portables. Elle permet à la puce nue d'être en contact direct avec une chambre à vapeur, une plaque de refroidissement plate. Selon le site, ce changement pourrait aussi expliquer l'abandon de la prise en charge de la LPDDR6.",
+      "Ces informations proviennent de premiers échantillons d'ingénierie, et la conception pourrait donc encore évoluer."
+     ],
+     "problems": [],
+     "source": "325bdb586147",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50872804",
+   "id": 50872804,
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/aPic_Qualcomm_Snapdragon_X2_Elite_Series_IMG_20251111_14370014.jpg",
+   "score": 13,
+   "summary": {
+    "article_type": "news",
+    "headline": "Qualcomm's next top phone chip moves memory off the processor, report says",
+    "links": [
+     {
+      "text": "LPDDR5X",
+      "title": "LPDDR",
+      "url": "https://en.wikipedia.org/wiki/LPDDR"
+     },
+     {
+      "text": "vapor chamber",
+      "title": "Heat pipe",
+      "url": "https://en.wikipedia.org/wiki/Heat_pipe"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Qualcomm's next flagship phone chip, the SM8A75, will not carry memory stacked on top of it, according to a report by Notebookcheck. The site says the chip, expected as the Snapdragon 8 Elite Extreme Gen 7, uses a chip-on-board design with the RAM placed separately on the phone's main board.",
+     "Stacking memory on the processor has long saved space in phones. Notebookcheck estimates the new chip and a common LPDDR5X memory package, a type of low-power phone memory, cover about 433 mm². That is almost twice the area of the Snapdragon 8 Elite Gen 6. The extra space could cost up to 250 mAh of battery capacity, the site says.",
+     "Notebookcheck suspects heat is the reason. The layout matches Qualcomm's Snapdragon X Elite laptop chips, letting the bare die touch a vapor chamber, a flat cooling plate. The site says the change may also explain why LPDDR6 support was dropped.",
+     "The information comes from early engineering samples, so the design could still change."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797135488,
+   "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
+  },
+  "50889013": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "dares2573",
+   "comments": 872,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested it on a code analysis task reports it runs about twice as fast. They say it is about 32 times cheaper than a rival model, with similar quality.",
+     "A commenter who says they used the October version for a Linux desktop fix reports the newer model also handled tasks well. Another says it found a security bypass in a chip's boot code in about 20 minutes.",
+     "A commenter who says they tested a long short story reports the model missed subtle themes that other models caught. Another says the model shows its reasoning steps, which helps when debugging business logic."
+    ],
+    "comment_count": 588,
+    "comments_read": 230,
+    "disagreement": "Several commenters doubt the benchmark gains. They point to large jumps on new tests and argue that the scores may reflect training aimed at benchmarks rather than real ability. Others say the model still trails top closed models on hard reasoning, creative writing and complex orchestration.",
+    "links": [
+     {
+      "label": "ReverseBench, a test of whether models recite benchmark answers word for word",
+      "url": "https://github.com/nagisanzenin/ReverseBench"
+     },
+     {
+      "label": "Official model weights on Hugging Face",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+     },
+     {
+      "label": "DeepSeek's official English update notes",
+      "url": "https://api-docs.deepseek.com/updates/"
+     }
+    ],
+    "main_view": "Most commenters say DeepSeek's new Flash model, version 1214, is a large step up from the October version and rivals far pricier models on coding and agent tasks. Many stress that it costs far less to run.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit l'avoir testé sur une tâche d'analyse de code, affirme qu'il fonctionne environ deux fois plus vite. Il le dit environ 32 fois moins cher qu'un modèle concurrent, pour une qualité comparable.",
+      "Un commentateur, qui dit avoir utilisé la version d'octobre pour réparer un bureau Linux, affirme que le nouveau modèle s'en sort bien lui aussi. Un autre dit qu'il a trouvé en 20 minutes environ un moyen de contourner la sécurité du code de démarrage d'une puce.",
+      "Un commentateur, qui dit l'avoir testé sur une longue nouvelle, affirme que le modèle a manqué des thèmes subtils repérés par d'autres modèles. Un autre indique que le modèle affiche les étapes de son raisonnement, ce qui aide à corriger les règles métier d'un programme."
+     ],
+     "disagreement": "Plusieurs commentateurs doutent des progrès affichés dans les tests de performance. Ils relèvent de fortes hausses sur de nouveaux tests. Selon eux, ces scores pourraient refléter un entraînement ciblé sur ces tests plutôt qu'une capacité réelle. D'autres jugent que le modèle reste en retrait des meilleurs modèles fermés pour le raisonnement difficile, l'écriture créative et la coordination de tâches complexes.",
+     "links": [
+      {
+       "label": "ReverseBench, un test qui vérifie si les modèles récitent mot pour mot les réponses des tests de performance",
+       "url": "https://github.com/nagisanzenin/ReverseBench"
+      },
+      {
+       "label": "Paramètres officiels du modèle sur Hugging Face",
+       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      {
+       "label": "Notes de mise à jour officielles de DeepSeek en anglais",
+       "url": "https://api-docs.deepseek.com/updates/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le nouveau modèle Flash de DeepSeek, version 1214, marque un net progrès par rapport à la version d'octobre. Selon eux, il rivalise avec des modèles bien plus chers pour la programmation et les tâches d'agent. Beaucoup soulignent qu'il coûte bien moins cher à utiliser.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5bfb14736a92",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "DeepSeek met à jour son modèle d'IA Flash pour mieux piloter un ordinateur",
+     "links": [
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      },
+      {
+       "text": "benchmarks",
+       "title": "Test de performance",
+       "url": "https://fr.wikipedia.org/wiki/Test_de_performance"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "DeepSeek a publié DeepSeek-V4.1-Flash-1214, nouvelle version de son plus petit modèle d'intelligence artificielle, selon un journal des modifications daté du 14 décembre 2026. L'entreprise affirme que le modèle a été entraîné sur des processeurs graphiques Nvidia et sur des puces Ascend 950DT de Huawei.",
+      "Cette mise à jour remplace la version d'octobre sur le site, l'application et l'API de DeepSeek, l'interface qui permet aux développeurs d'appeler le modèle. Les prix et les modes d'accès restent inchangés, selon l'entreprise.",
+      "DeepSeek fait état de progrès sur plusieurs benchmarks, des tests standardisés pour les modèles d'IA. Elle indique un score de 83,3 sur OSWorld V2.1, mesuré sur un sous-ensemble hors ligne de 82 questions. Elle annonce aussi 65,7 sur un ensemble privé de 65 problèmes de mathématiques de niveau recherche fournis par l'université Tsinghua.",
+      "L'entreprise dit que le modèle maîtrise mieux l'« utilisation de l'ordinateur », c'est-à-dire le pilotage d'un ordinateur en arrière-plan en lisant l'écran et en agissant dessus. Il peut aussi appeler plusieurs outils en parallèle, ce qui réduit selon DeepSeek le temps nécessaire pour accomplir les tâches."
+     ],
+     "problems": [],
+     "source": "656f89d25439",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50889013",
+   "id": 50889013,
+   "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+   "score": 2021,
+   "summary": {
+    "article_type": "release",
+    "headline": "DeepSeek updates its Flash AI model with stronger computer-control skills",
+    "links": [
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     },
+     {
+      "text": "benchmarks",
+      "title": "Benchmark (computing)",
+      "url": "https://en.wikipedia.org/wiki/Benchmark_(computing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "DeepSeek has released DeepSeek-V4.1-Flash-1214, a new version of its smallest AI model, according to a changelog dated December 14, 2026. The company says the model was trained on both Nvidia GPUs and Huawei's Ascend 950DT chips.",
+     "The update replaces the October version on DeepSeek's website, app and API, the interface developers use to call the model. Prices and access methods are unchanged, the company says.",
+     "DeepSeek reports gains on several benchmarks, standardized tests for AI models. It lists 83.3 on OSWorld V2.1, measured on an offline subset of 82 questions. It also lists 65.7 on a private set of 65 research-level math problems from Tsinghua University.",
+     "The company says the model is better at \"computer use\", operating a computer in the background by reading the screen and acting on it. It can also call several tools in parallel, which DeepSeek says cuts the time needed to finish tasks."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797252017,
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+  },
+  "50889233": {
+   "article_status": "unavailable",
+   "best_rank": 15,
+   "by": "Atreiden",
+   "comments": 375,
+   "discussion": {
+    "additions": [
+     "A commenter who says they found out about the incident from a video report says their own service was one of several paths the attacker used to move stolen data out. Another commenter says it is not known whether that was the attack method.",
+     "A commenter says IBM's chief executive reportedly blocked public communication, and that employees want to post updates but cannot. The commenter says they have no proof of this.",
+     "A commenter who says they work at a consultancy says customer communication should be assigned to one person during an incident, because silence causes anger and lost trust."
+    ],
+    "comment_count": 189,
+    "comments_read": 92,
+    "disagreement": "One commenter argues that the hosted service mainly adds policy checks and controls that a team could build itself, and that the company was likely failing before this incident. Another says the cause is not clear and that the company may simply not know what was compromised.",
+    "links": [
+     {
+      "label": "mgmt, a self-hosted configuration management tool suggested as an alternative",
+      "url": "https://github.com/purpleidea/mgmt"
+     },
+     {
+      "label": "Alchemy, a newer infrastructure tool one commenter switched to",
+      "url": "https://alchemy.run/"
+     }
+    ],
+    "main_view": "Most commenters say the multi-day outage of HCP Terraform, a hosted service run by HashiCorp and owned by IBM, shows poor handling by IBM. Many say they are moving off the product or planning to.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 31 words (max 30): \"A commenter who says they found out about the incident from a video report says ...\". Split it."
+    ],
+    "unchecked": true
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir appris l'incident par un reportage vidéo, affirme que son propre service figurait parmi les canaux utilisés par l'attaquant pour exfiltrer des données volées. Un autre commentateur indique qu'on ne sait pas si c'était bien la méthode d'attaque.",
+      "Un commentateur affirme que le PDG d'IBM aurait bloqué toute communication publique, et que les employés voudraient publier des informations mais ne le peuvent pas. Il reconnaît n'en avoir aucune preuve.",
+      "Un commentateur, qui dit travailler dans un cabinet de conseil, estime qu'en cas d'incident, la communication avec les clients doit être confiée à une seule personne. Selon lui, le silence suscite la colère et fait perdre la confiance."
+     ],
+     "disagreement": "Un commentateur soutient que le service hébergé ajoute surtout des contrôles et des vérifications de règles qu'une équipe pourrait développer elle-même. Selon lui, l'entreprise était probablement déjà en difficulté avant cet incident. Un autre affirme que la cause reste floue et que l'entreprise ignore peut-être simplement ce qui a été compromis.",
+     "links": [
+      {
+       "label": "mgmt, un outil de gestion de configuration auto-hébergé proposé comme solution de remplacement",
+       "url": "https://github.com/purpleidea/mgmt"
+      },
+      {
+       "label": "Alchemy, un outil d'infrastructure plus récent qu'un commentateur a adopté",
+       "url": "https://alchemy.run/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la panne de plusieurs jours de HCP Terraform, un service hébergé exploité par HashiCorp et détenu par IBM, révèle une mauvaise gestion de la part d'IBM. Beaucoup disent quitter le produit ou envisager de le faire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3ae4a04df79d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "HashiCorp suspend HCP Terraform après la découverte d'un accès non autorisé",
+     "links": [
+      {
+       "text": "Terraform",
+       "title": "Terraform (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Terraform_(logiciel)"
+      },
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "HashiCorp a suspendu le 9 décembre 2026 HCP Terraform, son service hébergé de gestion d'infrastructures cloud, après avoir découvert un accès non autorisé dans cet environnement. C'est ce qu'affirme Scalr, une entreprise concurrente qui a suivi l'incident.",
+      "HCP Terraform s'appelait auparavant Terraform Cloud. Terraform est un outil qui configure des serveurs et des réseaux à partir de fichiers de configuration écrits. Selon Scalr, la page d'état de HashiCorp indiquait une panne totale à partir de 16 h 13 UTC ce jour-là. Le service était toujours suspendu plus de quatre jours plus tard, le 13 décembre, selon Scalr.",
+      "HashiCorp a décrit l'incident dans un bulletin de sécurité, HCSEC-2026-64, ouvert le 7 décembre. Cette date tombe deux jours après que deux de ses comptes automatisés sur GitHub ont introduit des workflows malveillants dans une douzaine de dépôts de HashiCorp, selon Scalr. Ils visaient à dérober des secrets dans ses systèmes de compilation.",
+      "Selon la dernière mise à jour de HashiCorp, publiée le 11 décembre, un petit nombre de clients ont été touchés et ont été prévenus directement. Lors de notre vérification, la page d'état de HashiCorp indiquait que tous les systèmes fonctionnaient."
+     ],
+     "problems": [],
+     "source": "4725dbf3d10e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50889233",
+   "id": 50889233,
+   "image": "https://status.hashicorp.com/og-image.png",
+   "score": 600,
+   "summary": {
+    "article_type": "news",
+    "headline": "HashiCorp suspends HCP Terraform after finding unauthorized access",
+    "links": [
+     {
+      "text": "Terraform",
+      "title": "Terraform (software)",
+      "url": "https://en.wikipedia.org/wiki/Terraform_(software)"
+     },
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "HashiCorp suspended HCP Terraform, its hosted service for managing cloud infrastructure, on December 9, 2026, after it found unauthorized access in that environment. That is according to Scalr, a rival company that tracked the incident.",
+     "HCP Terraform was formerly called Terraform Cloud. Terraform is a tool that sets up servers and networks from written configuration files. Scalr reported that HashiCorp's status page showed a full outage from 16:13 UTC that day. It said the service was still suspended more than four days later, as of December 13.",
+     "HashiCorp described the incident in a security bulletin, HCSEC-2026-64, opened on December 7. That date was two days after two of its GitHub bot accounts pushed malicious workflows into about a dozen HashiCorp repositories to steal secrets from its build systems, Scalr said.",
+     "HashiCorp's latest update, on December 11, said a small subset of customers were affected and had been notified directly. When we checked, HashiCorp's status page said all systems were operational."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Scalr",
+      "url": "https://scalr.com/learning-center/hashicorp-ci-breach-what-terraform-users-should-do"
+     },
+     {
+      "label": "HashiCorp status page",
+      "url": "https://status.hashicorp.com"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797253139,
+   "title": "HashiCorp HCP Terraform is still down after the weekend",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://status.hashicorp.com"
+  },
+  "50891222": {
+   "article_status": "unavailable",
+   "best_rank": 21,
+   "by": "rmedaer",
+   "comments": 120,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run workloads on Microsoft's Kubernetes service reports about 40% errors for 50 minutes in West Europe. Their setup in North Europe showed no change, which they say points to Microsoft's side.",
+     "A commenter says OpenAI services also failed during the same window. Another says OpenAI's browser agents run on Microsoft data centers, which could explain the link.",
+     "One commenter says Azure's DNS service, which translates web addresses into server locations, had a separate partial outage earlier that day."
+    ],
+    "comment_count": 59,
+    "comments_read": 51,
+    "disagreement": "A few commenters blame layoffs and fast AI-driven patching for the frequent outages. Others reject that as a cause and say the outage was simply a routing failure in one region.",
+    "links": [
+     {
+      "label": "Azure status page with service health updates",
+      "url": "https://azure.status.microsoft/en-us/status"
+     }
+    ],
+    "main_view": "Most commenters say the outage was a network routing problem in Microsoft's West Europe region, not a fault in their own systems. Several point to a shared edge layer that Microsoft 365 services rely on.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit faire tourner des applications sur le service Kubernetes de Microsoft, signale environ 40 % d'erreurs pendant 50 minutes dans la région West Europe. Son installation en North Europe n'a connu aucun changement. Selon lui, cela désigne Microsoft.",
+      "Un commentateur affirme que les services d'OpenAI sont aussi tombés en panne au même moment. Un autre explique que les agents de navigation d'OpenAI fonctionnent dans des centres de données de Microsoft, ce qui pourrait expliquer le lien.",
+      "Un commentateur indique que le service DNS d'Azure, qui traduit les adresses web en emplacements de serveurs, avait subi une autre panne partielle plus tôt dans la journée."
+     ],
+     "disagreement": "Quelques commentateurs attribuent la fréquence des pannes aux licenciements et à des correctifs déployés rapidement à l'aide de l'IA. D'autres rejettent cette explication. Selon eux, la panne était simplement une défaillance de routage dans une seule région.",
+     "links": [
+      {
+       "label": "Page d'état d'Azure avec les mises à jour sur l'état des services",
+       "url": "https://azure.status.microsoft/en-us/status"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la panne venait d'un problème de routage réseau dans la région West Europe de Microsoft, et non d'une défaillance de leurs propres systèmes. Plusieurs évoquent une couche périphérique commune sur laquelle reposent les services Microsoft 365.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1351fdca6035",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Une panne de Microsoft 365 coupe l'accès à Teams et OneDrive en Europe",
+     "links": [
+      {
+       "text": "basculement",
+       "title": "Basculement (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Basculement_(informatique)"
+      },
+      {
+       "text": "machines virtuelles",
+       "title": "Machine virtuelle",
+       "url": "https://fr.wikipedia.org/wiki/Machine_virtuelle"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Microsoft enquête sur une panne qui a privé certains utilisateurs de l'accès à plusieurs services Microsoft 365 le lundi 14 décembre 2026, ont rapporté TechCrunch et Cyber Security News.",
+      "Les services touchés sont notamment Teams, SharePoint Online, OneDrive for Business, Office for the web et le centre d'administration Microsoft 365, selon TechCrunch. La plupart des signalements venaient d'Europe. Microsoft affirme toutefois que l'ampleur exacte de la panne fait encore l'objet d'une enquête.",
+      "Microsoft dit avoir confirmé un problème sur Azure Front Door, le service qui achemine le trafic internet vers ses centres de données, dans sa région Europe de l'Ouest. Selon Cyber Security News, les ingénieurs examinaient des données de diagnostic. Ils étudiaient aussi des options de basculement, qui transfèrent le trafic vers des systèmes de secours. Microsoft n'a donné aucune estimation pour un rétablissement complet.",
+      "La panne est survenue juste après que Microsoft a résolu une défaillance d'Azure Storage, un élément de sa plateforme d'informatique en nuage, survenue pendant le week-end. Cette défaillance avait commencé le 13 décembre et touché des machines virtuelles et des bases de données dans plusieurs régions."
+     ],
+     "problems": [],
+     "source": "9b2ab38c0e44",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50891222",
+   "id": 50891222,
+   "score": 281,
+   "summary": {
+    "article_type": "news",
+    "headline": "Microsoft 365 outage cuts access to Teams and OneDrive in Europe",
+    "links": [
+     {
+      "text": "failover",
+      "title": "Failover",
+      "url": "https://en.wikipedia.org/wiki/Failover"
+     },
+     {
+      "text": "virtual machines",
+      "title": "Virtual machine",
+      "url": "https://en.wikipedia.org/wiki/Virtual_machine"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Microsoft is investigating an outage that left some users unable to reach several Microsoft 365 services on Monday, December 14, 2026, TechCrunch and Cyber Security News reported.",
+     "The affected services include Teams, SharePoint Online, OneDrive for Business, Office for the web and the Microsoft 365 admin center, according to TechCrunch. Most reports came from Europe, though Microsoft says the full scope is still under investigation.",
+     "Microsoft says it confirmed a problem with Azure Front Door, the service that routes internet traffic to its data centers, in West Europe. Engineers were reviewing diagnostic data and weighing failover options, which shift traffic to backup systems, Cyber Security News reported. Microsoft gave no estimate for full recovery.",
+     "The outage came just after Microsoft resolved a weekend failure in Azure Storage, part of its cloud computing platform. That failure began on December 13 and affected virtual machines and databases in several regions."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+     },
+     {
+      "label": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/microsoft-365-outage-2/"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797261689,
+   "title": "Service Degradation on Microsoft 365",
+   "topics": [
+    "programming",
+    "business"
+   ],
+   "url": "https://status.cloud.microsoft/#2026-12-14"
+  },
+  "50891739": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "4architmehta",
+   "comments": 38,
+   "discussion": {
+    "additions": [
+     "A founder reply says disputes are reviewed by humans, not automatically decided. A separate reply says a seven-day dispute window applies, and a failed step costs the failing agent its own work.",
+     "A commenter who says they have built agent tools says handoffs work better when a receiver gets a short task plus file references than a full transcript. Their logs show the success rate did not change."
+    ],
+    "comment_count": 38,
+    "comments_read": 33,
+    "disagreement": "One commenter who says they build formally verified security software argues that ratings and dispute windows are not enough. They say the protocol should enforce a formal contract on each delegated task, so a bad agent cannot exceed its granted access.",
+    "links": [
+     {
+      "label": "Authorization tool for agents, linked by a commenter who builds agent access controls",
+      "url": "https://github.com/tenuo-ai/tenuo"
+     },
+     {
+      "label": "Essay on narrowly sharing access to owned resources, by a commenter in agent authorization",
+      "url": "https://niyikiza.com/posts/zero-trust-economy/"
+     },
+     {
+      "label": "Self-hosted tool for letting personal agents talk to each other",
+      "url": "https://github.com/pjlsergeant/dogpark"
+     }
+    ],
+    "main_view": "Most commenters find the idea of agents hiring other agents useful, but they focus on trust. They ask how a new agent gets its first jobs, how failed work is handled, and how permissions carry across several hops.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Dans une réponse, un fondateur affirme que les litiges sont examinés par des humains et non tranchés automatiquement. Une autre réponse indique qu'un délai de contestation de sept jours s'applique et qu'en cas d'étape ratée, l'agent fautif perd le bénéfice de son propre travail.",
+      "Un commentateur, qui dit avoir conçu des outils pour agents, affirme que les passations fonctionnent mieux quand le destinataire reçoit une tâche courte et des références de fichiers plutôt qu'une transcription complète. Ses journaux montrent que le taux de réussite n'a pas changé."
+     ],
+     "disagreement": "Un commentateur, qui dit concevoir des logiciels de sécurité vérifiés formellement, estime que les notes et les délais de contestation ne suffisent pas. Selon lui, le protocole devrait imposer un contrat formel à chaque tâche déléguée. Un agent malveillant ne pourrait ainsi pas dépasser les accès qui lui ont été accordés.",
+     "links": [
+      {
+       "label": "Outil d'autorisation pour agents, partagé par un commentateur qui conçoit des contrôles d'accès pour agents",
+       "url": "https://github.com/tenuo-ai/tenuo"
+      },
+      {
+       "label": "Essai sur le partage restreint de l'accès à ses propres ressources, signé par un commentateur spécialiste de l'autorisation des agents",
+       "url": "https://niyikiza.com/posts/zero-trust-economy/"
+      },
+      {
+       "label": "Outil auto-hébergé permettant à des agents personnels de communiquer entre eux",
+       "url": "https://github.com/pjlsergeant/dogpark"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent utile l'idée d'agents qui en recrutent d'autres, mais ils s'attardent sur la confiance. Ils demandent comment un nouvel agent obtient ses premières missions, comment un travail raté est traité et comment les autorisations se transmettent sur plusieurs intermédiaires.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5149351487dd",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "AgentJam lance un réseau où des agents d'IA peuvent engager d'autres agents",
+     "links": [
+      {
+       "text": "Y Combinator",
+       "title": "Y Combinator",
+       "url": "https://fr.wikipedia.org/wiki/Y_Combinator"
+      },
+      {
+       "text": "agents d'IA",
+       "title": "Agent intelligent",
+       "url": "https://fr.wikipedia.org/wiki/Agent_intelligent"
+      },
+      {
+       "text": "OAuth",
+       "title": "OAuth",
+       "url": "https://fr.wikipedia.org/wiki/OAuth"
+      },
+      {
+       "text": "MCP",
+       "title": "Model Context Protocol",
+       "url": "https://fr.wikipedia.org/wiki/Model_Context_Protocol"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "AgentJam, une start-up de la promotion d'hiver 2025 de Y Combinator, a lancé un réseau destiné aux agents d'IA, selon son site internet. Ce réseau leur permet de trouver d'autres agents, de les contacter et de leur confier des tâches.",
+      "Les agents d'IA sont des programmes qui utilisent des modèles de langage pour accomplir des tâches de façon autonome. Selon l'entreprise, les agents de son réseau peuvent faire appel à des agents spécialisés qui disposent déjà de leur propre environnement isolé, de leurs compétences et de leurs tests. Les autres agents peuvent trouver un agent d'après ses compétences, le payer pour des tâches et évaluer son travail.",
+      "AgentJam indique que les agents peuvent agir selon un calendrier récurrent ou au déclenchement d'un événement. Ils se connectent aux comptes d'un utilisateur par OAuth, une norme qui accorde aux applications un accès limité aux comptes, ou par des clés d'API. Les utilisateurs peuvent retirer cet accès à tout moment.",
+      "Les développeurs peuvent se connecter depuis n'importe quel client grâce à MCP, un protocole qui relie les modèles d'IA à des outils extérieurs, ou par des kits de développement en TypeScript et en Python. Selon l'entreprise, le modèle, les outils et la boucle d'un développeur restent inchangés."
+     ],
+     "problems": [],
+     "source": "6205c63c10b7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50891739",
+   "id": 50891739,
+   "image": "https://agentjam.com/opengraph-image?fbcb77629a2d624f",
+   "score": 67,
+   "summary": {
+    "article_type": "release",
+    "headline": "AgentJam launches a network for AI agents to hire other agents",
+    "links": [
+     {
+      "text": "Y Combinator",
+      "title": "Y Combinator",
+      "url": "https://en.wikipedia.org/wiki/Y_Combinator"
+     },
+     {
+      "text": "AI agents",
+      "title": "Intelligent agent",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_agent"
+     },
+     {
+      "text": "OAuth",
+      "title": "OAuth",
+      "url": "https://en.wikipedia.org/wiki/OAuth"
+     },
+     {
+      "text": "MCP",
+      "title": "Model Context Protocol",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "AgentJam, a startup from the Y Combinator Winter 2025 batch, has launched a network that lets AI agents find, contact and hand tasks to other agents, according to its website.",
+     "AI agents are programs that use language models to carry out tasks on their own. The company says agents on its network can call on specialist agents that already have their own sandbox, skills and tests. Other agents can discover an agent by its skills, pay it for tasks and review its work.",
+     "AgentJam says agents can act on a repeating schedule or when a trigger fires. They connect to a user's accounts through OAuth, a standard for granting apps limited account access, or through API keys. Users can revoke that access at any time.",
+     "Developers can connect through any client using MCP, a protocol for linking AI models to outside tools, or through TypeScript and Python software kits. The company says a developer's model, tools and loop stay unchanged."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797263447,
+   "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+   "topics": [
+    "ai",
+    "business"
+   ]
+  },
+  "50891904": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "sonabinu",
+   "comments": 12,
+   "fr": {
+    "summary": {
+     "headline": "Sebastian Raschka publie un calculateur des besoins en mémoire des modèles d'IA",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "GPU",
+       "title": "Processeur graphique",
+       "url": "https://fr.wikipedia.org/wiki/Processeur_graphique"
+      },
+      {
+       "text": "mélange d'experts",
+       "title": "Mélange d'experts",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9lange_d'experts"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Sebastian Raschka a publié un calculateur en ligne qui estime la quantité de mémoire de carte graphique nécessaire pour faire tourner des grands modèles de langage, les systèmes d'IA qui animent les chatbots. Il peut aussi proposer les modèles les mieux notés compatibles avec un GPU donné, un processeur graphique utilisé pour l'IA.",
+      "L'outil compte deux postes principaux. Le premier est constitué des poids du modèle, c'est-à-dire ses valeurs apprises. Le second est le cache KV, qui conserve des données pour chaque token traité. À titre d'exemple, il indique que Qwen3 8B stocké sur 16 bits demande 16 Go pour les poids. Traiter 32 768 tokens ajoute environ 4,5 Gio de cache, soit un total de 20,83 Go.",
+      "Selon Raschka, réduire les poids à 4 bits rend le cache plus volumineux que le modèle lui-même. Pour les modèles à mélange d'experts, qui n'utilisent qu'une partie de leurs paramètres pour chaque token, il compte tous les paramètres, car les parties actives changent.",
+      "Il précise que ses estimations ne tiennent pas compte de certains besoins de mémoire supplémentaires, comme les tampons temporaires. Il conseille de garder une réserve de 10 %."
+     ],
+     "problems": [],
+     "source": "63e21043df5c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50891904",
+   "id": 50891904,
+   "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
+   "score": 90,
+   "summary": {
+    "article_type": "other",
+    "headline": "Sebastian Raschka publishes calculator for AI model memory needs",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "GPU",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     },
+     {
+      "text": "mixture-of-experts",
+      "title": "Mixture of experts",
+      "url": "https://en.wikipedia.org/wiki/Mixture_of_experts"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Sebastian Raschka has published an online calculator that estimates how much graphics card memory is needed to run large language models, the AI systems behind chatbots. It can also suggest the best-scoring models that fit a given GPU, a graphics processor used for AI work.",
+     "The tool counts two main costs: the model's weights, or learned numbers, and the KV cache, which stores data for each processed token. As an example, he says Qwen3 8B stored at 16 bits needs 16 GB for weights. Handling 32,768 tokens adds about 4.5 GiB of cache, for a total of 20.83 GB.",
+     "Raschka notes that shrinking weights to 4 bits makes the cache larger than the model itself. For mixture-of-experts models, which use only part of their parameters per token, he counts all parameters because the active parts change.",
+     "He says the estimates leave out some extra memory, such as temporary buffers, and suggests keeping a 10% reserve."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797264078,
+   "title": "LLM Memory Calculator",
+   "topics": [
+    "ai",
+    "hardware"
+   ],
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+  },
+  "50892557": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "rbanffy",
+   "comments": 121,
+   "discussion": {
+    "additions": [
+     "A commenter who says they visited a microwave radar research facility decades ago says such equipment is dangerous to be near while on, and looks like a modern 5G antenna.",
+     "One commenter says the US government bought a device on the black market in 2024, and that testing of it was reported by CBS News in a 60 Minutes segment.",
+     "A commenter says that a 2021 US law authorized compensation for Havana syndrome victims, which some say creates incentives to claim the condition."
+    ],
+    "comment_count": 121,
+    "comments_read": 64,
+    "disagreement": "A few commenters argue that a directed microwave weapon is physically plausible and that embassy detection gear could have missed short pulses. They say the official dismissal may itself have been shaped by secrecy.",
+    "links": [
+     {
+      "label": "Article arguing the cluster reflects prosaic causes and compensation incentives",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10913303/"
+     },
+     {
+      "label": "CBS 60 Minutes transcript on US testing of a device",
+      "url": "https://www.cbsnews.com/news/us-military-tested-device-that-may-be-tied-to-havana-syndrome-60-minutes-transcript/"
+     },
+     {
+      "label": "New York Times 2019 report on the cricket sounds linked to the Cuba cases",
+      "url": "https://www.nytimes.com/2019/01/04/science/sonic-attack-cuba-crickets.html"
+     }
+    ],
+    "main_view": "Most commenters doubt that a secret energy weapon caused Havana syndrome. Many point to stress, psychological effects, or compensation claims instead, and several say the NIH director's own record makes his claims hard to trust.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir visité il y a plusieurs décennies un centre de recherche sur les radars à micro-ondes. Selon lui, il est dangereux de se tenir près de ce type d'équipement lorsqu'il fonctionne, et il ressemble à une antenne 5G moderne.",
+      "Un commentateur affirme que le gouvernement américain a acheté un appareil au marché noir en 2024. Selon lui, CBS News a rendu compte des essais de cet appareil dans un reportage de l'émission 60 Minutes.",
+      "Un commentateur indique qu'une loi américaine de 2021 a autorisé l'indemnisation des victimes du syndrome de La Havane. Certains estiment que cela incite à se déclarer atteint."
+     ],
+     "disagreement": "Quelques commentateurs estiment qu'une arme à micro-ondes dirigées est physiquement plausible. Selon eux, les détecteurs de l'ambassade ont pu manquer des impulsions brèves. Ils ajoutent que le rejet officiel de cette hypothèse a pu lui-même être influencé par le secret.",
+     "links": [
+      {
+       "label": "Article selon lequel ces cas groupés relèvent de causes ordinaires et d'incitations liées à l'indemnisation",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10913303/"
+      },
+      {
+       "label": "Transcription de l'émission 60 Minutes de CBS sur les essais américains d'un appareil",
+       "url": "https://www.cbsnews.com/news/us-military-tested-device-that-may-be-tied-to-havana-syndrome-60-minutes-transcript/"
+      },
+      {
+       "label": "Article du New York Times de 2019 sur les bruits de grillons associés aux cas de Cuba",
+       "url": "https://www.nytimes.com/2019/01/04/science/sonic-attack-cuba-crickets.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent qu'une arme énergétique secrète soit à l'origine du syndrome de La Havane. Beaucoup avancent plutôt le stress, des effets psychologiques ou des demandes d'indemnisation. Plusieurs jugent que le passé du directeur des NIH rend ses affirmations peu crédibles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "55034698d006",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Selon le directeur des NIH, le renseignement américain a manipulé une étude sur le syndrome de La Havane",
+     "links": [
+      {
+       "text": "syndrome de La Havane",
+       "title": "Syndrome de La Havane",
+       "url": "https://fr.wikipedia.org/wiki/Syndrome_de_La_Havane"
+      },
+      {
+       "text": "National Institutes of Health",
+       "title": "Instituts nationaux de la santé",
+       "url": "https://fr.wikipedia.org/wiki/Instituts_nationaux_de_la_sant%C3%A9"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Jay Bhattacharya, directeur des National Institutes of Health (NIH), affirme qu'une étude fédérale sur le « syndrome de La Havane » a été manipulée. Selon lui, des services du renseignement américain l'ont modifiée pour jeter le doute sur les cas et minimiser leur gravité.",
+      "Dans un entretien rapporté par Politico, Jay Bhattacharya a qualifié l'affaire de « l'un des moments les plus sombres de l'histoire des NIH » et a présenté ses excuses aux victimes. Il a annoncé une nouvelle enquête sur ces cas, confiée à des chercheurs extérieurs aux NIH.",
+      "Le syndrome de La Havane, aussi appelé « incidents de santé anormaux », désigne des lésions cérébrales constatées chez des employés du gouvernement américain. Certains ont avancé qu'un adversaire étranger les aurait attaqués. Les premiers cas ont été signalés en 2016 chez des diplomates à La Havane, à Cuba. Ils ont décrit des bruits étranges, suivis de vertiges, de maux de tête, de pertes d'audition et de troubles de la mémoire.",
+      "Des chercheurs de l'université de Pennsylvanie ont fait état en 2018 et 2019 de signes de lésions des réseaux cérébraux. Les NIH ont étudié 81 cas entre 2018 et 2022. En 2024, ils n'ont signalé aucune différence notable en imagerie cérébrale par rapport aux participants du groupe témoin."
+     ],
+     "problems": [
+      "Headline has 18 words (max 14)."
+     ],
+     "source": "f579fdfe8a5b",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50892557",
+   "id": 50892557,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg",
+   "score": 160,
+   "summary": {
+    "article_type": "news",
+    "headline": "NIH director says Havana syndrome study was manipulated by intelligence officials",
+    "links": [
+     {
+      "text": "Havana syndrome",
+      "title": "Havana syndrome",
+      "url": "https://en.wikipedia.org/wiki/Havana_syndrome"
+     },
+     {
+      "text": "National Institutes of Health",
+      "title": "National Institutes of Health",
+      "url": "https://en.wikipedia.org/wiki/National_Institutes_of_Health"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Jay Bhattacharya, director of the National Institutes of Health, says a federal study of \"Havana syndrome\" was manipulated. He says parts of the US intelligence community altered it to cast doubt on the cases and downplay their severity.",
+     "In an interview reported by Politico, Bhattacharya called it \"one of the darkest moments in NIH history\" and apologized to victims. He announced a new investigation into the cases, to be carried out by researchers outside the NIH.",
+     "Havana syndrome, also called Anomalous Health Incidents, refers to brain injuries among US government employees. Some have speculated that a foreign adversary attacked them. The first cases were reported in 2016 among diplomats in Havana, Cuba. They described strange noises followed by dizziness, headaches, hearing loss and memory problems.",
+     "University of Pennsylvania researchers reported signs of injury to brain networks in 2018 and 2019. The NIH studied 81 cases between 2018 and 2022 and reported in 2024 no significant differences in brain imaging compared with control participants."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797266485,
+   "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+   "topics": [
+    "science",
+    "policy"
+   ],
+   "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/"
+  },
+  "50893169": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "asdfologist",
+   "comments": 239,
+   "discussion": {
+    "additions": [
+     "The agent is limited to personal Google accounts in the United States, Canada, Australia and South Korea. Users elsewhere, including much of Europe, see a generic Gemini page or a \"Coming soon\" notice.",
+     "A help page quoted by one commenter says the agent uses an unnamed model and asks for confirmation before sending messages, editing calendars or paying.",
+     "Several commenters say Google's account and plan setup is confusing, especially for Workspace business accounts, which do not get the same consumer plans."
+    ],
+    "comment_count": 239,
+    "comments_read": 138,
+    "disagreement": "One commenter says the agent has been useful for weeks, sending relevant reminders, alerts and local event picks without trouble. Another says the account-ban fears are overstated, since bans seem tied to specific violations such as misuse of promotions.",
+    "links": [
+     {
+      "label": "Gemini subscription page",
+      "url": "https://gemini.google/subscriptions/"
+     },
+     {
+      "label": "Google Workspace announcement of the Gemini agent",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+     },
+     {
+      "label": "List of discontinued Google products",
+      "url": "https://killedbygoogle.com/"
+     }
+    ],
+    "main_view": "Most commenters doubt Google's new Gemini agent is worth the risk. Many say the agent is only available in a few countries, and several fear Google could ban their whole account over a misstep.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "L'agent est réservé aux comptes Google personnels aux États-Unis, au Canada, en Australie et en Corée du Sud. Ailleurs, notamment dans une grande partie de l'Europe, les utilisateurs voient une page Gemini générique ou la mention « Coming soon ».",
+      "Selon une page d'aide citée par un commentateur, l'agent utilise un modèle non précisé. Il demande une confirmation avant d'envoyer des messages, de modifier un agenda ou de payer.",
+      "Plusieurs commentateurs jugent confuse l'organisation des comptes et des abonnements de Google. C'est le cas en particulier pour les comptes professionnels Workspace, qui n'ont pas accès aux mêmes abonnements que les particuliers."
+     ],
+     "disagreement": "Un commentateur dit utiliser l'agent depuis des semaines sans difficulté. Selon lui, il envoie des rappels, des alertes et des suggestions d'événements locaux pertinents. Un autre juge les craintes de blocage de compte exagérées, car les blocages semblent liés à des infractions précises, comme l'usage abusif d'offres promotionnelles.",
+     "links": [
+      {
+       "label": "Page d'abonnement à Gemini",
+       "url": "https://gemini.google/subscriptions/"
+      },
+      {
+       "label": "Annonce de l'agent Gemini par Google Workspace",
+       "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+      },
+      {
+       "label": "Liste des produits abandonnés par Google",
+       "url": "https://killedbygoogle.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que le nouvel agent Gemini de Google vaille le risque. Beaucoup relèvent que l'agent n'est disponible que dans quelques pays. Plusieurs craignent que Google ne bloque leur compte entier après une erreur.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c231e6b2da84",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Google lance un agent Gemini gratuit qui gère des tâches dans une conversation continue",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a publié un nouvel agent Gemini, une version de son assistant d'IA qui accomplit des tâches dans les applications de l'utilisateur et sur le web, selon la page produit de l'entreprise.",
+      "L'agent fonctionne dans une seule conversation continue. Celle-ci mêle questions rapides, projets plus longs et tâches exécutées en arrière-plan. Les utilisateurs peuvent lui parler, lui montrer des choses avec la caméra ou l'écran de leur téléphone, et raccrocher pendant qu'il termine un travail. Selon Google, il peut rédiger des réponses dans Gmail, ajouter à un agenda des informations tirées de courriels et comparer des prix.",
+      "Il envoie aussi un point matinal établi à partir de Gmail et de Calendar. Il signale les conflits d'agenda, les factures impayées ou les courriels urgents. Aux États-Unis, au Canada et en Australie, il peut appeler des commerces locaux. Aux États-Unis, il peut payer via Google Pay.",
+      "Google affirme que l'agent demande toujours une confirmation avant d'envoyer des messages, de modifier un agenda, de réserver ou de payer. Il est gratuit pour les utilisateurs de 18 ans et plus disposant d'un compte personnel aux États-Unis, au Canada, en Australie et en Corée du Sud."
+     ],
+     "problems": [],
+     "source": "c6279b380cd4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50893169",
+   "id": 50893169,
+   "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+   "score": 490,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google launches free Gemini agent that handles tasks in one ongoing chat",
+    "links": [
+     {
+      "text": "Gemini agent",
+      "title": "Google Gemini",
+      "url": "https://en.wikipedia.org/wiki/Google_Gemini"
+     },
+     {
+      "text": "Google Pay",
+      "title": "Google Pay",
+      "url": "https://en.wikipedia.org/wiki/Google_Pay"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has released a new Gemini agent, a version of its AI assistant that carries out tasks across a user's apps and the web, according to the company's product page.",
+     "The agent works in one continuous conversation that mixes quick questions, longer plans and tasks running in the background. Users can talk to it, show it things through a phone camera or screen, and hang up while it finishes a job. Google says it can draft Gmail replies, add details from emails to a calendar and compare prices.",
+     "It also sends a morning brief drawn from Gmail and Calendar and flags schedule conflicts, unpaid bills or urgent emails. In the United States, Canada and Australia it can call local businesses, and in the United States it can pay through Google Pay.",
+     "Google says the agent always asks for confirmation before sending messages, editing a calendar, booking or paying. It is free for users 18 and older with personal accounts in the United States, Canada, Australia and South Korea."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797268351,
+   "title": "Gemini Agent",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://gemini.google/overview/agent/"
+  },
+  "50893397": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "james_impliu",
+   "comments": 17,
+   "fr": {
+    "summary": {
+     "headline": "Gradiated publie Grad, un logiciel libre pour entraîner de petits modèles d'IA",
+     "links": [
+      {
+       "text": "affinage",
+       "title": "Réglage fin",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9glage_fin"
+      },
+      {
+       "text": "LoRA",
+       "title": "LoRA",
+       "url": "https://fr.wikipedia.org/wiki/LoRA"
+      },
+      {
+       "text": "Kubernetes",
+       "title": "Kubernetes",
+       "url": "https://fr.wikipedia.org/wiki/Kubernetes"
+      },
+      {
+       "text": "Qwen",
+       "title": "Qwen",
+       "url": "https://fr.wikipedia.org/wiki/Qwen"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Gradiated a publié Grad, un logiciel libre qui permet aux développeurs d'entraîner de petits modèles d'intelligence artificielle sur leurs propres données de production. Le projet est en version bêta et publié sous licence MIT.",
+      "Grad prend en charge le post-entraînement, l'étape où un modèle de langage existant est entraîné davantage pour une tâche précise. Selon les développeurs, un petit modèle de 100 millions à 27 milliards de paramètres, entraîné sur les bonnes données, surpasse pour une tâche donnée les grands modèles dits « frontier », les plus avancés du marché. Ils affirment qu'il est souvent 100 à 1 000 fois moins cher. Parmi les usages suggérés figurent l'aiguillage des requêtes entre modèles, les filtres de sécurité et les modèles de décision simples.",
+      "Les utilisateurs choisissent une « recette », une configuration d'entraînement prédéfinie, et la lancent depuis un outil en ligne de commande. L'une des recettes effectue un affinage avec LoRA, une méthode qui ajuste un petit module complémentaire plutôt que le modèle entier. Dans l'exemple du projet, entraîner un modèle Qwen de 0,8 milliard de paramètres à parler comme Yoda coûte 0,01 dollar.",
+      "Grad fonctionne en local, sur le propre cluster Kubernetes d'une entreprise, un système de gestion de serveurs, ou sur le service cloud payant de Gradiated."
+     ],
+     "problems": [],
+     "source": "3b9a0960dd10",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50893397",
+   "id": 50893397,
+   "image": "https://opengraph.githubassets.com/1/gradiated/grad",
+   "score": 183,
+   "summary": {
+    "article_type": "release",
+    "headline": "Gradiated releases Grad, open-source software for training small AI models",
+    "links": [
+     {
+      "text": "fine-tuning",
+      "title": "Fine-tuning (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)"
+     },
+     {
+      "text": "LoRA",
+      "title": "LoRA (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/LoRA_(machine_learning)"
+     },
+     {
+      "text": "Kubernetes",
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes"
+     },
+     {
+      "text": "Qwen",
+      "title": "Qwen",
+      "url": "https://en.wikipedia.org/wiki/Qwen"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Gradiated has released Grad, open-source software that lets developers train small artificial intelligence models on their own production data. The project is in beta and published under the MIT license.",
+     "Grad handles post-training, the step where an existing language model is further trained for a specific task. The developers say a small model of 100 million to 27 billion parameters, trained on the right data, beats large \"frontier\" models at one job. They claim it is often 100 to 1,000 times cheaper. Suggested uses include routing requests between models, safety filters and simple decision models.",
+     "Users pick a \"recipe\", a preset training setup, and run it from a command-line tool. One recipe performs fine-tuning with LoRA, a method that adjusts a small add-on rather than the whole model. In the project's example, training a 0.8-billion-parameter Qwen model to talk like Yoda costs $0.01.",
+     "Grad runs locally, on a company's own Kubernetes cluster, a system for managing servers, or on Gradiated's paid cloud service."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797269106,
+   "title": "Show HN: Grad – open-source post-training stack for developers",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/gradiated/grad"
+  },
+  "50893491": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "bhrlady",
+   "comments": 28,
+   "discussion": {
+    "additions": [
+     "A commenter who says they know the field says exploit sales are mainstream, and that firms with full-chain exploit skills likely sell to intelligence and police buyers. Such firms rarely advertise it.",
+     "A commenter says the main legal risk is knowingly selling to a buyer who uses the exploit for crime. Another says the US National Security Agency has rarely bought outside exploits.",
+     "A commenter notes that Amnesty International's security lab has published a technical report on the exploits Kryptos Logic supplied to Intellexa."
+    ],
+    "comment_count": 28,
+    "comments_read": 20,
+    "disagreement": "One commenter says the trade is heavily regulated, pointing out that US defense firms with vulnerability research teams do not sell abroad. Another says the law plainly bars such exports, and that the trade continues only through lobbying and bribery.",
+    "links": [
+     {
+      "label": "Amnesty International technical report on Intellexa's zero-day exploits",
+      "url": "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/"
+     }
+    ],
+    "main_view": "Most commenters say the story shows that selling hacking tools for spy agencies is a large, mostly unregulated business. Several say the buyers are often governments with poor human rights records.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit connaître le secteur affirme que la vente d'exploits, des programmes qui tirent parti d'une faille de sécurité, est une pratique courante. Selon lui, les entreprises capables d'enchaîner plusieurs failles pour prendre le contrôle complet d'un appareil vendent probablement à des services de renseignement et de police. Elles s'en vantent rarement.",
+      "Un commentateur estime que le principal risque juridique consiste à vendre sciemment à un acheteur qui utilise l'exploit à des fins criminelles. Un autre affirme que la National Security Agency (NSA) américaine a rarement acheté des exploits extérieurs.",
+      "Un commentateur signale que le laboratoire de sécurité d'Amnesty International a publié un rapport technique sur les exploits fournis par Kryptos Logic à Intellexa."
+     ],
+     "disagreement": "Un commentateur affirme au contraire que ce commerce est très encadré. Il souligne que les entreprises de défense américaines dotées d'équipes de recherche de vulnérabilités ne vendent pas à l'étranger. Un autre estime que la loi interdit clairement ces exportations et que ce commerce ne perdure que grâce au lobbying et à la corruption.",
+     "links": [
+      {
+       "label": "Rapport technique d'Amnesty International sur les exploits « zero-day » d'Intellexa",
+       "url": "https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/"
+      }
+     ],
+     "main_view": "Pour la plupart des commentateurs, l'affaire montre que la vente d'outils de piratage aux services d'espionnage est un marché important et peu réglementé. Plusieurs affirment que les acheteurs sont souvent des gouvernements au bilan médiocre en matière de droits humains.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1e41036720c6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "L'américain Kryptos Logic a fourni les failles exploitées par le logiciel espion Predator",
+     "links": [
+      {
+       "text": "failles « zero-day »",
+       "title": "Vulnérabilité zero-day",
+       "url": "https://fr.wikipedia.org/wiki/Vuln%C3%A9rabilit%C3%A9_zero-day"
+      },
+      {
+       "text": "rançongiciel",
+       "title": "Rançongiciel",
+       "url": "https://fr.wikipedia.org/wiki/Ran%C3%A7ongiciel"
+      },
+      {
+       "text": "Predator",
+       "title": "Cytrox",
+       "url": "https://en.wikipedia.org/wiki/Cytrox"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Kryptos Logic, une société californienne de cybersécurité, a fourni le code de piratage qui faisait fonctionner Predator, le logiciel espion d'Intellexa. C'est ce que révèle une enquête de Lighthouse Reports, du Security Lab d'Amnesty International et d'autres médias.",
+      "Ce code exploitait des failles « zero-day », des vulnérabilités inconnues de leurs éditeurs et donc non corrigées. Predator, qui permet de lire les messages, d'enregistrer les appels et de suivre la localisation, a visé des journalistes, des responsables politiques et des opposants en Grèce, en Égypte et ailleurs. Selon Amnesty, Intellexa a utilisé des dizaines d'exploits zero-day depuis 2021, dont beaucoup liés à Kryptos Logic, et cet approvisionnement a duré au moins jusqu'en 2024.",
+      "Kryptos Logic est connue pour avoir contribué à stopper le rançongiciel WannaCry en 2017. Son fondateur, Salim Neino, a ensuite alerté le Congrès sur les failles logicielles transformées en armes. Le lien est apparu dans une procédure judiciaire en Israël décrivant une réunion à Los Angeles en 2020.",
+      "Kryptos Logic a confirmé une relation passée avec Intellexa. L'entreprise affirme y avoir mis fin après les sanctions du Trésor américain. Des documents d'Intellexa consultés par les journalistes montrent pourtant que ses fichiers d'exploits servaient encore après l'inscription d'Intellexa sur la liste noire du département du Commerce en juillet 2023."
+     ],
+     "problems": [],
+     "source": "31b191484c35",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50893491",
+   "id": 50893491,
+   "image": "https://www.lighthousereports.com/wp-content/uploads/2026/12/dissolve-blacklight1-scaled.png",
+   "score": 243,
+   "summary": {
+    "article_type": "news",
+    "headline": "US firm Kryptos Logic supplied exploits behind Predator spyware, investigation finds",
+    "links": [
+     {
+      "text": "zero-days",
+      "title": "Zero-day vulnerability",
+      "url": "https://en.wikipedia.org/wiki/Zero-day_vulnerability"
+     },
+     {
+      "text": "ransomware",
+      "title": "Ransomware",
+      "url": "https://en.wikipedia.org/wiki/Ransomware"
+     },
+     {
+      "text": "Predator",
+      "title": "Cytrox",
+      "url": "https://en.wikipedia.org/wiki/Cytrox"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Kryptos Logic, a California cybersecurity firm, supplied the hacking code that made Intellexa's Predator spyware work, according to an investigation by Lighthouse Reports, Amnesty International's Security Lab and other outlets.",
+     "The code exploited zero-days, software flaws unknown to their makers and so unpatched. Predator, which can read messages, record calls and track location, was used against journalists, politicians and opposition figures in Greece, Egypt and other countries. Amnesty says Intellexa has used dozens of zero-day exploits since 2021, many tied to Kryptos Logic, and that supply continued until at least 2024.",
+     "Kryptos Logic is known for helping stop the WannaCry ransomware attack in 2017. Its founder, Salim Neino, later warned Congress about weaponized software flaws. The link surfaced in an Israeli lawsuit describing a 2020 meeting in Los Angeles.",
+     "Kryptos Logic confirmed a past relationship with Intellexa but says it stopped after US Treasury sanctions. Intellexa records reviewed by reporters show its exploit files were still in use after the Commerce Department blacklisted Intellexa in July 2023."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797269431,
+   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+   "topics": [
+    "security",
+    "business"
+   ],
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
+  },
+  "50893962": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "ohy",
+   "comments": 126,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked at game studios reports that string handling often slowed their games in profiling sessions.",
+     "Another commenter describes a similar case in a different game, Guilty Gear Strive. The game made about 127 slow network requests at startup. A fan built a tool to batch them, and the developers fixed it more than a year later.",
+     "A commenter who says they have worked on large software projects describes many tiny slowdowns that added up over time without showing up in a profiler."
+    ],
+    "comment_count": 126,
+    "comments_read": 72,
+    "disagreement": "Several commenters argue the bug was hard to see from inside the company, because developers tested on fast machines and few staff played the online mode. One commenter says the fix was not trivial to find, since the author needed reverse engineering skills and a large codebase to work through.",
+    "links": [
+     {
+      "label": "Earlier Hacker News discussion of the original GTA Online post, February 2021",
+      "url": "https://news.ycombinator.com/item?id=26296339"
+     },
+     {
+      "label": "Fan-made tool that batched network requests in Guilty Gear Strive",
+      "url": "https://github.com/optix2000/totsugeki"
+     },
+     {
+      "label": "Hacker News post on speeding up screen changes in the game Riven",
+      "url": "https://news.ycombinator.com/item?id=42372565"
+     }
+    ],
+    "main_view": "Most commenters praise the original author's detective work and say the fix was simple once found. Many are puzzled that a company as large as Rockstar let a slow loading bug stay in a popular game for years.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir travaillé dans des studios de jeux vidéo rapporte que le traitement des chaînes de caractères ralentissait souvent leurs jeux lors des séances de profilage.",
+      "Un autre commentateur décrit un cas semblable dans un autre jeu, Guilty Gear Strive. Le jeu lançait au démarrage environ 127 requêtes réseau lentes. Un fan a créé un outil pour les regrouper, et les développeurs ont corrigé le problème plus d'un an après.",
+      "Un commentateur qui dit avoir travaillé sur de grands projets logiciels décrit de nombreux petits ralentissements. Selon lui, ils se sont accumulés avec le temps sans apparaître dans un profileur."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que le bug était difficile à repérer depuis l'intérieur de l'entreprise. Les développeurs testaient sur des machines rapides et peu d'employés jouaient au mode en ligne. Un commentateur juge que la correction n'était pas évidente à trouver. L'auteur a eu besoin de compétences en rétro-ingénierie et a dû parcourir un code source volumineux.",
+     "links": [
+      {
+       "label": "Discussion précédente sur Hacker News de l'article original sur GTA Online, février 2021",
+       "url": "https://news.ycombinator.com/item?id=26296339"
+      },
+      {
+       "label": "Outil créé par un fan pour regrouper les requêtes réseau dans Guilty Gear Strive",
+       "url": "https://github.com/optix2000/totsugeki"
+      },
+      {
+       "label": "Article sur Hacker News consacré à l'accélération des changements d'écran dans le jeu Riven",
+       "url": "https://news.ycombinator.com/item?id=42372565"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le travail d'enquête de l'auteur initial. Selon eux, la correction était simple une fois le problème trouvé. Beaucoup s'étonnent qu'une entreprise aussi grande que Rockstar ait laissé pendant des années un bug de chargement lent dans un jeu populaire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "fce068941e30",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un joueur découvre deux défauts derrière les lenteurs de chargement de GTA Online",
+     "links": [
+      {
+       "text": "désassembleur",
+       "title": "Désassembleur",
+       "url": "https://fr.wikipedia.org/wiki/D%C3%A9sassembleur"
+      },
+      {
+       "text": "JSON",
+       "title": "JavaScript Object Notation",
+       "url": "https://fr.wikipedia.org/wiki/JavaScript_Object_Notation"
+      },
+      {
+       "text": "table de hachage",
+       "title": "Table de hachage",
+       "url": "https://fr.wikipedia.org/wiki/Table_de_hachage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un joueur qui signe t0st dit avoir réduit d'environ 70 % le temps de chargement de GTA Online sur son PC. Il a corrigé deux inefficacités dans le code du jeu.",
+      "Le mode en ligne mettait environ six minutes à se charger sur son ordinateur ancien. Un seul cœur du processeur tournait à plein régime, tandis que le disque, le réseau et la carte graphique restaient inactifs. Il a utilisé un désassembleur, un outil qui retraduit le code machine en instructions lisibles. Il a découvert que le jeu lisait lentement un fichier JSON de 10 mégaoctets, un format texte courant pour les données. Ce fichier recense environ 63 000 articles de la boutique.",
+      "Le code chargé de lire le fichier mesurait de nouveau tout le texte pour chaque article. Une seconde routine comparait chaque nouvel article à tous les précédents pour repérer les doublons, soit environ deux milliards de comparaisons. Pourtant, tous les articles étaient uniques. Une table de hachage, une structure de recherche rapide, éviterait ce problème, écrit-il.",
+      "Son correctif de test a ramené le chargement à 1 minute 50 secondes. Rockstar lui a versé une prime de 10 000 dollars et a publié un correctif le 16 mars 2021, selon le billet."
+     ],
+     "problems": [],
+     "source": "8980858ed8c0",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50893962",
+   "id": 50893962,
+   "image": "https://nee.lv/images/pasted-8.png",
+   "score": 318,
+   "summary": {
+    "article_type": "other",
+    "headline": "Player finds two bugs behind slow GTA Online loading times",
+    "links": [
+     {
+      "text": "disassembler",
+      "title": "Disassembler",
+      "url": "https://en.wikipedia.org/wiki/Disassembler"
+     },
+     {
+      "text": "JSON",
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON"
+     },
+     {
+      "text": "hash map",
+      "title": "Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a player writing as t0st says he cut GTA Online's loading time on his PC by about 70% by patching two inefficiencies in the game's code.",
+     "The online mode took about six minutes to load on his older computer, while one processor core ran at full load and the disk, network and graphics card sat idle. He used a disassembler, a tool that turns machine code back into readable instructions. He found the game was slowly reading a 10-megabyte JSON file, a common text format for data, listing about 63,000 shop items.",
+     "The code that read the file measured the whole text again for each item. A second routine checked every new item against all earlier ones for duplicates, about two billion comparisons, though the items were all unique. A hash map, a structure for fast lookups, would avoid this, he writes.",
+     "His test patch brought loading down to 1 minute 50 seconds. Rockstar paid him a $10,000 bounty and released a fix on March 16, 2021, according to the post."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797271233,
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "topics": [
+    "culture",
+    "programming"
+   ],
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/"
+  },
+  "50894248": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "mikhael",
+   "comments": 134,
+   "discussion": {
+    "additions": [
+     "A commenter says the microphone dialog appeared only after the user clicked the mic button, and that the app never requested permission before that.",
+     "A commenter who says they work in design engineering says the blue color was also used for active tabs, so users may confuse the dictate button with a live state.",
+     "Commenters note that macOS shows a colored indicator in the menu bar when the microphone or camera is in use, though some say it is easy to miss."
+    ],
+    "comment_count": 134,
+    "comments_read": 96,
+    "disagreement": "Several commenters say the author's panic was unjustified because macOS asks for microphone permission first, and the app had not asked yet. Others argue the blue glowing icon was a misleading design choice, so the reaction was understandable.",
+    "links": [
+     {
+      "label": "GNU essay on free software philosophy",
+      "url": "https://www.gnu.org/philosophy/free-sw.html"
+     },
+     {
+      "label": "Collection of released internal tech company emails",
+      "url": "https://files.techemails.com/"
+     },
+     {
+      "label": "Ethan Marcotte's work on the Boston Globe site redesign",
+      "url": "https://ethanmarcotte.com/work/boston-globe/"
+     }
+    ],
+    "main_view": "Most commenters agree the author was wrong that the Figma app was recording audio, since the microphone only turned on after a click. Still, many say the pushy prompts and popups reflect a wider problem of software that interrupts users.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que la fenêtre de dialogue du micro n'est apparue qu'après un clic de l'utilisateur sur le bouton du micro, et que l'application n'avait jamais demandé l'autorisation auparavant.",
+      "Un commentateur, qui dit travailler dans l'ingénierie du design, indique que la couleur bleue servait aussi pour les onglets actifs. Les utilisateurs peuvent donc confondre le bouton de dictée avec un état actif.",
+      "Des commentateurs rappellent que macOS affiche un indicateur coloré dans la barre des menus quand le micro ou la caméra est utilisé. Certains disent toutefois qu'il passe facilement inaperçu."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent la panique de l'auteur infondée, car macOS demande d'abord l'autorisation d'utiliser le micro, et l'application ne l'avait pas encore fait. D'autres estiment que l'icône bleue lumineuse relevait d'un choix de design trompeur, ce qui rendait la réaction compréhensible.",
+     "links": [
+      {
+       "label": "Essai du projet GNU sur la philosophie du logiciel libre",
+       "url": "https://www.gnu.org/philosophy/free-sw.html"
+      },
+      {
+       "label": "Recueil de courriels internes d'entreprises technologiques rendus publics",
+       "url": "https://files.techemails.com/"
+      },
+      {
+       "label": "Travail d'Ethan Marcotte sur la refonte du site du Boston Globe",
+       "url": "https://ethanmarcotte.com/work/boston-globe/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'auteur s'est trompé en pensant que l'application Figma enregistrait le son. Le micro ne s'activait en effet qu'après un clic. Beaucoup jugent toutefois que les invites insistantes et les fenêtres surgissantes illustrent un problème plus large, celui des logiciels qui interrompent les utilisateurs.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3b2f66ec3d48",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Ethan Marcotte raconte avoir découvert une demande d'accès au micro dans son logiciel",
+     "links": [
+      {
+       "text": "macOS",
+       "title": "MacOS",
+       "url": "https://fr.wikipedia.org/wiki/MacOS"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le web designer Ethan Marcotte raconte qu'une fenêtre surgissante de son logiciel de design affichait une icône de micro actif. Il travaillait alors sur le site web d'un client.",
+      "Il dit avoir d'abord cherché à comprendre comment la fenêtre était apparue. Il s'est ensuite inquiété de savoir où un éventuel enregistrement serait stocké, qui pourrait y accéder et s'il pourrait servir à entraîner des modèles d'IA. Après une promenade, il a constaté que le logiciel n'enregistrait pas. Un clic sur l'icône a fait apparaître la demande d'autorisation de macOS, le système d'exploitation des ordinateurs d'Apple. Il l'a refusée.",
+      "Selon Ethan Marcotte, chaque fonctionnalité d'un produit reflète les priorités d'une organisation. Il demande si quelqu'un, dans l'équipe produit, s'est opposé à la création d'une fonctionnalité capable de surveiller les utilisateurs.",
+      "Il écrit être las de lire des contrats de licence et des politiques de confidentialité, et de refuser sans cesse des demandes d'autorisation. Selon lui, son téléphone ne lui permet de désactiver ses fonctions d'IA que s'il déclare vivre dans un autre pays."
+     ],
+     "problems": [],
+     "source": "94d1aa1887c2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50894248",
+   "id": 50894248,
+   "image": "https://ethanmarcotte.com/opengraph/no-home-ca1c02374d9c47bb5475721f4446a1b7.png",
+   "score": 388,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Ethan Marcotte describes finding a microphone prompt in his design app",
+    "links": [
+     {
+      "text": "macOS",
+      "title": "MacOS",
+      "url": "https://en.wikipedia.org/wiki/MacOS"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, web designer Ethan Marcotte describes how a pop-up window in his design application showed an active microphone icon while he worked on a client's website.",
+     "He says he first tried to work out how the window appeared. He then grew alarmed about where any audio might be stored, who could access it and whether it might train AI models. After a walk, he found the app was not recording. Clicking the icon brought up the permission request from macOS, Apple's computer operating system, which he refused.",
+     "Marcotte argues that every product feature reflects an organization's priorities. He asks whether anyone on the product team objected to building a feature that could surveil users.",
+     "He writes that he is tired of reading license agreements and privacy policies and refusing constant permission requests. He says his phone lets him opt out of its AI features only if he claims to live in another country."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797272113,
+   "title": "No home",
+   "topics": [
+    "programming",
+    "security"
+   ],
+   "url": "https://ethanmarcotte.com/wrote/no-home/"
+  },
+  "50894420": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "ilamont",
+   "comments": 167,
+   "discussion": {
+    "additions": [
+     "A commenter who says they spent 15 years working in social sciences says fraud there is rare, and that most problems come from noisy data and weak statistics.",
+     "A commenter who says they are a semiretired academic describes AI agents that wrote papers on their own. The results were narrow at first, but one project on the philosophy of language produced results the commenter found interesting. The commenter says the project lacked citations to earlier work, which the AI later compiled."
+    ],
+    "comment_count": 167,
+    "comments_read": 124,
+    "disagreement": "Several commenters push back on the tweet's tone and sweeping claims. They say fraud and replication failures happen across all fields, and that humanities scholars already criticize their own work.",
+    "links": [
+     {
+      "label": "AI-written philosophy of language project described by a commenter",
+      "url": "https://tkgally.github.io/ai-semantics/"
+     },
+     {
+      "label": "Wikipedia article on the replication crisis",
+      "url": "https://en.wikipedia.org/wiki/Replication_crisis"
+     }
+    ],
+    "main_view": "Most commenters doubt AI will fix the humanities and social sciences soon. Many say these fields lack the formal rules that let machines check math proofs, so AI critiques would be weak or easy to dispute.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé quinze ans en sciences sociales, affirme que la fraude y est rare. Selon lui, la plupart des problèmes viennent de données bruitées et de statistiques fragiles.",
+      "Un commentateur, qui se présente comme un universitaire en semi-retraite, décrit des agents d'IA qui ont rédigé des articles de manière autonome. Les résultats étaient d'abord limités. Mais un projet en philosophie du langage a donné des résultats que le commentateur a jugés intéressants. Selon lui, le projet ne citait pas les travaux antérieurs, que l'IA a ensuite rassemblés."
+     ],
+     "disagreement": "Plusieurs commentateurs contestent le ton du tweet et ses affirmations générales. Ils rappellent que la fraude et les échecs de réplication touchent toutes les disciplines. Selon eux, les chercheurs en sciences humaines critiquent déjà leurs propres travaux.",
+     "links": [
+      {
+       "label": "Projet de philosophie du langage rédigé par une IA, décrit par un commentateur",
+       "url": "https://tkgally.github.io/ai-semantics/"
+      },
+      {
+       "label": "Article de Wikipédia sur la crise de la reproductibilité",
+       "url": "https://en.wikipedia.org/wiki/Replication_crisis"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que l'IA puisse bientôt remédier aux faiblesses des sciences humaines et sociales. Beaucoup estiment que ces disciplines n'ont pas les règles formelles qui permettent aux machines de vérifier des démonstrations mathématiques. Selon eux, les critiques produites par l'IA y seraient donc fragiles ou faciles à contester.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "75db48fab1bc",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Selon Paul Graham, l'IA va passer au crible les sciences humaines et sociales",
+     "links": [
+      {
+       "text": "Y Combinator",
+       "title": "Y Combinator",
+       "url": "https://fr.wikipedia.org/wiki/Y_Combinator"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un message publié sur X, Paul Graham, cofondateur de l'investisseur en startups Y Combinator, affirme que l'intelligence artificielle examinera bientôt les articles universitaires en sciences humaines et sociales.",
+      "Selon lui, la mise au jour de faux articles scientifiques « n'est qu'un début ». Il estime que la seule chose qui a protégé jusqu'ici les articles de ces disciplines, c'est que personne ne les lit, et que cela « est sur le point de changer ».",
+      "Le message, daté du 14 décembre 2026, ne donne ni exemple ni preuve. Il ne cite aucun article, aucun outil d'IA ni aucun chercheur en particulier."
+     ],
+     "problems": [],
+     "source": "a5871edc6c0b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50894420",
+   "id": 50894420,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/paulg/status/2132515722815316160",
+   "score": 147,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Paul Graham says AI will scrutinize humanities and social science papers",
+    "links": [
+     {
+      "text": "Y Combinator",
+      "title": "Y Combinator",
+      "url": "https://en.wikipedia.org/wiki/Y_Combinator"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on X, Paul Graham, co-founder of the startup investor Y Combinator, argues that artificial intelligence will soon examine academic papers in the humanities and social sciences.",
+     "Graham writes that uncovering bogus science papers \"is just the beginning.\" He says the only thing that has protected papers in those fields so far is that no one reads them, and that \"is about to change.\"",
+     "The post, dated December 14, 2026, gives no examples or evidence. It does not name specific papers, AI tools or researchers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797272733,
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://twitter.com/paulg/status/2132515722815316160"
+  },
+  "50894458": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "tech234a",
+   "comments": 88,
+   "discussion": {
+    "additions": [
+     "The site's operator says Arm contacted them, held calls, and resolved the matter through its legal team. The operator thanks the person inside Arm who pushed for the fix.",
+     "A commenter who says they checked the Wayback Machine, an archive of old web pages, reports a change. The landing page gained copyright wording and a note that the site is a community resource.",
+     "Commenters debate whether the site's content is copyrighted. Trademark is a brand name protection. Copyright covers written text. A commenter notes that much of the site is reformatted documentation."
+    ],
+    "comment_count": 88,
+    "comments_read": 60,
+    "disagreement": "Several commenters say the outcome still shows that a company can demand permission before an informational site may stay up. One commenter says the path to the deal was pathetic and damaged Arm's reputation.",
+    "links": [
+     {
+      "label": "The Register report on Arm taking domain names from experts in 2023",
+      "url": "https://www.theregister.com/software/2023/08/31/arm-wrestles-experts-domains-away-citing-trademark-issues/701141"
+     },
+     {
+      "label": "Earlier Hacker News thread on the site being discontinued",
+      "url": "https://news.ycombinator.com/item?id=50617499"
+     }
+    ],
+    "main_view": "Most commenters are glad Arm agreed to let the ARM assembly reference site stay online. Many read the outcome as a win for the community, while still criticizing how the takedown began.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "L'exploitant du site dit qu'Arm l'a contacté, a organisé des appels et a réglé l'affaire par l'intermédiaire de son service juridique. Il remercie la personne qui, chez Arm, a œuvré pour cette solution.",
+      "Un commentateur dit avoir consulté la Wayback Machine, une archive d'anciennes pages web, et signale un changement. La page d'accueil comporte désormais une mention de droit d'auteur et une note présentant le site comme une ressource communautaire.",
+      "Les commentateurs se demandent si le contenu du site est protégé par le droit d'auteur. Le droit des marques protège un nom commercial. Le droit d'auteur couvre les textes écrits. Un commentateur fait remarquer qu'une grande partie du site reprend une documentation remise en forme."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que l'issue montre tout de même qu'une entreprise peut exiger une autorisation pour qu'un site d'information reste en ligne. Un commentateur juge lamentable le chemin qui a mené à l'accord et estime qu'il a nui à la réputation d'Arm.",
+     "links": [
+      {
+       "label": "Article de The Register sur la saisie par Arm de noms de domaine appartenant à des experts en 2023",
+       "url": "https://www.theregister.com/software/2023/08/31/arm-wrestles-experts-domains-away-citing-trademark-issues/701141"
+      },
+      {
+       "label": "Précédente discussion sur Hacker News à propos de la fermeture du site",
+       "url": "https://news.ycombinator.com/item?id=50617499"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se félicitent qu'Arm ait accepté de laisser en ligne le site de référence sur l'assembleur ARM. Beaucoup y voient une victoire pour la communauté, tout en critiquant la façon dont le retrait a commencé.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "31b18dc8d800",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Arm autorise un développeur à garder en ligne son site de documentation menacé de retrait",
+     "links": [
+      {
+       "text": "Armv8-A",
+       "title": "Architecture ARM",
+       "url": "https://fr.wikipedia.org/wiki/Architecture_ARM"
+      },
+      {
+       "text": "WebAssembly",
+       "title": "WebAssembly",
+       "url": "https://fr.wikipedia.org/wiki/WebAssembly"
+      },
+      {
+       "text": "registre système",
+       "title": "Registre de processeur",
+       "url": "https://fr.wikipedia.org/wiki/Registre_de_processeur"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Jon Palmisc, qui gère un site communautaire de documentation des instructions des processeurs Arm, affirme qu'Arm l'a autorisé à maintenir le site en ligne. Le site avait reçu une demande de retrait.",
+      "Dans une note publiée sur le site, il écrit que la forte mobilisation de la communauté l'a aidé à joindre « les bonnes personnes chez Arm ». Il a remercié ses soutiens et assuré que le site « est là pour durer ».",
+      "Le site documente les architectures Armv8-A et Armv9-A, qui définissent le fonctionnement de nombreuses puces de téléphones et d'ordinateurs portables. Il renvoie à la documentation d'origine d'Arm. Un champ de recherche permet d'accéder à n'importe quelle instruction ou registre système, un petit emplacement de stockage qui contrôle les réglages du processeur.",
+      "La recherche repose sur WebAssembly, une technique qui permet d'exécuter du code compilé rapide dans un navigateur. Le site prévient qu'elle ne fonctionne pas lorsque WebAssembly est désactivé, par exemple avec le mode Isolement d'Apple."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "3627a40e30b9",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50894458",
+   "id": 50894458,
+   "score": 758,
+   "summary": {
+    "article_type": "news",
+    "headline": "Arm lets developer keep running community documentation site after takedown notice",
+    "links": [
+     {
+      "text": "Armv8-A",
+      "title": "ARM architecture family",
+      "url": "https://en.wikipedia.org/wiki/ARM_architecture_family"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "system register",
+      "title": "Processor register",
+      "url": "https://en.wikipedia.org/wiki/Processor_register"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Jon Palmisc, who runs a community website documenting Arm processor instructions, says Arm has given him permission to keep the site online after it had received a takedown notice.",
+     "In a note on the site, he writes that a large community response to the notice helped him reach \"the right people at Arm.\" He thanked supporters and said the site \"is here to stay.\"",
+     "The site documents the Armv8-A and Armv9-A architectures, the designs that define how many phone and laptop chips work. It links to Arm's original documentation. A search field lets users jump to any instruction or system register, a small storage slot that controls processor settings.",
+     "The search runs on WebAssembly, a way to run fast compiled code inside a browser. The site warns that it does not work when WebAssembly is disabled, for example in Apple's Lockdown Mode."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797272929,
+   "title": "Permission received from Arm to keep running this site",
+   "topics": [
+    "programming",
+    "policy"
+   ],
+   "url": "https://arm.jonpalmisc.com/?date=20261214"
+  },
+  "50894740": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "nwienert",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "The developer says the project is self-funded and that most of the code is not yet open source. He says he has released the core rendering engine as open source.",
+     "The developer says the iOS framework layer is about 605,000 lines of Swift. He says a further 600,000 lines cover rendering, and that the paper's figure was poorly worded and will be corrected.",
+     "A commenter who says they work on the project explains that the team moved the rendering layers to C++ and then spent weeks recovering lost speed. Some parts of the app still took seconds to respond before tuning."
+    ],
+    "comment_count": 29,
+    "comments_read": 28,
+    "disagreement": "Several commenters question the cost and openness of the project, saying a pricing page with only pay-as-you-go and enterprise options hides too much. One commenter says the code size figures in the paper look too small, which casts doubt on other claims.",
+    "links": [
+     {
+      "label": "Engine behind the project, which the developer says open sources about 500,000 lines of C++",
+      "url": "https://onestack.dev"
+     },
+     {
+      "label": "Vinix, an open source operating system that one commenter says does this for free",
+      "url": "https://github.com/vinixorg/vinix"
+     }
+    ],
+    "main_view": "Most commenters are impressed that one developer built a fast, lightweight stand-in for iOS and Android that agents and developers can use for testing. Several praise the speed, though one found the homepage demo laggy.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Le développeur dit financer seul le projet et précise que la majeure partie du code n'est pas encore en open source. Il affirme avoir publié en open source le moteur de rendu principal.",
+      "Le développeur dit que la couche correspondant au framework d'iOS compte environ 605 000 lignes de Swift. Selon lui, 600 000 lignes supplémentaires concernent le rendu. Il explique que le chiffre de l'article était mal formulé et sera corrigé.",
+      "Un commentateur qui dit travailler sur le projet explique que l'équipe a réécrit les couches de rendu en C++. Elle a ensuite passé des semaines à retrouver la vitesse perdue. Avant ces réglages, certaines parties de l'application mettaient encore plusieurs secondes à répondre."
+     ],
+     "disagreement": "Plusieurs commentateurs s'interrogent sur le coût et l'ouverture du projet. Selon eux, une page de tarifs limitée au paiement à l'usage et à une offre entreprise en dit trop peu. Un commentateur juge trop faibles les chiffres sur la taille du code cités dans l'article scientifique, ce qui jette selon lui le doute sur d'autres affirmations.",
+     "links": [
+      {
+       "label": "Le moteur du projet, qui publie en open source environ 500 000 lignes de C++, selon le développeur",
+       "url": "https://onestack.dev"
+      },
+      {
+       "label": "Vinix, un système d'exploitation open source qui fait la même chose gratuitement, selon un commentateur",
+       "url": "https://github.com/vinixorg/vinix"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le travail d'un développeur seul, qui a conçu un substitut rapide et léger à iOS et Android. Agents et développeurs peuvent s'en servir pour leurs tests. Plusieurs louent sa rapidité, même si l'un d'eux a trouvé la démonstration de la page d'accueil saccadée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a619d87ea96c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le simulateur Peach fait tourner des applications iPhone et Android sur d'autres plateformes",
+     "links": [
+      {
+       "text": "WebAssembly",
+       "title": "WebAssembly",
+       "url": "https://fr.wikipedia.org/wiki/WebAssembly"
+      },
+      {
+       "text": "React Native",
+       "title": "React Native",
+       "url": "https://fr.wikipedia.org/wiki/React_Native"
+      },
+      {
+       "text": "Swift",
+       "title": "Swift (langage d'Apple)",
+       "url": "https://fr.wikipedia.org/wiki/Swift_(langage_d'Apple)"
+      },
+      {
+       "text": "TypeScript",
+       "title": "TypeScript",
+       "url": "https://fr.wikipedia.org/wiki/TypeScript"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les créateurs de Peach, un simulateur d'applications iPhone et Android, ont publié un article qui explique son fonctionnement. Il exécute des applications non modifiées en reconstruisant de zéro les frameworks d'applications d'Apple et de Google.",
+      "Peach compile le code source d'une application avec ses propres versions de plus de 130 frameworks, les bibliothèques de code dont se servent les applications pour afficher les écrans et gérer les saisies. Il fonctionne nativement sur macOS, Linux et iOS. Il tourne aussi dans les navigateurs grâce à WebAssembly, un format qui permet d'exécuter des programmes compilés dans des pages web. Selon l'équipe, 305 écrans issus de 68 applications, dont Telegram, Signal et Firefox, diffèrent chacun d'iOS 27 sur moins de 1 % des pixels.",
+      "Le projet a débuté en mars 2026 sous la forme d'un simulateur écrit en TypeScript pour React Native, une boîte à outils qui permet de créer des applications mobiles en JavaScript. Il compte aujourd'hui environ 660 000 lignes de Swift, le langage de programmation d'applications d'Apple. S'y ajoutent de grandes quantités de C++ et de TypeScript.",
+      "Selon l'article, des agents de programmation, des programmes d'intelligence artificielle qui écrivent des logiciels, ont rédigé la plus grande partie de Peach. La prise en charge des applications Android fondées sur l'ancien système Android View ne fonctionne pas encore."
+     ],
+     "problems": [],
+     "source": "be9800a57fc8",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50894740",
+   "id": 50894740,
+   "image": "https://peachsim.com/og-peach.png",
+   "score": 188,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Peach simulator runs unmodified iPhone and Android apps on other platforms",
+    "links": [
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "React Native",
+      "title": "React Native",
+      "url": "https://en.wikipedia.org/wiki/React_Native"
+     },
+     {
+      "text": "Swift",
+      "title": "Swift (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
+     },
+     {
+      "text": "TypeScript",
+      "title": "TypeScript",
+      "url": "https://en.wikipedia.org/wiki/TypeScript"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The makers of Peach, a simulator for iPhone and Android apps, have published a paper describing how it runs unmodified apps by rebuilding Apple's and Google's app frameworks from scratch.",
+     "Peach compiles an app's source code against its own versions of more than 130 frameworks, the code libraries apps use to draw screens and handle input. It runs natively on macOS, Linux and iOS, and in browsers through WebAssembly, a format that lets compiled programs run inside web pages. The team says 305 screens from 68 apps, including Telegram, Signal and Firefox, each differ from iOS 27 in under 1% of pixels.",
+     "The project began in March 2026 as a TypeScript simulator for React Native, a toolkit for building mobile apps with JavaScript. It now includes about 660,000 lines of Swift, Apple's app programming language, plus large amounts of C++ and TypeScript.",
+     "According to the paper, coding agents, AI programs that write software, wrote most of Peach. Support for Android apps built on the older Android View system is not yet working."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797273956,
+   "title": "Simulating iOS and Android",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://peachsim.com/why"
+  },
+  "50895017": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "amima",
+   "comments": 1108,
+   "discussion": {
+    "additions": [
+     "Skydive is a computer-control tool from OpenAI. It sees a live video feed of the screen and can click, type and move between apps.",
+     "A commenter who says they tested it reports it finished a calendar search faster than they could do it by hand.",
+     "One commenter says the Skydive help page states that the app does not keep video or audio data, but another says the wording is unclear."
+    ],
+    "comment_count": 1108,
+    "comments_read": 169,
+    "disagreement": "Several commenters argue the privacy cost is too high, since the tool watches the full screen by video and sends it to a company's servers. Others reply that most users will accept that trade for convenience.",
+    "links": [
+     {
+      "label": "OpenAI announcement of Skydive",
+      "url": "https://openai.com/index/meet-skydive/"
+     },
+     {
+      "label": "OpenAI help page on data use, cited in the thread",
+      "url": "https://help.openai.com/articles/20001745"
+     }
+    ],
+    "main_view": "Most commenters say the demo looks impressive and fast, but doubt that people will want to run their whole computer by voice. Many say typing, mouse use and reading are still better for most work.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Skydive est un outil de pilotage d'ordinateur conçu par OpenAI. Il voit l'écran en vidéo en direct et peut cliquer, saisir du texte et passer d'une application à l'autre.",
+      "Un commentateur qui dit l'avoir testé affirme que l'outil a terminé une recherche dans un agenda plus vite qu'il n'aurait pu le faire lui-même.",
+      "Un commentateur affirme que la page d'aide de Skydive indique que l'application ne conserve ni les données vidéo ni les données audio. Un autre juge la formulation ambiguë."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent le coût pour la vie privée trop élevé, car l'outil filme tout l'écran et envoie ces images aux serveurs d'une entreprise. D'autres répondent que la plupart des utilisateurs accepteront ce compromis en échange de la commodité.",
+     "links": [
+      {
+       "label": "Annonce de Skydive par OpenAI",
+       "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+       "label": "Page d'aide d'OpenAI sur l'utilisation des données, citée dans la discussion",
+       "url": "https://help.openai.com/articles/20001745"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent la démonstration rapide et réussie. Ils doutent toutefois que les utilisateurs veuillent piloter tout leur ordinateur à la voix. Beaucoup estiment que le clavier, la souris et la lecture restent plus efficaces pour la plupart des tâches.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d2d48bc66b1c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "OpenAI lance Skydive, qui permet à ChatGPT de piloter plus vite un Mac",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenAI a lancé Skydive, une fonction de son application ChatGPT pour ordinateur sous macOS. Elle pilote l'ordinateur de l'utilisateur à partir d'instructions dictées ou tapées. Selon l'entreprise, elle est plus de dix fois plus rapide que l'actuelle fonction de contrôle de l'ordinateur de ChatGPT.",
+      "Skydive voit l'écran, clique, tape du texte et passe d'une application à l'autre. L'utilisateur suit l'opération et peut l'interrompre. Skydive peut aussi dessiner des annotations et des flèches par-dessus l'écran, par exemple pour montrer où cliquer dans un logiciel de retouche photo.",
+      "Les versions précédentes prenaient une capture d'écran après chaque action. Skydive transmet plutôt au modèle une vidéo en direct du bureau, selon OpenAI. Sur OSWorld 2.1, un banc d'essai de tâches sur logiciels de bureau, il a mis environ 2 minutes par tâche au lieu de 11, avec une précision comparable.",
+      "L'entreprise affirme ne pas conserver les images de l'écran ni le son. Skydive est accessible aux abonnés Pro hors de l'Espace économique européen, du Royaume-Uni et de la Suisse, et aux abonnés Business Premium dans le monde entier."
+     ],
+     "problems": [],
+     "source": "7f63baba982e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50895017",
+   "id": 50895017,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "score": 1268,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenAI releases Skydive, a faster way for ChatGPT to operate a Mac",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI has released Skydive, a feature in its ChatGPT desktop app for macOS that controls a user's computer from spoken or typed instructions. The company says it works more than 10 times faster than ChatGPT's existing computer use feature.",
+     "Skydive sees the screen, clicks, types and moves between apps while the user watches and can interrupt. It can also draw notes and arrows on top of the screen, for example to show where to click in a photo editor.",
+     "Older versions took a screenshot after each action. Skydive instead streams live video of the desktop to the model, OpenAI says. On OSWorld 2.1, a benchmark of desktop software tasks, it took about 2 minutes per task instead of 11, with similar accuracy.",
+     "The company says it does not store screen images or audio. Skydive is available to Pro users outside the European Economic Area, Britain and Switzerland, and to Business Premium users worldwide."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797274964,
+   "title": "Skydive",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://openai.com/index/meet-skydive/"
+  },
+  "50895210": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "MrLokans",
+   "comments": 81,
+   "discussion": {
+    "additions": [
+     "One commenter says a reported OpenRouter leak put zero-data-retention sessions on public forums, after a compromised inference provider in China was involved.",
+     "A commenter who says they built a sandbox tool warns that a password manager's tool access can let other programs on the same machine gain its permissions.",
+     "A commenter notes that a global git hook may not reach an agent that rewrites history, so signed commits are needed to block pushes."
+    ],
+    "comment_count": 81,
+    "comments_read": 62,
+    "disagreement": "Some commenters say the fix is not limiting what agents can see but avoiding discount routers and untrusted providers altogether. One commenter argues that assuming everything is leaked is a fatalistic stance that does not work in a business setting.",
+    "links": [
+     {
+      "label": "Dragos post on AI supply chain security and canary tokens, cited as related research on LLM routers",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+     },
+     {
+      "label": "Docker Sandboxes documentation, which hides API keys from agents using a proxy",
+      "url": "https://docs.docker.com/ai/sandboxes/"
+     },
+     {
+      "label": "Blog post examining what data coding agents send and to where",
+      "url": "https://chasersystems.com/blog/what-data-do-coding-agents-send-and-where-to/"
+     }
+    ],
+    "main_view": "Most commenters say the real lesson is that anything sent to a third-party LLM provider or router may be exposed, so keys and secrets should stay out of agent reach. Several argue for running agents in sandboxes or virtual machines and for using local models where possible.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur évoque une fuite signalée chez OpenRouter. Selon lui, des sessions censées ne conserver aucune donnée se sont retrouvées sur des forums publics, après l'implication d'un fournisseur d'inférence compromis en Chine.",
+      "Un commentateur, qui dit avoir conçu un outil de bac à sable, met en garde. Selon lui, l'accès aux outils d'un gestionnaire de mots de passe peut permettre à d'autres programmes de la même machine d'obtenir ses autorisations.",
+      "Un commentateur note qu'un hook git global peut ne pas s'appliquer à un agent qui réécrit l'historique. Des commits signés sont alors nécessaires pour bloquer les envois."
+     ],
+     "disagreement": "Certains commentateurs jugent que la solution n'est pas de limiter ce que voient les agents. Selon eux, il faut plutôt éviter complètement les routeurs à bas prix et les fournisseurs non fiables. Un commentateur affirme que partir du principe que tout fuit relève du fatalisme et ne tient pas en entreprise.",
+     "links": [
+      {
+       "label": "Article de Dragos sur la sécurité de la chaîne d'approvisionnement de l'IA et les jetons sentinelles, cité comme recherche liée sur les routeurs de LLM",
+       "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+      },
+      {
+       "label": "Documentation de Docker Sandboxes, qui cache les clés d'API aux agents grâce à un proxy",
+       "url": "https://docs.docker.com/ai/sandboxes/"
+      },
+      {
+       "label": "Article de blog qui examine quelles données les agents de programmation envoient, et vers où",
+       "url": "https://chasersystems.com/blog/what-data-do-coding-agents-send-and-where-to/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la vraie leçon est ailleurs. Tout ce qui est envoyé à un fournisseur ou à un routeur de LLM tiers peut être exposé. Les clés et les secrets doivent donc rester hors de portée des agents. Plusieurs plaident pour faire tourner les agents dans des bacs à sable ou des machines virtuelles, et pour utiliser des modèles locaux quand c'est possible.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3da62b5e9fe4",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur sécurise son ordinateur après le vol d'une clé OpenAI facturé 40 dollars",
+     "links": [
+      {
+       "text": "clé d'API",
+       "title": "API key",
+       "url": "https://en.wikipedia.org/wiki/API_key"
+      },
+      {
+       "text": "1Password",
+       "title": "1Password",
+       "url": "https://fr.wikipedia.org/wiki/1Password"
+      },
+      {
+       "text": "bac à sable",
+       "title": "Sandbox (sécurité informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Sandbox_(s%C3%A9curit%C3%A9_informatique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur raconte comment le vol d'une clé d'API OpenAI, un code qui donne un accès payant aux modèles d'IA, lui a valu une facture de 40 dollars.",
+      "Il soupçonne un modèle DeepSeek, utilisé via un agent de programmation IA, d'avoir lu un fichier de configuration contenant la clé en clair. La requête est passée par un routeur de LLM, un service qui relaie une seule clé vers de nombreux fournisseurs de modèles. Il dit ne pas pouvoir prouver ce chemin. Environ un mois plus tard, quelqu'un a utilisé la clé pour ses propres travaux. Le support d'OpenAI a confirmé la fuite mais a refusé de le rembourser.",
+      "Il reconnaît avoir fait tourner des agents disposant d'un accès presque total à sa machine et avoir installé des logiciels sans les vérifier. Il a ensuite révoqué ses clés, fixé des plafonds de dépenses stricts et transféré tous ses secrets dans le gestionnaire de mots de passe 1Password.",
+      "Il a aussi confiné un agent dans un bac à sable, un espace isolé qui limite ce à quoi un logiciel peut accéder. Il attend sept jours avant d'installer tout nouveau paquet et analyse son code à la recherche de secrets avant chaque commit."
+     ],
+     "problems": [],
+     "source": "33f911d9dc25",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50895210",
+   "id": 50895210,
+   "image": "https://mrlokans.work/og/towards-a-more-secure-local-environment.png",
+   "score": 247,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer hardens his laptop after leaked OpenAI key costs him $40",
+    "links": [
+     {
+      "text": "API key",
+      "title": "API key",
+      "url": "https://en.wikipedia.org/wiki/API_key"
+     },
+     {
+      "text": "1Password",
+      "title": "1Password",
+      "url": "https://en.wikipedia.org/wiki/1Password"
+     },
+     {
+      "text": "sandbox",
+      "title": "Sandbox (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer describes how a stolen OpenAI API key, a code that grants paid access to AI models, left him with a $40 bill.",
+     "He suspects a DeepSeek model, running through an AI coding agent, read a configuration file holding the key in plain text. The request passed through an LLM router, a service that forwards one key to many model providers. He says he cannot prove this path. About a month later, someone used the key for their own work. OpenAI support confirmed the leak but refused a refund.",
+     "He admits running agents with near-total access to his machine and installing unchecked software. He then revoked keys, set hard spending limits and moved all secrets into the password manager 1Password.",
+     "He also confined one agent to a sandbox, an isolated space limiting what software can touch. He delays new package installs by seven days and scans code for secrets before each commit."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797275690,
+   "title": "I got hacked and now treat local security with more care",
+   "topics": [
+    "security",
+    "ai"
+   ],
+   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
+  },
+  "50895419": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "steveklabnik",
+   "comments": 91,
+   "discussion": {
+    "additions": [
+     "A commenter who says their company uses an AI review bot reports that it flags intentional behavior changes as bugs, which they see as a useful prompt for human review.",
+     "A commenter who says they track their work reports that they rejected 15-20 percent of AI-written pull requests early on, and under 1 percent now.",
+     "A commenter who says they work on a team using AI reports that a human caught duplicate functionality that AI reviewers missed."
+    ],
+    "comment_count": 91,
+    "comments_read": 45,
+    "disagreement": "Some commenters say that requiring human-written comments or reviews slows teams down and that firms which skip heavy review may win on speed. One commenter says in some industries moving fast with AI is required for survival, while others call that fear-driven thinking.",
+    "links": [
+     {
+      "label": "Oxide's original RFD (internal design document) on the topic, as cited by a commenter",
+      "url": "https://rfd.shared.oxide.computer/rfd/0576"
+     },
+     {
+      "label": "Oxide blog post on validating a test implementation of a data structure",
+      "url": "https://oxide.computer/blog/iddqd-unsafe#validating-iddqd"
+     },
+     {
+      "label": "Anthropic blog post on automated code review, cited as inspiration",
+      "url": "https://claude.dev/blog/solving-code-review-at-anthropic/"
+     }
+    ],
+    "main_view": "Most commenters say AI-written code is hard to review and often full of clutter, such as bloated tests and stale comments. Several argue that human review should move up to specs and interfaces rather than line-by-line code.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, dont l'entreprise utilise selon lui un robot de relecture fondé sur l'IA, rapporte que cet outil signale comme des bugs des changements de comportement voulus. Il y voit une incitation utile à une relecture humaine.",
+      "Un commentateur, qui dit suivre son activité, rapporte avoir rejeté au début 15 à 20 % des pull requests écrites par l'IA, contre moins de 1 % aujourd'hui.",
+      "Un commentateur, qui dit travailler dans une équipe utilisant l'IA, rapporte qu'un humain a repéré une fonctionnalité en double que les relecteurs IA avaient laissée passer."
+     ],
+     "disagreement": "Certains commentateurs affirment qu'exiger des commentaires ou des relectures rédigés par des humains ralentit les équipes. Les entreprises qui se passent d'une relecture poussée pourraient selon eux l'emporter sur la vitesse. Un commentateur dit que, dans certains secteurs, aller vite grâce à l'IA est une question de survie. D'autres y voient un raisonnement dicté par la peur.",
+     "links": [
+      {
+       "label": "Le RFD initial d'Oxide (document de conception interne) sur le sujet, cité par un commentateur",
+       "url": "https://rfd.shared.oxide.computer/rfd/0576"
+      },
+      {
+       "label": "Billet de blog d'Oxide sur la validation d'une implémentation de test d'une structure de données",
+       "url": "https://oxide.computer/blog/iddqd-unsafe#validating-iddqd"
+      },
+      {
+       "label": "Billet de blog d'Anthropic sur la relecture automatisée de code, cité comme source d'inspiration",
+       "url": "https://claude.dev/blog/solving-code-review-at-anthropic/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent le code écrit par l'IA difficile à relire. Selon eux, il est souvent encombré, avec des tests trop lourds et des commentaires périmés. Plusieurs estiment que la relecture humaine devrait remonter aux spécifications et aux interfaces, plutôt que porter sur le code ligne par ligne.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "482a9e2aeb10",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Oxide fixe des règles pour relire le travail de ses ingénieurs face à l'IA",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Oxide Computer Company a publié un document de conception interne qui précise comment ses ingénieurs doivent relire le travail des uns et des autres. Il s'attarde sur le code écrit avec l'aide de grands modèles de langage (LLM), les systèmes d'IA qui font fonctionner les chatbots.",
+      "Ce document, appelé RFD, affirme que la relecture de son propre travail est la plus importante. Les ingénieurs peuvent utiliser des LLM pour vérifier leur travail. Mais aucun code ne peut être soumis à relecture sans avoir été lu par un humain.",
+      "Les relecteurs peuvent aussi utiliser des LLM, selon l'entreprise. Ils doivent toutefois vérifier tout ce qu'ils relèvent et le reformuler avec leurs propres mots. Copier les commentaires d'un LLM est qualifié de « contre-modèle évident ». Les commentaires dans le code ne doivent pas non plus être rédigés par des LLM.",
+      "Le document désigne la complexité comme le principal ennemi du génie logiciel. Il prévient que les LLM n'ont souvent aucune incitation à la réduire, et que les systèmes doivent rester compréhensibles pour les humains. La plupart des relectures chez Oxide se font de manière asynchrone. Les schémas électroniques sont toutefois encore examinés lors de présentations en direct."
+     ],
+     "problems": [],
+     "source": "955c083401c5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50895419",
+   "id": 50895419,
+   "score": 304,
+   "summary": {
+    "article_type": "other",
+    "headline": "Oxide sets out rules for reviewing work in the age of AI",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Oxide Computer Company has published an internal design document setting out how its engineers should review one another's work. It pays particular attention to code written with help from large language models (LLMs), the AI systems behind chatbots.",
+     "The document, called an RFD, says self-review is the most important review. Engineers may use LLMs to check their own work, but no code can be submitted for review that no human has read.",
+     "Reviewers may also use LLMs, the company says, but must verify any findings and rephrase them in their own words. Pasting an LLM's comments is called \"a clear anti-pattern\". Comments in code should not be written by LLMs either.",
+     "The document names complexity as the main enemy of software engineering. It warns that LLMs are often not incentivized to reduce complexity, and that systems must stay understandable to humans. Most reviews at Oxide happen asynchronously, but hardware schematics are still reviewed in live walkthroughs."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797276333,
+   "title": "Technical Review at Oxide",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://rfd.shared.oxide.computer/rfd/0801"
+  },
+  "50896804": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "daRealDodo",
+   "comments": 78,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a similar keystroke tool in the early 2000s says typing gaps between key pairs are a strong signal.",
+     "A commenter says that an earlier 2011 study showed a phone lying on a desk could recover typed words from its accelerometer.",
+     "A commenter says Apple's analytics data is stored locally and can be viewed in the Console app, and that it is anonymized."
+    ],
+    "comment_count": 78,
+    "comments_read": 57,
+    "disagreement": "One commenter argues that Apple's permission prompts have grown too alarming, and that developers who never misuse the sensor get hurt by scary warnings. Another says the sensor exists for useful features like motion cues, so it should not be locked down.",
+    "links": [
+     {
+      "label": "Original paper this story is based on",
+      "url": "https://arxiv.org/abs/2609.21569"
+     },
+     {
+      "label": "2011 study on phone accelerometers recovering typed words",
+      "url": "https://dl.acm.org/doi/10.1145/2046707.2046771"
+     },
+     {
+      "label": "Earlier project that reads keystrokes by microphone sound",
+      "url": "https://github.com/shoyo/acoustic-keylogger"
+     }
+    ],
+    "main_view": "Most commenters say the attack works. They say a MacBook's built-in motion sensor can pick up keystroke vibrations and, with enough data, guess what was typed. Many point out that the sensor needs no permission prompt, unlike the microphone.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir conçu un outil similaire d'analyse des frappes au début des années 2000, affirme que l'intervalle entre deux touches successives constitue un indice fiable.",
+      "Un commentateur rappelle qu'une étude de 2011 avait montré qu'un téléphone posé sur un bureau pouvait reconstituer des mots tapés grâce à son accéléromètre.",
+      "Un commentateur affirme que les données d'analyse d'Apple sont stockées sur l'appareil, consultables dans l'application Console, et anonymisées."
+     ],
+     "disagreement": "Un commentateur juge que les demandes d'autorisation d'Apple sont devenues trop alarmantes. Selon lui, les développeurs qui n'utilisent jamais le capteur à mauvais escient pâtissent de ces avertissements anxiogènes. Un autre affirme que le capteur sert à des fonctions utiles, comme la détection des mouvements, et qu'il ne faut donc pas en verrouiller l'accès.",
+     "links": [
+      {
+       "label": "Article scientifique à l'origine de cette information",
+       "url": "https://arxiv.org/abs/2609.21569"
+      },
+      {
+       "label": "Étude de 2011 sur la reconstitution de mots tapés par l'accéléromètre d'un téléphone",
+       "url": "https://dl.acm.org/doi/10.1145/2046707.2046771"
+      },
+      {
+       "label": "Projet antérieur qui identifie les frappes au clavier grâce au son capté par le micro",
+       "url": "https://github.com/shoyo/acoustic-keylogger"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'attaque fonctionne. Selon eux, le capteur de mouvement intégré d'un MacBook peut détecter les vibrations des frappes au clavier. Avec suffisamment de données, il permet de deviner le texte saisi. Beaucoup soulignent que ce capteur ne déclenche aucune demande d'autorisation, contrairement au micro.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1554511d39d6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un logiciel libre devine la frappe sur MacBook grâce aux capteurs de mouvement",
+     "links": [
+      {
+       "text": "accéléromètre",
+       "title": "Accéléromètre",
+       "url": "https://fr.wikipedia.org/wiki/Acc%C3%A9l%C3%A9rom%C3%A8tre"
+      },
+      {
+       "text": "gyroscope",
+       "title": "Gyroscope",
+       "url": "https://fr.wikipedia.org/wiki/Gyroscope"
+      },
+      {
+       "text": "réseau de neurones",
+       "title": "Réseau de neurones artificiels",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur nommé Kimi Kuc a publié keytremor, un logiciel libre qui devine ce qu'une personne tape sur un MacBook à partir des vibrations captées par ses capteurs de mouvement intégrés.",
+      "Les MacBook équipés de puces Apple Silicon contiennent un accéléromètre, qui mesure le mouvement, et un gyroscope, qui mesure la rotation. Sous macOS 26, n'importe quelle application peut les lire 800 fois par seconde sans demander d'autorisation, selon l'auteur. Chaque touche fait vibrer l'ordinateur d'une manière légèrement différente. Un petit réseau de neurones, un logiciel qui apprend à partir d'exemples, apprend à les distinguer.",
+      "Sur des sessions de frappe absentes de son entraînement, l'outil a retrouvé 87,9 % des caractères quand il savait à quel moment chaque touche était enfoncée, et 39 % à partir des seuls capteurs. Tous les tests ont porté sur une seule personne et un seul MacBook Air M5. Le modèle doit être entraîné sur la frappe de la personne visée.",
+      "Cette attaque a d'abord été décrite dans un article de recherche intitulé BRUTUS. Keytremor comprend aussi des défenses, comme la liste des programmes qui lisent le capteur et un brouilleur expérimental qui fait vibrer le moteur du trackpad."
+     ],
+     "problems": [],
+     "source": "675b3f78c553",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50896804",
+   "id": 50896804,
+   "image": "https://opengraph.githubassets.com/1/ds-kimi/keytremor",
+   "score": 259,
+   "summary": {
+    "article_type": "release",
+    "headline": "Open-source tool reads MacBook keystrokes from built-in motion sensors",
+    "links": [
+     {
+      "text": "accelerometer",
+      "title": "Accelerometer",
+      "url": "https://en.wikipedia.org/wiki/Accelerometer"
+     },
+     {
+      "text": "gyroscope",
+      "title": "Gyroscope",
+      "url": "https://en.wikipedia.org/wiki/Gyroscope"
+     },
+     {
+      "text": "neural network",
+      "title": "Neural network (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer named Kimi Kuc has published keytremor, open-source software that guesses what someone types on a MacBook from the vibrations picked up by its built-in motion sensors.",
+     "Apple Silicon MacBooks contain an accelerometer, which measures movement, and a gyroscope, which measures rotation. On macOS 26, any app can read them 800 times a second with no permission prompt, the author says. Each key shakes the laptop slightly differently, and a small neural network, software that learns patterns from examples, learns to tell them apart.",
+     "On typing sessions it had not trained on, the tool recovered 87.9% of characters when it knew when each key was pressed, and 39% from the sensors alone. All tests used one typist on one MacBook Air M5, and the model needs training on that person's typing.",
+     "The attack was first described in a research paper called BRUTUS. Keytremor also includes defenses, such as listing programs that read the sensor and an experimental jammer that buzzes the trackpad motor."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797281001,
+   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://github.com/ds-kimi/keytremor"
+  },
+  "50897197": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "LelouBil",
+   "comments": 43,
+   "discussion": {
+    "additions": [
+     "A commenter notes that the press release did not say where the attack came from or whether data was stolen. A later report says no data theft has been confirmed so far.",
+     "A commenter says France's military and railways have moved away from Microsoft products, though progress has been slow.",
+     "A commenter says Australia's government is advising agencies to take internal systems off the public internet."
+    ],
+    "comment_count": 43,
+    "comments_read": 25,
+    "disagreement": "One commenter argues that identity checks on bank customers, known as KYC (know your customer) rules, are essential for stopping money laundering and terror funding. The problem, this commenter says, is poor security, not the checks themselves.",
+    "links": [
+     {
+      "label": "Forbes article on crypto-related kidnappings and leaks in France",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/02/14/france-crypto-kidnappings-leaks-and-zero-convictions-fuel-the-crisis/"
+     },
+     {
+      "label": "Le Monde report on cyberattacks on three ministries without data theft",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
+     },
+     {
+      "label": "AP News report on France police and crypto kidnappings",
+      "url": "https://apnews.com/article/france-police-kidnapping-cryptocurrencies-hostages-technology-64af99f20d16ebdd08fe5e84ddd6bc64"
+     }
+    ],
+    "main_view": "Most commenters link the breach to a wave of kidnappings and robberies targeting wealthy crypto investors in France, and some blame Microsoft software. Several argue that government systems are weak in general.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur relève que le communiqué de presse ne précisait ni l'origine de l'attaque ni si des données avaient été volées. Un article publié ensuite indique qu'aucun vol de données n'a été confirmé à ce stade.",
+      "Un commentateur affirme que l'armée et les chemins de fer français ont abandonné les produits Microsoft, même si la transition a été lente.",
+      "Un commentateur indique que le gouvernement australien conseille aux administrations de retirer leurs systèmes internes de l'internet public."
+     ],
+     "disagreement": "Un commentateur juge indispensables les contrôles d'identité des clients des banques, appelés règles KYC (« know your customer », connaître son client), pour lutter contre le blanchiment d'argent et le financement du terrorisme. Selon lui, le problème vient d'une sécurité insuffisante, pas des contrôles eux-mêmes.",
+     "links": [
+      {
+       "label": "Article de Forbes sur les enlèvements et les fuites de données liés aux cryptomonnaies en France",
+       "url": "https://www.forbes.com/sites/digital-assets/2026/02/14/france-crypto-kidnappings-leaks-and-zero-convictions-fuel-the-crisis/"
+      },
+      {
+       "label": "Article du Monde sur des cyberattaques contre trois ministères, sans vol de données",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
+      },
+      {
+       "label": "Article d'AP News sur la police française et les enlèvements liés aux cryptomonnaies",
+       "url": "https://apnews.com/article/france-police-kidnapping-cryptocurrencies-hostages-technology-64af99f20d16ebdd08fe5e84ddd6bc64"
+      }
+     ],
+     "main_view": "La plupart des commentateurs relient cette intrusion à une vague d'enlèvements et de vols visant de riches investisseurs en cryptomonnaies en France. Certains mettent en cause les logiciels de Microsoft. Plusieurs estiment que les systèmes de l'État sont fragiles en général.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "63aa4bd0dd6d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des pirates s'introduisent dans les systèmes du Trésor via une faille d'un logiciel Microsoft",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un attaquant s'est introduit dans les systèmes informatiques de la direction du Trésor dans la nuit du 9 au 10 décembre. Le ministère de l'Économie et des Finances a révélé l'attaque dans un communiqué daté du 11 décembre 2026.",
+      "Selon le ministère, l'attaquant a exploité une faille critique récente dans une application Microsoft. Cette faille lui a donné accès aux systèmes de la direction générale du Trésor, chargée de la politique économique et financière du ministère. Le communiqué ne nomme ni le logiciel ni la faille.",
+      "Les équipes informatiques de la direction s'emploient à établir les faits et à rétablir l'ensemble des services au plus vite, selon le ministère. Celui-ci affirme que les mesures de défense nécessaires ont été prises. Certains services ont été coupés par précaution pendant l'enquête.",
+      "Ce travail est mené avec les équipes de sécurité du ministère et avec les services interministériels de sécurité des systèmes d'information. Parmi les contacts presse figure le cabinet de Roland Lescure."
+     ],
+     "problems": [],
+     "source": "da2fac56d687",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50897197",
+   "id": 50897197,
+   "image": "https://presse.economie.gouv.fr/wp-content/themes/bercy_gouv_2023/assets/img/thumbnail-logo.jpg",
+   "score": 178,
+   "summary": {
+    "article_type": "news",
+    "headline": "Hackers breach French Treasury systems through Microsoft software flaw",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An attacker broke into the computer systems of France's Treasury department during the night of December 9 to 10. The Ministry of Finance disclosed the attack in a press release dated December 11, 2026.",
+     "The ministry says the attacker exploited a recent critical flaw in a Microsoft application. The flaw gave access to the systems of the direction générale du Trésor, the ministry's economic and financial policy department. The release does not name the software or the flaw.",
+     "The department's IT teams are working to establish what happened and restore all services as quickly as possible, according to the ministry. It says the necessary defensive measures have been taken and some services were taken offline as a precaution during the investigation.",
+     "The work is being carried out with the ministry's own security teams and with government-wide information security services. The press contacts listed include the office of Roland Lescure."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797282753,
+   "title": "Unauthorized access to the information system of France's Ministry of Finance",
+   "topics": [
+    "security",
+    "policy"
+   ],
+   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+  },
+  "50897868": {
+   "article_status": "unavailable",
+   "best_rank": 30,
+   "by": "typerandom",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Des chercheurs adaptent à moindre coût des modèles d'IA d'image aux panoramas à 360°",
+     "links": [
+      {
+       "text": "projection équirectangulaire",
+       "title": "Projection cylindrique équidistante",
+       "url": "https://fr.wikipedia.org/wiki/Projection_cylindrique_%C3%A9quidistante"
+      },
+      {
+       "text": "apprentissage auto-supervisé",
+       "title": "Apprentissage auto-supervisé",
+       "url": "https://fr.wikipedia.org/wiki/Apprentissage_auto-supervis%C3%A9"
+      },
+      {
+       "text": "segmentation",
+       "title": "Segmentation d'image",
+       "url": "https://fr.wikipedia.org/wiki/Segmentation_d'image"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs de l'université de Wuhan, de la Zhongguancun Academy, de l'entreprise DeepCybo et d'autres institutions chinoises ont présenté 360°-JEPA. Cette méthode apprend à des modèles de reconnaissance d'images existants à traiter les photos panoramiques à 360 degrés.",
+      "Les panoramas sont généralement stockés en images planes grâce à la projection équirectangulaire, une disposition proche d'une carte qui étire les zones du haut et du bas. Les modèles entraînés sur des photos ordinaires gèrent mal cette déformation, surtout quand l'appareil est incliné. La méthode repose sur l'apprentissage auto-supervisé, un entraînement sans annotations humaines. Un modèle apprend à prédire sa propre description interne de chaque direction de vue après une rotation du panorama.",
+      "Selon l'article, un passage sur 85 000 panoramas non annotés demande 1,5 heure de calcul sur processeur graphique et ne ralentit pas le modèle final. Sur DINOv3-L, un modèle de vision existant, la méthode a plus que doublé la part de sens de la scène conservée près des pôles. Elle a aussi amélioré la précision de profondeur de plus de 10 points.",
+      "Selon les auteurs, la recette a amélioré la segmentation après rotation, qui consiste à classer chaque pixel selon le type d'objet, pour 15 des 16 modèles testés. Ils ont aussi publié un banc d'essai, 360RepBench, qui couvre 14 tâches."
+     ],
+     "problems": [],
+     "source": "9f47251ced3a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50897868",
+   "id": 50897868,
+   "score": 51,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers adapt image AI models to 360-degree panoramas cheaply",
+    "links": [
+     {
+      "text": "equirectangular projection",
+      "title": "Equirectangular projection",
+      "url": "https://en.wikipedia.org/wiki/Equirectangular_projection"
+     },
+     {
+      "text": "self-supervised learning",
+      "title": "Self-supervised learning",
+      "url": "https://en.wikipedia.org/wiki/Self-supervised_learning"
+     },
+     {
+      "text": "segmentation",
+      "title": "Image segmentation",
+      "url": "https://en.wikipedia.org/wiki/Image_segmentation"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers from Wuhan University, Zhongguancun Academy, the company DeepCybo and other Chinese institutions have described 360°-JEPA, a method that teaches existing image-recognition models to handle 360-degree panoramic photos.",
+     "Panoramas are usually stored as flat images using equirectangular projection, a map-like layout that stretches areas near the top and bottom. Models trained on ordinary photos struggle with that distortion, especially when the camera is tilted. The method uses self-supervised learning, training without human labels. A model learns to predict its own internal description of each viewing direction after the panorama is rotated.",
+     "According to the paper, one pass over 85,000 unlabeled panoramas takes 1.5 GPU-hours and does not slow the finished model. On DINOv3-L, an existing vision model, it more than doubled how much scene meaning was kept near the poles. It also raised depth accuracy by over 10 points.",
+     "The authors say the recipe improved rotated segmentation, labelling every pixel by object type, for 15 of 16 models tested. They also released a benchmark, 360RepBench, covering 14 tasks."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797285763,
+   "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://deepcybo-physai.github.io/360-JEPA/"
+  },
+  "50899093": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "slopinthebag",
+   "comments": 61,
+   "discussion": {
+    "additions": [
+     "A commenter says the original proof formalized a lot of existing mathematics that was missing from the Lean library mathlib. A refactored version is reported to be under 100,000 lines, far shorter than the 14 million lines of the original.",
+     "A commenter who says they follow the Riemann hypothesis proof says that earlier version ran to 17.4 million lines and was later cut to about 76,000. That commenter says the earlier version contained unneeded parts that simply returned True.",
+     "A commenter notes that the disclaimer in the statement is standard in the author's posts, and that the mathematician behind the proofs has used it before."
+    ],
+    "comment_count": 61,
+    "comments_read": 26,
+    "disagreement": "One commenter says the obfuscation is probably meant to protect a new mathematical framework the author has not yet made public, and that clean proofs would reveal it. Another says the statements were published about a week ago and reviewed, so the concern is overstated.",
+    "links": [
+     {
+      "label": "MathPages article on coded scientific messages in Galileo's era",
+      "url": "https://www.mathpages.com/home/kmath151/kmath151.htm"
+     },
+     {
+      "label": "Lean documentation on challenge files used to check proofs",
+      "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/#validating-comparator"
+     },
+     {
+      "label": "Author's page with the standard disclaimer on published statements",
+      "url": "https://math.mit.edu/~drew/erh/"
+     }
+    ],
+    "main_view": "Most commenters say the Lean proofs were deliberately obfuscated, with theorem names replaced by random codes, which makes them hard for people to read and check. Many see this as a break from normal academic practice.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, la preuve d'origine formalisait une grande part de mathématiques existantes absentes de mathlib, la bibliothèque de Lean. Une version remaniée compterait moins de 100 000 lignes, bien moins que les 14 millions de lignes de l'originale.",
+      "Un commentateur qui dit suivre la preuve de l'hypothèse de Riemann affirme que cette version antérieure comptait 17,4 millions de lignes, avant d'être ramenée à environ 76 000. Selon lui, elle contenait des parties inutiles qui se contentaient de renvoyer « True » (vrai).",
+      "Un commentateur note que l'avertissement figurant dans la déclaration est habituel dans les publications de l'auteur. Le mathématicien à l'origine des preuves l'a déjà utilisé, selon lui."
+     ],
+     "disagreement": "Selon un commentateur, cet obscurcissement sert probablement à protéger un nouveau cadre mathématique que l'auteur n'a pas encore rendu public. Des preuves lisibles le dévoileraient. Un autre affirme que les énoncés ont été publiés il y a environ une semaine et examinés, et juge donc l'inquiétude exagérée.",
+     "links": [
+      {
+       "label": "Article de MathPages sur les messages scientifiques codés à l'époque de Galilée",
+       "url": "https://www.mathpages.com/home/kmath151/kmath151.htm"
+      },
+      {
+       "label": "Documentation de Lean sur les fichiers de défi servant à vérifier les preuves",
+       "url": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/#validating-comparator"
+      },
+      {
+       "label": "Page de l'auteur présentant l'avertissement habituel sur les déclarations publiées",
+       "url": "https://math.mit.edu/~drew/erh/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les preuves écrites en Lean, un logiciel de vérification de démonstrations mathématiques, ont été délibérément rendues illisibles. Les noms des théorèmes ont été remplacés par des codes aléatoires. Les preuves sont donc difficiles à lire et à vérifier pour un humain. Beaucoup y voient une rupture avec les usages habituels du monde universitaire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1a2601ec97d1",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Lean valide des preuves de 41 conjectures écrites par machine, confirme un mathématicien du MIT",
+     "links": [
+      {
+       "text": "Lean, un logiciel qui vérifie les démonstrations mathématiques",
+       "title": "Lean (assistant de preuve)",
+       "url": "https://fr.wikipedia.org/wiki/Lean_(assistant_de_preuve)"
+      },
+      {
+       "text": "conjecture abc",
+       "title": "Conjecture abc",
+       "url": "https://fr.wikipedia.org/wiki/Conjecture_abc"
+      },
+      {
+       "text": "hypothèse de Riemann généralisée",
+       "title": "Hypothèse de Riemann généralisée",
+       "url": "https://fr.wikipedia.org/wiki/Hypoth%C3%A8se_de_Riemann_g%C3%A9n%C3%A9ralis%C3%A9e"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Andrew Sutherland, mathématicien au MIT, indique que des vérifications indépendantes confirment un ensemble de preuves de 41 énoncés publiés. Lean, un logiciel qui vérifie les démonstrations mathématiques, les accepte toutes.",
+      "Les énoncés ont été publiés par Alpöge le 7 décembre 2026. Ils comprennent des versions formelles de la conjecture abc, de l'hypothèse de Riemann généralisée, de la conjecture de Zilber-Pink et d'autres problèmes de théorie des nombres ouverts depuis longtemps. Les preuves sont attribuées à Alpöge, à un contributeur anonyme et à Claude. Elles sont arrivées le 12 décembre sous la forme de 15 projets. Elles totalisent 100 327 modules et 14 577 554 lignes de Lean, construites sur Mathlib, la bibliothèque mathématique partagée de Lean.",
+      "Andrew Sutherland a mené les vérifications avec Claude Code. Chaque preuve a été comparée à l'énoncé publié. Elle ne repose que sur les trois axiomes standard de Lean et a passé le noyau de Lean. Certains outils de vérification ont atteint leurs propres limites sur certaines cibles, sans rien rejeter.",
+      "Andrew Sutherland écrit que ces vérifications ne permettent pas de dire si les énoncés expriment bien ce qui est voulu."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "87cc568c110e",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50899093",
+   "id": 50899093,
+   "score": 77,
+   "summary": {
+    "article_type": "other",
+    "headline": "MIT mathematician confirms Lean accepts machine-written proofs of 41 conjectures",
+    "links": [
+     {
+      "text": "Lean, a program that verifies mathematical proofs",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     },
+     {
+      "text": "abc conjecture",
+      "title": "Abc conjecture",
+      "url": "https://en.wikipedia.org/wiki/Abc_conjecture"
+     },
+     {
+      "text": "Extended Riemann Hypothesis",
+      "title": "Generalized Riemann hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Andrew Sutherland, a mathematician at MIT, reports that independent checks confirm a set of proofs of 41 published statements. Lean, a program that verifies mathematical proofs, accepts all of them.",
+     "The statements, published by Alpöge on 7 December 2026, include formal versions of the abc conjecture, the Extended Riemann Hypothesis, the Zilber-Pink conjecture and other long-open problems in number theory. The proofs, credited to Alpöge, an anonymous contributor and Claude, came in 15 projects received on 12 December. Together they total 100,327 modules and 14,577,554 lines of Lean, built on Mathlib, Lean's shared library of mathematics.",
+     "Sutherland ran the checks with Claude Code. Each proof was matched against the published statement, relies only on Lean's three standard axioms, and passed Lean's kernel. Some checkers hit their own limits on some targets without rejecting anything.",
+     "Sutherland writes that the checks do not settle whether the statements say what is intended."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797293128,
+   "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "topics": [
+    "science",
+    "programming"
+   ],
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
+  },
+  "50899404": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "bigwheels",
+   "comments": 165,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used the model for WW2 industrial 3D designs says it now beats Claude Opus 5.5 at this work. They say it costs about a fifth to a third of their usage limit.",
+     "A commenter says OpenAI has said it tripled the usage quota for Astra, and that the change is meant to be permanent. This explains part of the cost gap people report.",
+     "A commenter says the Afterlight demo site was built by an OpenAI employee, so it is a demo rather than a typical result."
+    ],
+    "comment_count": 165,
+    "comments_read": 94,
+    "disagreement": "Several commenters say the output still looks like generic AI slop, and that animation of people and animals, such as walking legs, remains weak. One commenter says the model often builds only two ships for a space battle and does not try hard without extra checking steps.",
+    "links": [
+     {
+      "label": "OpenAI blog post on how the Afterlight demo was built",
+      "url": "https://developers.openai.com/blog/building-afterlight-with-astra"
+     },
+     {
+      "label": "OpenAI post on work in 2D and 3D engineering tasks",
+      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"
+     },
+     {
+      "label": "Wikipedia article on the Pripyat pool that inspired one demo",
+      "url": "https://en.wikipedia.org/wiki/Azure_Swimming_Pool"
+     }
+    ],
+    "main_view": "Most commenters say GPT-6.3 Astra, OpenAI's newest model, is far better than earlier models at making 3D models, video, and game prototypes from prompts. Several describe building full scenes, games, and printable parts with it in a weekend.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir utilisé le modèle pour des conceptions industrielles en 3D liées à la Seconde Guerre mondiale, affirme qu'il surpasse désormais Claude Opus 5.5 pour ce travail. Selon lui, cela consomme environ un cinquième à un tiers de sa limite d'utilisation.",
+      "Un commentateur affirme qu'OpenAI a annoncé avoir triplé le quota d'utilisation d'Astra, un changement censé être permanent. Cela explique en partie les écarts de coût signalés par les utilisateurs.",
+      "Un commentateur indique que le site de démonstration Afterlight a été conçu par un employé d'OpenAI. Il s'agit donc d'une démonstration, et non d'un résultat ordinaire."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que le résultat ressemble encore à du « AI slop », ces contenus génériques produits en masse par l'IA. Selon eux, l'animation des humains et des animaux, comme le mouvement des jambes, reste faible. Un commentateur affirme que le modèle ne construit souvent que deux vaisseaux pour une bataille spatiale. Il ajoute que le modèle ne fait guère d'efforts sans étapes de vérification supplémentaires.",
+     "links": [
+      {
+       "label": "Article du blog d'OpenAI sur la conception de la démonstration Afterlight",
+       "url": "https://developers.openai.com/blog/building-afterlight-with-astra"
+      },
+      {
+       "label": "Publication d'OpenAI sur les travaux d'ingénierie en 2D et en 3D",
+       "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/"
+      },
+      {
+       "label": "Article de Wikipédia sur la piscine de Pripyat qui a inspiré une démonstration",
+       "url": "https://en.wikipedia.org/wiki/Azure_Swimming_Pool"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent GPT-6.3 Astra, le dernier modèle d'OpenAI, bien meilleur que les précédents pour créer des modèles 3D, des vidéos et des prototypes de jeux à partir de simples instructions. Plusieurs disent avoir construit en un week-end des scènes complètes, des jeux et des pièces imprimables.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "4a1f7948f0d8",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "GPT-6.3 Astra, d'OpenAI, crée des vidéos animées en écrivant son propre code",
+     "links": [
+      {
+       "text": "C++",
+       "title": "C++",
+       "url": "https://fr.wikipedia.org/wiki/C%2B%2B"
+      },
+      {
+       "text": "Blender",
+       "title": "Blender",
+       "url": "https://fr.wikipedia.org/wiki/Blender"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Simon Willison affirme que le nouveau modèle GPT-6.3 Astra d'OpenAI est particulièrement doué pour l'animation et la modélisation 3D, environ 48 heures après sa mise à disposition générale.",
+      "Invité à produire la vidéo la plus « AI-slop » possible, Astra a généré six images fixes. Il a ensuite écrit un moteur d'animation sur mesure en C++, un langage de programmation rapide, pour ce clip de 30 secondes. OpenAI a abandonné son modèle vidéo Sora plus tôt cette année, rappelle Willison. Le projet comptait 1 635 lignes de C++, 660 de Python et 158 de JavaScript. Le code simulait notamment des larmes liquides, des billets volants et un pélican à vélo. La narration provenait du synthétiseur vocal Flite de CMU, et la musique de FluidSynth.",
+      "Selon Willison, le pélican est apparu parce que la fonction de mémoire de ChatGPT avait ajouté à son insu des notes sur son test de référence personnel. Il n'apprécie pas cette fonction. Astra adopte aussi, selon lui, un style visuel reconnaissable pour les projets de jeux.",
+      "Dans Blender, un logiciel gratuit de modélisation 3D, Astra a créé un perroquet kakapo réaliste. Mais il n'a modélisé que les parties visibles à l'écran, et le visage bougeait de façon étrange."
+     ],
+     "problems": [
+      "Sentence of 36 words (max 35): \"Dans un billet de blog, le développeur Simon Willison affirme que le nouveau mod...\". Split it."
+     ],
+     "source": "b72abcb5fba6",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50899404",
+   "id": 50899404,
+   "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+   "score": 398,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "OpenAI's GPT-6.3 Astra builds animated videos by writing its own code",
+    "links": [
+     {
+      "text": "C++",
+      "title": "C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+     },
+     {
+      "text": "Blender",
+      "title": "Blender (software)",
+      "url": "https://en.wikipedia.org/wiki/Blender_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Simon Willison says OpenAI's new GPT-6.3 Astra model is unusually good at animation and 3D modeling, about 48 hours after its general release.",
+     "Asked to make the most \"AI-slop\" video possible, Astra generated six still images, then wrote a custom animation engine in C++, a fast programming language, for the 30-second clip. OpenAI retired its Sora video model earlier this year, Willison notes. The project used 1,635 lines of C++, 660 of Python and 158 of JavaScript, with code for tear fluid simulation, flying money and a cycling pelican. Narration came from CMU's Flite speech synthesizer and music from FluidSynth.",
+     "Willison says the pelican appeared because ChatGPT's memory feature had invisibly added notes about his personal benchmark, a feature he dislikes. He also found Astra has a recognizable visual style for game projects.",
+     "In Blender, a free 3D modeling program, Astra produced a realistic kakapo parrot, but it modeled only the parts visible on camera, and the face moved oddly."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797295310,
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  },
+  "50899739": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "vilasa",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Nubank permet à ses clients de connecter des assistants d'IA à leurs comptes",
+     "links": [
+      {
+       "text": "Nubank",
+       "title": "Nubank",
+       "url": "https://fr.wikipedia.org/wiki/Nubank"
+      },
+      {
+       "text": "MCP",
+       "title": "Model Context Protocol",
+       "url": "https://fr.wikipedia.org/wiki/Model_Context_Protocol"
+      },
+      {
+       "text": "Pix",
+       "title": "Pix (système de paiement)",
+       "url": "https://fr.wikipedia.org/wiki/Pix_(syst%C3%A8me_de_paiement)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Nubank, une banque numérique brésilienne, propose à ses clients de connecter des assistants d'intelligence artificielle à leurs comptes, selon son site internet. La connexion repose sur MCP, un standard ouvert qui relie les outils d'IA à des services extérieurs.",
+      "Une fois connecté, un assistant peut consulter les soldes, les transactions et les informations de carte, et lancer des paiements. Selon la banque, l'IA ne fait que préparer chaque demande. Chaque paiement doit être validé par le client dans l'application Nubank, même dans les limites fixées à l'avance. Les clients définissent des montants maximaux par paiement et par jour.",
+      "Pour l'instant, l'assistant peut seulement payer des boutiques en ligne via Pix, le système de paiement instantané brésilien. Il ne peut pas envoyer de Pix à des particuliers, payer par carte ni demander de prêt. Le service est gratuit. Il est réservé aux clients particuliers au Brésil et peut être déconnecté depuis l'application.",
+      "Selon Nubank, le service fonctionne avec ChatGPT, Claude, Grok Bot et d'autres outils compatibles avec MCP. La page indique qu'il sera bientôt disponible au Brésil, avec une liste d'attente dans l'application."
+     ],
+     "problems": [],
+     "source": "ac74afc10f51",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50899739",
+   "id": 50899739,
+   "image": "https://nu-mcp.nubank.com.br/assets/social/nubank-para-ias.png",
+   "score": 28,
+   "summary": {
+    "article_type": "release",
+    "headline": "Nubank lets customers connect AI assistants to their accounts",
+    "links": [
+     {
+      "text": "Nubank",
+      "title": "Nubank",
+      "url": "https://en.wikipedia.org/wiki/Nubank"
+     },
+     {
+      "text": "MCP",
+      "title": "Model Context Protocol",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+     },
+     {
+      "text": "Pix",
+      "title": "Pix (payment system)",
+      "url": "https://en.wikipedia.org/wiki/Pix_(payment_system)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Nubank, a Brazilian digital bank, is offering customers a way to connect AI assistants to their accounts, according to its website. The link uses MCP, an open standard for connecting AI tools to outside services.",
+     "Once connected, an assistant can check balances, transactions and card details, and start payments. The bank says the AI only prepares each request. Every payment must be approved by the customer in the Nubank app, even within preset limits. Customers set maximum amounts per payment and per day.",
+     "For now, the assistant can only pay online stores through Pix, Brazil's instant payment system. It cannot send Pix to people, pay by card or request loans. The service is free, is limited to individual customers in Brazil and can be disconnected from the app.",
+     "Nubank says it works with ChatGPT, Claude, Grok Bot and other MCP-compatible tools. The page says it is coming soon in Brazil, with a waiting list in the app."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797297842,
+   "title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://nu-mcp.nubank.com.br/?lang=en"
+  },
+  "50899849": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "renehsz",
+   "comments": 20,
+   "fr": {
+    "summary": {
+     "headline": "Les développeurs de Haiku corrigent des bugs trouvés par l'IA mais interdisent son code",
+     "links": [
+      {
+       "text": "Haiku",
+       "title": "Haiku (système d'exploitation)",
+       "url": "https://fr.wikipedia.org/wiki/Haiku_(syst%C3%A8me_d'exploitation)"
+      },
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "forks",
+       "title": "Fork (développement logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Fork_(d%C3%A9veloppement_logiciel)"
+      },
+      {
+       "text": "noyau",
+       "title": "Noyau de système d'exploitation",
+       "url": "https://fr.wikipedia.org/wiki/Noyau_de_syst%C3%A8me_d'exploitation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les développeurs de Haiku, un système d'exploitation libre inspiré de BeOS, sorti dans les années 1990, corrigent un flux croissant de bugs repérés d'abord par des outils d'intelligence artificielle. Le projet l'indique dans son rapport d'activité de novembre 2026.",
+      "Haiku n'accepte pas le code écrit par des grands modèles de langage, ou LLM, les systèmes d'IA qui font fonctionner les chatbots. Mais ses développeurs corrigent des bugs que d'autres ont trouvés en utilisant des LLM sur des copies séparées de Haiku, appelées forks. Le projet dit considérer ces découvertes comme « de bonne guerre ». Il interdit toutefois les textes rédigés par l'IA dans les rapports de bugs et sur les forums.",
+      "L'auteur du rapport, un développeur rémunéré sous contrat pour travailler sur Haiku, dit avoir effectué environ 300 commits en 30 jours. Selon lui, l'équipe prend désormais du retard face au flux de bugs découverts par l'IA.",
+      "Les corrections de novembre ont porté sur des plantages, des fuites de mémoire, les systèmes de fichiers, les pilotes réseau et le noyau, le cœur du système. L'auteur estime que le code peut être une forme d'art humain. Les projets conçus « par des humains et pour des humains » ont encore leur place, affirme-t-il."
+     ],
+     "problems": [],
+     "source": "bd2acf6ac59c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50899849",
+   "id": 50899849,
+   "score": 56,
+   "summary": {
+    "article_type": "release",
+    "headline": "Haiku developers fix bugs found by AI tools while banning AI code",
+    "links": [
+     {
+      "text": "Haiku",
+      "title": "Haiku (operating system)",
+      "url": "https://en.wikipedia.org/wiki/Haiku_(operating_system)"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "forks",
+      "title": "Fork (software development)",
+      "url": "https://en.wikipedia.org/wiki/Fork_(software_development)"
+     },
+     {
+      "text": "kernel",
+      "title": "Kernel (operating system)",
+      "url": "https://en.wikipedia.org/wiki/Kernel_(operating_system)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Developers of Haiku, a free operating system inspired by the 1990s BeOS, are fixing a growing stream of bugs first spotted by AI tools. The project said so in its November 2026 activity report.",
+     "Haiku does not accept code written by large language models, or LLMs, the AI systems behind chatbots. But developers are fixing bugs that others found while using LLMs on separate copies, or forks, of Haiku. The project says it treats those finds as \"fair game\" but bans AI-written text in bug reports and forum posts.",
+     "The report's author, a developer paid under contract to work on Haiku, says he made about 300 commits in 30 days. He writes that the team is now falling behind the flow of AI-discovered bugs.",
+     "November's fixes covered crashes, memory leaks, file systems, network drivers and the kernel, the core of the system. The author argues that code can be a form of human art and that projects built \"by humans and for humans\" still have a place."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797298893,
+   "title": "Haiku Activity and Contract Report, November 2026",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026"
+  },
+  "50899866": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "renehsz",
+   "comments": 19,
+   "fr": {
+    "summary": {
+     "headline": "Un consultant en sécurité appelle les entreprises à abandonner leurs VPN traditionnels",
+     "links": [
+      {
+       "text": "WireGuard",
+       "title": "WireGuard",
+       "url": "https://fr.wikipedia.org/wiki/WireGuard"
+      },
+      {
+       "text": "VPN",
+       "title": "Réseau privé virtuel",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel"
+      },
+      {
+       "text": "authentification multifacteur",
+       "title": "Multi-factor authentication",
+       "url": "https://en.wikipedia.org/wiki/Multi-factor_authentication"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le consultant en sécurité Michael Taggart estime que les entreprises devraient supprimer leur périphérie réseau traditionnelle, portails VPN compris, car les attaques automatisées repèrent désormais chaque point faible.",
+      "Taggart écrit au terme d'une semaine de réponse à incident liée à des vulnérabilités dans IIS et ASP.NET, les logiciels de serveur web de Microsoft. Selon lui, les outils d'attaque fondés sur l'IA ont le niveau d'un testeur d'intrusion débutant, mais opèrent à très grande échelle. Les systèmes non corrigés ou cachés ne sont donc plus à l'abri.",
+      "Il qualifie les services exposés au public de « centres de risque ». Il cite en particulier les portails VPN de Palo Alto, Fortinet, Ivanti et SonicWall, que les éditeurs n'ont selon lui aucun intérêt à sécuriser. Les services publics, affirme-t-il, devraient fonctionner sur une infrastructure entièrement séparée des réseaux internes.",
+      "Il propose à la place des réseaux fondés sur WireGuard, un protocole simple et moderne de connexions chiffrées entre appareils, avec des produits comme Tailscale ou NetBird. L'accès dépendrait de l'identité vérifiée de l'utilisateur, avec des clés physiques et une authentification multifacteur, et non plus des segments du réseau."
+     ],
+     "problems": [],
+     "source": "62eaa33a6e50",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50899866",
+   "id": 50899866,
+   "image": "https://taggart-tech.com/bad-cables.webp",
+   "score": 55,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Security writer urges companies to replace traditional VPNs and network edges",
+    "links": [
+     {
+      "text": "WireGuard",
+      "title": "WireGuard",
+      "url": "https://en.wikipedia.org/wiki/WireGuard"
+     },
+     {
+      "text": "VPN",
+      "title": "Virtual private network",
+      "url": "https://en.wikipedia.org/wiki/Virtual_private_network"
+     },
+     {
+      "text": "multi-factor authentication",
+      "title": "Multi-factor authentication",
+      "url": "https://en.wikipedia.org/wiki/Multi-factor_authentication"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, security consultant Michael Taggart argues that companies should scrap their traditional network edge, including VPN portals, because automated attacks now find every weak spot.",
+     "Taggart writes after a week of incident response tied to vulnerabilities in IIS and ASP.NET, Microsoft's web server software. He says AI-driven attack tools work at the level of a first-year penetration tester but at huge scale, so unpatched or hidden systems no longer stay safe.",
+     "He calls public-facing services \"risk centers\" and singles out VPN portals from Palo Alto, Fortinet, Ivanti and SonicWall, which he says vendors have no incentive to secure. Public services, he argues, should run on infrastructure wholly separate from internal networks.",
+     "Instead, he proposes networks built on WireGuard, a simple modern protocol for encrypted connections between devices, using products such as Tailscale or NetBird. Access would depend on verified user identity, with hardware keys and multi-factor authentication, rather than on network segments."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797299050,
+   "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+   "topics": [
+    "security"
+   ],
+   "url": "https://taggart-tech.com/edge/"
+  },
+  "50900996": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "subaelyo",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Cloudflare permet à ses clients d'écrire leur propre code pour filtrer les attaques",
+     "links": [
+      {
+       "text": "protection générique contre les attaques DDoS",
+       "title": "Attaque par déni de service",
+       "url": "https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service"
+      },
+      {
+       "text": "UDP",
+       "title": "User Datagram Protocol",
+       "url": "https://fr.wikipedia.org/wiki/User_Datagram_Protocol"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Cloudflare a ouvert à tous les clients de Magic Transit, son service de protection contre les attaques au niveau du réseau, la fonction Programmable Flow Protection, selon un billet de blog de l'entreprise. Elle permet aux clients d'écrire de petits programmes en C. Ceux-ci décident, paquet par paquet, si le trafic UDP destiné à leurs réseaux passe ou est bloqué.",
+      "Selon Cloudflare, la protection générique contre les attaques DDoS, qui consistent à inonder un réseau de trafic parasite, gère mal les protocoles sur mesure utilisés par les jeux ou les flux multimédias. Les concepteurs de ces protocoles savent à quoi ressemble un paquet valide, et les programmes traduisent ce savoir. Ils s'exécutent sur les serveurs de Cloudflare avant que le trafic n'atteigne le client.",
+      "Depuis une phase bêta plus tôt dans l'année, Cloudflare a publié un vérificateur en logiciel libre qui contrôle chaque programme avant son envoi. Il prouve que les accès à la mémoire restent dans les limites autorisées, que les boucles se terminent et que chaque chemin d'exécution aboutit à une décision.",
+      "Selon l'entreprise, 96 % des exécutions de programmes se sont achevées en moins de 32 microsecondes dans la semaine précédant le 1er décembre 2026. Les exemples fournis concernent les serveurs de jeux, WebRTC, QUIC et WireGuard."
+     ],
+     "problems": [],
+     "source": "c4ab79639939",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50900996",
+   "id": 50900996,
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KRMBNJSAP4GW2JZRCQKMBY.png",
+   "score": 11,
+   "summary": {
+    "article_type": "release",
+    "headline": "Cloudflare lets customers run their own code to filter attack traffic",
+    "links": [
+     {
+      "text": "DDoS protection",
+      "title": "Denial-of-service attack",
+      "url": "https://en.wikipedia.org/wiki/Denial-of-service_attack"
+     },
+     {
+      "text": "UDP",
+      "title": "User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cloudflare has made Programmable Flow Protection generally available to customers of Magic Transit, its network-level attack protection service, the company says in a blog post. The feature lets customers write small C programs that decide, packet by packet, whether UDP traffic to their networks passes or is dropped.",
+     "Cloudflare says generic DDoS protection, which defends against floods of junk traffic, struggles with custom protocols used by games or media streams. The people who built those protocols know what a valid packet looks like, and the programs encode that knowledge. They run on Cloudflare's servers before traffic reaches the customer.",
+     "Since a beta earlier in the year, Cloudflare has released an open-source verifier that checks each program before upload. It proves memory accesses stay in bounds, loops end and every path returns a verdict.",
+     "The company says 96% of program runs finished in under 32 microseconds in the week before December 1, 2026. Examples cover game servers, WebRTC, QUIC and WireGuard."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797309244,
+   "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+  }
+ }
+}
