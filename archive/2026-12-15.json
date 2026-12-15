@@ -5,54 +5,62 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "weddpros",
-   "comments": 29,
+   "comments": 93,
    "discussion": {
     "additions": [
-     "A commenter who says they build Windows certificate tools says the Certify The Web program can request P-384 keys and some newer post-quantum key types.",
-     "A commenter says the Traefik web server defaults to RSA-4096 rather than P-256, so a default install does not face the P-256 browser rule that takes effect in March 2027.",
-     "A commenter shows a command-line method to check which curve a live site uses. The site news.ycombinator.com uses P-256 in their example."
+     "A commenter says uacme defaults to RSA, so the curve setting needs two options: the type and the bit size of 384. Existing key files are kept across renewals unless deleted.",
+     "A commenter says certbot keeps an old key when a certificate is reissued with the reuse-key option, so a new key needs the new-key option.",
+     "A commenter says the site checker flags certificates that expire within 30 days, which penalizes Let's Encrypt's six-day certificates."
     ],
-    "comment_count": 29,
-    "comments_read": 13,
-    "disagreement": "One commenter says the claimed attack on elliptic curves is unconfirmed and cites a blog post whose source is weak. Another says RSA-4096 may be the better choice until the post-quantum picture is clearer.",
+    "comment_count": 93,
+    "comments_read": 35,
+    "disagreement": "Several commenters doubt the reason given for the switch. One says the claim that elliptic curve keys give only 128 bits of security rests on a weak source, and that RSA-4096 may be the safer choice for now.",
     "links": [
      {
-      "label": "Certify The Web, a Windows tool that can request P-384 certificates",
-      "url": "https://certifytheweb.com"
+      "label": "Certbot documentation on its config file",
+      "url": "https://eff-certbot.readthedocs.io/en/stable/using.html#config-file"
      },
      {
-      "label": "Blog post cited for the claimed weakening of elliptic curve keys; a commenter disputes its sourcing",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+      "label": "uacme, a certificate client popular on Debian",
+      "url": "https://github.com/ndilieto/uacme/"
+     },
+     {
+      "label": "Let's Encrypt post on funding post-quantum work",
+      "url": "https://letsencrypt.org/2026/11/05/sta-pq-funding"
      }
     ],
-    "main_view": "Most commenters discuss how to get P-384 certificates, a stronger elliptic curve key type, from Let's Encrypt, and whether the switch is worth it. Several say RSA-4096 is a safe default for now because of uncertainty about elliptic curve security.",
+    "main_view": "Most commenters say the guide works and that Let's Encrypt has offered P-384 certificates for a long time. The main points are how to set the key type in certbot and uacme, and whether the stronger curve is worth changing to now.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit concevoir des outils de certificats pour Windows, indique que le logiciel Certify The Web peut demander des clés P-384 et certains types de clés post-quantiques plus récents.",
-      "Un commentateur indique que le serveur web Traefik utilise par défaut RSA-4096 plutôt que P-256. Une installation par défaut n'est donc pas concernée par la règle des navigateurs sur P-256, qui entre en vigueur en mars 2027.",
-      "Un commentateur montre une méthode en ligne de commande pour vérifier quelle courbe utilise un site en service. Dans son exemple, le site news.ycombinator.com utilise P-256."
+      "Un commentateur indique que uacme utilise RSA par défaut. Le réglage de la courbe exige donc deux options : le type et la taille de 384 bits. Les fichiers de clés existants sont conservés lors des renouvellements, sauf s'ils sont supprimés.",
+      "Un commentateur indique que certbot conserve l'ancienne clé quand un certificat est réémis avec l'option reuse-key. Pour obtenir une nouvelle clé, il faut l'option new-key.",
+      "Un commentateur indique que l'outil de vérification des sites signale les certificats qui expirent dans les 30 jours. Cela pénalise les certificats de six jours de Let's Encrypt."
      ],
-     "disagreement": "Un commentateur affirme que l'attaque présumée contre les courbes elliptiques n'est pas confirmée. Il cite un article de blog dont la source est fragile. Un autre juge que RSA-4096 pourrait être le meilleur choix tant que la situation post-quantique reste floue.",
+     "disagreement": "Plusieurs commentateurs doutent de la raison avancée pour ce changement. L'un d'eux estime que l'affirmation selon laquelle les clés à courbe elliptique n'offrent que 128 bits de sécurité repose sur une source fragile. Selon lui, RSA-4096 pourrait être le choix le plus sûr pour l'instant.",
      "links": [
       {
-       "label": "Certify The Web, un outil pour Windows capable de demander des certificats P-384",
-       "url": "https://certifytheweb.com"
+       "label": "Documentation de Certbot sur son fichier de configuration",
+       "url": "https://eff-certbot.readthedocs.io/en/stable/using.html#config-file"
       },
       {
-       "label": "Article de blog cité à propos de l'affaiblissement présumé des clés à courbe elliptique, dont un commentateur conteste les sources",
-       "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
+       "label": "uacme, un client de certificats répandu sous Debian",
+       "url": "https://github.com/ndilieto/uacme/"
+      },
+      {
+       "label": "Billet de Let's Encrypt sur le financement des travaux post-quantiques",
+       "url": "https://letsencrypt.org/2026/11/05/sta-pq-funding"
       }
      ],
-     "main_view": "La plupart des commentateurs expliquent comment obtenir auprès de Let's Encrypt des certificats P-384, un type de clé à courbe elliptique plus solide. Ils se demandent aussi si le changement en vaut la peine. Plusieurs estiment que RSA-4096 reste pour l'instant un choix sûr par défaut, faute de certitude sur la sécurité des courbes elliptiques.",
+     "main_view": "La plupart des commentateurs disent que le guide fonctionne et que Let's Encrypt propose des certificats P-384 depuis longtemps. Les échanges portent surtout sur la manière de régler le type de clé dans certbot et uacme. Ils portent aussi sur l'intérêt de passer dès maintenant à la courbe la plus solide.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "42a4691c3ede",
+     "source": "7fe8aca94b78",
      "unchecked": false
     },
     "summary": {
@@ -89,7 +97,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50854178",
    "id": 50854178,
    "image": "https://sslboard.com/images/blog/p384-acme/hero-overview.jpg",
-   "score": 68,
+   "score": 246,
    "summary": {
     "article_type": "tutorial",
     "headline": "Let's Encrypt certificates can switch to P-384 keys with one setting",
@@ -191,6 +199,95 @@
    ],
    "url": "https://www.bbc.com/news/articles/ckvg2zlezq97o"
   },
+  "50866753": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "andsoitis",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Des chercheurs fabriquent un sapin de Noël avec une seule molécule de 39 atomes",
+     "links": [
+      {
+       "text": "microscope à force atomique",
+       "title": "Microscopie à force atomique",
+       "url": "https://fr.wikipedia.org/wiki/Microscopie_%C3%A0_force_atomique"
+      },
+      {
+       "text": "microscope à effet tunnel",
+       "title": "Microscope à effet tunnel",
+       "url": "https://fr.wikipedia.org/wiki/Microscope_%C3%A0_effet_tunnel"
+      },
+      {
+       "text": "graphène",
+       "title": "Graphène",
+       "url": "https://fr.wikipedia.org/wiki/Graph%C3%A8ne"
+      },
+      {
+       "text": "triangulènes",
+       "title": "Triangulene",
+       "url": "https://fr.wikipedia.org/wiki/Triangulene"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs au Portugal, en Suisse et en Allemagne ont fabriqué une molécule en forme de sapin de Noël, composée de 39 atomes de carbone. Elle mesure environ un nanomètre de haut, selon un communiqué daté du 10 décembre 2026.",
+      "L'équipe, issue de l'INL, de l'Empa, de la TU Dresden et de l'Institut Max Planck de physique des microstructures, l'a baptisée Christmascene. Elle l'a observée au microscope à force atomique, un instrument qui détecte des forces infimes grâce à une pointe fine. Un microscope à effet tunnel, qui mesure un courant électrique à travers une pointe, a révélé ses états quantiques électroniques. Représentés en couleurs, ces états semblent illuminer le sapin. Une vidéo les accompagne de l'air de Carol of the Bells.",
+      "Le groupe étudie les nanographènes, de minuscules fragments de graphène, un feuillet de carbone d'un atome d'épaisseur. Certains possèdent des électrons non appariés qui les rendent magnétiques. En ajoutant des cycles de carbone pour protéger des triangulènes, des molécules très réactives, les chercheurs ont remarqué qu'une des structures ressemblait à un sapin.",
+      "Ils l'ont obtenue en chauffant des molécules précurseurs sur une surface métallique sous ultravide. Selon les chercheurs, le sapin n'a aucune application technologique particulière."
+     ],
+     "problems": [],
+     "source": "204941cc6c01",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50866753",
+   "id": 50866753,
+   "score": 52,
+   "summary": {
+    "article_type": "release",
+    "headline": "Researchers build a Christmas tree from a single 39-atom molecule",
+    "links": [
+     {
+      "text": "atomic force microscope",
+      "title": "Atomic force microscopy",
+      "url": "https://en.wikipedia.org/wiki/Atomic_force_microscopy"
+     },
+     {
+      "text": "scanning tunnelling microscope",
+      "title": "Scanning tunneling microscope",
+      "url": "https://en.wikipedia.org/wiki/Scanning_tunneling_microscope"
+     },
+     {
+      "text": "graphene",
+      "title": "Graphene",
+      "url": "https://en.wikipedia.org/wiki/Graphene"
+     },
+     {
+      "text": "triangulenes",
+      "title": "Triangulene",
+      "url": "https://en.wikipedia.org/wiki/Triangulene"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers in Portugal, Switzerland and Germany have made a molecule shaped like a Christmas tree, built from 39 carbon atoms. It is about one nanometer tall, according to a press release dated December 10, 2026.",
+     "The team, from INL, Empa, TU Dresden and the Max Planck Institute of Microstructure Physics, named it Christmascene. They imaged it with an atomic force microscope, which senses tiny forces with a sharp tip. A scanning tunnelling microscope, which measures electric current through a tip, revealed its electronic quantum states. Shown in colors, those states appear to light up the tree, and a video sets them to Carol of the Bells.",
+     "The group studies nanographenes, tiny fragments of graphene, a one-atom-thick sheet of carbon. Some have unpaired electrons that make them magnetic. While adding carbon rings to protect reactive triangulenes, the researchers noticed one design looked like a tree.",
+     "They made it by heating precursor molecules on a metal surface under ultra-high vacuum. The researchers say the tree has no specific technological use."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797092008,
+   "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5"
+  },
   "50867333": {
    "article_status": "unavailable",
    "best_rank": 16,
@@ -270,6 +367,373 @@
    ],
    "url": "https://talks.antonz.org/"
   },
+  "50867706": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "Ingineer008",
+   "comments": 3,
+   "embed_url": "https://threedollarqrcode.com/qr-print-lab/",
+   "fr": {
+    "summary": {
+     "headline": "Un outil en ligne mesure les dégâts qu'un QR code supporte avant d'être illisible",
+     "links": [
+      {
+       "text": "QR code",
+       "title": "Code QR",
+       "url": "https://fr.wikipedia.org/wiki/Code_QR"
+      },
+      {
+       "text": "logiciels libres",
+       "title": "Logiciel open source",
+       "url": "https://fr.wikipedia.org/wiki/Logiciel_open_source"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "QR Torture Lab, un outil en ligne gratuit proposé par le site threedollarqrcode.com, inflige des dégâts simulés à l'image d'un QR code. Il vérifie ensuite si deux décodeurs parviennent encore à la lire.",
+      "L'outil effectue 112 tests : sept types de dégâts, chacun à 16 intensités allant de 6,25 % à 100 %. Les effets comprennent un angle de vue incliné, un pli, une rayure, un carré masquant le centre, un reflet, une faible lumière avec du bruit et un flou. Un test n'est réussi que si le texte décodé correspond exactement à l'original.",
+      "Les deux décodeurs sont jsQR 1.4.0 et ZXing JS 0.21.3, des logiciels libres qui lisent les QR codes. Tous deux fonctionnent dans le navigateur de l'utilisateur et analysent la même image en niveaux de gris. Selon le site, aucun des deux ne reproduit l'appareil photo d'un téléphone précis.",
+      "Le site prévient que réussir les 112 tests ne garantit pas qu'un code sera lu dans la réalité. Il conseille d'imprimer une épreuve et de la tester avec plusieurs téléphones."
+     ],
+     "problems": [],
+     "source": "c105d53e7feb",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50867706",
+   "id": 50867706,
+   "score": 16,
+   "summary": {
+    "article_type": "release",
+    "headline": "Web tool tests how much damage a QR code survives before failing",
+    "links": [
+     {
+      "text": "QR code",
+      "title": "QR code",
+      "url": "https://en.wikipedia.org/wiki/QR_code"
+     },
+     {
+      "text": "open-source",
+      "title": "Open-source software",
+      "url": "https://en.wikipedia.org/wiki/Open-source_software"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "QR Torture Lab, a free web tool from the site threedollarqrcode.com, applies simulated damage to a QR code image and checks whether two decoders can still read it.",
+     "The tool runs 112 tests: seven types of damage, each at 16 strengths from 6.25% to 100%. The effects include a tilted viewing angle, a crease, a scratch, a square covering the center, glare, dim light with noise, and blur. A test passes only if the decoded text exactly matches the original.",
+     "The two decoders are jsQR 1.4.0 and ZXing JS 0.21.3, open-source programs that read QR codes. Both run in the user's browser and see the same grayscale image. The site says neither stands in for a specific phone camera.",
+     "The site warns that passing all 112 tests cannot guarantee a code will scan in real life. It advises users to print a proof and test it with several phones."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797098035,
+   "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://threedollarqrcode.com/qr-print-lab/"
+  },
+  "50870037": {
+   "article_status": "unavailable",
+   "best_rank": 15,
+   "by": "1659447091",
+   "comments": 40,
+   "discussion": {
+    "additions": [
+     "A commenter says albatrosses and some parrots and corvids, such as ravens, are among the longest-lived birds, though most such records come from captivity.",
+     "A commenter says Laysan albatrosses can travel thousands of miles over five days or more to find food for their chicks.",
+     "A commenter says scientists may have tagged few birds early on, so the gap between Wisdom and the next oldest bird may partly reflect which birds were tagged."
+    ],
+    "comment_count": 40,
+    "comments_read": 24,
+    "disagreement": "Several commenters argue that the headline overstates things, since most birds on Midway Atoll are not tracked and older albatrosses may exist elsewhere. Wisdom is the oldest known wild bird, not necessarily the oldest one alive.",
+    "links": [],
+    "main_view": "Most commenters treat Wisdom's age, at least 75 years, as remarkable for a wild bird, which usually lives 30 to 40 years. Several note that birds often keep breeding late in life, and that she is still laying eggs.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, les albatros ainsi que certains perroquets et corvidés, comme les corbeaux, comptent parmi les oiseaux qui vivent le plus longtemps. La plupart de ces records proviennent toutefois d'oiseaux en captivité.",
+      "Selon un commentateur, les albatros de Laysan peuvent parcourir des milliers de miles pendant cinq jours ou plus pour trouver de la nourriture pour leurs poussins.",
+      "Selon un commentateur, les scientifiques ont peut-être bagué peu d'oiseaux au début. L'écart entre Wisdom et le deuxième oiseau le plus âgé pourrait donc en partie dépendre des oiseaux bagués."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que le titre exagère. La plupart des oiseaux de l'atoll Midway ne sont pas suivis, et des albatros plus âgés pourraient vivre ailleurs. Wisdom est le plus vieil oiseau sauvage connu, pas forcément le plus vieux en vie.",
+     "links": [],
+     "main_view": "Pour la plupart des commentateurs, l'âge de Wisdom, au moins 75 ans, sort de l'ordinaire pour un oiseau sauvage, qui vit en général 30 à 40 ans. Plusieurs notent que les oiseaux continuent souvent à se reproduire tard dans leur vie, et qu'elle pond encore des œufs.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9a2b54bf88e2",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Wisdom, plus vieil oiseau sauvage connu, revient à 75 ans sur l'atoll Midway",
+     "links": [
+      {
+       "text": "albatros de Laysan",
+       "title": "Albatros de Laysan",
+       "url": "https://fr.wikipedia.org/wiki/Albatros_de_Laysan"
+      },
+      {
+       "text": "baguage",
+       "title": "Baguage",
+       "url": "https://fr.wikipedia.org/wiki/Baguage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Wisdom, un albatros de Laysan considéré comme le plus vieil oiseau sauvage du monde, est revenue sur l'atoll Midway. L'atoll se trouve à l'extrémité nord de l'archipel d'Hawaï, selon l'Associated Press, dans un article repris par Phys.org. Son âge est estimé à au moins 75 ans, et les scientifiques espèrent qu'elle pondra un œuf.",
+      "Des biologistes l'ont repérée dans sa zone de nidification habituelle avec un nouveau partenaire, selon Popular Science. La réserve faunique nationale de l'atoll Midway, située à environ 1 250 miles d'Honolulu, devient en fin d'automne et en hiver la plus grande colonie d'albatros du monde.",
+      "Wisdom a reçu une première bague d'identification à la patte, une pratique appelée baguage, à Midway en 1956, selon Live Science. En 2024, elle est devenue le plus vieil oiseau sauvage connu à pondre un œuf, selon Popular Science.",
+      "Jared Underwood, biologiste du U.S. Fish and Wildlife Service, a qualifié son retour de « signe de résilience », selon l'AP."
+     ],
+     "problems": [],
+     "source": "2531731e541f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50870037",
+   "id": 50870037,
+   "score": 124,
+   "summary": {
+    "article_type": "news",
+    "headline": "Wisdom, oldest known wild bird, returns to Midway Atoll at 75",
+    "links": [
+     {
+      "text": "Laysan albatross",
+      "title": "Laysan albatross",
+      "url": "https://en.wikipedia.org/wiki/Laysan_albatross"
+     },
+     {
+      "text": "bird ringing",
+      "title": "Bird ringing",
+      "url": "https://en.wikipedia.org/wiki/Bird_ringing"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Wisdom, a Laysan albatross believed to be the world's oldest wild bird, has returned to Midway Atoll. The atoll sits at the far northern end of the Hawaiian islands, according to the Associated Press as republished by Phys.org. She is estimated to be at least 75 years old, and scientists hope she will lay an egg.",
+     "Biologists spotted her in her usual nesting area with a different partner, Popular Science reported. Midway Atoll National Wildlife Refuge, about 1,250 miles from Honolulu, becomes the world's largest albatross colony in late fall and winter.",
+     "Wisdom was first fitted with an identifying leg band, a practice known as bird ringing, at Midway in 1956, Live Science reported. In 2024 she became the oldest known wild bird to lay an egg, according to Popular Science.",
+     "Jared Underwood, a U.S. Fish and Wildlife Service biologist, called her return \"a sign of resilience\", the AP reported."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Associated Press via Phys.org",
+      "url": "https://phys.org/news/2026-12-wisdom-believed-world-oldest-wild.html"
+     },
+     {
+      "label": "Popular Science",
+      "url": "https://www.popsci.com/environment/wisdom-albatross-bird-returns-2026/"
+     },
+     {
+      "label": "Live Science",
+      "url": "https://www.livescience.com/animals/birds/worlds-oldest-known-wild-bird-wisdom-the-albatross-returns-to-breeding-grounds-for-70th-year-in-a-row-with-a-new-beau-in-tow"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797111983,
+   "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+   "topics": [
+    "science"
+   ],
+   "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4"
+  },
+  "50870561": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "leonaves",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Rogue Amoeba refond SoundSource après un changement des autorisations sur Mac",
+     "links": [
+      {
+       "text": "AirPlay",
+       "title": "AirPlay (Apple)",
+       "url": "https://fr.wikipedia.org/wiki/AirPlay_(Apple)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Rogue Amoeba a publié SoundSource 6.3, une mise à jour de son application de contrôle audio pour Mac. Elle a été reconstruite pour s'adapter aux changements d'autorisations qu'Apple introduit dans MacOS 27.3. Dans un billet de blog daté du 9 décembre 2026, Paul Kafasis, de l'entreprise, juge ces changements précipités.",
+      "Deux fonctions de SoundSource, la diffusion AirPlay et Super Volume Keys, reposaient sur l'autorisation d'accessibilité, qui permet aux applications de contrôler tout l'ordinateur. Dans MacOS 27.3, accorder cet accès suppose d'accepter un avertissement indiquant que l'application peut atteindre toutes les données de l'utilisateur. Selon Paul Kafasis, cette fenêtre est alarmante et trompeuse pour des applications comme la sienne.",
+      "Super Volume Keys, qui fait fonctionner les touches de volume du clavier avec les écrans et d'autres appareils, ne demande plus d'accès particulier et est activée pour tous les utilisateurs. La prise en charge d'AirPlay passe désormais par une application auxiliaire distincte, qui utilise une autorisation plus restreinte. Un guide d'installation pas à pas l'accompagne.",
+      "Paul Kafasis estime qu'une telle refonte avait sa place dans MacOS 28, et non dans une mise à jour mineure de fin d'année. Les utilisateurs existants conservent les autorisations déjà accordées, précise-t-il."
+     ],
+     "problems": [],
+     "source": "78c25f21e76a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50870561",
+   "id": 50870561,
+   "image": "https://weblog.rogueamoeba.com/wp-content/uploads/2026-12-soundsource63/lock@2x.png",
+   "score": 6,
+   "summary": {
+    "article_type": "release",
+    "headline": "Rogue Amoeba rebuilds SoundSource after Apple changes Mac permissions",
+    "links": [
+     {
+      "text": "AirPlay",
+      "title": "AirPlay",
+      "url": "https://en.wikipedia.org/wiki/AirPlay"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Rogue Amoeba has released SoundSource 6.3, an update to its Mac audio control app, rebuilt to cope with permission changes Apple is making in MacOS 27.3. In a blog post dated December 9th, 2026, the company's Paul Kafasis calls Apple's changes rushed.",
+     "Two SoundSource features, AirPlay streaming and Super Volume Keys, relied on the Accessibility permission, which lets apps control the whole computer. In MacOS 27.3, granting that access requires accepting a warning that the app can reach all of a user's data. Kafasis says the dialog is alarming and misleading for apps like his.",
+     "Super Volume Keys, which makes keyboard volume keys work with displays and other devices, now needs no special access and is on for all users. AirPlay support now runs through a separate helper app that uses a narrower permission, with a step-by-step setup guide.",
+     "Kafasis argues such an overhaul belonged in MacOS 28, not a late-year point release. Existing users keep their previously granted permissions, he says."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797115076,
+   "title": "SoundSource 6.3 and New macOS Permissions",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/"
+  },
+  "50872035": {
+   "article_status": "unavailable",
+   "best_rank": 7,
+   "by": "bookofjoe",
+   "comments": 43,
+   "discussion": {
+    "additions": [
+     "Brookline officials said the captured owl died of suspected rodenticide poisoning, meaning rat poison. Commenters say the capture itself did not cause the death.",
+     "A commenter who says they live in Brookline says the swoops so far have mostly caused scratches and small cuts rather than serious injuries.",
+     "A commenter who says they know European owls says the birds defend their nests by striking at people's faces, so climbers should wear safety glasses when near nest sites."
+    ],
+    "comment_count": 43,
+    "comments_read": 34,
+    "disagreement": "One commenter argues the problem is not the owls but the lack of tall trees and nest holes, so removing birds will not stop the attacks. Another suggests the attacks are a media-driven wave of worry rather than a real rise in incidents.",
+    "links": [
+     {
+      "label": "Boston 25 News report on the owl that died of rat poison",
+      "url": "https://www.boston25news.com/news/local/owls-can-be-tricky-town-brookline-confirms-assaulting-owl-still-loose/VH5ULHEHD5DXBKXXYCZ2CLPHJ4/"
+     },
+     {
+      "label": "Reddit post with a photo of the alleged owl",
+      "url": "https://www.reddit.com/r/boston/comments/1ygyavg/more_brookline_owl_attacks_since_capture_alleged/19tvnkyttwiox/"
+     },
+     {
+      "label": "Audubon article on the owl theory in the Peterson murder case",
+      "url": "https://www.audubon.org/magazine/was-owl-real-culprit-peterson-murder-mystery"
+     }
+    ],
+    "main_view": "Most commenters say the owl attacks in Brookline, outside Boston, continue because nesting holes and big trees are scarce, so other owls move in after one is removed. Several note the captured owl died of rat poison, which they call a serious wildlife hazard.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Les autorités de Brookline ont indiqué que la chouette capturée était probablement morte d'un empoisonnement au rodenticide, c'est-à-dire à la mort-aux-rats. Selon des commentateurs, la capture elle-même n'a pas causé la mort.",
+      "Un commentateur qui dit habiter Brookline affirme que les attaques en piqué ont jusqu'ici surtout provoqué des griffures et de petites coupures, pas de blessures graves.",
+      "Un commentateur qui dit connaître les chouettes européennes explique que ces oiseaux défendent leur nid en frappant les gens au visage. Les grimpeurs devraient donc porter des lunettes de protection près des nids, selon lui."
+     ],
+     "disagreement": "Un commentateur affirme que le problème ne vient pas des chouettes mais du manque de grands arbres et de cavités pour nicher. Retirer les oiseaux ne mettra donc pas fin aux attaques, selon lui. Un autre estime qu'il s'agit d'une vague d'inquiétude alimentée par les médias, et non d'une hausse réelle des incidents.",
+     "links": [
+      {
+       "label": "Reportage de Boston 25 News sur la chouette morte empoisonnée à la mort-aux-rats",
+       "url": "https://www.boston25news.com/news/local/owls-can-be-tricky-town-brookline-confirms-assaulting-owl-still-loose/VH5ULHEHD5DXBKXXYCZ2CLPHJ4/"
+      },
+      {
+       "label": "Publication Reddit avec une photo de la chouette présumée",
+       "url": "https://www.reddit.com/r/boston/comments/1ygyavg/more_brookline_owl_attacks_since_capture_alleged/19tvnkyttwiox/"
+      },
+      {
+       "label": "Article d'Audubon sur l'hypothèse de la chouette dans l'affaire du meurtre Peterson",
+       "url": "https://www.audubon.org/magazine/was-owl-real-culprit-peterson-murder-mystery"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les attaques de chouettes se poursuivent à Brookline, près de Boston, faute de cavités de nidification et de grands arbres. Selon eux, d'autres chouettes s'installent dès qu'une est retirée. Plusieurs relèvent que la chouette capturée est morte empoisonnée par de la mort-aux-rats, un danger sérieux pour la faune, disent-ils.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d4127c278b1b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Les attaques de chouette se poursuivent à Brookline malgré la capture d'un oiseau suspect",
+     "links": [
+      {
+       "text": "chouette rayée",
+       "title": "Chouette rayée",
+       "url": "https://fr.wikipedia.org/wiki/Chouette_ray%C3%A9e"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les attaques de chouette contre des habitants de Brookline, dans le Massachusetts, se sont poursuivies après la capture par les agents de la fourrière animale d'un oiseau jugé responsable, selon NewsNation.",
+      "Le service de contrôle animalier de Brookline a capturé une chouette rayée un mardi dans le parc Griggs, selon CBS Boston. Il travaillait en lien avec des agents de l'État chargés de la protection de la nature et de la faune. Les responsables ont expliqué que les chouettes rayées sont territoriales, ce qui expliquerait probablement ce comportement. Ils ont ajouté ne pas pouvoir être totalement sûrs d'avoir capturé le bon oiseau, car un mâle et une femelle partagent parfois un même territoire de chasse.",
+      "Les responsables ont d'abord pensé que la chouette avait un partenaire qui gardait un nid, selon NewsNation. Ils ont ensuite constaté qu'elle était trop jeune pour s'être accouplée. On ignore s'ils ont capturé la mauvaise chouette ou si plusieurs oiseaux agressifs sont en cause.",
+      "Les habitants ont commencé à signaler des attaques en novembre. Ils décrivent un oiseau qui fond sur eux dans l'obscurité et les griffe. Une journaliste de Brookline News qui enquêtait sur ces signalements a elle-même été attaquée. Le service de contrôle animalier prévoit de déplacer la chouette qu'il trouvera vers une zone plus isolée."
+     ],
+     "problems": [],
+     "source": "d6141ed05e69",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50872035",
+   "id": 50872035,
+   "score": 64,
+   "summary": {
+    "article_type": "news",
+    "headline": "Owl attacks continue in Brookline after capture of suspected bird",
+    "links": [
+     {
+      "text": "barred owl",
+      "title": "Barred owl",
+      "url": "https://en.wikipedia.org/wiki/Barred_owl"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Owl attacks on people in Brookline, Massachusetts, have continued after animal control officers caught a bird they believed was responsible, NewsNation reported.",
+     "Brookline Animal Control, working with state conservation and wildlife officers, captured a barred owl in Griggs Park on a Tuesday, CBS Boston reported. Officials said barred owls are territorial, a likely cause of the behavior. They also said they could not be fully sure they had the right bird, because a male and female sometimes share a hunting area.",
+     "Officials first thought the owl had a mate guarding a nest, NewsNation reported, but then found it was too young to have mated. It is unclear whether they caught the wrong owl or whether several aggressive birds are involved.",
+     "Residents began reporting attacks in November, describing a bird swooping on them in the dark and scratching them. A Brookline News reporter looking into the reports was herself attacked. Animal control plans to move the owl it finds to a more remote area."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "NewsNation",
+      "url": "https://www.yahoo.com/news/articles/owl-attacks-continue-despite-capture-171531405.html"
+     },
+     {
+      "label": "CBS Boston",
+      "url": "https://www.cbsnews.com/boston/news/brookline-massachusetts-owl-captured/"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797126801,
+   "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html"
+  },
   "50872804": {
    "article_status": "full",
    "best_rank": 5,
@@ -339,6 +803,141 @@
     "hardware"
    ],
    "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html"
+  },
+  "50887502": {
+   "article_status": "unavailable",
+   "best_rank": 13,
+   "by": "pndy",
+   "comments": 61,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a tool that restores missing marks uses a small neural network that reads 38 characters on each side of a letter. It can tell that sad means court (sąd) or orchard (sad) from context.",
+     "A commenter who says they are a Polish parent notes that people correct Polish speakers out of habit. A learner also explains that ę is often pronounced like a plain e at the end of words. This can change meaning, as in płaczę (I am crying) and płacze (it is crying).",
+     "One commenter notes that the Polish word for a small tail, ogonek, has no common English name."
+    ],
+    "comment_count": 61,
+    "comments_read": 31,
+    "disagreement": "One commenter argues that the design rules for the small marks, called ogonek, are only style preferences and that the font complaints are overstated.",
+    "links": [
+     {
+      "label": "Open-source tool that restores Polish diacritics from context",
+      "url": "https://github.com/kjanus03/ogonki"
+     },
+     {
+      "label": "Wikipedia page on the BÉPO keyboard layout, which supports Polish letters",
+      "url": "https://en.wikipedia.org/wiki/B%C3%89PO"
+     },
+     {
+      "label": "Blog post on writing Polish without diacritics",
+      "url": "https://komando1.substack.com/p/like-english-but-without-the-words"
+     }
+    ],
+    "main_view": "Most commenters treat Polish diacritics, the small marks like ą and ę, as useful for clear meaning. Several say they skip them in casual texting because context usually shows the meaning.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir conçu un outil qui rétablit les signes manquants. Il s'appuie sur un petit réseau de neurones qui lit 38 caractères de chaque côté d'une lettre. L'outil distingue ainsi, selon le contexte, sad au sens de tribunal (sąd) ou de verger (sad).",
+      "Un commentateur, qui se présente comme parent polonais, note que l'on corrige les locuteurs polonais par habitude. Un apprenant explique que ę se prononce souvent comme un simple e en fin de mot. Cela peut changer le sens, comme dans płaczę (je pleure) et płacze (il pleure).",
+      "Un commentateur relève que le mot polonais désignant une petite queue, ogonek, n'a pas d'équivalent courant en anglais."
+     ],
+     "disagreement": "Un commentateur estime que les règles de dessin de ces petits signes, appelés ogonek, ne sont que des préférences de style. Selon lui, les critiques visant les polices de caractères sont exagérées.",
+     "links": [
+      {
+       "label": "Outil libre qui rétablit les diacritiques polonais à partir du contexte",
+       "url": "https://github.com/kjanus03/ogonki"
+      },
+      {
+       "label": "Page Wikipédia sur la disposition de clavier BÉPO, compatible avec les lettres polonaises",
+       "url": "https://en.wikipedia.org/wiki/B%C3%89PO"
+      },
+      {
+       "label": "Article de blog sur l'écriture du polonais sans diacritiques",
+       "url": "https://komando1.substack.com/p/like-english-but-without-the-words"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent les signes diacritiques polonais, ces petits signes comme ą et ę, utiles pour un sens clair. Plusieurs disent s'en passer dans leurs messages informels, car le contexte suffit en général à comprendre.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "0dde06a428cb",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le guide d'Adam Twardoch présente les signes utilisés dans les lettres polonaises",
+     "links": [
+      {
+       "text": "signes diacritiques",
+       "title": "Diacritique",
+       "url": "https://fr.wikipedia.org/wiki/Diacritique"
+      },
+      {
+       "text": "accent aigu",
+       "title": "Accent aigu",
+       "url": "https://fr.wikipedia.org/wiki/Accent_aigu"
+      },
+      {
+       "text": "ogonek",
+       "title": "Ogonek",
+       "url": "https://fr.wikipedia.org/wiki/Ogonek"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Adam Twardoch a publié en anglais un guide intitulé « Polish Diacritics: how to? », consacré aux signes diacritiques de l'alphabet polonais. Les signes diacritiques sont de petits signes ajoutés aux lettres pour en modifier le son.",
+      "Le guide compte cinq sections. Une introduction présente les remerciements, un avertissement et l'alphabet polonais. Les quatre autres sections traitent chacune d'un signe.",
+      "Le « kropka » est un point placé au-dessus de la lettre z. La « kreska » s'emploie sur c, n, o, s et z. Selon le guide, ce n'est « pas exactement » un accent aigu, le signe incliné utilisé en français et en espagnol.",
+      "Adam Twardoch qualifie l'« ogonek », un petit crochet placé sous une lettre, de « caractère polonais le plus célèbre ». La dernière section porte sur le l barré d'un trait. Le guide précise que cette lettre a plusieurs noms, dont lslash et barred l."
+     ],
+     "problems": [],
+     "source": "250d3378637f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50887502",
+   "id": 50887502,
+   "score": 105,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Adam Twardoch's guide covers the marks used in Polish letters",
+    "links": [
+     {
+      "text": "Diacritics",
+      "title": "Diacritic",
+      "url": "https://en.wikipedia.org/wiki/Diacritic"
+     },
+     {
+      "text": "acute accent",
+      "title": "Acute accent",
+      "url": "https://en.wikipedia.org/wiki/Acute_accent"
+     },
+     {
+      "text": "ogonek",
+      "title": "Ogonek",
+      "url": "https://en.wikipedia.org/wiki/Ogonek"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Adam Twardoch has published a guide in English called \"Polish Diacritics: how to?\" that covers the accent marks used in the Polish alphabet. Diacritics are small marks added to letters to change their sound.",
+     "The guide has five sections. An introduction gives credits, a disclaimer and the Polish alphabet. The other four each cover one mark.",
+     "The \"kropka\" is a dot that appears above the letter z. The \"kreska\" is used on c, n, o, s and z. The guide describes it as \"not exactly\" an acute accent, the slanted mark used in French and Spanish.",
+     "Twardoch calls the \"ogonek\", a small hook below a letter, \"the most famous Polish character\". The last section covers the l with a stroke through it. The guide notes that this letter goes by several names, including lslash and barred l."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797240061,
+   "title": "Polish Diacritics: How To?",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.twardoch.com/download/polishhowto/index.html"
   },
   "50889013": {
    "article_status": "full",
@@ -2029,7 +2628,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "amima",
-   "comments": 1108,
+   "comments": 1395,
    "discussion": {
     "additions": [
      "Skydive is a computer-control tool from OpenAI. It sees a live video feed of the screen and can click, type and move between apps.",
@@ -2097,7 +2696,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50895017",
    "id": 50895017,
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
-   "score": 1268,
+   "score": 1626,
    "summary": {
     "article_type": "release",
     "headline": "OpenAI releases Skydive, a faster way for ChatGPT to operate a Mac",
@@ -2839,7 +3438,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "bigwheels",
-   "comments": 165,
+   "comments": 400,
    "discussion": {
     "additions": [
      "A commenter who says they used the model for WW2 industrial 3D designs says it now beats Claude Opus 5.5 at this work. They say it costs about a fifth to a third of their usage limit.",
@@ -2928,7 +3527,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50899404",
    "id": 50899404,
    "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
-   "score": 398,
+   "score": 851,
    "summary": {
     "article_type": "opinion",
     "headline": "OpenAI's GPT-6.3 Astra builds animated videos by writing its own code",
@@ -3285,6 +3884,1862 @@
     "programming"
    ],
    "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+  },
+  "50903429": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "exploraz",
+   "comments": 16,
+   "fr": {
+    "summary": {
+     "headline": "Le module de batterie du Xserve RAID d'Apple contient une batterie d'iBook",
+     "links": [
+      {
+       "text": "Xserve RAID",
+       "title": "Xserve RAID",
+       "url": "https://en.wikipedia.org/wiki/Xserve_RAID"
+      },
+      {
+       "text": "iBook G3/G4",
+       "title": "IBook",
+       "url": "https://fr.wikipedia.org/wiki/IBook"
+      },
+      {
+       "text": "Claude",
+       "title": "Claude (modèle de langage)",
+       "url": "https://fr.wikipedia.org/wiki/Claude_(mod%C3%A8le_de_langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le module de batterie du Xserve RAID d'Apple contient une batterie standard d'ordinateur portable iBook G3/G4 de 12 pouces, selon un démontage réalisé par le blogueur Jeff Geerling. Le Xserve RAID est une unité de stockage sur disques pour serveurs, montée en baie.",
+      "Jeff Geerling a acheté un Xserve RAID sur Facebook Marketplace, avec deux Xserve à processeur Intel, des pièces détachées et un module de batterie de rechange, référence Apple 620-2743. Il écrit n'avoir trouvé presque aucune documentation sur ce module en ligne. Il l'a donc ouvert pour décrire sa conception et aider d'autres personnes à le réparer.",
+      "Quatre vis cruciformes et une languette en plastique maintiennent le capot en aluminium. À l'intérieur se trouvent une batterie d'iBook, référence A1061-A, et une carte d'alimentation portant l'inscription 820-1526-A.",
+      "Jeff Geerling dit aussi avoir demandé à Claude, un modèle d'intelligence artificielle, de reconstituer par rétro-ingénierie le protocole d'administration de l'appareil conçu par Apple. Claude a créé un outil en mode texte, xraid, qui affiche l'état du système sans recourir à ses anciens Mac sous OS X 10.5."
+     ],
+     "problems": [],
+     "source": "9f292ea9a66a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50903429",
+   "id": 50903429,
+   "score": 83,
+   "summary": {
+    "article_type": "other",
+    "headline": "Apple's Xserve RAID battery module contains an iBook laptop battery",
+    "links": [
+     {
+      "text": "Xserve RAID",
+      "title": "Xserve RAID",
+      "url": "https://en.wikipedia.org/wiki/Xserve_RAID"
+     },
+     {
+      "text": "iBook G3/G4",
+      "title": "IBook",
+      "url": "https://en.wikipedia.org/wiki/IBook"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The battery module in Apple's Xserve RAID contains a standard 12-inch iBook G3/G4 laptop battery, according to a teardown by blogger Jeff Geerling. The Xserve RAID is a rack-mounted disk storage unit for servers.",
+     "Geerling bought an Xserve RAID through Facebook Marketplace, along with two Intel Xserves, spare parts and a spare battery module, Apple part number 620-2743. He writes that he found almost no documentation on the module online, so he opened it to record how it is built and help others repair it.",
+     "Four Phillips screws and a plastic tab hold the aluminum cover in place. Inside are an iBook battery, part number A1061-A, and a power board marked 820-1526-A.",
+     "Geerling also says he had Claude, an AI model, reverse-engineer Apple's admin protocol for the device. It built a text-based tool, xraid, that shows system status without his older Macs running OS X 10.5."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797333149,
+   "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/"
+  },
+  "50903585": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "goatley",
+   "comments": 261,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a software factory for a mature infrastructure company says the main work was handling many small edge cases. Examples include unclear API shapes and missing keys.",
+     "A commenter who says they built a GPU job classifier says a blind agent found more general solutions. That agent saw only keep or discard results, not the underlying data.",
+     "A commenter says the agent writes its own tests, so a separate auditor with fresh context is needed. The auditor checks that every requirement is covered."
+    ],
+    "comment_count": 261,
+    "comments_read": 136,
+    "disagreement": "A few commenters say the approach already works in practice. One says an AI agent built a voice chat app and a second says a tester-and-reviewer loop improved output, while skeptics argue such apps are sloppy and hard to maintain.",
+    "links": [
+     {
+      "label": "Wikipedia article on cybernetics, the older field the idea echoes",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+     },
+     {
+      "label": "Paper cited on whether test-count rules help language models",
+      "url": "https://arxiv.org/abs/2602.07900"
+     },
+     {
+      "label": "Author's write-up of a rules-based GPU job classifier built with an agent loop",
+      "url": "https://ttanv.github.io/blog/gpu-classifier/"
+     }
+    ],
+    "main_view": "Most commenters treat loop engineering as a repackaged version of older ideas like feedback loops, cybernetics, TDD and Agile. Many doubt that one-shot AI apps hold up in production, and several say the hype serves AI vendors who sell tokens.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir construit une « usine à logiciels » pour une entreprise d'infrastructure bien établie, explique que le gros du travail a consisté à gérer de nombreux petits cas limites. Il cite des formats d'API mal définis et des clés manquantes.",
+      "Un commentateur, qui dit avoir construit un classificateur de tâches GPU, affirme qu'un agent « aveugle » a trouvé des solutions plus générales. Cet agent ne voyait que les résultats à conserver ou à rejeter, pas les données sous-jacentes.",
+      "Un commentateur souligne que l'agent écrit ses propres tests. Selon lui, il faut donc un auditeur distinct, doté d'un contexte vierge. Cet auditeur vérifie que chaque exigence est couverte."
+     ],
+     "disagreement": "Quelques commentateurs affirment que la méthode fonctionne déjà en pratique. L'un dit qu'un agent d'IA a créé une application de discussion vocale. Un deuxième affirme qu'une boucle associant un testeur et un relecteur a amélioré le résultat. Les sceptiques jugent ces applications bâclées et difficiles à maintenir.",
+     "links": [
+      {
+       "label": "Article de Wikipédia sur la cybernétique, le domaine plus ancien dont l'idée se fait l'écho",
+       "url": "https://en.wikipedia.org/wiki/Cybernetics"
+      },
+      {
+       "label": "Article scientifique cité sur l'utilité des règles imposant un nombre de tests aux modèles de langage",
+       "url": "https://arxiv.org/abs/2602.07900"
+      },
+      {
+       "label": "Compte rendu de l'auteur sur un classificateur de tâches GPU fondé sur des règles, construit avec une boucle d'agent",
+       "url": "https://ttanv.github.io/blog/gpu-classifier/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans le « loop engineering » une version reconditionnée d'idées plus anciennes, comme les boucles de rétroaction, la cybernétique, le TDD (développement piloté par les tests) et la méthode Agile. Beaucoup doutent que des applications créées d'un seul coup par une IA tiennent en production. Plusieurs estiment que l'engouement profite aux fournisseurs d'IA qui vendent des tokens.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "91bd9173b4f4",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur énonce neuf principes pour faire tourner des boucles autonomes de code",
+     "links": [
+      {
+       "text": "pull requests",
+       "title": "Gestion de version décentralisée",
+       "url": "https://fr.wikipedia.org/wiki/Gestion_de_version_d%C3%A9centralis%C3%A9e"
+      },
+      {
+       "text": "intégration continue",
+       "title": "Intégration continue",
+       "url": "https://fr.wikipedia.org/wiki/Int%C3%A9gration_continue"
+      },
+      {
+       "text": "cordon andon",
+       "title": "Andon (gestion)",
+       "url": "https://fr.wikipedia.org/wiki/Andon_(gestion)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Jonathan Nen expose des principes d'« ingénierie des boucles ». Il s'agit de concevoir des systèmes où une IA travaille, vérifie ses résultats et se corrige de façon répétée. Selon lui, cela exige des objectifs clairs et une certaine tolérance aux régressions.",
+      "Il énumère neuf principes. Chaque boucle doit avoir un seul objectif mesurable et être seule responsable de sa production, afin que deux boucles ne défassent pas le travail l'une de l'autre. Les boucles doivent se mettre en pause quand trop de pull requests, ou propositions de modification du code, attendent une relecture. Une boucle au moins doit pouvoir supprimer du code, et aucune ne peut réécrire ses propres instructions.",
+      "Il dit avoir fusionné 100 pull requests en une journée, dont 23 automatiquement. Il est ensuite monté à 200 en améliorant la fusion automatique plutôt qu'en relisant davantage. Son équipe a réduit de dix minutes à quatre-vingt-dix secondes la compilation en intégration continue, l'étape de tests automatisés qui précède la fusion du code.",
+      "Dans son entreprise, Pyn, un agent examine les enregistrements PostHog de sessions d'utilisateurs et corrige les problèmes qu'il détecte. Il décrit aussi un bouton d'arrêt d'urgence inspiré du cordon andon de Toyota, qui permet à tout ouvrier d'arrêter une chaîne de production."
+     ],
+     "problems": [],
+     "source": "fa8deb3af7a1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50903585",
+   "id": 50903585,
+   "image": "https://jonathannen.com/images/2026-12-14-principles-of-loop-engineering-thumb.jpg",
+   "score": 391,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer sets out nine principles for running autonomous AI coding loops",
+    "links": [
+     {
+      "text": "pull requests",
+      "title": "Distributed version control",
+      "url": "https://en.wikipedia.org/wiki/Distributed_version_control"
+     },
+     {
+      "text": "CI",
+      "title": "Continuous integration",
+      "url": "https://en.wikipedia.org/wiki/Continuous_integration"
+     },
+     {
+      "text": "andon cord",
+      "title": "Andon (manufacturing)",
+      "url": "https://en.wikipedia.org/wiki/Andon_(manufacturing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Jonathan Nen sets out principles for \"loop engineering\", designing systems where AI repeatedly works, checks results and corrects itself. He argues it needs clear goals and a tolerance for some regression.",
+     "He lists nine principles. Each loop should have one measurable purpose and sole ownership of its output, so two loops do not undo each other's work. Loops should pause when too many pull requests, or proposed code changes, are waiting for review. Some loop must be able to remove code, and no loop may rewrite its own instructions.",
+     "He reports merging 100 pull requests in one day, 23 of them automatically, and later reaching 200 by improving automerge rather than reviewing more. His team cut build times in CI, the automated testing step before code is merged, from ten minutes to ninety seconds.",
+     "At his company Pyn, an agent watches PostHog session recordings of users and fixes problems it finds. He also describes a kill switch modeled on Toyota's andon cord, which lets any worker stop a production line."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797334541,
+   "title": "Principles of Loop Engineering",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://jonathannen.com/principles-of-loop-engineering/"
+  },
+  "50905666": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "technics256",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Le projet Go exige que ses contributeurs comprennent et relisent le code produit par IA",
+     "links": [
+      {
+       "text": "langage de programmation Go",
+       "title": "Go (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Go_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le projet Go, qui développe le langage de programmation Go de Google, affirme que ses contributeurs doivent désormais relire eux-mêmes leurs propositions et les comprendre entièrement. Il invoque un afflux de code généré par intelligence artificielle.",
+      "Le projet a publié les chiffres sur son blog. Le nombre total de « change lists », le terme employé par Go pour les modifications de code proposées, a plus que doublé ces trois derniers mois par rapport à l'année précédente. Les contributions « occasionnelles » ont triplé, tandis que la part acceptée a été divisée par deux, à 30 %.",
+      "Selon ces règles, les contributeurs doivent pouvoir expliquer chaque ligne modifiée. Les outils d'IA ne peuvent pas figurer comme coauteurs, et les signalements de bogues doivent préciser pourquoi ils sont importants. Les descriptions de modifications doivent commencer par un bref résumé, de préférence rédigé à la main.",
+      "Les mainteneurs peuvent fermer sans examen les contributions qui enfreignent ces règles, et les récidivistes peuvent être exclus. Le projet estime que les logiciels conçus avec Go, comme les systèmes bancaires et de santé, nécessitent une relecture humaine. Il envisage aussi un fichier AGENTS.md, un ensemble d'instructions destiné aux agents de programmation dotés d'IA."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "1825d7e2133b",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50905666",
+   "id": 50905666,
+   "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+   "score": 72,
+   "summary": {
+    "article_type": "news",
+    "headline": "Go project requires contributors to understand and review AI-generated code",
+    "links": [
+     {
+      "text": "Go programming language",
+      "title": "Go (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Go project, which develops Google's Go programming language, says contributors must now self-review and fully understand their submissions. It cites a flood of AI-generated code as the reason.",
+     "The project gave the figures in a post on its blog. Total change lists, Go's term for proposed code changes, have more than doubled over the past three months compared with a year earlier. \"Casual\" contributions have tripled, while the share accepted has halved to 30%.",
+     "Under the policy, contributors must be able to explain every changed line. AI tools may not be listed as co-authors, and bug reports must state why they matter. Descriptions of changes must open with a short summary, preferably written by hand.",
+     "Maintainers may close contributions that break the rules without review, and repeat offenders may be banned. The project says software built with Go, such as banking and healthcare systems, needs human review. It is also considering an AGENTS.md file, a set of instructions aimed at AI coding agents."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797346427,
+   "title": "Go Contributions in the LLM Era",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://go.dev/blog/llm-era"
+  },
+  "50905670": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "ok_major_9889",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Avec pfw, les administrateurs Linux écrivent leurs règles de pare-feu sous forme de code",
+     "links": [
+      {
+       "text": "eBPF",
+       "title": "EBPF",
+       "url": "https://en.wikipedia.org/wiki/EBPF"
+      },
+      {
+       "text": "XDP",
+       "title": "Express Data Path",
+       "url": "https://en.wikipedia.org/wiki/Express_Data_Path"
+      },
+      {
+       "text": "user-agent",
+       "title": "User agent",
+       "url": "https://fr.wikipedia.org/wiki/User_agent"
+      },
+      {
+       "text": "git",
+       "title": "Git",
+       "url": "https://fr.wikipedia.org/wiki/Git"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "pfw est un nouveau pare-feu pour Linux qui inspecte le contenu de chaque paquet réseau et applique des règles écrites sous forme de courts programmes, selon son site internet.",
+      "Il repose sur eBPF, une fonction de Linux qui exécute de petits programmes au cœur du système d'exploitation. Les règles s'exécutent au niveau de XDP, un point d'accroche qui traite les paquets avant le reste du système. pfw comptabilise chaque décision selon la règle qui l'a prise.",
+      "Une politique donnée en exemple sur le site interrompt toute requête web dont le user-agent, l'étiquette qu'un client envoie pour s'identifier, désigne un robot d'exploration d'IA comme GPTBot, ClaudeBot ou Bytespider.",
+      "Les administrateurs peuvent faire tourner une politique en « mode fantôme » pour voir ce qu'elle intercepterait sans rien bloquer. Ils peuvent aussi déployer de nouvelles politiques sans interruption de service. Les politiques peuvent être stockées dans git, un système de gestion de versions. Les règles portant sur le contenu ne fonctionnent que sur le trafic non chiffré. pfw nécessite un noyau Linux 6.1 ou plus récent."
+     ],
+     "problems": [],
+     "source": "f439a214e704",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50905670",
+   "id": 50905670,
+   "image": "https://pfw.sh/og.png",
+   "score": 24,
+   "summary": {
+    "article_type": "release",
+    "headline": "pfw lets Linux administrators write firewall rules as code",
+    "links": [
+     {
+      "text": "eBPF",
+      "title": "EBPF",
+      "url": "https://en.wikipedia.org/wiki/EBPF"
+     },
+     {
+      "text": "XDP",
+      "title": "Express Data Path",
+      "url": "https://en.wikipedia.org/wiki/Express_Data_Path"
+     },
+     {
+      "text": "user-agent",
+      "title": "User agent",
+      "url": "https://en.wikipedia.org/wiki/User_agent"
+     },
+     {
+      "text": "git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "pfw is a new firewall for Linux that inspects the contents of each network packet and applies rules written as short programs, according to its website.",
+     "It is built on eBPF, a Linux feature that runs small programs inside the operating system's core. The rules run at XDP, a hook that handles packets before the rest of the system sees them. pfw counts every decision by the rule that made it.",
+     "An example policy on the site resets any web request whose user-agent, the label a client sends to identify itself, names an AI crawler such as GPTBot, ClaudeBot or Bytespider.",
+     "Administrators can run a policy in \"shadow mode\" to see what it would catch without blocking anything, and push new policies without downtime. Policies can be stored in git, a version-control system. Content rules only work on unencrypted traffic. pfw requires Linux kernel 6.1 or newer."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797346439,
+   "title": "A Programmable Firewall for Linux",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://pfw.sh/"
+  },
+  "50905672": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "hasheddan",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Un blogueur teste l'ajustement de modèles d'IA par suppression de quelques poids",
+     "links": [
+      {
+       "text": "grand modèle de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "L'affinage",
+       "title": "Réglage fin",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9glage_fin"
+      },
+      {
+       "text": "Wordle",
+       "title": "Wordle",
+       "url": "https://fr.wikipedia.org/wiki/Wordle"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, Ian Barber décrit l'essai d'une méthode qui ajuste un grand modèle de langage en supprimant certains de ses poids au lieu de les modifier. Cette méthode, appelée Deletion Tuning, est issue d'un article de Lu et al.",
+      "L'affinage, c'est-à-dire le réentraînement d'un modèle pour une nouvelle tâche, modifie normalement les poids, les nombres qu'un modèle apprend. L'article propose plutôt de mettre à zéro des poids dans des matrices dites « gate », qui contrôlent l'information circulant dans certaines parties du modèle. Selon l'article, les masques obtenus sont plus petits de plusieurs ordres de grandeur que les sauvegardes d'un affinage complet. Ils touchent moins de 0,05 % des poids et dégradent moins les compétences acquises.",
+      "Ian Barber a entraîné le modèle LFM3-1.7B de Liquid à jouer à Wordle. Le modèle de base n'a trouvé aucune bonne réponse. Le Deletion Tuning a atteint 81 %, contre 69 % pour l'affinage complet et 68 % pour LoRA, une méthode qui ajoute un petit adaptateur au modèle. Il prévient qu'il n'a effectué que quelques essais.",
+      "Son masque pesait environ 4 Mo, soit moins clairsemé que ceux de l'article. Deux essais lancés avec des graines aléatoires différentes ont obtenu le même score, mais n'avaient en commun qu'environ 6 % de leurs suppressions."
+     ],
+     "problems": [],
+     "source": "cf9fde15a190",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50905672",
+   "id": 50905672,
+   "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9pYW5iYXJiZXIuYmxvZ1wvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNFwvMTFcL2Nyb3BwZWQtbG9nby1yZW1vdmViZy1wcmV2aWV3LnBuZz9maXQ9NDI1JTJDNDI1JnNzbD0xIiwidHh0IjoiSWFuXHUyMDE5cyBCbG9nIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjIzODYzMzU2NX0.fq3U-V5MT1pTFs8OrXpT6sb83b9JfIPBwAcqO8AHRQQMQ",
+   "score": 56,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger tests fine-tuning AI models by deleting a few weights",
+    "links": [
+     {
+      "text": "large language model",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Fine-tuning",
+      "title": "Fine-tuning (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)"
+     },
+     {
+      "text": "Wordle",
+      "title": "Wordle",
+      "url": "https://en.wikipedia.org/wiki/Wordle"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Ian Barber describes testing a method that adjusts a large language model by deleting some of its weights rather than changing them. The method, called Deletion Tuning, comes from a paper by Lu et al.",
+     "Fine-tuning, the retraining of a model for a new task, normally modifies weights, the numbers a model learns. The paper instead zeroes weights in \"gate\" matrices, which control what information passes through parts of the model. According to the paper, the resulting masks are orders of magnitude smaller than full fine-tuning checkpoints, touch under 0.05% of weights, and erode prior skills less.",
+     "Barber trained Liquid's LFM3-1.7B model to play Wordle. The base model got nothing right. Deletion tuning reached 81%, versus 69% for full fine-tuning and 68% for LoRA, a method that adds a small adapter to the model. He cautions that he used only a few runs.",
+     "His mask was about 4MB, less sparse than the paper's. Two runs with different random seeds reached the same score but shared only about 6% of their deletions."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797346442,
+   "title": "This Weight Does Not Spark Joy",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"
+  },
+  "50905922": {
+   "article_status": "unavailable",
+   "best_rank": 9,
+   "by": "gmays",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a similar system for a client reports that Google retired the search API they relied on, forcing a switch to another vendor.",
+     "A commenter says the demo's example, checking daily trending repositories on GitHub, is slow and pointless, and that such pages get overloaded by automated traffic.",
+     "A commenter notes that the page's text was poorly machine-translated into Swedish for their browser, while the examples were left untranslated."
+    ],
+    "comment_count": 29,
+    "comments_read": 23,
+    "disagreement": "One commenter says the tool's own benchmark shows it scoring slightly below OpenAI's computer use tool on cost and success, though the gap is small. Another says Meta's agent passed several captcha tests without trouble, which challenges the view that captchas will stop agents.",
+    "links": [],
+    "main_view": "Most commenters doubt the browser-based agent tool has a clear edge over rivals. Several question how Perplexity makes money and whether websites will keep letting AI agents operate their pages.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir conçu un système similaire pour un client, raconte que Google a supprimé l'API de recherche qu'il utilisait. Il a dû passer chez un autre fournisseur.",
+      "Un commentateur juge lent et inutile l'exemple de la démonstration, qui consiste à consulter chaque jour les dépôts en vogue sur GitHub. Selon lui, ces pages sont saturées par le trafic automatisé.",
+      "Un commentateur relève que le texte de la page a été mal traduit automatiquement en suédois dans son navigateur, alors que les exemples sont restés en anglais."
+     ],
+     "disagreement": "Un commentateur affirme que le propre banc d'essai de l'outil le place légèrement derrière l'outil de contrôle d'ordinateur d'OpenAI, en coût comme en taux de réussite, même si l'écart est faible. Un autre dit que l'agent de Meta a franchi sans difficulté plusieurs tests captcha. Cela contredit l'idée que les captchas arrêteront les agents.",
+     "links": [],
+     "main_view": "La plupart des commentateurs doutent que cet outil d'agent intégré au navigateur ait un net avantage sur ses concurrents. Plusieurs s'interrogent sur le modèle économique de Perplexity. Ils se demandent aussi si les sites web continueront de laisser des agents d'IA agir sur leurs pages.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "4870b8f5e8f5",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Perplexity ajoute un navigateur web pour agents d'IA à son Agent API",
+     "links": [
+      {
+       "text": "Chromium",
+       "title": "Chromium",
+       "url": "https://fr.wikipedia.org/wiki/Chromium"
+      },
+      {
+       "text": "bac à sable",
+       "title": "Sandbox (sécurité informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Sandbox_(s%C3%A9curit%C3%A9_informatique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Perplexity a ajouté un outil de navigation à son Agent API, a annoncé l'entreprise dans un billet de blog daté du 10 décembre 2026. L'outil permet à des agents d'intelligence artificielle d'ouvrir des pages web, de cliquer, de remplir des formulaires et de lire les résultats.",
+      "Le navigateur fait tourner Chromium, le code libre sur lequel repose Google Chrome, dans le bac à sable de l'agent, un espace isolé où s'exécute le code. Plutôt que de s'appuyer surtout sur des captures d'écran, il fournit au modèle une version texte de la page, appelée arbre d'accessibilité. Il s'agit d'une liste structurée des éléments de la page. Le modèle peut toujours demander une capture d'écran. L'outil compte 23 fonctions.",
+      "Perplexity dit avoir testé des modèles d'OpenAI, d'Anthropic et de Google sur BU Bench V2.1, un ensemble de 200 tâches sur des sites web réels. Son outil a obtenu de meilleurs scores que l'outil de navigation de chaque fournisseur, mais pour un coût plus élevé par tâche. Claude Opus 5.5 a atteint 67,1 % pour 1,23 dollar par tâche, contre 54,3 % pour 0,86 dollar avec l'outil d'Anthropic.",
+      "Sur 500 questions de recherche issues du banc d'essai DeepSearchQA, la précision est passée de 84,2 % à 86,0 % avec le navigateur, selon l'entreprise."
+     ],
+     "problems": [],
+     "source": "216a67a2fe31",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50905922",
+   "id": 50905922,
+   "score": 57,
+   "summary": {
+    "article_type": "release",
+    "headline": "Perplexity adds a web browser for AI agents to its Agent API",
+    "links": [
+     {
+      "text": "Chromium",
+      "title": "Chromium (web browser)",
+      "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+     },
+     {
+      "text": "sandbox",
+      "title": "Sandbox (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Perplexity has added a browser tool to its Agent API, the company said in a blog post dated December 10, 2026. The tool lets AI agents open web pages, click, fill in forms and read results.",
+     "The browser runs Chromium, the open-source code behind Google Chrome, inside the agent's sandbox, an isolated space for running code. Rather than relying mainly on screenshots, it gives the model a text view of the page called an accessibility tree, a structured list of a page's elements. The model can still request a screenshot. The tool has 23 functions.",
+     "Perplexity says it tested models from OpenAI, Anthropic and Google on BU Bench V2.1, 200 tasks on live websites. Its tool scored higher than each vendor's own browser tool but cost more per task. Claude Opus 5.5 scored 67.1% at $1.23 per task, against 54.3% at $0.86 with Anthropic's tool.",
+     "On 500 research questions from the DeepSearchQA benchmark, accuracy rose from 84.2% to 86.0% with the browser, the company says."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797347639,
+   "title": "Perplexity: The Browser in the Agent API",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+  },
+  "50905945": {
+   "article_status": "partial",
+   "best_rank": 16,
+   "by": "danielmillward",
+   "comments": 9,
+   "fr": {
+    "summary": {
+     "headline": "OpenAI publie un article affirmant démontrer la conjecture de Beal",
+     "links": [
+      {
+       "text": "conjecture de Beal",
+       "title": "Équation de Fermat généralisée",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89quation_de_Fermat_g%C3%A9n%C3%A9ralis%C3%A9e"
+      },
+      {
+       "text": "dernier théorème de Fermat",
+       "title": "Dernier théorème de Fermat",
+       "url": "https://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat"
+      },
+      {
+       "text": "répunits",
+       "title": "Répunit",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9punit"
+      },
+      {
+       "text": "entiers d'Eisenstein",
+       "title": "Entier d'Eisenstein",
+       "url": "https://fr.wikipedia.org/wiki/Entier_d'Eisenstein"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenAI a mis en ligne un article de mathématiques, daté du 14 décembre 2026, qui affirme démontrer la conjecture de Beal, un problème ouvert de longue date en théorie des nombres.",
+      "La conjecture dit que si x^i + y^j = z^k en nombres entiers positifs, avec tous les exposants au moins égaux à 3, alors x, y et z ont un facteur premier commun. Selon l'article, le cas des exposants égaux fournit une nouvelle démonstration du dernier théorème de Fermat. Celui-ci affirme qu'une telle somme n'existe pas quand les trois exposants sont identiques.",
+      "Les auteurs disent aussi résoudre l'équation de Nagell-Ljunggren, qui porte sur les répunits, des nombres comme 111 écrits dans une base donnée, lorsqu'ils sont des puissances parfaites. Ils ne trouvent que 121, 400 et 343. Ils montrent également que 9 − 8 = 1 est, à quelques variantes près, la seule façon dont deux puissances rationnelles signées peuvent avoir une somme égale à un.",
+      "La démonstration borne la taille de tout contre-exemple, puis écarte les cas restants par une recherche informatique en dessous de 2^57. Pour les sommes de deux cubes, elle utilise les entiers d'Eisenstein, un système de nombres fondé sur les racines cubiques de l'unité."
+     ],
+     "problems": [],
+     "source": "91ee7c3e51d9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50905945",
+   "id": 50905945,
+   "score": 22,
+   "summary": {
+    "article_type": "paper",
+    "headline": "OpenAI paper claims a proof of Beal's conjecture",
+    "links": [
+     {
+      "text": "Beal's conjecture",
+      "title": "Beal conjecture",
+      "url": "https://en.wikipedia.org/wiki/Beal_conjecture"
+     },
+     {
+      "text": "Fermat's Last Theorem",
+      "title": "Fermat's Last Theorem",
+      "url": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
+     },
+     {
+      "text": "repunits",
+      "title": "Repunit",
+      "url": "https://en.wikipedia.org/wiki/Repunit"
+     },
+     {
+      "text": "Eisenstein integers",
+      "title": "Eisenstein integer",
+      "url": "https://en.wikipedia.org/wiki/Eisenstein_integer"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI has posted a mathematics paper, dated December 14, 2026, that claims to prove Beal's conjecture, a long-standing open problem in number theory.",
+     "The conjecture says that if x^i + y^j = z^k in positive whole numbers with all exponents at least 3, then x, y and z share a prime factor. According to the paper, the case of equal exponents gives a new proof of Fermat's Last Theorem, which says no such sum exists when all three exponents match.",
+     "The authors say they also solve the Nagell–Ljunggren equation, about repunits, numbers like 111 written in some base, that are perfect powers. They find only 121, 400 and 343. They also show that 9 − 8 = 1 is essentially the only way two signed rational powers can sum to one.",
+     "The proof bounds the size of any counterexample, then rules out the remaining cases by computer search below 2^57. For sums of two cubes it uses Eisenstein integers, a number system built on cube roots of one."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797347741,
+   "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+  },
+  "50906074": {
+   "article_status": "unavailable",
+   "best_rank": 2,
+   "by": "akapadia4",
+   "comments": 187,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked on a large codebase before AI says experienced engineers build a mental model of complex systems. Personal projects are a way to build that model now.",
+     "A commenter who says they dropped out of college and later earned degrees says buying old textbooks and doing the sample problems without AI worked for them.",
+     "A commenter who says they are a business analyst with no formal tech training says an AI pair programmer helped them learn quickly. They say the work was not reviewed in depth."
+    ],
+    "comment_count": 187,
+    "comments_read": 144,
+    "disagreement": "Several commenters argue that hand-coding skills matter less now, since AI handles the mechanics and the valuable skills are system design and product thinking. One commenter says hand-typed code is not high-value and that the goal is to solve problems with tools.",
+    "links": [
+     {
+      "label": "Joel Spolsky essay on leaky abstractions, cited for why learning lower layers of software helps",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+     },
+     {
+      "label": "Jane Street Socratic tutor skill file for AI agents",
+      "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md"
+     },
+     {
+      "label": "Shikhu, an open source tool for building questioning habits while coding with agents",
+      "url": "https://github.com/arjunpatel7/shikhu"
+     }
+    ],
+    "main_view": "Most commenters say the way to avoid getting dumber is to keep doing hard work by hand, such as personal projects, reading books, or writing code without AI. Many add that AI can help learning if the user asks it to quiz them or explain code rather than just write it.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé sur une vaste base de code avant l'IA, explique que les ingénieurs expérimentés se construisent une représentation mentale des systèmes complexes. Selon lui, les projets personnels permettent aujourd'hui de bâtir cette représentation.",
+      "Un commentateur, qui dit avoir abandonné l'université avant d'obtenir plus tard des diplômes, raconte que l'achat de vieux manuels et la résolution de leurs exercices sans IA lui ont réussi.",
+      "Un commentateur, qui se présente comme analyste métier sans formation technique, dit qu'un assistant de programmation par IA l'a aidé à apprendre vite. Il précise que son travail n'a pas été relu en détail."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que savoir coder à la main compte moins aujourd'hui. Selon eux, l'IA prend en charge l'aspect mécanique, et les compétences utiles sont la conception de systèmes et la réflexion sur le produit. Un commentateur affirme que le code tapé à la main n'a pas beaucoup de valeur et que l'objectif est de résoudre des problèmes avec des outils.",
+     "links": [
+      {
+       "label": "Essai de Joel Spolsky sur les abstractions qui fuient, cité pour montrer l'utilité d'apprendre les couches inférieures du logiciel",
+       "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+      },
+      {
+       "label": "Fichier de compétence de Jane Street pour un tuteur socratique destiné aux agents d'IA",
+       "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md"
+      },
+      {
+       "label": "Shikhu, un outil open source pour prendre l'habitude de se poser des questions en codant avec des agents",
+       "url": "https://github.com/arjunpatel7/shikhu"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que, pour ne pas s'abêtir, il faut continuer à faire soi-même un travail exigeant. Ils citent les projets personnels, la lecture de livres ou l'écriture de code sans IA. Beaucoup ajoutent que l'IA peut aider à apprendre si l'utilisateur lui demande de l'interroger ou d'expliquer du code, plutôt que de simplement l'écrire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3d41326c02c9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906074",
+   "id": 50906074,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 209,
+   "time": 1797348374,
+   "title": "Ask HN: How do I stop getting dumber",
+   "topics": [
+    "culture"
+   ]
+  },
+  "50906148": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "ksec",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie ZRuby, une nouvelle version de Ruby écrite en Zig",
+     "links": [
+      {
+       "text": "langage de programmation Ruby",
+       "title": "Ruby (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Ruby_(informatique)"
+      },
+      {
+       "text": "Zig",
+       "title": "Zig (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Zig_(langage)"
+      },
+      {
+       "text": "compilation anticipée",
+       "title": "Compilation anticipée",
+       "url": "https://fr.wikipedia.org/wiki/Compilation_anticip%C3%A9e"
+      },
+      {
+       "text": "compilateur à la volée",
+       "title": "Compilation à la volée",
+       "url": "https://fr.wikipedia.org/wiki/Compilation_%C3%A0_la_vol%C3%A9e"
+      },
+      {
+       "text": "green threads",
+       "title": "Green thread",
+       "url": "https://en.wikipedia.org/wiki/Green_thread"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Aaron Patterson, connu sous le pseudonyme tenderlove, a publié ZRuby, une version du langage de programmation Ruby écrite en Zig, un langage de programmation système de bas niveau. Selon la page du projet, ZRuby renonce à certaines fonctions de Ruby peu utilisées. En échange, il gagne en vitesse ou en simplicité de mise en œuvre.",
+      "ZRuby est pour l'instant plus lent que CRuby, l'interpréteur Ruby standard. Son auteur dit viser une grande vitesse sur les applications de grande taille. Le projet prévoit de combiner la compilation anticipée avec un compilateur à la volée, qui transforme le code en instructions machine pendant l'exécution d'un programme.",
+      "Certaines modifications rompent la compatibilité. Les chaînes de caractères doivent être en UTF-8 ou en binaire, et la plupart des méthodes intégrées ne peuvent pas être redéfinies. Les annotations de type facultatives sont appliquées, et tout échec provoque une erreur fatale. ZRuby n'a pas de verrou global et exécute les threads sous forme de « green threads », des threads légers.",
+      "Selon le projet, la suite de tests de base de CRuby passe avec 7 échecs connus. Environ 2 970 des quelque 3 790 fichiers de spécification de Ruby sont exécutés lors des tests automatisés. ZRuby est distribué sous licence Apache 2.0."
+     ],
+     "problems": [],
+     "source": "8f19e6f2d254",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906148",
+   "id": 50906148,
+   "image": "https://opengraph.githubassets.com/1/tenderlove/zruby",
+   "score": 60,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases ZRuby, a new Ruby implementation written in Zig",
+    "links": [
+     {
+      "text": "Ruby programming language",
+      "title": "Ruby (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)"
+     },
+     {
+      "text": "Zig",
+      "title": "Zig (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Zig_(programming_language)"
+     },
+     {
+      "text": "ahead-of-time compilation",
+      "title": "Ahead-of-time compilation",
+      "url": "https://en.wikipedia.org/wiki/Ahead-of-time_compilation"
+     },
+     {
+      "text": "just-in-time compiler",
+      "title": "Just-in-time compilation",
+      "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation"
+     },
+     {
+      "text": "green threads",
+      "title": "Green thread",
+      "url": "https://en.wikipedia.org/wiki/Green_thread"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Aaron Patterson, who goes by tenderlove, has published ZRuby, a version of the Ruby programming language written in Zig, a low-level systems programming language. According to the project page, it gives up some rarely used Ruby features in exchange for speed or simpler implementation.",
+     "ZRuby is slower than CRuby, the standard Ruby interpreter, for now. The author says the goal is high speed on large applications. The plan combines ahead-of-time compilation with a just-in-time compiler, which turns code into machine instructions while a program runs.",
+     "Some changes break compatibility. Strings must be UTF-8 or binary, most built-in methods cannot be redefined, and optional type annotations are enforced, with failures causing fatal errors. ZRuby has no global lock and runs threads as lightweight \"green threads\".",
+     "The project says CRuby's basic test suite passes with 7 known failures. About 2,970 of roughly 3,790 Ruby specification files run in automated testing. ZRuby is licensed under the Apache License 2.0."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797348665,
+   "title": "ZRuby: A Ruby Implementation in Zig",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/tenderlove/zruby"
+  },
+  "50906326": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "donk8r",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Des chercheurs font évoluer une mémoire externe pour fiabiliser un modèle de langage",
+     "links": [
+      {
+       "text": "hypergraphe de connaissances",
+       "title": "Hypergraphe",
+       "url": "https://fr.wikipedia.org/wiki/Hypergraphe"
+      },
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "arXiv",
+       "title": "ArXiv",
+       "url": "https://fr.wikipedia.org/wiki/ArXiv"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs ont décrit une méthode qui améliore les réponses d'un grand modèle de langage en faisant évoluer une mémoire externe. Le modèle lui-même reste inchangé, selon un article publié sur arXiv, un site de partage d'articles scientifiques.",
+      "Les grands modèles de langage sont des systèmes d'IA entraînés sur d'immenses quantités de texte. Dans cette méthode, leur mémoire prend la forme d'un hypergraphe de connaissances, un réseau où un seul lien peut relier plusieurs faits à la fois. Dans une boucle évolutive, le système modifie des mémoires candidates et les fait tester par le modèle sur des données de validation. Il ne conserve une modification que si les résultats montrent qu'elle est utile.",
+      "Selon les auteurs, cette approche considère les mécanismes qui stockent et fournissent l'information à un modèle comme un objet à explorer et à optimiser. Elle évite ainsi de dépendre de choix de conception manuels.",
+      "Sur des bancs d'essai en médecine, en chimie et en droit, la méthode a fait mieux que le même modèle inchangé utilisé sans mémoire, selon l'article. Elle a obtenu la meilleure précision sur chaque banc d'essai parmi les méthodes de recherche d'information testées. Les mémoires construites pour un modèle ont aussi amélioré la précision moyenne d'un second modèle, réutilisées sans modification."
+     ],
+     "problems": [],
+     "source": "8c9baf2cbffe",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906326",
+   "id": 50906326,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "score": 21,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers evolve external memory to improve language model accuracy",
+    "links": [
+     {
+      "text": "knowledge hypergraph",
+      "title": "Hypergraph",
+      "url": "https://en.wikipedia.org/wiki/Hypergraph"
+     },
+     {
+      "text": "Large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "arXiv",
+      "title": "ArXiv",
+      "url": "https://en.wikipedia.org/wiki/ArXiv"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers have described a method that improves a large language model's answers by evolving an external memory. The model itself stays unchanged, according to a paper posted on arXiv, a site for sharing research papers.",
+     "Large language models are AI systems trained on vast amounts of text. In this method, their memory is structured as a knowledge hypergraph, a network where one link can connect several facts at once. In an evolutionary loop, the system modifies candidate memories, has the model test them on validation data, and keeps a change only when results show it helps.",
+     "The authors say this treats the mechanisms that store and supply information to a model as something to search and optimize, instead of relying on manual design choices.",
+     "On medical, chemical and legal benchmarks, the method beat the same unchanged model used without memory, the paper says. It reached the highest accuracy on each benchmark among the retrieval methods tested. Memories built for one model also raised a second model's average accuracy when reused unchanged."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797349466,
+   "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://arxiv.org/abs/2612.19018"
+  },
+  "50906352": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "akyuu",
+   "comments": 45,
+   "discussion": {
+    "additions": [
+     "A commenter says LaLiga's blocklists include IP addresses shared with other services, so unrelated sites such as a hospital group and a small online shop went offline.",
+     "A commenter says Proton is a Swiss company, so the Swiss legal setting matters, though Switzerland is not part of the EU.",
+     "A commenter says YouTube already measures how many people watch a video through a system it calls Co-Views."
+    ],
+    "comment_count": 45,
+    "comments_read": 32,
+    "disagreement": "One commenter argues that a VPN, a tool that hides a user's internet address, should fight court orders and comply only when it loses. That commenter says refusing outright is a warning sign. Others say Proton simply has to follow the law of any country where it sells service, or leave.",
+    "links": [
+     {
+      "label": "Proton's blog post on its appeal against the blocking order",
+      "url": "https://proton.me/blog/laliga-appeal"
+     },
+     {
+      "label": "YouTube help page on Co-Views viewer counting",
+      "url": "https://support.google.com/youtube/answer/12220281"
+     }
+    ],
+    "main_view": "Most commenters say the court order is part of a wider pattern in which Spain's football league LaLiga gets broad blocking power, and they doubt the blocks stop piracy. Several argue that blocks hit legitimate sites and ordinary users instead.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, les listes de blocage de LaLiga comprennent des adresses IP partagées avec d'autres services. Des sites sans rapport, comme un groupe hospitalier et une petite boutique en ligne, ont ainsi été mis hors ligne.",
+      "Un commentateur rappelle que Proton est une entreprise suisse et que le cadre juridique suisse compte donc, même si la Suisse ne fait pas partie de l'UE.",
+      "Selon un commentateur, YouTube mesure déjà le nombre de personnes qui regardent une vidéo grâce à un système qu'il appelle Co-Views."
+     ],
+     "disagreement": "Un commentateur estime qu'un VPN, un outil qui masque l'adresse internet de l'utilisateur, devrait contester les décisions de justice et ne s'y plier qu'en cas de défaite. Selon lui, un refus pur et simple est un signal d'alerte. D'autres jugent que Proton doit simplement respecter la loi de chaque pays où il vend ses services, ou s'en retirer.",
+     "links": [
+      {
+       "label": "Article de blog de Proton sur son appel contre l'ordonnance de blocage",
+       "url": "https://proton.me/blog/laliga-appeal"
+      },
+      {
+       "label": "Page d'aide de YouTube sur le comptage des spectateurs Co-Views",
+       "url": "https://support.google.com/youtube/answer/12220281"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette décision de justice un élément d'une tendance plus large. Selon eux, LaLiga, la ligue espagnole de football, obtient un large pouvoir de blocage, et ils doutent que ces blocages freinent le piratage. Plusieurs estiment qu'ils touchent plutôt des sites légitimes et des internautes ordinaires.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3ce3e7cd179a",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "La justice espagnole ordonne à Proton VPN de bloquer des sites signalés par LaLiga",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un tribunal espagnol a ordonné à Proton de bloquer toutes les entrées d'une liste de sites soumise par LaLiga, le championnat professionnel de football de première division en Espagne. Proton VPN a annoncé cette décision dans un message publié sur X le 15 décembre 2026.",
+      "Proton VPN est un réseau privé virtuel, un service qui fait transiter le trafic internet de ses utilisateurs par ses propres serveurs. Selon l'entreprise, il lui a été ordonné de se conformer intégralement à la demande de LaLiga.",
+      "D'après Proton, le tribunal a reconnu que « ces listes peuvent contenir des erreurs », mais a tout de même ordonné à l'entreprise de bloquer les entrées.",
+      "Proton dit faire appel de la décision. Ce message était le premier d'une série, dont la suite ne figurait pas dans le texte fourni."
+     ],
+     "problems": [],
+     "source": "0928f66bec28",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906352",
+   "id": 50906352,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+   "score": 82,
+   "summary": {
+    "article_type": "news",
+    "headline": "Spanish court orders Proton VPN to block sites listed by LaLiga",
+    "links": [
+     {
+      "text": "LaLiga",
+      "title": "La Liga",
+      "url": "https://en.wikipedia.org/wiki/La_Liga"
+     },
+     {
+      "text": "virtual private network",
+      "title": "Virtual private network",
+      "url": "https://en.wikipedia.org/wiki/Virtual_private_network"
+     },
+     {
+      "text": "Proton VPN",
+      "title": "Proton VPN",
+      "url": "https://en.wikipedia.org/wiki/Proton_VPN"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A Spanish court has ordered Proton to block every entry on a list of sites submitted by LaLiga, Spain's top professional football league. Proton VPN announced the ruling in a post on X on December 15, 2026.",
+     "Proton VPN is a virtual private network, a service that routes users' internet traffic through its own servers. The company says it was ordered to comply with LaLiga's request in full.",
+     "According to Proton, the court acknowledged that \"these lists may contain errors\" but ordered the company to block the entries anyway.",
+     "Proton says it is appealing the decision. The post was the first in a thread, and the rest of the thread was not included in the text provided."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797349598,
+   "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+   "topics": [
+    "policy",
+    "business"
+   ],
+   "url": "https://twitter.com/ProtonVPN/status/2132843995231666445"
+  },
+  "50906571": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "edent",
+   "comments": 271,
+   "discussion": {
+    "additions": [
+     "A commenter who says they reported bugs to Apple for years says Apple rarely gave feedback beyond vague promises of a fix in a future release.",
+     "The researcher says they found the flaw on July 24, 2026, and that Apple later removed a fix estimate of fall 2026 without explanation.",
+     "A commenter who says they know how App Store review works says reviewers are often not technical and have only minutes per app, so malicious apps can slip through."
+    ],
+    "comment_count": 271,
+    "comments_read": 109,
+    "disagreement": "A few commenters say the researcher should have kept the flaw private, since publishing it puts users at risk before a fix exists. Others reply that Apple, not the researcher, is the party putting users at risk.",
+    "links": [],
+    "main_view": "Most commenters say Apple ignored a security report for five months, and they blame Apple's slow bug handling and weak feedback for pushing the researcher to publish the flaw. The flaw lets a malicious app reach data from other apps, such as messages and notes.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir signalé des bugs à Apple pendant des années, affirme que l'entreprise donnait rarement d'autres retours que de vagues promesses de correction dans une future version.",
+      "Le chercheur dit avoir découvert la faille le 24 juillet 2026. Selon lui, Apple a ensuite retiré sans explication une estimation de correctif prévue pour l'automne 2026.",
+      "Un commentateur, qui dit connaître le fonctionnement de la validation sur l'App Store, affirme que les examinateurs n'ont souvent pas de profil technique et ne disposent que de quelques minutes par application. Des applications malveillantes peuvent donc passer entre les mailles du filet."
+     ],
+     "disagreement": "Quelques commentateurs estiment que le chercheur aurait dû garder la faille secrète, car sa publication expose les utilisateurs avant l'arrivée d'un correctif. D'autres répondent que c'est Apple, et non le chercheur, qui met les utilisateurs en danger.",
+     "links": [],
+     "main_view": "La plupart des commentateurs affirment qu'Apple a ignoré un signalement de sécurité pendant cinq mois. Ils reprochent à l'entreprise la lenteur de son traitement des bugs et la faiblesse de ses retours, qui auraient poussé le chercheur à publier la faille. Celle-ci permet à une application malveillante d'accéder aux données d'autres applications, comme les messages et les notes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b12e6dff9aab",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un chercheur publie une faille iOS non corrigée faute de réaction d'Apple",
+     "links": [
+      {
+       "text": "iOS",
+       "title": "IOS",
+       "url": "https://fr.wikipedia.org/wiki/IOS"
+      },
+      {
+       "text": "évasion de bac à sable",
+       "title": "Sandbox (sécurité informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Sandbox_(s%C3%A9curit%C3%A9_informatique)"
+      },
+      {
+       "text": "Keychain",
+       "title": "Keychain (software)",
+       "url": "https://en.wikipedia.org/wiki/Keychain_(software)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un chercheur en sécurité a publié un exploit fonctionnel visant une faille non corrigée d'iOS, le système d'exploitation des iPhone d'Apple. Selon lui, Apple n'a pas donné suite à un signalement déposé cinq mois plus tôt. L'exploit, baptisé Hotd0g, est une évasion de bac à sable, un moyen pour une application de sortir de son espace isolé. Il fonctionne sur les versions 15.0 à 27.3 d'iOS, affirme le chercheur.",
+      "La faille permet à une application malveillante de lire et de modifier des fichiers appartenant à d'autres applications, ainsi que les dossiers de médias et de bibliothèque de l'utilisateur. Elle n'atteint pas le Keychain, qui stocke les mots de passe, ni les données de confidentialité et de santé. Le bogue se trouve dans « siriactionsd », le service qui exécute Shortcuts. Selon le compte rendu, l'une de ses méthodes omet un contrôle d'accès qu'Apple a « simplement oublié d'ajouter ».",
+      "Le chercheur l'a combiné avec un bogue de traversée de répertoires dans le fournisseur de fichiers de Photos d'Apple pour atteindre les données d'autres applications. Selon l'auteur, le signalement, déposé le 24 juillet 2026, est resté sans suite. Une estimation de correctif pour l'automne a été retirée. Au moins deux autres personnes disposent déjà de l'exploit, affirme l'auteur."
+     ],
+     "problems": [],
+     "source": "b00479182493",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906571",
+   "id": 50906571,
+   "image": "https://opengraph.githubassets.com/1/lostfnm/hotd0g",
+   "score": 648,
+   "summary": {
+    "article_type": "other",
+    "headline": "Researcher publishes unpatched iOS sandbox escape after Apple delay",
+    "links": [
+     {
+      "text": "iOS",
+      "title": "IOS",
+      "url": "https://en.wikipedia.org/wiki/IOS"
+     },
+     {
+      "text": "sandbox escape",
+      "title": "Sandbox (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)"
+     },
+     {
+      "text": "Keychain",
+      "title": "Keychain (software)",
+      "url": "https://en.wikipedia.org/wiki/Keychain_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A security researcher has published a working exploit for an unfixed flaw in Apple's iOS, the operating system for iPhones. The researcher says Apple failed to act on a report filed five months earlier. The exploit, called Hotd0g, is a sandbox escape, a way for an app to break out of its isolated area. It works on iOS 15.0 through 27.3, the researcher says.",
+     "The flaw lets a malicious app read and write files belonging to other apps and to the user's media and library folders. It does not reach the Keychain, which stores passwords, or privacy and health data. The bug sits in \"siriactionsd\", the service that runs Shortcuts. According to the write-up, one of its methods skips an access check that Apple \"just forgot to add\".",
+     "The researcher chained it with a path-traversal bug in Apple's Photos file provider to reach other apps' data. The author says the report, filed on July 24, 2026, went nowhere and an autumn fix estimate was removed. At least two other people already hold the exploit, the author says."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797350612,
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://github.com/lostfnm/hotd0g"
+  },
+  "50906767": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "jo3_l",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Les SDK de deux entreprises d'IA alourdissent de 75 Mo un programme en Go",
+     "links": [
+      {
+       "text": "SDK",
+       "title": "Kit de développement",
+       "url": "https://fr.wikipedia.org/wiki/Kit_de_d%C3%A9veloppement"
+      },
+      {
+       "text": "Go",
+       "title": "Go (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Go_(langage)"
+      },
+      {
+       "text": "élimination du code mort",
+       "title": "Suppression du code mort",
+       "url": "https://fr.wikipedia.org/wiki/Suppression_du_code_mort"
+      },
+      {
+       "text": "réflexion",
+       "title": "Réflexion (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9flexion_(informatique)"
+      },
+      {
+       "text": "éditeur de liens",
+       "title": "Linker (computing)",
+       "url": "https://en.wikipedia.org/wiki/Linker_(computing)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur affirme que les SDK officiels d'Anthropic et d'OpenAI, des bibliothèques de code permettant d'utiliser leurs services d'IA, ont ajouté 75 Mo à un petit programme écrit en Go. Une fois compilé, le programme dépassait 100 Mo.",
+      "Go, un langage de programmation, retire normalement le code inutilisé lors de la construction d'un programme. Cette étape s'appelle l'élimination du code mort. L'auteur explique pourquoi elle a échoué ici, pour deux raisons. Son projet utilisait html/template, une bibliothèque standard de Go qui s'appuie sur la réflexion. Ce mécanisme permet au code de rechercher des méthodes par leur nom pendant son exécution. L'éditeur de liens doit alors conserver toutes les méthodes exportées. Environ 500 méthodes de service des SDK ont ainsi été incluses, alors qu'une seule était appelée.",
+      "La suppression de la bibliothèque de modèles a réduit la part du SDK d'Anthropic de 25 Mo à 8 Mo, et celle d'OpenAI de 51 Mo à 25 Mo. Selon l'auteur, le reste s'explique par le fait que les SDK enregistrent tous les types de données au démarrage. Les types inutilisés sont donc conservés.",
+      "Il estime que les entreprises devraient contourner ces problèmes connus. Il affirme que le modèle d'IA Opus 5.5 a proposé une correction presque immédiatement."
+     ],
+     "problems": [],
+     "source": "502e3a4aa46b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906767",
+   "id": 50906767,
+   "score": 26,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer finds AI company SDKs add 75 MB to Go program",
+    "links": [
+     {
+      "text": "SDKs",
+      "title": "Software development kit",
+      "url": "https://en.wikipedia.org/wiki/Software_development_kit"
+     },
+     {
+      "text": "Go",
+      "title": "Go (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)"
+     },
+     {
+      "text": "dead-code elimination",
+      "title": "Dead-code elimination",
+      "url": "https://en.wikipedia.org/wiki/Dead-code_elimination"
+     },
+     {
+      "text": "reflection",
+      "title": "Reflective programming",
+      "url": "https://en.wikipedia.org/wiki/Reflective_programming"
+     },
+     {
+      "text": "linker",
+      "title": "Linker (computing)",
+      "url": "https://en.wikipedia.org/wiki/Linker_(computing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer says the official Anthropic and OpenAI SDKs, code libraries for using their AI services, added 75 MB to a small Go program. The compiled program was over 100 MB.",
+     "Go, a programming language, normally strips out unused code when building a program, a step called dead-code elimination. The author explains two reasons it failed here. His project used html/template, a standard Go library that relies on reflection, which lets code look up methods by name while running. That forces the linker to keep every exported method, so about 500 SDK service methods were included though only one was called.",
+     "Removing the template library cut the Anthropic SDK's share from 25 MB to 8 MB and OpenAI's from 51 MB to 25 MB. The author blames the rest on the SDKs registering every data type at startup, so unused types are still kept.",
+     "He argues the companies should work around these known issues. He says the AI model Opus 5.5 proposed a fix almost immediately."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797351564,
+   "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://jo3-l.dev/posts/chonky-sdk/"
+  },
+  "50906896": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "edbltn",
+   "comments": 52,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have worked near lawmaking offices explains that staff often count form letters by position and log them in a daily summary. Original letters may be read, but they are rarely reported in full.",
+     "One commenter notes that staff usually check whether a sender lives in the district before counting a message. Letters that cannot be verified may be passed to another office.",
+     "Another commenter points out that generative AI can produce many slightly different letters at almost no cost, which could weaken the value of original messages."
+    ],
+    "comment_count": 52,
+    "comments_read": 34,
+    "disagreement": "Several commenters argue that a pre-written letter from a large company is astroturfing, meaning fake grassroots support. They say the form letters are meant to hide Amazon's lobbying behind citizen voices.",
+    "links": [
+     {
+      "label": "Forum post on whether contacting Congress members changes their votes",
+      "url": "https://forum.effectivealtruism.org/posts/5oStggnYLGzomhvvn/talking-to-congress-can-constituents-contacting-their"
+     }
+    ],
+    "main_view": "Most commenters say the story's headline is misleading. They explain that Amazon's tool simply writes a fixed letter that users can send to their representative, and that a fixed letter is common for petitions.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé à proximité de bureaux législatifs, explique que les collaborateurs comptent souvent les lettres types selon la position défendue. Ils les consignent dans un résumé quotidien. Les lettres originales peuvent être lues, mais sont rarement rapportées en entier.",
+      "Un commentateur indique que les collaborateurs vérifient en général si l'expéditeur habite la circonscription avant de comptabiliser un message. Les lettres invérifiables peuvent être transmises à un autre bureau.",
+      "Un autre commentateur souligne que l'intelligence artificielle générative peut produire de nombreuses lettres légèrement différentes pour un coût quasi nul. Selon lui, cela pourrait réduire la valeur des messages originaux."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment qu'une lettre prérédigée par une grande entreprise relève de l'astroturfing, c'est-à-dire d'un faux soutien populaire. Selon eux, ces lettres types servent à masquer le lobbying d'Amazon derrière la voix de citoyens.",
+     "links": [
+      {
+       "label": "Discussion de forum sur l'effet des contacts avec les membres du Congrès sur leurs votes",
+       "url": "https://forum.effectivealtruism.org/posts/5oStggnYLGzomhvvn/talking-to-congress-can-constituents-contacting-their"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent le titre de l'article trompeur. Selon eux, l'outil d'Amazon se contente de rédiger une lettre type que les utilisateurs peuvent envoyer à leur représentant. Ils rappellent que la lettre type est courante pour les pétitions.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "692a2496ed0d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un blogueur accuse Amazon d'imposer une lettre type contre un projet de loi new-yorkais",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, Eric Didier Bolton affirme qu'Amazon « vole votre voix » avec une campagne menée dans son application contre un projet de loi du conseil municipal de New York.",
+      "Le texte, Intro 518, s'intitule Delivery Protection Act. Selon le billet, le conseil municipal doit le voter le 17 décembre. Bolton dit que l'application Amazon lui a affiché une fenêtre d'avertissement selon laquelle le « conseil municipal de New York pourrait ajouter jusqu'à 5 dollars par commande ».",
+      "Cette fenêtre renvoie vers une lettre préremplie qui demande aux élus du conseil de « protéger le système de livraison ». Selon Bolton, les utilisateurs ne peuvent pas modifier le texte. Il a tenté de le changer pour soutenir le projet de loi et s'est aperçu que c'était impossible. Le formulaire porte la mention « Contactez votre élu au conseil municipal », ce qui, selon lui, décrit mal son objet.",
+      "La campagne aurait généré environ 60 000 courriels identiques adressés aux élus du conseil au cours de ses 36 premières heures. Bolton propose un lien vers son propre formulaire, qui permet d'écrire librement, y compris pour soutenir le projet de loi."
+     ],
+     "problems": [],
+     "source": "4548fae1c568",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906896",
+   "id": 50906896,
+   "image": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/banner.png",
+   "score": 110,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger says Amazon's locked letter campaign blocks real opinions on NYC bill",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Eric Didier Bolton argues that Amazon is \"stealing your voice\" with an in-app campaign against a New York City Council bill.",
+     "The bill, Intro 518, is called the Delivery Protection Act. According to the post, the Council votes on it on December 17. Bolton says the Amazon app showed him a pop-up warning that the \"NYC Council could add up to $5 per order.\"",
+     "The pop-up links to a pre-written letter asking Council members to \"protect the delivery system.\" Bolton says users cannot edit the text. He tried to change it to express support for the bill and found this was impossible. The form is labelled \"Contact your City Council member,\" which he says misdescribes its purpose.",
+     "The campaign reportedly produced about 60,000 identical emails to Council members in its first 36 hours. Bolton links to his own form that lets people write whatever they wish, including support for the bill."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797352088,
+   "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+   "topics": [
+    "business",
+    "policy"
+   ],
+   "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/"
+  },
+  "50906936": {
+   "article_status": "partial",
+   "best_rank": 17,
+   "by": "polyrand",
+   "comments": 37,
+   "discussion": {
+    "additions": [
+     "Commenters say the free Instant chat mode stays unlimited even after a user reaches their allowance, according to the company's own wording.",
+     "One commenter says the change has not reached every account yet, and that chat and coding still have separate allowances for them.",
+     "A commenter says Google's Gemini keeps its chat and its coding agent usage separate, which some users see as a reason to switch."
+    ],
+    "comment_count": 37,
+    "comments_read": 35,
+    "disagreement": "One commenter says heavy users who hit their limits cost the company more than light users, and that a $60 higher tier makes the trade-off reasonable for most people.",
+    "links": [
+     {
+      "label": "Earlier Hacker News discussion of the same change, with 190 comments",
+      "url": "https://news.ycombinator.com/item?id=50320588"
+     }
+    ],
+    "main_view": "Most commenters dislike the change. They say that once a coding agent uses up its allowance, they lose their regular chat and web search too. Several say they will switch to other providers such as Gemini or Claude to avoid this.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Des commentateurs affirment que le mode de chat gratuit Instant reste illimité même après l'épuisement du quota, selon les termes employés par l'entreprise elle-même.",
+      "Un commentateur dit que le changement n'a pas encore atteint tous les comptes. Pour lui, le chat et la programmation disposent encore de quotas distincts.",
+      "Un commentateur affirme que Gemini, de Google, sépare l'usage du chat et celui de son agent de programmation. Certains utilisateurs y voient une raison de changer de fournisseur."
+     ],
+     "disagreement": "Un commentateur estime que les gros utilisateurs qui atteignent leurs limites coûtent davantage à l'entreprise que les utilisateurs occasionnels. Selon lui, une offre supérieure à 60 dollars rend ce compromis raisonnable pour la plupart des gens.",
+     "links": [
+      {
+       "label": "Discussion précédente sur Hacker News à propos du même changement, avec 190 commentaires",
+       "url": "https://news.ycombinator.com/item?id=50320588"
+      }
+     ],
+     "main_view": "La plupart des commentateurs désapprouvent ce changement. Selon eux, dès qu'un agent de programmation a épuisé son quota, ils perdent aussi l'accès au chat habituel et à la recherche sur le web. Plusieurs disent qu'ils passeront à d'autres fournisseurs, comme Gemini ou Claude, pour éviter cela.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b2c9a3f09740",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "ChatGPT fusionne ses onglets Chat et Work et partage ses limites avec Codex",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenAI fusionne les onglets Chat et Work de ChatGPT, jusqu'ici séparés, en une seule conversation, selon les notes de version de l'entreprise datées du 14 décembre 2026. ChatGPT et Codex, son assistant de programmation, puisent désormais dans un quota d'utilisation commun.",
+      "Les échanges écrits en mode « Instant », le mode rapide, restent illimités même après qu'un utilisateur a atteint la limite, selon l'entreprise. Les utilisateurs peuvent consulter leur quota restant et les heures de réinitialisation dans les réglages de l'application.",
+      "Pour les tâches plus difficiles, ChatGPT peut passer de lui-même du mode Instant à un niveau de raisonnement plus élevé. Le modèle consacre alors plus de temps à résoudre un problème. À partir du niveau de raisonnement moyen, tout modèle peut créer ou modifier des fichiers dans le cloud. Il peut aussi utiliser un navigateur intégré pour agir sur le web.",
+      "Le changement est en cours de déploiement pour les abonnés Plus, Pro et Business, sur mobile, sur le web et sur ordinateur. Les clients Enterprise y ont accès en premier, en version bêta. Codex reste un outil distinct dans l'application ChatGPT pour ordinateur."
+     ],
+     "problems": [],
+     "source": "65ca3a091b7a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906936",
+   "id": 50906936,
+   "image": "https://help.openai.com/og-image.png",
+   "score": 58,
+   "summary": {
+    "article_type": "release",
+    "headline": "ChatGPT merges Chat and Work tabs and shares limits with Codex",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI is merging the separate Chat and Work tabs in ChatGPT into a single conversation, according to the company's release notes dated December 14, 2026. ChatGPT and Codex, its coding assistant, now draw on one shared usage allowance.",
+     "Text chats using the fast \"Instant\" mode stay unlimited even after a user reaches the limit, the company says. Users can check their remaining allowance and reset times in the app's settings.",
+     "For harder tasks, ChatGPT can switch on its own from Instant to higher reasoning, where the model spends more time working through a problem. At medium reasoning or above, any model can create or edit files in the cloud and use a built-in browser to act on the web.",
+     "The change is rolling out to Plus, Pro and Business subscribers on mobile, web and desktop. Enterprise customers get it first as a beta. Codex stays a separate experience in the ChatGPT desktop app."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797352249,
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  "50906969": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "tosh",
+   "comments": 11,
+   "fr": {
+    "summary": {
+     "headline": "Fly.io lance Sprites 2 avec duplication, tâches programmées et contrôle par SSH",
+     "links": [
+      {
+       "text": "SSH",
+       "title": "Secure Shell",
+       "url": "https://fr.wikipedia.org/wiki/Secure_Shell"
+      },
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Fly.io, une entreprise d'hébergement en nuage, a lancé Sprites 2, nouvelle version de son service Sprites, selon sa documentation. Les Sprites sont de petites machines virtuelles qui peuvent se mettre en veille quand elles sont inactives et se réveiller à la demande.",
+      "Parmi les nouveautés figurent des adresses web publiques ou privées pour chaque service, des automatisations programmées qui réveillent un Sprite en veille, et la duplication. Celle-ci copie un point de sauvegarde du disque d'un Sprite en de nombreuses copies indépendantes. Les utilisateurs peuvent aussi gérer les Sprites par SSH, un outil standard de contrôle d'ordinateurs à distance, et bloquer le trafic réseau sortant.",
+      "Sprites 2 dispose d'une API différente, l'interface qu'utilisent les programmes pour piloter le service. Aucun outil de migration automatique n'est proposé. Le service ne fonctionne pour l'instant qu'en Virginie, et chaque Sprite ne dispose que d'un seul disque.",
+      "La facturation se fait à la seconde. Les Sprites dotés de 16 Go de mémoire au plus sont facturés selon la mémoire utilisée, les plus gros selon la mémoire demandée. Un Sprite en veille ne coûte que ses données stockées. Les nouvelles organisations démarrent directement sur Sprites 2, les organisations existantes doivent l'activer dans leurs paramètres."
+     ],
+     "problems": [],
+     "source": "fd2f294d920b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50906969",
+   "id": 50906969,
+   "image": "https://fly-io.mintlify.site/_mintlify/api/og/v2?division=Sprites&title=Sprites+2+overview&description=Sprites+2+is+the+next+version+of+Sprites.+Learn+what%27s+new%2C+how+it+differs+from+Sprites+1%2C+how+to+get+access%2C+and+the+limits+that+apply.&theme=330e095e1cdff8ad27970bff&signature=969444584464f97c74add04b56011afa6c9a4b7d53583307afa4da431bf8e7dc",
+   "score": 21,
+   "summary": {
+    "article_type": "release",
+    "headline": "Fly.io releases Sprites 2 with forking, scheduled tasks and SSH control",
+    "links": [
+     {
+      "text": "SSH",
+      "title": "SSH",
+      "url": "https://en.wikipedia.org/wiki/SSH"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Fly.io, a cloud hosting company, has released Sprites 2, a new version of its Sprites service, according to its documentation. Sprites are small virtual machines that can sleep when idle and wake on demand.",
+     "New features include public or private web addresses for each service, scheduled automations that wake a sleeping Sprite, and forking. Forking copies a saved checkpoint of a Sprite's disk into many independent copies. Users can also manage Sprites over SSH, a standard tool for controlling remote computers, and block outbound network traffic.",
+     "Sprites 2 has a different API, the interface programs use to control the service, and there is no automatic migration tool. It runs only in Virginia for now, and each Sprite has a single disk.",
+     "Billing is per second. Sprites with up to 16 GB of memory are billed on memory used, while larger ones are billed on memory requested. A sleeping Sprite costs only its stored data. New organizations start on Sprites 2, and existing ones must turn it on in settings."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797352373,
+   "title": "Sprites 2",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://docs.fly.io/sprites/sprites-2/overview"
+  },
+  "50907036": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "webxos",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie un lecteur de musique inspiré de Winamp tenant sur une page web",
+     "links": [
+      {
+       "text": "Winamp",
+       "title": "Winamp",
+       "url": "https://fr.wikipedia.org/wiki/Winamp"
+      },
+      {
+       "text": "HTML",
+       "title": "Hypertext Markup Language",
+       "url": "https://fr.wikipedia.org/wiki/Hypertext_Markup_Language"
+      },
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      },
+      {
+       "text": "égaliseur",
+       "title": "Audio equalization",
+       "url": "https://en.wikipedia.org/wiki/Audio_equalization"
+      },
+      {
+       "text": "licence MIT",
+       "title": "Licence MIT",
+       "url": "https://fr.wikipedia.org/wiki/Licence_MIT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur publiant sous le nom de webXOS a mis en ligne MobileAmp, un lecteur de musique inspiré de Winamp, un lecteur audio populaire sous Windows. Il est conçu pour les téléphones et les écrans tactiles.",
+      "Selon sa présentation sur Hacker News, le lecteur tient entièrement dans un seul fichier HTML, le format des pages web, d'environ 55 kilo-octets. La page du projet sur GitHub, un site de partage de code, détaille ses fonctions.",
+      "Les utilisateurs chargent leurs morceaux en appuyant sur un bouton LOAD ou en faisant glisser des fichiers audio sur le lecteur. Il dispose de boutons lecture, pause, arrêt, précédent et suivant, ainsi que de modes aléatoire et répétition.",
+      "Il comprend aussi un curseur de volume, un bouton de coupure du son et un égaliseur, qui règle l'équilibre entre graves et aigus, avec des réglages ON et AUTO.",
+      "Le code est publié sous licence MIT, qui permet à chacun de le réutiliser et de le modifier."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "4f4f75d64545",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50907036",
+   "id": 50907036,
+   "image": "https://opengraph.githubassets.com/cd18f37a2d3a5c252640b7e102f6ad5996660314606fbe45dafb9bb2dc3b026c/webxos/webXOS",
+   "score": 6,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer publishes Winamp-style music player built as a single web page",
+    "links": [
+     {
+      "text": "Winamp",
+      "title": "Winamp",
+      "url": "https://en.wikipedia.org/wiki/Winamp"
+     },
+     {
+      "text": "HTML",
+      "title": "HTML",
+      "url": "https://en.wikipedia.org/wiki/HTML"
+     },
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     },
+     {
+      "text": "equalizer",
+      "title": "Audio equalization",
+      "url": "https://en.wikipedia.org/wiki/Audio_equalization"
+     },
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer publishing as webXOS has released MobileAmp, a music player modeled on Winamp, a popular Windows audio player, and designed for phones and touch screens.",
+     "According to the Hacker News listing, the whole player fits in one HTML file, the format used for web pages, of about 55 kilobytes. The project page on GitHub, a site for sharing code, lists its features.",
+     "Users load songs by pressing a LOAD button or by dragging audio files onto the player. It has play, pause, stop, previous and next buttons, plus shuffle and repeat modes. It also includes a volume slider, a mute button and an equalizer, which adjusts the balance of bass and treble, with ON and AUTO settings.",
+     "The code is released under the MIT License, which lets anyone reuse and modify it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797352636,
+   "title": "Winamp clone in a 55kb HTML file",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://github.com/webxos/webXOS/tree/main/mobileamp"
+  },
+  "50907117": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "colinmcd",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "L'extension Kyber met à jour les requêtes Postgres dès que les données changent",
+     "links": [
+      {
+       "text": "Postgres",
+       "title": "PostgreSQL",
+       "url": "https://fr.wikipedia.org/wiki/PostgreSQL"
+      },
+      {
+       "text": "journal d'écriture anticipée",
+       "title": "Write-ahead logging",
+       "url": "https://fr.wikipedia.org/wiki/Write-ahead_logging"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Selon ses développeurs, Kyber, une extension libre pour la base de données Postgres, transforme presque toute requête en « requête vivante ». Celle-ci envoie des mises à jour dès que les données sous-jacentes changent.",
+      "D'ordinaire, les applications actualisent leurs résultats en interrogeant la base à répétition ou en copiant les données vers un service de synchronisation distinct. Kyber fonctionne au contraire dans une version non modifiée de Postgres. Il enregistre les lignes et plages d'index lues par chaque requête. Il surveille ensuite le journal d'écriture anticipée, qui consigne chaque modification validée. Quand une validation touche ces lignes, il relance seulement les requêtes concernées et n'envoie que les lignes modifiées.",
+      "D'après les tests du projet, une mise à jour d'une liste de 1 000 lignes a envoyé 0,40 Ko au lieu de 75,2 Ko. Les modifications ont atteint les clients en 0,3 à 0,4 milliseconde en valeur médiane. Les mises à jour respectent la sécurité au niveau des lignes, des règles limitant les lignes visibles par chaque utilisateur.",
+      "Kyber exige Postgres 14 ou une version ultérieure, auto-hébergé, car les hébergeurs gérés n'autorisent que des extensions approuvées. Il refuse les requêtes dépendant de l'horloge ou de valeurs aléatoires. Une panne de l'extension peut redémarrer toute la base, précisent les développeurs."
+     ],
+     "problems": [],
+     "source": "e59a89fb7420",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50907117",
+   "id": 50907117,
+   "image": "https://kybersql.com/og/whitepaper.png?34fea8d99d822c04",
+   "score": 11,
+   "summary": {
+    "article_type": "release",
+    "headline": "Kyber extension makes Postgres queries update themselves as data changes",
+    "links": [
+     {
+      "text": "Postgres",
+      "title": "PostgreSQL",
+      "url": "https://en.wikipedia.org/wiki/PostgreSQL"
+     },
+     {
+      "text": "write-ahead log",
+      "title": "Write-ahead logging",
+      "url": "https://en.wikipedia.org/wiki/Write-ahead_logging"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of Kyber, an open-source extension for the Postgres database, say it turns almost any database query into a \"live query\" that sends updates whenever the underlying data changes.",
+     "Applications normally keep results current by re-asking the database repeatedly or by copying data to a separate sync service. Kyber runs inside unmodified Postgres instead. It records which rows and index ranges each query reads, then watches the write-ahead log, the record of every change the database commits. When a commit touches those rows, it reruns only the affected queries and sends just the changed rows.",
+     "According to the project's benchmarks, one update to a 1,000-row list sent 0.40 KB instead of 75.2 KB. Changes reached clients in 0.3 to 0.4 milliseconds at the median. Updates respect row-level security, rules that limit which rows each user may see.",
+     "Kyber requires self-hosted Postgres 14 or later, because managed hosts allow only approved extensions. It refuses queries that depend on the clock or random values. A crash in the extension can restart the whole database, the developers note."
+    ],
+    "problems": [
+     "Summary has 181 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797352920,
+   "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://kybersql.com/whitepaper"
+  },
+  "50907564": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "unknownhad",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Une préversion de Windows teste un bac à sable limité à 29 requêtes noyau",
+     "links": [
+      {
+       "text": "noyau",
+       "title": "Noyau de système d'exploitation",
+       "url": "https://fr.wikipedia.org/wiki/Noyau_de_syst%C3%A8me_d'exploitation"
+      },
+      {
+       "text": "handle",
+       "title": "Handle (computing)",
+       "url": "https://en.wikipedia.org/wiki/Handle_(computing)"
+      },
+      {
+       "text": "Chromium",
+       "title": "Chromium",
+       "url": "https://fr.wikipedia.org/wiki/Chromium"
+      },
+      {
+       "text": "hyperviseur",
+       "title": "Hyperviseur",
+       "url": "https://fr.wikipedia.org/wiki/Hyperviseur"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le chercheur en sécurité Himanshu Anand décrit NtBasic, un nouveau type de processus restreint repéré dans une préversion de Windows 11. Un programme exécuté de cette façon ne peut adresser que 29 types de requêtes au noyau, le cœur du système d'exploitation.",
+      "Aucune de ces requêtes ne permet au programme d'ouvrir un fichier par son nom, de lancer un autre programme ou d'afficher une fenêtre. C'est un programme de plus grande confiance, le « broker », qui ouvre un fichier précis. Il transmet ensuite un handle, une référence qui n'autorise que certaines actions, comme la lecture. Chromium, le code libre sur lequel reposent Chrome et Edge, fait l'objet d'une proposition visant à utiliser ce type de bac à sable.",
+      "Himanshu Anand a testé la version 29716.1001, publiée le 4 décembre 2026, dans une machine virtuelle. Sur 600 000 requêtes, il n'a trouvé aucun moyen de sortir du bac à sable. Selon lui, les droits des handles choisis par le broker comptent davantage que le nombre de 29.",
+      "Un second nom, TrustedApp, semble lié à la sécurité basée sur la virtualisation, qui isole le code sensible à l'aide de l'hyperviseur. Himanshu Anand n'a pas pu exécuter une application TrustedApp authentique pour le confirmer."
+     ],
+     "problems": [],
+     "source": "82c863e7636f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50907564",
+   "id": 50907564,
+   "image": "https://blog.himanshuanand.com/favicon.svg",
+   "score": 6,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Windows preview tests a sandbox that limits programs to 29 kernel requests",
+    "links": [
+     {
+      "text": "kernel",
+      "title": "Kernel (operating system)",
+      "url": "https://en.wikipedia.org/wiki/Kernel_(operating_system)"
+     },
+     {
+      "text": "handle",
+      "title": "Handle (computing)",
+      "url": "https://en.wikipedia.org/wiki/Handle_(computing)"
+     },
+     {
+      "text": "Chromium",
+      "title": "Chromium (web browser)",
+      "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+     },
+     {
+      "text": "hypervisor",
+      "title": "Hypervisor",
+      "url": "https://en.wikipedia.org/wiki/Hypervisor"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, security researcher Himanshu Anand describes NtBasic, a new kind of restricted process found in a Windows 11 preview build. A program running this way can make only 29 kinds of requests to the kernel, the core of the operating system.",
+     "None of those requests lets the program open a file by name, start another program or draw a window. Instead a more trusted program, the broker, opens a specific file and hands over a handle, a reference that allows only certain actions such as reading. Chromium, the open-source code behind Chrome and Edge, has a proposal to use this kind of sandbox.",
+     "Anand tested build 29716.1001, released on 4 December 2026, in a virtual machine. Across 600,000 requests he found no way out of the sandbox. He says the handle permissions the broker chooses matter more than the count of 29.",
+     "A second name, TrustedApp, appears linked to virtualization-based security, which isolates sensitive code using the hypervisor. Anand could not run a genuine TrustedApp to confirm this."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797354708,
+   "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+   "topics": [
+    "security"
+   ],
+   "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/"
+  },
+  "50907738": {
+   "article_status": "unavailable",
+   "best_rank": 28,
+   "by": "luispa",
+   "comments": 12,
+   "fr": {
+    "summary": {
+     "headline": "Stellantis va suspendre ses neuf usines nord-américaines pour réduire les stocks des concessionnaires",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Stellantis, le constructeur automobile des marques Jeep, Dodge, Ram et Chrysler, va suspendre la production dans ses neuf usines d'Amérique du Nord. Edmunds a révélé ce projet le 14 décembre 2026. Il concerne des usines aux États-Unis, au Canada et au Mexique.",
+      "Les neuf usines fermeront pendant la première semaine de janvier, selon Automotive News, cité par Edmunds. Au moins cinq d'entre elles fermeront quatre semaines au premier trimestre 2027.",
+      "L'objectif est de réduire le nombre de véhicules invendus chez les concessionnaires. Selon Edmunds, qui cite Cox Automotive, les concessionnaires Dodge et Ram disposent de 149 et 152 jours de stock. La moyenne du secteur est de 82 jours, et les concessionnaires Jeep en ont deux fois plus.",
+      "Les usines qui produisent le Ram 1500, le Jeep Wrangler et le Dodge Durango fermeront une semaine. Celles qui produisent les Jeep Wrangler, Recon et Compass, la Dodge Charger et le Chrysler Pacifica fermeront de Noël à la fin janvier. Stellantis n'avait pas répondu à la demande de commentaire d'Edmunds."
+     ],
+     "problems": [],
+     "source": "0093e995e2e2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50907738",
+   "id": 50907738,
+   "score": 16,
+   "summary": {
+    "article_type": "news",
+    "headline": "Stellantis to pause all nine North American plants to cut dealer stock",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Stellantis, the carmaker behind Jeep, Dodge, Ram and Chrysler, will pause production at all nine of its North American plants. Edmunds reported the plan on December 14, 2026, covering plants in the United States, Canada and Mexico.",
+     "All nine plants will close in the first week of January, according to Automotive News, which Edmunds cites. At least five will close for four weeks in the first quarter of 2027.",
+     "The aim is to reduce unsold vehicles on dealer lots. Citing Cox Automotive, Edmunds says Dodge and Ram dealers hold 149 and 152 days' worth of stock. The industry average is 82 days, and Jeep dealers hold twice that.",
+     "Plants that build the Ram 1500, Jeep Wrangler and Dodge Durango will close for one week. Plants that build the Jeep Wrangler, Recon and Compass, the Dodge Charger and the Chrysler Pacifica will close from Christmas until the end of January. Stellantis had not replied to Edmunds' request for comment."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797355430,
+   "title": "Stellantis to Pause Production at Nine North American Plants",
+   "topics": [
+    "business"
+   ],
+   "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html"
+  },
+  "50907779": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "rfgplk",
+   "comments": 7,
+   "fr": {
+    "summary": {
+     "headline": "L'allocateur de mémoire fibmalloc se montre rapide dans les tests de son développeur",
+     "links": [
+      {
+       "text": "C++23",
+       "title": "C++23",
+       "url": "https://fr.wikipedia.org/wiki/C%2B%2B23"
+      },
+      {
+       "text": "allocateur « buddy » de Fibonacci",
+       "title": "Buddy memory allocation",
+       "url": "https://en.wikipedia.org/wiki/Buddy_memory_allocation"
+      },
+      {
+       "text": "glibc",
+       "title": "GNU C Library",
+       "url": "https://fr.wikipedia.org/wiki/GNU_C_Library"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur a publié fibmalloc 1.0.0, un allocateur de mémoire écrit en C++23. Selon ses tests de performance, il est plus rapide que la plupart de ses concurrents les plus utilisés. Un allocateur de mémoire est le code qui attribue et récupère la mémoire de travail d'un programme.",
+      "Fibmalloc vise les moteurs de jeu, les serveurs et les programmes de calcul dont les besoins en mémoire sont prévisibles. Il donne à chaque fil d'exécution sa propre réserve de mémoire. Les petites demandes sont placées dans des emplacements de taille fixe. Celles de la taille d'une page passent par un allocateur « buddy » de Fibonacci, qui découpe les blocs de mémoire en morceaux de taille de Fibonacci puis les fusionne.",
+      "Selon les tests du projet, menés le 10 décembre 2026, fibmalloc a été plus rapide que jemalloc dans 17 cas sur 18, et que mimalloc dans 16. Il a battu glibc, l'allocateur standard des systèmes Linux, dans 10 cas. TCMalloc, issu de Google, a été plus rapide que fibmalloc dans 13 cas.",
+      "Fibmalloc consomme plus de mémoire dans certains cas. Avec des demandes alignées sur 4 Kio, son pic de mémoire a atteint 151,6 Mio, contre 54,3 Mio pour mimalloc et jemalloc. Il est publié sous licence MIT."
+     ],
+     "problems": [],
+     "source": "a6a457f6e9c7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50907779",
+   "id": 50907779,
+   "image": "https://opengraph.githubassets.com/1/rfgplk/fibmalloc",
+   "score": 30,
+   "summary": {
+    "article_type": "release",
+    "headline": "Fibmalloc memory allocator posts fast results in developer's own benchmarks",
+    "links": [
+     {
+      "text": "C++23",
+      "title": "C++23",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B23"
+     },
+     {
+      "text": "Fibonacci buddy allocator",
+      "title": "Buddy memory allocation",
+      "url": "https://en.wikipedia.org/wiki/Buddy_memory_allocation"
+     },
+     {
+      "text": "glibc",
+      "title": "Glibc",
+      "url": "https://en.wikipedia.org/wiki/Glibc"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer has released fibmalloc 1.0.0, a memory allocator written in C++23 that its benchmarks show beating most widely used rivals on speed. A memory allocator is the code that hands out and reclaims a program's working memory.",
+     "Fibmalloc is aimed at game engines, servers and compute workers with predictable memory needs. It gives each worker thread its own memory pool. Small requests go into fixed-size slots, while page-sized ones use a Fibonacci buddy allocator, which splits memory blocks into Fibonacci-sized pieces and merges them back.",
+     "According to the project's tests, run on 10 December 2026, fibmalloc was faster than jemalloc in 17 of 18 cases and mimalloc in 16. It beat glibc, the standard Linux system allocator, in 10. Google-derived TCMalloc was faster than fibmalloc in 13 cases.",
+     "Fibmalloc uses more memory in some cases. With 4 KiB-aligned requests, its peak memory reached 151.6 MiB, against 54.3 MiB for mimalloc and jemalloc. It is released under the MIT License."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797355583,
+   "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/rfgplk/fibmalloc"
   }
  }
 }
