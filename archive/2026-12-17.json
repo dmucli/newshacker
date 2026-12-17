@@ -90,6 +90,162 @@
    ],
    "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/"
   },
+  "50877720": {
+   "article_status": "unavailable",
+   "best_rank": 24,
+   "by": "antononcube",
+   "comments": 79,
+   "discussion": {
+    "additions": [
+     "A commenter who teaches olympiad maths says contest problem setters often use the current year in number theory questions, so the list of properties will help with practice problems.",
+     "A commenter explains that 2027 is a safe prime because 2027 = 2 x 1013 + 1 and 1013 is also prime. A safe prime is a prime of that form, and such primes matter in cryptography.",
+     "A commenter notes that the previous prime year was 2017, and that the Russian word for prime also means simple."
+    ],
+    "comment_count": 79,
+    "comments_read": 53,
+    "disagreement": "One commenter doubts the article's claim that 2027 is obviously prime, saying the reasoning given does not show it. Another says a determinant claim in the linked notebook is only approximately true, and a reply says the approximation was judged good enough.",
+    "links": [
+     {
+      "label": "Wikipedia article on safe and Sophie Germain primes",
+      "url": "https://en.wikipedia.org/wiki/Safe_and_Sophie_Germain_primes"
+     },
+     {
+      "label": "Blog post listing properties of 2027 as a prime year",
+      "url": "https://raku-advent.blog/2026/12/08/day-8-2027-is-prime-year/"
+     },
+     {
+      "label": "Children's game teaching prime factorization",
+      "url": "https://prime-factor-balloons.replit.app/"
+     }
+    ],
+    "main_view": "Most commenters treat the story as a light, number-play piece about 2027 being a prime number. Many list its other mathematical quirks, such as being a twin prime and a safe prime.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui enseigne les mathématiques de niveau olympiade explique que les concepteurs de concours utilisent souvent l'année en cours dans les questions de théorie des nombres. La liste des propriétés aidera donc pour les exercices d'entraînement, selon lui.",
+      "Un commentateur explique que 2027 est un nombre premier sûr, car 2027 = 2 x 1013 + 1 et 1013 est lui aussi premier. Un nombre premier sûr est un nombre premier de cette forme. Ces nombres jouent un rôle en cryptographie.",
+      "Un commentateur note que la précédente année première était 2017. Il ajoute qu'en russe, le mot qui désigne un nombre premier signifie aussi « simple »."
+     ],
+     "disagreement": "Un commentateur doute de l'affirmation de l'article selon laquelle 2027 est manifestement premier. Selon lui, le raisonnement proposé ne le démontre pas. Un autre affirme qu'un calcul de déterminant présenté dans le notebook cité n'est vrai qu'approximativement. Une réponse indique que l'approximation a été jugée suffisante.",
+     "links": [
+      {
+       "label": "Article de Wikipédia sur les nombres premiers sûrs et les nombres premiers de Sophie Germain",
+       "url": "https://en.wikipedia.org/wiki/Safe_and_Sophie_Germain_primes"
+      },
+      {
+       "label": "Billet de blog énumérant les propriétés de 2027, année première",
+       "url": "https://raku-advent.blog/2026/12/08/day-8-2027-is-prime-year/"
+      },
+      {
+       "label": "Jeu pour enfants qui enseigne la décomposition en facteurs premiers",
+       "url": "https://prime-factor-balloons.replit.app/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans l'article un texte léger, un jeu de chiffres autour du fait que 2027 est un nombre premier. Beaucoup énumèrent ses autres particularités mathématiques. Il s'agit notamment d'un nombre premier jumeau et d'un nombre premier sûr.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3b179453f01a",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un programmeur détaille les propriétés qui distinguent le nombre premier 2027",
+     "links": [
+      {
+       "text": "nombre premier sûr",
+       "title": "Safe and Sophie Germain primes",
+       "url": "https://en.wikipedia.org/wiki/Safe_and_Sophie_Germain_primes"
+      },
+      {
+       "text": "nombre premier jumeau",
+       "title": "Nombres premiers jumeaux",
+       "url": "https://fr.wikipedia.org/wiki/Nombres_premiers_jumeaux"
+      },
+      {
+       "text": "racines primitives",
+       "title": "Racine primitive modulo n",
+       "url": "https://fr.wikipedia.org/wiki/Racine_primitive_modulo_n"
+      },
+      {
+       "text": "Mathematica",
+       "title": "Wolfram (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Wolfram_(logiciel)"
+      },
+      {
+       "text": "Raku",
+       "title": "Raku (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Raku_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un message publié sur le forum Wolfram Community, le programmeur Anton Antonov expose les propriétés mathématiques de 2027, qui est, souligne-t-il, un nombre premier.",
+      "Selon une version jumelle du message publiée sur le blog Raku Advent Calendar, 2027 est aussi un nombre premier sûr, un nombre premier fort, un nombre premier jumeau et un nombre premier d'indice premier. Un nombre premier sûr est égal au double d'un autre nombre premier, plus un. Pour 2027, ce nombre premier est 1013. L'auteur relève aussi que 2 est l'une de ses racines primitives, une propriété liée à l'arithmétique modulaire.",
+      "Selon Anton Antonov, cette combinaison de caractéristiques est relativement rare parmi les nombres premiers à quatre chiffres. Le message comprend des représentations graphiques des propriétés du nombre et des expressions arithmétiques simples égales à 2027.",
+      "La version Wolfram est un notebook pour Mathematica, le logiciel de calcul scientifique de Wolfram. La version du blog effectue le même travail en Raku, un langage de programmation. Les responsables de Wolfram Community ont retenu le message parmi leurs « Staff Picks »."
+     ],
+     "problems": [],
+     "source": "b763eaf1d965",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50877720",
+   "id": 50877720,
+   "image": "https://global.discourse-cdn.com/wolfram/optimized/3X/3/8/38007b8a5a3efdca6cc4c0c6e9735596fc922d40_2_1023x363.jpeg",
+   "score": 288,
+   "summary": {
+    "article_type": "other",
+    "headline": "Programmer lists the number properties that make 2027 a notable prime",
+    "links": [
+     {
+      "text": "safe prime",
+      "title": "Safe and Sophie Germain primes",
+      "url": "https://en.wikipedia.org/wiki/Safe_and_Sophie_Germain_primes"
+     },
+     {
+      "text": "twin prime",
+      "title": "Twin prime",
+      "url": "https://en.wikipedia.org/wiki/Twin_prime"
+     },
+     {
+      "text": "primitive roots",
+      "title": "Primitive root modulo n",
+      "url": "https://en.wikipedia.org/wiki/Primitive_root_modulo_n"
+     },
+     {
+      "text": "Mathematica",
+      "title": "Wolfram Mathematica",
+      "url": "https://en.wikipedia.org/wiki/Wolfram_Mathematica"
+     },
+     {
+      "text": "Raku",
+      "title": "Raku (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Raku_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on the Wolfram Community forum, programmer Anton Antonov sets out the mathematical properties of 2027, which he notes is a prime number.",
+     "According to a companion version of the post on the Raku Advent Calendar blog, 2027 is also a safe prime, a strong prime, a twin prime and a prime-indexed prime. A safe prime is one that equals twice another prime plus one. For 2027, that prime is 1013. The author also notes that 2 is one of its primitive roots, a property tied to modular arithmetic.",
+     "Antonov argues that this mix of traits is relatively rare among four-digit primes. The post includes visualizations of the number's properties and simple arithmetic expressions that equal 2027.",
+     "The Wolfram version is a notebook for Mathematica, Wolfram's software for technical computing. The blog version does the same work in Raku, a programming language. Wolfram Community editors selected the post as a Staff Pick."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797176631,
+   "title": "2027 is prime year",
+   "topics": [
+    "science"
+   ],
+   "url": "https://community.wolfram.com/t/2027-is-prime-year/28811"
+  },
   "50885457": {
    "article_status": "full",
    "best_rank": 26,
@@ -1341,7 +1497,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "jarboot",
-   "comments": 677,
+   "comments": 1000,
    "discussion": {
     "additions": [
      "A commenter who says they ran a server for the project says the full collection is about 1.1 petabytes, and that copies are still being seeded by others.",
@@ -1422,7 +1578,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50924202",
    "id": 50924202,
-   "score": 2755,
+   "score": 3761,
    "summary": {
     "article_type": "news",
     "headline": "Anna's Archive says it is shutting down after losing server access",
@@ -1975,7 +2131,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "todsacerdoti",
-   "comments": 265,
+   "comments": 462,
    "discussion": {
     "additions": [
      "A commenter who says they run a phone with LineageOS and microG, a free stand-in for Google services, says apps work well except for banking and a few others.",
@@ -2061,7 +2217,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50925154",
    "id": 50925154,
-   "score": 929,
+   "score": 1628,
    "summary": {
     "article_type": "other",
     "headline": "Campaign seeks EU law giving owners full control of phone software",
@@ -2361,35 +2517,27 @@
    ],
    "url": "https://dev.meta.ai/models/muse-ember"
   },
-  "50926931": {
+  "50926093": {
    "article_status": "full",
-   "best_rank": 6,
-   "by": "sdko",
-   "comments": 34,
+   "best_rank": 17,
+   "by": "evakhoury",
+   "comments": 28,
    "discussion": {
     "additions": [
-     "A commenter quotes Australia's Assistance and Access Act, saying it bans building general backdoors into encryption. The commenter says the Australian government's own myth-busting page makes this point.",
-     "A commenter says Signal's warning to leave was worded narrowly, applying only if it were forced to design a systemic backdoor, not if the law simply passed.",
-     "A commenter says Canada's constitution lacks a rule like the United States First Amendment, but adds that the United States also punishes speech, so the text alone predicts little."
+     "A commenter who says they have keratoconus, a thinning of the eye's surface, says a phone held close to the face helps them most.",
+     "A commenter who says they have astigmatism says Dejavu Sans Mono works better for them than the new font.",
+     "Another commenter says the font looked bolder than Consolas and Courier, and suggests the design could be tuned to a user's own vision."
     ],
-    "comment_count": 34,
+    "comment_count": 28,
     "comments_read": 28,
-    "disagreement": "One commenter argues that Canadian law cannot force a non-profit based in the United States to build a backdoor, and that a company could cite international technical standards to refuse. Others say the law would still expose companies to heavy fines and jail time.",
+    "disagreement": "Several commenters argue that the working position shown in the article, lying on a sofa on one's side, may worsen astigmatism. They say gravity and blood flow could change how the eyes focus. One commenter says they could not find a source for that claim when asked.",
     "links": [
      {
-      "label": "Critical security review of Windscribe's app",
-      "url": "https://gergelykalman.com/why-you-shouldnt-use-a-commercial-vpn-amateur-hour-with-windscribe.html"
-     },
-     {
-      "label": "Earlier Hacker News thread on Bill C-22 and companies leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980"
-     },
-     {
-      "label": "Australian government page on its encryption access law",
-      "url": "https://www.homeaffairs.gov.au/about-us/our-portfolios/national-security/lawful-access-telecommunications/myths-assistance-access-act"
+      "label": "GT Maru Mono, a coding font a commenter recommends",
+      "url": "https://www.gt-maru.com/"
      }
     ],
-    "main_view": "Most commenters say Windscribe's exit is a sign of how far Canada's new surveillance law, Bill C-22, reaches. Several doubt that companies will follow through on threats to leave, pointing to similar threats in Australia that were never carried out.",
+    "main_view": "Most commenters are skeptical that the font helps much, though several say they will try it. Many focus instead on reducing blurry text through screen settings, glasses and not lying on one's side while working.",
     "model": "claude-haiku-5-5",
     "passes": 1,
     "problems": [],
@@ -2398,29 +2546,168 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur cite la loi australienne Assistance and Access Act, qui interdit selon lui de créer des portes dérobées générales dans le chiffrement. Il précise que la page du gouvernement australien consacrée aux idées reçues le dit elle-même.",
-      "Un commentateur affirme que l'avertissement de Signal sur un éventuel départ était formulé de façon restrictive. Il ne s'appliquait que si l'entreprise était contrainte de concevoir une porte dérobée systémique, et non en cas de simple adoption de la loi.",
-      "Un commentateur note que la Constitution canadienne ne contient pas de règle comparable au premier amendement américain. Il ajoute que les États-Unis sanctionnent eux aussi certains propos, si bien que le texte seul permet peu de prévisions."
+      "Un commentateur qui dit souffrir de kératocône, un amincissement de la surface de l'œil, affirme qu'un téléphone tenu près du visage l'aide le plus.",
+      "Un commentateur qui dit être astigmate affirme que Dejavu Sans Mono lui convient mieux que la nouvelle police.",
+      "Un autre commentateur dit que la police lui a paru plus grasse que Consolas et Courier. Il suggère que le dessin des caractères pourrait être adapté à la vue de chaque utilisateur."
      ],
-     "disagreement": "Un commentateur estime que la loi canadienne ne peut pas obliger une organisation à but non lucratif basée aux États-Unis à créer une porte dérobée. Selon lui, une entreprise pourrait invoquer des normes techniques internationales pour refuser. D'autres répondent que la loi exposerait tout de même les entreprises à de lourdes amendes et à des peines de prison.",
+     "disagreement": "Plusieurs commentateurs estiment que la position de travail montrée dans l'article, allongé sur un canapé sur le côté, pourrait aggraver l'astigmatisme. Selon eux, la gravité et la circulation sanguine pourraient modifier la mise au point des yeux. Un commentateur dit n'avoir trouvé aucune source pour étayer cette affirmation quand on la lui a demandée.",
      "links": [
       {
-       "label": "Analyse critique de la sécurité de l'application Windscribe",
-       "url": "https://gergelykalman.com/why-you-shouldnt-use-a-commercial-vpn-amateur-hour-with-windscribe.html"
-      },
-      {
-       "label": "Discussion précédente sur Hacker News à propos du projet de loi C-22 et des départs d'entreprises",
-       "url": "https://news.ycombinator.com/item?id=50927980"
-      },
-      {
-       "label": "Page du gouvernement australien sur sa loi d'accès aux données chiffrées",
-       "url": "https://www.homeaffairs.gov.au/about-us/our-portfolios/national-security/lawful-access-telecommunications/myths-assistance-access-act"
+       "label": "GT Maru Mono, une police pour la programmation recommandée par un commentateur",
+       "url": "https://www.gt-maru.com/"
       }
      ],
-     "main_view": "La plupart des commentateurs voient dans le départ de Windscribe un signe de la portée de la nouvelle loi canadienne sur la surveillance, le projet de loi C-22. Plusieurs doutent que les entreprises mettent à exécution leurs menaces de départ. Ils rappellent des menaces semblables en Australie, jamais suivies d'effet.",
+     "main_view": "La plupart des commentateurs doutent que la police aide beaucoup, même si plusieurs disent qu'ils vont l'essayer. Beaucoup insistent plutôt sur d'autres moyens de réduire le flou du texte : les réglages de l'écran, les lunettes, et le fait de ne pas travailler allongé sur le côté.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "b5fc6d0bce9d",
+     "source": "921312d2970d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur conçoit une police pour astigmates avec l'IA et un modèle de flou",
+     "links": [
+      {
+       "text": "astigmatisme",
+       "title": "Astigmatisme (médecine)",
+       "url": "https://fr.wikipedia.org/wiki/Astigmatisme_(m%C3%A9decine)"
+      },
+      {
+       "text": "réseau de neurones",
+       "title": "Réseau de neurones artificiels",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels"
+      },
+      {
+       "text": "descente de gradient",
+       "title": "Algorithme du gradient",
+       "url": "https://fr.wikipedia.org/wiki/Algorithme_du_gradient"
+      },
+      {
+       "text": "Claude Opus 5.5",
+       "title": "Claude (modèle de langage)",
+       "url": "https://fr.wikipedia.org/wiki/Claude_(mod%C3%A8le_de_langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Andrew Healey explique comment il a fait évoluer Astigmo. Cette police pour la programmation est conçue pour rester lisible malgré son léger astigmatisme vertical, un trouble de l'œil qui rend la vision floue. Elle compte 538 glyphes, en gras et en italique.",
+      "Andrew Healey a modélisé sa vision sous la forme d'une courte traînée presque verticale appliquée au texte. Un petit réseau de neurones, un programme qui apprend à partir d'exemples, a été entraîné sur 465 polices réelles vues à travers ce flou. Il devait identifier le caractère central de suites de trois lettres. Son taux de réussite fixait le score de chaque police.",
+      "Chaque lettre était construite à partir de six traits de plume au plus. La descente de gradient, une méthode qui ajuste des nombres par petites touches pour améliorer un score, a modifié ces traits. Claude Opus 5.5, un modèle d'IA, a piloté une boucle d'évolution qui a produit 243 variantes en dix heures environ. Andrew Healey envoyait ses remarques par téléphone et demandait des corrections manuelles, comme une hampe plus haute pour le d.",
+      "Selon Andrew Healey, Astigmo arrive en tête de son propre classement, conçu en fonction de son flou. Pour un usage général, il recommande Atkinson Hyperlegible Mono, puis Fira Code."
+     ],
+     "problems": [],
+     "source": "f98617b1c1f5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50926093",
+   "id": 50926093,
+   "image": "https://healeycodes.com/posts/evolving-a-coding-font-for-astigmatism/og.png",
+   "score": 78,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer uses AI and a blur model to evolve astigmatism font",
+    "links": [
+     {
+      "text": "astigmatism",
+      "title": "Astigmatism",
+      "url": "https://en.wikipedia.org/wiki/Astigmatism"
+     },
+     {
+      "text": "neural network",
+      "title": "Neural network (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+     },
+     {
+      "text": "Gradient descent",
+      "title": "Gradient descent",
+      "url": "https://en.wikipedia.org/wiki/Gradient_descent"
+     },
+     {
+      "text": "Claude Opus 5.5",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Andrew Healey describes how he evolved Astigmo, a coding font built to stay readable through his mild vertical astigmatism, an eye condition that blurs vision. The font has 538 glyphs and bold and italic styles.",
+     "Healey modeled his vision as a short, near-vertical streak applied to text. A small neural network, a program that learns patterns from examples, was trained on 465 real fonts seen through that blur. It tried to name the middle character of three-letter strips, and its success set each font's score.",
+     "Each letter was built from up to six pen strokes. Gradient descent, a method that repeatedly nudges numbers toward a better score, adjusted the strokes. Claude Opus 5.5, an AI model, ran an evolution loop that produced 243 variants over about 10 hours. Healey sent feedback by phone and requested manual fixes, such as a taller stalk on the d.",
+     "Healey says Astigmo tops his own scoring, which was designed around his blur. For general use he recommends Atkinson Hyperlegible Mono, then Fira Code."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797454991,
+   "title": "Evolving a Coding Font for Astigmatism",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism"
+  },
+  "50926931": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "sdko",
+   "comments": 164,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have read the bill notes that it does not explicitly require building backdoors. They say a company could still be pressed to store user metadata.",
+     "A commenter notes that Australia passed a similar law and that many companies that threatened to leave never did. Australia's law expressly bans building general backdoors, according to the government's own summary.",
+     "A commenter says Windscribe's founder once called Canadian taxes ungodly and that the company has used the dispute to gain press coverage."
+    ],
+    "comment_count": 164,
+    "comments_read": 66,
+    "disagreement": "One commenter argues that Canadian law works differently from American law, and that C-22 explicitly bars forcing companies to decrypt data or add backdoors. Another replies that the bill's definition of systemic vulnerability gives companies an easy way to refuse.",
+    "links": [
+     {
+      "label": "Canadian Justice Department page on the right to counsel",
+      "url": "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art10b.html"
+     },
+     {
+      "label": "Australian government page on its encryption access law",
+      "url": "https://www.homeaffairs.gov.au/about-us/our-portfolios/national-security/lawful-access-telecommunications/myths-assistance-access-act"
+     },
+     {
+      "label": "Earlier Hacker News thread on Bill C-22 and companies leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980"
+     }
+    ],
+    "main_view": "Most commenters say Bill C-22 is a serious threat to privacy because it lets the government order companies to collect user data and keep the order secret. Several think Windscribe's move is a public relations play, and a few doubt that companies will really leave.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir lu le projet de loi note qu'il n'exige pas explicitement la création de portes dérobées. Une entreprise pourrait toutefois subir des pressions pour stocker les métadonnées de ses utilisateurs, selon lui.",
+      "Un commentateur rappelle que l'Australie a adopté une loi similaire et que beaucoup d'entreprises qui menaçaient de partir ne l'ont jamais fait. La loi australienne interdit expressément la création de portes dérobées générales, selon le résumé du gouvernement lui-même.",
+      "Un commentateur affirme que le fondateur de Windscribe a un jour qualifié les impôts canadiens d'« infernaux ». Selon lui, l'entreprise s'est servie de ce différend pour obtenir une couverture médiatique."
+     ],
+     "disagreement": "Un commentateur affirme que le droit canadien fonctionne autrement que le droit américain. Selon lui, C-22 interdit explicitement de forcer les entreprises à déchiffrer des données ou à ajouter des portes dérobées. Un autre répond que la définition de la « vulnérabilité systémique » dans le texte offre aux entreprises un moyen simple de refuser.",
+     "links": [
+      {
+       "label": "Page du ministère de la Justice du Canada sur le droit à l'assistance d'un avocat",
+       "url": "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art10b.html"
+      },
+      {
+       "label": "Page du gouvernement australien sur sa loi relative à l'accès aux données chiffrées",
+       "url": "https://www.homeaffairs.gov.au/about-us/our-portfolios/national-security/lawful-access-telecommunications/myths-assistance-access-act"
+      },
+      {
+       "label": "Discussion précédente sur Hacker News à propos du projet de loi C-22 et du départ d'entreprises",
+       "url": "https://news.ycombinator.com/item?id=50927980"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que le projet de loi C-22 menace sérieusement la vie privée. Selon eux, il permet au gouvernement d'ordonner aux entreprises de collecter des données d'utilisateurs et de garder cet ordre secret. Plusieurs y voient une opération de communication de Windscribe, et quelques-uns doutent que des entreprises partent vraiment.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "23d5aa4b528b",
      "unchecked": false
     },
     "summary": {
@@ -2457,7 +2744,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50926931",
    "id": 50926931,
    "image": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png",
-   "score": 263,
+   "score": 787,
    "summary": {
     "article_type": "release",
     "headline": "Windscribe moves its headquarters out of Canada over new surveillance law",
@@ -2741,7 +3028,7 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "slopinthebag",
-   "comments": 398,
+   "comments": 946,
    "discussion": {
     "additions": [
      "A commenter who says they follow Canadian politics says the bill moved through Parliament in June with little public notice. The commenter says the House of Commons passed it without a recorded vote.",
@@ -2827,7 +3114,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50927980",
    "id": 50927980,
-   "score": 984,
+   "score": 2348,
    "summary": {
     "article_type": "other",
     "headline": "Canadian bill lets government order surveillance tools in digital services, critics say",
@@ -2926,7 +3213,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "MarcScott",
-   "comments": 93,
+   "comments": 247,
    "discussion": {
     "additions": [
      "A commenter who says they tested it reports that a default Docker container could reach root on the host on Ubuntu 22.04 and 24.04. The attack works because containers share the host's kernel and its memory cache.",
@@ -3017,7 +3304,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50928210",
    "id": 50928210,
    "image": "https://seclists.org/images/oss-sec-img.png",
-   "score": 266,
+   "score": 597,
    "summary": {
     "article_type": "news",
     "headline": "Linux flaw lets ordinary users gain root on most kernels",
@@ -3363,6 +3650,2378 @@
     "science"
    ],
    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+  },
+  "50933107": {
+   "article_status": "unavailable",
+   "best_rank": 20,
+   "by": "busssard",
+   "comments": 277,
+   "discussion": {
+    "additions": [
+     "Several commenters say a flag on an account can cause later requests to be downgraded to older models, and that flagged messages can be saved for two years. One commenter says Anthropic's own published notes say some safeguards reduce capability without telling the user.",
+     "One commenter says a refusal appeared to come from the US Commerce Department's export rules on Huawei Ascend chips, which may explain why Huawei-related questions get flagged."
+    ],
+    "comment_count": 277,
+    "comments_read": 177,
+    "disagreement": "A few commenters say the refusals are narrow and easy to avoid with careful wording or a different model, and that the flagged topics are reasonable limits. One commenter says Claude still works well for them on long GPU jobs.",
+    "links": [
+     {
+      "label": "Anthropic page cited by a commenter on limits to AI research capabilities in its models",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+     },
+     {
+      "label": "Google research paper mentioned by a commenter",
+      "url": "https://arxiv.org/abs/2610.37364"
+     },
+     {
+      "label": "Essay critical of Anthropic shared by a commenter",
+      "url": "https://leonliao.substack.com/p/how-anthropic-is-trying-to-capture"
+     }
+    ],
+    "main_view": "Most commenters say Claude's newer models, especially Opus 5.5, now refuse or quietly weaken answers on topics like cybersecurity, reverse engineering, local models, and even basic ML and cancer research. Many say they have cancelled subscriptions and moved to Gemini, DeepSeek, or local open-weight models.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 31 words (max 30): \"Most commenters say Claude's newer models, especially Opus 5.5, now refuse or qu...\". Split it."
+    ],
+    "unchecked": true
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Plusieurs commentateurs affirment qu'un signalement sur un compte peut faire basculer les requêtes suivantes vers des modèles plus anciens. Selon eux, les messages signalés peuvent être conservés deux ans. Un commentateur assure que des notes publiées par Anthropic reconnaissent que certaines protections réduisent les capacités du modèle sans que l'utilisateur en soit informé.",
+      "Selon un commentateur, un refus semblait découler des règles d'exportation du département américain du Commerce sur les puces Huawei Ascend. Cela pourrait expliquer pourquoi les questions liées à Huawei sont signalées."
+     ],
+     "disagreement": "Quelques commentateurs estiment que ces refus restent limités et faciles à contourner, en soignant la formulation ou en changeant de modèle. Selon eux, les sujets signalés constituent des limites raisonnables. Un commentateur affirme que Claude fonctionne toujours bien pour ses longues tâches sur processeur graphique.",
+     "links": [
+      {
+       "label": "Page d'Anthropic citée par un commentateur sur les limites imposées aux capacités de recherche en IA de ses modèles",
+       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      {
+       "label": "Article de recherche de Google mentionné par un commentateur",
+       "url": "https://arxiv.org/abs/2610.37364"
+      },
+      {
+       "label": "Essai critique envers Anthropic partagé par un commentateur",
+       "url": "https://leonliao.substack.com/p/how-anthropic-is-trying-to-capture"
+      }
+     ],
+     "main_view": "La plupart des commentateurs affirment que les nouveaux modèles de Claude, en particulier Opus 5.5, refusent désormais de répondre, ou affaiblissent discrètement leurs réponses, sur certains sujets. Ils citent la cybersécurité, la rétro-ingénierie, les modèles locaux et même l'apprentissage automatique de base ou la recherche sur le cancer. Beaucoup disent avoir résilié leur abonnement pour passer à Gemini, DeepSeek ou à des modèles locaux à poids ouverts.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "83de298874d6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50933107",
+   "id": 50933107,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 561,
+   "time": 1797499092,
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "topics": [
+    "ai"
+   ]
+  },
+  "50935927": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "rwmj",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter says the project's website lists automatic extension loading and silent webcam access as undocumented features.",
+     "A commenter says the project also has a Rust version called Southstar, but that memory safety would not stop the problems raised about hidden features.",
+     "A commenter says the Fedora developer mailing list has already discussed the project after the LWN article raised it."
+    ],
+    "comment_count": 29,
+    "comments_read": 25,
+    "disagreement": "Several commenters argue that calling AI-built code vibe-coded is outdated and unfair, and that careful AI-assisted work can be sound. One commenter says the license is dual licensed under GPL-3, so the concern about it is not a problem.",
+    "links": [
+     {
+      "label": "Fedora developer mailing list thread on the browser",
+      "url": "https://lists.fedoraproject.org/archives/list/devel@lists.fedoraproject.org/thread/N6EEYZA6Y5VSUE2GTDFOHRLGEATOJHP2/"
+     }
+    ],
+    "main_view": "Most commenters say the Northstar browser should not be packaged into Linux distributions. They point to its vibe-coding, its single developer, undocumented features, and its unusual license.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le site du projet mentionne parmi les fonctions non documentées le chargement automatique d'extensions et l'accès silencieux à la webcam.",
+      "Un commentateur indique que le projet existe aussi en version Rust, baptisée Southstar. Il estime toutefois que la sécurité de la mémoire n'empêcherait pas les problèmes soulevés au sujet des fonctions cachées.",
+      "Selon un commentateur, la liste de diffusion des développeurs de Fedora a déjà débattu du projet après sa mention dans l'article de LWN."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent dépassé et injuste de qualifier de vibe-coding tout code produit avec l'IA. Selon eux, un travail soigné assisté par l'IA peut être solide. Un commentateur affirme que le logiciel est aussi distribué sous licence GPL-3, ce qui lève selon lui l'objection sur la licence.",
+     "links": [
+      {
+       "label": "Fil de discussion sur le navigateur dans la liste de diffusion des développeurs de Fedora",
+       "url": "https://lists.fedoraproject.org/archives/list/devel@lists.fedoraproject.org/thread/N6EEYZA6Y5VSUE2GTDFOHRLGEATOJHP2/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le navigateur Northstar ne devrait pas être intégré aux distributions Linux. Ils citent le recours au vibe-coding, le fait qu'il repose sur un seul développeur, des fonctions non documentées et sa licence inhabituelle.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "95a1886bb3c8",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Debian et Arch rechignent à intégrer Northstar, un navigateur écrit par l'IA",
+     "links": [
+      {
+       "text": "Arch User Repository",
+       "title": "Arch Linux",
+       "url": "https://fr.wikipedia.org/wiki/Arch_Linux"
+      },
+      {
+       "text": "Debian",
+       "title": "Debian",
+       "url": "https://fr.wikipedia.org/wiki/Debian"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Andreas Røsdal, principal développeur de Northstar, un navigateur web écrit en grande partie par des modèles d'IA, n'a pas réussi jusqu'ici à le faire intégrer à Debian et à Arch Linux, rapporte LWN.net.",
+      "Northstar est une version allégée de Nordstjernen, un navigateur dont la version 1.0.0 est sortie le 5 juin. Selon son annonce, le moteur a été écrit par Claude et Codex, deux outils de programmation par IA. Røsdal a déposé une demande d'empaquetage auprès de Debian le 23 juillet.",
+      "Gard Spreemann, contributeur de Debian, a compté 2 623 722 lignes ajoutées et 1 527 351 supprimées depuis le début du projet. Il doute que le code soit facile à auditer, comme on l'affirme. Ted Ts'o, employé de Google, a soumis le code à un modèle d'IA de Google. Son rapport recense huit failles critiques et huit failles de gravité élevée, mais aucune porte dérobée. Røsdal a alors accusé Debian de partialité en raison de l'employeur de Ts'o.",
+      "Il s'est ensuite tourné vers l'Arch User Repository, une collection de paquets gérée par la communauté. Jelle van der Waa y a déconseillé l'empaquetage. Le projet a adopté le 22 octobre une règle excluant l'IA. Plus de 70 commits ultérieurs citent pourtant Claude Opus 5.5 comme coauteur."
+     ],
+     "problems": [],
+     "source": "7da42b35f62c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50935927",
+   "id": 50935927,
+   "score": 50,
+   "summary": {
+    "article_type": "news",
+    "headline": "Debian and Arch developers resist packaging AI-written Northstar browser",
+    "links": [
+     {
+      "text": "Arch User Repository",
+      "title": "Arch Linux",
+      "url": "https://en.wikipedia.org/wiki/Arch_Linux"
+     },
+     {
+      "text": "Debian",
+      "title": "Debian",
+      "url": "https://en.wikipedia.org/wiki/Debian"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Andreas Røsdal, the main developer of Northstar, a web browser written largely by AI models, has failed so far to get it into Debian and Arch Linux, LWN.net reports.",
+     "Northstar is a stripped-down sibling of Nordstjernen, a browser whose 1.0.0 release came on June 5. Its announcement says the engine was written by Claude and Codex, two AI coding tools. Røsdal opened a Debian packaging request on July 23.",
+     "Debian contributor Gard Spreemann counted 2,623,722 lines added and 1,527,351 removed over the project's life, doubting claims it is easy to audit. Ted Ts'o, a Google employee, ran a Google AI model over the code. Its report listed eight critical and eight high-severity vulnerabilities but no backdoors. Røsdal then called Debian biased because of Ts'o's employer.",
+     "He turned to the Arch User Repository, a community package collection, where Jelle van der Waa recommended against packaging. The project adopted a no-AI policy on October 22, yet more than 70 later commits list Claude Opus 5.5 as co-author."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797516394,
+   "title": "The campaign to push Northstar web browser into Linux distributions",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://lwn.net/Articles/1102738/"
+  },
+  "50936068": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "petecooper",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter who says they wrote about the issue says the attack needs a custom error page that points to a PHP file, and calls that setup unlikely.",
+     "A commenter says Debian 13 already shipped the fixes, while Ubuntu 26.04 LTS had no PHP release at the time of posting.",
+     "Commenters say the flaws include a shell injection caused by lenient handling of malformed input, along with memory safety problems in the just-in-time compiler."
+    ],
+    "comment_count": 29,
+    "comments_read": 24,
+    "disagreement": "One commenter argues the bugs are mostly memory corruption, which a memory-safe language would not prevent in every case, so rewriting PHP would not solve them. Another says the risk is lower than a recent PHP flaw nicknamed php2shell.",
+    "links": [
+     {
+      "label": "A commenter's write-up on the error-page attack risk",
+      "url": "https://php2php2shell.com/"
+     },
+     {
+      "label": "Earlier Hacker News thread on the upcoming PHP security release",
+      "url": "https://news.ycombinator.com/item?id=50925121"
+     },
+     {
+      "label": "Commenter's post on Ubuntu's security support",
+      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9"
+     }
+    ],
+    "main_view": "Most commenters say the new PHP releases fix serious memory and security bugs that could matter for many websites, especially those using Apache with mod_php. Several say the risk depends on server settings, such as custom error pages.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir écrit sur le sujet, explique que l'attaque exige une page d'erreur personnalisée pointant vers un fichier PHP. Il juge cette configuration peu probable.",
+      "Un commentateur indique que Debian 13 a déjà publié les correctifs, alors qu'Ubuntu 26.04 LTS ne disposait d'aucune version de PHP au moment de la publication de son message.",
+      "Selon des commentateurs, les failles comprennent une injection de commandes shell, due à un traitement trop permissif des données mal formées. S'y ajoutent des problèmes de sécurité de la mémoire dans le compilateur à la volée."
+     ],
+     "disagreement": "Un commentateur affirme que ces failles relèvent surtout de la corruption de mémoire. Selon lui, un langage sûr pour la mémoire ne l'empêcherait pas dans tous les cas, et réécrire PHP ne les résoudrait donc pas. Un autre juge le risque plus faible que celui d'une récente faille de PHP surnommée php2shell.",
+     "links": [
+      {
+       "label": "L'article d'un commentateur sur le risque d'attaque par les pages d'erreur",
+       "url": "https://php2php2shell.com/"
+      },
+      {
+       "label": "Une discussion antérieure sur Hacker News au sujet de la prochaine mise à jour de sécurité de PHP",
+       "url": "https://news.ycombinator.com/item?id=50925121"
+      },
+      {
+       "label": "Le billet d'un commentateur sur le suivi de sécurité d'Ubuntu",
+       "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les nouvelles versions de PHP corrigent de graves failles de mémoire et de sécurité. Selon eux, elles pourraient concerner de nombreux sites web, surtout ceux qui utilisent Apache avec mod_php. Plusieurs affirment que le risque dépend de la configuration du serveur, par exemple des pages d'erreur personnalisées.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "617c79534589",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "PHP corrige cinq failles de sécurité critiques dans cinq versions",
+     "links": [
+      {
+       "text": "PHP",
+       "title": "PHP",
+       "url": "https://fr.wikipedia.org/wiki/PHP"
+      },
+      {
+       "text": "use-after-free",
+       "title": "Dangling pointer",
+       "url": "https://fr.wikipedia.org/wiki/Dangling_pointer"
+      },
+      {
+       "text": "injection SQL",
+       "title": "Injection SQL",
+       "url": "https://fr.wikipedia.org/wiki/Injection_SQL"
+      },
+      {
+       "text": "compilateur JIT",
+       "title": "Compilation à la volée",
+       "url": "https://fr.wikipedia.org/wiki/Compilation_%C3%A0_la_vol%C3%A9e"
+      },
+      {
+       "text": "serveur web Apache",
+       "title": "Apache HTTP Server",
+       "url": "https://fr.wikipedia.org/wiki/Apache_HTTP_Server"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les développeurs de PHP, un langage de programmation utilisé pour créer de nombreux sites web, ont publié cinq nouvelles versions. Les versions 8.6.1, 8.5.14, 8.4.29, 8.3.38 et 8.2.37 corrigent cinq failles de sécurité jugées critiques.",
+      "Deux failles touchent le module Apache de PHP, qui fait fonctionner PHP au sein du serveur web Apache. La première est un « use-after-free », c'est-à-dire la réutilisation par un programme d'une mémoire déjà libérée, lors de redirections internes. La seconde corrompt la mémoire après l'interruption d'un script inclus.",
+      "Deux failles concernent l'échappement, l'étape qui permet de transmettre sans danger les données saisies par l'utilisateur. Avec d'anciens jeux de caractères, l'échappement des commandes système peut être contourné, ce qui permet une injection de commandes.",
+      "Avec le jeu de caractères gb18030, l'échappement des chaînes MySQL peut être contourné. Cela permet une injection SQL, une technique qui amène une base de données à exécuter des commandes fournies par un attaquant.",
+      "La cinquième faille est une corruption de mémoire dans le compilateur JIT de PHP, qui traduit le code en instructions machine pendant son exécution. Elle survient lorsqu'un processus est arrêté pendant la compilation."
+     ],
+     "problems": [],
+     "source": "41ed463436fb",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50936068",
+   "id": 50936068,
+   "score": 96,
+   "summary": {
+    "article_type": "release",
+    "headline": "PHP releases fixes for five critical security flaws across five versions",
+    "links": [
+     {
+      "text": "PHP",
+      "title": "PHP",
+      "url": "https://en.wikipedia.org/wiki/PHP"
+     },
+     {
+      "text": "use-after-free",
+      "title": "Dangling pointer",
+      "url": "https://en.wikipedia.org/wiki/Dangling_pointer"
+     },
+     {
+      "text": "SQL injection",
+      "title": "SQL injection",
+      "url": "https://en.wikipedia.org/wiki/SQL_injection"
+     },
+     {
+      "text": "JIT compiler",
+      "title": "Just-in-time compilation",
+      "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation"
+     },
+     {
+      "text": "Apache web server",
+      "title": "Apache HTTP Server",
+      "url": "https://en.wikipedia.org/wiki/Apache_HTTP_Server"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of PHP, a programming language used to build many websites, have released five new versions. Versions 8.6.1, 8.5.14, 8.4.29, 8.3.38 and 8.2.37 fix five security flaws rated critical.",
+     "Two flaws affect PHP's Apache module, which runs PHP inside the Apache web server. One is a use-after-free, where a program reuses memory it has already released, during internal redirects. The other corrupts memory after an included script is aborted.",
+     "Two flaws involve escaping, the step that makes user input safe to pass on. With legacy character sets, shell escaping can be bypassed, allowing command injection. With the gb18030 character set, MySQL string escaping can be bypassed, allowing SQL injection, which tricks a database into running attacker-supplied commands.",
+     "The fifth flaw is memory corruption in PHP's JIT compiler, which turns code into machine instructions as it runs. It occurs when a process is terminated during compilation."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797517093,
+   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+   "topics": [
+    "programming",
+    "security"
+   ]
+  },
+  "50936130": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "petecooper",
+   "comments": 60,
+   "discussion": {
+    "additions": [
+     "A commenter notes that the bug lets an attacker run commands only when a site passes request data into mail()'s fifth argument. The fourth argument, for headers, would be far more dangerous.",
+     "A commenter who says they used PHP for side projects for about ten years says its main advantage was simple deployment and speed compared with CGI scripts of the time.",
+     "The security notice lists a fix in the project's changelog. It also offers interim steps, such as using a C or UTF-8 locale and avoiding request data in mail()'s fifth argument."
+    ],
+    "comment_count": 60,
+    "comments_read": 35,
+    "disagreement": "One commenter argues that PHP's security record is not unusually bad and that the speed criticism is wrong. They say poor coding, not the language, causes most problems, and they ask others to name PHP-only issues absent from other languages.",
+    "links": [
+     {
+      "label": "Official PHP security advisory for this bug",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+     },
+     {
+      "label": "PHP 8 changelog listing recent critical fixes",
+      "url": "https://www.php.net/ChangeLog-8.php#PHP_8_6"
+     }
+    ],
+    "main_view": "Most commenters treat the PHP shell escaping bug as a problem tied to old non-UTF-8 character sets, which are mainly used in some East Asian locales. Several say the flaw is one of many recent PHP security advisories, and they debate whether PHP is still a sound choice.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur souligne que la faille ne permet à un attaquant d'exécuter des commandes que si un site transmet des données de requête au cinquième argument de la fonction mail(). Le quatrième argument, consacré aux en-têtes, serait bien plus dangereux.",
+      "Un commentateur dit avoir utilisé PHP pour des projets personnels pendant une dizaine d'années. Selon lui, son principal atout était la simplicité de déploiement et sa rapidité par rapport aux scripts CGI de l'époque.",
+      "L'avis de sécurité renvoie à un correctif mentionné dans le journal des modifications du projet. Il propose aussi des mesures provisoires, comme utiliser une configuration régionale C ou UTF-8 et éviter de passer des données de requête au cinquième argument de mail()."
+     ],
+     "disagreement": "Un commentateur estime que le bilan de PHP en matière de sécurité n'est pas particulièrement mauvais. Selon lui, les critiques sur sa lenteur sont infondées. Il attribue la plupart des problèmes à du code mal écrit, et non au langage. Il invite les autres à citer des défauts propres à PHP, absents des autres langages.",
+     "links": [
+      {
+       "label": "Avis de sécurité officiel de PHP sur cette faille",
+       "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+      },
+      {
+       "label": "Journal des modifications de PHP 8 recensant les récents correctifs critiques",
+       "url": "https://www.php.net/ChangeLog-8.php#PHP_8_6"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette faille d'échappement des commandes shell de PHP un problème lié à d'anciens jeux de caractères autres que l'UTF-8. Ceux-ci sont surtout utilisés dans certaines configurations régionales d'Asie de l'Est. Plusieurs rappellent que cette faille s'ajoute à de nombreux avis de sécurité récents sur PHP. Ils débattent de la pertinence de continuer à choisir PHP.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "dc10cb845ddb",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Une faille de PHP liée aux jeux de caractères asiatiques permet d'exécuter des commandes",
+     "links": [
+      {
+       "text": "PHP",
+       "title": "PHP",
+       "url": "https://fr.wikipedia.org/wiki/PHP"
+      },
+      {
+       "text": "shell",
+       "title": "Shell Unix",
+       "url": "https://fr.wikipedia.org/wiki/Shell_Unix"
+      },
+      {
+       "text": "CVE-2026-128988",
+       "title": "Common Vulnerabilities and Exposures",
+       "url": "https://fr.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une faille dans PHP, un langage de programmation qui fait tourner de nombreux sites web, peut permettre à un attaquant non authentifié d'exécuter des commandes arbitraires sur un serveur, selon un avis de sécurité référencé CVE-2026-128988.",
+      "Le bug se trouve dans les fonctions d'échappement de PHP. Elles ajoutent des caractères de protection pour que les saisies des utilisateurs ne soient pas lues comme des commandes par le shell, le programme qui interprète les lignes de commande. Le problème survient quand un serveur utilise d'anciens jeux de caractères multioctets comme GBK, GB18030, Big5 ou Shift_JIS. PHP peut alors prendre un symbole dangereux, comme la barre verticale, pour une partie d'un caractère anodin de deux octets et ne pas l'échapper. Le shell le lit alors comme une commande.",
+      "La voie la plus directe passe par le cinquième argument de la fonction mail() de PHP. Les applications qui exécutent le résultat de escapeshellcmd() sont aussi exposées, comme les systèmes Windows utilisant les pages de code à deux octets 932, 936, 949 ou 950.",
+      "Selon l'avis, le code défectueux remonte à PHP 5.2.6, ajouté pour corriger la faille CVE-2008-2051. En attendant les correctifs, il recommande les paramètres régionaux C ou UTF-8 et de ne pas transmettre les données des requêtes au cinquième argument de mail()."
+     ],
+     "problems": [
+      "Sentence of 36 words (max 35): \"Une faille dans PHP, un langage de programmation qui fait tourner de nombreux si...\". Split it."
+     ],
+     "source": "45af250ed647",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50936130",
+   "id": 50936130,
+   "image": "https://opengraph.githubassets.com/b82894c3c754ee045daab2d7a4064c80b5357f5bde2a780fab22ffd4eb97ce10/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "score": 157,
+   "summary": {
+    "article_type": "news",
+    "headline": "PHP flaw with Asian character sets lets attackers run commands",
+    "links": [
+     {
+      "text": "PHP",
+      "title": "PHP",
+      "url": "https://en.wikipedia.org/wiki/PHP"
+     },
+     {
+      "text": "shell",
+      "title": "Unix shell",
+      "url": "https://en.wikipedia.org/wiki/Unix_shell"
+     },
+     {
+      "text": "CVE-2026-128988",
+      "title": "Common Vulnerabilities and Exposures",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A flaw in PHP, a programming language that runs many websites, can let an unauthenticated attacker run arbitrary commands on a server, according to a security advisory tracked as CVE-2026-128988.",
+     "The bug sits in PHP's shell escaping functions, which add protective characters so user input cannot be read as commands by the shell, the program that interprets command lines. The problem appears when a server uses legacy multibyte character sets such as GBK, GB18030, Big5 or Shift_JIS. PHP can then treat a dangerous symbol like the pipe character as part of a harmless two-byte character and leave it unescaped. The shell then reads it as a command.",
+     "The most direct route is the fifth argument of PHP's mail() function. Applications that run output from escapeshellcmd() are also exposed. Windows systems using double-byte code pages 932, 936, 949 or 950 are affected too.",
+     "The advisory says the faulty code dates to PHP 5.2.6, added to fix CVE-2008-2051. Until patched releases arrive, it advises using C or UTF-8 locales and keeping request data out of mail()'s fifth argument."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797517322,
+   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+  },
+  "50936177": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "natezwe",
+   "comments": 146,
+   "discussion": {
+    "additions": [
+     "A commenter who says they manage a Google Workspace account reports that a locked user led to three months of charges, and that Google refused a refund.",
+     "A commenter says Google has, for a few months, separated AI bans from general account bans. A recent wave of bans followed people using several accounts to claim a new-user Gemini promotion.",
+     "Several commenters say Google now sometimes demands a phone number for accounts that lack one, which can end the login process entirely."
+    ],
+    "comment_count": 146,
+    "comments_read": 103,
+    "disagreement": "A few commenters argue that a custom domain adds risk of its own, since a domain can be lost through a registrar dispute. Others say a self-run mail server is a bad idea for most people, and that a paid email host is a safer middle path.",
+    "links": [
+     {
+      "label": "Google Takeout, a tool for downloading a copy of your Google data",
+      "url": "https://takeout.google.com/"
+     },
+     {
+      "label": "Guide to moving email to your own domain",
+      "url": "https://sneak.berlin/20201029/stop-emailing-like-a-rube/"
+     }
+    ],
+    "main_view": "Most commenters say Google's automatic account bans can lock people out of email and other services with no clear way to appeal. Many say the lesson is to stop tying important accounts to Gmail and move email to a domain the user owns.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit gérer un compte Google Workspace, rapporte que le blocage d'un utilisateur a entraîné trois mois de facturation. Google a refusé de le rembourser, selon lui.",
+      "Un commentateur affirme que Google distingue depuis quelques mois les suspensions liées à l'IA des suspensions générales de compte. Une récente vague de suspensions a visé des personnes qui utilisaient plusieurs comptes pour profiter d'une offre Gemini réservée aux nouveaux utilisateurs.",
+      "Plusieurs commentateurs disent que Google exige désormais parfois un numéro de téléphone pour les comptes qui n'en ont pas. Cette exigence peut bloquer complètement la connexion."
+     ],
+     "disagreement": "Quelques commentateurs jugent qu'un nom de domaine personnel comporte ses propres risques, car il peut être perdu à la suite d'un litige avec le bureau d'enregistrement. D'autres affirment qu'héberger soi-même son serveur de messagerie est une mauvaise idée pour la plupart des gens. Selon eux, un hébergeur de messagerie payant offre une solution intermédiaire plus sûre.",
+     "links": [
+      {
+       "label": "Google Takeout, un outil pour télécharger une copie de ses données Google",
+       "url": "https://takeout.google.com/"
+      },
+      {
+       "label": "Guide pour transférer sa messagerie vers son propre nom de domaine",
+       "url": "https://sneak.berlin/20201029/stop-emailing-like-a-rube/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les suspensions automatiques de comptes par Google peuvent priver des utilisateurs de leur messagerie et d'autres services. Selon eux, aucun moyen clair de faire appel n'existe. Beaucoup en tirent une leçon : ne plus lier ses comptes importants à Gmail et transférer sa messagerie vers un nom de domaine dont on est propriétaire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "03b10c994bca",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un chef d'entreprise accuse Google d'avoir désactivé sans prévenir son compte de facturation",
+     "links": [
+      {
+       "text": "OAuth",
+       "title": "OAuth",
+       "url": "https://fr.wikipedia.org/wiki/OAuth"
+      },
+      {
+       "text": "Gemini",
+       "title": "Gemini (intelligence artificielle)",
+       "url": "https://fr.wikipedia.org/wiki/Gemini_(intelligence_artificielle)"
+      },
+      {
+       "text": "Google Workspace",
+       "title": "Google Workspace",
+       "url": "https://fr.wikipedia.org/wiki/Google_Workspace"
+      },
+      {
+       "text": "Better Business Bureau",
+       "title": "Better Business Bureau",
+       "url": "https://fr.wikipedia.org/wiki/Better_Business_Bureau"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un message publié sur Hacker News, un chef d'entreprise affirme que Google a désactivé sans prévenir le compte lié à l'adresse de facturation de sa société. Il a ainsi perdu l'accès à ses abonnements et à ses factures.",
+      "Il dit ne pas pouvoir se connecter pour contester la décision, à cause d'une boucle défaillante de codes de vérification envoyés par SMS. Un appel au service client de Google One depuis son adresse de récupération n'a rien donné, écrit-il. Une plainte auprès du Better Business Bureau n'a suscité que des réponses types l'invitant à utiliser l'outil de récupération de Google.",
+      "Il utilisait aussi ce compte pour se connecter à d'autres services via OAuth, un système qui permet d'accéder à d'autres sites avec un seul compte. Il dit ne plus pouvoir accéder à ces comptes ni résilier un abonnement coûteux qui continue d'être prélevé.",
+      "Il s'agissait d'un compte personnel standard, abonné à Gemini, l'assistant d'intelligence artificielle de Google. Il dit avoir lancé son entreprise avec peu de moyens. Il utilise désormais Google Workspace, le service bureautique payant de Google destiné aux entreprises, pour d'autres comptes."
+     ],
+     "problems": [],
+     "source": "e91363da0e21",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50936177",
+   "id": 50936177,
+   "score": 389,
+   "summary": {
+    "article_type": "other",
+    "headline": "Business owner says Google disabled company billing account without warning",
+    "links": [
+     {
+      "text": "OAuth",
+      "title": "OAuth",
+      "url": "https://en.wikipedia.org/wiki/OAuth"
+     },
+     {
+      "text": "Gemini",
+      "title": "Google Gemini",
+      "url": "https://en.wikipedia.org/wiki/Google_Gemini"
+     },
+     {
+      "text": "Google Workspace",
+      "title": "Google Workspace",
+      "url": "https://en.wikipedia.org/wiki/Google_Workspace"
+     },
+     {
+      "text": "Better Business Bureau",
+      "title": "Better Business Bureau",
+      "url": "https://en.wikipedia.org/wiki/Better_Business_Bureau"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on Hacker News, a business owner says Google disabled the account behind his company's billing email without warning, cutting off access to subscriptions and invoices.",
+     "He says he cannot log in to appeal because of a broken loop of text-message verification codes. A call to Google One support from his recovery email did not help, he writes. A complaint to the Better Business Bureau brought only standard replies telling him to use Google's recovery tool.",
+     "He also used the account to sign in to other services through OAuth, a system that lets one account log in to other sites. He says he now cannot reach those accounts or cancel an expensive subscription that keeps charging him.",
+     "The account was a standard personal one subscribed to Gemini, Google's AI assistant. He says he started the business with little money and now uses Google Workspace, its paid office service for companies, for other accounts."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797517481,
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "topics": [
+    "business"
+   ]
+  },
+  "50936183": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "laurex",
+   "comments": 173,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have followed the bill closely says it lets the government decide by regulation what metadata providers keep. The commenter says the minister told a Senate hearing this includes cell phone location data.",
+     "One commenter says the bill's definition of a chatbot service may reach any AI system that connects to the internet, including some internal business tools and models sold through websites.",
+     "A commenter says bill C-34, a related bill, is still open for comment and may make zero data retention AI models unavailable in Canada."
+    ],
+    "comment_count": 173,
+    "comments_read": 80,
+    "disagreement": "A few commenters say the bill is reasonable, arguing that platforms have too much power over public debate and that governments need tools to counter bot networks and foreign interference. Others say the fears are overblown and that similar rules already exist in Germany.",
+    "links": [
+     {
+      "label": "Text of Bill C-22 at third reading, from the Canadian Parliament",
+      "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/third-reading"
+     },
+     {
+      "label": "Record of the House of Commons vote on the bill",
+      "url": "https://openparliament.ca/votes/45-1/172/"
+     },
+     {
+      "label": "New digital rights group a commenter helped start",
+      "url": "https://terminalvalues.org"
+     }
+    ],
+    "main_view": "Most commenters say Bill C-22 is a serious setback for online privacy in Canada, and many say it can still be reversed through organizing, court challenges or public pressure. Several focus on its rule letting the government order phone and internet providers to keep metadata for up to six months.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir suivi de près le projet de loi, affirme que celui-ci permet au gouvernement de fixer par règlement les métadonnées que les fournisseurs doivent conserver. Selon lui, le ministre a déclaré lors d'une audition au Sénat que cela inclut les données de localisation des téléphones portables.",
+      "Un commentateur estime que la définition d'un service de chatbot dans le projet de loi pourrait s'appliquer à tout système d'IA connecté à internet. Cela inclurait certains outils internes d'entreprise et des modèles vendus sur des sites web.",
+      "Un commentateur indique que le projet de loi C-34, un texte connexe, est encore ouvert aux commentaires. Selon lui, il pourrait rendre indisponibles au Canada les modèles d'IA qui ne conservent aucune donnée."
+     ],
+     "disagreement": "Quelques commentateurs jugent le projet de loi raisonnable. Selon eux, les plateformes ont trop de pouvoir sur le débat public et les gouvernements ont besoin d'outils pour contrer les réseaux de bots et l'ingérence étrangère. D'autres estiment que les craintes sont exagérées et que des règles semblables existent déjà en Allemagne.",
+     "links": [
+      {
+       "label": "Texte du projet de loi C-22 en troisième lecture, publié par le Parlement du Canada",
+       "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/third-reading"
+      },
+      {
+       "label": "Compte rendu du vote de la Chambre des communes sur le projet de loi",
+       "url": "https://openparliament.ca/votes/45-1/172/"
+      },
+      {
+       "label": "Nouveau groupe de défense des droits numériques cofondé par un commentateur",
+       "url": "https://terminalvalues.org"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que le projet de loi C-22 représente un sérieux recul pour la vie privée en ligne au Canada. Beaucoup estiment qu'il peut encore être annulé par la mobilisation, des recours en justice ou la pression de l'opinion. Plusieurs insistent sur la disposition qui permet au gouvernement d'ordonner aux opérateurs de téléphonie et aux fournisseurs d'accès à internet de conserver les métadonnées jusqu'à six mois.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "67cb46ae266b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le Canada adopte la loi de surveillance C-22 sans les garde-fous du Sénat",
+     "links": [
+      {
+       "text": "métadonnées",
+       "title": "Métadonnée",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9tadonn%C3%A9e"
+      },
+      {
+       "text": "chiffrement",
+       "title": "Chiffrement",
+       "url": "https://fr.wikipedia.org/wiki/Chiffrement"
+      },
+      {
+       "text": "la Charte",
+       "title": "Charte canadienne des droits et libertés",
+       "url": "https://fr.wikipedia.org/wiki/Charte_canadienne_des_droits_et_libert%C3%A9s"
+      },
+      {
+       "text": "adresses IP",
+       "title": "Adresse IP",
+       "url": "https://fr.wikipedia.org/wiki/Adresse_IP"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "La Chambre des communes du Canada a adopté le 9 décembre 2026 le projet de loi C-22, la Loi sur l'accès légal, selon le groupe de défense des droits numériques OpenMedia. Elle a rejeté la plupart des protections de la vie privée ajoutées par le Sénat. Celui-ci devrait s'y rallier, et la sanction royale intervenir avant la fin de l'année.",
+      "Le texte permet au ministre de la Sécurité publique d'émettre des ordonnances secrètes et renouvelables obligeant les services numériques à intégrer des capacités de surveillance. Les entreprises ne peuvent pas en informer leurs utilisateurs, et il n'existe aucun registre public. Les fournisseurs peuvent aussi devoir conserver six mois au plus les métadonnées de chaque utilisateur : qui il contacte, quand et d'où.",
+      "Le gouvernement a accepté un amendement du Sénat facilitant le refus des ordonnances qui compromettent la sécurité des services. Il a rejeté l'interdiction des ordonnances affaiblissant le chiffrement, procédé qui brouille les données pour que seuls les destinataires prévus puissent les lire. Il a aussi écarté un critère de nécessité et un rapport annuel.",
+      "OpenMedia s'attend à une contestation fondée sur la Charte, la déclaration constitutionnelle des droits du Canada. La Cour suprême a jugé que ses protections de la vie privée couvrent les informations sur les abonnés et les adresses IP, les numéros qui identifient les appareils en ligne."
+     ],
+     "problems": [
+      "Summary has 221 words (max 215). Cut background first."
+     ],
+     "source": "d574d7ef29e8",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50936183",
+   "id": 50936183,
+   "image": "https://openmedia.org/images/jcogs_img/cache/1200x630_pressreleaseogimage_openmedia_-_28de80_-_140842e447488cfd9106ffdd9899088888b0e7ea.png",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261210051515/https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "score": 719,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Canada's House of Commons passes surveillance bill C-22, rejecting Senate safeguards",
+    "links": [
+     {
+      "text": "metadata",
+      "title": "Metadata",
+      "url": "https://en.wikipedia.org/wiki/Metadata"
+     },
+     {
+      "text": "encryption",
+      "title": "Encryption",
+      "url": "https://en.wikipedia.org/wiki/Encryption"
+     },
+     {
+      "text": "the Charter",
+      "title": "Canadian Charter of Rights and Freedoms",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Charter_of_Rights_and_Freedoms"
+     },
+     {
+      "text": "IP addresses",
+      "title": "IP address",
+      "url": "https://en.wikipedia.org/wiki/IP_address"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Canada's House of Commons passed Bill C-22, the Lawful Access Act, on December 9, 2026, rejecting most privacy safeguards added by the Senate, according to the digital rights group OpenMedia. The Senate is expected to accept the House version, with royal assent likely before year end.",
+     "The bill lets the Minister of Public Safety issue renewable secret orders requiring digital services to build surveillance capabilities into their systems. Companies cannot tell users, and there is no public registry. Providers can also be forced to keep metadata, records of who people contact, when and from where, for up to six months on every user.",
+     "The government accepted one Senate amendment making it easier for providers to refuse orders that compromise their services' security. It rejected a ban on orders that weaken encryption, the scrambling of data so only intended recipients can read it, plus a necessity test and annual reporting.",
+     "OpenMedia expects a challenge under the Charter, Canada's constitutional bill of rights. The Supreme Court has ruled that Charter privacy protections cover subscriber information and IP addresses, the numbers identifying devices online."
+    ],
+    "problems": [
+     "Summary has 181 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797517492,
+   "title": "Bill C-22's passage is a generational mistake",
+   "topics": [
+    "policy",
+    "security"
+   ],
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+  },
+  "50936494": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "iamnothere",
+   "comments": 15,
+   "fr": {
+    "summary": {
+     "headline": "Le Canada adopte une loi de surveillance jugée risquée par sa propre agence cyber",
+     "links": [
+      {
+       "text": "métadonnées",
+       "title": "Métadonnée",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9tadonn%C3%A9e"
+      },
+      {
+       "text": "VPN",
+       "title": "Réseau privé virtuel",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_priv%C3%A9_virtuel"
+      },
+      {
+       "text": "Salt Typhoon",
+       "title": "Salt Typhoon",
+       "url": "https://en.wikipedia.org/wiki/Salt_Typhoon"
+      },
+      {
+       "text": "chiffrement",
+       "title": "Chiffrement",
+       "url": "https://fr.wikipedia.org/wiki/Chiffrement"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le professeur de droit Michael Geist affirme que la loi C-22 crée une réserve de données ciblée par des pirates étrangers. Le texte a reçu la sanction royale mercredi. Il permet au gouvernement d'obliger les fournisseurs à conserver jusqu'à six mois de métadonnées sur des millions de Canadiens. Ces données indiquent qui a communiqué, quand et d'où.",
+      "Le même jour, Windscribe, un fournisseur de VPN basé à Toronto, a annoncé qu'il allait quitter le Canada. Un VPN est un service qui masque le trafic internet des utilisateurs. L'entreprise dit avoir reçu 671 demandes de la police depuis 2018, sans jamais avoir de données d'utilisateur à transmettre.",
+      "Michael Geist relève que l'Évaluation nationale des cybermenaces du gouvernement indique que des acteurs étatiques ciblent les données des clients des télécommunications. Ce document relie le piratage Salt Typhoon, une intrusion dans des réseaux de télécommunications, à une activité soutenue par l'État chinois. Le ministre de la Sécurité publique, Gary Anandasangaree, a qualifié le risque de « marginal ».",
+      "Michael Geist met aussi en doute l'affirmation du ministre selon laquelle le chiffrement est « entièrement protégé ». Il cite son aveu d'une « petite ouverture ». Selon lui, le gouvernement devrait publier son analyse des risques avant de rédiger les règles de conservation."
+     ],
+     "problems": [],
+     "source": "f8920d830945",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50936494",
+   "id": 50936494,
+   "image": "https://www.michaelgeist.ca/wp-content/uploads/2026/12/security-780x350-1.jpg",
+   "score": 153,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Canada passes surveillance law its own cyber agency's warnings call risky",
+    "links": [
+     {
+      "text": "metadata",
+      "title": "Metadata",
+      "url": "https://en.wikipedia.org/wiki/Metadata"
+     },
+     {
+      "text": "VPN",
+      "title": "Virtual private network",
+      "url": "https://en.wikipedia.org/wiki/Virtual_private_network"
+     },
+     {
+      "text": "Salt Typhoon",
+      "title": "Salt Typhoon",
+      "url": "https://en.wikipedia.org/wiki/Salt_Typhoon"
+     },
+     {
+      "text": "encryption",
+      "title": "Encryption",
+      "url": "https://en.wikipedia.org/wiki/Encryption"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, law professor Michael Geist argues that Canada's Bill C-22, which received Royal Assent on Wednesday, creates a store of data that foreign hackers target. The law lets the government require providers to keep up to six months of metadata, records of who communicated when and where, on millions of Canadians.",
+     "On the same day, Windscribe, a Toronto-based VPN provider, said it will move its headquarters out of Canada. A VPN is a service that hides users' internet traffic. The company says it received 671 police requests since 2018 and had no user data to give in any of them.",
+     "Geist notes that the government's own National Cyber Threat Assessment says state actors target telecom customer data. It links the Salt Typhoon hack, a breach of telecom networks, to Chinese state-sponsored activity. Public Safety Minister Gary Anandasangaree called the risk \"marginal\".",
+     "Geist also questions the minister's claim that encryption is \"fully protected\", citing his admission of a \"minor opening\". He says the government should publish its risk analysis before writing the retention rules."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797518710,
+   "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+   "topics": [
+    "policy",
+    "security"
+   ],
+   "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/"
+  },
+  "50936753": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "wondersky",
+   "comments": 236,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested a similar Electron app reports startup times near 1.2 seconds. That is close to the OpenCode Electron baseline, which makes the claimed gains look smaller.",
+     "The linked pull requests show a 14.6 times speedup in first paint, the moment the screen first draws, on Windows. The 100 times figure does not appear in the data the commenter found.",
+     "A commenter who says they built a Rust web app with an AI agent reports that the browser, not the server, became the slowest part."
+    ],
+    "comment_count": 236,
+    "comments_read": 122,
+    "disagreement": "Several commenters argue that Rust brings its own costs. These include slow compile times, large build folders and dependency sprawl. Some say Rust is not automatically the better choice for fast AI-assisted development, and prefer Go for this reason.",
+    "links": [
+     {
+      "label": "Electron startup timing pull request for OpenCode",
+      "url": "https://github.com/anomalyco/opencode/pull/50327"
+     },
+     {
+      "label": "Rust version pull request with startup timings",
+      "url": "https://github.com/anomalyco/opencode-rune/pull/905"
+     },
+     {
+      "label": "Rune, the Rust project behind the new app",
+      "url": "https://github.com/anomalyco/rune/"
+     }
+    ],
+    "main_view": "Most commenters welcome the move away from Electron, the web-based framework used for desktop apps, but many doubt the 100x speed claim. Several note that the agent's slow model responses, not app startup, dominate real use.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir testé une application Electron similaire, fait état de temps de démarrage proches de 1,2 seconde. C'est près de la référence de la version Electron d'OpenCode, ce qui réduit les gains annoncés.",
+      "Les pull requests en lien montrent une accélération de 14,6 fois du premier affichage sous Windows, c'est-à-dire le moment où l'écran se dessine pour la première fois. Le chiffre de 100 fois n'apparaît pas dans les données trouvées par le commentateur.",
+      "Un commentateur, qui dit avoir créé une application web en Rust avec un agent d'IA, rapporte que le navigateur, et non le serveur, est devenu l'élément le plus lent."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que Rust a ses propres coûts. Ils citent des temps de compilation longs, des dossiers de compilation volumineux et une prolifération des dépendances. Certains jugent que Rust n'est pas forcément le meilleur choix pour un développement rapide assisté par l'IA. Pour cette raison, ils préfèrent Go.",
+     "links": [
+      {
+       "label": "Pull request sur les temps de démarrage d'Electron pour OpenCode",
+       "url": "https://github.com/anomalyco/opencode/pull/50327"
+      },
+      {
+       "label": "Pull request de la version Rust avec les temps de démarrage",
+       "url": "https://github.com/anomalyco/opencode-rune/pull/905"
+      },
+      {
+       "label": "Rune, le projet Rust à l'origine de la nouvelle application",
+       "url": "https://github.com/anomalyco/rune/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'abandon d'Electron, le framework fondé sur les technologies du web utilisé pour les applications de bureau. Mais beaucoup doutent du gain de vitesse annoncé d'un facteur 100. Plusieurs notent qu'en usage réel, ce sont les réponses lentes du modèle de l'agent qui pèsent le plus, et non le démarrage de l'application.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f42807fcb1f6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "OpenCode reconstruit son application de bureau en Rust et abandonne Electron",
+     "links": [
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "Electron",
+       "title": "Electron (framework)",
+       "url": "https://fr.wikipedia.org/wiki/Electron_(framework)"
+      },
+      {
+       "text": "WebAssembly",
+       "title": "WebAssembly",
+       "url": "https://fr.wikipedia.org/wiki/WebAssembly"
+      },
+      {
+       "text": "Chromium",
+       "title": "Chromium",
+       "url": "https://fr.wikipedia.org/wiki/Chromium"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenCode, un outil qui permet à des modèles d'IA d'écrire et de modifier du code, a reconstruit son application de bureau en Rust au lieu d'Electron, selon ses notes de version.",
+      "Selon les développeurs, la nouvelle application est jusqu'à 100 fois plus rapide. Elle n'occupe parfois que 40 Mo dans le Gestionnaire des tâches de Windows. Les programmes d'installation sont jusqu'à 40 % plus légers. L'application fonctionne désormais sur Rune, qui remplace Electron, un framework qui transforme des pages web en applications de bureau. Elle ne lance plus Chromium au démarrage. La même application fonctionne aussi dans un navigateur web, ce qui exige la prise en charge de WebAssembly dans les versions récentes des navigateurs.",
+      "Les longues conversations avec les modèles d'IA sont désormais réduites automatiquement avant de devenir lentes et coûteuses. Les modèles Claude les compactent vers 367 000 tokens, les unités de texte que traitent les modèles. Les agents auxiliaires peuvent maintenant lancer leurs propres auxiliaires.",
+      "Les extensions graphiques existantes doivent être mises à jour. Les liens web s'ouvrent désormais dans le navigateur par défaut du système. L'application nécessite macOS 13.0, Windows 10 1803 ou Linux avec glibc 2.31 ou une version ultérieure."
+     ],
+     "problems": [],
+     "source": "15b2fc59b208",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50936753",
+   "id": 50936753,
+   "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
+   "score": 441,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenCode rebuilds its desktop app in Rust, dropping Electron",
+    "links": [
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "Electron",
+      "title": "Electron (software framework)",
+      "url": "https://en.wikipedia.org/wiki/Electron_(software_framework)"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "Chromium",
+      "title": "Chromium (web browser)",
+      "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenCode, a tool that lets AI models write and edit code, has rebuilt its desktop app in Rust instead of Electron, according to its release notes.",
+     "The developers say the new app is up to 100 times faster and uses as little as 40 MB in Windows Task Manager. Installers are up to 40% smaller. The app now runs on Rune, replacing Electron, a framework that packages web pages as desktop apps, and no longer starts Chromium at launch. The same app also runs in a web browser, which requires WebAssembly support in recent browser versions.",
+     "Long conversations with AI models now shrink automatically before they become slow and expensive. Claude models compact near 367,000 tokens, units of text the models process. Helper agents can now start their own helpers.",
+     "Existing graphical plugins must be updated. Web links now open in the system's default browser. The app requires macOS 13.0, Windows 10 1803 or Linux with glibc 2.31 or later."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797519666,
+   "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://opencode.ai/changelog/v2.6.0"
+  },
+  "50937027": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "kristianpaul",
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter says the team paired the board with an iPhone and Apple's ARKit software for live 3D scanning of a whole apartment, with under about $50 in hardware.",
+     "A commenter who says they follow the field says cheap short-range lidar has existed for about a decade and is used in phone cameras that recognize faces. The newest chip is about 35 times more sensitive than the previous generation, but has far lower angular resolution than automotive lidar.",
+     "A commenter notes that many solid-state lidar companies stopped making sensors when the market failed to turn a profit, and shifted to optical links for data centers."
+    ],
+    "comment_count": 22,
+    "comments_read": 15,
+    "disagreement": "One commenter says the time-of-flight chip alone costs about $50, which would put the whole board well above the budget others describe.",
+    "links": [
+     {
+      "label": "A commenter's own robot and drone camera module that pairs a similar time-of-flight sensor with a color camera",
+      "url": "https://mightycamera.com/pro"
+     }
+    ],
+    "main_view": "Most commenters say the board is cheap enough for hobbyists and students, with rough parts costs well under $100. Several note that the sensor's short range and limited detail keep it far from the automotive lidar used in cars.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, l'équipe a associé la carte à un iPhone et au logiciel ARKit d'Apple pour scanner en 3D et en direct un appartement entier, avec moins de 50 dollars environ de matériel.",
+      "Un commentateur, qui dit suivre le domaine, affirme que le lidar bon marché à courte portée existe depuis une dizaine d'années. Il équipe les caméras de téléphone qui reconnaissent les visages. La dernière puce est environ 35 fois plus sensible que la génération précédente, mais sa résolution angulaire reste bien inférieure à celle du lidar automobile.",
+      "Un commentateur relève que de nombreuses entreprises de lidar à semi-conducteurs ont cessé de fabriquer des capteurs faute de rentabilité du marché. Elles se sont tournées vers les liaisons optiques pour centres de données."
+     ],
+     "disagreement": "Un commentateur affirme que la puce à temps de vol coûte à elle seule environ 50 dollars. La carte complète dépasserait alors nettement le budget avancé par les autres.",
+     "links": [
+      {
+       "label": "Module caméra pour robot et drone conçu par un commentateur, qui associe un capteur à temps de vol similaire à une caméra couleur",
+       "url": "https://mightycamera.com/pro"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la carte est assez bon marché pour les amateurs et les étudiants. Le coût approximatif des composants reste bien inférieur à 100 dollars. Plusieurs relèvent que la faible portée du capteur et son niveau de détail limité le tiennent loin du lidar automobile équipant les voitures.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "272f7b13d3ee",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur publie les plans ouverts d'une petite carte lidar en USB-C",
+     "links": [
+      {
+       "text": "lidar",
+       "title": "Lidar",
+       "url": "https://fr.wikipedia.org/wiki/Lidar"
+      },
+      {
+       "text": "centrale inertielle",
+       "title": "Centrale à inertie",
+       "url": "https://fr.wikipedia.org/wiki/Centrale_%C3%A0_inertie"
+      },
+      {
+       "text": "SLAM",
+       "title": "Cartographie et localisation simultanées",
+       "url": "https://fr.wikipedia.org/wiki/Cartographie_et_localisation_simultan%C3%A9es"
+      },
+      {
+       "text": "licence MIT",
+       "title": "Licence MIT",
+       "url": "https://fr.wikipedia.org/wiki/Licence_MIT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur connu sur GitHub sous le nom de RemiFM a publié les plans d'une petite carte bon marché. Elle ajoute un capteur lidar à n'importe quel ordinateur par un port USB-C.",
+      "Le lidar mesure les distances en chronométrant des impulsions de lumière laser. La carte utilise le capteur VL53L9 de STMicroelectronics, qui divise son champ de vision en 54 sur 42 zones au maximum et mesure de 5 centimètres à 8,8 mètres. Elle embarque aussi une centrale inertielle, une puce qui détecte les mouvements et l'orientation. Selon le projet, la carte est destinée aux petits robots, aux drones et à la recherche sur le SLAM, une méthode qui cartographie un espace tout en suivant sa propre position.",
+      "La carte transmet environ 35 images de profondeur par seconde et mesure 34 millimètres sur 30. Une application dans le navigateur affiche les données en 3D et en direct.",
+      "Le matériel et le code propre au projet sont publiés sous licence MIT. Des utilisateurs ont déjà réalisé des projets avec cette carte, dont un scanner 3D en direct associé à un iPhone. Des cartes assemblées seront bientôt mises en vente, selon l'auteur."
+     ],
+     "problems": [],
+     "source": "1d3ca05df60e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50937027",
+   "id": 50937027,
+   "image": "https://opengraph.githubassets.com/1/RemiFM/USB-LiDAR-VL53L9",
+   "score": 87,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer publishes open design for a small USB-C lidar sensor board",
+    "links": [
+     {
+      "text": "Lidar",
+      "title": "Lidar",
+      "url": "https://en.wikipedia.org/wiki/Lidar"
+     },
+     {
+      "text": "IMU",
+      "title": "Inertial measurement unit",
+      "url": "https://en.wikipedia.org/wiki/Inertial_measurement_unit"
+     },
+     {
+      "text": "SLAM",
+      "title": "Simultaneous localization and mapping",
+      "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping"
+     },
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer known on GitHub as RemiFM has published the design of a small, low-cost board that adds a lidar sensor to any computer through a USB-C port.",
+     "Lidar measures distance by timing pulses of laser light. The board uses STMicroelectronics' VL53L9 sensor, which splits its view into up to 54 by 42 zones and measures from 5 centimetres to 8.8 metres. It also carries an IMU, a chip that senses motion and orientation. The project says the board is meant for small robots, drones and research on SLAM, a method for mapping a space while tracking position.",
+     "The board sends about 35 depth frames per second and measures 34 by 30 millimetres. A browser app shows a live 3D view of the data.",
+     "The hardware and the project's own code are released under the MIT License. Users have already built projects with it, including a live 3D scanner paired with an iPhone. Assembled boards will be sold soon, the author says."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797520645,
+   "title": "USB Lidar",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9"
+  },
+  "50937281": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "iamronaldo",
+   "comments": 18,
+   "fr": {
+    "summary": {
+     "headline": "Mistral publie un lien torrent vers un nouveau modèle, sans aucun détail",
+     "links": [
+      {
+       "text": "Mistral",
+       "title": "Mistral AI",
+       "url": "https://fr.wikipedia.org/wiki/Mistral_AI"
+      },
+      {
+       "text": "lien magnet",
+       "title": "Magnet (standard)",
+       "url": "https://fr.wikipedia.org/wiki/Magnet_(standard)"
+      },
+      {
+       "text": "BitTorrent",
+       "title": "BitTorrent",
+       "url": "https://fr.wikipedia.org/wiki/BitTorrent"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Mistral, une entreprise française d'intelligence artificielle, a publié sur X un lien permettant de télécharger ce qui semble être un nouveau modèle d'IA, sans aucune description.",
+      "La publication contient seulement un lien magnet, un code qui permet de télécharger des fichiers via BitTorrent, un système de partage de fichiers en pair-à-pair. Le fichier porte le nom « NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL ».",
+      "Ce nom évoque un modèle appelé NemoChonk Nano. Ses mentions pourraient indiquer 95 milliards de paramètres au total, 7 milliards de paramètres actifs et une compression MXFP4, un format numérique compact pour stocker les poids d'un modèle. La publication elle-même ne donne aucun détail sur la taille du modèle, ses capacités ou sa licence."
+     ],
+     "problems": [],
+     "source": "da4f61a8cf43",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50937281",
+   "id": 50937281,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/MistralAI/status/2133584867233268201",
+   "score": 107,
+   "summary": {
+    "article_type": "release",
+    "headline": "Mistral posts torrent link to new model without details",
+    "links": [
+     {
+      "text": "Mistral",
+      "title": "Mistral AI",
+      "url": "https://en.wikipedia.org/wiki/Mistral_AI"
+     },
+     {
+      "text": "magnet link",
+      "title": "Magnet URI scheme",
+      "url": "https://en.wikipedia.org/wiki/Magnet_URI_scheme"
+     },
+     {
+      "text": "BitTorrent",
+      "title": "BitTorrent",
+      "url": "https://en.wikipedia.org/wiki/BitTorrent"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mistral, a French artificial intelligence company, posted a link on X to download what appears to be a new AI model, with no accompanying description.",
+     "The post contains only a magnet link, a code that lets users download files through BitTorrent, a peer-to-peer file-sharing system. The file name reads \"NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL\".",
+     "The name suggests a model called NemoChonk Nano. Its labels may indicate 95 billion total parameters, 7 billion active parameters and MXFP4 compression, a compact number format for storing model weights. The post itself gives no details about the model's size, abilities or license."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797521401,
+   "title": "New Mistral Model",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://twitter.com/MistralAI/status/2133584867233268201"
+  },
+  "50937717": {
+   "article_status": "unavailable",
+   "best_rank": 5,
+   "by": "chalmovsky",
+   "comments": 72,
+   "discussion": {
+    "additions": [
+     "One commenter checked and reported that Spotify holds sub-threshold balances, meaning amounts below a minimum, for a year before removing them. The minimum is 10 dollars for local bank deposits and 100 dollars for wire transfers.",
+     "A commenter who says they listen only offline notes that Spotify does not own the music it streams, so the company may have little choice over what it offers."
+    ],
+    "comment_count": 72,
+    "comments_read": 21,
+    "disagreement": "One commenter argues that Spotify pays a large share of its revenue to rights holders, and that artists often sign contracts that limit their earnings. Another says Spotify pays artists less than its competitors do.",
+    "links": [
+     {
+      "label": "Satire site article shared as an example of its humor",
+      "url": "https://bloatberg.com/2026/11/02/ubuntu-canonical-extends-long-term-support-for-cve-2026-98432-through-2036"
+     },
+     {
+      "label": "Satire site section on tech visionaries",
+      "url": "https://bloatberg.com/section/visionaries"
+     }
+    ],
+    "main_view": "Most commenters treat the story as satire or a joke and say the original article is hard to reach. Several say Spotify's payouts to artists are a separate issue, and that record contracts decide how much artists earn.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir vérifié que Spotify conserve pendant un an les soldes inférieurs à un seuil minimum avant de les supprimer. Ce seuil est de 10 dollars pour les virements sur un compte bancaire local et de 100 dollars pour les virements internationaux.",
+      "Un commentateur, qui dit n'écouter de la musique que hors connexion, rappelle que Spotify ne possède pas la musique qu'il diffuse. L'entreprise aurait donc peu de marge de choix sur son catalogue."
+     ],
+     "disagreement": "Un commentateur affirme que Spotify reverse une large part de ses revenus aux ayants droit, et que les artistes signent souvent des contrats qui limitent leurs gains. Un autre assure que Spotify paie moins bien les artistes que ses concurrents.",
+     "links": [
+      {
+       "label": "Article d'un site satirique partagé comme exemple de son humour",
+       "url": "https://bloatberg.com/2026/11/02/ubuntu-canonical-extends-long-term-support-for-cve-2026-98432-through-2036"
+      },
+      {
+       "label": "Rubrique d'un site satirique consacrée aux visionnaires de la tech",
+       "url": "https://bloatberg.com/section/visionaries"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette histoire une satire ou une plaisanterie. Ils disent que l'article d'origine est difficile d'accès. Plusieurs estiment que la rémunération des artistes par Spotify est une autre question, et que les contrats avec les maisons de disques déterminent ce que gagnent les artistes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "65479c6e007c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50937717",
+   "id": 50937717,
+   "no_summary_reason": "Article not accessible (page returned error 500)",
+   "score": 185,
+   "time": 1797522734,
+   "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+   "topics": [
+    "business",
+    "culture"
+   ],
+   "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists"
+  },
+  "50937919": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "m0do1",
+   "comments": 70,
+   "discussion": {
+    "additions": [
+     "A commenter reports that the Nano model's architecture borrows many techniques from Qwen's newest design. It uses a single key-value head, which makes it cheaper to run with long inputs.",
+     "Commenters say Mistral's models are released under a license that some find restrictive. One notes that Mistral earns real revenue from business customers, unlike several Chinese labs.",
+     "A commenter points out that the Nano model is small enough to run on high-memory home computers, which could make it useful for local use."
+    ],
+    "comment_count": 70,
+    "comments_read": 49,
+    "disagreement": "Several commenters say Mistral still trails the frontier by months. One notes that DeepSeek still edges ahead on some benchmarks, and another says training very large models remains hard for Mistral.",
+    "links": [
+     {
+      "label": "Hugging Face page for the Nano model with benchmarks",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+     },
+     {
+      "label": "Hugging Face page for the Flash model with benchmarks",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+     },
+     {
+      "label": "Terminal-Bench, a coding test used for comparisons",
+      "url": "https://www.tbench.ai/"
+     }
+    ],
+    "main_view": "Most commenters are cautiously positive about Mistral's new Nano and Flash models. They say the published benchmarks look strong against rival open models, but they want independent tests before trusting them.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur indique que l'architecture du modèle Nano reprend de nombreuses techniques de la dernière conception de Qwen. Il utilise une seule tête clé-valeur, ce qui le rend moins coûteux à faire tourner sur de longs textes.",
+      "Selon des commentateurs, les modèles de Mistral sont publiés sous une licence que certains jugent restrictive. L'un d'eux note que Mistral tire de vrais revenus de ses clients professionnels, contrairement à plusieurs laboratoires chinois.",
+      "Un commentateur souligne que le modèle Nano est assez petit pour fonctionner sur des ordinateurs personnels dotés de beaucoup de mémoire, ce qui pourrait le rendre utile en usage local."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que Mistral reste en retard de plusieurs mois sur les modèles les plus avancés. L'un d'eux note que DeepSeek garde une légère avance sur certains benchmarks. Un autre juge que l'entraînement de très grands modèles reste difficile pour Mistral.",
+     "links": [
+      {
+       "label": "Page Hugging Face du modèle Nano, avec ses benchmarks",
+       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      },
+      {
+       "label": "Page Hugging Face du modèle Flash, avec ses benchmarks",
+       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      },
+      {
+       "label": "Terminal-Bench, un test de programmation utilisé pour les comparaisons",
+       "url": "https://www.tbench.ai/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs accueillent avec un optimisme prudent les nouveaux modèles Nano et Flash de Mistral. Selon eux, les benchmarks publiés sont solides face aux modèles ouverts concurrents, mais ils attendent des tests indépendants avant de s'y fier.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "80f232dc765c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Mistral AI ajoute les modèles Flash et Nano à son API",
+     "links": [
+      {
+       "text": "Mistral AI",
+       "title": "Mistral AI",
+       "url": "https://fr.wikipedia.org/wiki/Mistral_AI"
+      },
+      {
+       "text": "fenêtre de contexte",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "liens torrent",
+       "title": "BitTorrent",
+       "url": "https://fr.wikipedia.org/wiki/BitTorrent"
+      },
+      {
+       "text": "quantification",
+       "title": "Quantification (signal)",
+       "url": "https://fr.wikipedia.org/wiki/Quantification_(signal)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Mistral AI a ajouté deux nouveaux modèles, mistral-5-0-flash et mistral-5-0-nano, à son API, le service qu'utilisent les développeurs pour accéder à ses systèmes d'intelligence artificielle.",
+      "Le modèle Flash dispose d'une fenêtre de contexte, la quantité de texte qu'il peut prendre en compte en une seule fois, de 1 million de tokens. Il peut utiliser des outils et accepter des images en entrée.",
+      "L'entreprise a également publié les modèles au moyen de liens torrent, une méthode de partage de fichiers, sans annonce officielle ni résultats de tests de performance. Flash compterait 422 milliards de paramètres, dont 24 milliards actifs à la fois. Nano compterait 95 milliards de paramètres, dont 7 milliards actifs.",
+      "Les deux modèles utilisent la quantification MXFP4, une technique qui stocke les nombres du modèle sur moins de bits pour économiser de la mémoire."
+     ],
+     "problems": [],
+     "source": "6da414fcd695",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50937919",
+   "id": 50937919,
+   "image": "https://huggingnews.com/og/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7.png?v=1n4q0s7",
+   "score": 242,
+   "summary": {
+    "article_type": "news",
+    "headline": "Mistral AI adds Flash and Nano models to its API",
+    "links": [
+     {
+      "text": "Mistral AI",
+      "title": "Mistral AI",
+      "url": "https://en.wikipedia.org/wiki/Mistral_AI"
+     },
+     {
+      "text": "context window",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "torrent links",
+      "title": "BitTorrent",
+      "url": "https://en.wikipedia.org/wiki/BitTorrent"
+     },
+     {
+      "text": "quantization",
+      "title": "Quantization (signal processing)",
+      "url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mistral AI has added two new models, mistral-5-0-flash and mistral-5-0-nano, to its API, the service developers use to access its AI systems.",
+     "The Flash model has a context window, the amount of text it can consider at once, of 1 million tokens. It can use tools and accept images as input.",
+     "The company also released the models through torrent links, a file-sharing method, without a formal announcement or benchmark results. Flash is reported to have 422 billion parameters, of which 24 billion are active at a time. Nano reportedly has 95 billion parameters, with 7 billion active.",
+     "Both models use MXFP4 quantization, a technique that stores the model's numbers with fewer bits to save memory."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797523510,
+   "title": "Mistral 5 Flash and Nano",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+  },
+  "50938286": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "cisc",
+   "comments": 35,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have lost several colleagues describes one who regained Norwegian citizenship and is moving there, citing local government corruption and personal attacks as factors.",
+     "A commenter cites figures claiming that about 60 percent of billion-dollar tech companies were started by immigrants. The share rises to 66 percent when children of immigrants are counted.",
+     "A commenter says housing costs, not immigration, are the main pressure on families, and argues that loosening zoning rules would be the simplest fix."
+    ],
+    "comment_count": 35,
+    "comments_read": 13,
+    "disagreement": "One commenter says the claim that immigrants founded most billion-dollar companies is overstated for Israel, which they call a state-funded project rather than an immigrant story. Another argues that the native-born population could fill the gap by building its own companies, though a different commenter doubts this.",
+    "links": [],
+    "main_view": "Most commenters say the population drop is driven by immigrants feeling unwelcome, and they see this as a loss of talent and business growth. Several describe friends or colleagues who are leaving or planning to leave.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir perdu plusieurs collègues. Il cite l'un d'eux, qui a retrouvé la nationalité norvégienne et part s'installer en Norvège, en invoquant la corruption des autorités locales et des attaques personnelles.",
+      "Un commentateur cite des chiffres selon lesquels environ 60 % des entreprises technologiques valant plus d'un milliard de dollars ont été créées par des immigrés. La part atteint 66 % en comptant les enfants d'immigrés.",
+      "Un commentateur affirme que le coût du logement, et non l'immigration, pèse le plus sur les familles. Selon lui, assouplir les règles d'urbanisme serait la solution la plus simple."
+     ],
+     "disagreement": "Un commentateur juge exagérée, dans le cas d'Israël, l'affirmation selon laquelle des immigrés ont fondé la plupart des entreprises valant plus d'un milliard de dollars. Il parle d'un projet financé par l'État plutôt que d'une histoire d'immigration. Un autre estime que la population née dans le pays pourrait combler le vide en créant ses propres entreprises. Un troisième en doute.",
+     "links": [],
+     "main_view": "La plupart des commentateurs attribuent la baisse de la population au sentiment des immigrés de ne pas être les bienvenus. Ils y voient une perte de talents et de croissance pour les entreprises. Plusieurs évoquent des amis ou des collègues qui partent ou envisagent de partir.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "0e36ccbd9a4c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "La population américaine croît à son rythme le plus lent jamais enregistré",
+     "links": [
+      {
+       "text": "American Enterprise Institute",
+       "title": "American Enterprise Institute",
+       "url": "https://fr.wikipedia.org/wiki/American_Enterprise_Institute"
+      },
+      {
+       "text": "Brookings Institution",
+       "title": "Brookings Institution",
+       "url": "https://fr.wikipedia.org/wiki/Brookings_Institution"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "La population des États-Unis a augmenté d'environ 507 000 personnes entre juillet 2025 et juillet 2026. C'est le taux le plus bas jamais enregistré, selon des estimations du Bureau du recensement publiées jeudi.",
+      "Plus de personnes ont quitté le pays qu'il n'en est arrivé, soit une perte nette de 28 344 personnes liée aux migrations. Selon la BBC, c'est la première perte de ce type depuis des décennies. La période couvre la politique de répression de l'immigration du président Donald Trump. Le précédent plancher, 522 000 personnes, avait été atteint pendant la pandémie de Covid-19.",
+      "Les naissances restent plus nombreuses que les décès, mais tout juste assez pour compenser le recul des migrations. Le taux de fécondité est passé de 2,1 enfants par femme en 2007 à 1,60 en 2024. Si la tendance se poursuit, la population pourrait diminuer pour la première fois depuis le début des relevés annuels en 1900.",
+      "Un rapport commun de l'American Enterprise Institute et de la Brookings Institution, deux think tanks, estime que la population baisse déjà. Selon Tara Watson, économiste à la Brookings, ce changement s'explique par la baisse des arrivées, et non par la hausse des expulsions. Les entrées légales d'étudiants, les cartes vertes et la plupart des visas de travail sont en recul."
+     ],
+     "problems": [],
+     "source": "8a305e558742",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50938286",
+   "id": 50938286,
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg",
+   "score": 84,
+   "summary": {
+    "article_type": "news",
+    "headline": "US population grows at slowest rate on record as more people leave",
+    "links": [
+     {
+      "text": "American Enterprise Institute",
+      "title": "American Enterprise Institute",
+      "url": "https://en.wikipedia.org/wiki/American_Enterprise_Institute"
+     },
+     {
+      "text": "Brookings Institution",
+      "title": "Brookings Institution",
+      "url": "https://en.wikipedia.org/wiki/Brookings_Institution"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The US population grew by about 507,000 people between July 2025 and July 2026, its lowest rate in recorded history, according to US Census Bureau estimates published on Thursday.",
+     "More people left the country than entered it, a net loss of 28,344 through migration. The BBC says it is the first such loss in decades. The period covers President Donald Trump's crackdown on immigration. The previous low, 522,000, came during the Covid-19 pandemic.",
+     "Births still outnumbered deaths, but only just enough to offset falling migration. The fertility rate fell from 2.1 children per woman in 2007 to 1.60 in 2024. If the trend continues, the population could shrink for the first time since annual records began in 1900.",
+     "A joint report by the American Enterprise Institute and Brookings Institution, two think tanks, estimates the population is already declining. Brookings economist Tara Watson says fewer arrivals, not more deportations, drive the change. Legal entries for students, green cards and most work visas are down."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797524964,
+   "title": "US population sees sharp decline in growth as more leave country than enter",
+   "topics": [
+    "science",
+    "policy"
+   ],
+   "url": "https://www.bbc.com/news/articles/cq4gnn299rddo"
+  },
+  "50938432": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "tworats",
+   "comments": 67,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have worked remotely since 2008 describes how office rentals and coworking memberships faded because there was no team to show up for. They say a new town does not fix isolation.",
+     "A commenter who says they have worked remotely since 2017 says most of their social contact now comes from family, church, and monthly friend meetings. They say remote work is fine if a person has those anchors.",
+     "One commenter argues that people who have no one to talk to may turn to chatbots because the alternative is no company at all, not because they prefer machines."
+    ],
+    "comment_count": 67,
+    "comments_read": 50,
+    "disagreement": "Some commenters argue that the problem is not remote work or AI but personal choice, and that people who miss others should organize meetups and hobbies. One commenter says companies would see less revolt over office mandates if people actually coordinated their in-office days.",
+    "links": [
+     {
+      "label": "Website of the first commenter, which one reader noted had an expired security certificate",
+      "url": "https://www.evaristesys.com/"
+     },
+     {
+      "label": "An xkcd comic about a signed network of trusted friends, discussed as a source of hope and loneliness",
+      "url": "https://xkcd.com/3338/"
+     }
+    ],
+    "main_view": "Most commenters agree that remote work and AI chat tools can leave people lonely. They split on whether the cause is the job itself or a failure to build a social life outside it. Several say friends and family have to be built on purpose, because work used to supply them.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler à distance depuis 2008, raconte comment il a renoncé à louer un bureau et à fréquenter des espaces de coworking, faute d'équipe à retrouver. Selon lui, s'installer dans une nouvelle ville ne règle pas l'isolement.",
+      "Un commentateur, qui dit travailler à distance depuis 2017, affirme que la plupart de ses contacts sociaux passent désormais par sa famille, son église et des rencontres mensuelles entre amis. Selon lui, le télétravail convient si l'on dispose de ces points d'ancrage.",
+      "Un commentateur estime que les personnes qui n'ont personne à qui parler se tournent parfois vers les chatbots parce que l'autre option est de n'avoir aucune compagnie, et non parce qu'elles préfèrent les machines."
+     ],
+     "disagreement": "Certains commentateurs jugent que le problème ne vient ni du télétravail ni de l'IA, mais de choix personnels. Selon eux, ceux à qui les autres manquent devraient organiser des rencontres et pratiquer des loisirs. L'un d'eux affirme que les entreprises feraient face à moins de révolte contre le retour obligatoire au bureau si les salariés coordonnaient vraiment leurs jours de présence.",
+     "links": [
+      {
+       "label": "Site web du premier commentateur, dont le certificat de sécurité avait expiré, selon un lecteur",
+       "url": "https://www.evaristesys.com/"
+      },
+      {
+       "label": "Une bande dessinée xkcd sur un réseau signé d'amis de confiance, évoquée comme source d'espoir et de solitude",
+       "url": "https://xkcd.com/3338/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'accordent à dire que le télétravail et les outils de conversation fondés sur l'IA peuvent isoler. Ils se divisent sur la cause. Pour les uns, c'est le travail lui-même. Pour les autres, c'est l'incapacité à se bâtir une vie sociale en dehors. Plusieurs estiment que les liens avec les amis et la famille doivent désormais se construire délibérément, car le travail les fournissait autrefois.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "40b20f9b47bc",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un blogueur dit regretter ses collègues humains après avoir parlé à des agents IA",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'auteur du site parand.com écrit que le fait de parler à voix haute à plusieurs agents d'intelligence artificielle l'a troublé. Ses collègues humains lui manquent, dit-il.",
+      "Il raconte que son fils l'a convaincu d'essayer la saisie vocale. Il la trouve pratique et estime qu'elle lui permet de s'exprimer plus complètement que ses messages habituels, brefs et rédigés comme un cahier des charges.",
+      "Parler à l'IA la fait paraître humaine, écrit-il. Il s'est surpris à discuter de manière informelle avec les agents, comme il le ferait avec un collègue. Il s'est alors rendu compte que ses collègues sont désormais des IA.",
+      "Il dit aussi ne pas voir en personne les humains avec qui il travaille. Dans un emploi précédent, son équipe appréciait le bureau et s'était battue pour le conserver. La plupart venaient presque tous les jours. Sa nouvelle entreprise fonctionne entièrement à distance. Il juge très productif ce mélange d'agents IA et de collègues humains à distance, mais dit regretter les moments passés ensemble en personne."
+     ],
+     "problems": [],
+     "source": "5c5888db916e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50938432",
+   "id": 50938432,
+   "score": 58,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger says talking to AI agents made him miss human colleagues",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the author of parand.com writes that speaking aloud to several AI agents left him feeling unsettled and missing human co-workers.",
+     "He says his son persuaded him to try voice input. He finds it convenient and says it lets him express himself more fully than his usual terse, spec-like typing.",
+     "Talking, he writes, makes the AI seem human. He found himself chatting informally with the agents, much as he would with a colleague, and realised his colleagues are now AI.",
+     "He also says he does not see the humans he works with in person. At a previous job, his group enjoyed the office and lobbied to keep it, and most people came in most days. His new company is fully remote. He calls the mix of AI agents and remote human colleagues very productive, but says he misses being together in person."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797525500,
+   "title": "I Miss My Humans",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://www.parand.com/i-miss-my-humans.html"
+  },
+  "50938459": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "ksec",
+   "comments": 23,
+   "discussion": {
+    "additions": [
+     "Temporal is a newer way for web code to handle dates and times. A commenter says a small, tree-shakable version of the add-on library can be used without adding much file size.",
+     "A commenter says Safari's adaptive dark mode follows the phone's setting and only allows a per-site opt-out, so a user cannot make one site dark on a light phone.",
+     "A commenter who says they have used Safari's app-install prompts on iOS says Apple's menus make installing web apps hard to find."
+    ],
+    "comment_count": 23,
+    "comments_read": 19,
+    "disagreement": "One commenter argues that Safari should update separately from macOS and iOS, as other browsers do. A reply says Apple is dropping older Macs and systems across the board, so the tie to OS releases is only part of the problem.",
+    "links": [
+     {
+      "label": "MDN reference page for Temporal",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal"
+     },
+     {
+      "label": "Web.dev page on Baseline browser feature support",
+      "url": "https://web.dev/baseline"
+     },
+     {
+      "label": "npm listing for a smaller Temporal polyfill",
+      "url": "https://www.npmjs.com/package/temporal-polyfill"
+     }
+    ],
+    "main_view": "Most commenters welcome the Temporal date-handling feature arriving in Safari, since it lets web developers stop shipping a large add-on library. Several say the bigger issue is that many iPhone users cannot update past old systems.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Temporal est une méthode plus récente pour gérer les dates et les heures dans le code web. Selon un commentateur, une version réduite et « tree-shakable » de la bibliothèque complémentaire peut être utilisée sans trop alourdir les fichiers.",
+      "Un commentateur indique que le mode sombre adaptatif de Safari suit le réglage du téléphone. Il ne permet qu'une désactivation site par site. Un utilisateur ne peut donc pas passer un seul site en mode sombre sur un téléphone réglé en mode clair.",
+      "Un commentateur, qui dit avoir utilisé sur iOS les invites d'installation d'applications de Safari, affirme que les menus d'Apple rendent l'installation d'applications web difficile à trouver."
+     ],
+     "disagreement": "Un commentateur estime que Safari devrait être mis à jour indépendamment de macOS et d'iOS, comme les autres navigateurs. Une réponse fait valoir qu'Apple abandonne partout les anciens Mac et les anciens systèmes. Le lien avec les versions du système d'exploitation ne serait donc qu'une partie du problème.",
+     "links": [
+      {
+       "label": "Page de référence MDN sur Temporal",
+       "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal"
+      },
+      {
+       "label": "Page de Web.dev sur la prise en charge des fonctions des navigateurs par Baseline",
+       "url": "https://web.dev/baseline"
+      },
+      {
+       "label": "Fiche npm d'un polyfill Temporal plus léger",
+       "url": "https://www.npmjs.com/package/temporal-polyfill"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'arrivée dans Safari de Temporal, une fonction de gestion des dates. Elle permet aux développeurs web de ne plus fournir une volumineuse bibliothèque complémentaire. Plusieurs estiment que le vrai problème est ailleurs. Selon eux, de nombreux utilisateurs d'iPhone ne peuvent pas mettre à jour leurs anciens systèmes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9f2f0af09d4d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Safari 27.3 ajoute 87 fonctionnalités web, dont un nouveau système de dates",
+     "links": [
+      {
+       "text": "JavaScript",
+       "title": "JavaScript",
+       "url": "https://fr.wikipedia.org/wiki/JavaScript"
+      },
+      {
+       "text": "CSS",
+       "title": "Feuilles de style en cascade",
+       "url": "https://fr.wikipedia.org/wiki/Feuilles_de_style_en_cascade"
+      },
+      {
+       "text": "WebKit",
+       "title": "WebKit",
+       "url": "https://fr.wikipedia.org/wiki/WebKit"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'équipe WebKit d'Apple a publié Safari 27.3, avec 87 nouvelles fonctionnalités et 435 corrections de bugs, selon le blog de WebKit. WebKit est le moteur qui affiche les pages web dans Safari.",
+      "Le principal ajout est Temporal, un outil intégré permettant à JavaScript, le principal langage de programmation du web, de gérer dates et heures. L'ancien objet Date traite chaque date comme un instant unique en temps universel. Le 1er décembre peut ainsi devenir le 30 novembre pour les utilisateurs d'un fuseau horaire en retard. Temporal utilise des types distincts pour les jours du calendrier, les instants exacts et les heures dans un lieu précis. Les changements d'heure sont donc gérés correctement.",
+      "En CSS, le langage qui met en forme les pages web, les développeurs peuvent désormais écrire des fonctions personnalisées et des règles conditionnelles. Safari est le premier navigateur à proposer random-item(), qui choisit une valeur au hasard dans une liste. Une nouvelle propriété, corner-shape, permet des coins en squircle, en biseau ou en encoche.",
+      "Pour les utilisateurs, cette version ajoute les onglets verticaux (Vertical Tabs) et un mode sombre adaptatif (Adaptive Dark Mode) qui assombrit les sites clairs. Des fonctions Siri peuvent aussi répondre à des questions sur une page et ranger les onglets."
+     ],
+     "problems": [],
+     "source": "a0ba6bddd897",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50938459",
+   "id": 50938459,
+   "image": "https://webkit.org/wp-content/uploads/Demo-of-Adaptive-Dark-Mode_light.png",
+   "score": 45,
+   "summary": {
+    "article_type": "release",
+    "headline": "Safari 27.3 adds 87 web features, including a new date system",
+    "links": [
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     },
+     {
+      "text": "CSS",
+      "title": "CSS",
+      "url": "https://en.wikipedia.org/wiki/CSS"
+     },
+     {
+      "text": "WebKit",
+      "title": "WebKit",
+      "url": "https://en.wikipedia.org/wiki/WebKit"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Apple's WebKit team has released Safari 27.3 with 87 new features and 435 bug fixes, according to the WebKit blog. WebKit is the engine that displays web pages in Safari.",
+     "The largest addition is Temporal, a new built-in way for JavaScript, the web's main programming language, to handle dates and times. The old Date object treats every date as a single moment in universal time, which can turn December 1 into November 30 for users behind that time zone. Temporal uses separate types for calendar days, exact moments and times in a specific place, so daylight saving changes are handled correctly.",
+     "In CSS, the language that styles web pages, developers can now write custom functions and conditional rules. Safari is the first browser to ship random-item(), which picks a random value from a list. A new corner-shape property allows corners such as squircles, bevels and notches.",
+     "For users, the release adds Vertical Tabs, an Adaptive Dark Mode that darkens light websites, and Siri features that can answer questions about a page and organize tabs."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797525627,
+   "title": "WebKit Features for Safari 27.3",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/"
+  },
+  "50938539": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "attels33",
+   "comments": 36,
+   "discussion": {
+    "additions": [
+     "A commenter who says they ran a one-time 3D asset conversion saw their project shut down after the job was flagged as crypto mining. The shutdown also took their domain name system and email, which made support hard to reach.",
+     "Another commenter notes that the cloud provider they use for the job also runs their Bedrock model access, so the same kind of risk applies to Amazon's cloud."
+    ],
+    "comment_count": 36,
+    "comments_read": 36,
+    "disagreement": "A few commenters push back on the idea that the post belongs on the site at all. One says such posts act as public complaints meant to get Google's attention, and that ordinary users without an audience cannot get the same response.",
+    "links": [
+     {
+      "label": "Report on a suspended Google account and Sundar Pichai's response",
+      "url": "https://cxotoday.com/daily-news/stuck-with-a-suspended-google-account-sundar-pichai-has-the-solution/"
+     },
+     {
+      "label": "Report on Elon Musk criticizing Google's account suspensions",
+      "url": "https://in.mashable.com/tech/116736/elon-musk-slams-googles-account-suspension-spree-four-alarm-fire-if-people-cant-buy-food"
+     }
+    ],
+    "main_view": "Most commenters say the story shows the risk of putting a business on one large cloud provider, especially Google. Several say automated shutdowns should require human review before a paying business loses all its services.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir lancé une conversion ponctuelle de modèles 3D. Son projet a été suspendu après que la tâche a été signalée comme du minage de cryptomonnaie. La suspension a aussi coupé son système de noms de domaine et sa messagerie, ce qui a rendu le support difficile à joindre.",
+      "Un autre commentateur note que le fournisseur de cloud utilisé pour cette tâche gère aussi son accès aux modèles Bedrock. Le même type de risque concerne donc le cloud d'Amazon."
+     ],
+     "disagreement": "Quelques commentateurs contestent la place de ce billet sur le site. L'un d'eux dit que ce type de publication sert de plainte publique destinée à attirer l'attention de Google. Selon lui, les utilisateurs ordinaires sans audience ne peuvent pas obtenir la même réponse.",
+     "links": [
+      {
+       "label": "Article sur un compte Google suspendu et la réponse de Sundar Pichai",
+       "url": "https://cxotoday.com/daily-news/stuck-with-a-suspended-google-account-sundar-pichai-has-the-solution/"
+      },
+      {
+       "label": "Article sur les critiques d'Elon Musk contre les suspensions de comptes par Google",
+       "url": "https://in.mashable.com/tech/116736/elon-musk-slams-googles-account-suspension-spree-four-alarm-fire-if-people-cant-buy-food"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que cette histoire montre le risque de confier une entreprise à un seul grand fournisseur de cloud, en particulier Google. Plusieurs jugent que les suspensions automatiques devraient passer par un examen humain avant qu'une entreprise cliente ne perde tous ses services.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e7e5d4da697d",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Google suspend tout le compte cloud d'une start-up lettone pour une infraction présumée",
+     "links": [
+      {
+       "text": "Gemini",
+       "title": "Gemini (intelligence artificielle)",
+       "url": "https://fr.wikipedia.org/wiki/Gemini_(intelligence_artificielle)"
+      },
+      {
+       "text": "Azure",
+       "title": "Microsoft Azure",
+       "url": "https://fr.wikipedia.org/wiki/Microsoft_Azure"
+      },
+      {
+       "text": "Postgres",
+       "title": "PostgreSQL",
+       "url": "https://fr.wikipedia.org/wiki/PostgreSQL"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, une start-up de deux personnes installée à Riga affirme que Google a suspendu tout son projet Google Cloud le 14 décembre. Google a invoqué une violation présumée de ses conditions d'utilisation de Gemini, son service d'IA.",
+      "L'entreprise conçoit des agents vocaux qui répondent au téléphone pour de petites entreprises baltes, surtout des garages et des parkings. Quand un automobiliste appelle depuis une barrière fermée, l'agent ouvre le portail. Entre 1 h 57 et 8 h 12 cette nuit-là, personne ne leur a répondu, écrit l'auteur.",
+      "Le courriel de Google ne précisait pas la faute reprochée. L'article 17 des conditions interdit d'utiliser l'IA de Google pour créer des produits concurrents ou en faire de la rétro-ingénierie. La suspension a dépassé Gemini et coupé la base de données, les connexions, le site web, le stockage et les secrets enregistrés.",
+      "L'auteur a rétabli les appels 72 minutes après son réveil, en transférant le logiciel vers Azure, le cloud de Microsoft, qui gérait déjà une partie du trafic. Les connexions des clients et des mois d'historique d'appels restent bloqués. L'entreprise a transféré sa base de données vers Postgres, un système de bases de données, avec des sauvegardes horaires. Un recours envoyé lundi est resté sans réponse."
+     ],
+     "problems": [],
+     "source": "7a690174b343",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50938539",
+   "id": 50938539,
+   "image": "https://canarics.com/og-preview.jpg",
+   "score": 105,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Google suspends Latvian startup's entire cloud account over suspected AI terms breach",
+    "links": [
+     {
+      "text": "Gemini",
+      "title": "Google Gemini",
+      "url": "https://en.wikipedia.org/wiki/Google_Gemini"
+     },
+     {
+      "text": "Azure",
+      "title": "Microsoft Azure",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Azure"
+     },
+     {
+      "text": "Postgres",
+      "title": "PostgreSQL",
+      "url": "https://en.wikipedia.org/wiki/PostgreSQL"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a two-person startup in Riga says Google suspended its entire Google Cloud project on 14 December. Google cited a suspected violation of its terms for Gemini, Google's AI service.",
+     "The company builds voice agents that answer phone calls for small Baltic businesses, mostly garages and parking lots. When drivers call from a closed barrier, the agent opens the gate. Between 1:57 and 8:12 that night, nobody answered them, the author writes.",
+     "Google's email did not say what the company did wrong. Section 17 of the terms bars using Google's AI to build competing products or to reverse engineer them. The suspension went beyond Gemini and cut off the database, logins, website, storage and stored secrets.",
+     "The author restored calls within 72 minutes of waking by moving the software to Microsoft's Azure cloud, which already carried some traffic. Customer logins and months of call history remain locked. The company has moved its database to Postgres, a database system, with hourly snapshots. An appeal sent on Monday has had no answer."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797525943,
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+  },
+  "50938821": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "gmays",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Les agents d'IA réduisent la valeur des optimisations de vitesse, selon un ingénieur",
+     "links": [
+      {
+       "text": "kernels",
+       "title": "Shader",
+       "url": "https://fr.wikipedia.org/wiki/Shader"
+      },
+      {
+       "text": "CUDA",
+       "title": "Compute Unified Device Architecture",
+       "url": "https://fr.wikipedia.org/wiki/Compute_Unified_Device_Architecture"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'ingénieur Edwin Gao affirme que les agents de programmation fondés sur l'IA rendent faciles à copier les gains de vitesse dans l'exécution des modèles d'IA. Toute avance dure donc moins longtemps.",
+      "Il cite un agent qui a environ doublé la vitesse de DeepSeek-V4.1-Flash sur les puces Blackwell de Nvidia en une journée, pour quelques centaines de dollars. Ce résultat égale celui obtenu dans SGLang, un moteur de service open source, après 54 jours de réglages manuels. L'optimisation des kernels, de petits programmes qui effectuent les gros calculs sur les puces graphiques, convient aux agents, car les résultats peuvent être vérifiés en quelques minutes.",
+      "Selon Edwin Gao, cette spécialisation peu coûteuse pourrait conduire les entreprises à modifier des moteurs open source pour les adapter à leur propre trafic. L'avantage se déplace selon lui vers le choix des bons objectifs. Un agent chargé de maximiser la vitesse par utilisateur pourrait simplement accepter moins de requêtes.",
+      "Il ajoute que les agents pourraient aider des concurrents comme AMD à rattraper CUDA, la plateforme de programmation de Nvidia. Mais les décisions sur le matériel et les centres de données demandent toujours des années avant de pouvoir être inversées."
+     ],
+     "problems": [],
+     "source": "f4c14c6e4271",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50938821",
+   "id": 50938821,
+   "image": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage/opengraph-image?5c06c4ba88b80156",
+   "score": 22,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "AI agents are shrinking the value of AI speed optimizations, engineer argues",
+    "links": [
+     {
+      "text": "kernels",
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader"
+     },
+     {
+      "text": "CUDA",
+      "title": "CUDA",
+      "url": "https://en.wikipedia.org/wiki/CUDA"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, engineer Edwin Gao argues that AI coding agents are making speed improvements for running AI models cheap to copy, so any lead lasts less time.",
+     "He cites an agent that roughly doubled the speed of DeepSeek-V4.1-Flash on Nvidia Blackwell chips in a day, for a few hundred dollars. That matched a path in SGLang, an open-source serving engine, that took 54 days of hand-tuning. Optimizing kernels, small programs that do the heavy math on graphics chips, suits agents because results are testable within minutes.",
+     "Gao writes that cheap specialization may lead companies to modify open-source engines to fit their own traffic. He says the edge moves to choosing the right goals, since an agent told to maximize speed per user may simply admit fewer requests.",
+     "He adds that agents may help rivals such as AMD catch up with CUDA, Nvidia's programming platform. But hardware and data center decisions still take years to reverse."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797526938,
+   "title": "The Shrinking Half-Life of an Inference Advantage",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage"
+  },
+  "50938868": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "acossta",
+   "comments": 31,
+   "discussion": {
+    "additions": [
+     "A commenter who says they use AI daily for math proofs says asking agents to propose theories and conjectures is routine for them.",
+     "A commenter says the grant program pays only a small share back to the institutions that do the work, making it hard for less-funded labs to take part."
+    ],
+    "comment_count": 31,
+    "comments_read": 25,
+    "disagreement": "Several commenters say the output is weak slop. One points to a review article as the source of a claimed breakthrough, calling it a summary of existing research rather than new work.",
+    "links": [
+     {
+      "label": "Genome-gazing review article cited as an example of one of the conjectures",
+      "url": "https://conjectures.claude.com/genome-gazing/29"
+     }
+    ],
+    "main_view": "Most commenters see the project as a real step, since the AI produced research ideas that scientists can test. Many also worry that only large AI labs will be able to do this kind of science in future.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser l'IA chaque jour pour des démonstrations mathématiques, affirme que demander à des agents de proposer des théories et des conjectures est pour lui une pratique courante.",
+      "Un commentateur estime que le programme de subventions ne reverse qu'une faible part aux institutions qui font le travail. Selon lui, cela complique la participation des laboratoires moins bien financés."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent le résultat médiocre et parlent de « slop », du contenu de piètre qualité produit en masse par l'IA. L'un d'eux cite un article de synthèse comme source d'une prétendue découverte. Selon lui, il s'agit d'un résumé de travaux existants, pas d'une recherche nouvelle.",
+     "links": [
+      {
+       "label": "Article de synthèse sur l'observation du génome, cité comme exemple de l'une des conjectures",
+       "url": "https://conjectures.claude.com/genome-gazing/29"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ce projet une avancée réelle, car l'IA a produit des pistes de recherche que les scientifiques peuvent tester. Beaucoup craignent aussi qu'à l'avenir, seuls les grands laboratoires d'IA puissent pratiquer ce type de science.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9a8fac53c198",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Anthropic publie des conjectures en biologie produites par l'IA et offre 100 millions de dollars",
+     "links": [
+      {
+       "text": "agents",
+       "title": "Agent intelligent",
+       "url": "https://fr.wikipedia.org/wiki/Agent_intelligent"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic, l'entreprise qui développe les modèles d'IA Claude, a publié un catalogue ouvert de plusieurs centaines d'idées en biologie produites par des équipes d'agents Claude. Elle propose aussi jusqu'à 100 millions de dollars de subventions pour les tester.",
+      "Selon l'entreprise, des milliers d'agents, des programmes d'IA qui accomplissent des tâches de façon autonome, ont exploré pendant deux mois des données publiques sur les génomes et les protéines. Ils ont produit des dizaines de milliers de découvertes potentielles, que les scientifiques d'Anthropic ont triées et affinées. Anthropic les qualifie de conjectures : des affirmations appuyées par des indices solides mais pas encore confirmées par l'expérience.",
+      "Le catalogue comprend des codes génétiques lus huit lettres à la fois au lieu de trois, un gène négligé actif dans le cerveau humain et de possibles récepteurs olfactifs chez les requins. Une soixantaine d'entrées décrivent des outils naturels d'édition génétique. Anthropic affirme que son propre laboratoire dispose d'indices préliminaires pour quatre d'entre eux. Parmi eux figure une nouvelle famille d'enzymes guidées par l'ARN qui coupent l'ADN.",
+      "Chaque subvention comprend 120 000 dollars en espèces et 100 000 dollars de crédits Claude. Les candidats doivent appartenir à des établissements universitaires ou à des organismes à but non lucratif. Anthropic examinera les candidatures à partir de la première semaine de janvier."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "5828bbb7c368",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50938868",
+   "id": 50938868,
+   "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+   "score": 95,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic publishes AI-generated biology conjectures and offers $100 million in grants",
+    "links": [
+     {
+      "text": "agents",
+      "title": "Intelligent agent",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_agent"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic, the company behind the Claude AI models, has published an open catalog of several hundred biology ideas generated by teams of Claude agents. It is also offering up to $100 million in grants to test them.",
+     "The company says thousands of agents, AI programs that carry out tasks on their own, searched public genome and protein data over two months. They produced tens of thousands of candidate discoveries, which Anthropic scientists narrowed down and refined. Anthropic calls them conjectures: claims backed by strong evidence but not yet confirmed by experiment.",
+     "The catalog includes genetic codes read eight letters at a time instead of three, an overlooked gene active in the human brain, and possible smell receptors in sharks. About 60 entries describe natural gene editors. Anthropic says its own lab has preliminary evidence for four, including a new family of RNA-guided enzymes that cut DNA.",
+     "Each grant pays $120,000 in cash plus $100,000 in Claude credits. Applicants must belong to academic or nonprofit institutions, and Anthropic will review applications from the first week of January."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797527134,
+   "title": "Claude Conjectures",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  "50938897": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "typical182",
+   "comments": 12,
+   "fr": {
+    "summary": {
+     "headline": "Go 1.28 promet des compilations plus rapides et une sécurité post-quantique renforcée",
+     "links": [
+      {
+       "text": "Go",
+       "title": "Go (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Go_(langage)"
+      },
+      {
+       "text": "SIMD",
+       "title": "Single instruction multiple data",
+       "url": "https://fr.wikipedia.org/wiki/Single_instruction_multiple_data"
+      },
+      {
+       "text": "cryptographie post-quantique",
+       "title": "Cryptographie post-quantique",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_post-quantique"
+      },
+      {
+       "text": "TLS",
+       "title": "Transport Layer Security",
+       "url": "https://fr.wikipedia.org/wiki/Transport_Layer_Security"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les développeurs de Go, le langage de programmation libre de Google, ont publié une version provisoire des notes de version de Go 1.28. Ils prévoient sa sortie en février 2027.",
+      "Selon ces notes, les compilations sont en général environ 20 % plus rapides et les fichiers objets environ 20 % plus petits. Ce gain vient en partie de l'« export anticipé ». Ce procédé permet à l'étape de compilation suivante de démarrer avant que la précédente ait fini de générer le code.",
+      "La nouvelle version prend en charge le SIMD, une méthode qui permet aux processeurs d'appliquer une même instruction à de nombreuses valeurs à la fois. Un paquet portable s'adapte au processeur de la machine. Un second donne un accès direct aux instructions propres à chaque puce.",
+      "En matière de sécurité, Go s'oriente vers la cryptographie post-quantique, un chiffrement conçu pour résister aux futurs ordinateurs quantiques. Son outil exige désormais une signature ML-DSA-44 pour vérifier le code téléchargé auprès de sum.golang.org. Les clients TLS, le logiciel qui sécurise les connexions web, vérifieront aussi si les certificats des serveurs ont été révoqués. Go 1.28 sera la dernière version compatible avec macOS 13 Ventura."
+     ],
+     "problems": [],
+     "source": "406b0f25020d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50938897",
+   "id": 50938897,
+   "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+   "score": 27,
+   "summary": {
+    "article_type": "release",
+    "headline": "Go 1.28 draft promises faster builds and post-quantum security changes",
+    "links": [
+     {
+      "text": "Go",
+      "title": "Go (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)"
+     },
+     {
+      "text": "SIMD",
+      "title": "Single instruction, multiple data",
+      "url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data"
+     },
+     {
+      "text": "post-quantum cryptography",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     },
+     {
+      "text": "TLS",
+      "title": "Transport Layer Security",
+      "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of Go, Google's open-source programming language, have published draft release notes for Go 1.28, which they expect to release in February 2027.",
+     "According to the notes, builds are typically about 20% faster and object files about 20% smaller. The speedup comes partly from \"early export\", which lets the next compilation step start before the previous one finishes generating code.",
+     "The release adds SIMD support, a way for processors to apply one instruction to many values at once. A portable package adapts to the host CPU, while a second gives direct access to chip-specific instructions.",
+     "On security, Go is moving toward post-quantum cryptography, encryption designed to resist future quantum computers. Its tool now requires an ML-DSA-44 signature when checking downloaded code against sum.golang.org. TLS clients, the software behind secure web connections, will also check whether server certificates have been revoked. Go 1.28 is the last version that will run on macOS 13 Ventura."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797527298,
+   "title": "Go 1.28 Release Candidate is released",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://go.dev/doc/go1.28"
+  },
+  "50939388": {
+   "article_status": "unavailable",
+   "best_rank": 7,
+   "by": "wondersky",
+   "comments": 11,
+   "fr": {
+    "summary": {
+     "headline": "1Password affirme qu'un faux entretien d'embauche a permis le vol de données de clients",
+     "links": [
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      },
+      {
+       "text": "vérificateurs SRP",
+       "title": "Secure Remote Password",
+       "url": "https://fr.wikipedia.org/wiki/Secure_Remote_Password"
+      },
+      {
+       "text": "CrowdStrike",
+       "title": "CrowdStrike",
+       "url": "https://fr.wikipedia.org/wiki/CrowdStrike"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "1Password, l'entreprise de gestionnaire de mots de passe, affirme qu'un pirate a utilisé un faux entretien d'embauche pour voler les accès d'un développeur en novembre 2026. Le pirate a ensuite introduit du code malveillant dans ses systèmes en production et dérobé des données de comptes clients.",
+      "Selon le rapport technique de l'entreprise, un « recruteur » a contacté un développeur de 1Password sur LinkedIn. Le 14 novembre, le développeur a téléchargé un test de programmation qui dissimulait du code malveillant. Le pirate a alors accédé à l'ordinateur professionnel du développeur. Il y a volé un jeton d'accès au compte GitHub de 1Password, où l'entreprise conserve son code source.",
+      "Le 19 novembre, le pirate a utilisé ce jeton pour extraire des clés secrètes des chaînes de compilation automatisées. Il a ensuite modifié du code pour exporter une partie d'une base de données. En 21 minutes, il a publié du code cinq fois et atteint la production trois fois.",
+      "Les données volées comprennent des noms, des adresses électroniques, des vérificateurs SRP, des données servant à contrôler les connexions sans stocker les mots de passe, ainsi que certains jetons de récupération. 1Password affirme qu'aucune donnée des coffres ni aucune clé de chiffrement n'a été dérobée. L'entreprise a engagé CrowdStrike pour vérifier ses conclusions."
+     ],
+     "problems": [],
+     "source": "c8dacd83f3e0",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50939388",
+   "id": 50939388,
+   "score": 28,
+   "summary": {
+    "article_type": "news",
+    "headline": "1Password says fake job interview led to theft of customer account data",
+    "links": [
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     },
+     {
+      "text": "SRP verifiers",
+      "title": "Secure Remote Password protocol",
+      "url": "https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol"
+     },
+     {
+      "text": "CrowdStrike",
+      "title": "CrowdStrike",
+      "url": "https://en.wikipedia.org/wiki/CrowdStrike"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "1Password, the password manager company, says an attacker used a fake job interview to steal a developer's access in November 2026. The attacker then pushed malicious code into its live systems and took some customer account data.",
+     "According to the company's technical report, a \"recruiter\" contacted a 1Password developer on LinkedIn. On November 14 the developer downloaded a coding test that hid malicious code. The attacker then reached the developer's work computer and stole a token for 1Password's GitHub account, where the company keeps its source code.",
+     "On November 19 the attacker used the token to pull secret keys out of automated build pipelines, then changed code so it exported part of a database. Within 21 minutes, the attacker pushed code five times and reached production three times.",
+     "The stolen records include names, email addresses, SRP verifiers, data used to check sign-ins without storing passwords, and some recovery tokens. 1Password says no vault data or encryption keys were taken. It hired CrowdStrike to check its findings."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797529240,
+   "title": "1Password incident fake interview to production in 21 minutes",
+   "topics": [
+    "security",
+    "business"
+   ],
+   "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026"
+  },
+  "50939439": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "mkmk",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "L'extension de 1Password laissait des sites lire noms, e-mails et chiffres de cartes",
+     "links": [
+      {
+       "text": "shadow root",
+       "title": "Composants web",
+       "url": "https://fr.wikipedia.org/wiki/Composants_web"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Selon des chercheurs de Terra Security, l'extension de navigateur de 1Password permettait à n'importe quelle page web de lire le nom d'un utilisateur, ses adresses e-mail et une partie de ses numéros de carte. La fuite fonctionnait dès que le coffre de l'utilisateur était ouvert.",
+      "La page ne peut pas voir le menu de remplissage automatique de l'extension. Celui-ci se trouve dans un shadow root fermé, une partie de la page que le code du site ne peut pas examiner. Mais la page peut mesurer la hauteur du menu. Comme 1Password filtre le menu au fil de la saisie, la page tape des suppositions dans son propre champ et vérifie si le menu reste affiché. Elle ajoute ensuite un caractère à la fois.",
+      "Sur le coffre de test des chercheurs, l'opération a pris environ 15 secondes pour les quatre premiers et les quatre derniers chiffres de trois cartes. Une adresse e-mail complète a demandé moins de 30 secondes supplémentaires. La page et le menu peuvent rester cachés tout du long.",
+      "Les chercheurs ont signalé la faille en octobre 2026. La version 8.12.48.25 a corrigé la fuite des cartes et la version 8.12.50.20 celle des noms. Les adresses e-mail restent exposées, sauf si l'utilisateur désactive un nouveau réglage, activé par défaut."
+     ],
+     "problems": [
+      "Summary has 216 words (max 215). Cut background first."
+     ],
+     "source": "d9da835bf8ad",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50939439",
+   "id": 50939439,
+   "image": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/6ac637c1d7ec90ffc148695f_Rocks%201.png",
+   "score": 16,
+   "summary": {
+    "article_type": "news",
+    "headline": "1Password extension let web pages read names, emails and card digits",
+    "links": [
+     {
+      "text": "shadow root",
+      "title": "Web Components",
+      "url": "https://en.wikipedia.org/wiki/Web_Components"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers at Terra Security say 1Password's browser extension let any web page read a user's name, email addresses and partial card numbers. The leak worked whenever the user's vault was open.",
+     "The page cannot see the extension's autofill menu, which sits inside a closed shadow root, a page section that the site's own code cannot inspect. But the page can measure how tall the menu is. Because 1Password filters the menu as text is typed, the page types guesses into its own field and checks whether the menu remains. It then adds one character at a time.",
+     "On the researchers' test vault, this took about 15 seconds for the first and last four digits of three cards. Adding a full email address took under 30 seconds. The page and menu can stay hidden throughout.",
+     "The researchers reported the flaw in October 2026. Version 8.12.48.25 fixed the card leak and 8.12.50.20 fixed names. Emails still leak unless users turn off a new setting, which is on by default."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797529422,
+   "title": "1Password Autofill Leaked Name, Email and Card Digits",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+  },
+  "50939643": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "Yolopix",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Mistral publie une préversion de son modèle à poids ouverts Mistral 5 Flash",
+     "links": [
+      {
+       "text": "à poids ouverts",
+       "title": "Open-source artificial intelligence",
+       "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+      },
+      {
+       "text": "mélange d'experts",
+       "title": "Mélange d'experts",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9lange_d'experts"
+      },
+      {
+       "text": "tokens",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "NVIDIA",
+       "title": "Nvidia",
+       "url": "https://fr.wikipedia.org/wiki/Nvidia"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Mistral a publié une préversion publique de Mistral 5 Flash, un modèle de langage d'intelligence artificielle à poids ouverts conçu pour la programmation et les tâches agentiques, selon la documentation de l'entreprise.",
+      "Un modèle à poids ouverts est un modèle dont les paramètres issus de l'entraînement sont publiés pour que chacun puisse les télécharger et les exécuter. Le modèle compte 422 milliards de paramètres au total, mais n'en utilise que 24 milliards à chaque étape. Il y parvient grâce à une architecture de mélange d'experts, qui oriente chaque entrée vers quelques sous-réseaux spécialisés.",
+      "Selon Mistral, le modèle a été pré-entraîné conjointement avec NVIDIA au sein d'un groupe appelé Nemotron Coalition, puis entraîné davantage par Mistral. L'entreprise affirme qu'il raisonne au niveau des modèles les plus avancés tout en restant peu coûteux à faire fonctionner.",
+      "Le modèle accepte en entrée jusqu'à 1 million de tokens, ou fragments de texte, et peut en produire jusqu'à 256 000. Il prend en charge l'appel de fonctions, qui lui permet de déclencher des logiciels externes. Il gère aussi les sorties structurées, des connecteurs intégrés et le traitement par lots."
+     ],
+     "problems": [],
+     "source": "0047188befea",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50939643",
+   "id": 50939643,
+   "image": "https://docs.mistral.ai/og/en/models/mistral-5-flash/image.png",
+   "score": 7,
+   "summary": {
+    "article_type": "release",
+    "headline": "Mistral releases preview of open-weight Mistral 5 Flash model",
+    "links": [
+     {
+      "text": "open-weight",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     },
+     {
+      "text": "mixture-of-experts",
+      "title": "Mixture of experts",
+      "url": "https://en.wikipedia.org/wiki/Mixture_of_experts"
+     },
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "NVIDIA",
+      "title": "Nvidia",
+      "url": "https://en.wikipedia.org/wiki/Nvidia"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mistral has released a public preview of Mistral 5 Flash, an open-weight AI language model built for coding and agentic tasks, according to the company's documentation.",
+     "Open-weight means the model's trained parameters are published for anyone to download and run. The model has 422 billion parameters in total but uses only 24 billion for each step. It does this through a mixture-of-experts design, which routes each input to a few specialized sub-networks.",
+     "Mistral says the model was pretrained jointly with NVIDIA through a group called the Nemotron Coalition, then further trained by Mistral. The company says it combines frontier-level reasoning with efficient serving.",
+     "The model accepts up to 1 million tokens, or chunks of text, as input and can produce up to 256,000. It supports function calling, which lets it trigger outside software, as well as structured outputs, built-in connectors and batch processing."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797530185,
+   "title": "Mistral 5 Flash",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://docs.mistral.ai/models/mistral-5-flash"
   }
  }
 }
