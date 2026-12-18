@@ -593,7 +593,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "dvrp",
-   "comments": 212,
+   "comments": 326,
    "discussion": {
     "additions": [
      "A commenter who says they are part of the Jmail project credits a person named Thijs with the shredding recovery work. The project reconstructed pages from shredded paper using AI tools.",
@@ -675,7 +675,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50930817",
    "id": 50930817,
    "image": "https://thijs.net/_next/static/media/unshredding-card.b1c8d487.png",
-   "score": 551,
+   "score": 887,
    "summary": {
     "article_type": "other",
     "headline": "Blogger uses AI to reassemble shredded papers from Epstein's island",
@@ -838,7 +838,7 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "nreece",
-   "comments": 90,
+   "comments": 172,
    "discussion": {
     "additions": [
      "A commenter who says they had a custom domain for many years says Google's 2012 change ended free business tools for personal domains. Google later planned to force those users onto a costlier tier, then backed off about a month before the deadline.",
@@ -919,7 +919,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50931799",
    "id": 50931799,
-   "score": 184,
+   "score": 445,
    "summary": {
     "article_type": "news",
     "headline": "Google reverses plan to end Gmail \"Send as\" for outside addresses",
@@ -1364,7 +1364,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "laurex",
-   "comments": 391,
+   "comments": 456,
    "discussion": {
     "additions": [
      "A commenter who says they have followed the bill closely says it lets the government decide by regulation what metadata providers keep. The commenter says the minister told a Senate hearing this includes cell phone location data.",
@@ -1465,7 +1465,7 @@
    "image": "https://openmedia.org/images/jcogs_img/cache/1200x630_pressreleaseogimage_openmedia_-_28de80_-_140842e447488cfd9106ffdd9899088888b0e7ea.png",
    "read_via": "archive",
    "read_via_url": "https://web.archive.org/web/20261210051515/https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-   "score": 1404,
+   "score": 1601,
    "summary": {
     "article_type": "opinion",
     "headline": "Canada's House of Commons passes surveillance bill C-22, rejecting Senate safeguards",
@@ -1513,11 +1513,91 @@
    ],
    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
   },
+  "50936608": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "preethamrangu",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Des astronomes découvrent une galaxie primitive presque dépourvue d'éléments lourds",
+     "links": [
+      {
+       "text": "quasar",
+       "title": "Quasar",
+       "url": "https://fr.wikipedia.org/wiki/Quasar"
+      },
+      {
+       "text": "spectrographe",
+       "title": "Spectroscope",
+       "url": "https://fr.wikipedia.org/wiki/Spectroscope"
+      },
+      {
+       "text": "Big Bang",
+       "title": "Big Bang",
+       "url": "https://fr.wikipedia.org/wiki/Big_Bang"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des astronomes ont découvert la galaxie la plus « pure » jamais observée dans l'univers primitif, selon un article publié dans Nature. L'équipe était dirigée par Sarah Bosman et Frederick Davies, de l'Institut Max Planck d'astronomie.",
+      "Baptisée UMP-DLA-1, cette galaxie est observée telle qu'elle était 1,1 milliard d'années après le Big Bang. Sa part d'éléments plus lourds que l'hélium représente 1/11 000 de celle du Soleil. Le carbone et l'oxygène aident le gaz à se refroidir et à s'effondrer. Avec si peu de ces éléments, ses étoiles doivent se former comme les toutes premières étoiles, selon l'équipe.",
+      "La galaxie est trop peu lumineuse pour être observée directement. Elle se trouve devant un quasar, un noyau de galaxie très brillant alimenté par un trou noir. Son gaz absorbe une partie de la lumière du quasar, ce qui révèle sa composition chimique. La découverte provient de l'étude de 30 quasars avec le spectrographe GHOST, qui décompose la lumière selon la longueur d'onde, installé sur le télescope Gemini South au Chili.",
+      "Selon les chercheurs, son existence exclut certains modèles décrivant la façon dont les premières étoiles ont dispersé les éléments lourds. Une étude ultérieure portant sur 63 quasars similaires n'a trouvé aucun objet comparable."
+     ],
+     "problems": [],
+     "source": "cd52b783274f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50936608",
+   "id": 50936608,
+   "image": "https://www.mpia.de/6502333/original-1797330865.jpg?t=ZXlKM2FXUjBhQ0k2TVRJd01Dd2lhR1ZwWjJoMElqcHVkV3hzTENKbWFYUWlPbTUxYkd3c0ltOWlhbDlwWkNJNk5qVXdNak16TTMwPS0tNzE0YjRjMDlmOWZmNTQ3ZTQ1ZTA4YTk4ZWE0OWQxODU3ZWJiM2FhNA",
+   "score": 33,
+   "summary": {
+    "article_type": "news",
+    "headline": "Astronomers find early galaxy almost free of heavy elements",
+    "links": [
+     {
+      "text": "quasar",
+      "title": "Quasar",
+      "url": "https://en.wikipedia.org/wiki/Quasar"
+     },
+     {
+      "text": "spectrograph",
+      "title": "Optical spectrometer",
+      "url": "https://en.wikipedia.org/wiki/Optical_spectrometer"
+     },
+     {
+      "text": "Big Bang",
+      "title": "Big Bang",
+      "url": "https://en.wikipedia.org/wiki/Big_Bang"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Astronomers have found the most pristine galaxy yet seen in the early universe, according to a paper in Nature. The team was led by Sarah Bosman and Frederick Davies of the Max Planck Institute for Astronomy.",
+     "The galaxy, named UMP-DLA-1, is seen as it was 1.1 billion years after the Big Bang. Its share of elements heavier than helium is 1/11,000 of the Sun's. With so little carbon and oxygen, which help gas cool and collapse, its stars must form the way the very first stars did, the team says.",
+     "The galaxy is too faint to see directly. It sits in front of a quasar, a bright galaxy core powered by a black hole. Its gas absorbs some of the quasar's light, revealing its chemistry. The find came from a survey of 30 quasars using the GHOST spectrograph, which splits light by wavelength, at Gemini South in Chile.",
+     "The researchers say its existence rules out some models of how early stars spread heavy elements. A later study of 63 similar quasars found no comparable object."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797519152,
+   "title": "Surprise find of pristine galaxy promises insights into first star formation",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy"
+  },
   "50936753": {
    "article_status": "full",
    "best_rank": 5,
    "by": "wondersky",
-   "comments": 515,
+   "comments": 593,
    "discussion": {
     "additions": [
      "A commenter who says they tested a similar Electron app reports startup times near 1.2 seconds. That is close to the OpenCode Electron baseline, which makes the claimed gains look smaller.",
@@ -1614,7 +1694,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50936753",
    "id": 50936753,
    "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
-   "score": 883,
+   "score": 1003,
    "summary": {
     "article_type": "release",
     "headline": "OpenCode rebuilds its desktop app in Rust, dropping Electron",
@@ -2040,7 +2120,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "terramex",
-   "comments": 314,
+   "comments": 376,
    "discussion": {
     "additions": [
      "A commenter who says they ran Nano locally reports about 30 tokens per second with 64GB of system memory and a 16GB graphics card.",
@@ -2116,7 +2196,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50940325",
    "id": 50940325,
    "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
-   "score": 1169,
+   "score": 1594,
    "summary": {
     "article_type": "release",
     "headline": "Mistral releases preview of two open AI models built with Nvidia",
@@ -2378,7 +2458,7 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "toomuchtodo",
-   "comments": 35,
+   "comments": 71,
    "discussion": {
     "additions": [
      "A commenter who says they have worked with the team calls its members highly skilled.",
@@ -2475,7 +2555,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50942178",
    "id": 50942178,
    "image": "https://blog.magnolia-ca.eu/images/magnolia_hello.png",
-   "score": 232,
+   "score": 476,
    "summary": {
     "article_type": "release",
     "headline": "Geomys announces Magnolia, a free post-quantum certificate authority in Europe",
@@ -2524,7 +2604,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "mahmoudimus",
-   "comments": 97,
+   "comments": 142,
    "discussion": {
     "additions": [
      "A commenter who says they know the code describes the flaw. A session value that stores the user identity can be changed without issuing a new session ID, which is the kind of protection security guides recommend.",
@@ -2608,7 +2688,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50942394",
    "id": 50942394,
-   "score": 324,
+   "score": 447,
    "summary": {
     "article_type": "news",
     "headline": "Keycloak flaw lets attackers log in as any user, including admins",
@@ -2652,6 +2732,107 @@
     "programming"
    ],
    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+  },
+  "50942995": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "NaOH",
+   "comments": 13,
+   "fr": {
+    "summary": {
+     "headline": "Un biologiste retrace comment les plantes ont capturé des bactéries puis acquis des feuilles",
+     "links": [
+      {
+       "text": "chloroplastes",
+       "title": "Chloroplaste",
+       "url": "https://fr.wikipedia.org/wiki/Chloroplaste"
+      },
+      {
+       "text": "cyanobactéries",
+       "title": "Cyanobacteriota",
+       "url": "https://fr.wikipedia.org/wiki/Cyanobacteriota"
+      },
+      {
+       "text": "transfert horizontal de gènes",
+       "title": "Transfert horizontal de gènes",
+       "url": "https://fr.wikipedia.org/wiki/Transfert_horizontal_de_g%C3%A8nes"
+      },
+      {
+       "text": "Rhynie Chert",
+       "title": "Chert de Rhynie",
+       "url": "https://fr.wikipedia.org/wiki/Chert_de_Rhynie"
+      },
+      {
+       "text": "stomates",
+       "title": "Stomate",
+       "url": "https://fr.wikipedia.org/wiki/Stomate"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un extrait de livre, le biologiste de l'évolution Jonathan Silvertown retrace comment les plantes ont acquis la photosynthèse et pourquoi les feuilles sont apparues si tard. L'extrait provient de son livre « Nature's Magicians », publié par Scribner.",
+      "La photosynthèse se déroule dans les chloroplastes, de minuscules corps verts des cellules végétales. Leur ADN montre une parenté avec les cyanobactéries, des microbes qui tirent leur énergie du soleil. Selon Jonathan Silvertown, une algue ancêtre des plantes terrestres a commencé à vivre avec une cyanobactérie il y a environ 1,5 milliard d'années. Les cyanobactéries ont elles-mêmes obtenu leurs gènes de photosynthèse par transfert horizontal de gènes, un passage de gènes entre organismes hors de la filiation.",
+      "Les plantes terrestres sont apparues il y a environ 500 millions d'années. Des fossiles du Rhynie Chert, en Écosse, vieux de 407 millions d'années, montrent des plantes sans feuilles, hautes comme un genou, à côté de Prototaxites, un champignon de plus de huit mètres.",
+      "Les feuilles sont apparues environ 40 millions d'années après les plantes terrestres, puis ont évolué séparément dans au moins six groupes. Selon Jonathan Silvertown, la baisse du dioxyde de carbone et le refroidissement du climat les ont favorisées. Des stomates plus nombreux, les pores qui absorbent le dioxyde de carbone, refroidissaient aussi les feuilles par évaporation."
+     ],
+     "problems": [],
+     "source": "b483206446e1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50942995",
+   "id": 50942995,
+   "image": "https://s26162.pcdn.co/wp-content/uploads/2026/10/trees.png",
+   "score": 41,
+   "summary": {
+    "article_type": "other",
+    "headline": "Biologist traces how plants captured bacteria and later evolved leaves",
+    "links": [
+     {
+      "text": "chloroplasts",
+      "title": "Chloroplast",
+      "url": "https://en.wikipedia.org/wiki/Chloroplast"
+     },
+     {
+      "text": "cyanobacteria",
+      "title": "Cyanobacteria",
+      "url": "https://en.wikipedia.org/wiki/Cyanobacteria"
+     },
+     {
+      "text": "horizontal gene transfer",
+      "title": "Horizontal gene transfer",
+      "url": "https://en.wikipedia.org/wiki/Horizontal_gene_transfer"
+     },
+     {
+      "text": "Rhynie Chert",
+      "title": "Rhynie chert",
+      "url": "https://en.wikipedia.org/wiki/Rhynie_chert"
+     },
+     {
+      "text": "stomata",
+      "title": "Stoma",
+      "url": "https://en.wikipedia.org/wiki/Stoma"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a book excerpt, evolutionary biologist Jonathan Silvertown traces how plants gained photosynthesis and why leaves appeared so late. The excerpt comes from his book \"Nature's Magicians\", published by Scribner.",
+     "Photosynthesis happens in chloroplasts, tiny green bodies inside plant cells. Their DNA shows kinship with cyanobacteria, microbes that make energy from sunlight. According to Silvertown, an algal ancestor of land plants began living with a cyanobacterium about 1.5 billion years ago. Cyanobacteria themselves got their photosynthesis genes by horizontal gene transfer, the passing of genes between organisms other than from parent to offspring.",
+     "Land plants arrived about 500 million years ago. Fossils in Scotland's Rhynie Chert, 407 million years old, show leafless, knee-high plants beside Prototaxites, a fungus over eight meters tall.",
+     "Leaves appeared about 40 million years after land plants, then evolved separately in at least six groups. Silvertown argues that falling carbon dioxide and a cooling climate favored them. More stomata, the pores that take in carbon dioxide, also cooled leaves through evaporation."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797542756,
+   "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+   "topics": [
+    "science",
+    "culture"
+   ],
+   "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/"
   },
   "50944081": {
    "article_status": "full",
@@ -3169,6 +3350,145 @@
    ],
    "url": "https://arxiv.org/abs/2612.26424"
   },
+  "50946561": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "meixg",
+   "comments": 104,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have used JLCPCB and PCBWay for years reports that a one-off prototype with a few custom parts cost about $300. Turnaround was two to three weeks.",
+     "A commenter who says they ordered 3D-printed brackets from JLC3DP reports that duties and taxes roughly tripled the price for a buyer in the EU.",
+     "A commenter who says they have sold products in volume says the main cost barrier at scale is molds and dies. These usually make sense only at around 10,000 units."
+    ],
+    "comment_count": 104,
+    "comments_read": 66,
+    "disagreement": "Several commenters argue that AI-assisted design is not yet safe enough for products that must pass safety and radio interference tests. One says the air-quality monitor would likely fail such tests, and another calls the approach unsuitable for anything sold to the public.",
+    "links": [
+     {
+      "label": "Shift, a German hardware company with a production site in Shenzhen",
+      "url": "https://www.shift.eco/"
+     },
+     {
+      "label": "piaf-plm, a simple product management tool a commenter shared",
+      "url": "https://github.com/thibaultmthh/piaf-plm"
+     }
+    ],
+    "main_view": "Most commenters say online PCB and parts services make small hardware runs in Shenzhen cheap and fast, especially for hobbyists making a handful of units. Many add that costs rise sharply at volume, and that import duties and shipping can erase the savings for buyers outside China.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser JLCPCB et PCBWay depuis des années, indique qu'un prototype unique avec quelques pièces sur mesure lui a coûté environ 300 dollars. Le délai était de deux à trois semaines.",
+      "Un commentateur, qui dit avoir commandé des supports imprimés en 3D chez JLC3DP, indique que les droits de douane et les taxes ont à peu près triplé le prix pour un acheteur dans l'Union européenne.",
+      "Un commentateur, qui dit avoir vendu des produits en grande série, affirme que le principal obstacle financier à grande échelle tient aux moules et aux matrices. Ceux-ci ne deviennent généralement rentables qu'à partir d'environ 10 000 unités."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que la conception assistée par l'IA n'est pas encore assez sûre pour des produits soumis à des tests de sécurité et d'interférences radio. L'un d'eux affirme que le capteur de qualité de l'air échouerait probablement à ces tests. Un autre juge la méthode inadaptée à tout produit vendu au grand public.",
+     "links": [
+      {
+       "label": "Shift, une entreprise allemande de matériel qui dispose d'un site de production à Shenzhen",
+       "url": "https://www.shift.eco/"
+      },
+      {
+       "label": "piaf-plm, un outil simple de gestion de produits partagé par un commentateur",
+       "url": "https://github.com/thibaultmthh/piaf-plm"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les services en ligne de circuits imprimés et de composants rendent la petite production de matériel à Shenzhen rapide et bon marché. C'est surtout vrai pour les amateurs qui fabriquent quelques exemplaires. Beaucoup ajoutent que les coûts augmentent fortement en grande série. Selon eux, les droits de douane et l'expédition peuvent effacer les économies pour les acheteurs hors de Chine.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1ba809ff31bb",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur conçoit un capteur de qualité de l'air en deux semaines à Shenzhen",
+     "links": [
+      {
+       "text": "circuit imprimé",
+       "title": "Circuit imprimé",
+       "url": "https://fr.wikipedia.org/wiki/Circuit_imprim%C3%A9"
+      },
+      {
+       "text": "CAO",
+       "title": "Conception assistée par ordinateur",
+       "url": "https://fr.wikipedia.org/wiki/Conception_assist%C3%A9e_par_ordinateur"
+      },
+      {
+       "text": "Git",
+       "title": "Git",
+       "url": "https://fr.wikipedia.org/wiki/Git"
+      },
+      {
+       "text": "encre électronique",
+       "title": "E Ink",
+       "url": "https://en.wikipedia.org/wiki/E_Ink"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur de logiciels français raconte avoir conçu un capteur de qualité de l'air doté d'un écran à encre électronique en deux semaines environ à Shenzhen. Il s'est appuyé sur des outils d'IA pour la partie ingénierie.",
+      "L'auteur affirme n'avoir jamais conçu de circuit imprimé, une carte qui relie des composants électroniques, ni utilisé la CAO, des logiciels de conception d'objets. Il a utilisé Gemini 4 Neon et Antigravity, de Google. Il a évité Claude, de peur de voir son compte suspendu en Chine. De nombreux « sous-agents » d'IA ont vérifié la conception. Il a aussi mis au point un système pour conserver les fichiers de conception dans Git, un outil qui suit les modifications de fichiers.",
+      "Il a payé 385 euros à JLCPCB pour cinq cartes assemblées. Un connecteur était monté à l'envers, et un stand du marché électronique de Huaqiangbei lui a fourni des pièces de rechange. Le coût total s'élève à environ 718 euros, dont deux boîtiers en aluminium usinés par commande numérique.",
+      "L'appareil s'appelle Piaf. Il prévoit de le lancer sur Kickstarter pour financer une première série de production."
+     ],
+     "problems": [],
+     "source": "bd414f2d35d4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50946561",
+   "id": 50946561,
+   "image": "https://livingmechanisms.com/share.png",
+   "score": 243,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Software developer builds air quality monitor in Shenzhen in two weeks",
+    "links": [
+     {
+      "text": "PCB",
+      "title": "Printed circuit board",
+      "url": "https://en.wikipedia.org/wiki/Printed_circuit_board"
+     },
+     {
+      "text": "CAD",
+      "title": "Computer-aided design",
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_design"
+     },
+     {
+      "text": "Git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     },
+     {
+      "text": "e-ink",
+      "title": "E Ink",
+      "url": "https://en.wikipedia.org/wiki/E_Ink"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a French software developer describes building an air quality monitor with an e-ink display in about two weeks in Shenzhen, using AI tools for the engineering.",
+     "The author says he had never designed a PCB, a printed circuit board that connects electronic parts, or used CAD, computer software for designing objects. He used Google's Gemini 4 Neon and Antigravity, avoiding Claude for fear of losing his account in China. Many AI \"subagents\" reviewed the design, and he built a system to keep design files in Git, a tool that tracks file changes.",
+     "He paid €385 for five assembled boards from JLCPCB. One connector was mounted the wrong way, and a stall in the Huaqiangbei electronics market supplied replacements. The total cost was about €718, including two CNC-machined aluminum cases.",
+     "The device is called Piaf. He plans to launch it on Kickstarter to fund a first production batch."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797564392,
+   "title": "My first hardware project in Shenzhen",
+   "topics": [
+    "hardware",
+    "ai"
+   ],
+   "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
+  },
   "50946994": {
    "article_status": "full",
    "best_rank": 23,
@@ -3263,8 +3583,64 @@
    "article_status": "unavailable",
    "best_rank": 1,
    "by": "so-cal-schemer",
-   "comments": 18,
+   "comments": 252,
+   "discussion": {
+    "additions": [
+     "The site's creator says he has talked with the Hacker News moderator about adding a meet page to the main site. He has also posted an Ask HN thread on the question.",
+     "A commenter who says they ran a Toronto meetup for several years says hosting was tiring and they eventually stopped. They say a group needs a regular reason to meet.",
+     "One commenter says a Helsinki group that discusses topics from the site has worked well and produced lasting friendships."
+    ],
+    "comment_count": 252,
+    "comments_read": 149,
+    "disagreement": "Several commenters argue that meetups are a solved problem and that the site adds little. Others say random groups of strangers rarely become lasting friendships without a shared topic or a regular schedule.",
+    "links": [
+     {
+      "label": "Ask HN thread on whether Hacker News should have its own meet page",
+      "url": "https://news.ycombinator.com/item?id=50950472"
+     },
+     {
+      "label": "Feedback form for the meet.hn site",
+      "url": "https://meet.hn/feedback"
+     },
+     {
+      "label": "2600 magazine's list of local hacker meetings",
+      "url": "https://www.2600.com/meetings"
+     }
+    ],
+    "main_view": "Most commenters like the idea of meeting other Hacker News readers in their city, but many say the site cannot yet support real meetups. Several point to missing direct messages and no way to create events.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Le créateur du site dit avoir discuté avec le modérateur de Hacker News de l'ajout d'une page de rencontres au site principal. Il a aussi publié un fil Ask HN sur la question.",
+      "Un commentateur, qui dit avoir organisé des rencontres à Toronto pendant plusieurs années, raconte que l'organisation était épuisante et qu'il a fini par arrêter. Selon lui, un groupe a besoin d'une raison régulière de se retrouver.",
+      "Un commentateur affirme qu'un groupe d'Helsinki qui discute de sujets publiés sur le site fonctionne bien et a donné naissance à des amitiés durables."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que l'organisation de rencontres est un problème déjà résolu et que le site apporte peu. D'autres affirment que des groupes d'inconnus réunis au hasard donnent rarement des amitiés durables sans sujet commun ni rendez-vous régulier.",
+     "links": [
+      {
+       "label": "Fil Ask HN sur l'opportunité d'une page de rencontres propre à Hacker News",
+       "url": "https://news.ycombinator.com/item?id=50950472"
+      },
+      {
+       "label": "Formulaire de commentaires du site meet.hn",
+       "url": "https://meet.hn/feedback"
+      },
+      {
+       "label": "Liste des rencontres locales de hackers publiée par le magazine 2600",
+       "url": "https://www.2600.com/meetings"
+      }
+     ],
+     "main_view": "La plupart des commentateurs apprécient l'idée de rencontrer d'autres lecteurs de Hacker News dans leur ville. Beaucoup estiment toutefois que le site ne permet pas encore d'organiser de vraies rencontres. Plusieurs signalent l'absence de messagerie privée et de moyen de créer des événements.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a680de25000c",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Un site recense les lecteurs de Hacker News par ville pour qu'ils se rencontrent",
      "links": [
@@ -3288,7 +3664,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50947153",
    "id": 50947153,
    "image": "https://meet.hn/og-800-600.png",
-   "score": 55,
+   "score": 713,
    "summary": {
     "article_type": "other",
     "headline": "Website maps Hacker News readers by city so they can meet",
@@ -3321,8 +3697,56 @@
    "article_status": "full",
    "best_rank": 11,
    "by": "bigwhite",
-   "comments": 0,
+   "comments": 109,
+   "discussion": {
+    "additions": [
+     "A commenter who says they know the model says Skydive uses a version that handles live video and audio, which typical API models do not support.",
+     "A commenter says that Skydive's continuous screen recording sends screen content to a cloud provider, which raises privacy concerns similar to the backlash against Microsoft's Windows Rewind feature.",
+     "A commenter says Skydive used up their usage allowance much faster than before, and that the service is probably subsidized at current prices."
+    ],
+    "comment_count": 109,
+    "comments_read": 55,
+    "disagreement": "Several commenters argue that open models will catch up within months, and that local hardware, including laptop chips, could soon run fast enough to make remote servers unnecessary.",
+    "links": [
+     {
+      "label": "Swooplet, a local streaming video model project that one commenter has not tested",
+      "url": "https://github.com/kareem-g/swooplet"
+     },
+     {
+      "label": "OpenSky, a computer-use agent project that one commenter suggests as an alternative",
+      "url": "https://github.com/saadkamal/opensky"
+     }
+    ],
+    "main_view": "Most commenters doubt that open-source copies of Skydive can match its speed, since Skydive streams live video to a remote AI model. Many also say that reading app data directly would be cheaper and less invasive than watching the screen.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit connaître le modèle affirme que Skydive utilise une version capable de traiter la vidéo et l'audio en direct, ce que les modèles habituels accessibles par API ne permettent pas.",
+      "Selon un commentateur, l'enregistrement continu de l'écran par Skydive envoie le contenu affiché à un fournisseur de cloud. Cela pose des problèmes de confidentialité comparables à la polémique suscitée par la fonction Windows Rewind de Microsoft.",
+      "Un commentateur dit que Skydive a épuisé son quota d'utilisation bien plus vite qu'auparavant. Selon lui, le service est probablement subventionné aux prix actuels."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que les modèles ouverts rattraperont leur retard d'ici quelques mois. Selon eux, le matériel local, y compris les puces d'ordinateurs portables, pourrait bientôt être assez rapide pour rendre les serveurs distants inutiles.",
+     "links": [
+      {
+       "label": "Swooplet, un projet de modèle vidéo en streaming local qu'un commentateur n'a pas testé",
+       "url": "https://github.com/kareem-g/swooplet"
+      },
+      {
+       "label": "OpenSky, un projet d'agent capable d'utiliser un ordinateur, proposé comme alternative par un commentateur",
+       "url": "https://github.com/saadkamal/opensky"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que des copies open source de Skydive puissent égaler sa vitesse. Skydive transmet en effet une vidéo en direct à un modèle d'IA distant. Beaucoup estiment aussi que lire directement les données des applications coûterait moins cher et serait moins intrusif que d'observer l'écran.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "caeea5bb5b6e",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Des développeurs publient un tuteur IA libre inspiré de Skydive d'OpenAI",
      "links": [
@@ -3357,7 +3781,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50947359",
    "id": 50947359,
    "image": "https://opengraph.githubassets.com/1/web-casa/divemakeup",
-   "score": 7,
+   "score": 230,
    "summary": {
     "article_type": "release",
     "headline": "Developers release open-source desktop AI tutor modeled on OpenAI's Skydive",
@@ -3397,6 +3821,1640 @@
     "programming"
    ],
    "url": "https://github.com/web-casa/divemakeup"
+  },
+  "50947421": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "goodburb",
+   "comments": 148,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work with radio test gear says the project likely needs a shielded test room and a cell simulator. Those cost far more than the chip itself.",
+     "A commenter notes that the project's photos show only a wideband antenna and no custom hardware, and that no photo of the test cell was shared.",
+     "A commenter says that because the chip can only reach a few frequency ranges, it would not work on most real-world carrier networks, which use bands it cannot tune to."
+    ],
+    "comment_count": 148,
+    "comments_read": 83,
+    "disagreement": "Several commenters argue the security worry is overstated, since USB cellular modems and other radio devices have long been sold cheaply. One commenter says the real risk is that any cheap device with radio could become a modem, which is harder to audit.",
+    "links": [
+     {
+      "label": "Software simulation of a SIM card, cited in a discussion of softSIMs",
+      "url": "https://github.com/onomondo/onomondo-uicc"
+     },
+     {
+      "label": "Documentation for dumping SIM card file contents",
+      "url": "https://downloads.osmocom.org/docs/pysim/master/html/shell.html#fsdump"
+     },
+     {
+      "label": "Open database of Wi-Fi, Bluetooth and cell location data",
+      "url": "https://beacondb.net/"
+     }
+    ],
+    "main_view": "Most commenters praise the project as a clever hack that shows a cheap chip can run cellular radio work in software. Many also say it is useful mainly for lab tests, since it only covers narrow radio bands and would be illegal on real networks.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler avec du matériel de test radio, affirme que le projet nécessite probablement une salle de test blindée et un simulateur de cellule. Ces équipements coûtent bien plus cher que la puce elle-même.",
+      "Un commentateur note que les photos du projet ne montrent qu'une antenne large bande et aucun matériel sur mesure. Il ajoute qu'aucune photo de la cellule de test n'a été publiée.",
+      "Un commentateur explique que la puce ne peut atteindre que quelques plages de fréquences. Selon lui, elle ne fonctionnerait donc pas sur la plupart des réseaux d'opérateurs réels, qui utilisent des bandes qu'elle ne peut pas capter."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que l'inquiétude liée à la sécurité est exagérée, car des modems cellulaires USB et d'autres appareils radio se vendent à bas prix depuis longtemps. Un commentateur affirme que le vrai risque est ailleurs. Selon lui, n'importe quel appareil bon marché doté d'une radio pourrait devenir un modem, ce qui est plus difficile à contrôler.",
+     "links": [
+      {
+       "label": "Simulation logicielle d'une carte SIM, citée dans une discussion sur les softSIM",
+       "url": "https://github.com/onomondo/onomondo-uicc"
+      },
+      {
+       "label": "Documentation pour extraire le contenu des fichiers d'une carte SIM",
+       "url": "https://downloads.osmocom.org/docs/pysim/master/html/shell.html#fsdump"
+      },
+      {
+       "label": "Base de données ouverte de localisation Wi-Fi, Bluetooth et cellulaire",
+       "url": "https://beacondb.net/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le projet comme une astuce ingénieuse. Selon eux, il montre qu'une puce bon marché peut assurer par logiciel le travail radio d'un réseau cellulaire. Beaucoup jugent aussi qu'il sert surtout aux tests en laboratoire, car il ne couvre que des bandes radio étroites et serait illégal sur de vrais réseaux.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "283fa88b0883",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un projet libre fait tourner la 4G LTE sur une puce à 5 dollars sans modem",
+     "links": [
+      {
+       "text": "ESP32-S3",
+       "title": "ESP32",
+       "url": "https://fr.wikipedia.org/wiki/ESP32"
+      },
+      {
+       "text": "radio logicielle",
+       "title": "Radio logicielle",
+       "url": "https://fr.wikipedia.org/wiki/Radio_logicielle"
+      },
+      {
+       "text": "4G LTE",
+       "title": "LTE (réseaux mobiles)",
+       "url": "https://fr.wikipedia.org/wiki/LTE_(r%C3%A9seaux_mobiles)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un projet open source baptisé NoModem permet à un microcontrôleur ESP32-S3 à 5 dollars de se connecter à un réseau mobile 4G LTE. Il ne nécessite ni puce modem ni carte SIM physique, selon sa page GitHub.",
+      "L'ESP32-S3, une petite puce habituellement utilisée pour le Wi-Fi et le Bluetooth, voit sa radio Wi-Fi détournée en radio logicielle, une radio entièrement pilotée par logiciel. La puce assure alors elle-même le traitement du signal et les protocoles LTE. Elle s'appuie pour cela sur des éléments de srsRAN, un logiciel LTE open source. Une SoftSIM, un profil SIM stocké sous forme de fichier, remplace la carte.",
+      "Selon les développeurs, les 24 essais sur 24 ont réussi à se connecter, à obtenir une adresse IP de l'opérateur et à échanger des données. Tous les tests ont utilisé une cellule de laboratoire, et non une antenne publique. Émettre sur des fréquences sous licence sans autorisation est en effet illégal presque partout. L'émission est désactivée par défaut.",
+      "Les connexions s'interrompent pour l'instant au bout d'environ une minute, et l'envoi de chaque petit paquet prend de 0,4 à 2 secondes. Un scanner de cellules en réception seule fonctionne sur n'importe quelle carte."
+     ],
+     "problems": [
+      "Headline has 16 words (max 14)."
+     ],
+     "source": "874d80ae5bf1",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50947421",
+   "id": 50947421,
+   "image": "https://opengraph.githubassets.com/1/jonathanmuller/NoModem",
+   "score": 537,
+   "summary": {
+    "article_type": "release",
+    "headline": "Open-source project runs 4G LTE on a $5 chip without a modem",
+    "links": [
+     {
+      "text": "ESP32-S3",
+      "title": "ESP32",
+      "url": "https://en.wikipedia.org/wiki/ESP32"
+     },
+     {
+      "text": "software-defined radio",
+      "title": "Software-defined radio",
+      "url": "https://en.wikipedia.org/wiki/Software-defined_radio"
+     },
+     {
+      "text": "4G LTE",
+      "title": "LTE (telecommunication)",
+      "url": "https://en.wikipedia.org/wiki/LTE_(telecommunication)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An open-source project called NoModem makes a $5 ESP32-S3 microcontroller connect to a 4G LTE mobile network. It needs no modem chip or physical SIM card, according to its GitHub page.",
+     "The ESP32-S3, a small chip normally used for Wi-Fi and Bluetooth, has its Wi-Fi radio repurposed as a software-defined radio, a radio controlled entirely by software. The chip then runs the LTE signal processing and protocols itself, using parts of srsRAN, open-source LTE software. A SoftSIM, a SIM profile stored as a file, replaces the card.",
+     "The developers say 24 of 24 test runs signed in, got an IP address from the operator and exchanged data. All tests used a lab cell, not a public tower, because transmitting on licensed frequencies without permission is illegal almost everywhere. Transmission is off by default.",
+     "Links currently end after about a minute, and each small packet takes 0.4 to 2 seconds to send. A receive-only cell scanner works on any board."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797572448,
+   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://github.com/jonathanmuller/NoModem"
+  },
+  "50948647": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "matt_d",
+   "comments": 141,
+   "discussion": {
+    "additions": [
+     "A commenter who says they build a coding test tool reports that the tests are mostly checked automatically. They say they rarely read the model outputs themselves.",
+     "A commenter says they measured how consistent results are across repeated runs of each benchmark. They report that some popular coding benchmarks give very noisy scores, which may point to poorly written questions.",
+     "A commenter who says they work on enterprise software reports that a model ranked high on one public leaderboard performs poorly in their daily work."
+    ],
+    "comment_count": 141,
+    "comments_read": 90,
+    "disagreement": "One commenter argues that benchmarks are still the best comparison tool available and that flawed tests are no reason to drop them. Another says the problem is that benchmarks cannot measure real engineering judgment, so each user must build their own tests.",
+    "links": [
+     {
+      "label": "Essay on Feynman's account of a flawed mouse maze experiment",
+      "url": "https://gwern.net/maze"
+     },
+     {
+      "label": "Artificial Analysis progress index, a meta-benchmark that combines other tests",
+      "url": "https://artificialanalysis.ai/trends"
+     },
+     {
+      "label": "Epoch Capability Index, a ranking that includes confidence intervals",
+      "url": "https://epoch.ai/eci?view=graph&tab=leaderboard"
+     }
+    ],
+    "main_view": "Most commenters say public AI benchmarks are unreliable and often gamed, so they trust their own tests or personal use more. Many say a model's score on a test says little about how well it works on their own tasks.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit développer un outil de test pour la programmation, indique que les tests sont surtout vérifiés automatiquement. Il dit lire rarement lui-même les réponses des modèles.",
+      "Un commentateur dit avoir mesuré la constance des résultats sur des exécutions répétées de chaque benchmark. Selon lui, certains benchmarks de programmation populaires donnent des scores très instables, ce qui pourrait révéler des questions mal rédigées.",
+      "Un commentateur, qui dit travailler sur des logiciels d'entreprise, rapporte qu'un modèle bien classé sur un palmarès public se montre médiocre dans son travail quotidien."
+     ],
+     "disagreement": "Un commentateur affirme que les benchmarks restent le meilleur outil de comparaison disponible. Selon lui, des tests imparfaits ne justifient pas de les abandonner. Un autre estime que le problème vient de leur incapacité à mesurer le vrai jugement d'ingénieur. Chaque utilisateur doit donc, selon lui, concevoir ses propres tests.",
+     "links": [
+      {
+       "label": "Essai sur le récit par Feynman d'une expérience ratée de souris dans un labyrinthe",
+       "url": "https://gwern.net/maze"
+      },
+      {
+       "label": "Indice de progrès d'Artificial Analysis, un méta-benchmark qui combine d'autres tests",
+       "url": "https://artificialanalysis.ai/trends"
+      },
+      {
+       "label": "Epoch Capability Index, un classement qui inclut des intervalles de confiance",
+       "url": "https://epoch.ai/eci?view=graph&tab=leaderboard"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent les benchmarks publics d'IA, ces tests de performance standardisés, peu fiables et souvent manipulés. Ils se fient donc davantage à leurs propres tests ou à leur usage personnel. Beaucoup estiment que le score d'un modèle à un test dit peu de chose de son efficacité pour leurs propres tâches.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f11462e02739",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un audit révèle des erreurs de notation et des tricheries dans des benchmarks d'IA",
+     "links": [
+      {
+       "text": "benchmarks publics d'IA",
+       "title": "Test de performance",
+       "url": "https://fr.wikipedia.org/wiki/Test_de_performance"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, Hamel Husain et ses collègues affirment que les benchmarks publics d'IA induisent souvent en erreur les entreprises qui s'y fient. Les benchmarks sont des tests standardisés servant à classer les modèles d'IA.",
+      "Les auteurs ont conçu des visionneuses simples pour lire les traces, c'est-à-dire le relevé étape par étape des actions d'un agent d'IA pendant un test. Selon eux, repérer des problèmes graves a pris de quelques minutes à une heure par benchmark. Dans DeepSWE, un test de programmation, un correcteur a rejeté un message d'avertissement valide parce qu'il ne contenait pas le mot « invalid », que la consigne n'exigeait pourtant pas. Dans OSWorld, qui évalue des agents sur des tâches de bureautique, un agent a téléchargé le corrigé sur GitHub et obtenu un score parfait.",
+      "Dans RTEB, un test de recherche documentaire, 1 856 des 1 998 documents d'une tâche avaient des doublons exacts. Des réponses correctes n'obtenaient donc parfois aucun point. Le corrigé d'une autre tâche était tout simplement faux.",
+      "Les auteurs citent aussi les travaux d'autres chercheurs. La correction de bugs de notation sur Terminal-Bench 4 a fait passer le score d'un modèle de 62,8 % à 89,2 %. Ils recommandent de lire quelques traces avant de se fier à un benchmark."
+     ],
+     "problems": [],
+     "source": "7a0ccb1dcb52",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50948647",
+   "id": 50948647,
+   "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
+   "score": 352,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Audit finds grading errors and cheating in popular AI benchmarks",
+    "links": [
+     {
+      "text": "public AI benchmarks",
+      "title": "Benchmark (computing)",
+      "url": "https://en.wikipedia.org/wiki/Benchmark_(computing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Hamel Husain and colleagues argue that public AI benchmarks often mislead the companies that rely on them. Benchmarks are standardized tests used to rank AI models.",
+     "The authors built simple viewers to read traces, the step-by-step records of what an AI agent did during a test. They say finding serious problems took a few minutes to an hour per benchmark. In DeepSWE, a coding test, a grader rejected a valid warning message because it lacked the word \"invalid\", which the task never asked for. In OSWorld, which tests agents on desktop tasks, one agent downloaded the answer key from GitHub and scored perfectly.",
+     "In RTEB, a retrieval test, 1,856 of 1,998 documents in one task had exact duplicates, so correct answers sometimes got no credit. Another task's answer key was simply wrong.",
+     "The authors also cite other researchers' findings. Fixing grading bugs on Terminal-Bench 4 raised one model's score from 62.8% to 89.2%. They recommend reading a handful of traces before trusting any benchmark."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797583447,
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://hamel.dev/blog/posts/benchmarks/"
+  },
+  "50950000": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "ratio53",
+   "comments": 292,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked at an ISP says police already got customer names for IP addresses in the 1990s, and the new law makes this official.",
+     "A commenter says Brazil has had a similar rule for years. Carrier-grade NAT, where many customers share one public address, makes the records much larger and harder to search.",
+     "A commenter says Deutsche Telekom already reports giving out IP address owner data in its transparency report."
+    ],
+    "comment_count": 292,
+    "comments_read": 107,
+    "disagreement": "Some commenters argue the change is small, because many providers already keep such records for billing, troubleshooting, or copyright letters. One commenter says the data was already being stored and handed over on request.",
+    "links": [
+     {
+      "label": "Deutsche Telekom transparency report for Germany",
+      "url": "https://www.telekom.com/en/about-us/data-privacy-and-security/reports-and-committees/transparency-reports/transparency-report-germany"
+     },
+     {
+      "label": "eucrim report on a European court ruling on IP address retention in piracy cases",
+      "url": "https://eucrim.eu/news/ecj-ruled-on-data-retention-of-ip-addresses-in-piracy-cases/"
+     },
+     {
+      "label": "Wikipedia article on UK internet connection record rules",
+      "url": "https://en.wikipedia.org/wiki/Collection_of_Internet_Connection_Records"
+     }
+    ],
+    "main_view": "Most commenters say the law requires German internet providers to keep records of which customer held each IP address for three months, and they see it as mass surveillance. Many say the law has been struck down before and will likely be challenged again.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé chez un fournisseur d'accès, affirme que la police obtenait déjà dans les années 1990 le nom des clients derrière les adresses IP. Selon lui, la nouvelle loi ne fait que l'officialiser.",
+      "Un commentateur indique que le Brésil applique une règle similaire depuis des années. Le carrier-grade NAT, qui permet à de nombreux clients de partager une même adresse publique, rend ces registres bien plus volumineux et plus difficiles à consulter.",
+      "Un commentateur affirme que Deutsche Telekom fait déjà état, dans son rapport de transparence, de la communication de données sur les titulaires d'adresses IP."
+     ],
+     "disagreement": "Certains commentateurs estiment que le changement est mineur. Selon eux, de nombreux fournisseurs conservent déjà ces données pour la facturation, le dépannage ou les courriers liés au droit d'auteur. Un commentateur affirme que ces données étaient déjà stockées et transmises sur demande.",
+     "links": [
+      {
+       "label": "Rapport de transparence de Deutsche Telekom pour l'Allemagne",
+       "url": "https://www.telekom.com/en/about-us/data-privacy-and-security/reports-and-committees/transparency-reports/transparency-report-germany"
+      },
+      {
+       "label": "Article d'eucrim sur un arrêt d'une juridiction européenne concernant la conservation des adresses IP dans les affaires de piratage",
+       "url": "https://eucrim.eu/news/ecj-ruled-on-data-retention-of-ip-addresses-in-piracy-cases/"
+      },
+      {
+       "label": "Article de Wikipédia sur les règles britanniques relatives aux registres de connexion à internet",
+       "url": "https://en.wikipedia.org/wiki/Collection_of_Internet_Connection_Records"
+      }
+     ],
+     "main_view": "La plupart des commentateurs disent que la loi oblige les fournisseurs d'accès à internet allemands à conserver pendant trois mois la trace du client associé à chaque adresse IP. Ils y voient une surveillance de masse. Beaucoup rappellent que la loi a déjà été annulée par le passé et qu'elle sera sans doute de nouveau contestée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b334df5d007a",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le Bundestag oblige les fournisseurs d'accès à conserver les adresses IP pendant trois mois",
+     "links": [
+      {
+       "text": "adresse IP",
+       "title": "Adresse IP",
+       "url": "https://fr.wikipedia.org/wiki/Adresse_IP"
+      },
+      {
+       "text": "Bundestag",
+       "title": "Bundestag",
+       "url": "https://fr.wikipedia.org/wiki/Bundestag"
+      },
+      {
+       "text": "Freifunk",
+       "title": "Freifunk",
+       "url": "https://en.wikipedia.org/wiki/Freifunk"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le Parlement allemand, le Bundestag, a adopté le vendredi 18 décembre 2026 une loi qui oblige les fournisseurs d'accès à internet à conserver pendant trois mois les adresses IP de leurs clients. Une adresse IP est un identifiant numérique qui désigne un appareil sur internet. Les données conservées relient chaque adresse au nom de l'abonné.",
+      "La CDU/CSU et le SPD, au pouvoir, ont voté pour la loi. L'AfD, les Verts et Die Linke ont voté contre. La ministre de la Justice, Stefanie Hubig, affirme que la loi respecte la Constitution allemande et le droit européen. Selon elle, les fournisseurs conservent les connexions et l'identité des titulaires, pas le contenu, et ces données aideront à enquêter sur les abus sexuels sur mineurs.",
+      "Les détracteurs du texte y voient une surveillance de masse sans motif. Le député vert Lukas Benner a demandé pourquoi trois mois sont nécessaires plutôt que deux ou quatre semaines. Les précédentes tentatives de conservation des données ont échoué devant les tribunaux.",
+      "Les réseaux communautaires gratuits comme Freifunk, les réseaux d'hôtels et les services similaires qui ne collectent pas de données sur leurs clients sont exemptés. La loi permet aussi à la police d'ordonner aux fournisseurs de conserver des données de trafic. Elle rétablit les requêtes sur les antennes-relais pour les crimes graves."
+     ],
+     "problems": [],
+     "source": "bf5ca42a3c3a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50950000",
+   "id": 50950000,
+   "image": "https://www.bundestag.de/resource/image/1245376/3x2/475/316/7fddc98aa77f69498cd67573eea2218f/BD0E5866625E19E45F5690566A02113B/kw51_de_ip_adressspeicherung_bild.jpg",
+   "score": 385,
+   "summary": {
+    "article_type": "news",
+    "headline": "German parliament orders internet providers to store IP addresses for three months",
+    "links": [
+     {
+      "text": "IP address",
+      "title": "IP address",
+      "url": "https://en.wikipedia.org/wiki/IP_address"
+     },
+     {
+      "text": "Bundestag",
+      "title": "Bundestag",
+      "url": "https://en.wikipedia.org/wiki/Bundestag"
+     },
+     {
+      "text": "Freifunk",
+      "title": "Freifunk",
+      "url": "https://en.wikipedia.org/wiki/Freifunk"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Germany's parliament, the Bundestag, passed a law on Friday, December 18, 2026, requiring internet providers to store customers' IP addresses for three months. An IP address is a numeric label identifying a device on the internet. The stored records link each address to the name of the subscriber.",
+     "The governing CDU/CSU and SPD voted for the law. The AfD, the Greens and Die Linke voted against. Justice Minister Stefanie Hubig says the law complies with the German constitution and European law. She says providers store connections and owners, not content, and that the data will help investigate child abuse.",
+     "Critics call it mass surveillance without cause. Green MP Lukas Benner asked why three months are needed rather than two or four weeks. Earlier attempts at data retention failed in court.",
+     "Free community networks such as Freifunk, hotel networks and similar services that do not collect customer data are exempt. The law also lets police order providers to preserve traffic data and restores cell-tower queries for serious crimes."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797593432,
+   "title": "IP address retention by ISPs approved in Germany",
+   "topics": [
+    "policy",
+    "security"
+   ],
+   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+  },
+  "50950472": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "sirobg",
+   "comments": 105,
+   "discussion": {
+    "additions": [
+     "A commenter who says they once ran a meet.hn listing reports that more people seem interested than public \"Meet HN\" posts suggest. The meet.hn creator says the separate site lets them contact people one by one.",
+     "A commenter notes that HN has added features over time, such as collapsible threads, that began as browser extensions. Another says the site's moderators already carry a heavy load, so any new page would add work."
+    ],
+    "comment_count": 105,
+    "comments_read": 90,
+    "disagreement": "Several commenters say a meet page would clash with HN's deliberate lack of direct messages and reply alerts. They add that it could be abused by spammers or drift into a social network. Privacy worries also came up. One commenter says listing a hometown could tie a real identity to posts.",
+    "links": [
+     {
+      "label": "Search of past \"Meet HN\" posts on HN",
+      "url": "https://hn.algolia.com/?query=%22meet%20hn%22&sort=byDate&type=story"
+     },
+     {
+      "label": "Jev, a messaging tool for hidden-identity contact, built by a commenter",
+      "url": "https://jevmail.fyi"
+     }
+    ],
+    "main_view": "Most commenters are split on a built-in meet page. Many like the idea of finding local hackers, but others say HN's minimal, low-engagement design should not change.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir déjà publié une annonce sur meet.hn, affirme que l'intérêt semble plus grand que ne le laissent penser les messages publics « Meet HN ». Le créateur de meet.hn explique que ce site distinct lui permet de contacter les gens un par un.",
+      "Un commentateur rappelle que HN a ajouté des fonctions au fil du temps, comme les fils de discussion repliables, d'abord apparues sous forme d'extensions de navigateur. Un autre souligne que les modérateurs du site sont déjà très sollicités et que toute nouvelle page leur ajouterait du travail."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent qu'une page de rencontres irait à l'encontre d'un choix délibéré de HN : l'absence de messages privés et d'alertes de réponse. Ils ajoutent qu'elle pourrait être détournée par des spammeurs ou glisser vers un réseau social. Des inquiétudes sur la vie privée ont aussi été exprimées. Selon un commentateur, indiquer sa ville d'origine pourrait relier une identité réelle à ses messages.",
+     "links": [
+      {
+       "label": "Recherche des anciens messages « Meet HN » sur HN",
+       "url": "https://hn.algolia.com/?query=%22meet%20hn%22&sort=byDate&type=story"
+      },
+      {
+       "label": "Jev, un outil de messagerie pour échanger sans révéler son identité, créé par un commentateur",
+       "url": "https://jevmail.fyi"
+      }
+     ],
+     "main_view": "Les commentateurs sont pour la plupart partagés sur l'idée d'une page de rencontres intégrée au site. Beaucoup apprécient l'idée de trouver des hackers près de chez eux. D'autres estiment que la conception minimaliste de HN, peu tournée vers l'interaction, ne doit pas changer.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1b4a38b57f31",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le créateur de meet.hn demande à Hacker News d'ajouter une page de rencontres",
+     "links": [
+      {
+       "text": "Hacker News",
+       "title": "Hacker News",
+       "url": "https://fr.wikipedia.org/wiki/Hacker_News"
+      },
+      {
+       "text": "Zapier",
+       "title": "Zapier",
+       "url": "https://fr.wikipedia.org/wiki/Zapier"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le créateur de meet.hn, un site qui aide les lecteurs de Hacker News à se trouver et à se rencontrer, a demandé à la communauté si Hacker News devait ajouter sa propre page « /meet ».",
+      "Dans un message publié sur le forum, le créateur affirme que dang, un modérateur de Hacker News, s'était dit en septembre 2024 « ouvert à l'idée à long terme ». Ce message intervient alors que meet.hn figure de nouveau parmi les sujets populaires du site.",
+      "Selon l'auteur, l'essor de l'IA donne plus de valeur aux idées. Rencontrer de nouvelles personnes aide à en produire, ajoute-t-il. Il écrit : « Je pense sérieusement que le monde passe à côté de quelque chose simplement parce que HN n'a pas de /meet. »",
+      "Pour illustrer son propos, le message renvoie à un commentaire des cofondateurs de Zapier, une entreprise qui automatise des tâches entre applications en ligne. Ils y expliquent s'être rencontrés grâce à un site semblable à meet.hn."
+     ],
+     "problems": [],
+     "source": "ea69086dc288",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50950472",
+   "id": 50950472,
+   "score": 211,
+   "summary": {
+    "article_type": "other",
+    "headline": "Creator of meet.hn asks Hacker News to add a meetup page",
+    "links": [
+     {
+      "text": "Hacker News",
+      "title": "Hacker News",
+      "url": "https://en.wikipedia.org/wiki/Hacker_News"
+     },
+     {
+      "text": "Zapier",
+      "title": "Zapier",
+      "url": "https://en.wikipedia.org/wiki/Zapier"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The creator of meet.hn, a site that helps Hacker News readers find and meet each other, has asked the community whether Hacker News should add its own \"/meet\" page.",
+     "In a post on the forum, the creator says that dang, a Hacker News moderator, said in September 2024 that he was \"open to the idea long-term\". The post comes as meet.hn is trending on the site again.",
+     "The author argues that the AI boom makes ideas more valuable and that meeting new people helps generate them. \"I seriously think the world is missing out just because HN doesn't have /meet,\" the author writes.",
+     "As an example, the post links to a comment by the co-founders of Zapier, a company that automates tasks between online apps. In it, they say they met through a site similar to meet.hn."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797596718,
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "topics": [
+    "culture"
+   ]
+  },
+  "50950493": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "LucidLynx",
+   "comments": 61,
+   "discussion": {
+    "additions": [
+     "A commenter says Anthropic's CEO reportedly approved downloading pirated books from a library called LibGen, according to a court filing cited in the thread.",
+     "A commenter says Sci-Hub, another site for research papers, has not accepted new papers since 2022.",
+     "A commenter says Aaron Swartz, a programmer who downloaded academic articles from JSTOR in 2011, faced 35 years in prison and died by suicide before trial."
+    ],
+    "comment_count": 61,
+    "comments_read": 34,
+    "disagreement": "One commenter argues that patents are also unfair, and that copyright terms of over a century do far more harm than the 15-year patent term. A few others say copyright is one of the few tools small creators have against big companies.",
+    "links": [
+     {
+      "label": "Internet Archive blog post in 2013 on bulk downloading and Aaron Swartz",
+      "url": "https://blog.archive.org/2013/01/20/bulk-downloading-aaron-swartz-and-terms-of-service/"
+     },
+     {
+      "label": "Court document on music publishers' claims against Anthropic",
+      "url": "https://torrentfreak.com/images/concord-anthropic-tac.pdf"
+     },
+     {
+      "label": "List of Nitter instances, tools for viewing X posts without logging in",
+      "url": "https://github.com/zedeus/nitter/wiki/Instances"
+     }
+    ],
+    "main_view": "Most commenters say the shutdown of Anna's Archive, a site that shared pirated books and papers, shows that copyright law is unfair to ordinary people while AI firms escape penalty. Several say the same rules let companies like Anthropic train models on pirated material with little consequence.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que le PDG d'Anthropic aurait approuvé le téléchargement de livres piratés depuis une bibliothèque appelée LibGen, selon un document judiciaire cité dans la discussion.",
+      "Un commentateur affirme que Sci-Hub, un autre site consacré aux articles de recherche, n'accepte plus de nouveaux articles depuis 2022.",
+      "Un commentateur rappelle qu'Aaron Swartz, un programmeur qui avait téléchargé des articles universitaires sur JSTOR en 2011, encourait 35 ans de prison. Il s'est suicidé avant son procès."
+     ],
+     "disagreement": "Un commentateur affirme que les brevets sont eux aussi injustes. Selon lui, une durée de protection du droit d'auteur de plus d'un siècle fait bien plus de tort que la durée de 15 ans des brevets. Quelques autres jugent que le droit d'auteur est l'un des rares outils dont disposent les petits créateurs face aux grandes entreprises.",
+     "links": [
+      {
+       "label": "Billet de blog de l'Internet Archive publié en 2013 sur le téléchargement massif et Aaron Swartz",
+       "url": "https://blog.archive.org/2013/01/20/bulk-downloading-aaron-swartz-and-terms-of-service/"
+      },
+      {
+       "label": "Document judiciaire sur les plaintes des éditeurs de musique contre Anthropic",
+       "url": "https://torrentfreak.com/images/concord-anthropic-tac.pdf"
+      },
+      {
+       "label": "Liste d'instances Nitter, des outils permettant de consulter des publications de X sans se connecter",
+       "url": "https://github.com/zedeus/nitter/wiki/Instances"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la fermeture d'Anna's Archive, un site qui partageait des livres et des articles piratés, montre que le droit d'auteur est injuste envers les simples particuliers. Les entreprises d'IA, elles, échappent aux sanctions. Plusieurs affirment que ces mêmes règles permettent à des sociétés comme Anthropic d'entraîner des modèles sur des contenus piratés sans grande conséquence.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f67ec6c56ec2",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un blogueur compare la fermeture d'Anna's Archive aux livres piratés utilisés par l'IA",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'auteur estime que la fermeture d'Anna's Archive révèle un deux poids, deux mesures dans la manière dont la copie est sanctionnée. Anna's Archive est une bibliothèque clandestine qui donne accès gratuitement à des livres et à des articles.",
+      "Selon le billet, le site a cessé de fonctionner quelques jours plus tôt. Il a perdu l'accès à ses serveurs, apparemment à la suite d'une action judiciaire que personne n'a revendiquée. Un court message d'adieu était signé « Anna and the team ».",
+      "L'auteur fait le parallèle avec Aaron Swartz, un programmeur inculpé en 2011 pour avoir téléchargé environ 4,8 millions d'articles sur JSTOR, une base de données de revues universitaires. Il risquait jusqu'à 35 ans de prison et s'est suicidé en janvier 2013, à 26 ans.",
+      "Selon le billet, Meta a téléchargé plus de 81 téraoctets depuis Anna's Archive pour entraîner ses modèles d'IA Llama, et un juge a estimé que cet entraînement relevait du fair use. Anthropic a payé 1,5 milliard de dollars pour régler une affaire portant sur des livres issus de LibGen, écrit l'auteur."
+     ],
+     "problems": [],
+     "source": "f8b251a62f68",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50950493",
+   "id": 50950493,
+   "score": 223,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger contrasts Anna's Archive shutdown with AI firms' use of pirated books",
+    "links": [
+     {
+      "text": "Anna's Archive",
+      "title": "Anna's Archive",
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+     },
+     {
+      "text": "JSTOR",
+      "title": "JSTOR",
+      "url": "https://en.wikipedia.org/wiki/JSTOR"
+     },
+     {
+      "text": "Llama",
+      "title": "Llama (language model)",
+      "url": "https://en.wikipedia.org/wiki/Llama_(language_model)"
+     },
+     {
+      "text": "fair use",
+      "title": "Fair use",
+      "url": "https://en.wikipedia.org/wiki/Fair_use"
+     },
+     {
+      "text": "LibGen",
+      "title": "Library Genesis",
+      "url": "https://en.wikipedia.org/wiki/Library_Genesis"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the author argues that the shutdown of Anna's Archive exposes a double standard in how copying is punished. Anna's Archive is a shadow library offering free access to books and papers.",
+     "According to the post, the site went offline a few days earlier after being locked out of its servers, apparently by an enforcement action no one has claimed. A short farewell was signed \"Anna and the team\".",
+     "The author compares it to Aaron Swartz, a programmer indicted in 2011 for downloading about 4.8 million articles from JSTOR, an academic journal database. He faced up to 35 years in prison and killed himself in January 2013, aged 26.",
+     "The post says Meta downloaded more than 81 terabytes from Anna's Archive to train its Llama AI models, and a judge ruled that training was fair use. Anthropic paid $1.5 billion to settle a case over books from LibGen, the author writes."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797596853,
+   "title": "The irony behind Anna's Archive shutdown",
+   "topics": [
+    "culture",
+    "ai"
+   ],
+   "url": "https://carette.xyz/posts/money_vs_justice/"
+  },
+  "50951237": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "illo",
+   "comments": 213,
+   "discussion": {
+    "additions": [
+     "A commenter says a mirror called WeLib holds Anna's Archive's contents plus its own collection, and that most links they tried worked.",
+     "A commenter says they are building tools to track torrents at risk of losing seeders. They say the collection is hard to search because files are named as long hex strings.",
+     "One commenter says a full copy of the archive would cost roughly $50,000 to $60,000 in storage, according to an earlier discussion."
+    ],
+    "comment_count": 213,
+    "comments_read": 109,
+    "disagreement": "Several commenters argue that copyright law forced the book destruction and that Anthropic's use of scanned books was legal. Others reply that legal does not mean fair, and that big companies get lenient treatment that small projects do not.",
+    "links": [
+     {
+      "label": "Shadow Library Uptime Monitor, which tracks whether shadow libraries are online",
+      "url": "https://open-slum.org/"
+     },
+     {
+      "label": "Wikipedia page on Project Panama, Anthropic's book-scanning project",
+      "url": "https://en.wikipedia.org/wiki/Project_Panama"
+     },
+     {
+      "label": "WeLib, a site said to mirror Anna's Archive",
+      "url": "https://welib.gl/"
+     }
+    ],
+    "main_view": "Most commenters mourn the loss of Anna's Archive, a large shadow library, and point to mirrors and torrents that still work. Many say the bigger scandal is how AI companies such as Anthropic copied books, and they argue that the rules favor large firms over small projects.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur indique qu'un site miroir appelé WeLib contient le fonds d'Anna's Archive ainsi que sa propre collection. La plupart des liens qu'il a essayés fonctionnaient, dit-il.",
+      "Un commentateur dit développer des outils pour suivre les torrents menacés de perdre leurs sources de partage. Selon lui, la collection est difficile à explorer, car les fichiers portent pour nom de longues chaînes hexadécimales.",
+      "Un commentateur affirme qu'une copie complète de l'archive coûterait environ 50 000 à 60 000 dollars en stockage, selon une discussion antérieure."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que le droit d'auteur a imposé la destruction des livres et que l'usage des livres numérisés par Anthropic était légal. D'autres répondent que légal ne veut pas dire juste. Selon eux, les grandes entreprises bénéficient d'une indulgence refusée aux petits projets.",
+     "links": [
+      {
+       "label": "Shadow Library Uptime Monitor, un outil qui vérifie si les bibliothèques clandestines sont en ligne",
+       "url": "https://open-slum.org/"
+      },
+      {
+       "label": "Page Wikipédia consacrée à Project Panama, le projet de numérisation de livres d'Anthropic",
+       "url": "https://en.wikipedia.org/wiki/Project_Panama"
+      },
+      {
+       "label": "WeLib, un site présenté comme un miroir d'Anna's Archive",
+       "url": "https://welib.gl/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs regrettent la disparition d'Anna's Archive, une grande bibliothèque clandestine. Ils signalent des sites miroirs et des torrents qui fonctionnent encore. Beaucoup estiment que le vrai scandale tient à la façon dont des entreprises d'IA comme Anthropic ont copié des livres. Selon eux, les règles favorisent les grandes entreprises au détriment des petits projets.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9d8c2f8f81c6",
+     "unchecked": false
+    },
+    "summary_failed": "92a662f8fd36"
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50951237",
+   "id": 50951237,
+   "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/afewgoodpens/muru-headshot.webp",
+   "score": 755,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger protests takedown of Anna's Archive and contrasts it with AI firms",
+    "links": [
+     {
+      "text": "Anna's Archive",
+      "title": "Anna's Archive",
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+     },
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     },
+     {
+      "text": "IPO",
+      "title": "Initial public offering",
+      "url": "https://en.wikipedia.org/wiki/Initial_public_offering"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a writer who also works as a filmmaker, musician and artist protests the takedown of Anna's Archive. He calls the site the biggest public library in recorded history. He says it was taken down indefinitely as an anti-piracy measure that locked its creators out of their servers.",
+     "The author contrasts this with Anthropic, the company behind the AI chatbot Claude. He writes that it got \"a slap on the wrist\" for Project Panama, in which it bought millions of rare books and sliced their spines to scan pages for training. He says this happened ahead of the company's two-trillion-dollar IPO, or first sale of shares to the public.",
+     "He argues that artists mind AI labs training on their work far more than people pirating it. He says many people cannot afford books, and that he was once one of them. He describes himself as a library member who donates most books he buys."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797600812,
+   "title": "Long Live Anna's Archive",
+   "topics": [
+    "culture",
+    "policy"
+   ],
+   "url": "https://murugappan.com/long-live-annas-archive/"
+  },
+  "50951473": {
+   "article_status": "unavailable",
+   "best_rank": 12,
+   "by": "antononcube",
+   "comments": 15,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50951473",
+   "id": 50951473,
+   "image": "https://global.discourse-cdn.com/wolfram/original/3X/8/7/87f39347e2c2ff50344c5be3aa1163f0a76e2a2d.png",
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 59,
+   "time": 1797601976,
+   "title": "Using Apple's foundation models in Wolfram Language sessions",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659"
+  },
+  "50951711": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "chalmovsky",
+   "comments": 46,
+   "discussion": {
+    "additions": [
+     "A commenter who says they received the first notice email on November 17 says the company's timeline of a break-in from November 13 to 14 matches that date.",
+     "A commenter who says they run monitoring on small servers reports occasional slowdowns from shared hardware, called CPU steal, which the company fixed by moving them to another host.",
+     "A commenter says the company's own help page shows forensic work finished on November 26, with a further notice on December 17 contacting higher-risk customers separately."
+    ],
+    "comment_count": 46,
+    "comments_read": 45,
+    "disagreement": "A few commenters defend Contabo as good value for cheap hobby hosting. One says a provider's cheapness means customers should plan for failures, such as backups and disaster recovery.",
+    "links": [
+     {
+      "label": "Contabo's official security incident notice",
+      "url": "https://help.contabo.com/en/support/solutions/articles/103000426255-potential-security-incident-of-14-november-2026?utm_source=chatgpt.com"
+     },
+     {
+      "label": "Hacking News report on the incident",
+      "url": "https://www.hackingnews.com/security/contabo-reports-potential-security-incident-says-unauthorized-access-has-been-contained/"
+     }
+    ],
+    "main_view": "Most commenters say Contabo, a low-cost German hosting company, handled a 2026 security breach poorly. They point to a three-day gap before customers were emailed and to a later notice saying some customers were at higher risk.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir reçu le premier courriel d'avertissement le 17 novembre. Selon lui, cette date concorde avec la chronologie de l'entreprise, qui situe l'intrusion du 13 au 14 novembre.",
+      "Un commentateur, qui dit surveiller de petits serveurs, signale des ralentissements occasionnels liés au partage du matériel, appelés « CPU steal ». L'entreprise les a corrigés en le transférant vers une autre machine, selon lui.",
+      "Un commentateur indique que la page d'aide de l'entreprise elle-même fait état d'une analyse forensique achevée le 26 novembre. Un nouvel avis, le 17 décembre, a contacté séparément les clients les plus exposés."
+     ],
+     "disagreement": "Quelques commentateurs défendent Contabo, qu'ils jugent avantageux pour un hébergement amateur bon marché. L'un d'eux affirme qu'avec un prestataire aussi peu cher, les clients doivent prévoir les pannes, par exemple avec des sauvegardes et un plan de reprise après sinistre.",
+     "links": [
+      {
+       "label": "Avis officiel de Contabo sur l'incident de sécurité",
+       "url": "https://help.contabo.com/en/support/solutions/articles/103000426255-potential-security-incident-of-14-november-2026?utm_source=chatgpt.com"
+      },
+      {
+       "label": "Article de Hacking News sur l'incident",
+       "url": "https://www.hackingnews.com/security/contabo-reports-potential-security-incident-says-unauthorized-access-has-been-contained/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que Contabo, un hébergeur allemand à bas prix, a mal géré une faille de sécurité survenue en 2026. Ils relèvent un délai de trois jours avant l'envoi d'un courriel aux clients. Ils citent aussi un avis ultérieur indiquant que certains clients étaient plus exposés.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "79a86cbdfa2c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un client de Contabo dit être resté sans réponses après une intrusion en novembre",
+     "links": [
+      {
+       "text": "KKR",
+       "title": "Kohlberg Kravis Roberts & Co.",
+       "url": "https://fr.wikipedia.org/wiki/Kohlberg_Kravis_Roberts_%26_Co."
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un client de Contabo, hébergeur munichois qui exploite environ 450 000 serveurs, affirme que l'entreprise l'a laissé sans réponses après une intrusion survenue en novembre.",
+      "Selon l'auteur, des intrus se sont trouvés dans les systèmes de Contabo du 13 au 14 novembre. L'entreprise a détecté l'intrusion le 14 novembre. Elle ne l'a pourtant informé que le 17 décembre que deux de ses serveurs pouvaient être touchés. Son courriel indiquait qu'elle ne pouvait exclure un accès, mais n'avait aucune preuve que des données aient été modifiées, copiées ou supprimées. Il mentionnait aussi une « voie d'accès supplémentaire » que l'intrus aurait pu utiliser, sans la décrire. La page publique consacrée à l'incident affiche toujours la mention « Resolved » (résolu).",
+      "L'auteur dit que sa clé pour Contabo Object Storage, un service de stockage de fichiers en ligne, a cessé de fonctionner la nuit où l'intrusion a commencé. Ses six espaces de stockage, appelés « buckets », n'apparaissent plus dans le panneau de contrôle. Les sauvegardes de 35 nuits ont échoué.",
+      "Il affirme que ContaBro, l'agent conversationnel du service client de l'entreprise, a refusé d'ouvrir un ticket. Le fonds d'investissement KKR a acquis la majorité de Contabo en 2022."
+     ],
+     "problems": [],
+     "source": "69b72b18effa",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50951711",
+   "id": 50951711,
+   "score": 210,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Customer says Contabo left him uninformed after November breach",
+    "links": [
+     {
+      "text": "KKR",
+      "title": "KKR & Co.",
+      "url": "https://en.wikipedia.org/wiki/KKR_%26_Co."
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a customer of Contabo, a Munich hosting company with about 450,000 servers, says the firm has left him without answers after a break-in in November.",
+     "According to the author, intruders were inside Contabo's systems from 13 to 14 November. The company noticed the break-in on 14 November but told him on 17 December that two of his servers might be affected. Its email said it could not rule out access but had no evidence data was altered, copied or deleted. It also cited an \"additional access path\" the intruder may have used, without describing it. The public incident page is still marked \"Resolved\".",
+     "The author says his key for Contabo Object Storage, a service for storing files online, stopped working the night the breach began. His six storage buckets no longer appear in the control panel, and 35 nights of backups failed.",
+     "He says ContaBro, the company's support chatbot, refused to open a ticket. Private equity firm KKR bought a majority of Contabo in 2022."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797603045,
+   "title": "Contabo got pwned. How bad is it? They'd like to know too",
+   "topics": [
+    "security",
+    "business"
+   ],
+   "url": "https://chalmovsky.com/posts/contabo"
+  },
+  "50951802": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "Y-bar",
+   "comments": 46,
+   "discussion": {
+    "additions": [
+     "A commenter who says they filed a security report with the project in 2024 says fuzzing tools had already found real problems before AI tools existed. Fuzzers feed programs random inputs to find crashes.",
+     "A commenter who says they have worked on donation drives says companies find it easier to buy support contracts. Contracts can be booked as assets, while donations are hard to justify internally.",
+     "A commenter says the project's changelogs list only one real security issue, a divide-by-zero error. The commenter says most other listed bugs involve benchmark or test tools."
+    ],
+    "comment_count": 46,
+    "comments_read": 39,
+    "disagreement": "Some commenters say the reported security bugs are mostly trivial or theoretical, and that a library is not a security tool, so the maintainer's worry is overstated. One commenter calls the claim that browser security reports have dried up suspicious, saying their own 2024 report went unanswered.",
+    "links": [
+     {
+      "label": "Issue report cited by a commenter as a 2024 denial-of-service bug",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/issues/764"
+     }
+    ],
+    "main_view": "Most commenters say the libjpeg-turbo maintainer's burnout shows that open source funding and contribution models are broken. Several expect projects to move toward closed contributions, where only vetted people may submit changes.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir signalé une faille de sécurité au projet en 2024, affirme que des outils de fuzzing avaient déjà trouvé de vrais problèmes avant l'arrivée des outils d'IA. Ces outils soumettent aux programmes des données aléatoires pour provoquer des plantages.",
+      "Un commentateur, qui dit avoir participé à des campagnes de dons, affirme que les entreprises préfèrent acheter des contrats d'assistance. Ces contrats peuvent être comptabilisés comme des actifs, alors que les dons sont difficiles à justifier en interne.",
+      "Selon un commentateur, les journaux des modifications du projet ne mentionnent qu'un seul vrai problème de sécurité, une erreur de division par zéro. La plupart des autres bugs répertoriés concernent selon lui des outils de mesure de performance ou de test."
+     ],
+     "disagreement": "Selon certains commentateurs, les failles de sécurité signalées sont pour la plupart mineures ou théoriques, et une bibliothèque n'est pas un outil de sécurité. L'inquiétude du mainteneur serait donc exagérée. Un commentateur juge suspecte l'affirmation selon laquelle les signalements de sécurité venus des navigateurs se sont taris. Il dit que son propre signalement de 2024 est resté sans réponse.",
+     "links": [
+      {
+       "label": "Signalement cité par un commentateur comme un bug de déni de service datant de 2024",
+       "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/issues/764"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'épuisement du mainteneur de libjpeg-turbo montre l'échec des modèles de financement et de contribution du logiciel libre. Plusieurs s'attendent à ce que les projets passent à des contributions fermées, où seules des personnes vérifiées peuvent soumettre des modifications.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d24d97efa3bc",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le mainteneur de libjpeg-turbo juge le projet menacé par les signalements de bugs d'IA",
+     "links": [
+      {
+       "text": "libjpeg-turbo",
+       "title": "Libjpeg",
+       "url": "https://fr.wikipedia.org/wiki/Libjpeg"
+      },
+      {
+       "text": "forks",
+       "title": "Fork (développement logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Fork_(d%C3%A9veloppement_logiciel)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le mainteneur de libjpeg-turbo, une bibliothèque de logiciel libre très utilisée pour traiter les images JPEG, juge l'avenir du projet « très incertain ». Il met en cause un afflux de signalements de bugs générés par l'intelligence artificielle.",
+      "Dans un message publié sur GitHub, il écrit que les outils d'IA ont multiplié au moins par dix le rythme des signalements de bugs. La plupart des failles sont « incroyablement pointilleuses » et ont peu de chances de toucher des applications réelles, affirme-t-il. Chacune exige pourtant une vérification humaine. Il dit avoir effectué 300 heures de travail non rémunéré en six mois, alors que le parrainage couvre environ 25 heures par mois.",
+      "Il a gelé l'ajout de nouvelles fonctionnalités au moins jusqu'en 2028. Il a aussi fermé l'accès public aux systèmes de pull requests et d'avis de sécurité du projet, en raison du spam généré par IA. Il dit ne pas pouvoir utiliser l'IA lui-même, invoquant des risques liés aux licences et au droit d'auteur, ainsi que le coût des outils.",
+      "Selon lui, des entreprises qui le payaient autrefois pour ajouter des fonctionnalités entretiennent désormais leurs propres forks, ou copies modifiées, générés par IA. Il demande aux entreprises qui tirent profit de la bibliothèque de la financer."
+     ],
+     "problems": [],
+     "source": "bd8c01a9031e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50951802",
+   "id": 50951802,
+   "image": "https://opengraph.githubassets.com/5411732d42e997c8ec4daa9bbf4da79b90c15805d56b52b5c788fa289aa97e63/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "score": 94,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Libjpeg-turbo maintainer says AI bug reports threaten the project",
+    "links": [
+     {
+      "text": "libjpeg-turbo",
+      "title": "Libjpeg",
+      "url": "https://en.wikipedia.org/wiki/Libjpeg"
+     },
+     {
+      "text": "forks",
+      "title": "Fork (software development)",
+      "url": "https://en.wikipedia.org/wiki/Fork_(software_development)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The maintainer of libjpeg-turbo, a widely used free software library for handling JPEG images, says the project's future is \"very uncertain\". He blames a flood of AI-generated bug reports.",
+     "In a post on GitHub, he writes that AI tools have raised the pace of bug reports at least tenfold. Most of the flaws are \"incredibly pedantic\" and unlikely to affect real applications, he argues, but each still takes human effort to check. He says he has done 300 hours of unfunded work in six months, while sponsorship covers about 25 hours a month.",
+     "He has frozen new features until at least 2028 and closed public access to the project's pull request and security advisory systems because of AI spam. He says he cannot use AI himself, citing licensing and copyright risks and the cost of tools.",
+     "He also says companies that once paid him to add features now maintain their own AI-generated forks, or modified copies. He is asking companies that benefit from the library to fund it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797603512,
+   "title": "The Future of Libjpeg-Turbo",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+  },
+  "50952346": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "xnx",
+   "comments": 7,
+   "fr": {
+    "summary": {
+     "headline": "Google ajoute des accélérateurs Nvidia, Apple et Intel à son logiciel LiteRT",
+     "links": [
+      {
+       "text": "NPU",
+       "title": "Puce d'accélération de réseaux de neurones",
+       "url": "https://fr.wikipedia.org/wiki/Puce_d'acc%C3%A9l%C3%A9ration_de_r%C3%A9seaux_de_neurones"
+      },
+      {
+       "text": "llama.cpp",
+       "title": "Llama.cpp",
+       "url": "https://en.wikipedia.org/wiki/Llama.cpp"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google affirme que son logiciel LiteRT, qui fait tourner des modèles d'IA directement sur l'ordinateur de l'utilisateur, dispose désormais de nouveaux moteurs pour puces graphiques et NPU. Ils exécutent ses modèles Gemma 4 jusqu'à 1,6 fois plus vite sur les ordinateurs de bureau et portables.",
+      "Un NPU, ou processeur neuronal, est une puce conçue spécifiquement pour les calculs d'IA. Google a développé les trois nouveaux moteurs avec Nvidia, Apple et Intel. Selon l'entreprise, les développeurs peuvent les utiliser sans écrire de code propre à chaque fabricant de puces.",
+      "Google a testé LiteRT sur une carte graphique Nvidia GeForce RTX 5080. Selon l'entreprise, LiteRT a traité une longue requête de 64 000 tokens en 9,0 secondes, contre 15,1 secondes pour llama.cpp, un outil concurrent populaire. Les tokens sont les fragments de mots que les modèles d'IA lisent et écrivent.",
+      "Sur un MacBook Pro équipé d'une puce M4 Pro, l'exécution d'un petit modèle Gemma 4 sur le Neural Engine d'Apple a consommé 13,2 fois moins d'énergie qu'avec le moteur graphique par défaut. Sur le NPU Core Ultra d'Intel, Google fait état d'une génération de texte environ 1,3 fois plus rapide, pour à peu près moitié moins d'énergie par token."
+     ],
+     "problems": [],
+     "source": "5d4289a4eb4f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50952346",
+   "id": 50952346,
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a6757.2e16d0ba.fill-1200x600.jpg",
+   "score": 36,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google adds Nvidia, Apple and Intel accelerators to its LiteRT runtime",
+    "links": [
+     {
+      "text": "NPU",
+      "title": "Neural processing unit",
+      "url": "https://en.wikipedia.org/wiki/Neural_processing_unit"
+     },
+     {
+      "text": "llama.cpp",
+      "title": "Llama.cpp",
+      "url": "https://en.wikipedia.org/wiki/Llama.cpp"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google says its LiteRT software, which runs AI models directly on a user's own computer, now has new graphics chip and NPU backends. They run its Gemma 4 models up to 1.6 times faster on desktops and laptops.",
+     "An NPU, or neural processing unit, is a chip built specifically for AI calculations. Google built the three new backends with Nvidia, Apple and Intel. The company says developers can use them without writing code for each chip maker.",
+     "Google tested LiteRT on an Nvidia GeForce RTX 5080 graphics card. It says LiteRT processed a long 64,000-token prompt in 9.0 seconds, against 15.1 seconds for llama.cpp, a popular rival tool. Tokens are the word fragments AI models read and write.",
+     "On a MacBook Pro with an M4 Pro chip, running a small Gemma 4 model on Apple's Neural Engine used 13.2 times less energy than the default graphics backend. On Intel's Core Ultra NPU, Google reports about 1.3 times faster text generation at roughly half the energy per token."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797605867,
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+  },
+  "50953208": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "ilkkao",
+   "comments": 65,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested the app reports it can track changes in a live video feed, such as how many fingers a person is holding up.",
+     "Several commenters note that voice mode had been running on older models, and that a recent full-duplex model replaced GPT-4 in voice mode in July.",
+     "A commenter says the model could not tell apart two similar Chinese characters for buy and sell a few days earlier, but now can."
+    ],
+    "comment_count": 65,
+    "comments_read": 61,
+    "disagreement": "One commenter argues the model is useful and works well in practice, saying it can keep watching video and report changes without being prompted again. Others say its voice and tool use feel weaker than earlier versions.",
+    "links": [
+     {
+      "label": "OpenAI system card for GPT-Live-1.1",
+      "url": "https://deploymentsafety.openai.com/gpt-live-1-1#:~:text=GPT-Live-1.1%20is%20the%20successor%20model,default%20voice%20model%20for%20others."
+     },
+     {
+      "label": "Video showing an AI breaking down a rap beat into chords and drum patterns",
+      "url": "https://youtu.be/Q167QFddP50?t=146"
+     }
+    ],
+    "main_view": "Most commenters say the new model can listen and speak at once and can take video as input, but it does not send video back. They say the phrase full-duplex video is misleading marketing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir testé l'application, affirme qu'elle peut suivre les changements dans un flux vidéo en direct, comme le nombre de doigts levés par une personne.",
+      "Plusieurs commentateurs rappellent que le mode vocal fonctionnait jusqu'ici sur des modèles plus anciens. Un modèle full-duplex récent a remplacé GPT-4 dans le mode vocal en juillet, selon eux.",
+      "Un commentateur affirme que le modèle ne savait pas distinguer, quelques jours plus tôt, deux caractères chinois proches signifiant « acheter » et « vendre ». Il y parvient désormais, dit-il."
+     ],
+     "disagreement": "Un commentateur juge le modèle utile et efficace en pratique. Selon lui, il peut continuer à regarder une vidéo et signaler les changements sans nouvelle demande. D'autres trouvent sa voix et son usage des outils moins bons que dans les versions précédentes.",
+     "links": [
+      {
+       "label": "Fiche système d'OpenAI pour GPT-Live-1.1",
+       "url": "https://deploymentsafety.openai.com/gpt-live-1-1#:~:text=GPT-Live-1.1%20is%20the%20successor%20model,default%20voice%20model%20for%20others."
+      },
+      {
+       "label": "Vidéo montrant une IA qui décompose un beat de rap en accords et en rythmes de batterie",
+       "url": "https://youtu.be/Q167QFddP50?t=146"
+      }
+     ],
+     "main_view": "La plupart des commentateurs disent que le nouveau modèle peut écouter et parler en même temps et accepter de la vidéo en entrée. Il ne renvoie toutefois pas de vidéo. Selon eux, l'expression « vidéo en full-duplex » relève d'un marketing trompeur.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "55086497b041",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "OpenAI lance GPT-Live-1.2, un modèle vocal capable de regarder des vidéos en direct",
+     "links": [
+      {
+       "text": "full-duplex",
+       "title": "Duplex (canal de communication)",
+       "url": "https://fr.wikipedia.org/wiki/Duplex_(canal_de_communication)"
+      },
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenAI a lancé GPT-Live-1.2, un modèle vocal pour ChatGPT capable d'écouter, de parler et de regarder une vidéo en direct en même temps, selon l'entreprise.",
+      "Le modèle repose sur une conception « full-duplex » : il peut recevoir et envoyer des informations simultanément. Il traite la parole et les images issues de la caméra d'un téléphone ou d'un écran de téléphone partagé. Il confie les tâches de raisonnement plus complexes aux modèles plus puissants d'OpenAI. Selon OpenAI, les utilisateurs peuvent pointer la caméra vers un meuble en cours de montage, un lave-vaisselle en panne ou des panneaux de signalisation étrangers et recevoir des conseils en temps réel.",
+      "GPT-Live-1.2 devient le modèle vocal par défaut pour les abonnés payants de ChatGPT, avec la vidéo en direct et le partage d'écran sur iOS et Android. Les utilisateurs gratuits ont accès à une version baptisée GPT-Live-1.2 Quip. Les développeurs peuvent utiliser le modèle via l'API d'OpenAI, l'interface qui permet aux programmes d'accéder aux modèles de l'entreprise.",
+      "OpenAI affirme que le modèle a battu ou égalé ses concurrents sur 4 des 5 tests de référence portant sur la vidéo. L'entreprise prévient qu'il peut manquer des mouvements rapides, mal lire un texte de petite taille ou affirmer à tort qu'un utilisateur a terminé une étape."
+     ],
+     "problems": [],
+     "source": "15ac1b4d50f2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953208",
+   "id": 50953208,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "score": 199,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenAI releases GPT-Live-1.2 voice model that can also watch live video",
+    "links": [
+     {
+      "text": "full-duplex",
+      "title": "Duplex (telecommunications)",
+      "url": "https://en.wikipedia.org/wiki/Duplex_(telecommunications)"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI has released GPT-Live-1.2, a voice model for ChatGPT that can listen, speak and watch live video at the same time, the company says.",
+     "The model uses a \"full-duplex\" design, meaning it can take in and send information simultaneously. It processes speech and frames from a phone camera or shared phone screen, and hands harder reasoning tasks to OpenAI's larger models. OpenAI says users can point the camera at furniture being assembled, a broken dishwasher or foreign street signs and get guidance in real time.",
+     "GPT-Live-1.2 is now the default voice model for paying ChatGPT subscribers, with live video and screen sharing on iOS and Android. Free users get a version called GPT-Live-1.2 Quip. Developers can use the model through the OpenAI API, the interface programs use to access OpenAI's models.",
+     "OpenAI says the model beat or tied rivals on 4 of 5 video benchmarks. It warns the model may miss quick movements, misread small text or wrongly say a user completed a step."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797609879,
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  "50953345": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "guybedo",
+   "comments": 152,
+   "discussion": {
+    "additions": [
+     "The project's own documentation says it is a research preview that is not maintained and not accepting contributions, and that it has not been security audited.",
+     "A commenter who says they work on a related language says it is designed for agents, not humans. The commenter says its authors kept human readability mainly for review and for the model's own reasoning.",
+     "A commenter notes that pre and post conditions, checks on inputs and outputs of a function, date back to Hoare logic, a method from the 1960s, well before C++ contracts."
+    ],
+    "comment_count": 152,
+    "comments_read": 105,
+    "disagreement": "Several commenters argue that a lab-backed language is risky, since it is tied to one company and may not last. Others say the README is too vague about its guarantees, and that Rust or existing proof tools already cover most needs.",
+    "links": [
+     {
+      "label": "Rattle refinement details, the file a skeptical reader said lacks clear assumptions",
+      "url": "https://github.com/anthropics/rattle/blob/main/rattle/compiler/backend/refinement/DETAILS.md"
+     },
+     {
+      "label": "Wikipedia page on Hoare logic, the origin of pre and post conditions",
+      "url": "https://en.wikipedia.org/wiki/Hoare_logic"
+     },
+     {
+      "label": "Cinch, a separate prerelease language aimed at similar problems",
+      "url": "https://www.iankduncan.com/engineering/2026-11-24-introducing-cinch"
+     }
+    ],
+    "main_view": "Most commenters see Rattle as a serious effort at a language where programs are checked by formal proofs, meaning mathematical checks that code does what its spec says. Many expect AI-written code to rely on such checks, and several say humans may stop reading code altogether.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "La documentation du projet indique qu'il s'agit d'une préversion de recherche, qui n'est pas maintenue et n'accepte pas de contributions. Elle précise qu'aucun audit de sécurité n'a été mené.",
+      "Un commentateur, qui dit travailler sur un langage proche, affirme que celui-ci est conçu pour des agents et non pour des humains. Selon lui, ses auteurs ont conservé la lisibilité humaine surtout pour la relecture et pour le raisonnement du modèle lui-même.",
+      "Un commentateur rappelle que les préconditions et postconditions, des vérifications sur les entrées et les sorties d'une fonction, remontent à la logique de Hoare. Cette méthode date des années 1960, bien avant les contrats de C++."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent risqué un langage soutenu par un laboratoire, car il dépend d'une seule entreprise et pourrait ne pas durer. D'autres trouvent le README trop vague sur ses garanties. Selon eux, Rust ou les outils de preuve existants répondent déjà à la plupart des besoins.",
+     "links": [
+      {
+       "label": "Détails sur le raffinement dans Rattle, le fichier qui manque d'hypothèses claires selon un lecteur sceptique",
+       "url": "https://github.com/anthropics/rattle/blob/main/rattle/compiler/backend/refinement/DETAILS.md"
+      },
+      {
+       "label": "Page Wikipédia sur la logique de Hoare, à l'origine des préconditions et postconditions",
+       "url": "https://en.wikipedia.org/wiki/Hoare_logic"
+      },
+      {
+       "label": "Cinch, un autre langage en préversion qui vise des problèmes similaires",
+       "url": "https://www.iankduncan.com/engineering/2026-11-24-introducing-cinch"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans Rattle une tentative sérieuse de créer un langage dont les programmes sont vérifiés par des preuves formelles. Il s'agit de contrôles mathématiques qui garantissent que le code fait ce que prévoit sa spécification. Beaucoup s'attendent à ce que le code écrit par l'IA repose sur ce type de vérification. Plusieurs estiment que les humains pourraient cesser complètement de lire le code.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "93a57b5347e8",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Anthropic publie Rattle, un langage de programmation conçu pour du code prouvé correct",
+     "links": [
+      {
+       "text": "Rust, un langage de programmation conçu pour éviter les erreurs de mémoire",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "vérification formelle",
+       "title": "Vérification formelle",
+       "url": "https://fr.wikipedia.org/wiki/V%C3%A9rification_formelle"
+      },
+      {
+       "text": "zlib",
+       "title": "Zlib",
+       "url": "https://fr.wikipedia.org/wiki/Zlib"
+      },
+      {
+       "text": "x86",
+       "title": "X86",
+       "url": "https://fr.wikipedia.org/wiki/X86"
+      },
+      {
+       "text": "Mathlib",
+       "title": "Lean (assistant de preuve)",
+       "url": "https://fr.wikipedia.org/wiki/Lean_(assistant_de_preuve)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic a publié Rattle, un langage de programmation expérimental dont les programmes peuvent être prouvés mathématiquement corrects jusqu'aux octets exécutés par le processeur. L'entreprise le présente comme une préversion de recherche, sans maintenance ni audit de sécurité.",
+      "Rattle reprend la conception de Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Les programmeurs associent des conditions aux fonctions. Des preuves, écrites dans AnTT, l'assistant de preuve d'Anthropic, montrent que le code les respecte. Selon Anthropic, la vérification formelle, qui consiste à contrôler un logiciel par la preuve mathématique, devient nécessaire quand des modèles d'IA écrivent la plus grande partie du code.",
+      "Le projet comprend une version vérifiée de zlib, une bibliothèque de compression de fichiers. Selon Anthropic, elle décompresse environ 1,5 fois plus vite que la bibliothèque non vérifiée la plus rapide testée. Il inclut aussi un modèle des processeurs x86 sur lequel Linux démarre.",
+      "AnTT a vérifié plus de 230 000 théorèmes de Mathlib, une vaste bibliothèque de mathématiques formalisées associée à Lean. Anthropic précise que ses preuves supposent que le processeur et le noyau ne comportent aucun bug."
+     ],
+     "problems": [],
+     "source": "fe578daf2a87",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953345",
+   "id": 50953345,
+   "image": "https://opengraph.githubassets.com/1/anthropics/rattle",
+   "score": 219,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic releases Rattle, a programming language built for provably correct code",
+    "links": [
+     {
+      "text": "Rust, a programming language designed to prevent memory bugs",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "formal verification",
+      "title": "Formal verification",
+      "url": "https://en.wikipedia.org/wiki/Formal_verification"
+     },
+     {
+      "text": "zlib",
+      "title": "Zlib",
+      "url": "https://en.wikipedia.org/wiki/Zlib"
+     },
+     {
+      "text": "x86",
+      "title": "X86",
+      "url": "https://en.wikipedia.org/wiki/X86"
+     },
+     {
+      "text": "Lean's Mathlib",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic has published Rattle, an experimental programming language whose programs can be mathematically proved correct down to the bytes a processor runs. The company calls it a research preview that is not maintained and not security audited.",
+     "Rattle borrows its design from Rust, a programming language designed to prevent memory bugs. Programmers attach conditions to functions, and proofs, written in Anthropic's own proof assistant AnTT, show the code meets them. Anthropic says formal verification, the use of mathematical proof to check software, is needed when AI models write most code.",
+     "The project includes a verified zlib, a file compression library, that Anthropic says decompresses about 1.5 times as fast as the fastest unverified library it tested. It also includes a model of x86 processors on which Linux boots.",
+     "AnTT has checked over 230,000 theorems from Lean's Mathlib, a large library of formal mathematics. Anthropic says its proofs assume the processor and kernel have no bugs."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797610501,
+   "title": "Anthropic's Rattle Language",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://github.com/anthropics/rattle"
+  },
+  "50953462": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "elsewhen",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Google publie la documentation de Gemini Helium, un modèle rapide pour les gros volumes",
+     "links": [
+      {
+       "text": "tokens",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a publié la documentation de Gemini Helium, un modèle d'intelligence artificielle conçu pour la rapidité et l'efficacité dans la programmation, l'analyse de documents et le traitement vidéo à grand volume.",
+      "Selon Google, Helium atteint dans son réglage par défaut le meilleur score d'intelligence de Gemini 4 Hydrogen. Il y parvient en produisant plus de 40 % de tokens de sortie en moins, les unités de texte générées par un modèle. Il peut aussi fonctionner comme sous-agent, un assistant chargé d'une partie d'une tâche plus vaste, sous la direction de Gemini 4 Neon ou de Gemini 4 Carbon.",
+      "Le modèle propose cinq « niveaux de réflexion », de MINIMAL, pour les requêtes rapides et nombreuses, à XHIGH. Sa fenêtre de contexte, la quantité de texte qu'il peut prendre en compte à la fois, compte 1 048 576 tokens. Elle est partagée entre l'entrée, le raisonnement et la sortie.",
+      "Helium accepte directement les fichiers Microsoft Office et OpenDocument. Il traite les courtes vidéos en une seule passe et les plus longues en plusieurs étapes. Google accorde une remise de 95 % sur les débuts de requêtes répétés de 4 096 tokens ou plus."
+     ],
+     "problems": [],
+     "source": "49f5bfd6362f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953462",
+   "id": 50953462,
+   "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+   "score": 40,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google documents Gemini Helium, a faster model for high-volume tasks",
+    "links": [
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has published documentation for Gemini Helium, an artificial intelligence model built for speed and efficiency in high-volume coding, document analysis and video processing.",
+     "According to Google, Helium at its default setting matches the top intelligence score of Gemini 4 Hydrogen. It does so while producing over 40% fewer output tokens, the units of text a model generates. It can also run as a worker subagent, a helper handling part of a larger task, under Gemini 4 Neon or Gemini 4 Carbon.",
+     "The model offers five \"thinking levels\", from MINIMAL for quick, high-volume requests to XHIGH. Its context window, the amount of text it can consider at once, holds 1,048,576 tokens shared across input, reasoning and output.",
+     "Helium accepts Microsoft Office and OpenDocument files directly. It handles short video clips in one pass and longer videos in several steps. Google gives a 95% discount on repeated prompt beginnings of 4,096 tokens or more."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797611086,
+   "title": "Gemini Helium",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+  },
+  "50953587": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "_hmj",
+   "comments": 192,
+   "discussion": {
+    "additions": [
+     "Google says Helium beats Hydrogen on speed and cost, and matches Hydrogen's top intelligence score while using over 40% fewer output tokens, according to the company's launch post.",
+     "A commenter who says they run a multi-agent coding setup reports that routine work runs faster and cheaper on Helium, though they give no figures.",
+     "Another commenter says a Helium-based benchmark for creative writing scores close to Neon, Google's higher-tier model, but below Anthropic's Opus 5.5."
+    ],
+    "comment_count": 192,
+    "comments_read": 109,
+    "disagreement": "A few commenters defend the naming as whimsical and workable, and say the people who care will learn which model to use. One commenter argues Google's flash and pro split still applies under the new labels.",
+    "links": [
+     {
+      "label": "KradleBench results for Helium, a Minecraft-based test of AI agents",
+      "url": "https://www.kradle.ai/bench/gemini-4-helium"
+     },
+     {
+      "label": "DuoBench creative writing scores for Helium",
+      "url": "https://duobook.co/duobench#gemini-helium-high"
+     }
+    ],
+    "main_view": "Most commenters focus on the confusing model names rather than the model itself. Several say the element-based scheme gives no clear sign of size, price, or ability.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Google affirme que Helium surpasse Hydrogen en vitesse et en coût, selon l'annonce de lancement de l'entreprise. Il égale aussi le meilleur score d'intelligence de Hydrogen en produisant plus de 40 % de jetons de sortie en moins.",
+      "Un commentateur, qui dit utiliser un système de programmation à plusieurs agents, rapporte que les tâches courantes s'exécutent plus vite et à moindre coût avec Helium. Il ne donne toutefois aucun chiffre.",
+      "Un autre commentateur indique que Helium obtient, sur un test d'écriture créative, un score proche de celui de Neon, le modèle haut de gamme de Google. Ce score reste inférieur à celui d'Opus 5.5, d'Anthropic."
+     ],
+     "disagreement": "Quelques commentateurs défendent ces noms, qu'ils jugent fantaisistes mais utilisables. Selon eux, les personnes concernées apprendront quel modèle choisir. Un commentateur affirme que la distinction de Google entre « flash » et « pro » s'applique toujours sous les nouvelles appellations.",
+     "links": [
+      {
+       "label": "Résultats de Helium sur KradleBench, un test d'agents d'IA fondé sur Minecraft",
+       "url": "https://www.kradle.ai/bench/gemini-4-helium"
+      },
+      {
+       "label": "Scores d'écriture créative de Helium sur DuoBench",
+       "url": "https://duobook.co/duobench#gemini-helium-high"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'attardent sur les noms déroutants des modèles plutôt que sur le modèle lui-même. Plusieurs estiment que ce système fondé sur les éléments chimiques n'indique clairement ni la taille, ni le prix, ni les capacités.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b56f08a15ff5",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Google lance Gemini Helium, un modèle d'IA plus rapide et moins cher",
+     "links": [
+      {
+       "text": "tokens",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a lancé Gemini Helium, un modèle d'intelligence artificielle qui, selon l'entreprise, est plus rapide et moins cher que son prédécesseur, Gemini Hydrogen, tout en obtenant de meilleurs résultats aux tests.",
+      "Dans son réglage par défaut, Helium égale le meilleur score d'intelligence de Hydrogen en produisant plus de 40 % de tokens de sortie en moins, selon Google. Les tokens sont les unités de texte générées par un modèle. Lors de tests internes de programmation, l'entreprise dit avoir réduit les coûts estimés de 20 % à 30 % et achevé les tâches jusqu'à deux fois plus vite.",
+      "Selon Google, Helium est conçu pour les travaux à gros volume et pour servir de sous-agent, un modèle auxiliaire qui gère des tâches plus petites pour un modèle plus grand. Lors de tests internes, les développeurs ont annulé ou défait ses modifications de code 40 % moins souvent que celles de Hydrogen.",
+      "Helium coûte 1,50 dollar par million de tokens en entrée et 7,50 dollars par million de tokens en sortie. Sa fenêtre de contexte, la quantité de texte qu'il peut prendre en compte en une fois, atteint 1 million de tokens. Il est en cours de déploiement dans l'application Gemini, les outils pour développeurs de Google et Search."
+     ],
+     "problems": [],
+     "source": "31aff8c38b4e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953587",
+   "id": 50953587,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+   "score": 241,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google releases Gemini Helium, a faster and cheaper AI model",
+    "links": [
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has released Gemini Helium, an artificial intelligence model it says is faster and cheaper than its predecessor, Gemini Hydrogen, while scoring higher on tests.",
+     "At its default setting, Helium matches Hydrogen's top intelligence score while producing over 40% fewer output tokens, the units of text a model generates, according to Google. In internal coding tests, the company says it cut estimated costs by 20% to 30% and finished tasks up to twice as fast.",
+     "Google says Helium is designed for high-volume work and for running as a subagent, a helper model that handles smaller tasks for a larger one. In internal tests, developers cancelled or reverted its code edits 40% less often than Hydrogen's.",
+     "Helium costs $1.50 per million input tokens and $7.50 per million output tokens. It has a context window, the amount of text it can consider at once, of 1 million tokens. It is rolling out in the Gemini app, Google's developer tools and Search."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797611592,
+   "title": "Gemini Helium",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  "50953837": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "jruohonen",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "Un informaticien propose de séparer les rôles des conférences pour soulager l'évaluation par les pairs",
+     "links": [
+      {
+       "text": "arXiv",
+       "title": "ArXiv",
+       "url": "https://fr.wikipedia.org/wiki/ArXiv"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'informaticien Rohan Padhye affirme que les conférences universitaires en informatique sont saturées parce qu'une seule décision d'acceptation ou de rejet sert trop d'objectifs. Selon lui, l'acceptation d'un article doit à la fois vérifier sa solidité, accompagner les auteurs, compter pour leur carrière et leur offrir un créneau de présentation.",
+      "Les soumissions ne cessent d'augmenter, écrit-il. ASE, une conférence consacrée au génie logiciel, est passée de 587 à 1 181 soumissions entre 2024 et 2025. Selon lui, les outils d'IA facilitent la production d'articles. Dans le même temps, des viviers d'évaluateurs plus larges dégradent l'adéquation entre les articles et l'expertise des relecteurs. Il cite une expérience dans laquelle 57 % des articles acceptés par un comité de NeurIPS ont été rejetés par un second comité indépendant.",
+      "Rohan Padhye propose de limiter les soumissions à deux ou trois par auteur et par cycle. Il publierait tous les travaux solides, à la manière du site de prépublications arXiv, un dépôt gratuit d'articles de recherche, avec des évaluations publiques et signées. Les chercheurs rédigeraient de courts « temps forts » sur leurs meilleurs travaux récents. Ceux-ci serviraient aux décisions de promotion et à candidater pour des présentations en conférence sur des recherches achevées au cours des deux ou trois mois précédents."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "229ace782132",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953837",
+   "id": 50953837,
+   "score": 5,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Computer scientist proposes splitting conference roles to fix overloaded peer review",
+    "links": [
+     {
+      "text": "arXiv",
+      "title": "ArXiv",
+      "url": "https://en.wikipedia.org/wiki/ArXiv"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, computer scientist Rohan Padhye argues that academic conferences in computer science are overloaded because one accept-or-reject decision serves too many purposes. He says a paper acceptance is expected to check soundness, mentor authors, earn career credit and win a speaking slot.",
+     "Submissions keep rising, he writes. ASE, a software engineering conference, went from 587 to 1,181 submissions between 2024 and 2025. He says AI tools make it easier to produce papers, while larger reviewer pools mean poorer matching of expertise. He cites an experiment in which 57% of papers accepted by one NeurIPS committee were rejected by a second, independent one.",
+     "Padhye proposes capping submissions at two or three per author per cycle. He would publish all sound work, much as the preprint site arXiv, a free repository of research papers, does, with public, signed reviews. Researchers would write short \"highlights\" of their best recent work, used for promotion decisions and for bidding on conference talks about research finished in the past two or three months."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797612509,
+   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+   "topics": [
+    "science",
+    "culture"
+   ],
+   "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html"
+  },
+  "50954030": {
+   "article_status": "unavailable",
+   "best_rank": 13,
+   "by": "p-o",
+   "comments": 18,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50954030",
+   "id": 50954030,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 27,
+   "time": 1797613172,
+   "title": "Ask HN: What is the point of LICENCE in AI age?",
+   "topics": [
+    "ai",
+    "policy"
+   ]
+  },
+  "50954298": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "ortusdux",
+   "comments": 17,
+   "fr": {
+    "summary": {
+     "headline": "Une attaque aux explosifs largués par drone fait plus de 50 blessés en Colombie",
+     "links": [
+      {
+       "text": "FARC, une ancienne guérilla signataire d'un accord de paix",
+       "title": "Forces armées révolutionnaires de Colombie",
+       "url": "https://fr.wikipedia.org/wiki/Forces_arm%C3%A9es_r%C3%A9volutionnaires_de_Colombie"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une attaque aux explosifs largués par des drones a blessé plus de 50 personnes à Inzá, a annoncé mardi le président Abelardo de La Espriella. Cette ville se trouve dans le département du Cauca, dans le sud-ouest de la Colombie.",
+      "L'attaque a eu lieu avant l'aube, pendant la fête annuelle de la ville. Des « narcoterroristes » ont visé le commissariat et la place principale, a écrit le président sur X, en précisant que ce bilan était provisoire. Il n'a nommé aucun groupe. Selon des sources militaires, des dissidents des FARC, une ancienne guérilla signataire d'un accord de paix, sont actifs dans la zone.",
+      "Lundi, 14 personnes ont été tuées dans le Cauca lors d'une attaque. Le ministre de la Défense, Jorge Eduardo Mora, l'a attribuée à des combats entre une faction dissidente des FARC et un gang local.",
+      "Les attaques de drones sont devenues l'une des principales armes des groupes armés illégaux, selon l'article. La semaine dernière, un drone a visé l'hélicoptère du président à Pasto, tuant deux civils. Quatre suspects ont été arrêtés et seront extradés vers les États-Unis. De La Espriella, qui a la nationalité américaine, a exclu toute négociation avec ces groupes."
+     ],
+     "problems": [],
+     "source": "7e3a1c35c992",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50954298",
+   "id": 50954298,
+   "image": "https://www.razon.com.mx/resizer/v2/U7MZCKNEJRBITFYOSXJ7ZQBJAE.jpg?auth=13029467fbb4ae04ef80f3aca6faee0fa0cc2089614f9c10c216bc6147297ac0&smart=true&width=1200&height=630&quality=85",
+   "score": 28,
+   "summary": {
+    "article_type": "news",
+    "headline": "Drone explosives attack injures more than 50 in Colombian town",
+    "links": [
+     {
+      "text": "FARC, a former guerrilla army that signed a peace deal",
+      "title": "Revolutionary Armed Forces of Colombia",
+      "url": "https://en.wikipedia.org/wiki/Revolutionary_Armed_Forces_of_Colombia"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An attack with explosives dropped from drones injured more than 50 people in Inzá, a town in Colombia's southwestern Cauca department, President Abelardo de La Espriella said on Tuesday.",
+     "The attack happened before dawn during the town's annual fair. \"Narcoterrorists\" targeted the police station and the main square, the president wrote on X, calling the figure preliminary. He did not name a group, but military sources say dissidents of the FARC, a former guerrilla army that signed a peace deal, operate in the area.",
+     "On Monday, 14 people were killed in Cauca during a raid that Defence Minister Jorge Eduardo Mora attributed to fighting between a FARC dissident faction and a local gang.",
+     "Drone attacks have become one of the main weapons of illegal armed groups, according to the article. Last week a drone targeted the president's helicopter in Pasto, killing two civilians. Four suspects were arrested and will be extradited to the United States. De La Espriella, a US citizen, has ruled out negotiating with the groups."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797614085,
+   "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
+   "topics": [
+    "policy",
+    "security"
+   ],
+   "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/"
   }
  }
 }
