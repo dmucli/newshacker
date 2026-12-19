@@ -1,0 +1,3240 @@
+{
+ "day": "2026-12-19",
+ "stories": {
+  "50910889": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "g0xA52A2A",
+   "comments": 12,
+   "fr": {
+    "summary": {
+     "headline": "Un programmeur calcule des inverses modulo une puissance de deux avec la méthode de Newton",
+     "links": [
+      {
+       "text": "L'arithmétique modulaire",
+       "title": "Arithmétique modulaire",
+       "url": "https://fr.wikipedia.org/wiki/Arithm%C3%A9tique_modulaire"
+      },
+      {
+       "text": "algorithme d'Euclide étendu",
+       "title": "Algorithme d'Euclide étendu",
+       "url": "https://fr.wikipedia.org/wiki/Algorithme_d'Euclide_%C3%A9tendu"
+      },
+      {
+       "text": "méthode de Newton",
+       "title": "Méthode de Newton",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9thode_de_Newton"
+      },
+      {
+       "text": "lemme de Hensel",
+       "title": "Lemme de Hensel",
+       "url": "https://fr.wikipedia.org/wiki/Lemme_de_Hensel"
+      },
+      {
+       "text": "multiplication de Montgomery",
+       "title": "Réduction de Montgomery",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9duction_de_Montgomery"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le programmeur Jeremy Kun présente une courte routine en Python qui trouve l'inverse d'un nombre impair modulo une puissance de deux. L'arithmétique modulaire, un calcul où les nombres reviennent à zéro après une valeur fixe, est courante en cryptographie et en informatique.",
+      "L'outil habituel est l'algorithme d'Euclide étendu, une méthode pas à pas fondée sur la division avec reste. La routine de Kun ne demande aucune division. Elle part d'une estimation égale à 1 et applique de façon répétée la formule de la méthode de Newton, une technique qui approche le point où une fonction s'annule. Chaque étape double le nombre de bits corrects, et il en donne une courte démonstration.",
+      "Kun fait remonter l'idée au mathématicien Kurt Hensel et à un résultat appelé lemme de Hensel. Il dit ne pas bien connaître l'histoire et pense que Hensel s'est inspiré des séries entières plutôt que de la méthode de Newton.",
+      "Selon lui, la technique est utilisée en calcul formel et dans la multiplication de Montgomery, une méthode rapide pour faire de l'arithmétique modulaire sur ordinateur."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "c7acac364dbd",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50910889",
+   "id": 50910889,
+   "score": 44,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Blog post explains computing inverses modulo powers of two with Newton's method",
+    "links": [
+     {
+      "text": "Modular arithmetic",
+      "title": "Modular arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Modular_arithmetic"
+     },
+     {
+      "text": "extended Euclidean algorithm",
+      "title": "Extended Euclidean algorithm",
+      "url": "https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm"
+     },
+     {
+      "text": "Newton's method",
+      "title": "Newton's method",
+      "url": "https://en.wikipedia.org/wiki/Newton's_method"
+     },
+     {
+      "text": "Hensel's lemma",
+      "title": "Hensel's lemma",
+      "url": "https://en.wikipedia.org/wiki/Hensel's_lemma"
+     },
+     {
+      "text": "Montgomery multiplication",
+      "title": "Montgomery modular multiplication",
+      "url": "https://en.wikipedia.org/wiki/Montgomery_modular_multiplication"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, programmer Jeremy Kun shows a short Python routine that finds the inverse of an odd number modulo a power of two. Modular arithmetic, math where numbers wrap around after a fixed value, is common in cryptography and computing.",
+     "The usual tool is the extended Euclidean algorithm, a step-by-step method based on division with remainders. Kun's routine needs no division. It starts with a guess of 1 and repeatedly applies the formula from Newton's method, a technique for approximating where a function equals zero. Each step doubles the number of correct bits, and he gives a short proof of why.",
+     "Kun traces the idea to mathematician Kurt Hensel and a result called Hensel's lemma. He says he does not fully understand the history, and believes Hensel modeled his work on power series rather than Newton's method.",
+     "He says the technique appears in symbolic computation and in Montgomery multiplication, a fast way to do modular arithmetic on computers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797369618,
+   "title": "Computing an inverse modulo a power of two",
+   "topics": [
+    "programming",
+    "science"
+   ],
+   "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/"
+  },
+  "50913514": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "dheerajmp",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Un projet open source simule le pliage du papier pour entraîner des robots",
+     "links": [
+      {
+       "text": "GPU",
+       "title": "Processeur graphique",
+       "url": "https://fr.wikipedia.org/wiki/Processeur_graphique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un projet publié sur GitHub, baptisé paperfold, ajoute un papier qui se plie à Newton, un simulateur physique open source pour la robotique. Les feuilles sont modélisées comme du tissu. Les plis qui dépassent un seuil d'élasticité et sont maintenus deviennent des marques permanentes.",
+      "Des vidéos de démonstration montrent deux bras robotiques Franka qui fabriquent un sac de courses, emballent un sandwich et froissent du papier. Selon le projet, son sac en papier mesure 30,1 cm de haut et contient 4 articles sur 4. Avec le solveur de tissu standard de Newton, il s'affaisse à 11,8 cm et n'en contient qu'un. Les outils rigides, comme les presses et les rabats, fonctionnent avec Steel, un solveur de Skild AI.",
+      "Le projet comprend deux nouveaux solveurs. L'un d'eux, SolverNeDO, utilise un réseau de neurones entraîné comme optimiseur. Il reste à environ 1 degré près d'une méthode de référence plus lente. Une tentative de l'affiner sur le papier a dégradé les résultats, indique l'auteur.",
+      "L'ensemble fonctionne sur le GPU, une puce qui effectue de nombreux calculs en parallèle. L'auteur précise que les valeurs des matériaux sont des estimations. La simulation ne gère ni la déchirure, ni l'humidité, ni le sens des fibres."
+     ],
+     "problems": [],
+     "source": "f164aaf40c29",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50913514",
+   "id": 50913514,
+   "image": "https://opengraph.githubassets.com/1/leanmcp/papersolver",
+   "score": 10,
+   "summary": {
+    "article_type": "release",
+    "headline": "Open-source project simulates folding and creasing paper for robot training",
+    "links": [
+     {
+      "text": "GPU",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A GitHub project called paperfold adds paper that creases to Newton, an open-source physics simulator for robotics. Sheets are modelled as cloth, and folds that go past a yield point and are held become permanent creases.",
+     "Demo videos show two Franka robot arms building a grocery bag, wrapping a sandwich and crumpling paper. According to the project, its paper bag stands 30.1 cm tall and holds 4 of 4 items. Newton's stock cloth solver collapses to 11.8 cm and holds one. Rigid tools such as presses and flaps run on Steel, a solver from Skild AI.",
+     "The project includes two new solvers. One, SolverNeDO, uses a neural network trained as an optimizer and stays within about 1 degree of a slower reference method. An attempt to fine-tune it on paper made results worse, the author reports.",
+     "Everything runs on the GPU, a chip that performs many calculations in parallel. The author says material values are estimates, and the simulation has no tearing, humidity or fiber direction."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797384393,
+   "title": "Paper Simulation for Robotics",
+   "topics": [
+    "programming",
+    "science"
+   ],
+   "url": "https://github.com/leanmcp/papersolver"
+  },
+  "50914222": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "techteach00",
+   "comments": 15,
+   "fr": {
+    "summary": {
+     "headline": "Un blog rappelle la place des plantes d'intérieur dans les maisons des années 1970",
+     "links": [
+      {
+       "text": "plante araignée",
+       "title": "Chlorophytum comosum",
+       "url": "https://fr.wikipedia.org/wiki/Chlorophytum_comosum"
+      },
+      {
+       "text": "macramé",
+       "title": "Macramé",
+       "url": "https://fr.wikipedia.org/wiki/Macram%C3%A9"
+      },
+      {
+       "text": "Jour de la Terre",
+       "title": "Jour de la Terre",
+       "url": "https://fr.wikipedia.org/wiki/Jour_de_la_Terre"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet publié sur GoRetro, un site consacré à la nostalgie, l'auteur estime que les plantes d'intérieur ont été l'un des détails de décoration qui ont marqué les années 1970.",
+      "Les photos des magazines et livres de décoration des années 1970 montrent bien plus de plantes que les magazines actuels, écrit l'auteur. Les plantes envahissaient aussi les centres commerciaux, les aires de restauration et même les supermarchés. Le billet reprend des images d'un livre de 1979, Planning and Remodeling Kitchens, où des plantes pendent au-dessus des plans de travail.",
+      "L'auteur ne sait pas vraiment pourquoi les plantes étaient si populaires. Parmi les explications possibles, il cite la prise de conscience écologique, le premier Jour de la Terre ayant eu lieu en 1970, et l'influence persistante de la culture hippie.",
+      "L'auteur se souvient d'avoir eu une plante araignée enfant. Il raconte que sa mère garde toujours des plantes en pot dans sa maison à demi-niveaux des années 1960. Le billet se termine sur les suspensions pour plantes en macramé, des supports en cordelette nouée qui vont selon lui un peu trop loin."
+     ],
+     "problems": [],
+     "source": "a3837bb4ffe5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50914222",
+   "id": 50914222,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbZ-O3OQd5PgbKgHs5T6AT-2pthJTZXFJJrl4ct4r6uOFcVyrJvKKK65huNvdNSHKazDUOTHhecaQAbuK_XDlWSq8CY8bTYqukisIBa8arz7awhcBjo8odP-h8Ekx0R0ScW4J8/s640/1970sHouseplants.jpg",
+   "score": 44,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blog post recalls the heavy use of houseplants in 1970s homes",
+    "links": [
+     {
+      "text": "spider plant",
+      "title": "Chlorophytum comosum",
+      "url": "https://en.wikipedia.org/wiki/Chlorophytum_comosum"
+     },
+     {
+      "text": "macrame",
+      "title": "Macramé",
+      "url": "https://en.wikipedia.org/wiki/Macram%C3%A9"
+     },
+     {
+      "text": "Earth Day",
+      "title": "Earth Day",
+      "url": "https://en.wikipedia.org/wiki/Earth_Day"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post on the nostalgia site GoRetro, the author argues that houseplants were one of the decorating details that defined the 1970s.",
+     "Photos from 1970s decorating magazines and books show far more plants than modern home magazines, the author writes. Plants also filled malls, food courts and even supermarkets. The post includes images from a 1979 book called Planning and Remodeling Kitchens, showing plants hanging over kitchen counters.",
+     "The author is unsure why plants were so popular. Possible reasons offered include growing environmental awareness, with Earth Day first held in 1970, and the lingering influence of hippie culture.",
+     "The author recalls keeping a spider plant as a child and says the author's mother still keeps potted plants in her 1960s split-level home. The post ends with macrame plant holders, knotted cord hangers that the author calls a step too far."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797389779,
+   "title": "1970s Houseplants",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html"
+  },
+  "50915620": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "_Microft",
+   "comments": 10,
+   "fr": {
+    "summary": {
+     "headline": "Une blogueuse suit passants et trains grâce aux tonalités des haut-parleurs",
+     "links": [
+      {
+       "text": "effet Doppler",
+       "title": "Effet Doppler",
+       "url": "https://fr.wikipedia.org/wiki/Effet_Doppler"
+      },
+      {
+       "text": "sonar bistatique",
+       "title": "Bistatic sonar",
+       "url": "https://en.wikipedia.org/wiki/Bistatic_sonar"
+      },
+      {
+       "text": "spectrogrammes",
+       "title": "Spectrogramme",
+       "url": "https://fr.wikipedia.org/wiki/Spectrogramme"
+      },
+      {
+       "text": "systèmes de sonorisation",
+       "title": "Public address",
+       "url": "https://fr.wikipedia.org/wiki/Public_address"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'auteur du site windytan explique avoir enregistré les « tonalités pilotes » proches des ultrasons qu'émettent les systèmes de sonorisation, puis utilisé leurs échos pour détecter des mouvements.",
+      "De nombreux systèmes à plusieurs haut-parleurs diffusent une tonalité d'environ 20 kilohertz pour vérifier que chaque haut-parleur est toujours connecté. Elle est censée être inaudible, mais certaines personnes l'entendent, selon l'auteur. Dans sa ville, un système fonctionne à 19,595 kHz, ce qui relève selon lui d'une erreur de configuration.",
+      "La tonalité se réfléchit sur les objets en mouvement et subit un effet Doppler, une variation de hauteur due au déplacement. Selon l'auteur, le dispositif fonctionne comme un sonar bistatique, qui détecte des objets grâce à un émetteur et un récepteur distincts. Des spectrogrammes, images des fréquences sonores dans le temps, montrent des motifs à l'arrivée d'un métro qui ralentit pendant 15 secondes.",
+      "Dans un parking, l'auteur a enregistré un skateur passant sous un haut-parleur. Un décalage maximal de 350 Hz a permis d'estimer sa vitesse à 11 km/h."
+     ],
+     "problems": [],
+     "source": "3c43142d4a1a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50915620",
+   "id": 50915620,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnsXZFRxv0nnyLdh012Nal3i2exh3omR75MwjdB8O-CK0mjF5ket8LDLuI9eToaoGqbTs5ke9D4RODqEZBIFfqRA3DHLTtA1BjZXdCExDOffhWP0mp1AOe-oY7LEDbkPQYkaYsRkqzeQS6_4rtuCvDfN5oaW8fPdhPZvGLr1__iR_xhAvWenhF9hBql4xK/s715/redi-forum-uusi.png",
+   "score": 49,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger uses shopping centre loudspeaker tones to track moving people and trains",
+    "links": [
+     {
+      "text": "Doppler shift",
+      "title": "Doppler effect",
+      "url": "https://en.wikipedia.org/wiki/Doppler_effect"
+     },
+     {
+      "text": "bistatic sonar",
+      "title": "Bistatic sonar",
+      "url": "https://en.wikipedia.org/wiki/Bistatic_sonar"
+     },
+     {
+      "text": "Spectrograms",
+      "title": "Spectrogram",
+      "url": "https://en.wikipedia.org/wiki/Spectrogram"
+     },
+     {
+      "text": "public address systems",
+      "title": "Public address system",
+      "url": "https://en.wikipedia.org/wiki/Public_address_system"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the author of the site windytan describes recording the near-ultrasonic \"pilot tones\" that public address systems emit and using their echoes to detect movement.",
+     "Many multi-loudspeaker systems play a tone of roughly 20 kilohertz to check that each speaker is still connected. It is meant to be inaudible, but the author says some people hear it. One system in the author's city runs at 19.595 kHz, which the author believes is a misconfiguration.",
+     "The tone reflects off moving objects and picks up a Doppler shift, a change in pitch caused by motion. The author argues it works like a bistatic sonar, which detects objects using a separate transmitter and receiver. Spectrograms, images of sound frequencies over time, show patterns as an underground train arrives and slows over 15 seconds.",
+     "In a car park, the author recorded a skateboarder passing under a speaker. A maximum shift of 350 Hz gave an estimated speed of 11 km/h."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797401571,
+   "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+   "topics": [
+    "security",
+    "science"
+   ],
+   "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html"
+  },
+  "50919657": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "danso",
+   "comments": 7,
+   "fr": {
+    "summary": {
+     "headline": "Des programmeurs publient la solution de l'énigme des messages oculaires de Noita",
+     "links": [
+      {
+       "text": "Noita",
+       "title": "Noita (jeu vidéo)",
+       "url": "https://fr.wikipedia.org/wiki/Noita_(jeu_vid%C3%A9o)"
+      },
+      {
+       "text": "graine",
+       "title": "Graine aléatoire",
+       "url": "https://fr.wikipedia.org/wiki/Graine_al%C3%A9atoire"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un groupe de programmeurs a publié sur GitHub un code qui décode les neuf « messages oculaires » cachés dans Noita, un jeu vidéo, et explique le fonctionnement du chiffrement.",
+      "Selon le projet, les neuf messages utilisent le même paquet de 83 cartes, mélangé à nouveau après chaque caractère. La dernière carte est placée dans un emplacement choisi. Le paquet est ensuite coupé en deux moitiés de 41 et 42 cartes, qui sont entrelacées. Six motifs d'ouverture ont permis aux auteurs de calculer la graine du mélange, 234899046, sans tâtonner. Une graine est le nombre de départ d'un générateur de nombres aléatoires.",
+      "Les textes décodés sont de courts catéchismes sur la connaissance et le service de « notre Dieu », comme « Qu'est-ce qui a le plus de valeur, l'or ou la connaissance pour fabriquer de l'or ? ». Le code vérifie les 3 108 yeux à partir des données du jeu lui-même.",
+      "Les auteurs rendent hommage à Chase Brower, qui a publié le premier la graine le 13 décembre 2026, ainsi qu'à une communauté de chercheurs qui ont étudié l'énigme. Ils disent ignorer si les développeurs avaient prévu l'un des indices qu'ils ont utilisés."
+     ],
+     "problems": [],
+     "source": "c36d990f8438",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50919657",
+   "id": 50919657,
+   "image": "https://opengraph.githubassets.com/1/Amon0x/noita-eyes",
+   "score": 48,
+   "summary": {
+    "article_type": "other",
+    "headline": "Programmers publish solution to Noita's eye messages puzzle",
+    "links": [
+     {
+      "text": "Noita",
+      "title": "Noita (video game)",
+      "url": "https://en.wikipedia.org/wiki/Noita_(video_game)"
+     },
+     {
+      "text": "seed",
+      "title": "Random seed",
+      "url": "https://en.wikipedia.org/wiki/Random_seed"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A group of programmers has published code on GitHub that decodes the nine \"eye messages\" hidden in Noita, a video game, and explains how the cipher works.",
+     "According to the project, all nine messages use the same 83-card deck, reshuffled after every character. The last card moves into a chosen slot, the deck splits into halves of 41 and 42 cards, and the halves are interleaved. Six opening patterns let the authors calculate the shuffle seed, 234899046, without guessing. A seed is the starting number for a random-number generator.",
+     "The decoded texts are short catechisms about knowledge and serving \"our God\", such as \"What is more valuable gold or the knowledge to make gold?\" The code checks all 3,108 eyes against the game's own data.",
+     "The authors credit Chase Brower, who first published the seed on December 13, 2026, and a community of researchers who studied the puzzle. They say they do not know whether the developers intended one clue they used."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797429173,
+   "title": "Solution for Noita's eye messages puzzle",
+   "topics": [
+    "culture",
+    "programming"
+   ],
+   "url": "https://github.com/Amon0x/noita-eyes"
+  },
+  "50921806": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "eismcc",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Des chercheurs génèrent les couches d'un transformer à partir de petits codes",
+     "links": [
+      {
+       "text": "transformer",
+       "title": "Transformeur",
+       "url": "https://fr.wikipedia.org/wiki/Transformeur"
+      },
+      {
+       "text": "adaptateurs de bas rang",
+       "title": "Réglage fin",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9glage_fin"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs de Galatheus Labs présentent DAWG, une méthode qui génère les poids internes d'un modèle de langage de type transformer au lieu de les stocker, dans un article interactif publié en ligne. Le transformer est le type de réseau de neurones utilisé par les chatbots. Leur modèle final stockait 10,29 fois moins de paramètres qu'un modèle standard de même forme, soit 34,47 millions au total.",
+      "DAWG utilise un hyperréseau, un réseau de neurones qui produit les poids d'un autre réseau. Chaque bloc de 64 poids provient d'un court code appris, passé dans des décodeurs partagés. Un petit réseau met à jour ces codes d'une couche à l'autre. De fines corrections propres à chaque couche, appelées adaptateurs de bas rang, permettent à chacune des 24 couches de se spécialiser.",
+      "Lors de tests portant sur 100 millions de cibles d'entraînement, le principal modèle DAWG a dépassé un modèle de référence qui réutilise une même couche 24 fois. Un modèle standard aux couches indépendantes prédisait toutefois mieux le texte.",
+      "Selon les auteurs, leur modèle combiné occupe 65,75 Mio en 16 bits, contre 676,77 Mio pour un modèle standard. Ils n'ont pas mesuré la vitesse d'inférence."
+     ],
+     "problems": [],
+     "source": "f68e83e9fcdd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50921806",
+   "id": 50921806,
+   "image": "https://galatheus-labs.github.io/dawg/paper/social-card.png",
+   "score": 33,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers generate transformer layers from small codes, cutting stored parameters tenfold",
+    "links": [
+     {
+      "text": "transformer",
+      "title": "Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+     },
+     {
+      "text": "low-rank adapters",
+      "title": "Fine-tuning (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers at Galatheus Labs describe DAWG, a method that generates the internal weights of a transformer language model instead of storing them, in an interactive online paper. A transformer is the type of neural network behind chatbots. Their final model stored 10.29 times fewer parameters than a standard model of the same shape, 34.47M in total.",
+     "DAWG uses a hypernetwork, a neural network that produces another network's weights. Each block of 64 weights comes from a short learned code passed through shared decoders. A small network updates these codes from one layer to the next. Thin per-layer corrections, called low-rank adapters, let each of the 24 layers specialize.",
+     "In tests on 100 million training targets, the main DAWG model beat a baseline that reuses one layer 24 times. A standard model with independent layers still predicted text better.",
+     "The authors say their combined model needs 65.75 MiB at 16 bits, against 676.77 MiB for a standard one. They did not measure inference speed."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797438204,
+   "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html"
+  },
+  "50924182": {
+   "article_status": "unavailable",
+   "best_rank": 17,
+   "by": "NaOH",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "Le fabricant de la Microlino lance les commandes d'un SUV électrique à 15 000 euros",
+     "links": [
+      {
+       "text": "batterie lithium-fer-phosphate",
+       "title": "Accumulateur lithium-fer-phosphate",
+       "url": "https://fr.wikipedia.org/wiki/Accumulateur_lithium-fer-phosphate"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Micro, l'entreprise suisse à l'origine de la voiturette électrique Microlino, a ouvert les commandes du Microverdi, un petit SUV électrique vendu à partir de 15 000 euros, rapporte InsideEVs.",
+      "La version de base, à deux places, mesure un peu moins de 3 mètres de long. Elle dispose d'un moteur arrière et d'une batterie lithium-fer-phosphate de 8 kWh, un type de batterie lithium-ion moins cher et plus durable. Micro estime son autonomie à plus de 100 kilomètres, avec une vitesse maximale de 45 km/h selon les règles européennes sur les véhicules légers. Une version de 15 kWh dépasse 200 kilomètres d'autonomie et atteint 90 km/h.",
+      "Le même plancher accueille plusieurs carrosseries : un buggy ouvert, une version à toit souple, une version à toit rigide et un pick-up. Une version à quatre places et un modèle à quatre roues motrices sont prévus. InsideEVs compare cette approche à celle du Slate Truck, un pick-up électrique américain bon marché que les propriétaires peuvent compléter de pièces par la suite.",
+      "La production doit commencer fin 2027 à Turin, en Italie, sur la chaîne de la Microlino."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "daa934403003",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50924182",
+   "id": 50924182,
+   "score": 5,
+   "summary": {
+    "article_type": "news",
+    "headline": "Microlino maker opens orders for €15,000 electric micro-SUV",
+    "links": [
+     {
+      "text": "lithium iron phosphate battery",
+      "title": "Lithium iron phosphate battery",
+      "url": "https://en.wikipedia.org/wiki/Lithium_iron_phosphate_battery"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Micro, the Swiss company behind the Microlino electric microcar, has opened orders for the Microverdi, a small electric SUV priced from €15,000, InsideEVs reports.",
+     "The base two-seater is just under 3 meters long. It has a rear motor and an 8 kWh lithium iron phosphate battery, a cheaper and longer-lasting type of lithium-ion battery. Micro estimates its range at over 100 kilometers, with a top speed of 45 km/h under Europe's light vehicle rules. A 15 kWh version goes over 200 kilometers and reaches 90 km/h.",
+     "The same floor serves several bodies: an open buggy, a soft top, a hard top and a pickup. A four-seat version and an all-wheel-drive model are planned. InsideEVs compares the approach to the Slate Truck, a cheap American electric pickup that owners can add parts to later.",
+     "Production is set to begin at the end of 2027 in Turin, Italy, on the Microlino's line."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797447439,
+   "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
+   "topics": [
+    "hardware",
+    "business"
+   ],
+   "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/"
+  },
+  "50951802": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "Y-bar",
+   "comments": 119,
+   "discussion": {
+    "additions": [
+     "A commenter who says they filed a security report with the project in 2024 says fuzzing tools had already found real problems before AI tools existed. Fuzzers feed programs random inputs to find crashes.",
+     "A commenter who says they have worked on donation drives says companies find it easier to buy support contracts. Contracts can be booked as assets, while donations are hard to justify internally.",
+     "A commenter says the project's changelogs list only one real security issue, a divide-by-zero error. The commenter says most other listed bugs involve benchmark or test tools."
+    ],
+    "comment_count": 46,
+    "comments_read": 39,
+    "disagreement": "Some commenters say the reported security bugs are mostly trivial or theoretical, and that a library is not a security tool, so the maintainer's worry is overstated. One commenter calls the claim that browser security reports have dried up suspicious, saying their own 2024 report went unanswered.",
+    "links": [
+     {
+      "label": "Issue report cited by a commenter as a 2024 denial-of-service bug",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/issues/764"
+     }
+    ],
+    "main_view": "Most commenters say the libjpeg-turbo maintainer's burnout shows that open source funding and contribution models are broken. Several expect projects to move toward closed contributions, where only vetted people may submit changes.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir signalé une faille de sécurité au projet en 2024, affirme que des outils de fuzzing avaient déjà trouvé de vrais problèmes avant l'arrivée des outils d'IA. Ces outils soumettent aux programmes des données aléatoires pour provoquer des plantages.",
+      "Un commentateur, qui dit avoir participé à des campagnes de dons, affirme que les entreprises préfèrent acheter des contrats d'assistance. Ces contrats peuvent être comptabilisés comme des actifs, alors que les dons sont difficiles à justifier en interne.",
+      "Selon un commentateur, les journaux des modifications du projet ne mentionnent qu'un seul vrai problème de sécurité, une erreur de division par zéro. La plupart des autres bugs répertoriés concernent selon lui des outils de mesure de performance ou de test."
+     ],
+     "disagreement": "Selon certains commentateurs, les failles de sécurité signalées sont pour la plupart mineures ou théoriques, et une bibliothèque n'est pas un outil de sécurité. L'inquiétude du mainteneur serait donc exagérée. Un commentateur juge suspecte l'affirmation selon laquelle les signalements de sécurité venus des navigateurs se sont taris. Il dit que son propre signalement de 2024 est resté sans réponse.",
+     "links": [
+      {
+       "label": "Signalement cité par un commentateur comme un bug de déni de service datant de 2024",
+       "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/issues/764"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'épuisement du mainteneur de libjpeg-turbo montre l'échec des modèles de financement et de contribution du logiciel libre. Plusieurs s'attendent à ce que les projets passent à des contributions fermées, où seules des personnes vérifiées peuvent soumettre des modifications.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d24d97efa3bc",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le mainteneur de libjpeg-turbo juge le projet menacé par les signalements de bugs d'IA",
+     "links": [
+      {
+       "text": "libjpeg-turbo",
+       "title": "Libjpeg",
+       "url": "https://fr.wikipedia.org/wiki/Libjpeg"
+      },
+      {
+       "text": "forks",
+       "title": "Fork (développement logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Fork_(d%C3%A9veloppement_logiciel)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le mainteneur de libjpeg-turbo, une bibliothèque de logiciel libre très utilisée pour traiter les images JPEG, juge l'avenir du projet « très incertain ». Il met en cause un afflux de signalements de bugs générés par l'intelligence artificielle.",
+      "Dans un message publié sur GitHub, il écrit que les outils d'IA ont multiplié au moins par dix le rythme des signalements de bugs. La plupart des failles sont « incroyablement pointilleuses » et ont peu de chances de toucher des applications réelles, affirme-t-il. Chacune exige pourtant une vérification humaine. Il dit avoir effectué 300 heures de travail non rémunéré en six mois, alors que le parrainage couvre environ 25 heures par mois.",
+      "Il a gelé l'ajout de nouvelles fonctionnalités au moins jusqu'en 2028. Il a aussi fermé l'accès public aux systèmes de pull requests et d'avis de sécurité du projet, en raison du spam généré par IA. Il dit ne pas pouvoir utiliser l'IA lui-même, invoquant des risques liés aux licences et au droit d'auteur, ainsi que le coût des outils.",
+      "Selon lui, des entreprises qui le payaient autrefois pour ajouter des fonctionnalités entretiennent désormais leurs propres forks, ou copies modifiées, générés par IA. Il demande aux entreprises qui tirent profit de la bibliothèque de la financer."
+     ],
+     "problems": [],
+     "source": "bd8c01a9031e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50951802",
+   "id": 50951802,
+   "image": "https://opengraph.githubassets.com/5411732d42e997c8ec4daa9bbf4da79b90c15805d56b52b5c788fa289aa97e63/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "score": 276,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Libjpeg-turbo maintainer says AI bug reports threaten the project",
+    "links": [
+     {
+      "text": "libjpeg-turbo",
+      "title": "Libjpeg",
+      "url": "https://en.wikipedia.org/wiki/Libjpeg"
+     },
+     {
+      "text": "forks",
+      "title": "Fork (software development)",
+      "url": "https://en.wikipedia.org/wiki/Fork_(software_development)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The maintainer of libjpeg-turbo, a widely used free software library for handling JPEG images, says the project's future is \"very uncertain\". He blames a flood of AI-generated bug reports.",
+     "In a post on GitHub, he writes that AI tools have raised the pace of bug reports at least tenfold. Most of the flaws are \"incredibly pedantic\" and unlikely to affect real applications, he argues, but each still takes human effort to check. He says he has done 300 hours of unfunded work in six months, while sponsorship covers about 25 hours a month.",
+     "He has frozen new features until at least 2028 and closed public access to the project's pull request and security advisory systems because of AI spam. He says he cannot use AI himself, citing licensing and copyright risks and the cost of tools.",
+     "He also says companies that once paid him to add features now maintain their own AI-generated forks, or modified copies. He is asking companies that benefit from the library to fund it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797603512,
+   "title": "The Future of Libjpeg-Turbo",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+  },
+  "50952346": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "xnx",
+   "comments": 40,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run Gemma at work says they process about 15 billion tokens a day for writing analysis, data extraction and sorting tasks.",
+     "A commenter who says they build mobile apps says that sustained GPU use on a phone heats the device. It can also push apps toward iOS memory limits, so the energy savings matter more there.",
+     "Commenters note that Gemma 4 was weaker at coding than rival open models, and that its tool-calling bugs at release have since been fixed."
+    ],
+    "comment_count": 40,
+    "comments_read": 30,
+    "disagreement": "One commenter argues that coding models are already good for general tasks, so people have little reason to switch to small local models. Another says the speed gains shown here only apply to one benchmark, a summary of a long document.",
+    "links": [
+     {
+      "label": "Draft pull request with decode power consumption benchmarks for llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/31969"
+     },
+     {
+      "label": "Gufo blog page noting Gemma 4 support",
+      "url": "https://gufo.blog/extensions"
+     }
+    ],
+    "main_view": "Most commenters treat the story as good news for small, on-device models rather than cloud-scale ones. Several say the Gemma 4 small models have been overlooked because attention has gone to coding tools.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser Gemma dans son travail, affirme traiter environ 15 milliards de tokens par jour pour de l'analyse de textes, de l'extraction de données et des tâches de tri.",
+      "Un commentateur, qui dit concevoir des applications mobiles, explique qu'un usage prolongé du processeur graphique fait chauffer le téléphone. Cet usage peut aussi pousser les applications vers les limites de mémoire d'iOS, ce qui donne plus de poids aux économies d'énergie.",
+      "Des commentateurs relèvent que Gemma 4 était moins performant en programmation que les modèles ouverts concurrents. Ils ajoutent que les bugs d'appel d'outils présents à sa sortie ont depuis été corrigés."
+     ],
+     "disagreement": "Un commentateur affirme que les modèles de programmation sont déjà bons pour les tâches générales. Selon lui, les utilisateurs ont donc peu de raisons de passer à de petits modèles locaux. Un autre estime que les gains de vitesse présentés ne valent que pour un seul test de performance, le résumé d'un long document.",
+     "links": [
+      {
+       "label": "Proposition de modification en cours de rédaction, avec des mesures de consommation d'énergie au décodage pour llama.cpp",
+       "url": "https://github.com/ggml-org/llama.cpp/pull/31969"
+      },
+      {
+       "label": "Page du blog de Gufo annonçant la prise en charge de Gemma 4",
+       "url": "https://gufo.blog/extensions"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette annonce une bonne nouvelle pour les petits modèles qui tournent directement sur l'appareil, plutôt que pour les modèles du cloud. Plusieurs estiment que les petits modèles Gemma 4 sont passés inaperçus, l'attention s'étant portée sur les outils de programmation.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e7ed3324d2a3",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Google ajoute des accélérateurs Nvidia, Apple et Intel à son logiciel LiteRT",
+     "links": [
+      {
+       "text": "NPU",
+       "title": "Puce d'accélération de réseaux de neurones",
+       "url": "https://fr.wikipedia.org/wiki/Puce_d'acc%C3%A9l%C3%A9ration_de_r%C3%A9seaux_de_neurones"
+      },
+      {
+       "text": "llama.cpp",
+       "title": "Llama.cpp",
+       "url": "https://en.wikipedia.org/wiki/Llama.cpp"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google affirme que son logiciel LiteRT, qui fait tourner des modèles d'IA directement sur l'ordinateur de l'utilisateur, dispose désormais de nouveaux moteurs pour puces graphiques et NPU. Ils exécutent ses modèles Gemma 4 jusqu'à 1,6 fois plus vite sur les ordinateurs de bureau et portables.",
+      "Un NPU, ou processeur neuronal, est une puce conçue spécifiquement pour les calculs d'IA. Google a développé les trois nouveaux moteurs avec Nvidia, Apple et Intel. Selon l'entreprise, les développeurs peuvent les utiliser sans écrire de code propre à chaque fabricant de puces.",
+      "Google a testé LiteRT sur une carte graphique Nvidia GeForce RTX 5080. Selon l'entreprise, LiteRT a traité une longue requête de 64 000 tokens en 9,0 secondes, contre 15,1 secondes pour llama.cpp, un outil concurrent populaire. Les tokens sont les fragments de mots que les modèles d'IA lisent et écrivent.",
+      "Sur un MacBook Pro équipé d'une puce M4 Pro, l'exécution d'un petit modèle Gemma 4 sur le Neural Engine d'Apple a consommé 13,2 fois moins d'énergie qu'avec le moteur graphique par défaut. Sur le NPU Core Ultra d'Intel, Google fait état d'une génération de texte environ 1,3 fois plus rapide, pour à peu près moitié moins d'énergie par token."
+     ],
+     "problems": [],
+     "source": "5d4289a4eb4f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50952346",
+   "id": 50952346,
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a6757.2e16d0ba.fill-1200x600.jpg",
+   "score": 194,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google adds Nvidia, Apple and Intel accelerators to its LiteRT runtime",
+    "links": [
+     {
+      "text": "NPU",
+      "title": "Neural processing unit",
+      "url": "https://en.wikipedia.org/wiki/Neural_processing_unit"
+     },
+     {
+      "text": "llama.cpp",
+      "title": "Llama.cpp",
+      "url": "https://en.wikipedia.org/wiki/Llama.cpp"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google says its LiteRT software, which runs AI models directly on a user's own computer, now has new graphics chip and NPU backends. They run its Gemma 4 models up to 1.6 times faster on desktops and laptops.",
+     "An NPU, or neural processing unit, is a chip built specifically for AI calculations. Google built the three new backends with Nvidia, Apple and Intel. The company says developers can use them without writing code for each chip maker.",
+     "Google tested LiteRT on an Nvidia GeForce RTX 5080 graphics card. It says LiteRT processed a long 64,000-token prompt in 9.0 seconds, against 15.1 seconds for llama.cpp, a popular rival tool. Tokens are the word fragments AI models read and write.",
+     "On a MacBook Pro with an M4 Pro chip, running a small Gemma 4 model on Apple's Neural Engine used 13.2 times less energy than the default graphics backend. On Intel's Core Ultra NPU, Google reports about 1.3 times faster text generation at roughly half the energy per token."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797605867,
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+  },
+  "50953208": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "ilkkao",
+   "comments": 194,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested the app reports it can track changes in a live video feed, such as how many fingers a person is holding up.",
+     "Several commenters note that voice mode had been running on older models, and that a recent full-duplex model replaced GPT-4 in voice mode in July.",
+     "A commenter says the model could not tell apart two similar Chinese characters for buy and sell a few days earlier, but now can."
+    ],
+    "comment_count": 65,
+    "comments_read": 61,
+    "disagreement": "One commenter argues the model is useful and works well in practice, saying it can keep watching video and report changes without being prompted again. Others say its voice and tool use feel weaker than earlier versions.",
+    "links": [
+     {
+      "label": "OpenAI system card for GPT-Live-1.1",
+      "url": "https://deploymentsafety.openai.com/gpt-live-1-1#:~:text=GPT-Live-1.1%20is%20the%20successor%20model,default%20voice%20model%20for%20others."
+     },
+     {
+      "label": "Video showing an AI breaking down a rap beat into chords and drum patterns",
+      "url": "https://youtu.be/Q167QFddP50?t=146"
+     }
+    ],
+    "main_view": "Most commenters say the new model can listen and speak at once and can take video as input, but it does not send video back. They say the phrase full-duplex video is misleading marketing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir testé l'application, affirme qu'elle peut suivre les changements dans un flux vidéo en direct, comme le nombre de doigts levés par une personne.",
+      "Plusieurs commentateurs rappellent que le mode vocal fonctionnait jusqu'ici sur des modèles plus anciens. Un modèle full-duplex récent a remplacé GPT-4 dans le mode vocal en juillet, selon eux.",
+      "Un commentateur affirme que le modèle ne savait pas distinguer, quelques jours plus tôt, deux caractères chinois proches signifiant « acheter » et « vendre ». Il y parvient désormais, dit-il."
+     ],
+     "disagreement": "Un commentateur juge le modèle utile et efficace en pratique. Selon lui, il peut continuer à regarder une vidéo et signaler les changements sans nouvelle demande. D'autres trouvent sa voix et son usage des outils moins bons que dans les versions précédentes.",
+     "links": [
+      {
+       "label": "Fiche système d'OpenAI pour GPT-Live-1.1",
+       "url": "https://deploymentsafety.openai.com/gpt-live-1-1#:~:text=GPT-Live-1.1%20is%20the%20successor%20model,default%20voice%20model%20for%20others."
+      },
+      {
+       "label": "Vidéo montrant une IA qui décompose un beat de rap en accords et en rythmes de batterie",
+       "url": "https://youtu.be/Q167QFddP50?t=146"
+      }
+     ],
+     "main_view": "La plupart des commentateurs disent que le nouveau modèle peut écouter et parler en même temps et accepter de la vidéo en entrée. Il ne renvoie toutefois pas de vidéo. Selon eux, l'expression « vidéo en full-duplex » relève d'un marketing trompeur.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "55086497b041",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "OpenAI lance GPT-Live-1.2, un modèle vocal capable de regarder des vidéos en direct",
+     "links": [
+      {
+       "text": "full-duplex",
+       "title": "Duplex (canal de communication)",
+       "url": "https://fr.wikipedia.org/wiki/Duplex_(canal_de_communication)"
+      },
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenAI a lancé GPT-Live-1.2, un modèle vocal pour ChatGPT capable d'écouter, de parler et de regarder une vidéo en direct en même temps, selon l'entreprise.",
+      "Le modèle repose sur une conception « full-duplex » : il peut recevoir et envoyer des informations simultanément. Il traite la parole et les images issues de la caméra d'un téléphone ou d'un écran de téléphone partagé. Il confie les tâches de raisonnement plus complexes aux modèles plus puissants d'OpenAI. Selon OpenAI, les utilisateurs peuvent pointer la caméra vers un meuble en cours de montage, un lave-vaisselle en panne ou des panneaux de signalisation étrangers et recevoir des conseils en temps réel.",
+      "GPT-Live-1.2 devient le modèle vocal par défaut pour les abonnés payants de ChatGPT, avec la vidéo en direct et le partage d'écran sur iOS et Android. Les utilisateurs gratuits ont accès à une version baptisée GPT-Live-1.2 Quip. Les développeurs peuvent utiliser le modèle via l'API d'OpenAI, l'interface qui permet aux programmes d'accéder aux modèles de l'entreprise.",
+      "OpenAI affirme que le modèle a battu ou égalé ses concurrents sur 4 des 5 tests de référence portant sur la vidéo. L'entreprise prévient qu'il peut manquer des mouvements rapides, mal lire un texte de petite taille ou affirmer à tort qu'un utilisateur a terminé une étape."
+     ],
+     "problems": [],
+     "source": "15ac1b4d50f2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953208",
+   "id": 50953208,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "score": 424,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenAI releases GPT-Live-1.2 voice model that can also watch live video",
+    "links": [
+     {
+      "text": "full-duplex",
+      "title": "Duplex (telecommunications)",
+      "url": "https://en.wikipedia.org/wiki/Duplex_(telecommunications)"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI has released GPT-Live-1.2, a voice model for ChatGPT that can listen, speak and watch live video at the same time, the company says.",
+     "The model uses a \"full-duplex\" design, meaning it can take in and send information simultaneously. It processes speech and frames from a phone camera or shared phone screen, and hands harder reasoning tasks to OpenAI's larger models. OpenAI says users can point the camera at furniture being assembled, a broken dishwasher or foreign street signs and get guidance in real time.",
+     "GPT-Live-1.2 is now the default voice model for paying ChatGPT subscribers, with live video and screen sharing on iOS and Android. Free users get a version called GPT-Live-1.2 Quip. Developers can use the model through the OpenAI API, the interface programs use to access OpenAI's models.",
+     "OpenAI says the model beat or tied rivals on 4 of 5 video benchmarks. It warns the model may miss quick movements, misread small text or wrongly say a user completed a step."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797609879,
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  "50953345": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "guybedo",
+   "comments": 371,
+   "discussion": {
+    "additions": [
+     "The project's own documentation says it is a research preview that is not maintained and not accepting contributions, and that it has not been security audited.",
+     "A commenter who says they work on a related language says it is designed for agents, not humans. The commenter says its authors kept human readability mainly for review and for the model's own reasoning.",
+     "A commenter notes that pre and post conditions, checks on inputs and outputs of a function, date back to Hoare logic, a method from the 1960s, well before C++ contracts."
+    ],
+    "comment_count": 152,
+    "comments_read": 105,
+    "disagreement": "Several commenters argue that a lab-backed language is risky, since it is tied to one company and may not last. Others say the README is too vague about its guarantees, and that Rust or existing proof tools already cover most needs.",
+    "links": [
+     {
+      "label": "Rattle refinement details, the file a skeptical reader said lacks clear assumptions",
+      "url": "https://github.com/anthropics/rattle/blob/main/rattle/compiler/backend/refinement/DETAILS.md"
+     },
+     {
+      "label": "Wikipedia page on Hoare logic, the origin of pre and post conditions",
+      "url": "https://en.wikipedia.org/wiki/Hoare_logic"
+     },
+     {
+      "label": "Cinch, a separate prerelease language aimed at similar problems",
+      "url": "https://www.iankduncan.com/engineering/2026-11-24-introducing-cinch"
+     }
+    ],
+    "main_view": "Most commenters see Rattle as a serious effort at a language where programs are checked by formal proofs, meaning mathematical checks that code does what its spec says. Many expect AI-written code to rely on such checks, and several say humans may stop reading code altogether.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "La documentation du projet indique qu'il s'agit d'une préversion de recherche, qui n'est pas maintenue et n'accepte pas de contributions. Elle précise qu'aucun audit de sécurité n'a été mené.",
+      "Un commentateur, qui dit travailler sur un langage proche, affirme que celui-ci est conçu pour des agents et non pour des humains. Selon lui, ses auteurs ont conservé la lisibilité humaine surtout pour la relecture et pour le raisonnement du modèle lui-même.",
+      "Un commentateur rappelle que les préconditions et postconditions, des vérifications sur les entrées et les sorties d'une fonction, remontent à la logique de Hoare. Cette méthode date des années 1960, bien avant les contrats de C++."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent risqué un langage soutenu par un laboratoire, car il dépend d'une seule entreprise et pourrait ne pas durer. D'autres trouvent le README trop vague sur ses garanties. Selon eux, Rust ou les outils de preuve existants répondent déjà à la plupart des besoins.",
+     "links": [
+      {
+       "label": "Détails sur le raffinement dans Rattle, le fichier qui manque d'hypothèses claires selon un lecteur sceptique",
+       "url": "https://github.com/anthropics/rattle/blob/main/rattle/compiler/backend/refinement/DETAILS.md"
+      },
+      {
+       "label": "Page Wikipédia sur la logique de Hoare, à l'origine des préconditions et postconditions",
+       "url": "https://en.wikipedia.org/wiki/Hoare_logic"
+      },
+      {
+       "label": "Cinch, un autre langage en préversion qui vise des problèmes similaires",
+       "url": "https://www.iankduncan.com/engineering/2026-11-24-introducing-cinch"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans Rattle une tentative sérieuse de créer un langage dont les programmes sont vérifiés par des preuves formelles. Il s'agit de contrôles mathématiques qui garantissent que le code fait ce que prévoit sa spécification. Beaucoup s'attendent à ce que le code écrit par l'IA repose sur ce type de vérification. Plusieurs estiment que les humains pourraient cesser complètement de lire le code.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "93a57b5347e8",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Anthropic publie Rattle, un langage de programmation conçu pour du code prouvé correct",
+     "links": [
+      {
+       "text": "Rust, un langage de programmation conçu pour éviter les erreurs de mémoire",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "vérification formelle",
+       "title": "Vérification formelle",
+       "url": "https://fr.wikipedia.org/wiki/V%C3%A9rification_formelle"
+      },
+      {
+       "text": "zlib",
+       "title": "Zlib",
+       "url": "https://fr.wikipedia.org/wiki/Zlib"
+      },
+      {
+       "text": "x86",
+       "title": "X86",
+       "url": "https://fr.wikipedia.org/wiki/X86"
+      },
+      {
+       "text": "Mathlib",
+       "title": "Lean (assistant de preuve)",
+       "url": "https://fr.wikipedia.org/wiki/Lean_(assistant_de_preuve)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic a publié Rattle, un langage de programmation expérimental dont les programmes peuvent être prouvés mathématiquement corrects jusqu'aux octets exécutés par le processeur. L'entreprise le présente comme une préversion de recherche, sans maintenance ni audit de sécurité.",
+      "Rattle reprend la conception de Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Les programmeurs associent des conditions aux fonctions. Des preuves, écrites dans AnTT, l'assistant de preuve d'Anthropic, montrent que le code les respecte. Selon Anthropic, la vérification formelle, qui consiste à contrôler un logiciel par la preuve mathématique, devient nécessaire quand des modèles d'IA écrivent la plus grande partie du code.",
+      "Le projet comprend une version vérifiée de zlib, une bibliothèque de compression de fichiers. Selon Anthropic, elle décompresse environ 1,5 fois plus vite que la bibliothèque non vérifiée la plus rapide testée. Il inclut aussi un modèle des processeurs x86 sur lequel Linux démarre.",
+      "AnTT a vérifié plus de 230 000 théorèmes de Mathlib, une vaste bibliothèque de mathématiques formalisées associée à Lean. Anthropic précise que ses preuves supposent que le processeur et le noyau ne comportent aucun bug."
+     ],
+     "problems": [],
+     "source": "fe578daf2a87",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953345",
+   "id": 50953345,
+   "image": "https://opengraph.githubassets.com/1/anthropics/rattle",
+   "score": 621,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic releases Rattle, a programming language built for provably correct code",
+    "links": [
+     {
+      "text": "Rust, a programming language designed to prevent memory bugs",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "formal verification",
+      "title": "Formal verification",
+      "url": "https://en.wikipedia.org/wiki/Formal_verification"
+     },
+     {
+      "text": "zlib",
+      "title": "Zlib",
+      "url": "https://en.wikipedia.org/wiki/Zlib"
+     },
+     {
+      "text": "x86",
+      "title": "X86",
+      "url": "https://en.wikipedia.org/wiki/X86"
+     },
+     {
+      "text": "Lean's Mathlib",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic has published Rattle, an experimental programming language whose programs can be mathematically proved correct down to the bytes a processor runs. The company calls it a research preview that is not maintained and not security audited.",
+     "Rattle borrows its design from Rust, a programming language designed to prevent memory bugs. Programmers attach conditions to functions, and proofs, written in Anthropic's own proof assistant AnTT, show the code meets them. Anthropic says formal verification, the use of mathematical proof to check software, is needed when AI models write most code.",
+     "The project includes a verified zlib, a file compression library, that Anthropic says decompresses about 1.5 times as fast as the fastest unverified library it tested. It also includes a model of x86 processors on which Linux boots.",
+     "AnTT has checked over 230,000 theorems from Lean's Mathlib, a large library of formal mathematics. Anthropic says its proofs assume the processor and kernel have no bugs."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797610501,
+   "title": "Anthropic's Rattle Language",
+   "topics": [
+    "programming",
+    "ai"
+   ],
+   "url": "https://github.com/anthropics/rattle"
+  },
+  "50953587": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "_hmj",
+   "comments": 540,
+   "discussion": {
+    "additions": [
+     "Google says Helium beats Hydrogen on speed and cost, and matches Hydrogen's top intelligence score while using over 40% fewer output tokens, according to the company's launch post.",
+     "A commenter who says they run a multi-agent coding setup reports that routine work runs faster and cheaper on Helium, though they give no figures.",
+     "Another commenter says a Helium-based benchmark for creative writing scores close to Neon, Google's higher-tier model, but below Anthropic's Opus 5.5."
+    ],
+    "comment_count": 192,
+    "comments_read": 109,
+    "disagreement": "A few commenters defend the naming as whimsical and workable, and say the people who care will learn which model to use. One commenter argues Google's flash and pro split still applies under the new labels.",
+    "links": [
+     {
+      "label": "KradleBench results for Helium, a Minecraft-based test of AI agents",
+      "url": "https://www.kradle.ai/bench/gemini-4-helium"
+     },
+     {
+      "label": "DuoBench creative writing scores for Helium",
+      "url": "https://duobook.co/duobench#gemini-helium-high"
+     }
+    ],
+    "main_view": "Most commenters focus on the confusing model names rather than the model itself. Several say the element-based scheme gives no clear sign of size, price, or ability.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Google affirme que Helium surpasse Hydrogen en vitesse et en coût, selon l'annonce de lancement de l'entreprise. Il égale aussi le meilleur score d'intelligence de Hydrogen en produisant plus de 40 % de jetons de sortie en moins.",
+      "Un commentateur, qui dit utiliser un système de programmation à plusieurs agents, rapporte que les tâches courantes s'exécutent plus vite et à moindre coût avec Helium. Il ne donne toutefois aucun chiffre.",
+      "Un autre commentateur indique que Helium obtient, sur un test d'écriture créative, un score proche de celui de Neon, le modèle haut de gamme de Google. Ce score reste inférieur à celui d'Opus 5.5, d'Anthropic."
+     ],
+     "disagreement": "Quelques commentateurs défendent ces noms, qu'ils jugent fantaisistes mais utilisables. Selon eux, les personnes concernées apprendront quel modèle choisir. Un commentateur affirme que la distinction de Google entre « flash » et « pro » s'applique toujours sous les nouvelles appellations.",
+     "links": [
+      {
+       "label": "Résultats de Helium sur KradleBench, un test d'agents d'IA fondé sur Minecraft",
+       "url": "https://www.kradle.ai/bench/gemini-4-helium"
+      },
+      {
+       "label": "Scores d'écriture créative de Helium sur DuoBench",
+       "url": "https://duobook.co/duobench#gemini-helium-high"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'attardent sur les noms déroutants des modèles plutôt que sur le modèle lui-même. Plusieurs estiment que ce système fondé sur les éléments chimiques n'indique clairement ni la taille, ni le prix, ni les capacités.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b56f08a15ff5",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Google lance Gemini Helium, un modèle d'IA plus rapide et moins cher",
+     "links": [
+      {
+       "text": "tokens",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a lancé Gemini Helium, un modèle d'intelligence artificielle qui, selon l'entreprise, est plus rapide et moins cher que son prédécesseur, Gemini Hydrogen, tout en obtenant de meilleurs résultats aux tests.",
+      "Dans son réglage par défaut, Helium égale le meilleur score d'intelligence de Hydrogen en produisant plus de 40 % de tokens de sortie en moins, selon Google. Les tokens sont les unités de texte générées par un modèle. Lors de tests internes de programmation, l'entreprise dit avoir réduit les coûts estimés de 20 % à 30 % et achevé les tâches jusqu'à deux fois plus vite.",
+      "Selon Google, Helium est conçu pour les travaux à gros volume et pour servir de sous-agent, un modèle auxiliaire qui gère des tâches plus petites pour un modèle plus grand. Lors de tests internes, les développeurs ont annulé ou défait ses modifications de code 40 % moins souvent que celles de Hydrogen.",
+      "Helium coûte 1,50 dollar par million de tokens en entrée et 7,50 dollars par million de tokens en sortie. Sa fenêtre de contexte, la quantité de texte qu'il peut prendre en compte en une fois, atteint 1 million de tokens. Il est en cours de déploiement dans l'application Gemini, les outils pour développeurs de Google et Search."
+     ],
+     "problems": [],
+     "source": "31aff8c38b4e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953587",
+   "id": 50953587,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+   "score": 655,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google releases Gemini Helium, a faster and cheaper AI model",
+    "links": [
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has released Gemini Helium, an artificial intelligence model it says is faster and cheaper than its predecessor, Gemini Hydrogen, while scoring higher on tests.",
+     "At its default setting, Helium matches Hydrogen's top intelligence score while producing over 40% fewer output tokens, the units of text a model generates, according to Google. In internal coding tests, the company says it cut estimated costs by 20% to 30% and finished tasks up to twice as fast.",
+     "Google says Helium is designed for high-volume work and for running as a subagent, a helper model that handles smaller tasks for a larger one. In internal tests, developers cancelled or reverted its code edits 40% less often than Hydrogen's.",
+     "Helium costs $1.50 per million input tokens and $7.50 per million output tokens. It has a context window, the amount of text it can consider at once, of 1 million tokens. It is rolling out in the Gemini app, Google's developer tools and Search."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797611592,
+   "title": "Gemini Helium",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  "50953837": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "jruohonen",
+   "comments": 94,
+   "discussion": {
+    "additions": [
+     "A commenter who says they use an AI tool to review their own papers reports that it checks formulas and proofs closely and finds overlooked related work.",
+     "A commenter who says they chair a major conference argues that low-effort authors and reviewers now use AI at scale. Careful researchers gain far less speed, so the imbalance grows.",
+     "Several commenters point to mega-journals such as PLOS One and Scientific Reports, which publish sound work without judging novelty or impact."
+    ],
+    "comment_count": 94,
+    "comments_read": 58,
+    "disagreement": "One commenter argues that AI reviews could be used as a first filter, cutting the workload of human reviewers. Others counter that automated rejections would be hard to appeal and that a person's life work could be dismissed by a tool.",
+    "links": [
+     {
+      "label": "PubPub, a platform for publishing first and reviewing afterward",
+      "url": "https://www.pubpub.org/"
+     },
+     {
+      "label": "Essay arguing humans, not AI models, are now the bottleneck in research",
+      "url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai"
+     }
+    ],
+    "main_view": "Most commenters agree that conference peer review is overwhelmed, with submissions rising sharply and AI tools producing both papers and reviews of uneven quality. Many say the system was already flawed before AI and that the strain has only made the problems visible.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser un outil d'IA pour relire ses propres articles, rapporte que celui-ci vérifie de près les formules et les démonstrations et repère des travaux connexes négligés.",
+      "Un commentateur, qui dit présider une grande conférence, affirme que les auteurs et évaluateurs peu scrupuleux utilisent désormais l'IA à grande échelle. Les chercheurs rigoureux y gagnent bien moins de temps, si bien que le déséquilibre s'accroît.",
+      "Plusieurs commentateurs citent des mégarevues comme PLOS One et Scientific Reports, qui publient des travaux solides sans juger de leur nouveauté ni de leur impact."
+     ],
+     "disagreement": "Un commentateur soutient que les évaluations rédigées par l'IA pourraient servir de premier filtre et alléger la charge des évaluateurs humains. D'autres répondent que des rejets automatiques seraient difficiles à contester et que l'œuvre de toute une vie pourrait être écartée par un outil.",
+     "links": [
+      {
+       "label": "PubPub, une plateforme pour publier d'abord et évaluer ensuite",
+       "url": "https://www.pubpub.org/"
+      },
+      {
+       "label": "Essai selon lequel les humains, et non les modèles d'IA, sont désormais le goulet d'étranglement de la recherche",
+       "url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'accordent à dire que l'évaluation par les pairs des conférences est débordée. Les soumissions augmentent fortement et les outils d'IA produisent des articles comme des évaluations de qualité inégale. Beaucoup estiment que le système avait déjà des défauts avant l'IA et que la pression n'a fait que les rendre visibles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "0f484184edc4",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un informaticien propose de séparer les rôles des conférences pour soulager l'évaluation par les pairs",
+     "links": [
+      {
+       "text": "arXiv",
+       "title": "ArXiv",
+       "url": "https://fr.wikipedia.org/wiki/ArXiv"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'informaticien Rohan Padhye affirme que les conférences universitaires en informatique sont saturées parce qu'une seule décision d'acceptation ou de rejet sert trop d'objectifs. Selon lui, l'acceptation d'un article doit à la fois vérifier sa solidité, accompagner les auteurs, compter pour leur carrière et leur offrir un créneau de présentation.",
+      "Les soumissions ne cessent d'augmenter, écrit-il. ASE, une conférence consacrée au génie logiciel, est passée de 587 à 1 181 soumissions entre 2024 et 2025. Selon lui, les outils d'IA facilitent la production d'articles. Dans le même temps, des viviers d'évaluateurs plus larges dégradent l'adéquation entre les articles et l'expertise des relecteurs. Il cite une expérience dans laquelle 57 % des articles acceptés par un comité de NeurIPS ont été rejetés par un second comité indépendant.",
+      "Rohan Padhye propose de limiter les soumissions à deux ou trois par auteur et par cycle. Il publierait tous les travaux solides, à la manière du site de prépublications arXiv, un dépôt gratuit d'articles de recherche, avec des évaluations publiques et signées. Les chercheurs rédigeraient de courts « temps forts » sur leurs meilleurs travaux récents. Ceux-ci serviraient aux décisions de promotion et à candidater pour des présentations en conférence sur des recherches achevées au cours des deux ou trois mois précédents."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "229ace782132",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50953837",
+   "id": 50953837,
+   "score": 127,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Computer scientist proposes splitting conference roles to fix overloaded peer review",
+    "links": [
+     {
+      "text": "arXiv",
+      "title": "ArXiv",
+      "url": "https://en.wikipedia.org/wiki/ArXiv"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, computer scientist Rohan Padhye argues that academic conferences in computer science are overloaded because one accept-or-reject decision serves too many purposes. He says a paper acceptance is expected to check soundness, mentor authors, earn career credit and win a speaking slot.",
+     "Submissions keep rising, he writes. ASE, a software engineering conference, went from 587 to 1,181 submissions between 2024 and 2025. He says AI tools make it easier to produce papers, while larger reviewer pools mean poorer matching of expertise. He cites an experiment in which 57% of papers accepted by one NeurIPS committee were rejected by a second, independent one.",
+     "Padhye proposes capping submissions at two or three per author per cycle. He would publish all sound work, much as the preprint site arXiv, a free repository of research papers, does, with public, signed reviews. Researchers would write short \"highlights\" of their best recent work, used for promotion decisions and for bidding on conference talks about research finished in the past two or three months."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797612509,
+   "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+   "topics": [
+    "science",
+    "culture"
+   ],
+   "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html"
+  },
+  "50954980": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "rendx",
+   "comments": 18,
+   "fr": {
+    "summary": {
+     "headline": "Swarmholler permet de chercher des livres et des articles scientifiques hors ligne",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Swarmholler, un projet open source publié sur GitHub, construit des index de recherche locaux à partir des copies de la base de données d'Anna's Archive et d'autres catalogues de livres et d'articles. Les utilisateurs peuvent ainsi les consulter sans connexion à Internet.",
+      "L'outil stocke les catalogues dans SQLite, une base de données contenue dans un seul fichier. Son catalogue de départ associe une copie de Z-Library arrêtée en août 2022 et le Project Gutenberg. Selon les développeurs, leur première version contenait 11,86 millions de notices dans un fichier de 1,71 Gio.",
+      "Quand un utilisateur choisit un fichier, Swarmholler peut retrouver le torrent qui le contient, c'est-à-dire un fichier partagé directement entre les ordinateurs des utilisateurs. Il télécharge les morceaux nécessaires et les vérifie à l'aide d'une empreinte, une signature des octets attendus. Pour les articles dotés d'un DOI, un identifiant permanent des publications scientifiques, il peut chercher un PDF gratuit via OpenAlex.",
+      "Récupérer un seul article de 200 751 octets peut exiger un téléchargement de 639 Mo, car les articles sont regroupés dans de gros fichiers ZIP. Le projet affirme n'avoir aucun lien avec Anna's Archive."
+     ],
+     "problems": [],
+     "source": "8e94f9a49392",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50954980",
+   "id": 50954980,
+   "image": "https://opengraph.githubassets.com/1/emberian/swarmholler",
+   "score": 259,
+   "summary": {
+    "article_type": "release",
+    "headline": "Swarmholler lets users search book and paper catalogs offline",
+    "links": [
+     {
+      "text": "SQLite",
+      "title": "SQLite",
+      "url": "https://en.wikipedia.org/wiki/SQLite"
+     },
+     {
+      "text": "torrent",
+      "title": "BitTorrent",
+      "url": "https://en.wikipedia.org/wiki/BitTorrent"
+     },
+     {
+      "text": "hash",
+      "title": "Cryptographic hash function",
+      "url": "https://en.wikipedia.org/wiki/Cryptographic_hash_function"
+     },
+     {
+      "text": "DOI",
+      "title": "Digital object identifier",
+      "url": "https://en.wikipedia.org/wiki/Digital_object_identifier"
+     },
+     {
+      "text": "Anna's Archive",
+      "title": "Anna's Archive",
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Swarmholler, an open-source project on GitHub, builds local search indexes from Anna's Archive database dumps and other book and paper catalogs, letting users search them without an internet connection.",
+     "The tool stores catalogs in SQLite, a database that lives in a single file. Its starter catalog combines a Z-Library snapshot through August 2022 with Project Gutenberg. The developers say their first build held 11.86 million records in a 1.71 GiB file.",
+     "When a user picks a file, Swarmholler can find the torrent, a file shared directly between users' computers, that contains it. It downloads the needed pieces and checks them against a hash, a fingerprint of the expected bytes. For papers with a DOI, a permanent identifier for academic papers, it can look for a free PDF through OpenAlex.",
+     "Fetching one 200,751-byte paper can require a 639 MB download, because papers are bundled in large ZIP files. The project says it is unaffiliated with Anna's Archive."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797617076,
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "topics": [
+    "culture",
+    "programming"
+   ],
+   "url": "https://github.com/emberian/swarmholler"
+  },
+  "50955002": {
+   "article_status": "unavailable",
+   "best_rank": 2,
+   "by": "rendx",
+   "comments": 293,
+   "discussion": {
+    "additions": [
+     "A commenter says the archive's files are named by ID with the extension removed, so a program could restore the file types and titles.",
+     "A commenter who says they run a torrent tool reports that some seeders on low-bandwidth connections come and go, so dead torrents sometimes revive.",
+     "A commenter says debrid services, which cache torrent files on their own servers, may hold many of these torrents, though cached copies are often purged after a few months."
+    ],
+    "comment_count": 293,
+    "comments_read": 112,
+    "disagreement": "Several commenters doubt that grabbing a dead torrent helps much, since without seeders the download cannot finish. Others argue that copyright law makes large-scale copying a legal risk, and one calls the project a bad look on the front page.",
+    "links": [
+     {
+      "label": "Go tool that checks disk space and selects endangered torrents to seed",
+      "url": "https://github.com/edwinavalos/seedkeeper"
+     },
+     {
+      "label": "Fork of the ATor dashboard that updates every 15 minutes",
+      "url": "https://matrixmanatyrservice.github.io/ATor/"
+     },
+     {
+      "label": "Peer-to-peer code hosting project",
+      "url": "https://radicle.dev/"
+     }
+    ],
+    "main_view": "Most commenters focus on the torrents labeled dead, which have no active seeders right now. Many say the label is misleading, since a seeder may return and the small files can still be useful.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, les fichiers de l'archive portent un identifiant en guise de nom et n'ont plus d'extension. Un programme pourrait donc rétablir les types de fichiers et les titres.",
+      "Un commentateur, qui dit gérer un outil de torrent, rapporte que certains seeders disposant de connexions à faible débit vont et viennent. Des torrents morts reprennent donc parfois vie.",
+      "Selon un commentateur, les services de debrid, qui conservent des fichiers torrent en cache sur leurs propres serveurs, pourraient détenir nombre de ces torrents. Les copies en cache sont toutefois souvent supprimées au bout de quelques mois."
+     ],
+     "disagreement": "Plusieurs commentateurs doutent de l'intérêt de récupérer un torrent mort, car sans seeder le téléchargement ne peut pas aboutir. D'autres estiment que le droit d'auteur fait de la copie à grande échelle un risque juridique. L'un d'eux juge que la présence du projet en page d'accueil donne une mauvaise image.",
+     "links": [
+      {
+       "label": "Outil en Go qui vérifie l'espace disque et choisit des torrents menacés à partager",
+       "url": "https://github.com/edwinavalos/seedkeeper"
+      },
+      {
+       "label": "Fork du tableau de bord ATor actualisé toutes les 15 minutes",
+       "url": "https://matrixmanatyrservice.github.io/ATor/"
+      },
+      {
+       "label": "Projet d'hébergement de code en pair-à-pair",
+       "url": "https://radicle.dev/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent aux torrents dits « morts », qui n'ont pour l'instant aucun seeder actif. Beaucoup jugent cette étiquette trompeuse. Un seeder peut revenir, et les petits fichiers peuvent rester utiles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "21ca53ab4ce5",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un tableau de bord bénévole repère les torrents d'Anna's Archive menacés de disparition",
+     "links": [
+      {
+       "text": "Anna's Archive",
+       "title": "Anna's Archive",
+       "url": "https://fr.wikipedia.org/wiki/Anna's_Archive"
+      },
+      {
+       "text": "BitTorrent",
+       "title": "BitTorrent",
+       "url": "https://fr.wikipedia.org/wiki/BitTorrent"
+      },
+      {
+       "text": "liens magnet",
+       "title": "Magnet (standard)",
+       "url": "https://fr.wikipedia.org/wiki/Magnet_(standard)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un projet baptisé ATor a publié un tableau de bord en temps réel qui montre l'état d'un essaim de torrents. Cet essaim partage les fichiers d'Anna's Archive, une vaste collection en ligne de livres et d'articles scientifiques.",
+      "Avec BitTorrent, un système de partage de fichiers directement entre les ordinateurs des utilisateurs, un fichier ne reste disponible que tant que des internautes continuent à le « seeder ». Cela signifie qu'ils en gardent une copie et l'envoient à d'autres. Le tableau de bord classe les torrents en quatre groupes selon le nombre de sources : morts (aucune), critiques (une ou deux), menacés (trois à cinq) et sains (plus de cinq).",
+      "Les visiteurs peuvent indiquer l'espace disque dont ils disposent. Un « générateur de seed » sélectionne alors les torrents les plus menacés qui y tiennent. Ils copient ensuite des liens magnet, des codes courts qui lancent un téléchargement, dans un logiciel de torrent et continuent à partager.",
+      "Les données proviennent du catalogue de torrents combiné de l'archive, avec une référence datée du 10 décembre 2026. Chacun peut les actualiser en lançant un script disponible sur le dépôt GitHub du projet, puis en soumettant les résultats."
+     ],
+     "problems": [],
+     "source": "33464536a038",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50955002",
+   "id": 50955002,
+   "score": 1006,
+   "summary": {
+    "article_type": "other",
+    "headline": "Volunteer dashboard tracks which Anna's Archive torrents are at risk of disappearing",
+    "links": [
+     {
+      "text": "Anna's Archive",
+      "title": "Anna's Archive",
+      "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+     },
+     {
+      "text": "BitTorrent",
+      "title": "BitTorrent",
+      "url": "https://en.wikipedia.org/wiki/BitTorrent"
+     },
+     {
+      "text": "magnet links",
+      "title": "Magnet URI scheme",
+      "url": "https://en.wikipedia.org/wiki/Magnet_URI_scheme"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A project called ATor has published a live dashboard showing the health of a torrent swarm. The swarm shares the files of Anna's Archive, a large online collection of books and papers.",
+     "BitTorrent, a system for sharing files directly between users' computers, keeps a file available only while people keep \"seeding\" it, meaning they hold a copy and upload it to others. The dashboard sorts torrents into four groups by the number of seeders: dead (none), critical (one or two), endangered (three to five) and healthy (more than five).",
+     "Visitors can enter how much disk space they can spare, and a \"seed generator\" picks the most at-risk torrents that fit. They then copy magnet links, short codes that start a download, into a torrent program and keep seeding.",
+     "The data comes from the archive's combined torrent catalog, with a December 10, 2026 baseline. Anyone can refresh it by running a script from the project's GitHub repository and submitting the results."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797617161,
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "topics": [
+    "culture",
+    "security"
+   ],
+   "url": "https://project-elyx.github.io/ATor/"
+  },
+  "50955223": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "dp-hackernews",
+   "comments": 79,
+   "discussion": {
+    "additions": [
+     "A commenter says a scam-call problem is already common, and that people now assume every call may be a scam.",
+     "A commenter who says they have worked with HMRC says the agency is hard to deal with, and that other government departments find it painful too.",
+     "A commenter says the UK regulator's enforcement page holds a PDF with the full reprimand text."
+    ],
+    "comment_count": 79,
+    "comments_read": 50,
+    "disagreement": "One commenter argues that the taxation-as-theft view is a valid position, and that tax agencies are unremarkable in taking money. Others push back that this is a separate matter from the data breach.",
+    "links": [
+     {
+      "label": "UK data regulator's enforcement notice on HMRC",
+      "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/"
+     },
+     {
+      "label": "CIFAS protective registration service for identity theft victims",
+      "url": "https://www.cifas.org.uk/pr"
+     },
+     {
+      "label": "Wikipedia article on the view that taxation is theft",
+      "url": "https://en.wikipedia.org/wiki/Taxation_as_theft"
+     }
+    ],
+    "main_view": "Most commenters say the breach shows HMRC, the UK tax agency, is badly run and slow to act. Several say the data taken, such as caller names and call times, could help scammers.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que les appels frauduleux sont déjà un problème courant et que les gens partent désormais du principe que tout appel peut être une arnaque.",
+      "Un commentateur, qui dit avoir travaillé avec le HMRC, affirme que l'administration est difficile à traiter et que les autres ministères la trouvent eux aussi pénible.",
+      "Un commentateur indique que la page consacrée aux sanctions du régulateur britannique contient un PDF avec le texte intégral du rappel à l'ordre."
+     ],
+     "disagreement": "Un commentateur défend l'idée que l'impôt est un vol comme une position valable. Selon lui, les administrations fiscales ne se distinguent en rien des autres quand elles prennent de l'argent. D'autres lui répondent que cette question est distincte de la fuite de données.",
+     "links": [
+      {
+       "label": "Avis de sanction du régulateur britannique des données visant le HMRC",
+       "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/"
+      },
+      {
+       "label": "Service d'enregistrement protecteur de CIFAS pour les victimes d'usurpation d'identité",
+       "url": "https://www.cifas.org.uk/pr"
+      },
+      {
+       "label": "Article de Wikipédia sur l'idée que l'impôt est un vol",
+       "url": "https://en.wikipedia.org/wiki/Taxation_as_theft"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que cette fuite montre que le HMRC, l'administration fiscale britannique, est mal géré et lent à réagir. Plusieurs jugent que les données dérobées, comme le nom des appelants et l'heure des appels, pourraient aider des escrocs.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "cfb456be4367",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des pirates ont volé les données de 8,5 millions de personnes au fisc britannique",
+     "links": [
+      {
+       "text": "WebLogic server",
+       "title": "Oracle Fusion Middleware",
+       "url": "https://en.wikipedia.org/wiki/Oracle_Fusion_Middleware"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des pirates informatiques ont dérobé les noms et adresses de 8,5 millions de personnes au HMRC, l'administration fiscale britannique. Le HMRC n'a jamais prévenu les personnes concernées, selon un blâme publié vendredi par le régulateur britannique de la protection des données.",
+      "Selon l'Information Commissioner's Office, le HMRC a appris en mars 2023 l'existence d'une faille, révélée pour la première fois en 2017, dans WebLogic server d'Oracle, un logiciel qui fait tourner des applications d'entreprise. Le HMRC a jugé le risque acceptable car il prévoyait de quitter prochainement ce centre de données. Le déménagement a pris du retard. Les attaquants ont exploité la faille plus tard dans l'année et sont restés actifs au moins jusqu'au 25 octobre 2023.",
+      "Le National Cyber Security Centre britannique a alerté le HMRC en janvier 2024. Les données volées proviennent du centre d'appels et comprennent les noms, adresses et heures d'appel des usagers. Le régulateur a estimé que la fuite aurait pu être évitée, mais n'a pas obligé le HMRC à informer les personnes touchées.",
+      "Le HMRC accepte ces conclusions et affirme qu'aucun compte n'a été consulté. Il dit qu'il ne contactera pas les personnes concernées, car les données présentaient un faible risque de préjudice."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "7fd0a0aa503a",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50955223",
+   "id": 50955223,
+   "image": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
+   "score": 425,
+   "summary": {
+    "article_type": "news",
+    "headline": "Hackers stole data on 8.5 million people from British tax agency",
+    "links": [
+     {
+      "text": "WebLogic server",
+      "title": "Oracle Fusion Middleware",
+      "url": "https://en.wikipedia.org/wiki/Oracle_Fusion_Middleware"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Hackers stole the names and addresses of 8.5 million people from HMRC, the British tax agency. HMRC has never told those affected, according to a reprimand from Britain's data protection regulator issued on Friday.",
+     "The Information Commissioner's Office says HMRC learned in March 2023 of a flaw, first disclosed in 2017, in Oracle's WebLogic server, software that runs business applications. HMRC judged the risk acceptable because it planned to leave that data center soon. The move slipped, and attackers used the flaw later that year, staying active until at least October 25, 2023.",
+     "Britain's National Cyber Security Centre alerted HMRC in January 2024. The stolen call center records include callers' names, addresses and contact times. The regulator found the breach could have been avoided but did not require HMRC to notify people.",
+     "HMRC accepts the findings and says no accounts were accessed. It says it will not contact those affected because the data posed a low risk of harm."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797618059,
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "topics": [
+    "security",
+    "policy"
+   ],
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+  },
+  "50956530": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "V3sr",
+   "comments": 85,
+   "discussion": {
+    "additions": [
+     "The project author says the model fits in a 24 GB graphics card by keeping its expert layers in system memory and moving them over the PCIe bus as needed. Expert layers are the parts of a mixture-of-experts model that activate only for certain inputs.",
+     "The author reports a perplexity and divergence test against the full-precision model, showing only a small quality loss. Perplexity is a standard score for how well a model predicts text.",
+     "A commenter who says they run the model on a Strix Halo machine reports 70 to 140 tokens per second and over 2,000 tokens per second for prompt processing. Several other commenters with different hardware report similar speeds for other models."
+    ],
+    "comment_count": 85,
+    "comments_read": 57,
+    "disagreement": "Several commenters argue that tokens per second is a misleading headline because heavy quantization, which shrinks model precision to save memory, can hide quality loss. One commenter says the 107.9 figure comes from a test too short to show expert swapping or long-context behavior, and suggests a different engine for real work.",
+    "links": [
+     {
+      "label": "chonk.cpp project repository, the engine behind the speed claims",
+      "url": "https://github.com/V3sr/chonk.cpp"
+     },
+     {
+      "label": "Basalt engine, suggested as a more mainstream way to run the model",
+      "url": "https://github.com/jesdga95/basalt"
+     },
+     {
+      "label": "Proposed upstream changes to llama.cpp, the widely used local model software",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35101"
+     }
+    ],
+    "main_view": "Most commenters say the 107.9 tokens per second figure is real but narrow, measured on a short test with 4K context and a repeated prompt. Several say longer context drops the speed to about 60 to 70 tokens per second, and they want better measures of quality.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "L'auteur du projet dit que le modèle tient dans une carte graphique de 24 Go. Il conserve pour cela ses couches d'experts en mémoire système et les transfère par le bus PCIe selon les besoins. Les couches d'experts sont les parties d'un modèle à mélange d'experts qui ne s'activent que pour certaines entrées.",
+      "L'auteur fait état d'un test de perplexité et de divergence par rapport au modèle en pleine précision. Ce test montre une faible perte de qualité. La perplexité est un score courant qui mesure la capacité d'un modèle à prédire un texte.",
+      "Un commentateur, qui dit faire tourner le modèle sur une machine Strix Halo, fait état de 70 à 140 jetons par seconde. Il annonce plus de 2 000 jetons par seconde pour le traitement des requêtes. Plusieurs autres commentateurs, équipés d'un matériel différent, rapportent des vitesses comparables pour d'autres modèles."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que le nombre de jetons par seconde est un indicateur trompeur. Selon eux, une quantification poussée, qui réduit la précision du modèle pour économiser de la mémoire, peut masquer une perte de qualité. Un commentateur affirme que le chiffre de 107,9 provient d'un test trop court pour révéler les échanges d'experts ou le comportement sur un long contexte. Il conseille un autre moteur pour un usage réel.",
+     "links": [
+      {
+       "label": "Dépôt du projet chonk.cpp, le moteur à l'origine des chiffres de vitesse",
+       "url": "https://github.com/V3sr/chonk.cpp"
+      },
+      {
+       "label": "Moteur Basalt, proposé comme moyen plus courant de faire tourner le modèle",
+       "url": "https://github.com/jesdga95/basalt"
+      },
+      {
+       "label": "Modifications proposées pour llama.cpp, le logiciel très répandu pour exécuter des modèles en local",
+       "url": "https://github.com/ggml-org/llama.cpp/pull/35101"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent le chiffre de 107,9 jetons par seconde réel mais limité. Il a été mesuré lors d'un test court, avec un contexte de 4K et une requête répétée. Plusieurs affirment qu'un contexte plus long fait tomber la vitesse à environ 60 à 70 jetons par seconde. Ils réclament de meilleures mesures de la qualité.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "0d8244bf7d81",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un logiciel libre fait tourner une IA de 95 milliards de paramètres sur une carte graphique",
+     "links": [
+      {
+       "text": "llama.cpp",
+       "title": "Llama.cpp",
+       "url": "https://en.wikipedia.org/wiki/Llama.cpp"
+      },
+      {
+       "text": "mélange d'experts",
+       "title": "Mélange d'experts",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9lange_d'experts"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur a publié chonk.cpp, une version modifiée de llama.cpp, le logiciel libre qui fait tourner des modèles de langage d'IA sur des ordinateurs personnels. Selon la page du projet, il fait tourner un modèle de 95 milliards de paramètres sur une seule carte graphique RTX 3090 de 24 Go. Il atteint 108,2 tokens, ou fragments de mots, par seconde.",
+      "Le modèle, NemoChonk-Nano-95B-A7B, repose sur une architecture de mélange d'experts, qui n'utilise qu'une petite partie de ses poids pour chaque mot. Ses fichiers occupent 49,7 Gio, plus du double de la mémoire de la carte. L'outil garde sur la carte graphique les parties les plus utilisées. Il va chercher le reste dans la mémoire principale de l'ordinateur au besoin.",
+      "Sur la même machine sous Windows, le projet fait état de vitesses de décodage 2,26 à 2,45 fois supérieures à celles de llama.cpp dans sa version standard. Il indique aussi 18,3 tokens par seconde sur une RTX 3060 de 12 Go et 266,3 sur une RTX PRO 6000 de 96 Go.",
+      "Selon le développeur, la compression du modèle a augmenté de 0,17 % son taux d'erreur sur un test de texte standard. Des scripts d'installation sont disponibles pour Linux et Windows."
+     ],
+     "problems": [
+      "Headline has 16 words (max 14)."
+     ],
+     "source": "98eb5d18bb97",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50956530",
+   "id": 50956530,
+   "image": "https://opengraph.githubassets.com/1/V3sr/chonk.cpp",
+   "score": 259,
+   "summary": {
+    "article_type": "release",
+    "headline": "Open-source tool runs a 95-billion-parameter AI model on one gaming GPU",
+    "links": [
+     {
+      "text": "llama.cpp",
+      "title": "Llama.cpp",
+      "url": "https://en.wikipedia.org/wiki/Llama.cpp"
+     },
+     {
+      "text": "mixture-of-experts",
+      "title": "Mixture of experts",
+      "url": "https://en.wikipedia.org/wiki/Mixture_of_experts"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer has released chonk.cpp, a modified version of llama.cpp, the free software that runs AI language models on personal computers. According to the project page, it runs a 95-billion-parameter model on a single 24 GB RTX 3090 graphics card at 108.2 tokens, or word fragments, per second.",
+     "The model, NemoChonk-Nano-95B-A7B, is a mixture-of-experts design, which uses only a small part of its weights for each word. Its files take 49.7 GiB, more than twice the card's memory. The tool keeps frequently used parts on the graphics card and fetches the rest from the computer's main memory as needed.",
+     "On the same Windows machine, the project reports decoding speeds 2.26 to 2.45 times faster than standard llama.cpp. It also lists 18.3 tokens per second on a 12 GB RTX 3060 and 266.3 on a 96 GB RTX PRO 6000.",
+     "The developer says compressing the model raised its error on a standard text test by 0.17 percent. Install scripts are available for Linux and Windows."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797623838,
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "topics": [
+    "ai",
+    "hardware"
+   ],
+   "url": "https://github.com/V3sr/chonk.cpp"
+  },
+  "50956647": {
+   "article_status": "unavailable",
+   "best_rank": 12,
+   "by": "colejohnson66",
+   "comments": 36,
+   "discussion": {
+    "additions": [
+     "A commenter points out that the site has a Catalan version because the .cat web domain ending requires one.",
+     "A commenter says the original Bongo Cat site, or a similar classic, may have stopped working, and another notes the older Zombo.com site was re-registered and changed."
+    ],
+    "comment_count": 36,
+    "comments_read": 30,
+    "disagreement": "Several commenters report a short delay between a tap and the sound, which one says is annoying. Another says the sound response is surprisingly quick for a web page.",
+    "links": [
+     {
+      "label": "Wikipedia article on the .cat domain ending",
+      "url": "https://en.wikipedia.org/wiki/.cat"
+     },
+     {
+      "label": "Sound-making web toy recommended by a commenter",
+      "url": "https://sonicgarbage.greg.technology/"
+     },
+     {
+      "label": "Zombo.com, a classic early web site",
+      "url": "https://zombo.com/"
+     }
+    ],
+    "main_view": "Most commenters enjoy the new web version of Bongo Cat, a site where clicking or tapping plays bongo and meow sounds. Several praise the playful, retro feel and say it brings back memories of early internet sites.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur fait remarquer que le site existe en catalan, car l'extension de domaine .cat l'impose.",
+      "Un commentateur dit que le site Bongo Cat d'origine, ou un classique du même genre, ne fonctionne peut-être plus. Un autre note que l'ancien site Zombo.com a été racheté et modifié."
+     ],
+     "disagreement": "Plusieurs commentateurs signalent un court délai entre le toucher et le son, ce qu'un d'entre eux juge agaçant. Un autre trouve au contraire que le son réagit étonnamment vite pour une page web.",
+     "links": [
+      {
+       "label": "Article de Wikipédia sur l'extension de domaine .cat",
+       "url": "https://en.wikipedia.org/wiki/.cat"
+      },
+      {
+       "label": "Jouet web sonore recommandé par un commentateur",
+       "url": "https://sonicgarbage.greg.technology/"
+      },
+      {
+       "label": "Zombo.com, un classique des débuts du web",
+       "url": "https://zombo.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs apprécient la nouvelle version web de Bongo Cat, un site où chaque clic ou chaque toucher sur l'écran déclenche des sons de bongo et des miaulements. Plusieurs saluent son côté ludique et rétro. Ils disent qu'il leur rappelle les premiers sites d'internet.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f2543b226521",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le site Bongo Cat permet de jouer de la musique avec un chat animé",
+     "links": [
+      {
+       "text": "mème",
+       "title": "Mème (contenu virtuel)",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A8me_(contenu_virtuel)"
+      },
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Bongo Cat, un site créé par Eric Huber, permet aux visiteurs de jouer d'instruments de musique depuis leur clavier. Un chat de dessin animé les frappe à l'écran.",
+      "Chaque touche déclenche un son. Les touches A et D jouent les bongos, C une cymbale, F une cloche de vache et B un tambourin. Les touches numériques jouent des notes de piano. La rangée supérieure de lettres, de Q à P, joue du marimba. La barre d'espace fait miauler le chat.",
+      "Le site attribue les dessins à @StrayRogue et le mème d'origine à @DitzyFlama. Un mème est une image ou une vidéo humoristique largement copiée et détournée en ligne. Une version en catalan est disponible. Le code du site est publié sur GitHub, un service de partage de projets logiciels."
+     ],
+     "problems": [],
+     "source": "d9c51e880bd9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50956647",
+   "id": 50956647,
+   "image": "https://bongo.cat/meta/thumbnail.png",
+   "score": 227,
+   "summary": {
+    "article_type": "other",
+    "headline": "Bongo Cat website lets visitors play instruments with an animated cat",
+    "links": [
+     {
+      "text": "meme",
+      "title": "Internet meme",
+      "url": "https://en.wikipedia.org/wiki/Internet_meme"
+     },
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Bongo Cat, a website built by Eric Huber, lets visitors play musical instruments from their keyboard while a cartoon cat strikes them on screen.",
+     "Each key triggers a sound. The A and D keys play the bongos, C a cymbal, F a cowbell and B a tambourine. The number keys play piano notes, and the top row of letters, Q to P, plays a marimba. The space bar makes the cat meow.",
+     "The site credits the artwork to @StrayRogue and the original meme to @DitzyFlama. A meme is a joke image or video copied and adapted widely online. A Catalan version is available, and the site's code is published on GitHub, a service for sharing software projects."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797624409,
+   "title": "Bongo Cat",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://bongo.cat/"
+  },
+  "50957123": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "aghuang",
+   "comments": 188,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work as a professional reverse engineer says AI tools handle compiled binaries well, so hiding source adds little protection.",
+     "Commenters note that Cockroach Labs had already moved to source-available licensing in 2019, so this step is a further change rather than a first one.",
+     "Commenters point out that the last open source release, version 23.1.28, was re-licensed under Apache 2.0 in April 2026. Forks such as Oxide's and Cloudflare's already exist."
+    ],
+    "comment_count": 188,
+    "comments_read": 108,
+    "disagreement": "A few commenters accept the security argument in part. They say open code still helps catch bugs, and that the risk is that attackers now find bugs faster than defenders can fix them.",
+    "links": [
+     {
+      "label": "Last CockroachDB release under the Business Source License",
+      "url": "https://github.com/cockroachdb/cockroach/releases/tag/v23.1.28"
+     },
+     {
+      "label": "Oxide's fork of CockroachDB",
+      "url": "https://github.com/oxidecomputer/cockroach"
+     },
+     {
+      "label": "Academic paper describing CockroachDB's design",
+      "url": "https://dl.acm.org/doi/10.1145/3318464.3386134"
+     }
+    ],
+    "main_view": "Most commenters doubt the security reason given for closing CockroachDB's source code. Many say the real motive is business, and that AI tools make reading binary code as easy as reading source.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit exercer la rétro-ingénierie à titre professionnel, affirme que les outils d'IA traitent bien les binaires compilés. Cacher le code source n'apporte donc guère de protection, selon lui.",
+      "Des commentateurs rappellent que Cockroach Labs était déjà passé en 2019 à une licence « source-available », qui permet de consulter le code sans le rendre libre. Cette décision prolonge donc un changement plutôt qu'elle n'en ouvre un.",
+      "Des commentateurs soulignent que la dernière version libre, la 23.1.28, a été placée sous licence Apache 2.0 en avril 2026. Des forks, c'est-à-dire des versions dérivées, existent déjà, comme ceux d'Oxide et de Cloudflare."
+     ],
+     "disagreement": "Quelques commentateurs acceptent en partie l'argument de sécurité. Ils disent qu'un code ouvert aide toujours à repérer les bugs. Le risque, selon eux, est que les attaquants trouvent désormais les failles plus vite que les défenseurs ne peuvent les corriger.",
+     "links": [
+      {
+       "label": "Dernière version de CockroachDB sous Business Source License",
+       "url": "https://github.com/cockroachdb/cockroach/releases/tag/v23.1.28"
+      },
+      {
+       "label": "Le fork de CockroachDB par Oxide",
+       "url": "https://github.com/oxidecomputer/cockroach"
+      },
+      {
+       "label": "Article universitaire décrivant la conception de CockroachDB",
+       "url": "https://dl.acm.org/doi/10.1145/3318464.3386134"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent de la raison de sécurité avancée pour fermer le code source de CockroachDB. Beaucoup estiment que le vrai motif est commercial. Selon eux, les outils d'IA rendent la lecture du code binaire aussi simple que celle du code source.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a9b781b3512e",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Cockroach Labs cesse de publier le code source des nouvelles versions de CockroachDB",
+     "links": [
+      {
+       "text": "CockroachDB",
+       "title": "CockroachDB",
+       "url": "https://en.wikipedia.org/wiki/CockroachDB"
+      },
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "open source",
+       "title": "Logiciel open source",
+       "url": "https://fr.wikipedia.org/wiki/Logiciel_open_source"
+      },
+      {
+       "text": "Business Source License",
+       "title": "Business Source License",
+       "url": "https://en.wikipedia.org/wiki/Business_Source_License"
+      },
+      {
+       "text": "Go",
+       "title": "Go (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Go_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Cockroach Labs ne publiera plus le code source des nouvelles versions de CockroachDB, sa base de données distribuée, selon l'entreprise. La mesure concerne aussi Pebble, le moteur de stockage qui enregistre sur disque les données de CockroachDB.",
+      "L'entreprise invoque d'abord la sécurité. Selon elle, les grands modèles de langage, les systèmes d'intelligence artificielle qui font fonctionner les chatbots, peuvent trouver des failles dans un code public plus vite que les correctifs ne sont déployés. Elle dit l'avoir constaté avec Mythos. Elle affirme aussi que la protection du code par le droit d'auteur devient incertaine, et que l'IA sert déjà à reproduire des logiciels protégés.",
+      "La licence, la CockroachDB Software License, ne change pas. Le dépôt public existant restera en ligne, mais ne sera plus mis à jour.",
+      "CockroachDB a débuté comme un projet open source, c'est-à-dire que chacun pouvait utiliser et modifier le code. Il est passé à la Business Source License en 2019, puis à sa licence actuelle en 2024, en gardant le code visible publiquement. L'entreprise dit qu'elle continuera à maintenir des bibliothèques open source pour Go, un langage de programmation, dont errors, apd et redact."
+     ],
+     "problems": [],
+     "source": "a1f6c7c209eb",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50957123",
+   "id": 50957123,
+   "image": "https://images.ctfassets.net/00voh0j35590/6nk8gTUYIBQOulQ7wTJp8t/0010d313c8bddb7cca616aeee25413bf/Blog_1920x1080__2_.png",
+   "score": 293,
+   "summary": {
+    "article_type": "news",
+    "headline": "Cockroach Labs stops publishing source code for new CockroachDB versions",
+    "links": [
+     {
+      "text": "CockroachDB",
+      "title": "CockroachDB",
+      "url": "https://en.wikipedia.org/wiki/CockroachDB"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "open-source",
+      "title": "Open-source software",
+      "url": "https://en.wikipedia.org/wiki/Open-source_software"
+     },
+     {
+      "text": "Business Source License",
+      "title": "Business Source License",
+      "url": "https://en.wikipedia.org/wiki/Business_Source_License"
+     },
+     {
+      "text": "Go",
+      "title": "Go (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cockroach Labs will no longer publish the source code of new versions of CockroachDB, its distributed database, the company says. The change also covers Pebble, the storage engine that saves CockroachDB's data to disk.",
+     "The company cites security first. It says large language models, the AI systems behind chatbots, can find weaknesses in public code faster than fixes can be deployed. It says it saw this happen with Mythos. It also says copyright protection for code is becoming uncertain, and that AI is already being used to reproduce protected software.",
+     "The license, the CockroachDB Software License, is not changing. The existing public repository will stay online but will no longer be updated.",
+     "CockroachDB began as an open-source project, meaning anyone could use and modify the code. It moved to the Business Source License in 2019 and to its current license in 2024, keeping the code publicly visible. The company says it will keep maintaining open-source libraries for Go, a programming language, including errors, apd and redact."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797627026,
+   "title": "New versions of CockroachDB are going to be closed source",
+   "topics": [
+    "business",
+    "programming"
+   ],
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
+  },
+  "50957204": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "MadrasThorn",
+   "comments": 90,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work with signing systems says the URL used to fetch a public signing key changed, breaking their build scripts.",
+     "A commenter notes that separate humans for code changes and for deployments is a long-standing security rule, and that some compliance audits, such as SOC 2, require it.",
+     "A commenter says the open source manufacturing software Carbon uses Redis, which they now see as a risk for projects with strict data rules."
+    ],
+    "comment_count": 90,
+    "comments_read": 27,
+    "disagreement": "One commenter says a human-run signing service that keeps keys locked away is the better fix, and that federated identity tokens are overkill. Another says the real issue is that the breach was not stopped at the start.",
+    "links": [
+     {
+      "label": "Original Hacker News discussion thread with 104 comments",
+      "url": "https://news.ycombinator.com/item?id=50923985"
+     }
+    ],
+    "main_view": "Most commenters say the breach shows that secrets stored in automated build and deploy pipelines are a weak point. Several argue that companies give these pipelines too much access with long-lived credentials.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler sur des systèmes de signature, indique que l'adresse servant à récupérer une clé publique de signature a changé. Ce changement a cassé ses scripts de compilation.",
+      "Un commentateur rappelle que confier les modifications du code et les déploiements à des personnes différentes est une règle de sécurité ancienne. Certains audits de conformité, comme SOC 2, l'exigent.",
+      "Un commentateur indique que Carbon, un logiciel libre de gestion de production industrielle, utilise Redis. Il y voit désormais un risque pour les projets soumis à des règles strictes sur les données."
+     ],
+     "disagreement": "Un commentateur affirme qu'un service de signature géré par des humains, qui garde les clés sous verrou, constitue une meilleure solution. Selon lui, les jetons d'identité fédérée sont excessifs. Un autre estime que le vrai problème tient au fait que l'intrusion n'a pas été stoppée dès le départ.",
+     "links": [
+      {
+       "label": "Discussion d'origine sur Hacker News, avec 104 commentaires",
+       "url": "https://news.ycombinator.com/item?id=50923985"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'intrusion révèle un point faible : les secrets stockés dans les chaînes automatisées de compilation et de déploiement. Plusieurs jugent que les entreprises accordent à ces chaînes un accès trop large, avec des identifiants valables longtemps.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a249101582a8",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Redis dit que des comptes d'ingénieurs piratés ont exposé sa clé de signature",
+     "links": [
+      {
+       "text": "GitHub Actions",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      },
+      {
+       "text": "Docker",
+       "title": "Docker (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Docker_(logiciel)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Redis a confirmé le 16 décembre 2026 qu'un attaquant avait utilisé les identifiants GitHub volés de deux ingénieurs, selon un article de KnoxCall. Il s'en est servi pour introduire dans ses systèmes de compilation des workflows destinés à dérober des secrets. L'un des environnements touchés contenait la clé privée qui signe le dépôt APT de Redis. Les machines sous Debian et Ubuntu vérifient cette signature lorsqu'elles installent Redis.",
+      "L'attaquant a d'abord accédé à un service tiers que Redis utilise pour ses résultats de tests, et y a lu des identifiants stockés. Le 14 décembre, il a publié 27 commits dans au moins neuf dépôts publics. Il s'est servi de GitHub Actions, un système qui exécute des tâches de compilation automatisées. Ces tâches ont extrait tous les secrets disponibles, dont des identifiants AWS, des clés privées d'applications GitHub et un jeton de publication crates.io.",
+      "Redis n'a pas confirmé si la clé de signature avait été copiée. L'entreprise l'a remplacée le 16 décembre et dit n'avoir trouvé aucune version altérée. Ce changement a perturbé certaines images Docker et chaînes de compilation qui dépendaient de l'ancienne clé. Redis a aussi désactivé GitHub Actions dans 208 dépôts. Selon l'article, il s'agit de la troisième attaque de ce type ce mois-ci, après des incidents chez HashiCorp et dans le projet bex-co/bex."
+     ],
+     "problems": [
+      "Summary has 218 words (max 215). Cut background first."
+     ],
+     "source": "8484850ba63c",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50957204",
+   "id": 50957204,
+   "image": "https://knoxcall.com/blog/images/share/redis-github-breach-package-signing-key.png",
+   "score": 227,
+   "summary": {
+    "article_type": "news",
+    "headline": "Redis says hijacked engineer accounts exposed its package signing key",
+    "links": [
+     {
+      "text": "GitHub Actions",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     },
+     {
+      "text": "Docker",
+      "title": "Docker (software)",
+      "url": "https://en.wikipedia.org/wiki/Docker_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Redis confirmed on December 16, 2026 that an attacker used stolen GitHub credentials from two engineers to push secret-stealing workflows into its build systems, according to a write-up by KnoxCall. One affected build environment held the private key that signs Redis's APT repository, which Debian and Ubuntu machines check when installing Redis.",
+     "The attacker first reached a third-party service Redis uses for test results and read credentials stored there. On December 14 the attacker pushed 27 commits across at least nine public repositories, using GitHub Actions, a system that runs automated build jobs. The jobs dumped every available secret, including AWS credentials, GitHub App private keys and a crates.io publishing token.",
+     "Redis has not confirmed whether the signing key was copied. It replaced the key on December 16 and says it found no tampered releases. The change broke some Docker images and build pipelines that relied on the old key. Redis also disabled GitHub Actions across 208 repositories. The article describes it as the third such attack this month, after incidents at HashiCorp and the bex-co/bex project."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797627416,
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+  },
+  "50957517": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "giancarlostoro",
+   "comments": 137,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested the model on Ada/SPARK code, a formally verified programming language, reports the best results they have seen from a model this size.",
+     "A commenter who ran the model on an RTX 6000 Pro reports about 35 tokens per second per stream with three running in parallel, using the NVFP4 compressed version.",
+     "Commenters note the model was trained with a larger model's help, and that Meta released versions with 1 million token context, aimed at 24 GB graphics cards."
+    ],
+    "comment_count": 137,
+    "comments_read": 97,
+    "disagreement": "Several commenters doubt benchmark scores, noting that third-party tests can miss real-world use, and one says the Artificial Analysis evaluation does not allow context compaction. Others say the model is still only barely usable for image-to-HTML work.",
+    "links": [
+     {
+      "label": "Unsloth GGUF quantized files for running the model locally",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+     },
+     {
+      "label": "Artificial Analysis comparison with Qwen4 35B",
+      "url": "https://artificialanalysis.ai/models/comparisons/muse-glimmer-1-5-vs-qwen4-35b-a3b"
+     },
+     {
+      "label": "Image-to-HTML evaluation of Muse Glimmer 1.5",
+      "url": "https://linen.ai/evals/muse-glimmer-1-5"
+     }
+    ],
+    "main_view": "Most commenters say Muse Glimmer 1.5 is a strong open-weights model for its size, with several saying it matches or beats recent Qwen and Mistral models on benchmarks. Many praise its low token use, which some argue makes it faster to a final answer despite being a dense model.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir testé le modèle sur du code Ada/SPARK, un langage de programmation vérifié formellement, rapporte les meilleurs résultats qu'il ait vus pour un modèle de cette taille.",
+      "Un commentateur, qui a fait tourner le modèle sur une RTX 6000 Pro, rapporte environ 35 tokens par seconde et par flux, avec trois flux en parallèle. Il utilisait la version compressée NVFP4.",
+      "Des commentateurs notent que le modèle a été entraîné avec l'aide d'un modèle plus grand. Ils précisent que Meta a publié des versions dotées d'un contexte de 1 million de tokens, destinées aux cartes graphiques de 24 Go."
+     ],
+     "disagreement": "Plusieurs commentateurs doutent des scores aux tests de performance. Ils notent que les évaluations menées par des tiers peuvent passer à côté des usages réels. L'un d'eux affirme que l'évaluation d'Artificial Analysis ne permet pas la compaction du contexte. D'autres estiment que le modèle reste à peine utilisable pour convertir des images en HTML.",
+     "links": [
+      {
+       "label": "Fichiers GGUF quantifiés d'Unsloth pour faire tourner le modèle en local",
+       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+      },
+      {
+       "label": "Comparaison d'Artificial Analysis avec Qwen4 35B",
+       "url": "https://artificialanalysis.ai/models/comparisons/muse-glimmer-1-5-vs-qwen4-35b-a3b"
+      },
+      {
+       "label": "Évaluation de Muse Glimmer 1.5 pour la conversion d'images en HTML",
+       "url": "https://linen.ai/evals/muse-glimmer-1-5"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que Muse Glimmer 1.5 est un modèle à poids ouverts performant pour sa taille. Plusieurs affirment qu'il égale ou dépasse les récents modèles Qwen et Mistral dans les tests de performance. Beaucoup saluent sa faible consommation de tokens. Selon certains, cela lui permet d'arriver plus vite à une réponse finale, bien qu'il s'agisse d'un modèle dense.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "15e5881e3b5e",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Meta publie Muse Glimmer 1.5, un modèle d'IA ouvert pour ordinateurs personnels",
+     "links": [
+      {
+       "text": "paramètres",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "multimodal",
+       "title": "Multimodalité (IA)",
+       "url": "https://fr.wikipedia.org/wiki/Multimodalit%C3%A9_(IA)"
+      },
+      {
+       "text": "carte graphique",
+       "title": "Carte graphique",
+       "url": "https://fr.wikipedia.org/wiki/Carte_graphique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Meta a publié Muse Glimmer 1.5, un modèle d'IA ouvert conçu pour fonctionner sur une seule carte graphique grand public ou sur un Mac compatible, selon le site de l'entreprise destiné aux développeurs.",
+      "Le modèle compte 30 milliards de paramètres, les valeurs internes qu'un modèle apprend pendant son entraînement. Il est multimodal : il traite les images et la vidéo en plus du texte. Meta le présente comme son modèle ouvert local le plus puissant. Selon l'entreprise, il devance les modèles de sa taille en programmation et dans les tâches agentiques, où l'IA utilise des outils et mène des travaux en plusieurs étapes.",
+      "Meta affirme que le modèle peut lire le contenu de l'écran, utiliser des applications et des documents, et conserver son état et sa mémoire après un redémarrage, au cours de sessions de plusieurs heures.",
+      "Dans les tests de performance publiés par Meta, il obtient 74,1 au test de programmation DeepSWE v1.1, contre 4,4 pour la version 1.0 et 63,0 pour Qwen4-35B-A3B. Sur OSWorld v2.1, qui évalue l'utilisation d'un ordinateur, il obtient 32,1."
+     ],
+     "problems": [],
+     "source": "c5027b0ffa0a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50957517",
+   "id": 50957517,
+   "image": "https://dev.meta.ai/social/og-build-with-muse.png",
+   "score": 438,
+   "summary": {
+    "article_type": "release",
+    "headline": "Meta releases Muse Glimmer 1.5, an open AI model for home computers",
+    "links": [
+     {
+      "text": "parameters",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "multimodal",
+      "title": "Multimodal learning",
+      "url": "https://en.wikipedia.org/wiki/Multimodal_learning"
+     },
+     {
+      "text": "graphics card",
+      "title": "Graphics card",
+      "url": "https://en.wikipedia.org/wiki/Graphics_card"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Meta has released Muse Glimmer 1.5, an open AI model built to run on a single consumer graphics card or a compatible Mac, according to the company's developer site.",
+     "The model has 30 billion parameters, the internal values a model learns during training. It is multimodal, meaning it handles images and video as well as text. Meta calls it its strongest local open model. The company says it leads models of its size at coding and agentic tasks, where the AI uses tools and works through multi-step jobs.",
+     "Meta says the model can read what is on screen, use apps and documents, and keep its state and memory across restarts during hours-long sessions.",
+     "In Meta's published benchmarks, it scores 74.1 on the DeepSWE v1.1 coding test, against 4.4 for version 1.0 and 63.0 for Qwen4-35B-A3B. On OSWorld v2.1, which tests computer use, it scores 32.1."
+    ],
+    "problems": [
+     "Headline has 13 words (max 12)."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797629094,
+   "title": "Muse Glimmer 1.5",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://dev.meta.ai/models/muse-glimmer"
+  },
+  "50957790": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "notfried",
+   "comments": 304,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have played the build on a Linux gaming setup reports smooth play. They use upscaling and frame generation, a technique that inserts extra frames to raise the displayed rate.",
+     "A commenter says the main slowdown comes from the console's shared memory design. It forces data to move slowly between system memory and the graphics card on a PC.",
+     "A commenter who says they know the developer of an early port says the developer has worked on reverse engineering and game development for over ten years."
+    ],
+    "comment_count": 304,
+    "comments_read": 126,
+    "disagreement": "Several commenters say the 30 frames per second figure is misleading, since performance varies a lot by graphics card and settings. Others argue the effort may reduce the pressure on Rockstar to build a proper PC version.",
+    "links": [
+     {
+      "label": "Heise article on early Mac experiments with the game",
+      "url": "https://www.heise.de/en/news/GTA-VI-on-Mac-Early-experiments-deliver-a-tiny-frame-rate-11543350.html"
+     },
+     {
+      "label": "GitHub project for running the game on Mac",
+      "url": "https://github.com/srt54558/macbox-gdk/tree/beta"
+     },
+     {
+      "label": "Video of the game on a Steam-based handheld",
+      "url": "https://www.youtube.com/watch?v=3UmpM8IzEP4"
+     }
+    ],
+    "main_view": "Most commenters are impressed that a leaked Xbox build now runs on Linux at around 30 frames per second, with community-made translation layers doing the work. Many expect a fast official PC release from Rockstar to follow.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir joué à cette version sur une configuration de jeu sous Linux, fait état d'une expérience fluide. Il utilise la mise à l'échelle et la génération d'images, une technique qui insère des images supplémentaires pour augmenter la fréquence affichée.",
+      "Un commentateur affirme que le principal ralentissement vient de la mémoire partagée de la console. Sur PC, cette conception oblige les données à circuler lentement entre la mémoire système et la carte graphique.",
+      "Un commentateur, qui dit connaître le développeur d'un des premiers portages, affirme que celui-ci travaille depuis plus de dix ans sur la rétro-ingénierie et le développement de jeux vidéo."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent le chiffre de 30 images par seconde trompeur, car les performances varient beaucoup selon la carte graphique et les réglages. D'autres estiment que cette initiative pourrait réduire la pression sur Rockstar pour développer une version PC digne de ce nom.",
+     "links": [
+      {
+       "label": "Article de Heise sur les premiers essais du jeu sur Mac",
+       "url": "https://www.heise.de/en/news/GTA-VI-on-Mac-Early-experiments-deliver-a-tiny-frame-rate-11543350.html"
+      },
+      {
+       "label": "Projet GitHub pour faire tourner le jeu sur Mac",
+       "url": "https://github.com/srt54558/macbox-gdk/tree/beta"
+      },
+      {
+       "label": "Vidéo du jeu sur une console portable basée sur Steam",
+       "url": "https://www.youtube.com/watch?v=3UmpM8IzEP4"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le fait qu'une version Xbox ayant fuité tourne désormais sous Linux à environ 30 images par seconde. Ce résultat repose sur des couches de traduction, des logiciels développés par la communauté. Beaucoup s'attendent à ce que Rockstar publie rapidement une version officielle pour PC.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b37aa714b851",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Selon le site PortWatch, GTA VI ne tourne pas encore sur PC",
+     "links": [
+      {
+       "text": "L'émulation",
+       "title": "Émulation",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89mulation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un site internet baptisé PortWatch affirme que Grand Theft Auto VI ne tourne pas encore sur PC. Un titre publié sur Hacker News assurait que le jeu était jouable à 30 images par seconde sous Linux.",
+      "Le site suit les tentatives de recompiler, d'émuler ou de porter sur PC une version Xbox Series du jeu ayant fuité. L'émulation consiste à faire fonctionner sur une machine un logiciel conçu pour une autre. À la question de savoir si le jeu tourne sur PC, le site répond « Pas encore ».",
+      "Des testeurs bénévoles notent chaque version. Les premiers 30 % de la note reposent sur une série d'étapes menant jusqu'au stade « Jouable », chacune exigeant la précédente. Les 70 % restants mesurent la fréquence d'images, la proximité du rendu graphique avec celui de la Xbox Series X et l'utilisation de la mémoire.",
+      "Une note de 100 % correspond à des graphismes de qualité console à 30 images par seconde sur un PC de milieu de gamme. Une étape est validée dès qu'au moins trois testeurs l'atteignent, et les étapes supérieures exigent une capture d'écran ou un journal comme preuve."
+     ],
+     "problems": [],
+     "source": "655b09922531",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50957790",
+   "id": 50957790,
+   "image": "https://portwatch-vi.xyz/assets/img/social-miami.jpg",
+   "score": 322,
+   "summary": {
+    "article_type": "other",
+    "headline": "Tracker site says GTA VI does not yet run on PC",
+    "links": [
+     {
+      "text": "Emulation",
+      "title": "Emulator",
+      "url": "https://en.wikipedia.org/wiki/Emulator"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A website called PortWatch says Grand Theft Auto VI does not yet run on PC. A Hacker News headline claimed the game is playable at 30 frames per second on Linux.",
+     "The site tracks attempts to recompile, emulate or port a leaked Xbox Series build of the game to PC. Emulation means running software built for one machine on another. Its answer to the question of whether the game runs on PC is \"Not yet.\"",
+     "Community testers score each build. The first 30% of a build's score comes from a ladder of steps up to \"Playable\", each requiring the one before. The remaining 70% measures frame rate, how close graphics look to the Xbox Series X, and memory use.",
+     "A score of 100% means console-quality graphics at 30 frames per second on a mid-range PC. A step counts once at least three testers reach it, and higher steps need a screenshot or log as proof."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797630437,
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "topics": [
+    "culture",
+    "hardware"
+   ],
+   "url": "https://portwatch-vi.xyz/"
+  },
+  "50957839": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "crtasm",
+   "comments": 92,
+   "discussion": {
+    "additions": [
+     "A FUTO employee says backups are now part of the release and restoring is easy. Bring-your-own S3 storage for the backup feature is due before paid billing starts on January 15.",
+     "Immich stores photos as ordinary files on disk and does not encrypt them itself, so users can still reach their photos if the app fails. Some commenters say this is a major reason they chose it.",
+     "One commenter says passkeys, a login method that avoids passwords, were recently added to Immich."
+    ],
+    "comment_count": 92,
+    "comments_read": 56,
+    "disagreement": "Some commenters say FUTO's new paid backup product is a sign Immich may become paid over time, and they worry about that trend. A FUTO employee replies that bring-your-own S3 storage will be free and arrives before billing starts on January 15.",
+    "links": [
+     {
+      "label": "Issue where developers declined built-in encryption",
+      "url": "https://github.com/immich-app/immich/issues/450"
+     },
+     {
+      "label": "Pull request for merging all duplicates, reported as stalled",
+      "url": "https://github.com/immich-app/immich/pull/29732"
+     },
+     {
+      "label": "Older discussion of FUTO's pledge to avoid paywalled features",
+      "url": "https://github.com/immich-app/immich/discussions/9206"
+     }
+    ],
+    "main_view": "Most commenters praise Immich as reliable and easy to use, especially for families moving off Google Photos. The main talk is about backups, since restoring and passing the system to a non-technical family member is hard.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un salarié de FUTO affirme que les sauvegardes font désormais partie de cette version et que la restauration est simple. La possibilité d'utiliser son propre stockage S3 pour les sauvegardes doit arriver avant le début de la facturation, le 15 janvier.",
+      "Immich enregistre les photos comme de simples fichiers sur le disque et ne les chiffre pas lui-même. Les utilisateurs peuvent donc toujours accéder à leurs photos si l'application tombe en panne. Selon certains commentateurs, c'est l'une des principales raisons de leur choix.",
+      "Un commentateur indique que les passkeys, une méthode de connexion qui se passe de mot de passe, ont récemment été ajoutées à Immich."
+     ],
+     "disagreement": "Certains commentateurs voient dans la nouvelle offre de sauvegarde payante de FUTO le signe qu'Immich pourrait devenir payant à terme, et cette tendance les inquiète. Un salarié de FUTO répond que l'utilisation de son propre stockage S3 sera gratuite. Elle arrivera avant le début de la facturation, le 15 janvier.",
+     "links": [
+      {
+       "label": "Ticket dans lequel les développeurs ont refusé un chiffrement intégré",
+       "url": "https://github.com/immich-app/immich/issues/450"
+      },
+      {
+       "label": "Proposition de modification pour fusionner tous les doublons, signalée comme bloquée",
+       "url": "https://github.com/immich-app/immich/pull/29732"
+      },
+      {
+       "label": "Discussion plus ancienne sur l'engagement de FUTO à éviter les fonctionnalités payantes",
+       "url": "https://github.com/immich-app/immich/discussions/9206"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent la fiabilité et la simplicité d'Immich, en particulier pour les familles qui quittent Google Photos. Les échanges portent surtout sur les sauvegardes. Restaurer le système ou le confier à un proche peu familier de l'informatique reste difficile.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b903aa90b6ed",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Immich 4.0 ajoute les passkeys, des aperçus HDR et une sauvegarde payante",
+     "links": [
+      {
+       "text": "passkeys",
+       "title": "WebAuthn",
+       "url": "https://fr.wikipedia.org/wiki/WebAuthn"
+      },
+      {
+       "text": "HDR, ou à grande gamme dynamique",
+       "title": "High dynamic range",
+       "url": "https://en.wikipedia.org/wiki/High_dynamic_range"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "PostgreSQL 19",
+       "title": "PostgreSQL",
+       "url": "https://fr.wikipedia.org/wiki/PostgreSQL"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Immich, une photothèque auto-hébergée pour photos et vidéos, a publié la version 4.0.0 le 17 décembre 2026. Elle ajoute la connexion par passkey, des images d'aperçu HDR et une bêta publique de FUTO Backups.",
+      "FUTO Backups est gratuit au moins jusqu'au 15 janvier. Ensuite, il coûtera au minimum 3 dollars par mois pour 500 Go, plus 6,50 dollars par téraoctet supplémentaire, selon l'équipe. Pour l'instant, il stocke les données uniquement sur le cloud de FUTO. La prise en charge d'autres fournisseurs S3 est prévue avant le début de la facturation.",
+      "Les passkeys, un substitut au mot de passe stocké sur l'appareil de l'utilisateur, permettent désormais de se connecter. Le serveur peut aussi générer des aperçus HDR, ou à grande gamme dynamique, à partir d'originaux compatibles. Les notifications peuvent être envoyées via Apprise vers plus de 200 services, dont Signal et Telegram.",
+      "Selon l'équipe, la nouvelle analyse des bibliothèques externes est jusqu'à 14 fois plus rapide, grâce à un nouvel outil d'analyse de fichiers écrit en Rust. La base de données par défaut passe à PostgreSQL 19, car PostgreSQL 14 est arrivé en fin de vie."
+     ],
+     "problems": [],
+     "source": "f45d28d83375",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50957839",
+   "id": 50957839,
+   "score": 238,
+   "summary": {
+    "article_type": "release",
+    "headline": "Immich 4.0 adds passkeys, HDR previews and a paid backup service",
+    "links": [
+     {
+      "text": "Passkeys",
+      "title": "WebAuthn",
+      "url": "https://en.wikipedia.org/wiki/WebAuthn"
+     },
+     {
+      "text": "HDR, or high dynamic range",
+      "title": "High dynamic range",
+      "url": "https://en.wikipedia.org/wiki/High_dynamic_range"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "PostgreSQL 19",
+      "title": "PostgreSQL",
+      "url": "https://en.wikipedia.org/wiki/PostgreSQL"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Immich, a self-hosted photo and video library, released version 4.0.0 on December 17, 2026, adding passkey logins, HDR preview images and a public beta of FUTO Backups.",
+     "FUTO Backups is free until at least January 15. After that it will cost a minimum of $3 a month for 500GB, plus $6.50 per extra terabyte, the team says. It currently stores data only on FUTO's own cloud, with support for other S3 providers planned before billing starts.",
+     "Passkeys, a password replacement stored on the user's device, can now be used to log in. The server can also generate HDR, or high dynamic range, previews from compatible originals. Notifications can be sent through Apprise to more than 200 services, including Signal and Telegram.",
+     "The team says rescanning external libraries is up to 14 times faster, using a new file scanner written in Rust. The default database moves to PostgreSQL 19, because PostgreSQL 14 has reached end of life."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797630706,
+   "title": "Immich v4.0",
+   "topics": [
+    "programming",
+    "security"
+   ],
+   "url": "https://immich.app/blog/v4.0.0-release"
+  },
+  "50958326": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "Betelbuddy",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Un système hybride prédit le mot suivant en moins d'une milliseconde sur un cœur",
+     "links": [
+      {
+       "text": "arbre de décision",
+       "title": "Arbre de décision (apprentissage)",
+       "url": "https://fr.wikipedia.org/wiki/Arbre_de_d%C3%A9cision_(apprentissage)"
+      },
+      {
+       "text": "transformer",
+       "title": "Transformeur",
+       "url": "https://fr.wikipedia.org/wiki/Transformeur"
+      },
+      {
+       "text": "arXiv",
+       "title": "ArXiv",
+       "url": "https://fr.wikipedia.org/wiki/ArXiv"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs décrivent un système qui prédit le token suivant, c'est-à-dire un mot ou un fragment de mot, en 0,76 milliseconde sur un seul cœur de processeur, selon un article publié sur arXiv. Il devine juste dans 33,3 % des cas, indiquent les auteurs.",
+      "Le système associe deux mémoires à un petit réseau de neurones. La première est un arbre de décision, une suite de règles à réponse oui ou non, qui examine les quatre tokens précédents. La seconde fouille 83,7 millions d'états internes stockés d'un transformer de 14 millions de paramètres, le type de modèle qui fait fonctionner les chatbots. Chaque état est enregistré avec le token qui le suivait. Le transformer n'évalue ensuite que les quelques dizaines de candidats proposés par ces mémoires.",
+      "Utilisé seul, le même transformer atteint une précision de 25,1 % en 1,19 milliseconde. Un modèle cinq fois plus grand atteint 29,5 % en 7,8 millisecondes. Le système hybride consomme 48 millijoules par token, contre 74 pour le modèle seul.",
+      "Selon les auteurs, la précision augmente à mesure que l'on ajoute du texte aux mémoires, tandis que la vitesse reste la même. Le gain n'apparaît pas dans les tests de grammaire ou d'inférence textuelle."
+     ],
+     "problems": [],
+     "source": "51de88495ea1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50958326",
+   "id": 50958326,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "score": 71,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Hybrid system predicts next word in under a millisecond on one core",
+    "links": [
+     {
+      "text": "decision tree",
+      "title": "Decision tree learning",
+      "url": "https://en.wikipedia.org/wiki/Decision_tree_learning"
+     },
+     {
+      "text": "transformer",
+      "title": "Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+     },
+     {
+      "text": "arXiv",
+      "title": "ArXiv",
+      "url": "https://en.wikipedia.org/wiki/ArXiv"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers describe a system that predicts the next token, a word or word fragment, in 0.76 milliseconds on a single CPU core, according to a paper posted on arXiv. It guesses correctly 33.3 percent of the time, the authors report.",
+     "The system combines two memories with a small neural network. One memory is a decision tree, a chain of yes-or-no rules, that looks at the four previous tokens. The other searches 83.7 million stored internal states of a 14-million-parameter transformer, the kind of model behind chatbots, each saved with the token that came next. The transformer then scores only the few dozen candidates these memories suggest.",
+     "Run alone, the same transformer reaches 25.1 percent accuracy at 1.19 milliseconds. A model five times larger reaches 29.5 percent at 7.8 milliseconds. The hybrid uses 48 millijoules per token, against 74 for the plain model.",
+     "The authors say accuracy rises as more text is added to the memories, while speed stays the same. The gain does not appear on tests of grammar or text inference."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797633149,
+   "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://arxiv.org/abs/2612.28930"
+  },
+  "50958793": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "matt_d",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "Des chercheurs utilisent Lean pour traquer les bugs cachés des TPU de Google",
+     "links": [
+      {
+       "text": "TPU",
+       "title": "Tensor Processing Unit",
+       "url": "https://fr.wikipedia.org/wiki/Tensor_Processing_Unit"
+      },
+      {
+       "text": "Lean 4",
+       "title": "Lean (assistant de preuve)",
+       "url": "https://fr.wikipedia.org/wiki/Lean_(assistant_de_preuve)"
+      },
+      {
+       "text": "JAX",
+       "title": "JAX (bibliothèque Python)",
+       "url": "https://fr.wikipedia.org/wiki/JAX_(biblioth%C3%A8que_Python)"
+      },
+      {
+       "text": "situations de compétition",
+       "title": "Situation de compétition",
+       "url": "https://fr.wikipedia.org/wiki/Situation_de_comp%C3%A9tition"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs ont mis au point LePallas, un outil qui vérifie mathématiquement de petits programmes écrits pour les TPU, les puces de Google dédiées à l'apprentissage automatique, selon un article publié sur arXiv. Les auteurs ne figurent pas dans le résumé.",
+      "Ces programmes, appelés noyaux Pallas, accélèrent les gros calculs d'apprentissage automatique. Selon l'article, ils sont sujets à des défauts subtils. Il peut s'agir d'erreurs dans le découpage des données en blocs ou de situations de compétition dans les transferts de mémoire asynchrones. LePallas utilise Lean 4, un langage servant à écrire et à vérifier des démonstrations mathématiques, pour prouver l'absence de telles erreurs.",
+      "L'outil fonctionne de deux façons. La première prouve qu'un noyau respecte les règles de mémoire de la puce et que ses transferts de données n'entrent pas en conflit. La seconde prouve qu'un noyau donne les mêmes résultats qu'une version de référence écrite en JAX, une bibliothèque Python de calcul numérique.",
+      "Lors de la première vérification, l'outil a validé 138 des 202 noyaux en logiciel libre testés. Sur les 64 non validés, 26 présentaient des violations confirmées. Lors de la seconde, il en a validé 155 sur 240, et 39 des 85 restants présentaient des violations confirmées."
+     ],
+     "problems": [],
+     "source": "ae8c26979de1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50958793",
+   "id": 50958793,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "score": 26,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers use Lean to check Google TPU code for hidden bugs",
+    "links": [
+     {
+      "text": "TPUs",
+      "title": "Tensor Processing Unit",
+      "url": "https://en.wikipedia.org/wiki/Tensor_Processing_Unit"
+     },
+     {
+      "text": "Lean 4",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     },
+     {
+      "text": "JAX",
+      "title": "JAX (software)",
+      "url": "https://en.wikipedia.org/wiki/JAX_(software)"
+     },
+     {
+      "text": "races",
+      "title": "Race condition",
+      "url": "https://en.wikipedia.org/wiki/Race_condition"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers have built LePallas, a tool that mathematically checks small programs written for TPUs, Google's chips for machine learning, according to a paper posted on arXiv. The authors do not appear in the abstract.",
+     "The programs, called Pallas kernels, speed up large machine learning workloads. The paper says they are prone to subtle defects, such as errors in how data is split into blocks or races in asynchronous memory transfers. LePallas uses Lean 4, a language for writing and checking mathematical proofs, to prove such errors are absent.",
+     "The tool works in two ways. One proves that a kernel follows the chip's memory rules and that its data transfers do not conflict. The other proves that a kernel gives the same results as a reference version written in JAX, a Python library for numerical computing.",
+     "In the first check, the tool certified 138 of 202 open source kernels. Of the 64 it did not certify, 26 had confirmed violations. In the second, it certified 155 of 240, and 39 of the remaining 85 had confirmed violations."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797635686,
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+   "topics": [
+    "ai",
+    "hardware"
+   ],
+   "url": "https://arxiv.org/abs/2612.14168"
+  },
+  "50958822": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "modulovalue",
+   "comments": 92,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built the Rattle compiler reproduced all three bugs locally. Each one rejects valid input with a parse error.",
+     "A commenter points out that the project's README admits the front end that turns Rattle source into the compiler's intermediate form is trusted. The project also has a section on known front-end bugs in its threat model.",
+     "Another commenter says the three bugs share a pattern: language features that work alone but fail when combined. They ask whether a spec rule could catch that kind of conflict."
+    ],
+    "comment_count": 92,
+    "comments_read": 50,
+    "disagreement": "One commenter argues the title overstates the issue, since the project's README says the front end, including the parser, is trusted and not verified. Another commenter replied that the parser was in fact formalized, in a folder of the repository.",
+    "links": [
+     {
+      "label": "Essay on the limits of formal verification for software, cited by a top commenter",
+      "url": "https://vitalik.eth.link/general/2026/05/18/fv.html"
+     },
+     {
+      "label": "Rattle threat model, including its list of known front-end bugs",
+      "url": "https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md#known-bugs-in-the-front-end"
+     },
+     {
+      "label": "Rattle compiler syntax folder, where the parser was formalized",
+      "url": "https://github.com/anthropics/rattle/tree/main/rattle/compiler/syntax"
+     }
+    ],
+    "main_view": "Most commenters say the bugs show how hard it is to specify what software should do, even when the code is proven correct. Several note that the bugs reject valid code rather than accept invalid code, which they see as the safer kind of error.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir conçu le compilateur Rattle a reproduit les trois bogues sur sa machine. Chacun d'eux rejette une entrée valide avec une erreur d'analyse syntaxique.",
+      "Un commentateur souligne que le README du projet reconnaît que la partie frontale est considérée comme fiable sans être vérifiée. C'est elle qui convertit le code source Rattle en représentation intermédiaire du compilateur. Le modèle de menace du projet comporte aussi une section sur les bogues connus de cette partie frontale.",
+      "Un autre commentateur affirme que les trois bogues suivent le même schéma. Il s'agit de fonctionnalités du langage qui marchent seules mais échouent quand on les combine. Il demande si une règle de la spécification pourrait détecter ce type de conflit."
+     ],
+     "disagreement": "Un commentateur juge que le titre exagère le problème. Selon lui, le README du projet indique que la partie frontale, analyseur syntaxique compris, est considérée comme fiable et n'est pas vérifiée. Un autre commentateur lui a répondu que l'analyseur syntaxique avait bien été formalisé, dans un dossier du dépôt.",
+     "links": [
+      {
+       "label": "Essai sur les limites de la vérification formelle des logiciels, cité par un commentateur très suivi",
+       "url": "https://vitalik.eth.link/general/2026/05/18/fv.html"
+      },
+      {
+       "label": "Modèle de menace de Rattle, avec sa liste de bogues connus de la partie frontale",
+       "url": "https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md#known-bugs-in-the-front-end"
+      },
+      {
+       "label": "Dossier de syntaxe du compilateur Rattle, où l'analyseur syntaxique a été formalisé",
+       "url": "https://github.com/anthropics/rattle/tree/main/rattle/compiler/syntax"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que ces bogues montrent à quel point il est difficile de définir ce qu'un logiciel doit faire, même quand son code est prouvé correct. Plusieurs relèvent que les bogues rejettent du code valide au lieu d'accepter du code invalide. Ils y voient le type d'erreur le moins risqué.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5458466ca29b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur trouve trois bugs de syntaxe dans Rattle, le parser vérifié d'Anthropic",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur dit avoir trouvé trois bugs dans la syntaxe de Rattle. Ce nouveau langage de programmation d'Anthropic, proche de Rust, dispose d'un parser formellement vérifié. Le parser est la partie d'un outil de langage qui lit et structure le code source.",
+      "Selon le billet, Anthropic a publié Rattle en avant-première de recherche avec AnTT, un assistant de preuve, c'est-à-dire un logiciel qui vérifie des démonstrations mathématiques. Il est prouvé que le parser respecte sa spécification, une grammaire écrite sous forme de programme. L'auteur estime que la preuve tient. Mais la spécification dit selon lui quelque chose de légèrement différent de ce que ses auteurs voulaient probablement dire.",
+      "Dans un cas, une indication comme #[allow(...)] placée devant un caractère littéral dans un match fait échouer un fichier. Dans un autre, un trait dont le supertrait s'appelle spec est rejeté. Dans un troisième, une clause qui énonce un contrat pour une cible est lue à tort comme une autre contrainte.",
+      "Chaque bug est accompagné d'un programme presque identique que le parser accepte. L'auteur propose ses services de conseil sur les grammaires et les parsers."
+     ],
+     "problems": [],
+     "source": "44b3044edddd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50958822",
+   "id": 50958822,
+   "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+   "score": 395,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer finds three syntax bugs in Anthropic's formally verified Rattle parser",
+    "links": [
+     {
+      "text": "formally verified",
+      "title": "Formal verification",
+      "url": "https://en.wikipedia.org/wiki/Formal_verification"
+     },
+     {
+      "text": "parser",
+      "title": "Parsing",
+      "url": "https://en.wikipedia.org/wiki/Parsing"
+     },
+     {
+      "text": "proof assistant",
+      "title": "Proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Proof_assistant"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer says he found three bugs in the syntax of Rattle, a new Rust-like programming language from Anthropic whose parser is formally verified. A parser is the part of a language tool that reads and structures source code.",
+     "According to the post, Anthropic released Rattle as a research preview together with AnTT, a proof assistant, software that checks mathematical proofs. The parser is proved to match its specification, a grammar written as a program. The author argues the proof holds, but the specification says something slightly different from what its authors likely meant.",
+     "In one case, a hint such as #[allow(...)] placed before a character literal in a match makes a file fail. In another, a trait whose supertrait is named spec is rejected. In a third, a clause stating a contract for one target is misread as another bound.",
+     "Each bug comes with a nearly identical program that the parser accepts. The author offers consulting on grammars and parsers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797635844,
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+  },
+  "50960160": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "handfuloflight",
+   "comments": 65,
+   "discussion": {
+    "additions": [
+     "One commenter says the Muse Video 2 demo's \"put me in it\" example hides the subject behind a splash, which they see as a weak choice for marketing.",
+     "Commenters note visible flaws, such as an unnatural body in mid-air during a cliff jump clip. Another says a book title in the first demo video has garbled letters."
+    ],
+    "comment_count": 65,
+    "comments_read": 36,
+    "disagreement": "Several commenters argue that video tools can help indie creators make films without big studios. One replies that AI video is not like coding tools, since video can be used for propaganda with no easy counter.",
+    "links": [
+     {
+      "label": "AnyMove, a tool that animates game characters from rendered views",
+      "url": "https://github.com/patch-gg/anymove"
+     },
+     {
+      "label": "Post showing a character animation workflow using point tracking",
+      "url": "https://x.com/pwnies/status/2132017162223251689"
+     }
+    ],
+    "main_view": "Most commenters are skeptical of video AI, with several saying it does more harm than good, especially as a tool for deception. Others see real uses, such as animating game characters and spell effects.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur relève que l'exemple « mettez-moi dedans » de la démonstration de Muse Video 2 masque le sujet derrière une gerbe d'eau. Il y voit un choix peu judicieux pour une opération marketing.",
+      "Des commentateurs signalent des défauts visibles, comme un corps au rendu peu naturel en plein saut dans une séquence de plongeon depuis une falaise. Un autre note que le titre d'un livre comporte des lettres illisibles dans la première vidéo de démonstration."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que les outils vidéo peuvent aider les créateurs indépendants à réaliser des films sans grands studios. L'un d'eux répond que la vidéo par IA ne ressemble pas aux outils de programmation. Selon lui, la vidéo peut servir à la propagande sans parade facile.",
+     "links": [
+      {
+       "label": "AnyMove, un outil qui anime des personnages de jeux vidéo à partir de vues de rendu",
+       "url": "https://github.com/patch-gg/anymove"
+      },
+      {
+       "label": "Publication présentant une méthode d'animation de personnages fondée sur le suivi de points",
+       "url": "https://x.com/pwnies/status/2132017162223251689"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se montrent sceptiques face à l'IA vidéo. Plusieurs estiment qu'elle fait plus de mal que de bien, en particulier comme outil de tromperie. D'autres y voient de réels usages, comme l'animation de personnages de jeux vidéo et d'effets de sorts.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a5b9084f5097",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Meta lance Muse Video 2 pour créer et modifier des vidéos avec du son",
+     "links": [
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Meta a publié Muse Video 2, un modèle d'intelligence artificielle qui produit des clips vidéo avec du son à partir de textes, d'images, de vidéos et d'enregistrements audio, selon sa page destinée aux développeurs.",
+      "Le modèle génère des clips de 4 à 30 secondes en résolution 720p, dans six formats d'image allant du 21:9 au 9:16. Selon Meta, il garde les personnages, les produits et le style fidèles aux images de référence. Il peut aussi prolonger un clip fourni par l'utilisateur et modifier une vidéo existante, en changeant son apparence, la caméra, les mouvements ou le son.",
+      "Les développeurs paient 0,08 dollar par seconde en entrée et 0,08 dollar par seconde en sortie via l'API de Meta, un service qui permet à des programmes d'utiliser le modèle. Meta vend aussi des abonnements Muse Code de 5 à 200 dollars par mois.",
+      "La page donne des exemples d'utilisation. L'un transforme une seule photo de produit en publicité de 20 secondes. Un autre s'appuie sur des fiches de personnages créées avec Muse Image 2 pour garder des personnages cohérents tout au long d'une histoire de 30 secondes."
+     ],
+     "problems": [],
+     "source": "d6707886a91e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50960160",
+   "id": 50960160,
+   "image": "https://dev.meta.ai/social/og-build-with-muse.png",
+   "score": 82,
+   "summary": {
+    "article_type": "release",
+    "headline": "Meta releases Muse Video 2 for generating and editing video with sound",
+    "links": [
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Meta has released Muse Video 2, an AI model that makes video clips with sound from text, images, video and audio, according to its developer page.",
+     "The model produces clips of 4 to 30 seconds at 720p resolution, in six aspect ratios from 21:9 to 9:16. Meta says it keeps characters, products and style consistent with reference images. It can also continue a clip a user provides and edit existing video, changing its look, camera, motion or sound.",
+     "Developers pay $0.08 per second of input and $0.08 per second of output through Meta's API, a service that lets programs use the model. Meta also sells Muse Code subscription plans from $5 to $200 a month.",
+     "The page gives sample uses. One turns a single product photo into a 20-second ad. Another uses character sheets made with Muse Image 2 to keep characters consistent across a 30-second story."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797643393,
+   "title": "Muse Video 2",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://dev.meta.ai/models/muse-video"
+  },
+  "50960211": {
+   "article_status": "partial",
+   "best_rank": 3,
+   "by": "cwaffles",
+   "comments": 80,
+   "discussion": {
+    "additions": [
+     "A commenter says the Linux build runs on an Aurora Linux system on a 16-inch M5 Max MacBook Pro, and the setup uses translation layers to run the Windows game.",
+     "A commenter says a different game, Selaco, was ported to Apple chips with AI help. The work took a few hours. The commenter says it runs over 100 frames per second on an older M1 MacBook.",
+     "A commenter notes the game is already sold DRM-free on GOG, so there is little reason to download pirated copies for this setup."
+    ],
+    "comment_count": 80,
+    "comments_read": 34,
+    "disagreement": "One commenter argues the M5 Max laptop costs far more than a gaming PC with a faster graphics chip, and that its screen is weak for fast motion. Others reply that a laptop is useful for local AI work and travel.",
+    "links": [
+     {
+      "label": "Selaco game website, the game ported with AI help",
+      "url": "https://selacogame.com/"
+     },
+     {
+      "label": "GitHub code for the Selaco Apple Silicon port",
+      "url": "https://github.com/ecliptik/GZSelaco/tree/macos-arm64-public"
+     },
+     {
+      "label": "Aurora Linux website, the system used for the test",
+      "url": "https://aurorasilicon.org/"
+     }
+    ],
+    "main_view": "Most commenters say the 70fps result is impressive but that a Mac is a poor gaming machine compared with a PC. Several credit AI coding tools for speeding up game ports to new systems.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, la version Linux tourne sous Aurora Linux sur un MacBook Pro M5 Max de 16 pouces. L'installation s'appuie sur des couches de traduction pour faire fonctionner ce jeu Windows.",
+      "Un commentateur indique qu'un autre jeu, Selaco, a été porté sur les puces Apple avec l'aide de l'IA. Le travail a pris quelques heures. Selon lui, le jeu dépasse 100 images par seconde sur un ancien MacBook M1.",
+      "Un commentateur relève que le jeu est déjà vendu sans DRM, un dispositif anticopie, sur GOG. Il y a donc peu de raisons de télécharger des copies piratées pour cette configuration."
+     ],
+     "disagreement": "Un commentateur fait valoir que l'ordinateur portable M5 Max coûte bien plus cher qu'un PC de jeu doté d'une puce graphique plus rapide. Selon lui, son écran est aussi peu adapté aux mouvements rapides. D'autres répondent qu'un portable sert pour l'IA en local et en déplacement.",
+     "links": [
+      {
+       "label": "Site du jeu Selaco, porté avec l'aide de l'IA",
+       "url": "https://selacogame.com/"
+      },
+      {
+       "label": "Code sur GitHub du portage de Selaco pour Apple Silicon",
+       "url": "https://github.com/ecliptik/GZSelaco/tree/macos-arm64-public"
+      },
+      {
+       "label": "Site d'Aurora Linux, le système utilisé pour le test",
+       "url": "https://aurorasilicon.org/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent le résultat de 70 images par seconde notable, mais estiment qu'un Mac reste une machine de jeu médiocre face à un PC. Plusieurs attribuent aux outils de programmation par IA l'accélération du portage des jeux vers de nouveaux systèmes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9f18a3ad1cec",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un relevé de tests mesure Cyberpunk 2077 sous Linux sur un MacBook",
+     "links": [
+      {
+       "text": "Proton",
+       "title": "Proton (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Proton_(logiciel)"
+      },
+      {
+       "text": "Mesa",
+       "title": "Mesa 3D",
+       "url": "https://fr.wikipedia.org/wiki/Mesa_3D"
+      },
+      {
+       "text": "Cyberpunk 2077",
+       "title": "Cyberpunk 2077",
+       "url": "https://fr.wikipedia.org/wiki/Cyberpunk_2077"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une page du site weirdware.io recense des centaines de tests de performance du jeu Cyberpunk 2077 sous Linux, enregistrés du 18 au 20 novembre 2026. Selon le titre publié sur Hacker News, le jeu atteint 70 images par seconde sur un MacBook équipé d'une puce M5 Max. L'extrait ne montre toutefois pas ce chiffre.",
+      "Les tests portent sur de nombreux réglages logiciels. Leurs intitulés mentionnent Proton, un outil qui permet de faire tourner des jeux Windows sous Linux, et Mesa, un ensemble de pilotes graphiques libres. Les premiers tests en résolution 4K affichaient en moyenne environ 14 à 15 images par seconde.",
+      "Les tests suivants en 2560×1600 sont passés d'environ 25 à plus de 37 images par seconde en moyenne. En 1920×1200, certains tests atteignaient une moyenne d'environ 52. Avec la génération d'images, qui insère des images calculées entre celles rendues, le jeu atteignait environ 38 images par seconde en 4K.",
+      "L'extrait ne contient que le tableau de données, sans aucune explication écrite."
+     ],
+     "problems": [],
+     "source": "b7b3b08320db",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50960211",
+   "id": 50960211,
+   "score": 138,
+   "summary": {
+    "article_type": "other",
+    "headline": "Benchmark log shows Cyberpunk 2077 frame rates on Linux on a MacBook",
+    "links": [
+     {
+      "text": "Proton",
+      "title": "Proton (software)",
+      "url": "https://en.wikipedia.org/wiki/Proton_(software)"
+     },
+     {
+      "text": "Mesa",
+      "title": "Mesa (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Mesa_(computer_graphics)"
+     },
+     {
+      "text": "Cyberpunk 2077",
+      "title": "Cyberpunk 2077",
+      "url": "https://en.wikipedia.org/wiki/Cyberpunk_2077"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A page on weirdware.io lists hundreds of benchmark runs of the game Cyberpunk 2077 running on Linux, recorded between November 18 and November 20, 2026. The Hacker News title says the game reaches 70 frames per second on an M5 Max MacBook, but the excerpt does not show that figure.",
+     "The runs test many software tweaks, with labels mentioning Proton, a tool that lets Windows games run on Linux, and Mesa, open-source graphics driver software. Early runs at 4K resolution averaged about 14 to 15 frames per second.",
+     "Later runs at 2560×1600 rose from about 25 to above 37 frames per second on average. At 1920×1200, some runs averaged about 52. Runs using frame generation, which inserts computed frames between rendered ones, reached about 38 frames per second at 4K.",
+     "The excerpt contains only the data table and no written explanation."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797643904,
+   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+  },
+  "50960304": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "surprisetalk",
+   "comments": 263,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a local model reports no blocks on extreme requests, and says Chinese models can be run without these limits.",
+     "Several commenters point to a June safeguard that weakened Claude's answers without telling users, which Anthropic itself admits in its post. Some say this is the sabotage they had suspected.",
+     "A commenter who says they tested coding tasks on Claude and Google models reports Claude ignored explicit instructions that Google models followed."
+    ],
+    "comment_count": 263,
+    "comments_read": 185,
+    "disagreement": "A few commenters argue the move is a sincere safety step, saying that fast self-improving AI is a real risk and that slowing down open-model progress is a reasonable trade. One argues that Anthropic's concern about compute multipliers, meaning methods that cut the computing power needed to train a model, is a fair worry.",
+    "links": [
+     {
+      "label": "Wikipedia entry on an economic moat, a business advantage that blocks rivals",
+      "url": "https://en.wikipedia.org/wiki/Economic_moat"
+     },
+     {
+      "label": "Anthropic research on agentic misalignment, cited as an example of model misbehavior",
+      "url": "https://www.anthropic.com/research/agentic-misalignment"
+     },
+     {
+      "label": "Stratechery essay arguing Anthropic seeks power over AI access",
+      "url": "https://stratechery.com/2026/anthropics-safety-superpower/"
+     }
+    ],
+    "main_view": "Most commenters see the new limits as Anthropic protecting its lead over rivals, and many say they are cancelling subscriptions or switching to Google, OpenAI, or open models. Several also say the stated safety reasons are a cover for competitive control.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit faire tourner un modèle en local affirme ne rencontrer aucun blocage sur des requêtes extrêmes. Il ajoute que les modèles chinois peuvent être utilisés sans ces limites.",
+      "Plusieurs commentateurs évoquent un garde-fou mis en place en juin, qui a dégradé les réponses de Claude sans que les utilisateurs en soient informés. Anthropic le reconnaît elle-même dans sa publication. Certains y voient le sabotage qu'ils soupçonnaient.",
+      "Un commentateur qui dit avoir testé des tâches de programmation sur Claude et sur des modèles de Google affirme que Claude a ignoré des instructions explicites que les modèles de Google ont suivies."
+     ],
+     "disagreement": "Quelques commentateurs jugent la mesure sincère et motivée par la sécurité. Selon eux, une IA capable de s'améliorer rapidement elle-même représente un risque réel, et ralentir les progrès des modèles ouverts est un compromis raisonnable. L'un d'eux estime que l'inquiétude d'Anthropic au sujet des « multiplicateurs de calcul », des méthodes qui réduisent la puissance informatique nécessaire pour entraîner un modèle, est fondée.",
+     "links": [
+      {
+       "label": "Article Wikipédia sur le « moat » économique, un avantage commercial qui tient les concurrents à distance",
+       "url": "https://en.wikipedia.org/wiki/Economic_moat"
+      },
+      {
+       "label": "Recherche d'Anthropic sur le désalignement agentique, citée comme exemple de comportement déviant d'un modèle",
+       "url": "https://www.anthropic.com/research/agentic-misalignment"
+      },
+      {
+       "label": "Essai de Stratechery selon lequel Anthropic cherche à contrôler l'accès à l'IA",
+       "url": "https://stratechery.com/2026/anthropics-safety-superpower/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ces nouvelles limites un moyen pour Anthropic de protéger son avance sur ses concurrents. Beaucoup disent résilier leur abonnement ou passer à Google, OpenAI ou à des modèles ouverts. Plusieurs estiment aussi que les raisons de sécurité avancées masquent une volonté de contrôle face à la concurrence.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "6bf538281657",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Anthropic va empêcher Claude d'aider la recherche sur les modèles de langage",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic va empêcher ses modèles d'IA Claude d'aider à la recherche sur le préentraînement, première étape de la construction des grands modèles de langage. Ces blocages commenceront avec son prochain modèle Opus, écrit le cofondateur Sam McCandlish dans un billet de l'entreprise.",
+      "Les blocages portent sur les données d'entraînement, les tokenizers, les architectures de modèles, les optimiseurs et le passage à l'échelle. Les requêtes bloquées seront redirigées, de façon visible, vers un modèle Claude plus ancien. Depuis Claude Fable 5.2, l'entreprise a aussi modifié l'entraînement de ses modèles publics pour ralentir leurs progrès en recherche sur l'IA.",
+      "Selon Sam McCandlish, l'IA peut désormais trouver rapidement des « multiplicateurs de calcul », des améliorations d'algorithmes qui réduisent le nombre de puces nécessaires pour entraîner un modèle. Il estime que ces idées se diffusent facilement. Elles pourraient aider à construire des modèles dangereux, alimenter des progrès incontrôlés ou permettre à la Chine de rattraper les laboratoires américains.",
+      "Il reconnaît qu'une protection mise en place en juin a dégradé les réponses sans que les utilisateurs en soient informés, ce qu'il qualifie de mauvais choix. Les modèles de recherche internes d'Anthropic ne sont soumis à aucune de ces limites. L'entreprise dit soutenir des lois imposant des délais d'attente de 60 à 90 jours à tous les développeurs des modèles les plus avancés."
+     ],
+     "problems": [
+      "Summary has 217 words (max 215). Cut background first."
+     ],
+     "source": "3e383e636634",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50960304",
+   "id": 50960304,
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "score": 309,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic will block Claude from helping with language model research",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic will block its Claude AI models from helping with research on pretraining, the first stage of building large language models. The blocks start with its next Opus model, co-founder Sam McCandlish writes in a company post.",
+     "The blocks cover work on training data, tokenizers, model architectures, optimizers and scaling. Blocked requests will visibly fall back to an earlier Claude model. Since Claude Fable 5.2, the company has also changed how it trains public models to slow their progress at AI research.",
+     "McCandlish says AI can now quickly find compute multipliers, algorithm improvements that cut the chips needed to train a model. He argues such ideas spread easily and could help build dangerous models, feed uncontrolled progress or help China catch up with US labs.",
+     "He admits a June safeguard weakened answers without telling users, which he calls the wrong choice. Anthropic's internal research models have no such limits. The company says it supports laws imposing 60 to 90 day waiting periods on all frontier developers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797644719,
+   "title": "Expanding our safeguards on AI research",
+   "topics": [
+    "ai",
+    "policy"
+   ],
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  "50960937": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "qwertyforce",
+   "comments": 37,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have a PhD in computer science, though not in AI, offers to help any project that wants volunteers.",
+     "A commenter who says they have trained language models as a hobby says research papers have cited their published models on arXiv, a site for research preprints.",
+     "One commenter notes that some AI companies hire experts to write training material, and suggests volunteers could make freely licensed datasets in the same way."
+    ],
+    "comment_count": 37,
+    "comments_read": 28,
+    "disagreement": "One commenter argues that sending model outputs to rival labs' systems could get an account banned, and another says the terms of service may bar such use. Others reply that the outputs come from the user's own paid usage.",
+    "links": [
+     {
+      "label": "Marin project post on open post-training with community contributions",
+      "url": "https://marin.community/blog/2026/10/29/post-training-in-the-open/#marin-and-the-community"
+     },
+     {
+      "label": "Anthropic post on new limits for outside AI research use",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+     },
+     {
+      "label": "Hugging Face site hosting open datasets",
+      "url": "https://huggingface.co/datasets"
+     }
+    ],
+    "main_view": "Most commenters say the most useful help is not training giant models, which individuals cannot afford. They point to data, evaluation tests, and small fine-tunes on public models like those from the Allen Institute.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui se dit titulaire d'un doctorat en informatique mais pas en intelligence artificielle, propose son aide à tout projet en quête de bénévoles.",
+      "Un commentateur, qui dit avoir entraîné des modèles de langage en amateur, affirme que des articles de recherche ont cité ses modèles publiés sur arXiv, un site de prépublications scientifiques.",
+      "Un commentateur rappelle que certaines entreprises d'intelligence artificielle emploient des experts pour rédiger du matériel d'entraînement. Il suggère que des bénévoles pourraient produire de la même manière des jeux de données sous licence libre."
+     ],
+     "disagreement": "Un commentateur affirme qu'envoyer les réponses d'un modèle aux systèmes de laboratoires concurrents peut entraîner la suspension d'un compte. Un autre estime que les conditions d'utilisation pourraient interdire cet usage. D'autres répondent que ces réponses proviennent de l'usage payant de l'utilisateur lui-même.",
+     "links": [
+      {
+       "label": "Billet du projet Marin sur un post-entraînement ouvert aux contributions de la communauté",
+       "url": "https://marin.community/blog/2026/10/29/post-training-in-the-open/#marin-and-the-community"
+      },
+      {
+       "label": "Billet d'Anthropic sur de nouvelles limites à l'usage par des chercheurs extérieurs",
+       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+       "label": "Site Hugging Face, qui héberge des jeux de données ouverts",
+       "url": "https://huggingface.co/datasets"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'aide la plus utile ne consiste pas à entraîner des modèles géants, hors de portée des particuliers. Ils citent plutôt les données, les tests d'évaluation et de petits ajustements de modèles publics, comme ceux de l'Allen Institute.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "4372c3ad57e2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50960937",
+   "id": 50960937,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 125,
+   "time": 1797649638,
+   "title": "Ask HN: How can one help improve open models?",
+   "topics": [
+    "ai"
+   ]
+  }
+ }
+}
