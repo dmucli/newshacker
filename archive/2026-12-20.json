@@ -226,6 +226,83 @@
    ],
    "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/"
   },
+  "50929628": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "Rochus",
+   "comments": 15,
+   "fr": {
+    "summary": {
+     "headline": "Un chercheur reconstitue la norme complète du langage Simula de 1986",
+     "links": [
+      {
+       "text": "Simula",
+       "title": "Simula",
+       "url": "https://fr.wikipedia.org/wiki/Simula"
+      },
+      {
+       "text": "auteurs de compilateurs",
+       "title": "Compilateur",
+       "url": "https://fr.wikipedia.org/wiki/Compilateur"
+      },
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un chercheur a publié une version reconstituée de la norme de 1986 de Simula, un des premiers langages de programmation, qui a introduit les objets et les classes. Selon l'adresse web du document, l'auteur est Rochus Keller. Il affirme que la version largement considérée comme la norme officielle de 1986 n'est en réalité qu'un projet incomplet.",
+      "Rochus Keller écrit avoir eu accès aux procès-verbaux du Simula Standards Group en étudiant l'évolution du langage. Ceux de 1986 consignent la décision de rendre la norme officielle, ainsi que toutes les corrections et ajouts apportés à un projet de 1985. Selon lui, seule une partie de ces modifications figure dans le document tenu jusqu'ici pour officiel.",
+      "À partir de ces procès-verbaux, il a reconstitué une édition complète. Selon lui, elle intéresse les auteurs de compilateurs, qui conçoivent les outils transformant le code en instructions machine. Elle est disponible en PDF, et sa source LeanDoc est publiée sur GitHub. L'édition comprend une introduction sur la reconstitution et des annexes qui recensent les modifications et les différences avec les autres versions."
+     ],
+     "problems": [],
+     "source": "c680be813909",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50929628",
+   "id": 50929628,
+   "score": 133,
+   "summary": {
+    "article_type": "other",
+    "headline": "Researcher reconstructs complete 1986 Simula language standard from committee minutes",
+    "links": [
+     {
+      "text": "Simula",
+      "title": "Simula",
+      "url": "https://en.wikipedia.org/wiki/Simula"
+     },
+     {
+      "text": "compiler writers",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     },
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A researcher has published a reconstructed version of the 1986 standard for Simula, an early programming language that introduced objects and classes. The author, Rochus Keller according to the document's web address, says the version widely treated as the official 1986 standard is in fact an incomplete draft.",
+     "Keller writes that he gained access to the minutes of the Simula Standards Group while studying how the language evolved. The 1986 minutes record the decision to make the standard official, along with all corrections and additions to a 1985 draft. Only a fraction of those changes appear in the document considered official until now, he says.",
+     "Using the minutes, he rebuilt a complete edition, which he says is of interest to compiler writers, who build tools that turn code into machine instructions. It is available as a PDF, with its LeanDoc source on GitHub. The edition includes an introduction on the reconstruction and annexes listing the changes and differences from other versions."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797473752,
+   "title": "The reconstructed Simula 1986 standard is now available",
+   "topics": [
+    "programming",
+    "science"
+   ]
+  },
   "50932803": {
    "article_status": "full",
    "best_rank": 26,
@@ -436,6 +513,465 @@
    ],
    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/"
   },
+  "50937697": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "ibobev",
+   "comments": 30,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have been reverse engineering Centurion, which means studying its code to rebuild it, reports adding new features to a PC version.",
+     "A commenter says the game file is about 46 kilobytes while the English manual is about 385 kilobytes, and guesses the screenshots show a very small asset budget.",
+     "A commenter ran the game in Vice, a Commodore emulator, on a Mac. The menu appeared, but the keyboard did not control the game. Another suggests the joystick may be plugged into the wrong port."
+    ],
+    "comment_count": 30,
+    "comments_read": 21,
+    "disagreement": "One commenter argues that claims of no AI use are often a marketing pose. Another replies that this developer's history shows the game is genuine, and that the homebrew scene predates AI tools.",
+    "links": [
+     {
+      "label": "Seller page for physical Commodore 64 computers",
+      "url": "https://commodore.net/computer/"
+     },
+     {
+      "label": "Hackaday article on a Commodore 64 rebuilt on an FPGA chip",
+      "url": "https://hackaday.com/2025/07/28/commodore-64-on-new-fpga/"
+     },
+     {
+      "label": "Listing for a low-cost Tang 25K FPGA development board",
+      "url": "https://www.aliexpress.us/item/3256806038278266.html"
+     }
+    ],
+    "main_view": "Most commenters see the game as a clone or close cousin of Centurion: Defender of Rome, a 1990 game. Several praise the homebrew Commodore 64 scene that keeps making new games for old machines.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit pratiquer la rétro-ingénierie de Centurion, c'est-à-dire étudier son code pour le reconstruire. Il affirme avoir ajouté de nouvelles fonctions à une version PC.",
+      "Selon un commentateur, le fichier du jeu pèse environ 46 kilo-octets, contre environ 385 kilo-octets pour le manuel en anglais. Il suppose, d'après les captures d'écran, que les ressources graphiques et sonores sont très limitées.",
+      "Un commentateur a lancé le jeu dans Vice, un émulateur de Commodore, sur un Mac. Le menu s'est affiché, mais le clavier ne permettait pas de contrôler le jeu. Un autre suggère que la manette est peut-être branchée sur le mauvais port."
+     ],
+     "disagreement": "Un commentateur estime que les déclarations d'absence d'IA relèvent souvent d'une posture marketing. Un autre lui répond que le parcours de ce développeur montre que le jeu est authentique. Il ajoute que la scène homebrew existait bien avant les outils d'IA.",
+     "links": [
+      {
+       "label": "Page d'un vendeur d'ordinateurs Commodore 64 physiques",
+       "url": "https://commodore.net/computer/"
+      },
+      {
+       "label": "Article de Hackaday sur un Commodore 64 reconstruit sur une puce FPGA",
+       "url": "https://hackaday.com/2025/07/28/commodore-64-on-new-fpga/"
+      },
+      {
+       "label": "Annonce pour une carte de développement FPGA Tang 25K à bas prix",
+       "url": "https://www.aliexpress.us/item/3256806038278266.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ce jeu un clone ou un proche parent de Centurion: Defender of Rome, un jeu sorti en 1990. Plusieurs saluent la scène homebrew du Commodore 64, ces amateurs qui continuent de créer des jeux pour de vieilles machines.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9aec42dc0bdd",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un jeu de stratégie gratuit sur l'Empire romain sort sur Commodore 64",
+     "links": [
+      {
+       "text": "Commodore 64",
+       "title": "Commodore 64",
+       "url": "https://fr.wikipedia.org/wiki/Commodore_64"
+      },
+      {
+       "text": "émulateur",
+       "title": "Émulation",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89mulation"
+      },
+      {
+       "text": "PAL",
+       "title": "Phase Alternating Line",
+       "url": "https://fr.wikipedia.org/wiki/Phase_Alternating_Line"
+      },
+      {
+       "text": "NTSC",
+       "title": "National Television System Committee",
+       "url": "https://fr.wikipedia.org/wiki/National_Television_System_Committee"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "WindigoProductions a publié Rome: Rise and Fall, un jeu de stratégie pour le Commodore 64, un ordinateur familial commercialisé à partir des années 1980. La version numérique peut être téléchargée gratuitement sur sa page de la boutique itch.io.",
+      "Le joueur doit conquérir le bassin méditerranéen et l'unir sous l'Empire romain. Il gère l'économie des provinces, lève des armées et construit des flottes. Il mène aussi des batailles tactiques avec une douzaine de types d'unités contre une douzaine de factions rivales. Le jeu propose également des défis historiques et permet de sauvegarder sa partie.",
+      "Il fonctionne sur le matériel d'origine ou dans un émulateur, un logiciel qui imite du matériel ancien, comme VICE. Il est compatible avec le PAL et le NTSC, les normes de télévision européenne et nord-américaine, et se joue entièrement au joystick.",
+      "Le jeu est disponible en allemand et en anglais, avec un manuel dans chacune des deux langues. Le magazine Komoda & Amiga plus publie une édition en boîte avec Daimyo, un autre jeu du même développeur. La page indique qu'aucune IA générative n'a été utilisée."
+     ],
+     "problems": [],
+     "source": "768b9a6da630",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50937697",
+   "id": 50937697,
+   "image": "https://img.itch.zone/aW1nLzMzMTgyNjUyLnBuZw==/original/hBjIqT.png",
+   "score": 110,
+   "summary": {
+    "article_type": "release",
+    "headline": "Free Roman empire strategy game released for the Commodore 64",
+    "links": [
+     {
+      "text": "Commodore 64",
+      "title": "Commodore 64",
+      "url": "https://en.wikipedia.org/wiki/Commodore_64"
+     },
+     {
+      "text": "emulator",
+      "title": "Emulator",
+      "url": "https://en.wikipedia.org/wiki/Emulator"
+     },
+     {
+      "text": "PAL",
+      "title": "PAL",
+      "url": "https://en.wikipedia.org/wiki/PAL"
+     },
+     {
+      "text": "NTSC",
+      "title": "NTSC",
+      "url": "https://en.wikipedia.org/wiki/NTSC"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "WindigoProductions has released Rome: Rise and Fall, a strategy game for the Commodore 64, a home computer first sold in the 1980s. The digital version is free to download from the itch.io store page.",
+     "Players aim to conquer the Mediterranean region and unite it under the Roman Empire. They manage provinces' economies, raise armies, build fleets and fight tactical battles with about a dozen unit types against a dozen rival factions. The game also includes historical challenges and lets players save their progress.",
+     "It runs on original hardware or in an emulator, software that imitates old hardware, such as VICE. It works with both PAL and NTSC, the European and North American TV standards, and is controlled entirely by joystick.",
+     "The game comes in German and English, with manuals in both. The magazine Komoda & Amiga plus publishes a boxed edition alongside Daimyo, another game by the same developer. The page states that no generative AI was used."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797522677,
+   "title": "Rome: Rise and Fall – A new C64 strategy game",
+   "topics": [
+    "culture",
+    "hardware"
+   ],
+   "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
+  },
+  "50939404": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "asadm",
+   "comments": 45,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have worked in hardware sourcing and manufacturing says the price is likely not a large markup given the small production volumes.",
+     "A commenter who says they built a point cloud scanner with the same lidar chip reports streaming its data to a phone. They note that many cheap microcontroller boards with the needed camera interface are unfinished prototype chips.",
+     "A commenter who says they have worked on this project for over two years says the device ranks near the top of a public visual-navigation leaderboard for its size. Another commenter asks the maker to explain this more clearly on the website."
+    ],
+    "comment_count": 45,
+    "comments_read": 35,
+    "disagreement": "One commenter who says they make a similar product disputes the claim that Western makers cannot compete on hardware cost, arguing that efficiency and resourcefulness make it possible.",
+    "links": [
+     {
+      "label": "Datasheet for the VL53L9CX lidar chip used in the camera",
+      "url": "https://www.st.com/resource/en/datasheet/vl53l9cx.pdf"
+     },
+     {
+      "label": "Open-source project using the same lidar chip over USB",
+      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9"
+     },
+     {
+      "label": "Public leaderboard for visual navigation benchmarks",
+      "url": "https://lamaria.ethz.ch/leaderboard"
+     }
+    ],
+    "main_view": "Most commenters praise the tiny camera's build and small size, but many say the price is high for hobbyists. Several argue it is fair given that it bundles a lidar sensor, camera, and motion sensors in one small package.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "embed_url": "https://mightycamera.com/pro",
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé dans l'approvisionnement et la fabrication de matériel, estime que la marge est sans doute faible, compte tenu des petits volumes de production.",
+      "Un commentateur, qui dit avoir construit un scanner de nuages de points avec la même puce lidar, explique avoir transmis ses données en continu vers un téléphone. Il note que beaucoup de cartes à microcontrôleur bon marché dotées de l'interface caméra nécessaire reposent sur des puces prototypes inachevées.",
+      "Un commentateur, qui dit travailler sur ce projet depuis plus de deux ans, affirme que l'appareil figure près du sommet d'un classement public de navigation visuelle pour sa taille. Un autre demande au fabricant de l'expliquer plus clairement sur son site."
+     ],
+     "disagreement": "Un commentateur, qui dit fabriquer un produit similaire, conteste l'idée que les fabricants occidentaux ne peuvent pas rivaliser sur le coût du matériel. Selon lui, l'efficacité et la débrouillardise le permettent.",
+     "links": [
+      {
+       "label": "Fiche technique de la puce lidar VL53L9CX utilisée dans la caméra",
+       "url": "https://www.st.com/resource/en/datasheet/vl53l9cx.pdf"
+      },
+      {
+       "label": "Projet open source utilisant la même puce lidar en USB",
+       "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9"
+      },
+      {
+       "label": "Classement public des tests de navigation visuelle",
+       "url": "https://lamaria.ethz.ch/leaderboard"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent la fabrication et la petite taille de la caméra, mais beaucoup jugent son prix élevé pour des amateurs. Plusieurs estiment qu'il est justifié, car l'appareil réunit un capteur lidar, une caméra et des capteurs de mouvement dans un petit boîtier.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "dd20c62d50b8",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "La caméra Mighty Pro associe vidéo couleur, profondeur par lidar et suivi de position",
+     "links": [
+      {
+       "text": "obturateur global",
+       "title": "Rolling shutter",
+       "url": "https://fr.wikipedia.org/wiki/Rolling_shutter"
+      },
+      {
+       "text": "lidar",
+       "title": "Lidar",
+       "url": "https://fr.wikipedia.org/wiki/Lidar"
+      },
+      {
+       "text": "odométrie visuelle-inertielle",
+       "title": "Visual odometry",
+       "url": "https://en.wikipedia.org/wiki/Visual_odometry"
+      },
+      {
+       "text": "MAVLink",
+       "title": "MAVLink",
+       "url": "https://en.wikipedia.org/wiki/MAVLink"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une entreprise baptisée Mighty prend les précommandes du Mighty Pro, une petite carte caméra pour drones et robots. Elle associe vidéo couleur, mesure de profondeur par lidar et suivi du mouvement. Le premier lot de production coûte 199 dollars.",
+      "La carte mesure 33 par 36 par 20 millimètres. Elle embarque une caméra couleur 1280×800 à obturateur global, qui capte toute l'image d'un coup pour éviter les déformations sur les machines rapides. Elle fonctionne jusqu'à 30 images par seconde.",
+      "Son lidar, un capteur qui mesure les distances grâce à la lumière laser, compte 2 300 zones et lit des distances allant de moins de 5 cm à 9 m. Selon l'entreprise, il fonctionne sur des murs nus et en faible luminosité. Un logiciel installé sur un ordinateur distinct peut fusionner les flux de profondeur et de couleur en cartes de profondeur pleine résolution.",
+      "La carte pratique aussi l'odométrie visuelle-inertielle, qui suit sa propre position et son orientation à partir des données de la caméra et des capteurs de mouvement. Elle transmet ses données par USB, UART, MAVLink ou Wi-Fi. Un modèle précédent, le Mighty V1, coûte 89 dollars. Les acheteurs peuvent obtenir un remboursement intégral avant l'expédition de leur appareil."
+     ],
+     "problems": [],
+     "source": "e0594e01a361",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50939404",
+   "id": 50939404,
+   "image": "https://mightycamera.com/og/pro.png",
+   "score": 144,
+   "summary": {
+    "article_type": "release",
+    "headline": "Mighty Pro camera combines color video, lidar depth and position tracking",
+    "links": [
+     {
+      "text": "global shutter",
+      "title": "Rolling shutter",
+      "url": "https://en.wikipedia.org/wiki/Rolling_shutter"
+     },
+     {
+      "text": "lidar",
+      "title": "Lidar",
+      "url": "https://en.wikipedia.org/wiki/Lidar"
+     },
+     {
+      "text": "visual-inertial odometry",
+      "title": "Visual odometry",
+      "url": "https://en.wikipedia.org/wiki/Visual_odometry"
+     },
+     {
+      "text": "MAVLink",
+      "title": "MAVLink",
+      "url": "https://en.wikipedia.org/wiki/MAVLink"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A company called Mighty is taking pre-orders for the Mighty Pro, a small camera board for drones and robots that combines color video, lidar depth sensing and motion tracking. The first production batch costs $199.",
+     "The board measures 33 by 36 by 20 millimeters. It has a 1280×800 color global shutter camera, which captures the whole frame at once to avoid distortion on fast-moving machines. It runs at up to 30 frames per second.",
+     "Its lidar, a sensor that measures distance with laser light, has 2,300 zones and reads distances from under 5 cm to 9 m. The company says it works on blank walls and in low light. Software on a separate computer can combine the depth and color streams into full-resolution depth maps.",
+     "The board also runs visual-inertial odometry, which tracks its own position and orientation from camera and motion-sensor data. It sends data over USB, UART, MAVLink or Wi-Fi. An earlier model, the Mighty V1, costs $89. Buyers can get a full refund before their unit ships."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797529300,
+   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://mightycamera.com/pro"
+  },
+  "50940676": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "KentBeck",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Kent Beck se demande si les outils d'IA pourraient rendre au code sa beauté",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de sa newsletter, le développeur Kent Beck évoque les assistants de programmation fondés sur l'IA, qu'il appelle « le génie ». Selon lui, ils devraient être conçus autour d'un besoin des programmeurs : percevoir la beauté dans le code.",
+      "Selon Kent Beck, quand on écrivait le code à la main, on le lisait aussi, et on y trouvait parfois de la beauté. Il cite des implémentations claires, des architectures prêtes pour la modification suivante et des fonctions adaptées aux besoins des utilisateurs. La beauté agirait, selon lui, comme une récompense qui pousse à explorer, et comme une aide à la mémoire.",
+      "Avec les outils d'IA, écrit-il, les programmeurs n'examinent les détails que lorsque quelque chose a mal tourné. Il cite un assistant qui avait placé l'identifiant d'une station de mesure des marées à 12 endroits différents. Il en résulte, selon lui, un cercle vicieux. On regarde moins, le code se dégrade, et on n'y voit plus que de la laideur.",
+      "Kent Beck énumère les expériences qu'il compte mener. Il prévoit notamment de demander à l'assistant d'améliorer la beauté du code lors d'une passe distincte, de lui montrer trois endroits du code qui sont beaux, puis d'en trouver trois laids et de les corriger."
+     ],
+     "problems": [],
+     "source": "6d3bec99ce4c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50940676",
+   "id": 50940676,
+   "image": "https://substackcdn.com/image/fetch/$s_!qID2!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc96efcf-13fa-4d85-8272-009dcfb87413_2166x1284.png",
+   "score": 22,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Kent Beck asks whether AI coding tools could restore beauty in code",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a newsletter post, software developer Kent Beck argues that AI coding assistants, which he calls \"the genie\", should be designed around programmers' need to experience beauty in code.",
+     "Beck says that when people wrote code by hand, they also read it and sometimes found beauty. He lists clear implementations, designs ready for the next change, and features that fit users' needs. He suggests beauty acts as a reward that encourages exploration and as a memory aid.",
+     "With AI tools, he writes, programmers look at the details only when something has gone wrong. He cites an assistant that put a tide station ID in 12 different places. The result, he argues, is a loop in which people look less, code gets worse, and all they experience is ugliness.",
+     "Beck lists experiments he plans to try. These include asking the assistant to optimize for beauty in a separate pass, to show him three beautiful places in the code, and to find and fix three ugly ones."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797533762,
+   "title": "What if the genie helped us experience beauty in code?",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://newsletter.kentbeck.com/p/human-need-beauty"
+  },
+  "50945257": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "cauliflower99",
+   "comments": 83,
+   "discussion": {
+    "additions": [
+     "A commenter who says they use ChatGPT and Anki flashcards reports adding about 20,000 words over two years. They say vocabulary is the first barrier when learning a new field.",
+     "A commenter who says they teach memory techniques notes that repeating names builds a social network and makes later names easier to remember.",
+     "A commenter who says they are learning the digits of pi with a memory palace, a technique that links items to places in an imagined building. They say tacit skill is like a fast memory cache."
+    ],
+    "comment_count": 83,
+    "comments_read": 52,
+    "disagreement": "One commenter argues rote learning has weak evidence behind its bad reputation, and compares it to weightlifting dismissed as useless. Another says looking things up is fine when people do not need the knowledge for their own goals.",
+    "links": [
+     {
+      "label": "Terminal tool pairing an AI tutor with flashcards, shared by a commenter",
+      "url": "https://github.com/nodo-labs-uk/socratui"
+     },
+     {
+      "label": "App a commenter is building to apply ideas from the book Make It Stick",
+      "url": "https://github.com/dotaziz/imprint"
+     },
+     {
+      "label": "Essay in praise of memorisation, shared as related reading",
+      "url": "https://pearlleff.com/in-praise-of-memorization"
+     }
+    ],
+    "main_view": "Most commenters agree that memorising facts still matters, though they differ on how much. Many say understanding comes first, and that stored facts let people connect ideas and think faster.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit utiliser ChatGPT et les cartes mémoire d'Anki affirme avoir appris environ 20 000 mots en deux ans. Selon lui, le vocabulaire est le premier obstacle quand on aborde un nouveau domaine.",
+      "Un commentateur qui dit enseigner des techniques de mémorisation note que répéter les noms des personnes crée un réseau de relations. Les noms suivants deviennent ensuite plus faciles à retenir, selon lui.",
+      "Un commentateur dit apprendre les décimales de pi grâce à un palais de mémoire, une technique qui associe chaque élément à un lieu d'un bâtiment imaginaire. Il compare le savoir-faire implicite à une mémoire cache rapide."
+     ],
+     "disagreement": "Un commentateur affirme que la mauvaise réputation de l'apprentissage par cœur repose sur des preuves fragiles. Il la compare au rejet de la musculation, jugée inutile. Un autre estime qu'il est normal de chercher une information quand on n'en a pas besoin pour ses propres objectifs.",
+     "links": [
+      {
+       "label": "Outil en ligne de commande associant un tuteur IA à des cartes mémoire, partagé par un commentateur",
+       "url": "https://github.com/nodo-labs-uk/socratui"
+      },
+      {
+       "label": "Application qu'un commentateur développe pour appliquer les idées du livre Make It Stick",
+       "url": "https://github.com/dotaziz/imprint"
+      },
+      {
+       "label": "Essai faisant l'éloge de la mémorisation, partagé comme lecture complémentaire",
+       "url": "https://pearlleff.com/in-praise-of-memorization"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'accordent à dire que mémoriser des faits reste utile, même s'ils divergent sur la mesure. Beaucoup estiment que la compréhension passe d'abord. Selon eux, les faits retenus permettent de relier les idées et de penser plus vite.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f7fc2f3da93a",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un blogueur estime qu'il faut toujours mémoriser malgré ChatGPT",
+     "links": [
+      {
+       "text": "mémoire de travail",
+       "title": "Mémoire de travail",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_de_travail"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'auteur affirme qu'il faut toujours stocker des connaissances dans sa propre mémoire, même si des outils comme ChatGPT peuvent tout expliquer presque instantanément.",
+      "L'auteur décrit comment la mémoire de travail, c'est-à-dire l'information à laquelle une personne pense consciemment, puise d'abord dans la mémoire à long terme. Ce n'est que lorsque la réponse n'y figure pas que l'on se tourne vers des sources extérieures, comme un téléphone ou un moteur de recherche. Les connaissances déjà en mémoire permettent de répondre et de résoudre des problèmes plus vite, selon le billet.",
+      "Les connaissances sont stockées sous la forme d'un réseau de liens, écrit l'auteur. Les experts peuvent donc rattacher de nouveaux faits à ce qu'ils savent déjà. Il distingue l'apprentissage par cœur, qu'il qualifie de méthode parmi les moins efficaces, de la mémorisation née de l'envie de comprendre un sujet.",
+      "L'auteur rejette l'idée que la résolution de problèmes puisse s'enseigner indépendamment des connaissances. Selon lui, confier les faits à ChatGPT ou à Google nuit à la réflexion."
+     ],
+     "problems": [],
+     "source": "5ab44c9197dd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50945257",
+   "id": 50945257,
+   "score": 211,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger argues people still need to memorise despite ChatGPT",
+    "links": [
+     {
+      "text": "working memory",
+      "title": "Working memory",
+      "url": "https://en.wikipedia.org/wiki/Working_memory"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, the author argues that people still need to store knowledge in their own memory, even though tools like ChatGPT can explain almost anything instantly.",
+     "The author describes how working memory, the information a person is consciously thinking about, draws first on long-term memory. Only when the answer is missing there do people turn to outside sources such as a phone or search engine. Knowledge already held in memory lets a person answer and solve problems faster, the post says.",
+     "Knowledge is stored as a web of connections, the author writes, so experts can attach new facts to what they already know. He separates rote learning, which he calls one of the least effective methods, from memorisation that comes from wanting to understand a topic.",
+     "The author rejects the idea that problem solving can be taught apart from knowledge. He says offloading facts to ChatGPT or Google impairs thinking."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797553860,
+   "title": "We Still Need to Memorise",
+   "topics": [
+    "culture",
+    "ai"
+   ],
+   "url": "https://www.dcaulfield.com/memorisation-chatgpt"
+  },
   "50945868": {
    "article_status": "full",
    "best_rank": 14,
@@ -559,6 +1095,312 @@
     "programming"
    ],
    "url": "https://github.com/marcoarment/flame"
+  },
+  "50945998": {
+   "article_status": "unavailable",
+   "best_rank": 14,
+   "by": "shagie",
+   "comments": 12,
+   "fr": {
+    "summary": {
+     "headline": "Derek Lowe examine une règle inspirée de Picasso pour les chercheurs utilisant l'IA générative",
+     "links": [
+      {
+       "text": "IA générative",
+       "title": "Intelligence artificielle générative",
+       "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_g%C3%A9n%C3%A9rative"
+      },
+      {
+       "text": "acier COR-TEN",
+       "title": "Acier Corten",
+       "url": "https://fr.wikipedia.org/wiki/Acier_Corten"
+      },
+      {
+       "text": "lithographies",
+       "title": "Lithographie",
+       "url": "https://fr.wikipedia.org/wiki/Lithographie"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog daté du 17 décembre 2026, le chimiste Derek Lowe commente un article de la revue Cell. Celui-ci porte sur l'usage et le mauvais usage de l'IA générative, des logiciels qui produisent du texte ou des images, dans la recherche scientifique.",
+      "L'auteur de l'article de Cell, Stephen Quake, propose ce qu'il appelle un « principe Picasso », selon Derek Lowe. Ce principe s'inspire de la façon dont Picasso a confié à d'autres une partie de sa production artistique à la fin de sa vie.",
+      "Exemple : la sculpture « Chicago Picasso », haute de 50 pieds, installée sur Daley Plaza. Picasso n'a jamais vu l'œuvre achevée et ne s'est jamais rendu aux États-Unis. US Steel a agrandi sa maquette et l'a réalisée en acier COR-TEN, un acier autopatinable, à Gary, dans l'Indiana.",
+      "Derek Lowe oppose cet exemple aux lithographies de Picasso, considérées comme d'authentiques œuvres de l'artiste. Picasso était présent lors de leur fabrication et retouchait les pierres d'impression à la main. Selon Derek Lowe, il ne déléguait que des tâches qu'il maîtrisait déjà lui-même. Ce résumé repose sur des extraits de recherche, la page complète n'ayant pas pu être chargée."
+     ],
+     "problems": [],
+     "source": "526a5073d695",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50945998",
+   "id": 50945998,
+   "score": 31,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Derek Lowe weighs a Picasso-based rule for scientists using generative AI",
+    "links": [
+     {
+      "text": "generative AI",
+      "title": "Generative AI",
+      "url": "https://en.wikipedia.org/wiki/Generative_AI"
+     },
+     {
+      "text": "COR-TEN steel",
+      "title": "Weathering steel",
+      "url": "https://en.wikipedia.org/wiki/Weathering_steel"
+     },
+     {
+      "text": "lithograph",
+      "title": "Lithography",
+      "url": "https://en.wikipedia.org/wiki/Lithography"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post dated December 17, 2026, chemist Derek Lowe discusses an article in the journal Cell. The article covers the use and misuse of generative AI, software that produces text or images, in scientific research.",
+     "The Cell article's author, Stephen Quake, proposes what he calls a \"Picasso Principle\", according to Lowe. It draws on how Picasso handed some of his art-making to others late in his life.",
+     "One example is the 50-foot \"Chicago Picasso\" sculpture in Daley Plaza. Picasso never saw the finished work and never visited the United States. US Steel scaled up his model and built it in COR-TEN steel, a weathering steel, in Gary, Indiana.",
+     "Lowe contrasts this with Picasso's lithograph prints, which are valued as real Picasso works. Picasso was present while they were made and changed the printing stones by hand. According to Lowe, he delegated only labor he had already mastered himself. This summary is drawn from search excerpts, because the full page could not be loaded."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Derek Lowe, In the Pipeline (Science)",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours"
+     },
+     {
+      "label": "In the Pipeline blog index",
+      "url": "https://www.science.org/blogs/pipeline"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797559530,
+   "title": "Was It Picasso's Work? Is It Yours?",
+   "topics": [
+    "science",
+    "ai"
+   ],
+   "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours"
+  },
+  "50950128": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "maxweylandt",
+   "comments": 18,
+   "fr": {
+    "summary": {
+     "headline": "En Virginie, une grotte abrite un orgue qui joue sur ses stalactites",
+     "links": [
+      {
+       "text": "lithophone",
+       "title": "Lithophone",
+       "url": "https://fr.wikipedia.org/wiki/Lithophone"
+      },
+      {
+       "text": "solénoïdes",
+       "title": "Solénoïde (physique)",
+       "url": "https://fr.wikipedia.org/wiki/Sol%C3%A9no%C3%AFde_(physique)"
+      },
+      {
+       "text": "stalactites",
+       "title": "Stalactite",
+       "url": "https://fr.wikipedia.org/wiki/Stalactite"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le Great Stalacpipe Organ, un instrument construit dans les Luray Caverns, en Virginie, produit de la musique en frappant des stalactites naturelles avec des maillets en caoutchouc. Le Guinness World Records le considère comme le plus grand instrument du monde, selon une notice de Wikipédia.",
+      "L'orgue est un lithophone, un instrument qui tire ses notes de pierres frappées. Une console à clavier commande des solénoïdes, des interrupteurs électriques qui projettent un maillet contre chacune des 37 stalactites. Celles-ci sont réparties sur environ 1,4 hectare de la grotte, mais on les entend dans l'ensemble de ses 26 hectares.",
+      "Leland W. Sprinkle a construit l'orgue en trois ans à partir de 1956. Il a limé les stalactites pour les accorder sur des notes précises. Selon un récit, l'idée lui serait venue lors d'une visite en 1954. Selon un autre, son fils se serait cogné la tête contre une stalactite, produisant un son.",
+      "L'air humide de la grotte corrode les pièces, et l'orgue exige donc un entretien régulier. En 2011, le collectif musical Pepe Deluxé est devenu le premier à y enregistrer une composition originale."
+     ],
+     "problems": [],
+     "source": "c535cbc59533",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50950128",
+   "id": 50950128,
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Stalacpipe_Organ_console_at_Luray_Caverns_%282012-03-24_19.24.12_by_Jon_Callas%29.jpg/1280px-Stalacpipe_Organ_console_at_Luray_Caverns_%282012-03-24_19.24.12_by_Jon_Callas%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+   "score": 72,
+   "summary": {
+    "article_type": "other",
+    "headline": "Virginia cave holds an organ that plays its stalactites",
+    "links": [
+     {
+      "text": "lithophone",
+      "title": "Lithophone",
+      "url": "https://en.wikipedia.org/wiki/Lithophone"
+     },
+     {
+      "text": "solenoids",
+      "title": "Solenoid",
+      "url": "https://en.wikipedia.org/wiki/Solenoid"
+     },
+     {
+      "text": "stalactites",
+      "title": "Stalactite",
+      "url": "https://en.wikipedia.org/wiki/Stalactite"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Great Stalacpipe Organ, an instrument built inside Luray Caverns in Virginia, makes music by striking natural stalactites with rubber mallets. Guinness World Records considers it the world's largest instrument, according to a Wikipedia entry.",
+     "The organ is a lithophone, an instrument that produces notes from struck stone. A keyboard console drives solenoids, electrically powered switches that swing a mallet against each of 37 stalactites. The stalactites are spread across about 3.5 acres of the cave, but they can be heard throughout its 64 acres.",
+     "Leland W. Sprinkle built the organ over three years starting in 1956, shaving stalactites to tune them to specific notes. One account says he got the idea on a 1954 tour. Another says his son hit his head on a stalactite and produced a tone.",
+     "The cave's humid air corrodes the parts, so the organ needs regular upkeep. In 2011 the music collective Pepe Deluxé became the first artists to record an original composition on it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797594395,
+   "title": "Great Stalacpipe Organ",
+   "topics": [
+    "culture",
+    "science"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ"
+  },
+  "50950997": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "jordanf",
+   "comments": 34,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have studied GIF internals notes that a frame delay of zero can mean the frame is still rendering on Android. This allows layered frames and more than 256 colors per image.",
+     "A commenter reports that the author's own write-up says the tool builds a color palette for each scene and reuses unchanged parts of the previous frame. Another commenter says the palette trick is to pick colors that the LZW compression method handles well.",
+     "A commenter says a version 0.1.0 release was published with prebuilt files for macOS and Linux, and that it can be installed with Homebrew."
+    ],
+    "comment_count": 34,
+    "comments_read": 34,
+    "disagreement": "One commenter says the smaller demo looks worse, with visible noise in the sky. The author's reply is that the demo has more than 256 colors, so the tool must dither, which adds the noise. That commenter also finds that after equal palette reduction, the size gain is small, about 19 percent over gifsicle.",
+    "links": [
+     {
+      "label": "Author's write-up with interactive visualizations",
+      "url": "https://fulghum.io/supergif"
+     },
+     {
+      "label": "GUIDE.md, includes a how-it-works section",
+      "url": "https://github.com/jordanful/supergif/blob/master/GUIDE.md"
+     },
+     {
+      "label": "ImageMagick guide on color optimization for animations",
+      "url": "https://usage.imagemagick.org/anim_opt/#color_opt"
+     }
+    ],
+    "main_view": "Most commenters praise the idea of shrinking GIF files by choosing colors more carefully, and several want to try the tool. Several also say the benchmark table is confusing and that the author should compare against ffmpeg and gifsicle directly.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir étudié le fonctionnement interne du format GIF, note qu'un délai d'image de zéro peut signifier sur Android que l'image est encore en cours d'affichage. Cela permet de superposer des images et d'afficher plus de 256 couleurs par image.",
+      "Un commentateur rapporte que, selon le texte de l'auteur lui-même, l'outil crée une palette de couleurs pour chaque scène et réutilise les parties inchangées de l'image précédente. Selon un autre commentateur, l'astuce de la palette consiste à choisir des couleurs que la méthode de compression LZW traite bien.",
+      "Un commentateur indique qu'une version 0.1.0 a été publiée avec des fichiers précompilés pour macOS et Linux. Selon lui, elle peut être installée avec Homebrew."
+     ],
+     "disagreement": "Un commentateur estime que la démonstration la plus légère est de moins bonne qualité, avec un bruit visible dans le ciel. L'auteur répond que la démonstration compte plus de 256 couleurs. L'outil doit donc recourir au tramage, qui ajoute ce bruit. Ce même commentateur constate qu'à réduction de palette égale, le gain de taille reste faible, environ 19 % par rapport à gifsicle.",
+     "links": [
+      {
+       "label": "Texte de l'auteur avec des visualisations interactives",
+       "url": "https://fulghum.io/supergif"
+      },
+      {
+       "label": "GUIDE.md, avec une section sur le fonctionnement de l'outil",
+       "url": "https://github.com/jordanful/supergif/blob/master/GUIDE.md"
+      },
+      {
+       "label": "Guide d'ImageMagick sur l'optimisation des couleurs pour les animations",
+       "url": "https://usage.imagemagick.org/anim_opt/#color_opt"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'idée de réduire la taille des fichiers GIF en choisissant les couleurs avec plus de soin, et plusieurs veulent essayer l'outil. Plusieurs jugent aussi le tableau de mesures confus. Selon eux, l'auteur devrait se comparer directement à ffmpeg et gifsicle.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "68e7778d4047",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le nouvel encodeur Supergif réduit la taille des fichiers GIF d'environ un quart",
+     "links": [
+      {
+       "text": "Rust, un langage de programmation conçu pour éviter les erreurs de mémoire",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "GIF",
+       "title": "Graphics Interchange Format",
+       "url": "https://fr.wikipedia.org/wiki/Graphics_Interchange_Format"
+      },
+      {
+       "text": "FFmpeg",
+       "title": "FFmpeg",
+       "url": "https://fr.wikipedia.org/wiki/FFmpeg"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur a publié Supergif, un nouvel outil qui transforme des extraits vidéo en animations GIF. Selon lui, il produit des fichiers de 26 à 32 % plus légers que les outils existants, à qualité d'image comparable.",
+      "Supergif est écrit en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Ses fichiers respectent toujours GIF89a, le format GIF standard, et les logiciels courants peuvent donc les afficher. Selon la page du projet, il choisit les couleurs en partie selon le coût de compression de chaque pixel. Il crée une palette de couleurs pour chaque scène, réutilise les parties inchangées de l'image précédente et privilégie les motifs de pixels que le compresseur stocke efficacement.",
+      "Des tests ont porté sur 11 extraits de cinq secondes. Les fichiers de Supergif étaient 25,8 % plus légers que ceux de gifski et 30,7 % plus légers que ceux de FFmpeg. L'écart atteignait 32,2 % face à FFmpeg associé à gifsicle. Dans un exemple de coucher de soleil, son fichier pesait 3,42 Mo, contre 4,54 Mo pour gifski.",
+      "L'outil fonctionne sous macOS et Linux et garde toute la vidéo en mémoire pendant son travail."
+     ],
+     "problems": [],
+     "source": "b3f0b3a2c436",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50950997",
+   "id": 50950997,
+   "image": "https://opengraph.githubassets.com/1/jordanful/supergif",
+   "score": 138,
+   "summary": {
+    "article_type": "release",
+    "headline": "New GIF encoder Supergif makes files about a quarter smaller",
+    "links": [
+     {
+      "text": "Rust, a programming language designed to prevent memory bugs",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "GIF",
+      "title": "GIF",
+      "url": "https://en.wikipedia.org/wiki/GIF"
+     },
+     {
+      "text": "FFmpeg",
+      "title": "FFmpeg",
+      "url": "https://en.wikipedia.org/wiki/FFmpeg"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer has released Supergif, a new tool that turns video clips into GIF animations. The developer says it produces files 26 to 32% smaller than existing tools at similar image quality.",
+     "Supergif is written in Rust, a programming language designed to prevent memory bugs. Its files still follow GIF89a, the standard GIF format, so ordinary software can display them. According to the project page, it picks colors partly based on how cheaply each pixel can be compressed. It builds a color palette for each scene, reuses unchanged parts of the previous frame and favors pixel patterns the compressor stores efficiently.",
+     "In tests on 11 five-second clips, Supergif's files were 25.8% smaller than those from gifski, 30.7% smaller than FFmpeg's and 32.2% smaller than FFmpeg combined with gifsicle. In one sunset example, its file was 3.42 MB against 4.54 MB for gifski.",
+     "The tool runs on macOS and Linux and keeps the whole video in memory while it works."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797599620,
+   "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/jordanful/supergif"
   },
   "50951469": {
    "article_status": "full",
@@ -686,11 +1528,112 @@
    ],
    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
   },
+  "50954783": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "charlieok",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "Bridgy Fed va permettre de se connecter à des réseaux sociaux concurrents",
+     "links": [
+      {
+       "text": "Fediverse",
+       "title": "Fediverse",
+       "url": "https://fr.wikipedia.org/wiki/Fediverse"
+      },
+      {
+       "text": "Mastodon",
+       "title": "Mastodon (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Mastodon_(logiciel)"
+      },
+      {
+       "text": "AT Protocol",
+       "title": "Protocole AT",
+       "url": "https://fr.wikipedia.org/wiki/Protocole_AT"
+      },
+      {
+       "text": "OAuth",
+       "title": "OAuth",
+       "url": "https://fr.wikipedia.org/wiki/OAuth"
+      },
+      {
+       "text": "IndieAuth",
+       "title": "IndieAuth",
+       "url": "https://en.wikipedia.org/wiki/IndieAuth"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "A New Social, une association à but non lucratif gérée par des bénévoles, annonce que son service Bridgy Fed permettra d'utiliser un seul compte de réseau social pour se connecter aux applications d'un réseau concurrent. La fonction, baptisée Login with Bridgy, est en phase finale de test. Elle est attendue début 2027.",
+      "Bridgy Fed relie le Fediverse, un ensemble de réseaux interconnectés dont fait partie Mastodon, à l'Atmosphere, le réseau bâti sur l'AT Protocol de Bluesky. Les utilisateurs de Mastodon et de Pixelfed pourront se connecter aux applications de l'Atmosphere compatibles avec OAuth, une norme qui permet de s'identifier via un autre service. Les utilisateurs de l'Atmosphere pourront utiliser des applications Mastodon comme Tusky et Phanpy.",
+      "Les propriétaires de sites web reliés à la passerelle pourront aussi se connecter avec IndieAuth, une méthode qui utilise un site personnel comme identité.",
+      "La fonction coûtera 4 dollars par mois, via un abonnement Bridgy Plus. Selon l'association, elle augmentera le trafic. Le financement actuel couvre environ un sixième des frais d'hébergement existants, précise-t-elle. Bridgy Fed restera gratuit."
+     ],
+     "problems": [],
+     "source": "6d4955596b9e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50954783",
+   "id": 50954783,
+   "image": "https://storage.ghost.io/c/36/37/363708c8-a151-48c2-967b-9a069b0f4fe5/content/images/size/w1200/2026/12/login-with-bridgy--1--1.png",
+   "score": 22,
+   "summary": {
+    "article_type": "release",
+    "headline": "Bridgy Fed will let users log into rival social networks",
+    "links": [
+     {
+      "text": "Fediverse",
+      "title": "Fediverse",
+      "url": "https://en.wikipedia.org/wiki/Fediverse"
+     },
+     {
+      "text": "Mastodon",
+      "title": "Mastodon (social network)",
+      "url": "https://en.wikipedia.org/wiki/Mastodon_(social_network)"
+     },
+     {
+      "text": "AT Protocol",
+      "title": "AT Protocol",
+      "url": "https://en.wikipedia.org/wiki/AT_Protocol"
+     },
+     {
+      "text": "OAuth",
+      "title": "OAuth",
+      "url": "https://en.wikipedia.org/wiki/OAuth"
+     },
+     {
+      "text": "IndieAuth",
+      "title": "IndieAuth",
+      "url": "https://en.wikipedia.org/wiki/IndieAuth"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A New Social, a volunteer-run non-profit, says its Bridgy Fed service will let people use one social media account to log into apps on a rival network. The feature, called Login with Bridgy, is in final testing and is due in early 2027.",
+     "Bridgy Fed links the Fediverse, a group of connected networks including Mastodon, with the Atmosphere, the network built on Bluesky's AT Protocol. Mastodon and Pixelfed users will be able to sign into Atmosphere apps that support OAuth, a standard for logging in through another service. Atmosphere users will be able to use Mastodon apps such as Tusky and Phanpy.",
+     "Owners of websites connected to the bridge can also log in using IndieAuth, a method that uses a personal website as an identity.",
+     "The feature will cost $4 a month through a Bridgy Plus subscription. The group says it will raise traffic, and that current funding covers about one sixth of existing hosting costs. Bridgy Fed itself will stay free."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797616067,
+   "title": "Announcing: Login with Bridgy",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://blog.anew.social/announcing-login-with-bridgy/"
+  },
   "50955613": {
    "article_status": "full",
    "best_rank": 8,
    "by": "cookmeplox",
-   "comments": 69,
+   "comments": 116,
    "discussion": {
     "additions": [
      "A commenter who says they ran a wiki reports that most people do good things when a wiki is open by default. They say reverting bad edits is easier than making them.",
@@ -772,7 +1715,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50955613",
    "id": 50955613,
    "image": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png",
-   "score": 236,
+   "score": 349,
    "summary": {
     "article_type": "opinion",
     "headline": "Video game wiki host plans New York City wiki modeled on DavisWiki",
@@ -965,11 +1908,81 @@
    ],
    "url": "https://postcards.olup.me/windward-point"
   },
+  "50960527": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "DamnInteresting",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Une fonction de Bluetooth 7.0 transmet de la vidéo 720p lors d'une démonstration",
+     "links": [
+      {
+       "text": "Bluetooth LE",
+       "title": "Bluetooth à basse consommation",
+       "url": "https://fr.wikipedia.org/wiki/Bluetooth_%C3%A0_basse_consommation"
+      },
+      {
+       "text": "audio sans perte",
+       "title": "Algorithme de compression sans perte",
+       "url": "https://fr.wikipedia.org/wiki/Algorithme_de_compression_sans_perte"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Argenox, une société d'ingénierie qui conçoit des appareils Bluetooth, a diffusé de la vidéo 720p par Bluetooth grâce à une nouvelle fonction de la spécification Bluetooth 7.0, selon MakeUseOf.",
+      "Cette fonction, High Data Throughput (HDT), est facultative. Elle porte le débit maximal de Bluetooth LE, une version basse consommation de cette norme sans fil, de 2 à 7,5 mégabits par seconde. Argenox a présenté la démonstration au Bluetooth Summit de Londres, sur un émetteur et un récepteur conçus sur mesure. L'entreprise affirme que des résolutions plus élevées, comme le 1080p, sont prises en charge. L'article précise toutefois qu'elles exigeraient sans doute une compression plus forte.",
+      "Les deux appareils doivent prendre en charge Bluetooth 7.0 avec HDT. La spécification est déjà publiée, et les appareils grand public sont attendus en 2027.",
+      "HDT doit servir surtout à l'audio sans perte, qui conserve toutes les données d'origine d'un enregistrement. Bluetooth 7.0 ajuste aussi la bande passante et la latence pour éviter les coupures de connexion. Il permet en outre le chiffrement sans appairage des appareils."
+     ],
+     "problems": [],
+     "source": "483097ce87ce",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50960527",
+   "id": 50960527,
+   "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/bluetooth-video-streaming-argenox.jpg?w=1600&h=900&fit=crop",
+   "score": 15,
+   "summary": {
+    "article_type": "news",
+    "headline": "Bluetooth 7.0 feature carries 720p video in a demo",
+    "links": [
+     {
+      "text": "Bluetooth LE",
+      "title": "Bluetooth Low Energy",
+      "url": "https://en.wikipedia.org/wiki/Bluetooth_Low_Energy"
+     },
+     {
+      "text": "lossless audio",
+      "title": "Lossless compression",
+      "url": "https://en.wikipedia.org/wiki/Lossless_compression"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Argenox, an engineering firm that builds Bluetooth devices, has streamed 720p video over Bluetooth using a new feature of the Bluetooth 7.0 specification, according to MakeUseOf.",
+     "The feature, High Data Throughput (HDT), is optional. It raises the top bitrate of Bluetooth LE, a low-power version of the wireless standard, from 2 to 7.5 megabits per second. Argenox showed the demo at the Bluetooth Summit in London on a custom transmitter and receiver. The company says higher resolutions such as 1080p are supported, though the article says these would likely need heavier compression.",
+     "Both devices must support Bluetooth 7.0 with HDT. The specification is already released, and consumer devices are expected in 2027.",
+     "The main use of HDT is lossless audio, which keeps all of a recording's original data. Bluetooth 7.0 also adjusts bandwidth and latency to avoid dropped connections and allows encryption without pairing devices."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797646415,
+   "title": "The next version of Bluetooth will stream video",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/"
+  },
   "50961166": {
    "article_status": "full",
    "best_rank": 9,
    "by": "thunderbong",
-   "comments": 132,
+   "comments": 221,
    "discussion": {
     "additions": [
      "A commenter points out that a commonly shared 2000 article about human hibernation appears to be an old reprint with no corroboration.",
@@ -1061,7 +2074,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50961166",
    "id": 50961166,
    "image": "https://i.guim.co.uk/img/media/652abcb5277443047b8e6d4984f4270d8ad05853/1506_114_3718_2976/master/3718.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8c053abd31b60e081b0b4d0a62870568",
-   "score": 265,
+   "score": 414,
    "summary": {
     "article_type": "news",
     "headline": "Dutch researchers report woman with hibernation-like winter episodes for 30 years",
@@ -1231,7 +2244,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "mwcampbell",
-   "comments": 38,
+   "comments": 62,
    "discussion": {
     "additions": [
      "A commenter who says they are blind and uses speech daily says listening speed grew over about five years. They say they now understand around 1,180 words per minute and could go faster with practice.",
@@ -1322,7 +2335,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50965110",
    "id": 50965110,
-   "score": 296,
+   "score": 477,
    "summary": {
     "article_type": "opinion",
     "headline": "Blind programmer describes how he hears code and pictures it in braille",
@@ -1362,6 +2375,108 @@
     "culture"
    ],
    "url": "https://quin.fyi/posts/what-code-looks-like.html"
+  },
+  "50965179": {
+   "article_status": "unavailable",
+   "best_rank": 10,
+   "by": "moyer",
+   "comments": 9,
+   "embed_url": "https://www.youtube-nocookie.com/embed/t78lDbjub_c",
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=50965179",
+   "id": 50965179,
+   "image": "https://i.ytimg.com/vi/t78lDbjub_c/hqdefault.jpg",
+   "no_summary_reason": "Article not accessible (video)",
+   "score": 73,
+   "time": 1797689753,
+   "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
+  },
+  "50965336": {
+   "article_status": "unavailable",
+   "best_rank": 21,
+   "by": "bookofjoe",
+   "comments": 9,
+   "fr": {
+    "summary": {
+     "headline": "L'ADN identifie un cofondateur du Thomas Guide disparu en 1928",
+     "links": [
+      {
+       "text": "généalogie génétique",
+       "title": "Généalogie génétique",
+       "url": "https://fr.wikipedia.org/wiki/G%C3%A9n%C3%A9alogie_g%C3%A9n%C3%A9tique"
+      },
+      {
+       "text": "Thomas Guide",
+       "title": "Thomas Guide",
+       "url": "https://en.wikipedia.org/wiki/Thomas_Guide"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des enquêteurs californiens ont identifié un crâne découvert près de Truckee en 2018 comme celui de Guilbert Heard Thomas, ont rapporté KCRA et d'autres médias. Thomas avait fondé l'entreprise à l'origine des atlas routiers Thomas Guide. Il avait disparu du comté d'Alameda en 1928.",
+      "Le bureau du shérif du comté de Placer a annoncé l'identification le 9 décembre, selon The Business Journal. Othram, un laboratoire privé, a extrait l'ADN du crâne. Il a ensuite eu recours à la généalogie génétique, qui retrouve des parents en comparant l'ADN à des arbres généalogiques. Le laboratoire a ainsi trouvé une petite-fille possible à Healdsburg.",
+      "Le programme ADN des personnes disparues du ministère de la Justice de Californie a comparé son ADN aux restes et confirmé la correspondance. La petite-fille, Constance Brown, a déclaré à Yahoo News que cette découverte permettait à sa famille de tourner la page. Selon le bureau du shérif, la cause du décès reste indéterminée.",
+      "Né en Angleterre en 1879, Thomas vivait à Oakland. Il avait 48 ans lors de sa disparition. Son entreprise, Thomas Bros. Maps, produisait des atlas utilisés par de nombreux Californiens pour s'orienter avant l'arrivée du GPS."
+     ],
+     "problems": [],
+     "source": "ec74fc530b67",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50965336",
+   "id": 50965336,
+   "score": 26,
+   "summary": {
+    "article_type": "news",
+    "headline": "DNA identifies Thomas Guide co-founder who vanished in 1928",
+    "links": [
+     {
+      "text": "genetic genealogy",
+      "title": "Genetic genealogy",
+      "url": "https://en.wikipedia.org/wiki/Genetic_genealogy"
+     },
+     {
+      "text": "Thomas Guide",
+      "title": "Thomas Guide",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Guide"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Investigators in California have identified a skull found near Truckee in 2018 as that of Guilbert Heard Thomas, KCRA and other outlets reported. Thomas was a founder of the company behind the Thomas Guide street atlases. He went missing from Alameda County in 1928.",
+     "The Placer County Sheriff's Office announced the identification on December 9, according to The Business Journal. Othram, a private lab, extracted DNA from the skull. It then used genetic genealogy, which traces relatives by comparing DNA with family trees, to find a possible granddaughter in Healdsburg.",
+     "The California Department of Justice's Missing Persons DNA Program compared her DNA with the remains and confirmed the match. The granddaughter, Constance Brown, told Yahoo News the finding brought closure to her family. The sheriff's office says the cause of death is undetermined.",
+     "Thomas was born in England in 1879 and lived in Oakland. He was 48 when he disappeared. His company, Thomas Bros. Maps, made atlases many Californians used to find their way before GPS."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "KCRA",
+      "url": "https://www.kcra.com/article/truckee-skull-identified-as-thomas-guide-founder/74653456"
+     },
+     {
+      "label": "The Business Journal",
+      "url": "https://thebusinessjournal.com/thomas-guide-founder-remains-identified/"
+     },
+     {
+      "label": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/articles/missing-nearly-100-years-thomas-015005873.html"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797690721,
+   "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+   "topics": [
+    "science",
+    "culture"
+   ],
+   "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html"
   },
   "50965782": {
    "article_status": "full",
@@ -1750,7 +2865,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "f6v",
-   "comments": 418,
+   "comments": 513,
    "discussion": {
     "additions": [
      "A commenter who says they run IT support for university researchers reports that the refusals are inconsistent and depend on the field. They say a certified researcher program exists but is hard to use.",
@@ -1838,7 +2953,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50968353",
    "id": 50968353,
-   "score": 1304,
+   "score": 1732,
    "summary": {
     "article_type": "opinion",
     "headline": "Researcher says Claude Opus 5.5 refuses biology-related coding work",
@@ -2354,7 +3469,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "aghuang",
-   "comments": 145,
+   "comments": 267,
    "discussion": {
     "additions": [
      "A commenter explains the conjecture simply. An elliptic curve's rational points can be generated from a finite set of starting points. The conjecture links the size of that set, called the rank, to a special function.",
@@ -2453,7 +3568,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50972208",
    "id": 50972208,
    "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
-   "score": 180,
+   "score": 349,
    "summary": {
     "article_type": "paper",
     "headline": "OpenAI paper claims proof of rank part of Birch and Swinnerton-Dyer conjecture",
@@ -2901,6 +4016,1268 @@
     "hardware"
    ],
    "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+  },
+  "50974454": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "colinmcd",
+   "comments": 110,
+   "discussion": {
+    "additions": [
+     "A commenter who says they build on TypeScript daily reports that the TypeScript 7 line has been unstable, and that its separate language server slows work. They say they have stayed on version 6.x for that reason.",
+     "A commenter says the API became available in TypeScript 7.1 because TypeScript 7, the rewrite of the compiler in Go, first shipped without it.",
+     "Content Mappers only check types. TypeScript does not turn the mapped files into JavaScript, so a bundler or transpiler is still needed."
+    ],
+    "comment_count": 110,
+    "comments_read": 48,
+    "disagreement": "Several commenters doubt the feature's value, arguing that generating types from a live database is a flashy idea that can break when schemas change. One commenter says that tools that generate code from the database schema, rather than the other way around, are the wrong direction.",
+    "links": [
+     {
+      "label": "Manifold, a Java tool with similar type-safe SQL support",
+      "url": "https://github.com/manifold-systems/manifold/blob/master/manifold-deps-parent/manifold-sql/readme.md"
+     },
+     {
+      "label": "TypeScript language service plugin guide",
+      "url": "https://github.com/microsoft/TypeScript/wiki/Writing-a-Language-Service-Plugin"
+     },
+     {
+      "label": "Rattle, a project a commenter cites for formal verification with AI agents",
+      "url": "https://github.com/anthropics/rattle"
+     }
+    ],
+    "main_view": "Most commenters welcome the Content Mapper API as a useful way to give TypeScript types to data pulled from SQL, OpenAPI specs and similar sources. Several see it as a boost for TypeScript's position in AI-assisted coding, since strict types give AI tools a way to check their own output.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler chaque jour avec TypeScript, affirme que la branche TypeScript 7 manque de stabilité et que son serveur de langage séparé ralentit le travail. Il dit être resté pour cette raison sur la version 6.x.",
+      "Selon un commentateur, l'API est arrivée avec TypeScript 7.1, car TypeScript 7, la réécriture du compilateur en Go, était d'abord sortie sans elle.",
+      "Les Content Mappers ne font que vérifier les types. TypeScript ne convertit pas les fichiers traités en JavaScript, si bien qu'un bundler ou un transpileur reste nécessaire."
+     ],
+     "disagreement": "Plusieurs commentateurs doutent de l'intérêt de cette fonction. Selon eux, générer des types à partir d'une base de données en service est une idée séduisante en apparence, mais qui peut casser quand les schémas changent. Un commentateur juge que les outils qui génèrent du code à partir du schéma de la base, et non l'inverse, font fausse route.",
+     "links": [
+      {
+       "label": "Manifold, un outil Java qui offre une prise en charge similaire du SQL avec typage sûr",
+       "url": "https://github.com/manifold-systems/manifold/blob/master/manifold-deps-parent/manifold-sql/readme.md"
+      },
+      {
+       "label": "Guide des plugins du service de langage TypeScript",
+       "url": "https://github.com/microsoft/TypeScript/wiki/Writing-a-Language-Service-Plugin"
+      },
+      {
+       "label": "Rattle, un projet cité par un commentateur pour la vérification formelle avec des agents d'IA",
+       "url": "https://github.com/anthropics/rattle"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'API Content Mapper. Ils y voient un moyen utile de donner des types TypeScript à des données issues de SQL, de spécifications OpenAPI et de sources similaires. Plusieurs estiment qu'elle renforce la place de TypeScript dans la programmation assistée par l'IA, car des types stricts permettent aux outils d'IA de vérifier leur propre production.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "49a00415b964",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "TypeScript 7.1 ajoute des plugins qui vérifient les types des fichiers SQL et CSS",
+     "links": [
+      {
+       "text": "TypeScript",
+       "title": "TypeScript",
+       "url": "https://fr.wikipedia.org/wiki/TypeScript"
+      },
+      {
+       "text": "compilateur",
+       "title": "Compilateur",
+       "url": "https://fr.wikipedia.org/wiki/Compilateur"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "TypeScript 7.1, nouvelle version de ce langage de programmation typé fondé sur JavaScript, comprend un système de plugins baptisé Content Mappers. C'est ce qu'indique un billet de blog du développeur Colin McDonnell, publié sur colinhacks.com.",
+      "Cette fonction permet au compilateur de TypeScript, le programme qui vérifie et traduit le code, de comprendre des types de fichiers qu'il ne pouvait pas lire auparavant, comme .sql, .toml, .css et .vue. Un plugin reçoit le fichier et renvoie un équivalent en TypeScript. Il peut signaler les erreurs à la bonne ligne du fichier d'origine. Les fonctions de l'éditeur, comme le survol et le renommage, marchent alors dans ces fichiers.",
+      "Selon l'auteur, les développeurs utilisaient jusqu'ici des générateurs de code qui écrivaient des fichiers de types sur le disque, ou des outils intermédiaires comme vue-tsc. Il ajoute que modifier le compilateur n'était plus possible depuis le passage de TypeScript 7 au langage Go.",
+      "Les plugins exécutent du code externe et nécessitent donc l'option --runExternalCode. L'auteur a créé Reylo, un plugin qui vérifie des requêtes SQL à partir d'une base de données active."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "69beb9831edc",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50974454",
+   "id": 50974454,
+   "image": "https://colinhacks.com/content-mappers/prism.png",
+   "score": 423,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "TypeScript 7.1 adds plugins that type-check SQL, CSS and other files",
+    "links": [
+     {
+      "text": "TypeScript",
+      "title": "TypeScript",
+      "url": "https://en.wikipedia.org/wiki/TypeScript"
+     },
+     {
+      "text": "compiler",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "TypeScript 7.1, a new version of the typed programming language built on JavaScript, includes a plugin system called Content Mappers. That is according to a blog post by developer Colin McDonnell of colinhacks.com.",
+     "The feature lets the TypeScript compiler, the program that checks and translates code, understand file types it could not read before, such as .sql, .toml, .css and .vue. A plugin receives the file, returns equivalent TypeScript, and can report errors at the right line in the original file. Editor features such as hover and rename then work inside those files.",
+     "The author says developers previously relied on code generators that wrote type files to disk, or on wrapper tools such as vue-tsc. He says patching the compiler stopped working when TypeScript 7 moved to Go.",
+     "Plugins run outside code, so they require a --runExternalCode flag. The author built Reylo, a plugin that checks SQL queries against a live database."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797752929,
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://colinhacks.com/essays/typescript-content-mappers"
+  },
+  "50975131": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "johndamaia",
+   "comments": 147,
+   "discussion": {
+    "additions": [
+     "The app's creator says canvases are saved locally, so a user can return to one days later.",
+     "A commenter who says they tried a similar idea describes a simple history panel that shows branching browsing history, similar to a git log graph.",
+     "Several people report bugs. One found the download button blocked on Firefox, which the creator says is now fixed. Others say the app had no drag handle and that cookies were not kept between sessions."
+    ],
+    "comment_count": 147,
+    "comments_read": 129,
+    "disagreement": "Several commenters argue this should be an extension or add-on for an existing browser, not a whole new browser. They say a separate app adds friction, and that nested tabs can already be handled by tools like Tree Style Tab. One commenter also says rabbit holes are often a waste of time and would prefer a tool for focused browsing.",
+    "links": [
+     {
+      "label": "Tree Style Tab, a Firefox add-on that shows tabs in a tree",
+      "url": "https://addons.mozilla.org/en-GB/firefox/addon/tree-style-tab/"
+     },
+     {
+      "label": "Tapestries, an open source tool for visual mapping of web pages",
+      "url": "https://tapestries.archive.org"
+     },
+     {
+      "label": "Open-source canvas for forking AI chats, shared by a commenter",
+      "url": "https://github.com/freakynit/forkable-llm-chats"
+     }
+    ],
+    "main_view": "Most commenters like the idea of seeing browsing as a branching map, where each page links back to the one that led to it. Many ask for Windows or Linux versions, since the app currently runs only on macOS.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Le créateur de l'application indique que les canevas sont enregistrés localement, ce qui permet d'y revenir plusieurs jours plus tard.",
+      "Un commentateur, qui dit avoir testé une idée proche, décrit un simple panneau d'historique. Celui-ci affiche l'historique de navigation sous forme ramifiée, à la manière du graphe d'un journal git.",
+      "Plusieurs personnes signalent des bugs. L'une a constaté que le bouton de téléchargement était bloqué sur Firefox, un problème désormais corrigé selon le créateur. D'autres disent que l'application n'avait pas de poignée pour la déplacer et que les cookies n'étaient pas conservés d'une session à l'autre."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment qu'il faudrait une extension ou un module complémentaire pour un navigateur existant, et non un nouveau navigateur. Selon eux, une application séparée complique l'usage, et des outils comme Tree Style Tab gèrent déjà les onglets imbriqués. Un commentateur juge aussi que ces explorations sans fin font souvent perdre du temps. Il préférerait un outil pour naviguer de façon concentrée.",
+     "links": [
+      {
+       "label": "Tree Style Tab, une extension de Firefox qui affiche les onglets en arborescence",
+       "url": "https://addons.mozilla.org/en-GB/firefox/addon/tree-style-tab/"
+      },
+      {
+       "label": "Tapestries, un outil libre pour cartographier visuellement des pages web",
+       "url": "https://tapestries.archive.org"
+      },
+      {
+       "label": "Un canevas libre pour créer des embranchements dans des conversations avec une IA, partagé par un commentateur",
+       "url": "https://github.com/freakynit/forkable-llm-chats"
+      }
+     ],
+     "main_view": "La plupart des commentateurs apprécient l'idée de voir la navigation comme une carte ramifiée, où chaque page renvoie à celle qui y a mené. Beaucoup réclament des versions pour Windows ou Linux. L'application ne fonctionne pour l'instant que sur macOS.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "82d8c43e0e5f",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur publie un navigateur qui dispose les pages web sur une toile",
+     "links": [
+      {
+       "text": "Swift",
+       "title": "Swift (langage d'Apple)",
+       "url": "https://fr.wikipedia.org/wiki/Swift_(langage_d'Apple)"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "Chromium",
+       "title": "Chromium",
+       "url": "https://fr.wikipedia.org/wiki/Chromium"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur indépendant prénommé John a publié Canvas Browser, un navigateur web gratuit qui place les pages sur une toile numérique sans fin plutôt que dans des onglets. Il l'a annoncé dans un message publié sur Hacker News.",
+      "En maintenant la touche Option enfoncée lors d'un clic sur un lien, la nouvelle page s'ouvre à côté de celle d'origine. Les utilisateurs peuvent déplacer et redimensionner les pages, ou dézoomer pour voir tout leur parcours de lecture. La barre d'espace active un « mode Focus » pour naviguer normalement.",
+      "L'application ne fonctionne que sur les ordinateurs Apple équipés des puces maison du groupe et de macOS 15 ou d'une version ultérieure. Selon le développeur, la prise en charge d'autres plateformes est sa priorité absolue. Il qualifie le projet de « suuuper jeune ».",
+      "L'application est écrite en Swift, le langage de programmation d'Apple pour ses appareils. Son moteur de toile utilise Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Chromium, le code open source sur lequel repose Google Chrome, affiche les pages web. Le développeur dit l'avoir conçue pour la recherche approfondie, afin de se souvenir de la raison pour laquelle il a ouvert chaque page."
+     ],
+     "problems": [],
+     "source": "8034c226f2f6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50975131",
+   "id": 50975131,
+   "score": 279,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases browser that lays web pages out on a canvas",
+    "links": [
+     {
+      "text": "Swift",
+      "title": "Swift (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "Chromium",
+      "title": "Chromium (web browser)",
+      "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A solo developer named John has released Canvas Browser, a free web browser that places pages on an endless digital canvas instead of in tabs. He announced it in a post on Hacker News.",
+     "Holding the Option key while clicking a link opens the new page next to the one it came from. Users can move and resize pages, zoom out to see their whole trail of reading, or press the space bar to enter a \"Focus mode\" and browse normally.",
+     "The app runs only on Apple computers with Apple's own chips and macOS 15 or later. The developer says support for other platforms is his top priority and calls the project \"suuuper early\".",
+     "The app is written in Swift, Apple's programming language for its devices. Its canvas engine uses Rust, a programming language designed to prevent memory bugs. Chromium, the open-source code behind Google Chrome, displays the web pages. He says he built it for deep research, to remember why he opened each page."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797760206,
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "topics": [
+    "programming"
+   ]
+  },
+  "50975293": {
+   "article_status": "unavailable",
+   "best_rank": 13,
+   "by": "qwertox",
+   "comments": 19,
+   "fr": {
+    "summary": {
+     "headline": "Le Chaos Computer Club publie le programme de son 40e congrès",
+     "links": [
+      {
+       "text": "Chaos Computer Club",
+       "title": "Chaos Computer Club",
+       "url": "https://fr.wikipedia.org/wiki/Chaos_Computer_Club"
+      },
+      {
+       "text": "RGPD",
+       "title": "Règlement général sur la protection des données",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es"
+      },
+      {
+       "text": "GSM-R",
+       "title": "GSM-R",
+       "url": "https://fr.wikipedia.org/wiki/GSM-R"
+      },
+      {
+       "text": "CVE-2026-79062",
+       "title": "Common Vulnerabilities and Exposures",
+       "url": "https://fr.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le Chaos Computer Club a publié le programme des conférences du 40e Chaos Communication Congress, ou 40C3, qui se tient du dimanche 27 décembre au mercredi 30 décembre.",
+      "Ce congrès réunit chaque année des hackers en Allemagne. Les conférences sont proposées en anglais et en allemand. Elles sont classées par thèmes, comme la sécurité et le hacking, le matériel, l'éthique, la société et la politique, ou l'art et la culture.",
+      "La première journée débute à 11 h 00 par une cérémonie d'ouverture de 30 minutes. Au programme ce jour-là figurent « Notes from AI Hell » et une intervention du militant de la vie privée Max Schrems. Il y évoquera les projets de l'UE pour modifier le RGPD, la loi européenne sur la protection des données. D'autres conférences portent sur des failles de sécurité dans des messageries comme Signal et WhatsApp. L'une traite des informaticiens nord-coréens qui travaillent sous de fausses identités, une autre des leçons tirées du GSM-R, un système radio utilisé par les chemins de fer.",
+      "Le programme permet aux visiteurs d'enregistrer des conférences dans une liste personnelle et de les télécharger sous forme de fichier de calendrier. Il porte le numéro de version « CVE-2026-79062 », un clin d'œil aux codes qui servent à désigner les failles de sécurité."
+     ],
+     "problems": [],
+     "source": "6a11c6a4ed24",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50975293",
+   "id": 50975293,
+   "score": 137,
+   "summary": {
+    "article_type": "other",
+    "headline": "Chaos Computer Club publishes schedule for its 40th congress",
+    "links": [
+     {
+      "text": "Chaos Computer Club",
+      "title": "Chaos Computer Club",
+      "url": "https://en.wikipedia.org/wiki/Chaos_Computer_Club"
+     },
+     {
+      "text": "GDPR",
+      "title": "General Data Protection Regulation",
+      "url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
+     },
+     {
+      "text": "GSM-R",
+      "title": "GSM-R",
+      "url": "https://en.wikipedia.org/wiki/GSM-R"
+     },
+     {
+      "text": "CVE-2026-79062",
+      "title": "Common Vulnerabilities and Exposures",
+      "url": "https://en.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Chaos Computer Club has published the talk schedule for the 40th Chaos Communication Congress, or 40C3, which runs from Sunday, December 27 to Wednesday, December 30.",
+     "The congress is a yearly gathering of hackers in Germany. Talks are listed in English and German under tracks such as security and hacking, hardware, ethics, society and politics, and art and culture.",
+     "The first day opens with a 30-minute opening ceremony at 11:00. Talks that day include \"Notes from AI Hell\" and a session by privacy campaigner Max Schrems on EU plans to change the GDPR, Europe's data protection law. Others cover security problems in messaging apps such as Signal and WhatsApp. One talk looks at North Korean IT workers using fake identities, and another at lessons from GSM-R, a radio system used by railways.",
+     "The schedule lets visitors save talks to a personal list and download them as a calendar file. It is labelled version \"CVE-2026-79062\", a joke on the codes used to name security flaws."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797762000,
+   "title": "40C3 – Schedule Calendar",
+   "topics": [
+    "security",
+    "culture"
+   ],
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+  },
+  "50975457": {
+   "article_status": "unavailable",
+   "best_rank": 26,
+   "by": "vrganj",
+   "comments": 153,
+   "discussion": {
+    "additions": [
+     "A commenter who says they read the investigation says federal researchers found PFAS in cattle on sludge-fertilized pasture nearly 20 years ago. Officials reportedly kept that data from public view.",
+     "A commenter says PFAS can be destroyed, but only at very high temperatures. The chemicals are also present at low levels in sludge, which makes a full fix hard.",
+     "A commenter says one farm's products had so much PFAS that one serving would exceed a week's intake limits in the U.S. and Europe. The farm last received sludge 26 years ago."
+    ],
+    "comment_count": 153,
+    "comments_read": 81,
+    "disagreement": "One commenter argues the problem is small, noting that the EPA estimates only about 1% of U.S. farms use sludge each year. Others reply that the chemicals build up over years, so even a small share of farms can cause harm.",
+    "links": [
+     {
+      "label": "Article on biosolids used as fertilizer in China and other countries",
+      "url": "https://lead.org.au/lanv10n1/lanv10n1-4.html"
+     },
+     {
+      "label": "Press release on EPA rollback of PFAS limits in drinking water",
+      "url": "https://www.saferstates.org/press-room/epa-announces-rollback-of-protections-for-toxic-pfas-forever-chemicals-in-drinking-water/"
+     }
+    ],
+    "main_view": "Most commenters say the headline overstates the story. The article describes PFAS, long-lasting industrial chemicals, that move from sewage sludge spread on farm fields into trace amounts in milk and beef. Many say the government should have acted sooner and stop spreading sludge on farms.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir lu l'enquête affirme que des chercheurs fédéraux avaient détecté des PFAS chez des bovins élevés sur des pâturages fertilisés aux boues il y a près de 20 ans. Les autorités auraient tenu ces données à l'écart du public.",
+      "Un commentateur explique que les PFAS peuvent être détruits, mais seulement à très haute température. Ces produits sont en outre présents à faible concentration dans les boues, ce qui rend une solution complète difficile.",
+      "Un commentateur affirme que les produits d'une exploitation contenaient tant de PFAS qu'une seule portion dépasserait les limites d'exposition hebdomadaires fixées aux États-Unis et en Europe. Cette exploitation avait reçu des boues pour la dernière fois il y a 26 ans."
+     ],
+     "disagreement": "Un commentateur juge le problème limité. Il rappelle que, selon l'EPA, seulement 1 % environ des exploitations agricoles américaines utilisent des boues chaque année. D'autres lui répondent que ces produits s'accumulent au fil des ans. Même une faible part des exploitations peut donc causer des dégâts, selon eux.",
+     "links": [
+      {
+       "label": "Article sur l'utilisation des boues d'épuration comme engrais en Chine et dans d'autres pays",
+       "url": "https://lead.org.au/lanv10n1/lanv10n1-4.html"
+      },
+      {
+       "label": "Communiqué sur l'assouplissement par l'EPA des limites de PFAS dans l'eau potable",
+       "url": "https://www.saferstates.org/press-room/epa-announces-rollback-of-protections-for-toxic-pfas-forever-chemicals-in-drinking-water/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le titre exagère la portée de l'article. Celui-ci décrit le parcours des PFAS, des produits chimiques industriels très persistants. Présents dans les boues d'épuration épandues sur les champs, ils se retrouvent à l'état de traces dans le lait et la viande de bœuf. Beaucoup jugent que les pouvoirs publics auraient dû agir plus tôt et cesser l'épandage de boues sur les terres agricoles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c70e8dbc9194",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des polluants éternels issus des boues d'épuration détectés dans du bœuf et du lait",
+     "links": [
+      {
+       "text": "PFAS",
+       "title": "PFAS",
+       "url": "https://fr.wikipedia.org/wiki/PFAS"
+      },
+      {
+       "text": "boues d'épuration",
+       "title": "Boues d'épuration",
+       "url": "https://fr.wikipedia.org/wiki/Boues_d'%C3%A9puration"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs fédéraux américains ont découvert il y a près de 20 ans que des bovins paissant sur des prairies fertilisées avec des boues présentaient des PFAS. Les autorités ont gardé ces données secrètes, selon une enquête de The Associated Press, The Atlanta Journal-Constitution et FRONTLINE (PBS).",
+      "Les PFAS, substances chimiques de synthèse présentes dans de nombreux produits, sont appelées polluants éternels car elles mettent des décennies à se dégrader. Les rares États qui analysent les boues d'épuration, résidus solides du traitement des eaux usées, en trouvent presque toujours, selon les journalistes. Le gouvernement a pourtant incité les agriculteurs à les utiliser comme engrais.",
+      "L'Agence de protection de l'environnement (EPA) a détecté des PFAS dans des sols épandus de boues près de Decatur. Le ministère de l'Agriculture a jugé la viande des bovins sans danger, ce qui a inquiété les scientifiques de l'EPA. Selon une fiche de l'EPA de janvier 2010, la FDA avait trouvé des PFAS dans un échantillon de lait sur deux.",
+      "Le ministère de l'Agriculture affirme que ses analyses ne détectent presque jamais de PFAS dans le bœuf, la volaille ou le poisson d'élevage. Les journalistes ont fait analyser des aliments d'exploitations traitées avec des boues. Les laboratoires ont relevé des taux élevés de PFAS dans des œufs, du bœuf et d'autres viandes."
+     ],
+     "problems": [
+      "Summary has 216 words (max 215). Cut background first."
+     ],
+     "source": "dce957f539f5",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50975457",
+   "id": 50975457,
+   "score": 281,
+   "summary": {
+    "article_type": "news",
+    "headline": "US officials found forever chemicals from sewage sludge in beef and milk",
+    "links": [
+     {
+      "text": "PFAS",
+      "title": "PFAS",
+      "url": "https://en.wikipedia.org/wiki/PFAS"
+     },
+     {
+      "text": "sewage sludge",
+      "title": "Sewage sludge",
+      "url": "https://en.wikipedia.org/wiki/Sewage_sludge"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Federal researchers found nearly 20 years ago that cattle grazing on sludge-fertilized pastures tested positive for PFAS, but officials kept the data from public view. That is according to an investigation by The Associated Press, The Atlanta Journal-Constitution and FRONTLINE (PBS).",
+     "PFAS, man-made chemicals used in many consumer products, are called forever chemicals because they take decades or more to break down. The few states that test sewage sludge, the solid waste left after treating wastewater, almost always find them, the reporters say. The government has urged farmers to use sludge as fertilizer anyway.",
+     "The Environmental Protection Agency found PFAS in soil where sludge had been spread near Decatur. The Department of Agriculture concluded the cattle there were safe to eat, which alarmed EPA scientists. A January 2010 EPA fact sheet said FDA testing found PFAS in one of two milk samples.",
+     "The Agriculture Department says its testing almost never detects PFAS in beef, poultry or farm-raised fish. Reporters had food from sludge-treated farms tested, and labs found high PFAS levels in eggs, beef and other meat."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Yahoo News (AP/AJC/FRONTLINE)",
+      "url": "https://www.yahoo.com/news/us/articles/forever-chemicals-sewage-sludge-milk-120101927.html"
+     },
+     {
+      "label": "The Telegraph (AP)",
+      "url": "https://www.thetelegraph.com/living/article/us-officials-found-forever-chemicals-from-sewage-22585558.php"
+     },
+     {
+      "label": "The Associated Press on X",
+      "url": "https://x.com/AP/status/2134325406085808140"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797763451,
+   "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+   "topics": [
+    "science",
+    "policy"
+   ],
+   "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+  },
+  "50975635": {
+   "article_status": "unavailable",
+   "best_rank": 17,
+   "by": "ferfumarma",
+   "comments": 246,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a busy web service says bots can send about 100 requests per second, and that blocking whole network ranges is their main defense.",
+     "A commenter who says they work with website operators says site owners can look up a block in Cloudflare's dashboard using the Ray ID shown on the challenge page.",
+     "Several commenters say Cloudflare's Turnstile test flags browser extensions that add random noise to canvas data, a technique that hides a browser's identity."
+    ],
+    "comment_count": 246,
+    "comments_read": 150,
+    "disagreement": "Some commenters say the checks are a reasonable trade-off because AI crawlers overload small sites. One commenter who runs a large hobby site says bots scrape it heavily and that privacy-friendly limits would not stop them.",
+    "links": [
+     {
+      "label": "Cloudflare Turnstile troubleshooter, which shows why a visitor was flagged",
+      "url": "https://debug.challenges.cloudflare.com"
+     },
+     {
+      "label": "Service that solves anti-bot challenges for a fee, cited as evidence captchas are weak",
+      "url": "https://captchathecat.com/"
+     },
+     {
+      "label": "Brave blog post on Google's anti-scraping measures in search",
+      "url": "https://brave.com/blog/google-goto-anti-scraping/"
+     }
+    ],
+    "main_view": "Most commenters say Cloudflare's bot checks now block privacy-minded users who use Firefox, extensions, or VPNs, even when they are not bots. Many blame the rise of AI scrapers but still feel the checks hit real people.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit gérer un service web très fréquenté affirme que des robots peuvent envoyer environ 100 requêtes par seconde. Bloquer des plages entières d'adresses réseau reste selon lui sa principale défense.",
+      "Un commentateur qui dit travailler avec des exploitants de sites explique que les propriétaires peuvent retrouver un blocage dans le tableau de bord de Cloudflare grâce au Ray ID affiché sur la page de vérification.",
+      "Plusieurs commentateurs disent que Turnstile, le test de Cloudflare, signale les extensions de navigateur qui ajoutent un bruit aléatoire aux données canvas, une technique qui masque l'identité d'un navigateur."
+     ],
+     "disagreement": "Certains commentateurs jugent ces contrôles acceptables, car les robots d'exploration de l'IA surchargent les petits sites. Un commentateur qui gère un grand site amateur dit que des robots l'aspirent massivement. Selon lui, des limites respectueuses de la vie privée ne les arrêteraient pas.",
+     "links": [
+      {
+       "label": "Outil de diagnostic de Cloudflare Turnstile, qui indique pourquoi un visiteur a été signalé",
+       "url": "https://debug.challenges.cloudflare.com"
+      },
+      {
+       "label": "Service payant qui résout les tests anti-robots, cité comme preuve de la faiblesse des captchas",
+       "url": "https://captchathecat.com/"
+      },
+      {
+       "label": "Article du blog de Brave sur les mesures anti-aspiration de Google dans son moteur de recherche",
+       "url": "https://brave.com/blog/google-goto-anti-scraping/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les contrôles anti-robots de Cloudflare bloquent désormais les internautes soucieux de leur vie privée qui utilisent Firefox, des extensions ou des VPN. Ces internautes ne sont pourtant pas des robots. Beaucoup en attribuent la cause à la multiplication des robots d'aspiration de données pour l'IA. Ils jugent pourtant que ces contrôles pénalisent de vraies personnes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "821f042a15fd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50975635",
+   "id": 50975635,
+   "no_summary_reason": "Article not accessible (unsupported content (image/jpeg))",
+   "score": 427,
+   "time": 1797765195,
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "topics": [
+    "security"
+   ],
+   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+  },
+  "50976255": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "ashbreaker",
+   "comments": 437,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a gaming bar reports that people, including journalists, found the place through AI tools. He added a generated llms.txt file, a plain-text guide for AI crawlers, to his site.",
+     "A commenter who says they run a website says a bot-blocking tool cut their traffic sharply, but the commenter did not say whether that traffic was human.",
+     "Several commenters say AI bots often pretend to be ordinary browsers, so a block list can miss them. Some note that scraping services can hide the bot's identity entirely."
+    ],
+    "comment_count": 437,
+    "comments_read": 140,
+    "disagreement": "Several commenters argue that blocking AI agents will cost businesses customers, since people now find shops and services through AI tools. One business owner says AI referrals brought his bar new visitors.",
+    "links": [
+     {
+      "label": "AI-drop, the open-source tool the author suggests for blocking crawlers",
+      "url": "https://rocketgit.com/user/catalinux/ai-drop"
+     },
+     {
+      "label": "Project page with a stated reason for blocking AI bots",
+      "url": "https://github.com/the-shop/mitnc"
+     },
+     {
+      "label": "List of company IP address ranges, for similar blocking",
+      "url": "https://github.com/time4tea/ip-owners"
+     }
+    ],
+    "main_view": "Most commenters see the post as a political reaction to Anthropic rather than a sound technical or business step. Many say blocking its bots hurts users and businesses more than it hurts the company.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit tenir un bar de jeux vidéo rapporte que des clients, dont des journalistes, ont découvert l'endroit grâce à des outils d'IA. Il a ajouté à son site un fichier llms.txt généré automatiquement, un guide en texte brut destiné aux robots d'indexation des IA.",
+      "Un commentateur qui dit gérer un site web affirme qu'un outil de blocage des robots a fortement réduit son trafic. Il n'a pas précisé si ce trafic était d'origine humaine.",
+      "Plusieurs commentateurs disent que les robots d'IA se font souvent passer pour des navigateurs ordinaires, si bien qu'une liste de blocage peut les manquer. Certains notent que des services de scraping, ou moissonnage de données, peuvent masquer entièrement l'identité du robot."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que bloquer les agents d'IA fera perdre des clients aux entreprises, car les gens trouvent désormais commerces et services grâce aux outils d'IA. Un patron d'établissement dit que les recommandations de l'IA ont attiré de nouveaux visiteurs dans son bar.",
+     "links": [
+      {
+       "label": "AI-drop, l'outil libre que l'auteur propose pour bloquer les robots d'indexation",
+       "url": "https://rocketgit.com/user/catalinux/ai-drop"
+      },
+      {
+       "label": "Page du projet expliquant pourquoi bloquer les robots d'IA",
+       "url": "https://github.com/the-shop/mitnc"
+      },
+      {
+       "label": "Liste des plages d'adresses IP d'entreprises, pour un blocage similaire",
+       "url": "https://github.com/time4tea/ip-owners"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ce billet une réaction politique contre Anthropic plutôt qu'une démarche technique ou commerciale solide. Beaucoup estiment que bloquer ses robots pénalise davantage les utilisateurs et les entreprises que la société elle-même.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "dbff4c145e03",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un projet sur GitHub propose de bloquer le trafic d'Anthropic sur les sites web",
+     "links": [
+      {
+       "text": "Anthropic",
+       "title": "Anthropic",
+       "url": "https://fr.wikipedia.org/wiki/Anthropic"
+      },
+      {
+       "text": "nftables",
+       "title": "Nftables",
+       "url": "https://fr.wikipedia.org/wiki/Nftables"
+      },
+      {
+       "text": "Cloudflare",
+       "title": "Cloudflare",
+       "url": "https://fr.wikipedia.org/wiki/Cloudflare"
+      },
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un projet publié sur GitHub, baptisé Robotic, fournit aux propriétaires de sites web des règles prêtes à l'emploi pour bloquer le trafic réseau provenant d'Anthropic, l'entreprise qui développe les modèles d'IA Claude.",
+      "Le projet recense les blocs réseau enregistrés au nom d'Anthropic, ainsi que les adresses publiées de ses robots d'indexation et de ses services. Il propose des configurations pour nftables, l'outil de pare-feu intégré au système Linux, et pour Cloudflare, un service placé en amont des sites web pour filtrer le trafic. Les utilisateurs de Cloudflare peuvent coller une seule règle ou importer une liste d'adresses réutilisable. Un script Python met à jour la liste d'adresses, mais ne modifie pas lui-même le pare-feu.",
+      "Selon ses auteurs, le projet répond à une annonce d'Anthropic datée du 18 décembre 2026. D'après le projet, Anthropic a indiqué qu'à partir de son prochain modèle Opus, il interdira aux utilisateurs publics la recherche sur le préentraînement. Cette recherche porte sur les grands modèles de langage, les systèmes d'IA qui font fonctionner les chatbots. Anthropic conservera ses propres modèles de recherche internes sans restriction, selon le projet. Les auteurs estiment que les développeurs publics ne devraient pas offrir leur code, leurs recherches ou leurs écrits à un tel laboratoire."
+     ],
+     "problems": [],
+     "source": "4f8394ca1929",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50976255",
+   "id": 50976255,
+   "image": "https://opengraph.githubassets.com/1/LEXUGE/robotic",
+   "score": 1045,
+   "summary": {
+    "article_type": "other",
+    "headline": "GitHub project offers tools to block Anthropic traffic from websites",
+    "links": [
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     },
+     {
+      "text": "nftables",
+      "title": "Nftables",
+      "url": "https://en.wikipedia.org/wiki/Nftables"
+     },
+     {
+      "text": "Cloudflare",
+      "title": "Cloudflare",
+      "url": "https://en.wikipedia.org/wiki/Cloudflare"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A project on GitHub called Robotic gives website owners ready-made rules to block network traffic coming from Anthropic, the company behind the Claude AI models.",
+     "The project lists Anthropic's registered network blocks and its published crawler and service addresses. It provides configurations for nftables, the Linux system's built-in firewall tool, and for Cloudflare, a service that sits in front of websites to filter traffic. Cloudflare users can paste a single rule or import a reusable list of addresses. A Python script refreshes the address list but makes no firewall changes on its own.",
+     "The authors say the project responds to a December 18, 2026 announcement by Anthropic. According to the project, Anthropic said that starting with its next Opus model it will block public users from pretraining research. That research covers large language models, the AI systems behind chatbots. Anthropic will keep its internal research models unrestricted, the project says. The authors argue that public builders should not donate code, research or writing to such a lab."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797770243,
+   "title": "Block Anthropic traffic from your websites",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://github.com/LEXUGE/robotic"
+  },
+  "50976694": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "unknownboard",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Un article explique comment le jugement humain sert à entraîner les chatbots d'IA",
+     "links": [
+      {
+       "text": "RLHF",
+       "title": "Apprentissage par renforcement à partir de rétroaction humaine",
+       "url": "https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement_%C3%A0_partir_de_r%C3%A9troaction_humaine"
+      },
+      {
+       "text": "modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "l'humain dans la boucle",
+       "title": "Humain dans la boucle",
+       "url": "https://fr.wikipedia.org/wiki/Humain_dans_la_boucle"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un article explicatif publié sur skillfrog.io, un site d'offres d'emploi consacré à l'entraînement de l'IA, décrit comment les jugements humains servent à rendre les modèles de langage plus utiles. Il présente le RLHF, ou apprentissage par renforcement à partir de retours humains, et la pratique plus large dite de « l'humain dans la boucle ».",
+      "Dans la méthode classique, des personnes rédigent d'abord des exemples de réponses. Elles classent ensuite plusieurs réponses du modèle. Ces classements entraînent un modèle de récompense, un second modèle qui prédit la réponse préférée des humains. Le modèle principal est alors ajusté pour obtenir un meilleur score.",
+      "L'article cite les travaux d'OpenAI sur InstructGPT, dans lesquels les annotateurs ont préféré un modèle de 1,3 milliard de paramètres à GPT-3 et ses 175 milliards de paramètres. Environ 40 prestataires ont réalisé l'annotation. Ils étaient d'accord entre eux dans environ 73 % des cas.",
+      "L'idée remonte à une expérience menée en 2017 par DeepMind et OpenAI, où un robot simulé a appris à faire des saltos arrière à partir d'environ 900 choix humains. Des méthodes plus récentes, comme la Direct Preference Optimization publiée en 2023, partent toujours des préférences humaines. Le site propose des emplois consistant à classer et corriger les réponses des modèles."
+     ],
+     "problems": [],
+     "source": "89357b27f7cf",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50976694",
+   "id": 50976694,
+   "score": 34,
+   "summary": {
+    "article_type": "other",
+    "headline": "Explainer describes how human judgments train AI chatbots",
+    "links": [
+     {
+      "text": "RLHF",
+      "title": "Reinforcement learning from human feedback",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback"
+     },
+     {
+      "text": "language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Human in the loop",
+      "title": "Human-in-the-loop",
+      "url": "https://en.wikipedia.org/wiki/Human-in-the-loop"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An explainer on skillfrog.io, a job board for AI training work, describes how people's judgments are used to make language models more useful. It covers RLHF, or reinforcement learning from human feedback, and the broader practice called \"human in the loop\".",
+     "In the classic recipe, people first write example answers. They then rank several model replies, and those rankings train a reward model, a second model that predicts which answer people prefer. The main model is then tuned to score higher.",
+     "The piece cites OpenAI's InstructGPT work, where labelers preferred a 1.3 billion parameter model over the 175 billion parameter GPT-3. About 40 contractors did the labeling and agreed with each other about 73% of the time.",
+     "The idea dates to a 2017 DeepMind and OpenAI experiment in which a simulated robot learned backflips from about 900 human choices. Newer methods such as Direct Preference Optimization, published in 2023, still start from human preferences. The site lists jobs ranking and correcting model output."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797773262,
+   "title": "What RLHF and human in the loop mean",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean"
+  },
+  "50977377": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "JiachengMiao25",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Une liste publiée sur GitHub réunit des raccourcis pour résilier 51 abonnements",
+     "links": [
+      {
+       "text": "licence MIT",
+       "title": "Licence MIT",
+       "url": "https://fr.wikipedia.org/wiki/Licence_MIT"
+      },
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une liste gratuite et libre, publiée sur GitHub, rassemble des liens directs de résiliation, des raccourcis téléphoniques et des modèles de demande de remboursement. Elle couvre plus de 51 abonnements, opérateurs télécoms, salles de sport, compagnies aériennes, banques et logiciels. Elle dit avoir été mise à jour en décembre 2026.",
+      "Selon ses auteurs, la plupart des applications de résiliation demandent les identifiants bancaires ou facturent des frais. Les entreprises cachent les liens de résiliation au fond de leurs menus. Chaque entrée indique une adresse web, une option du menu téléphonique ou une formule censée joindre un service de fidélisation ou déclencher un remboursement. Pour Adobe Creative Cloud, la liste affirme que passer à une formule moins chère relance un délai de remboursement de 14 jours. Cela évite des frais de résiliation anticipée de 50 %.",
+      "D'autres entrées citent des règles de protection des consommateurs, comme EU261, la loi européenne sur l'indemnisation des retards de vol, et des règles bancaires britanniques permettant de bloquer les paiements récurrents par carte. Un fichier séparé contient des modèles de lettres, dont un pour contester des prélèvements récurrents sur carte.",
+      "La page renvoie aussi vers des outils du site earnbutler.com, géré par les créateurs de la liste. Celle-ci est publiée sous licence MIT, qui autorise sa libre réutilisation."
+     ],
+     "problems": [],
+     "source": "4868d3401946",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50977377",
+   "id": 50977377,
+   "image": "https://opengraph.githubassets.com/1/hitxueliang/cancel-without-pain",
+   "score": 69,
+   "summary": {
+    "article_type": "other",
+    "headline": "GitHub list gathers cancellation shortcuts for 51 subscription services",
+    "links": [
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     },
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A free, open-source list posted on GitHub collects direct cancellation links, phone shortcuts and refund request scripts for more than 51 subscriptions, telecoms, gyms, airlines, banks and software tools. It says it was updated in December 2026.",
+     "The authors say most cancellation apps ask for bank login details or charge fees, while companies hide cancel links deep in menus. Each entry names a web address, phone menu option or phrase meant to reach a retention team or trigger a refund. For Adobe Creative Cloud, the list says switching to a cheaper plan restarts a 14-day refund window, which avoids a 50% early termination fee.",
+     "Other entries cite consumer rules, such as EU261, the European law on compensation for flight delays, and UK banking rules that let customers stop recurring card payments. A separate file holds letter templates, including one for disputing recurring card charges.",
+     "The page also links to tools on earnbutler.com, a site run by the list's creators. The list is published under the MIT License, which allows free reuse."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797777615,
+   "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+   "topics": [
+    "business",
+    "culture"
+   ],
+   "url": "https://github.com/hitxueliang/cancel-without-pain"
+  },
+  "50977830": {
+   "article_status": "partial",
+   "best_rank": 5,
+   "by": "wallflower",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Pour Karl Friston, un seul principe peut unifier les théories du cerveau",
+     "links": [
+      {
+       "text": "théorie de l'information",
+       "title": "Théorie de l'information",
+       "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l'information"
+      },
+      {
+       "text": "hypothèse du cerveau bayésien",
+       "title": "Bayesian approaches to brain function",
+       "url": "https://en.wikipedia.org/wiki/Bayesian_approaches_to_brain_function"
+      },
+      {
+       "text": "apprentissage par renforcement",
+       "title": "Apprentissage par renforcement",
+       "url": "https://fr.wikipedia.org/wiki/Apprentissage_par_renforcement"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans une synthèse publiée en 2010 dans Nature Reviews Neuroscience, Karl Friston, de l'University College London, affirme que plusieurs grandes théories du fonctionnement du cerveau partagent une même idée : minimiser l'« énergie libre ».",
+      "L'énergie libre, au sens où il l'entend, est une grandeur issue de la théorie de l'information, la branche des mathématiques qui mesure l'information et l'incertitude. Elle fixe une limite supérieure à la « surprise », c'est-à-dire au degré d'improbabilité des sensations d'un organisme. Selon Karl Friston, les êtres vivants doivent rester dans une gamme étroite d'états, comme un poisson qui reste dans l'eau.",
+      "Selon la synthèse, le cerveau réduit l'énergie libre de deux façons. Il peut mettre à jour son modèle interne du monde : c'est la perception. Il peut aussi agir pour que ses sensations correspondent à ses prédictions, ce que l'auteur appelle l'inférence active.",
+      "Karl Friston rattache ce principe à l'hypothèse du cerveau bayésien, selon laquelle le cerveau raisonne en probabilités. Il aborde aussi le codage prédictif, l'attention et l'apprentissage par renforcement, une méthode d'apprentissage fondée sur les récompenses. Il admet que si le principe ne fait que réunir des théories existantes, il pourrait n'apporter « pas grand-chose »."
+     ],
+     "problems": [],
+     "source": "1f706a379104",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50977830",
+   "id": 50977830,
+   "score": 29,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Karl Friston argues one principle can unify theories of the brain",
+    "links": [
+     {
+      "text": "information theory",
+      "title": "Information theory",
+      "url": "https://en.wikipedia.org/wiki/Information_theory"
+     },
+     {
+      "text": "Bayesian brain hypothesis",
+      "title": "Bayesian approaches to brain function",
+      "url": "https://en.wikipedia.org/wiki/Bayesian_approaches_to_brain_function"
+     },
+     {
+      "text": "reinforcement learning",
+      "title": "Reinforcement learning",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a 2010 review in Nature Reviews Neuroscience, Karl Friston of University College London argues that several leading theories of how the brain works share one idea: minimizing \"free energy\".",
+     "Free energy, in his sense, is a quantity from information theory, the mathematics of measuring information and uncertainty. It sets an upper limit on \"surprise\", meaning how improbable an organism's sensations are. Friston writes that living things must stay within a narrow range of states, like a fish staying in water.",
+     "According to the review, the brain reduces free energy in two ways. It can update its internal model of the world, which is perception. Or it can act to make sensations match its predictions, which he calls active inference.",
+     "Friston links the principle to the Bayesian brain hypothesis, the idea that the brain reasons with probabilities. He also covers predictive coding, attention and reinforcement learning, a method for learning from rewards. He concedes that if the principle only integrates existing theories, it may add \"not a lot\"."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797780224,
+   "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
+  },
+  "50978627": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "aghuang",
+   "comments": 298,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are an accountant reports that AI tools often offer three or four conflicting answers, and that a non-expert would struggle to pick the right one.",
+     "A commenter notes that US tax rules say the taxpayer remains accountable for every item on a return, even when a paid preparer makes the error.",
+     "A commenter points out that China's own statistics show weak retail sales and falling private investment in late 2026, with exports keeping growth going."
+    ],
+    "comment_count": 298,
+    "comments_read": 164,
+    "disagreement": "Several commenters argue that cheaper software will create new demand, and that skilled engineers still add real value over what a layman can do with AI. Others say the author's economic predictions are speculation from someone outside economics.",
+    "links": [
+     {
+      "label": "IRS page stating taxpayers are accountable for return accuracy",
+      "url": "https://www.irs.gov/taxtopics/tc254"
+     },
+     {
+      "label": "The original blog post by the author discussed in the thread",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+     },
+     {
+      "label": "NPR article on jobless recoveries after the 2008 recession",
+      "url": "https://www.npr.org/sections/money/2013/02/15/172116698/the-scariest-job-chart-ever-isnt-scary-enough"
+     }
+    ],
+    "main_view": "Most commenters doubt that AI will make software and expertise worthless, though many agree the economy faces hard changes. Several say AI works well for simple tasks but is unreliable for complex, high-stakes work like taxes.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui se présente comme comptable, rapporte que les outils d'IA proposent souvent trois ou quatre réponses contradictoires. Selon lui, un non-spécialiste aurait du mal à choisir la bonne.",
+      "Un commentateur rappelle que les règles fiscales américaines tiennent le contribuable pour responsable de chaque élément de sa déclaration, même quand l'erreur vient d'un préparateur rémunéré.",
+      "Un commentateur souligne que les statistiques officielles de la Chine montrent des ventes au détail faibles et un recul de l'investissement privé fin 2026. Ce sont les exportations qui soutiennent la croissance."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que des logiciels moins chers créeront une nouvelle demande. Selon eux, des ingénieurs qualifiés apportent toujours une réelle valeur par rapport à ce qu'un profane peut faire avec l'IA. D'autres jugent que les prévisions économiques de l'auteur relèvent de la spéculation, venant de quelqu'un d'extérieur à l'économie.",
+     "links": [
+      {
+       "label": "Page de l'IRS indiquant que les contribuables sont responsables de l'exactitude de leur déclaration",
+       "url": "https://www.irs.gov/taxtopics/tc254"
+      },
+      {
+       "label": "Le billet de blog original de l'auteur dont il est question dans la discussion",
+       "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+      },
+      {
+       "label": "Article de NPR sur les reprises sans emploi après la récession de 2008",
+       "url": "https://www.npr.org/sections/money/2013/02/15/172116698/the-scariest-job-chart-ever-isnt-scary-enough"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que l'IA rende les logiciels et l'expertise sans valeur. Beaucoup admettent toutefois que l'économie fait face à des changements difficiles. Plusieurs estiment que l'IA fonctionne bien pour les tâches simples, mais qu'elle n'est pas fiable pour des travaux complexes et à fort enjeu, comme les impôts.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e25c398ce078",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Selon George Hotz, l'intelligence artificielle rend la propriété intellectuelle sans valeur",
+     "links": [
+      {
+       "text": "Anthropic",
+       "title": "Anthropic",
+       "url": "https://fr.wikipedia.org/wiki/Anthropic"
+      },
+      {
+       "text": "ChatGPT",
+       "title": "ChatGPT",
+       "url": "https://fr.wikipedia.org/wiki/ChatGPT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "George Hotz, fondateur des entreprises comma et tinygrad, a publié un billet de blog. Il y affirme que l'intelligence artificielle fait tomber à zéro le coût de tout ce qui est numérique et met fin à la propriété intellectuelle.",
+      "Il accuse Anthropic, une entreprise d'intelligence artificielle, de diffuser une « propagande catastrophiste » pour susciter l'indignation et faire monter sa valeur. Selon lui, elle bride ses modèles publics mais impose moins de limites à ses modèles internes. Il affirme qu'il en a été de même avec son modèle Mythos, que les modèles open source ont désormais dépassé, selon lui.",
+      "Il écrit que l'intelligence artificielle égale aujourd'hui des ingénieurs logiciels qualifiés, pour un coût bien moindre. Il dit que ChatGPT a relevé cinq erreurs graves dans une déclaration d'impôts préparée par son comptable. Les entreprises fondées sur la propriété intellectuelle, dont Anthropic, vont s'effondrer, estime-t-il.",
+      "Selon George Hotz, comma, qui fabrique des produits physiques, semble à l'abri, mais l'activité logicielle de tinygrad doit être « sérieusement repensée ». Il qualifie ce basculement de « cybermarxisme » et se demande s'il doit rester en Chine ou rentrer aux États-Unis."
+     ],
+     "problems": [],
+     "source": "adb63f2486e8",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50978627",
+   "id": 50978627,
+   "score": 332,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "George Hotz says AI makes intellectual property worthless",
+    "links": [
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     },
+     {
+      "text": "ChatGPT",
+      "title": "ChatGPT",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, George Hotz, founder of the companies comma and tinygrad, argues that artificial intelligence is driving the cost of everything digital to zero and ending intellectual property.",
+     "Hotz accuses Anthropic, an AI company, of spreading \"doom propaganda\" to provoke outrage and lift its value. He says it restricts public models while keeping fewer limits on internal ones. He says the same happened with its Mythos model, which he says open source models have now surpassed.",
+     "He writes that AI now matches skilled software engineers at far lower cost. He says ChatGPT found five serious mistakes in a tax return his accountant prepared. Businesses built on intellectual property, including Anthropic, will collapse, he argues.",
+     "Hotz says comma, which makes physical products, looks safe, but tinygrad's software business must be \"seriously reconsidered.\" He calls the shift \"cybermarxism\" and asks whether he should stay in China or return to the US."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797784860,
+   "title": "It's already too late",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+  },
+  "50978800": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "giuliomagnifico",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "De la poudre de myrtille quotidienne accroît le flux sanguin cérébral des seniors",
+     "links": [
+      {
+       "text": "IRM",
+       "title": "Imagerie par résonance magnétique",
+       "url": "https://fr.wikipedia.org/wiki/Imagerie_par_r%C3%A9sonance_magn%C3%A9tique"
+      },
+      {
+       "text": "cortex cingulaire antérieur",
+       "title": "Cortex cingulaire antérieur",
+       "url": "https://fr.wikipedia.org/wiki/Cortex_cingulaire_ant%C3%A9rieur"
+      },
+      {
+       "text": "glutathion",
+       "title": "Glutathion",
+       "url": "https://fr.wikipedia.org/wiki/Glutathion"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des personnes âgées qui ont consommé chaque jour de la poudre de myrtille lyophilisée pendant trois mois ont présenté un flux sanguin accru dans des zones du cerveau liées à la réflexion. Ce résultat provient d'un essai mené par des chercheurs du University of Kansas Medical Center.",
+      "Soixante adultes âgés de 65 à 89 ans ont mené à terme cet essai en double aveugle. Ni les participants ni les investigateurs ne savaient qui recevait la myrtille ou une poudre placebo. La dose de myrtille équivalait à une tasse par jour. Les chercheurs ont examiné les cerveaux par IRM, l'imagerie par résonance magnétique, avant et après.",
+      "Le flux sanguin a augmenté dans le cortex cingulaire antérieur, une région impliquée dans la planification et la maîtrise de soi, par rapport au groupe placebo. Il a aussi augmenté dans le noyau caudé et le putamen, qui jouent un rôle dans l'apprentissage, la mémoire et le mouvement. Le taux cérébral de glutathion, un antioxydant, n'a pas varié.",
+      "L'étude n'a pas vérifié si les capacités de réflexion s'amélioraient. Elle a été publiée dans l'American Journal of Clinical Nutrition. Elle a été financée par le U.S. Highbush Blueberry Council, qui n'a joué aucun rôle dans les travaux, selon l'université."
+     ],
+     "problems": [],
+     "source": "61856193d445",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50978800",
+   "id": 50978800,
+   "image": "https://www.kumc.edu/images/neurology/news/news-blueberries-brain-health.jpeg",
+   "score": 10,
+   "summary": {
+    "article_type": "news",
+    "headline": "Daily blueberry powder raised brain blood flow in older adults, trial finds",
+    "links": [
+     {
+      "text": "MRI",
+      "title": "Magnetic resonance imaging",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_resonance_imaging"
+     },
+     {
+      "text": "anterior cingulate cortex",
+      "title": "Anterior cingulate cortex",
+      "url": "https://en.wikipedia.org/wiki/Anterior_cingulate_cortex"
+     },
+     {
+      "text": "glutathione",
+      "title": "Glutathione",
+      "url": "https://en.wikipedia.org/wiki/Glutathione"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Older adults who ate freeze-dried blueberry powder daily for three months had more blood flow in parts of the brain tied to thinking. The finding comes from a trial by University of Kansas Medical Center researchers.",
+     "Sixty adults aged 65 to 89 completed the double-blind trial, in which neither participants nor investigators knew who got blueberries or a placebo powder. The blueberry dose equalled one cup a day. Researchers scanned brains with MRI, magnetic resonance imaging, before and after.",
+     "Blood flow rose in the anterior cingulate cortex, a region involved in planning and self-control, compared with the placebo group. It also rose in the caudate and putamen, which play roles in learning, memory and movement. Levels of glutathione, an antioxidant, in the brain did not change.",
+     "The study did not test whether thinking skills improved. It was published in the American Journal of Clinical Nutrition and funded by the U.S. Highbush Blueberry Council, which the university says had no role in the work."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797785870,
+   "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+  },
+  "50979008": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "dxs",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Les outils de décision fondés sur l'IA affaiblissent le jugement moral, selon un essai",
+     "links": [
+      {
+       "text": "biais d'automatisation",
+       "title": "Biais d'automatisation",
+       "url": "https://fr.wikipedia.org/wiki/Biais_d'automatisation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai, l'auteur spécialisé dans les technologies Tim Green affirme que travailler aux côtés de systèmes d'IA affaiblit le jugement moral. Il s'appuie sur cinq études publiées entre 2024 et 2026.",
+      "Selon une étude parue dans le Journal of Business Research, les personnes associées à une IA ont pris des décisions plus injustes que celles associées à des humains. Une étude de l'université de Manchester sur les achats décrit une « déqualification morale », c'est-à-dire une perte progressive de l'attention éthique. Un autre article soutient que l'IA fournit aux utilisateurs une « couverture morale » pour des résultats biaisés. Une étude publiée dans la revue Cognition montre que les personnes traitées injustement par une IA étaient ensuite moins enclines à punir des humains fautifs.",
+      "Selon Tim Green, la supervision par un « humain dans la boucle », exigée pour les systèmes à haut risque par le règlement européen sur l'IA, se réduit souvent à une simple validation de principe. Il cite le biais d'automatisation, la tendance à faire confiance aux systèmes automatisés plutôt qu'à ses propres vérifications. Il évoque aussi le scandale des allocations aux Pays-Bas.",
+      "Il propose des justifications écrites, une séparation des rôles et des audits externes. Il reconnaît que la plupart des études sont des expériences de courte durée et que plusieurs résultats doivent encore être reproduits."
+     ],
+     "problems": [],
+     "source": "4675ad354d5a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50979008",
+   "id": 50979008,
+   "image": "https://i.snap.as/SMYoD5pY.png",
+   "score": 8,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay argues AI decision tools erode users' moral judgement",
+    "links": [
+     {
+      "text": "automation bias",
+      "title": "Automation bias",
+      "url": "https://en.wikipedia.org/wiki/Automation_bias"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay, technology writer Tim Green argues that working alongside AI systems weakens people's moral judgement, citing five studies published between 2024 and 2026.",
+     "One study in the Journal of Business Research found people paired with an AI made more unjust decisions than those paired with humans. A University of Manchester study of procurement described \"moral deskilling\", a gradual loss of ethical attention. Another paper argues AI gives users \"moral cover\" for biased outcomes. A study in Cognition found people treated unfairly by an AI were later less likely to punish human wrongdoers.",
+     "Green says \"human in the loop\" oversight, required for high-risk systems by the EU's AI Act, often becomes rubber-stamping. He points to automation bias, the tendency to trust automated systems over one's own checks, and to the Dutch tax scandal.",
+     "He proposes written rationales, role separation and external audits. He acknowledges most studies are short experiments and several findings await replication."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797786812,
+   "title": "Moral Deskilling: How AI Weakens the People Who Decide",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide"
+  },
+  "50979301": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "vinyl7",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur indépendant dit quitter le jeu vidéo après une copie faite avec ChatGPT",
+     "links": [
+      {
+       "text": "ChatGPT",
+       "title": "ChatGPT",
+       "url": "https://fr.wikipedia.org/wiki/ChatGPT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur de jeux indépendant connu sous le nom de Rozz Games affirme quitter l'industrie du jeu vidéo après qu'une personne a utilisé ChatGPT pour copier son jeu de course.",
+      "ChatGPT est un agent conversationnel d'intelligence artificielle d'OpenAI. L'information provient d'un message publié sur X par le compte Indie Game Joe.",
+      "Le développeur, prénommé Ross dans le message, a consacré cinq ans à la création du jeu, Super Polygon Grand Prix, selon le message.",
+      "Selon Ross, l'auteur de la copie a affirmé avoir réalisé sa propre version du jeu en peu de temps. Le message est tronqué avant de préciser combien de temps et ne donne pas d'autres détails."
+     ],
+     "problems": [],
+     "source": "9e10fe158a5a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50979301",
+   "id": 50979301,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+   "score": 19,
+   "summary": {
+    "article_type": "news",
+    "headline": "Indie developer says he is quitting games after ChatGPT clone",
+    "links": [
+     {
+      "text": "ChatGPT",
+      "title": "ChatGPT",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An independent game developer known as Rozz Games says he is leaving the games industry after someone used ChatGPT to copy his racing game.",
+     "ChatGPT is an AI chatbot from OpenAI. The claim comes from a post on X by the account Indie Game Joe.",
+     "The developer, named Ross in the post, spent five years making the game, Super Polygon Grand Prix, the post says.",
+     "According to Ross, the person behind the copy claimed to have made their own version of the game in a short time. The post is cut off before saying how long, and gives no further details."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797788158,
+   "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "topics": [
+    "culture",
+    "ai"
+   ],
+   "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442"
   }
  }
 }
