@@ -69,7 +69,7 @@ def test_head_links_and_paths(tmp_path, monkeypatch):
     en = (site / "index.html").read_text()
     assert 'href="icon.svg"' in en and 'href="manifest.webmanifest"' in en and 'href="feed.xml"' in en
     assert 'url("fonts/source-serif-4-latin-opsz-normal.woff2")' in en
-    day = (site / "fr" / "wikipedia" / "index.html").read_text()
+    day = (site / "fr" / "archive" / "index.html").read_text()
     assert 'href="../../icon.svg"' in day and 'href="../manifest.webmanifest"' in day
     assert 'data-static="../../"' in day and 'href="../feed.xml"' in day
 
@@ -94,9 +94,7 @@ def test_no_description_lines_and_short_footer(tmp_path):
     data = {"stories": {}, "front_page": [], "wikipedia": {"2026-12-07": {"day": "2026-12-07", "articles": []}}}
     render.write_site(data, now=1_796_800_000, site_dir=site, archive_dir=tmp_path / "archive")
     front = (site / "index.html").read_text()
-    wiki = (site / "wikipedia" / "index.html").read_text()
     assert "Nobody reviews them" not in front and "Personne ne les relit" not in (site / "fr" / "index.html").read_text()
     assert '<a href="about.html">How this works</a>' in front
-    assert "and why people looked them up" not in wiki and "Monday 7 December 2026" in wiki
-    assert "Front page" not in front.split("<main>")[1].split("</nav>")[0]   # no separate front page tab
+    assert 'class="tabs"' not in front   # one feed, no tabs
     assert not (site / "hn").exists()

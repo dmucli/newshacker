@@ -1,14 +1,14 @@
 """Build the site from state.json and archive/.
 
-    site/index.html                 Hacker News front page now
-    site/archive/index.html         Hacker News, list of past days
-    site/archive/2026-12-08.html    every story seen on the front page that day
-    site/wikipedia/index.html       Wikipedia's most-read articles, latest day
-    site/wikipedia/2026-12-07.html  same, for each of the last 7 days
-    site/today/index.html           the Today tab: seven daily features
-    site/today/2026-12-09.html      same, for each of the last 7 days
+    site/index.html                 one feed: Hacker News, Wikipedia's most read and the daily
+                                    features (space picture, chart, artwork...), mixed together
+    site/archive/index.html         list of past days
+    site/archive/2026-12-08.html    the same feed for that day: every story seen on the front
+                                    page, the Wikipedia list shown that day, that day's features
     site/about.html                 how it works
     site/fr/...                     the same pages in French (Wikipedia: French Wikipedia's own list)
+
+The old tab addresses (wikipedia/index.html, today/index.html) send readers to the feed.
 """
 
 from __future__ import annotations
@@ -16,7 +16,7 @@ from __future__ import annotations
 import json
 import shutil
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -159,10 +159,10 @@ def first_words(text: str, n: int = 80) -> str:
     return cut[:end + 1] if end > len(cut) // 2 else cut + "..."
 
 
-def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) -> tuple[list[dict], bool]:
+def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) -> list[dict]:
     """One dict per section, in page order, in the page's language where a translation exists.
 
-    Also says whether any English text is still waiting for its translation.
+    An item whose English text still waits for its translation has "untranslated" set.
     local: names of the pictures saved on this site (today/media/), used instead of the source's address.
     """
     t = STRINGS[lang]
@@ -176,7 +176,7 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
         entry = french.get(key)
         if entry and entry.get("en") == english:
             return entry["fr"]
-        pending.append(key)
+        pending.append(key.split(".")[0])
         return english
 
     items = []
@@ -186,7 +186,8 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
             continue
         note = s.get("note") or {}
         item = {"kind": name, "kicker": t["kicker"][name], "url": s.get("url"), "meta": [], "paragraphs": [],
-                "image": s.get("image"), "alt": s.get("alt") or "", "credit": "", "flag": note.get("unchecked")}
+                "image": s.get("image"), "alt": s.get("alt") or "", "credit": "", "flag": note.get("unchecked"),
+                "track": f"td-{record.get('day', '')}-{name}"}
         saved = today.local_image_name(record.get("day", ""), name)
         if saved in local:
             item["local_image"] = f"today/media/{saved}"   # relative to the site's top folder
@@ -251,7 +252,42 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
         items.append(item)
     for item in items:
         item["meta"] = [Markup.escape(m) if not isinstance(m, Markup) else m for m in item["meta"]]
-    return items, bool(pending)
+        item["untranslated"] = item["kind"] in pending
+    return items
+
+
+def mix(*streams: tuple[str, list, float]) -> list[dict]:
+    """Weave several lists into one feed, keeping each list's own order.
+
+    streams: (kind, items, offset). Each list is spread evenly over the feed: item i of a
+    list of n sits at (i + offset) / n. The offsets make the first Wikipedia and daily items
+    land among the first few stories instead of all at the very top. After that, two items
+    that aren't Hacker News stories never follow each other while stories remain.
+    """
+    keyed = []
+    for order, (kind, items, offset) in enumerate(streams):
+        for i, item in enumerate(items):
+            keyed.append(((i + offset) / len(items), order, kind, i + 1, item))
+    keyed.sort(key=lambda k: (k[0], k[1]))
+    pending = [{"kind": kind, "rank": rank, "view": item} for _, _, kind, rank, item in keyed]
+    woven: list[dict] = []
+    while pending:
+        pick = 0
+        if woven and woven[-1]["kind"] != "hn" and pending[0]["kind"] != "hn":
+            pick = next((i for i, entry in enumerate(pending) if entry["kind"] == "hn"), 0)
+        woven.append(pending.pop(pick))
+    return woven
+
+
+def previous_day(day: str) -> str:
+    return (datetime.strptime(day, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+
+
+REDIRECT = """<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={url}">
+<link rel="canonical" href="{url}"><title>newshacker</title></head>
+<body><p><a href="{url}">newshacker</a></p></body></html>
+"""
 
 
 class Site:
@@ -284,72 +320,46 @@ class Site:
         return self.env.get_template(template).render(**self.common, root=root, static=static,
                                                       switch_url=switch_url, **values)
 
-    # --- Hacker News ----------------------------------------------------------
-
     def front_views(self, state: dict) -> list[dict]:
         stories = [state["stories"][str(i)] for i in state["front_page"] if str(i) in state["stories"]]
         return [story_view(s, self.now, self.lang) for s in stories]
 
-    def front_page(self, state: dict) -> str:
-        views = self.front_views(state)
-        return self.page("index.html", "index.html", page_title=self.t["hn_title"],
-                         description=self.t["hn_description"], section="hn",
-                         stories=views, chips=topic_chips(views, self.lang))
+    def wiki_views(self, record: dict | None) -> tuple[list[dict], list[dict]]:
+        """The list's articles, and those folded under the feed (config.WIKI_FOLD).
 
-    def hn_day(self, record: dict, older: str | None, newer: str | None) -> str:
-        day = record["day"]
-        views = [story_view(s, self.now, self.lang) for s in archive.ordered(record)]
-        return self.page("index.html", f"archive/{day}.html",
-                         page_title=self.t["hn_day_title"].format(day=self.label(day)),
-                         description=self.t["hn_description"], section="hn", is_day_page=True,
-                         date=self.label(day),
-                         stories=views, chips=topic_chips(views, self.lang),
-                         previous_day=older, previous_day_label=self.label(older),
-                         next_day=newer, next_day_label=self.label(newer))
-
-    def hn_days(self, listing: list[dict]) -> str:
-        return self.page("archive.html", "archive/index.html", page_title=self.t["hn_days_title"],
-                         description=self.t["hn_description"], section="hn",
-                         days=listing)
-
-    # --- Wikipedia ------------------------------------------------------------
-
-    def wiki_day(self, record: dict | None, older: str | None, newer: str | None, path: str) -> str:
-        day = record["day"] if record else None
-        # Pages matching config.WIKI_FOLD (Indian film and TV on English Wikipedia) are
-        # folded under the list. Checked here too, so days stored before the rule follow it.
+        Checked here too, so days stored before the rule follow it.
+        """
         shown, folded = [], []
         for article in (record or {}).get("articles", []):
             hidden = article.get("folded") or wikitop.folded(article, self.lang)
             (folded if hidden else shown).append(wiki_view(article, self.lang))
         folded.sort(key=lambda a: -a.get("views", 0))
+        return shown, folded
+
+    def feed(self, path: str, stories: list[dict], wiki: dict | None, features: dict | None,
+             local: set[str] = frozenset(), day: str | None = None,
+             older: str | None = None, newer: str | None = None) -> str:
+        """The feed page. day is set for a past day's page and left out for the front page."""
+        articles, folded = self.wiki_views(wiki)
+        items = today_view(features or {}, self.lang, local)
+        entries = mix(("hn", stories, 0), ("wiki", articles, 0.5), ("today", items, 0.8))
         fold_label = config.WIKI_FOLD_LABEL.get(self.lang, "")
-        # The two languages list different articles, so the switch always goes to the other latest list.
-        return self.page("wikipedia.html", path, switch_path="wikipedia/index.html",
-                         page_title=self.t["wiki_title"] + (f", {self.label(day)}" if day else ""),
-                         description=self.t["wiki_description"], section="wikipedia", date=self.label(day),
-                         day=day, articles=shown, folded=folded,
-                         fold_summary=self.t["fold_summary"].format(label=fold_label, n=len(folded)),
+        title = self.t["day_title"].format(day=self.label(day)) if day else self.t["feed_title"]
+        return self.page("index.html", path, page_title=title, description=self.t["feed_description"],
+                         is_day_page=bool(day), date=self.label(day), entries=entries,
+                         wiki_day=(wiki or {}).get("day", ""), chips=topic_chips(stories, self.lang),
+                         folded=folded, fold_summary=self.t["fold_summary"].format(label=fold_label, n=len(folded)),
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))
 
-    # --- Today ----------------------------------------------------------------
-
-    def today_day(self, record: dict | None, older: str | None, newer: str | None, path: str,
-                  local: set[str] = frozenset()) -> str:
-        day = record["day"] if record else None
-        items, untranslated = today_view(record or {}, self.lang, local)
-        return self.page("today.html", path, page_title=self.t["today_title"] + (f", {self.label(day)}" if day else ""),
-                         description=self.t["today_description"], section="today",
-                         date=self.label(day),
-                         items=items, untranslated=untranslated and self.lang != "en",
-                         previous_day=older, previous_day_label=self.label(older),
-                         next_day=newer, next_day_label=self.label(newer))
+    def days(self, listing: list[dict]) -> str:
+        return self.page("archive.html", "archive/index.html", page_title=self.t["days_title"],
+                         description=self.t["feed_description"], days=listing)
 
     def about(self) -> str:
         template = "about.html" if self.lang == "en" else f"about_{self.lang}.html"
         return self.page(template, "about.html", page_title=self.t["about_title"],
-                         description=self.t["hn_description"], section="about")
+                         description=self.t["feed_description"])
 
 
 def manifest(lang: str) -> str:
@@ -358,7 +368,7 @@ def manifest(lang: str) -> str:
     icons = "" if lang == "en" else "../"
     return json.dumps({
         "id": "./index.html", "name": "newshacker", "short_name": "newshacker", "lang": lang,
-        "description": t["hn_description"], "start_url": "./index.html",
+        "description": t["feed_description"], "start_url": "./index.html",
         "scope": "./" if lang == "en" else "../", "display": "standalone",
         "background_color": "#fdfdfb", "theme_color": "#fdfdfb",
         "icons": [
@@ -371,8 +381,12 @@ def manifest(lang: str) -> str:
 
 
 def render(state: dict, over_budget: bool = False, now: float | None = None, lang: str = "en") -> str:
-    """The Hacker News front page alone (used by tests)."""
-    return Site(now or time.time(), over_budget, lang).front_page(state)
+    """The front page feed built from state.json alone (used by tests)."""
+    site = Site(now or time.time(), over_budget, lang)
+    key = "wikipedia" if lang == "en" else f"wikipedia_{lang}"
+    wiki, features = state.get(key, {}), state.get("today", {})
+    return site.feed("index.html", site.front_views(state), wiki[max(wiki)] if wiki else None,
+                     features[max(features)] if features else None)
 
 
 def write_site(state: dict, over_budget: bool = False, now: float | None = None,
@@ -380,48 +394,42 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
     now = now or time.time()
     hn_days = archive.days(archive_dir)
     records = {day: archive.load_day(day, archive_dir) for day in hn_days}
+    features = state.get("today", {})
+    local = {p.name for p in (site_dir / "today" / "media").glob("*.jpg")}
+    # One page per day that has stories or daily features, newest first.
+    days = sorted(set(hn_days) | set(features), reverse=True)
     site_dir.mkdir(parents=True, exist_ok=True)
     if config.STATIC_DIR.exists():
         shutil.copytree(config.STATIC_DIR, site_dir, dirs_exist_ok=True)
     for lang in i18n.LANGS:
         site = Site(now, over_budget, lang)
         out = site_dir if lang == "en" else site_dir / lang
+        wiki = state.get("wikipedia" if lang == "en" else f"wikipedia_{lang}", {})
         for sub in ("archive", "wikipedia", "today"):
             (out / sub).mkdir(parents=True, exist_ok=True)
-        (out / "index.html").write_text(site.front_page(state))
-        (out / "feed.xml").write_text(feed.build(site.front_views(state), now, lang))
+
+        # The front page: the stories on Hacker News now, the latest Wikipedia list, today's features.
+        front = site.front_views(state)
+        (out / "index.html").write_text(site.feed(
+            "index.html", front, wiki[max(wiki)] if wiki else None,
+            features[max(features)] if features else None, local))
+        (out / "feed.xml").write_text(feed.build(front, now, lang))
         (out / "manifest.webmanifest").write_text(manifest(lang))
         (out / "about.html").write_text(site.about())
 
-        # Hacker News history, newest first.
+        # Past days. Wikipedia publishes a day's list the next day, so day D shows the list for D - 1.
         listing = []
-        for i, day in enumerate(hn_days):
-            newer = hn_days[i - 1] if i > 0 else None
-            older = hn_days[i + 1] if i + 1 < len(hn_days) else None
-            (out / "archive" / f"{day}.html").write_text(site.hn_day(records[day], older, newer))
-            listing.append({"day": day, "label": day_label(day, lang), "count": len(records[day]["stories"])})
-        (out / "archive" / "index.html").write_text(site.hn_days(listing))
+        for i, day in enumerate(days):
+            newer = days[i - 1] if i > 0 else None
+            older = days[i + 1] if i + 1 < len(days) else None
+            stories = [story_view(s, now, lang) for s in archive.ordered(records[day])] if day in records else []
+            record = wiki.get(previous_day(day))
+            (out / "archive" / f"{day}.html").write_text(site.feed(
+                f"archive/{day}.html", stories, record, features.get(day), local, day, older, newer))
+            count = len(stories) + len(site.wiki_views(record)[0]) + len(today_view(features.get(day) or {}, lang))
+            listing.append({"day": day, "label": day_label(day, lang), "count": count})
+        (out / "archive" / "index.html").write_text(site.days(listing))
 
-        # Wikipedia, newest first. index.html shows the latest day.
-        wiki = state.get("wikipedia" if lang == "en" else f"wikipedia_{lang}", {})
-        wiki_days = sorted(wiki, reverse=True)
-        for i, day in enumerate(wiki_days):
-            newer = wiki_days[i - 1] if i > 0 else None
-            older = wiki_days[i + 1] if i + 1 < len(wiki_days) else None
-            (out / "wikipedia" / f"{day}.html").write_text(
-                site.wiki_day(wiki[day], older, newer, f"wikipedia/{day}.html"))
-        latest = wiki[wiki_days[0]] if wiki_days else None
-        older = wiki_days[1] if len(wiki_days) > 1 else None
-        (out / "wikipedia" / "index.html").write_text(site.wiki_day(latest, older, None, "wikipedia/index.html"))
-
-        # Today, newest first. index.html shows the latest day.
-        days = state.get("today", {})
-        local = {p.name for p in (site_dir / "today" / "media").glob("*.jpg")}
-        today_days = sorted(days, reverse=True)
-        for i, day in enumerate(today_days):
-            newer = today_days[i - 1] if i > 0 else None
-            older = today_days[i + 1] if i + 1 < len(today_days) else None
-            (out / "today" / f"{day}.html").write_text(site.today_day(days[day], older, newer, f"today/{day}.html", local))
-        latest = days[today_days[0]] if today_days else None
-        older = today_days[1] if len(today_days) > 1 else None
-        (out / "today" / "index.html").write_text(site.today_day(latest, older, None, "today/index.html", local))
+        # The old tabs' addresses, kept so bookmarks and installed apps still land on the feed.
+        for sub in ("wikipedia", "today"):
+            (out / sub / "index.html").write_text(REDIRECT.format(url="../index.html"))

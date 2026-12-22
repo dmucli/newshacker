@@ -67,7 +67,7 @@
   a { color: var(--link); }
   main { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
 
-  /* Header and tabs */
+  /* Header */
   header.site { margin-bottom: 1.25rem; }
   .brand { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
   .brand h1 { font-size: 1.75rem; font-weight: 720; margin: 0; letter-spacing: -.03em; }
@@ -87,14 +87,6 @@
   .is-dark .theme-toggle .sun { display: block; }
   .is-dark .theme-toggle .moon { display: none; }
   .tagline { font: .9rem/1.4 var(--sans); color: var(--muted); margin: .2rem 0 .9rem; }
-  nav.tabs { display: flex; gap: 1.4rem; border-bottom: 2px solid var(--text); font: 600 .9rem var(--sans); }
-  nav.tabs a { color: var(--muted); text-decoration: none; padding: .45rem 0; margin-bottom: -2px; border-bottom: 3px solid transparent; }
-  nav.tabs a:hover { color: var(--text); }
-  nav.tabs a.current { color: var(--text); border-bottom-color: var(--accent); }
-  @media (max-width: 560px) {
-    nav.tabs { gap: 1.1rem; overflow-x: auto; white-space: nowrap; scrollbar-width: none; margin-right: -1.25rem; padding-right: 1.25rem; }
-    nav.tabs::-webkit-scrollbar { display: none; }
-  }
   .subnav { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font: .85rem var(--sans); color: var(--muted); margin: .9rem 0 .25rem; }
   .subnav p { margin: 0; }
 
@@ -125,7 +117,6 @@
   .card h2 { font-size: 1.3rem; font-weight: 650; line-height: 1.28; margin: 0 0 .35rem; letter-spacing: -.012em; }
   .card h2 a { color: inherit; text-decoration: none; }
   .card h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  .rank { color: var(--faint); font: 500 .8em var(--sans); margin-right: .45rem; font-variant-numeric: tabular-nums; vertical-align: .08em; }
   .badge { display: inline-block; font: 700 .62rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase;
            color: var(--bg); background: var(--accent); border-radius: 3px; padding: .25em .45em; vertical-align: .25em; margin-right: .4rem; }
   .badge.soft { color: var(--muted); background: var(--panel); }
@@ -163,8 +154,12 @@
   .preview iframe { display: block; width: 100%; height: 540px; border: 1px solid var(--line); border-radius: 6px; margin-top: .5rem; background: #fff; }
   .preview .open { font: .8rem var(--sans); margin-top: .3rem; }
 
-  /* Today */
+  /* Where each item comes from, above its title */
   .kicker { font: 700 .68rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 0 0 .3rem; }
+  .kicker.wiki { color: var(--link); }
+  .kicker.today { color: var(--flag); }
+
+  /* Daily features */
   .today-item .pic { display: block; margin: .2rem 0 .8rem; }
   .today-item .pic img { display: block; width: 100%; height: auto; max-height: 34rem; object-fit: contain;
                          border-radius: 6px; background: var(--panel); }
@@ -241,12 +236,6 @@
     </div>
   </div>
   <p class="tagline">{{ t.tagline }}</p>
-  <nav class="tabs" aria-label="{{ t.sections }}">
-    <a href="{{ root }}index.html"{% if section == "hn" %} class="current" aria-current="page"{% endif %}>{{ t.tab_hn }}</a>
-    <a href="{{ root }}wikipedia/index.html"{% if section == "wikipedia" %} class="current" aria-current="page"{% endif %}>{{ t.tab_wiki }}</a>
-    <a href="{{ root }}today/index.html"{% if section == "today" %} class="current" aria-current="page"{% endif %}>{{ t.tab_today }}</a>
-    <a href="{{ root }}about.html"{% if section == "about" %} class="current" aria-current="page"{% endif %}>{{ t.tab_about }}</a>
-  </nav>
   {% block subnav %}{% endblock %}
 </header>
 

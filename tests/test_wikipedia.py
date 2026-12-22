@@ -181,10 +181,10 @@ def test_run_step_once_per_day_and_page(tmp_path, monkeypatch):
     assert again.requests == []
 
     render.write_site(data, now=NOW.timestamp(), site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
-    page = (tmp_path / "site" / "wikipedia" / "index.html").read_text()
+    page = (tmp_path / "site" / "index.html").read_text()
     assert "Actress dies at 84 in Los Angeles" in page and "800k views" in page
     assert 'href="https://apnews.com/jane-doe"' in page and "Likely reason" in page
-    assert (tmp_path / "site" / "wikipedia" / f"{DAY}.html").exists()
+    assert "Most read on Wikipedia · No. 1" in page and "Most read on Wikipedia · No. 2" in page
     assert "How the writing is checked" in (tmp_path / "site" / "about.html").read_text()
 
 
@@ -316,12 +316,12 @@ def test_folded_pages_cost_nothing_and_sit_under_the_list(tmp_path, monkeypatch)
     # A day stored before the rule existed: no "folded" flag, but the page still folds it.
     data["wikipedia"]["2026-12-06"] = {"day": "2026-12-06", "articles": [dict(EETHA, views=5, url="u")]}
     render.write_site(data, now=NOW.timestamp(), site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
-    page = (tmp_path / "site" / "wikipedia" / "index.html").read_text()
+    page = (tmp_path / "site" / "index.html").read_text()
     cards, folded = page.split('<details class="folded">')
     assert "Jane Doe" in cards and "Eetha" not in cards
     assert "Indian film and TV: 1 hidden" in folded and "Eetha" in folded and "900k views" in folded
-    old = (tmp_path / "site" / "wikipedia" / "2026-12-06.html").read_text()
-    assert '<details class="folded">' in old and 'class="card"' not in old
+    shown, hidden = render.Site(NOW.timestamp()).wiki_views(data["wikipedia"]["2026-12-06"])
+    assert shown == [] and [a["title"] for a in hidden] == ["Eetha"]
 
 
 def test_trend_and_sparkline(tmp_path, monkeypatch):
@@ -339,6 +339,6 @@ def test_trend_and_sparkline(tmp_path, monkeypatch):
     assert all(len(a["trend"]) == 14 for r in data["wikipedia"].values() for a in r["articles"])
 
     render.write_site(data, now=NOW.timestamp(), site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
-    page = (tmp_path / "site" / "wikipedia" / "index.html").read_text()
+    page = (tmp_path / "site" / "index.html").read_text()
     assert '<svg class="spark"' in page and "Views per day over 14 days: 1k on the first day, 49k on the last" in page
     assert render.sparkline([0, 0, 0]) is None and render.sparkline([5]) is None
