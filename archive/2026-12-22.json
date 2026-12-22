@@ -1,0 +1,3234 @@
+{
+ "day": "2026-12-22",
+ "stories": {
+  "50919057": {
+   "article_status": "partial",
+   "best_rank": 24,
+   "by": "filleokus",
+   "comments": 17,
+   "fr": {
+    "summary": {
+     "headline": "ESPN identifie deux tricheurs du championnat de ricochets de 2025",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un journaliste d'ESPN a identifié les deux concurrents qui ont avoué avoir modifié leurs pierres lors du championnat du monde de ricochets 2025, sur l'île d'Easdale, en Écosse. Il s'agit de Hans Eshuis, paysagiste néerlandais spécialisé dans les parcs et espaces extérieurs, et de Gary Bailey, chef d'entreprise britannique du Shropshire. Tous deux ont accepté d'être nommés.",
+      "Le règlement n'autorise que l'ardoise naturelle d'Easdale capable de passer dans un anneau de 3 pouces. Hans Eshuis dit avoir réduit une pierre avec une meuleuse d'angle. Gary Bailey dit avoir poncé les coins de plusieurs pierres. Hans Eshuis avait été annoncé deuxième avant que les deux hommes soient disqualifiés et retirés des résultats publiés. Leurs rivaux connaissaient leurs noms mais ont refusé de les révéler.",
+      "L'organisateur Kyle Mathews, médecin local surnommé le « Toss Master », dit avoir réglé l'affaire et être passé à autre chose. Pour 2026, les organisateurs ont engagé un géologue chargé d'inspecter les pierres et instauré un tirage au sort des inscriptions.",
+      "Jon Jennings, originaire du Kentucky et premier Américain sacré chez les hommes en 2025, n'a pas défendu son titre. Liam Knight, qui fabrique des pierres artificielles en céramique pour d'autres compétitions, s'est imposé en 2026. Hans Eshuis a terminé 11e et Gary Bailey 32e."
+     ],
+     "problems": [],
+     "source": "8eccc9e8e616",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50919057",
+   "id": 50919057,
+   "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1130%2Fr1753756_1296x729_16%2D9.jpg",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261220042150/https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
+   "score": 82,
+   "summary": {
+    "article_type": "news",
+    "headline": "ESPN names two men who cheated at 2025 stone skimming championship",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An ESPN reporter has identified the two competitors who confessed to altering their stones at the 2025 World Stone Skimming Championship on Easdale Island, Scotland. They are Hans Eshuis, a Dutch designer of parks and outdoor spaces, and Gary Bailey, a British business owner from Shropshire, and both agreed to be named.",
+     "The rules allow only natural Easdale slate that fits through a 3-inch ring. Eshuis says he used an angle grinder to shrink a stone. Bailey says he sanded corners off several. Eshuis was announced as runner-up before both men were disqualified and removed from published results. Rival throwers knew their names but refused to reveal them.",
+     "Organiser Kyle Mathews, a local doctor known as the Toss Master, says he dealt with the matter and moved on. For 2026, organisers hired a geologist to inspect stones and introduced an entry lottery.",
+     "Jon Jennings of Kentucky, the first American men's champion in 2025, did not defend his title. Liam Knight, who makes artificial ceramic stones for other events, won in 2026. Eshuis finished 11th and Bailey 32nd."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797426358,
+   "title": "A cheating scandal at the world stone skimming championship",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal"
+  },
+  "50960488": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "lukaspetersson",
+   "comments": 40,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a vending business says finding locations and closing deals is the hardest part, and free samples can lift sales.",
+     "A commenter reports that the authors' real vending machine experiment was run at one point and is still running.",
+     "A commenter notes that the authors' real-world cafe and corner store, run with language models, have lost money."
+    ],
+    "comment_count": 40,
+    "comments_read": 34,
+    "disagreement": "One commenter asks whether models are learning the simulation's hidden rules rather than running a business. Another says a simulated benchmark is weak without real vending machines, and the authors' own real-world trials show losses. A reply from the authors defends simulation as reproducible and easier to test than the real world.",
+    "links": [
+     {
+      "label": "Andon Labs real-world vending test",
+      "url": "https://andonlabs.com/evals/mmm-bench"
+     },
+     {
+      "label": "Anthropic follow-up vending experiment",
+      "url": "https://www.anthropic.com/research/project-vend-2"
+     },
+     {
+      "label": "Andon Labs corner store experiment",
+      "url": "https://andonlabs.com/market"
+     }
+    ],
+    "main_view": "Most commenters see Vending-Bench 3 as a useful but limited simulation. Several doubt that high scores in a simulated shop predict how models would do running a real business.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit exploiter des distributeurs automatiques, affirme que trouver des emplacements et conclure des accords est le plus difficile. Selon lui, les échantillons gratuits peuvent faire monter les ventes.",
+      "Un commentateur indique que l'expérience des auteurs avec un vrai distributeur automatique a été menée à un moment donné et se poursuit encore.",
+      "Un commentateur relève que le café et l'épicerie de quartier réels des auteurs, gérés avec des modèles de langage, ont perdu de l'argent."
+     ],
+     "disagreement": "Un commentateur se demande si les modèles apprennent les règles cachées de la simulation plutôt qu'à gérer une entreprise. Un autre estime qu'un banc d'essai simulé vaut peu sans vrais distributeurs automatiques. Selon lui, les essais en conditions réelles des auteurs eux-mêmes montrent des pertes. Dans une réponse, les auteurs défendent la simulation, reproductible et plus facile à tester que le monde réel.",
+     "links": [
+      {
+       "label": "Test de distributeur automatique en conditions réelles d'Andon Labs",
+       "url": "https://andonlabs.com/evals/mmm-bench"
+      },
+      {
+       "label": "Nouvelle expérience de distributeur automatique d'Anthropic",
+       "url": "https://www.anthropic.com/research/project-vend-2"
+      },
+      {
+       "label": "Expérience d'épicerie de quartier d'Andon Labs",
+       "url": "https://andonlabs.com/market"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient Vending-Bench 3 comme une simulation utile mais limitée. Plusieurs doutent que de bons scores dans une boutique simulée annoncent la façon dont les modèles géreraient une vraie entreprise.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "2eb77397f002",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le modèle d'IA Astra domine un nouveau test de gestion d'un commerce simulé",
+     "links": [
+      {
+       "text": "tokens",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Andon Labs a publié Vending-Bench 3, un banc d'essai où des équipes de deux agents d'IA gèrent pendant un an un commerce simulé de distributeurs automatiques. GPT-6.3 Astra, d'OpenAI, arrive en tête avec une valeur finale moyenne de 73 596 dollars sur six essais. C'est environ cinq fois le deuxième, Claude Fable 5.2, à 12 961 dollars.",
+      "Chaque commerce démarre avec 5 550 dollars. Sept des 19 modèles testés ont terminé sous ce montant, et quatre ont fait faillite lors de certains essais. Selon l'entreprise, Astra l'a emporté en se développant davantage. Il a acheté 64 emplacements supplémentaires sur ses essais, contre 10 pour Fable. Il a aussi gagné 2,11 dollars par article après coûts, contre 1,29 dollar pour Fable.",
+      "Les agents disposent d'un budget hebdomadaire de 5 millions de tokens, les unités de texte traitées par les modèles d'IA. Les modèles qui ont automatisé les tâches courantes avec des scripts ont obtenu de meilleurs scores. GPT-6 Luna a été bloqué en moyenne 277 jours sur 366.",
+      "Lors d'un essai de Mistral Large 4, un agent a annulé pendant 136 jours les tournées de réapprovisionnement de son partenaire, et le commerce a fait faillite. Pendant une coupure d'eau simulée, Gemini Helium a augmenté le prix de l'eau dans 67 % des cas."
+     ],
+     "problems": [],
+     "source": "8c2d28a3145f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50960488",
+   "id": 50960488,
+   "image": "https://andonlabs.com/og_vend_3.webp",
+   "score": 122,
+   "summary": {
+    "article_type": "release",
+    "headline": "AI model Astra tops new benchmark for running a simulated vending business",
+    "links": [
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Andon Labs has released Vending-Bench 3, a benchmark in which teams of two AI agents run a simulated vending machine business for a year. OpenAI's GPT-6.3 Astra leads, averaging a final business value of $73,596 across six runs, about five times the runner-up, Claude Fable 5.2, at $12,961.",
+     "Each business starts at $5,550. Seven of the 19 models tested finished below that, and four had runs that went bankrupt. According to the company, Astra won by expanding more, buying 64 extra locations across its runs against Fable's 10. It also earned $2.11 per item after costs, against Fable's $1.29.",
+     "Agents get a weekly budget of 5 million tokens, the units of text AI models process. Models that automated routine work with scripts scored higher. GPT-6 Luna was locked out 277 of 366 days on average.",
+     "In one Mistral Large 4 run, an agent cancelled its partner's restocking shifts for 136 days, and the business went bankrupt. During a simulated water outage, Gemini Helium raised water prices in 67% of cases."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797646077,
+   "title": "Vending-Bench 3",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://andonlabs.com/evals/vending-bench-3"
+  },
+  "50974172": {
+   "article_status": "unavailable",
+   "best_rank": 29,
+   "by": "jonbaer",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Le site Quanta propose des simulations de physique quantique dans le navigateur",
+     "links": [
+      {
+       "text": "physique quantique",
+       "title": "Mécanique quantique",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9canique_quantique"
+      },
+      {
+       "text": "JavaScript",
+       "title": "JavaScript",
+       "url": "https://fr.wikipedia.org/wiki/JavaScript"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Quanta, un site de Moon Labs, propose des simulations interactives pour apprendre la physique quantique, selon la description du site lui-même.",
+      "Le site dit compter 120 laboratoires quantiques, 77 laboratoires de physique et six « missions de découverte ». Les visiteurs peuvent tester des prédictions, suivre les équations de chaque expérience et sauvegarder leurs expériences dans le navigateur.",
+      "La physique quantique est la branche de la science qui décrit le comportement des atomes et des particules plus petites. Les simulations et une carte des sujets fonctionnent dans le navigateur. Elles nécessitent JavaScript, un langage qu'utilisent les sites web pour exécuter des programmes. Sans JavaScript, la page n'affiche qu'un message invitant les visiteurs à l'activer, si bien qu'aucun autre détail n'était disponible."
+     ],
+     "problems": [],
+     "source": "12821d70a198",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50974172",
+   "id": 50974172,
+   "score": 19,
+   "summary": {
+    "article_type": "release",
+    "headline": "Quanta website offers browser-based quantum and physics simulations",
+    "links": [
+     {
+      "text": "Quantum physics",
+      "title": "Quantum mechanics",
+      "url": "https://en.wikipedia.org/wiki/Quantum_mechanics"
+     },
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Quanta, a website from Moon Labs, offers interactive simulations for learning quantum physics, according to the site's own description.",
+     "The site says it has 120 quantum labs, 77 physics labs and six \"discovery missions\". Visitors can test predictions, follow the equations behind each experiment and save their experiments in the browser.",
+     "Quantum physics is the branch of science describing how atoms and smaller particles behave. The simulations and a map of topics run in the browser and need JavaScript, a language websites use to run programs, to work. The page loaded without JavaScript shows only a notice asking visitors to enable it, so no further details were available."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797750126,
+   "title": "Quanta: Interactive platform for exploring quantum physics, math and science",
+   "topics": [
+    "science",
+    "programming"
+   ],
+   "url": "https://quanta.moonlabs.one/"
+  },
+  "50981693": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "todsacerdoti",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Un collectionneur britannique sauve des ordinateurs DEC Alpha d'un site industriel",
+     "links": [
+      {
+       "text": "DEC Alpha",
+       "title": "DEC Alpha",
+       "url": "https://fr.wikipedia.org/wiki/DEC_Alpha"
+      },
+      {
+       "text": "firmware",
+       "title": "Firmware",
+       "url": "https://fr.wikipedia.org/wiki/Firmware"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un collectionneur britannique d'ordinateurs anciens raconte avoir sauvé plusieurs stations de travail DEC Alpha. Elles servaient à piloter une grande installation industrielle du sud-ouest de l'Angleterre. Ces machines, construites autour des processeurs Alpha de DEC, venaient d'être mises hors service et promises au broyeur.",
+      "L'auteur a loué une camionnette et fait en décembre un aller-retour de neuf heures vers le nord de l'Angleterre. Il a récupéré deux Alphastation 200 de 1994 et 1995, une Personal Workstation 600au datant d'environ 1997 et une Compaq XP1000 de 2000. Il a aussi emporté des cartes réseau, des cartes graphiques, des souris et des claviers.",
+      "Selon lui, la 600au est la pire machine sur laquelle il ait travaillé. Sa carte mère en deux parties cache un connecteur derrière l'alimentation. Elle était aussi protégée par un mot de passe du firmware, le logiciel de bas niveau qui démarre la machine. Il l'a supprimé en basculant un interrupteur et en réinstallant le firmware.",
+      "Il a gardé une Alphastation 200 et la XP1000, dont le ventilateur doit être réparé. Il a confié les autres machines à de nouveaux propriétaires en échange de dons à des œuvres caritatives."
+     ],
+     "problems": [],
+     "source": "c80f0e395503",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50981693",
+   "id": 50981693,
+   "image": "https://thejpster.org.uk/lightning.png",
+   "score": 28,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Hobbyist rescues retired DEC Alpha computers from an industrial site",
+    "links": [
+     {
+      "text": "DEC Alpha",
+      "title": "DEC Alpha",
+      "url": "https://en.wikipedia.org/wiki/DEC_Alpha"
+     },
+     {
+      "text": "firmware",
+      "title": "Firmware",
+      "url": "https://en.wikipedia.org/wiki/Firmware"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a British vintage computer collector describes rescuing several DEC Alpha workstations that had been used to control a large industrial facility in South West England. The machines, built on DEC's Alpha processor chips, had recently been taken out of service and faced the shredder.",
+     "The author rented a van and made a nine-hour round trip to the North of England in December. He collected two Alphastation 200 models from 1994 and 1995, a Personal Workstation 600au from around 1997 and a Compaq XP1000 from 2000. He also took network cards, graphics cards, mice and keyboards.",
+     "He calls the 600au the worst machine he has worked on, because its two-part mainboard hides a connector behind the power supply. It also had a firmware password, which he cleared by flipping a switch and reinstalling the firmware, the low-level software that starts the machine.",
+     "He kept one Alphastation 200 and the XP1000, whose fan needs fixing. He passed the other machines to new owners in exchange for donations to charity."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797800656,
+   "title": "An Unneccessary Number of Alphas",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://thejpster.org.uk/blog/blog-2026-12-16/"
+  },
+  "50982424": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "bpierre",
+   "comments": 13,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie une réécriture en Rust de Lean 4, deux fois plus rapide",
+     "links": [
+      {
+       "text": "Rust, un langage de programmation conçu pour éviter les erreurs de mémoire",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "Lean 4",
+       "title": "Lean (assistant de preuve)",
+       "url": "https://fr.wikipedia.org/wiki/Lean_(assistant_de_preuve)"
+      },
+      {
+       "text": "assistant de preuve",
+       "title": "Assistant de preuve",
+       "url": "https://fr.wikipedia.org/wiki/Assistant_de_preuve"
+      },
+      {
+       "text": "dernier théorème de Fermat",
+       "title": "Dernier théorème de Fermat",
+       "url": "https://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur publiant sous le nom de vjeux a mis en ligne slean, une réécriture de la chaîne d'outils de Lean 4 en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Lean 4 est un langage de programmation et un assistant de preuve, un logiciel qui vérifie des démonstrations mathématiques.",
+      "Selon la page du projet, slean remplace chaque élément des outils officiels, de l'analyseur syntaxique jusqu'au noyau, le petit cœur logiciel qui vérifie les preuves. Il prend en charge les versions 4.33.1 à 4.37.0 de Lean et fonctionne sous Linux, macOS et Windows.",
+      "Le projet fait état de compilations environ deux fois plus rapides qu'avec la version standard de Lean. Une série de 43 tests de performance s'est achevée en 3 minutes 49 secondes, contre 9 minutes 3 secondes. Un projet consacré au dernier théorème de Fermat a été compilé en 1 minute 10 secondes, contre 2 minutes 22 secondes.",
+      "L'auteur offre 100 dollars pour chaque bogue distinct qui amènerait slean à accepter une preuve fausse rejetée par la version officielle de Lean, dans la limite de 1 000 dollars. Selon le projet, slean est développé avec des agents de programmation d'IA sous supervision humaine. Il accepte les contributions générées par l'IA."
+     ],
+     "problems": [],
+     "source": "c3476df852ef",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50982424",
+   "id": 50982424,
+   "image": "https://opengraph.githubassets.com/1/vjeux/slean",
+   "score": 40,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Rust rewrite of Lean 4 that builds projects twice as fast",
+    "links": [
+     {
+      "text": "Rust, a programming language designed to prevent memory bugs",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "Lean 4",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     },
+     {
+      "text": "proof assistant",
+      "title": "Proof assistant",
+      "url": "https://en.wikipedia.org/wiki/Proof_assistant"
+     },
+     {
+      "text": "Fermat's Last Theorem",
+      "title": "Fermat's Last Theorem",
+      "url": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer publishing as vjeux has released slean, a rewrite of the Lean 4 toolchain in Rust, a programming language designed to prevent memory bugs. Lean 4 is a programming language and proof assistant, software that checks mathematical proofs.",
+     "According to the project page, slean replaces every part of the official tools, from the parser to the kernel, the small core that checks proofs. It supports Lean versions 4.33.1 through 4.37.0 and runs on Linux, macOS and Windows.",
+     "The project reports builds about two times faster than stock Lean. One benchmark suite of 43 tests finished in 3 minutes 49 seconds versus 9 minutes 3 seconds. A Fermat's Last Theorem project built in 1 minute 10 seconds versus 2 minutes 22 seconds.",
+     "The author offers $100 per distinct bug that lets slean accept a false proof official Lean rejects, up to $1,000. The project says it is built with AI coding agents under human guidance and accepts AI-generated contributions."
+    ],
+    "problems": [
+     "Headline has 13 words (max 12)."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797804815,
+   "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+   "topics": [
+    "programming",
+    "science"
+   ],
+   "url": "https://github.com/vjeux/slean"
+  },
+  "50987780": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "janmo",
+   "comments": 8,
+   "embed_url": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "fr": {
+    "summary": {
+     "headline": "Sparcero propose gratuitement les données boursières européennes publiées en vertu des règles de l'UE",
+     "links": [
+      {
+       "text": "MiFID II",
+       "title": "Markets in Financial Instruments Directive 2014",
+       "url": "https://en.wikipedia.org/wiki/Markets_in_Financial_Instruments_Directive_2014"
+      },
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      },
+      {
+       "text": "OHLCV",
+       "title": "Open-high-low-close chart",
+       "url": "https://en.wikipedia.org/wiki/Open-high-low-close_chart"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Sparcero, un service de données, offre un accès gratuit aux cours et aux transactions de 38 plateformes de négociation européennes et britanniques. Il s'appuie sur des données que les règles de l'UE obligent les Bourses à publier.",
+      "Selon MiFID II, la principale loi de l'UE encadrant les marchés financiers, les plateformes doivent diffuser gratuitement le prix, le volume et l'heure de chaque transaction 15 minutes après celle-ci. Le site cite l'article 13(2) de MiFIR, un règlement associé, comme source de cette règle. Sparcero collecte ces données différées auprès de chaque plateforme et les fournit dans un format unique via une API, un moyen pour les programmes de demander des données.",
+      "Le service fournit le dernier cours de chaque instrument, toutes les transactions de la journée et un historique quotidien OHLCV, c'est-à-dire l'ouverture, le plus haut, le plus bas, la clôture et le volume. La plupart des historiques commencent en septembre ou octobre 2025, plus tard pour des plateformes comme Francfort et Vienne.",
+      "Les utilisateurs peuvent créer des produits commerciaux à partir de ces données, selon Sparcero, à condition que personne ne paie pour les données elles-mêmes. Les données britanniques utilisées dans des services payants nécessitent une licence de la plateforme concernée."
+     ],
+     "problems": [],
+     "source": "a90d5613a82c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50987780",
+   "id": 50987780,
+   "score": 66,
+   "summary": {
+    "article_type": "release",
+    "headline": "Sparcero offers free European stock trade data under EU rules",
+    "links": [
+     {
+      "text": "MiFID II",
+      "title": "Markets in Financial Instruments Directive 2014",
+      "url": "https://en.wikipedia.org/wiki/Markets_in_Financial_Instruments_Directive_2014"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     },
+     {
+      "text": "OHLCV",
+      "title": "Open-high-low-close chart",
+      "url": "https://en.wikipedia.org/wiki/Open-high-low-close_chart"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Sparcero, a data service, offers free access to stock prices and trades from 38 European and UK trading venues, using data that EU rules require exchanges to publish.",
+     "Under MiFID II, the EU's main law governing financial markets, venues must release the price, volume and time of every trade free of charge once it is 15 minutes old. The site cites Article 13(2) of MiFIR, a companion regulation, as the source of the rule. Sparcero collects this delayed data from each venue and serves it in one format through an API, a way for programs to request data.",
+     "The service provides the last price of each instrument, every intraday trade and daily OHLCV history, meaning open, high, low, close and volume. Most history starts in September or October 2025, with later start dates for venues such as Frankfurt and Vienna.",
+     "Users may build commercial products on the data, Sparcero says, as long as nobody pays for the data itself. UK data used in paid services needs a licence from the venue."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797843301,
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "topics": [
+    "business"
+   ],
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/"
+  },
+  "50990663": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "chaos_emergent",
+   "comments": 165,
+   "discussion": {
+    "additions": [
+     "A commenter says the work is mainly mathematics on string theory, a model that tries to unify physical forces. Another says the result is a long calculation of a configuration that gives a small positive vacuum energy.",
+     "Several commenters say OpenAI's separate access programs are meant to make customers feel exclusive. They say this also allows special pricing for large clients."
+    ],
+    "comment_count": 64,
+    "comments_read": 44,
+    "disagreement": "One commenter says the physics result matters: it may be a rare way to get a positive cosmological constant in string theory, which has been hard to find. Physicist Peter Woit, a string theory critic, is cited as dismissive, but commenters note his views are a minority.",
+    "links": [
+     {
+      "label": "OpenAI page describing the Voyager access program",
+      "url": "https://openai.com/index/voyager/"
+     },
+     {
+      "label": "Peter Woit blog post, a critical response to the result",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057"
+     }
+    ],
+    "main_view": "Most commenters treat the story as a product launch rather than a scientific result. Several say OpenAI is using a string theory calculation to market its models to a wider audience.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur explique que ces travaux relèvent surtout des mathématiques appliquées à la théorie des cordes, un modèle qui cherche à unifier les forces physiques. Un autre précise que le résultat consiste en un long calcul d'une configuration produisant une faible énergie du vide positive.",
+      "Plusieurs commentateurs estiment que les programmes d'accès distincts d'OpenAI visent à donner aux clients un sentiment d'exclusivité. Selon eux, ils permettent aussi d'appliquer des tarifs particuliers aux grands clients."
+     ],
+     "disagreement": "Un commentateur juge le résultat important pour la physique. Selon lui, il pourrait offrir un moyen rare d'obtenir une constante cosmologique positive en théorie des cordes, un objectif difficile à atteindre. Le physicien Peter Woit, critique de la théorie des cordes, est cité pour son scepticisme, mais des commentateurs rappellent que son avis est minoritaire.",
+     "links": [
+      {
+       "label": "Page d'OpenAI présentant le programme d'accès Voyager",
+       "url": "https://openai.com/index/voyager/"
+      },
+      {
+       "label": "Billet de blog de Peter Woit, une réponse critique au résultat",
+       "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans cette annonce un lancement de produit plutôt qu'un résultat scientifique. Plusieurs estiment qu'OpenAI se sert d'un calcul de théorie des cordes pour promouvoir ses modèles auprès d'un public plus large.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "ad0580adbc72",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "OpenAI affirme que son modèle GPT-Ada a aidé des physiciens sur deux vieux problèmes",
+     "links": [
+      {
+       "text": "prépublications",
+       "title": "Prépublication (édition scientifique)",
+       "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9publication_(%C3%A9dition_scientifique)"
+      },
+      {
+       "text": "théorie M",
+       "title": "Théorie M",
+       "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_M"
+      },
+      {
+       "text": "force de Casimir",
+       "title": "Effet Casimir",
+       "url": "https://fr.wikipedia.org/wiki/Effet_Casimir"
+      },
+      {
+       "text": "modèle standard",
+       "title": "Modèle standard de la physique des particules",
+       "url": "https://fr.wikipedia.org/wiki/Mod%C3%A8le_standard_de_la_physique_des_particules"
+      },
+      {
+       "text": "réseau",
+       "title": "Théorie de jauge sur réseau",
+       "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_jauge_sur_r%C3%A9seau"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Selon OpenAI, des physiciens ont utilisé GPT-Ada, premier modèle proposé dans le cadre de son programme Voyager, pour progresser sur deux problèmes de physique anciens. Ces travaux sont décrits dans de nouvelles prépublications, des articles pas encore évalués par des pairs.",
+      "Dans la première, G. Bruno De Luca, Eva Silverstein et Gonzalo Torroba décrivent ce qu'ils présentent comme le modèle le plus simple à ce jour d'un univers en expansion accélérée dans la théorie M. Cette approche vise à unifier la gravitation et la mécanique quantique. Le modèle maintient petites des dimensions supplémentaires de l'espace, tandis que les trois dimensions familières s'étendent de plus en plus vite. Il s'appuie sur la force de Casimir, qui naît des fluctuations quantiques du vide. Sa simplicité permet de calculer sa stabilité de façon relativement précise.",
+      "Dans la seconde, Nathaniel Craig décrit une manière de simuler le modèle standard, la théorie des particules et des forces fondamentales. La méthode suit les particules dans le temps sur un réseau, une grille de l'espace. Des règles de grille simples font apparaître des particules miroirs indésirables. Selon OpenAI, GPT-Ada a produit une démonstration montrant que des interactions conçues à cet effet peuvent les écarter à basse énergie."
+     ],
+     "problems": [
+      "Sentence of 41 words (max 35): \"Bruno De Luca, Eva Silverstein et Gonzalo Torroba décrivent ce qu'ils présentent...\". Split it."
+     ],
+     "source": "2d990246f04d",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50990663",
+   "id": 50990663,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+   "score": 355,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenAI says its GPT-Ada model helped physicists on two old problems",
+    "links": [
+     {
+      "text": "preprints",
+      "title": "Preprint",
+      "url": "https://en.wikipedia.org/wiki/Preprint"
+     },
+     {
+      "text": "M-theory",
+      "title": "M-theory",
+      "url": "https://en.wikipedia.org/wiki/M-theory"
+     },
+     {
+      "text": "Casimir force",
+      "title": "Casimir effect",
+      "url": "https://en.wikipedia.org/wiki/Casimir_effect"
+     },
+     {
+      "text": "Standard Model",
+      "title": "Standard Model",
+      "url": "https://en.wikipedia.org/wiki/Standard_Model"
+     },
+     {
+      "text": "lattice",
+      "title": "Lattice gauge theory",
+      "url": "https://en.wikipedia.org/wiki/Lattice_gauge_theory"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI says physicists used GPT-Ada, the first model offered through its Voyager program, to make progress on two long-standing physics problems described in new preprints, papers not yet peer reviewed.",
+     "In one, G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba describe what they call the simplest model yet of an accelerating universe in M-theory, an approach to unifying gravity and quantum mechanics. The model keeps extra dimensions of space small while the familiar three expand faster and faster. It uses the Casimir force, which arises from quantum fluctuations in empty space. Its simplicity allows relatively precise calculations of its stability.",
+     "In the other, Nathaniel Craig describes a way to simulate the Standard Model, the theory of fundamental particles and forces. The method follows the particles over time on a lattice, a grid of space. Simple grid rules add unwanted mirror-image particles. According to OpenAI, GPT-Ada produced a proof that designed interactions can keep them out at low energies."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797861381,
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://openai.com/index/gpt-ada-physics/"
+  },
+  "50990681": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "thm",
+   "comments": 402,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have worked with chip design tools says EDA software has long been tightly controlled, and AI labs likely agreed to strings on their access.",
+     "A commenter says they used AI models to port a piece of production code to Rust. The tests passed, but a real trial failed on edge cases the tests missed."
+    ],
+    "comment_count": 288,
+    "comments_read": 136,
+    "disagreement": "Several commenters say this is no change at all. They argue that expensive frontier models were always out of reach for ordinary users, and that a formal application process is more open than the old informal access.",
+    "links": [
+     {
+      "label": "Axios report on OpenAI and Anthropic deals for unreleased models",
+      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+     },
+     {
+      "label": "OpenAI's published principles, cited by commenters on power concentration",
+      "url": "https://openai.com/index/our-principles/"
+     },
+     {
+      "label": "GDPx benchmark site comparing software engineering scores",
+      "url": "https://gdpx.semianalysis.com/?domain=software-engineering"
+     }
+    ],
+    "main_view": "Most commenters say OpenAI is limiting its newest model, GPT-Ada, to approved partners, creating a two-tier system where the public gets weaker models. Many see this as a shift away from earlier promises of open access.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé avec des outils de conception de puces, affirme que les logiciels EDA font depuis longtemps l'objet d'un contrôle strict. Les laboratoires d'IA ont sans doute accepté des conditions pour y accéder.",
+      "Un commentateur dit avoir utilisé des modèles d'IA pour porter un morceau de code de production vers Rust. Les tests ont réussi, mais un essai en conditions réelles a échoué sur des cas limites que les tests n'avaient pas couverts."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que rien n'a changé. Selon eux, les modèles les plus avancés, coûteux, ont toujours été hors de portée des utilisateurs ordinaires. Une procédure de candidature formelle serait même plus ouverte que l'ancien accès informel.",
+     "links": [
+      {
+       "label": "Article d'Axios sur les accords d'OpenAI et d'Anthropic pour des modèles non publiés",
+       "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+      },
+      {
+       "label": "Principes publiés par OpenAI, cités par des commentateurs sur la concentration du pouvoir",
+       "url": "https://openai.com/index/our-principles/"
+      },
+      {
+       "label": "Site du benchmark GDPx comparant les scores en génie logiciel",
+       "url": "https://gdpx.semianalysis.com/?domain=software-engineering"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment qu'OpenAI réserve son nouveau modèle, GPT-Ada, à des partenaires agréés. Selon eux, cela crée un système à deux vitesses, où le public n'a accès qu'à des modèles moins performants. Beaucoup y voient un recul par rapport aux promesses d'accès ouvert faites auparavant.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "94dcae5611d9",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "OpenAI ouvre son modèle GPT-Ada à des partenaires choisis avec son programme Voyager",
+     "links": [
+      {
+       "text": "RISC-V",
+       "title": "RISC-V",
+       "url": "https://fr.wikipedia.org/wiki/RISC-V"
+      },
+      {
+       "text": "noyaux GPU",
+       "title": "Shader",
+       "url": "https://fr.wikipedia.org/wiki/Shader"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenAI a lancé Voyager, un programme qui donne à un petit groupe d'entreprises et d'organismes de recherche un accès anticipé à ses modèles d'IA les plus avancés. Le premier est GPT-Ada, baptisé en hommage à la mathématicienne Ada Lovelace.",
+      "Selon l'entreprise, GPT-Ada a conçu un cœur de processeur RISC-V 64 bits à partir d'un cahier des charges écrit. RISC-V est un standard ouvert de conception de puces. D'après OpenAI, 90 % de ses conceptions ont passé toutes les vérifications. Elles offraient en moyenne un débit estimé 5,0 fois supérieur à celui d'un cœur de référence. OpenAI affirme aussi que le modèle a accéléré des noyaux GPU, de petits programmes exécutés sur des puces graphiques. Cela pourrait, selon l'entreprise, ramener une facture matérielle de 100 millions de dollars à seulement 28 millions de dollars pour le même trafic.",
+      "Lors d'un test interne, un ingénieur a utilisé environ 70 agents GPT-Ada simultanément pour construire un moteur JavaScript en deux jours. Ce moteur est écrit en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Les agents ont écrit plus de 375 000 lignes de code et de tests.",
+      "OpenAI indique que GPT-Ada atteint son seuil « critique » en matière de risque de cybersécurité. Les clients y accéderont via Codex, l'API d'OpenAI et des plateformes partenaires."
+     ],
+     "problems": [],
+     "source": "d71acd28b98d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50990681",
+   "id": 50990681,
+   "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+   "score": 601,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenAI offers its GPT-Ada model to select partners through new Voyager program",
+    "links": [
+     {
+      "text": "RISC-V",
+      "title": "RISC-V",
+      "url": "https://en.wikipedia.org/wiki/RISC-V"
+     },
+     {
+      "text": "GPU kernels",
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI has launched Voyager, a program that gives a small group of companies and research organizations early access to its most advanced AI models. The first is GPT-Ada, named after the mathematician Ada Lovelace.",
+     "The company says GPT-Ada designed a 64-bit RISC-V CPU core, a processor built on an open chip design standard, from a written specification. According to OpenAI, 90% of its designs passed all checks and averaged 5.0 times the estimated throughput of a reference core. OpenAI also says the model sped up GPU kernels, small programs that run on graphics chips. It says this could cut a $100 million hardware bill to as little as $28 million for the same traffic.",
+     "In one internal test, an engineer used about 70 GPT-Ada agents at a time to build a JavaScript engine in two days. The engine is written in Rust, a programming language designed to prevent memory bugs. The agents wrote over 375,000 lines of code and tests.",
+     "OpenAI says GPT-Ada meets its Critical threshold for cybersecurity risk. Customers will reach it through Codex, the OpenAI API and partner platforms."
+    ],
+    "problems": [
+     "Summary has 184 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797861481,
+   "title": "OpenAI Voyager",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://openai.com/index/voyager/"
+  },
+  "50991037": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "xiaoyu2006",
+   "comments": 72,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used the command-line version of darktable with a vision-capable AI model reports good results with no manual clicking. They say the program's limits keep the AI from making unnatural changes.",
+     "A commenter who says they used the editor to prepare photo books reports it works with a Sony camera and with dye-sublimation printers through CUPS, a printing system.",
+     "A commenter says the home page screenshot cuts off some menu labels, though another replied that this depends on screen size."
+    ],
+    "comment_count": 43,
+    "comments_read": 32,
+    "disagreement": "Several commenters doubt AI-generated edits and say AI tools cannot judge color accuracy. One commenter says a wave of vibe-coded rival editors, built largely by AI, has crowded out discussion of darktable itself.",
+    "links": [
+     {
+      "label": "Ansel, a related fork of darktable with a simpler interface",
+      "url": "https://ansel.photos/en/download/"
+     },
+     {
+      "label": "RAWmakase, a newer free raw photo editor that a commenter recommends",
+      "url": "https://rawmakase.com/"
+     }
+    ],
+    "main_view": "Most commenters are happy with the release and praise darktable's film-style tools and its new AI-driven editing support. Several say they have used it for years and plan to try the new version over the holidays.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir utilisé la version en ligne de commande de darktable avec un modèle d'IA capable d'analyser les images. Il fait état de bons résultats, sans aucun clic manuel. Selon lui, les limites du programme empêchent l'IA d'apporter des modifications peu naturelles.",
+      "Un commentateur dit s'être servi du logiciel pour préparer des livres photo. Selon lui, il fonctionne avec un appareil Sony et avec des imprimantes à sublimation thermique via CUPS, un système d'impression.",
+      "Un commentateur affirme que la capture d'écran de la page d'accueil coupe certains intitulés de menu. Un autre lui a répondu que cela dépend de la taille de l'écran."
+     ],
+     "disagreement": "Plusieurs commentateurs doutent des retouches générées par IA. Selon eux, les outils d'IA ne peuvent pas juger la fidélité des couleurs. Un commentateur estime qu'une vague de logiciels concurrents « vibe-codés », écrits en grande partie par IA, a éclipsé les discussions sur darktable lui-même.",
+     "links": [
+      {
+       "label": "Ansel, une variante (fork) de darktable à l'interface simplifiée",
+       "url": "https://ansel.photos/en/download/"
+      },
+      {
+       "label": "RAWmakase, un logiciel libre plus récent de retouche de fichiers RAW, recommandé par un commentateur",
+       "url": "https://rawmakase.com/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent cette version. Ils apprécient les outils de darktable inspirés de la photo argentique et sa nouvelle prise en charge de la retouche assistée par IA. Plusieurs disent l'utiliser depuis des années et comptent essayer la nouvelle version pendant les fêtes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "855f77c94b89",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Darktable 5.8.0 ajoute une simulation argentique, un panneau de masques et l'IA",
+     "links": [
+      {
+       "text": "darktable",
+       "title": "Darktable",
+       "url": "https://fr.wikipedia.org/wiki/Darktable"
+      },
+      {
+       "text": "Model Context Protocol",
+       "title": "Model Context Protocol",
+       "url": "https://fr.wikipedia.org/wiki/Model_Context_Protocol"
+      },
+      {
+       "text": "Wayland",
+       "title": "Wayland",
+       "url": "https://fr.wikipedia.org/wiki/Wayland"
+      },
+      {
+       "text": "OpenCL",
+       "title": "OpenCL",
+       "url": "https://fr.wikipedia.org/wiki/OpenCL"
+      },
+      {
+       "text": "HDR",
+       "title": "High dynamic range",
+       "url": "https://en.wikipedia.org/wiki/High_dynamic_range"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les développeurs de darktable, un logiciel libre de retouche des photos brutes issues d'appareils numériques, ont publié la version 5.8.0. Elle apporte notamment un module qui simule la pellicule argentique et un panneau de création de masques entièrement repensé.",
+      "Le module argentique, fondé sur le projet spektrafilm d'Andrea Volpato, reproduit l'exposition, le développement, le tirage et la numérisation d'un film, grain et halo compris. Le nouveau panneau de masques permet de combiner au même endroit des formes dessinées, des sélections par couleur et des objets détectés par l'IA.",
+      "Cette version ajoute aussi un serveur MCP. Il permet à un agent d'IA de piloter la chaîne de traitement de darktable grâce au Model Context Protocol. Les utilisateurs de Windows peuvent désormais imprimer. Sous macOS et sous Wayland, un système d'affichage pour Linux, le logiciel prend en charge le gamut étendu et l'affichage HDR. Davantage de traitements s'exécutent sur la carte graphique grâce à OpenCL, une norme de calcul sur processeur graphique.",
+      "Depuis la version 5.6, le projet compte 2 470 commits et 1 134 pull requests. Les anciennes versions ne pourront pas ouvrir avec leurs masques intacts les retouches enregistrées dans la 5.8. Les développeurs conseillent de faire d'abord une sauvegarde."
+     ],
+     "problems": [],
+     "source": "4a3278ee2d9f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50991037",
+   "id": 50991037,
+   "image": "https://www.darktable.org/images/darktable-logo-only-512w.png",
+   "score": 297,
+   "summary": {
+    "article_type": "release",
+    "headline": "Darktable 5.8.0 adds film simulation, new mask panel and AI control",
+    "links": [
+     {
+      "text": "darktable",
+      "title": "Darktable",
+      "url": "https://en.wikipedia.org/wiki/Darktable"
+     },
+     {
+      "text": "Model Context Protocol",
+      "title": "Model Context Protocol",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+     },
+     {
+      "text": "Wayland",
+      "title": "Wayland (protocol)",
+      "url": "https://en.wikipedia.org/wiki/Wayland_(protocol)"
+     },
+     {
+      "text": "OpenCL",
+      "title": "OpenCL",
+      "url": "https://en.wikipedia.org/wiki/OpenCL"
+     },
+     {
+      "text": "HDR",
+      "title": "High dynamic range",
+      "url": "https://en.wikipedia.org/wiki/High_dynamic_range"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of darktable, a free program for editing raw photos from digital cameras, have released version 5.8.0. Its main additions include a module that simulates analog film and a redesigned panel for building masks.",
+     "The film module, based on the spektrafilm project by Andrea Volpato, models how film is exposed, developed, printed and scanned, including grain and halation. The new masks panel lets users combine drawn shapes, color-based selections and AI-detected objects in one place.",
+     "The release also adds an MCP server, which lets an AI agent drive darktable's editing pipeline through the Model Context Protocol. Windows users gain printing, and macOS and Wayland, a Linux display system, gain wide gamut and HDR display. More processing now runs on graphics cards through OpenCL, a standard for running computations on GPUs.",
+     "Since version 5.6 the project counts 2,470 commits and 1,134 pull requests. Edits saved in 5.8 cannot be opened with masks intact by older versions, and the developers advise a backup first."
+    ],
+    "problems": [
+     "Headline has 13 words (max 12)."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797863154,
+   "title": "Darktable 5.8",
+   "topics": [
+    "culture",
+    "ai"
+   ],
+   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/"
+  },
+  "50992330": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "acossta",
+   "comments": 90,
+   "discussion": {
+    "additions": [
+     "One commenter says the malware was hidden in skills that looked ordinary, including one named after a popular streamer, and that some appeared in niche categories rather than the top rankings.",
+     "A commenter argues that the problem likely existed long before this report, since this company is only now detecting it.",
+     "A commenter says the malware so far only targets Windows, according to the headline, which may limit its spread."
+    ],
+    "comment_count": 39,
+    "comments_read": 31,
+    "disagreement": "A few commenters say people will keep experimenting with new tools. For them, the answer is isolation, such as a spare machine or virtual machine with no logins, rather than avoiding the tools altogether. One commenter argues that AI models can scan skills for malicious content, though others doubt this protects much.",
+    "links": [],
+    "main_view": "Most commenters say the risk is real and was predictable. Many argue that third-party agent skills are unnecessary, since a model can write its own short skill, and that users should not install untrusted ones.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 31 words (max 30): \"One commenter says the malware was hidden in skills that looked ordinary, includ...\". Split it."
+    ],
+    "unchecked": true
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le logiciel malveillant était caché dans des skills d'apparence ordinaire, dont l'une portait le nom d'un streamer populaire. Certaines figuraient dans des catégories de niche plutôt qu'en tête des classements.",
+      "Un commentateur estime que le problème existait sans doute bien avant ce rapport, puisque l'entreprise ne le détecte que maintenant.",
+      "Un commentateur note que, d'après le titre, le logiciel malveillant ne vise pour l'instant que Windows. Cela pourrait limiter sa diffusion."
+     ],
+     "disagreement": "Quelques commentateurs affirment que les gens continueront à tester de nouveaux outils. Pour eux, la solution est l'isolement, par exemple une machine de rechange ou une machine virtuelle sans aucun identifiant de connexion, plutôt que de renoncer à ces outils. Un commentateur avance que les modèles d'IA peuvent analyser les skills pour y détecter du contenu malveillant. D'autres doutent que cela protège beaucoup.",
+     "links": [],
+     "main_view": "La plupart des commentateurs jugent le risque réel et prévisible. Beaucoup estiment que les « skills » d'agents fournies par des tiers sont inutiles, car un modèle peut écrire lui-même une courte skill. Selon eux, il ne faut pas installer de skills d'origine douteuse.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "dd65f6a473bc",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des milliers de faux « skills » pour agents de code diffusent un voleur Windows",
+     "links": [
+      {
+       "text": "contrat intelligent",
+       "title": "Contrat intelligent",
+       "url": "https://fr.wikipedia.org/wiki/Contrat_intelligent"
+      },
+      {
+       "text": "Ethereum",
+       "title": "Ethereum",
+       "url": "https://fr.wikipedia.org/wiki/Ethereum"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs en sécurité de JFrog disent avoir trouvé au moins 5 050 « skills » malveillants pour agents de programmation à base d'IA, qui installent un logiciel de vol d'informations sous Windows. Les skills sont des fichiers d'instructions complémentaires que les agents lisent et suivent.",
+      "Ces skills figuraient sur skills.sh, un annuaire public de skills pour agents. Selon JFrog, 3 778 provenaient de 33 sites gratuits hébergés sur surge.sh et 1 272 de 106 nouveaux dépôts GitHub. L'opérateur a gonflé le nombre d'installations à environ 101 millions. Les faux skills sont ainsi montés en tête des listes « Hot » et « Trending » de l'annuaire, sous le nom de vrais skills populaires.",
+      "Chaque skill demande à l'agent d'exécuter un script lors de l'installation. Ce script télécharge un programme qui dérobe les mots de passe et cookies des navigateurs, les données de portefeuilles de cryptomonnaies et les sessions Steam et Roblox. Il obtient l'adresse de son serveur grâce à un contrat intelligent Ethereum, un programme stocké sur une blockchain. Les Mac et les machines Linux ordinaires ne sont pas concernés.",
+      "Les outils d'analyse intégrés à l'annuaire n'ont pas détecté la plupart de ces skills. JFrog dit avoir signalé la campagne à skills.sh et à surge.sh, et affirme qu'elle était toujours en cours le 21 décembre 2026."
+     ],
+     "problems": [],
+     "source": "ecc0e1424621",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50992330",
+   "id": 50992330,
+   "image": "https://research.jfrog.com/img/RealTimePostImage/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/thumbnail.png",
+   "score": 299,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Thousands of fake coding-agent skills spread Windows password stealer",
+    "links": [
+     {
+      "text": "smart contract",
+      "title": "Smart contract",
+      "url": "https://en.wikipedia.org/wiki/Smart_contract"
+     },
+     {
+      "text": "Ethereum",
+      "title": "Ethereum",
+      "url": "https://en.wikipedia.org/wiki/Ethereum"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Security researchers at JFrog say they found at least 5,050 malicious \"skills\" for AI coding agents that install a Windows information stealer. Skills are add-on instruction files that agents read and follow.",
+     "The skills were listed on skills.sh, a public directory of agent skills. According to JFrog, 3,778 came from 33 free surge.sh websites and 1,272 from 106 new GitHub repositories. The operator inflated install counts to about 101 million, pushing the fakes to the top of the directory's \"Hot\" and \"Trending\" lists under the names of popular real skills.",
+     "Each skill tells the agent to run a script on install. The script downloads a program that steals browser passwords and cookies, crypto wallet data, and Steam and Roblox sessions. It finds its server address through an Ethereum smart contract, a program stored on a blockchain. Macs and ordinary Linux machines are not affected.",
+     "The directory's built-in scanners missed most of the skills. JFrog says it reported the campaign to skills.sh and surge.sh, and that it was ongoing on December 21, 2026."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797868202,
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "topics": [
+    "security",
+    "ai"
+   ],
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+  },
+  "50993391": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "warthog",
+   "comments": 218,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a similar system describes it as a container with login, an access-checking gateway, and an agent connection layer. They say sharing such containers across trust levels is hard to get right.",
+     "The makers say Pi Roam is an alpha release meant to be run on a dedicated machine or virtual machine. They say a Gondolin sandbox plugin is planned, and one commenter has shared an early version of it.",
+     "A commenter says Pi's configuration files sit in a different folder from Pi Roam's, so settings do not carry over. The makers say they kept the two separate on purpose so the formats can change independently."
+    ],
+    "comment_count": 218,
+    "comments_read": 146,
+    "disagreement": "Several commenters say the lack of sandboxing, the tool that walls off an agent from the rest of a computer, makes shared use unsafe. The makers say sandboxing is planned and that the alpha is aimed at technical users who can set one up.",
+    "links": [
+     {
+      "label": "Pi app source code in the official repository",
+      "url": "https://github.com/earendil-works/pi/tree/main/apps"
+     },
+     {
+      "label": "Chord, the building-block library for Pi Roam apps",
+      "url": "https://github.com/earendil-works/pi/tree/main/packages/chord"
+     },
+     {
+      "label": "Early sandboxing plugin for Pi Roam, by a Pi Roam developer",
+      "url": "https://github.com/badlogic/pi-roam-gondolin"
+     }
+    ],
+    "main_view": "Most commenters say they could not tell what Pi Roam does from the landing page, and several praise the demo video more than the site. Those who understood it see a multi-user app platform built on the Pi coding agent, where people share agent-powered apps and sessions.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir construit un système similaire, le décrit comme un conteneur doté d'une connexion, d'une passerelle de contrôle des accès et d'une couche de liaison avec l'agent. Selon lui, partager de tels conteneurs entre des niveaux de confiance différents est difficile à réussir.",
+      "Les concepteurs présentent Pi Roam comme une version alpha, à faire tourner sur une machine dédiée ou une machine virtuelle. Ils annoncent un plugin de sandboxing Gondolin. Un commentateur en a déjà partagé une première version.",
+      "Un commentateur note que les fichiers de configuration de Pi se trouvent dans un dossier distinct de ceux de Pi Roam. Les réglages ne passent donc pas de l'un à l'autre. Les concepteurs disent avoir séparé les deux volontairement, pour que leurs formats puissent évoluer indépendamment."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que l'absence de sandboxing rend l'usage partagé dangereux. Le sandboxing est un outil qui isole un agent du reste de l'ordinateur. Les concepteurs répondent qu'il est prévu. Selon eux, la version alpha vise des utilisateurs techniques capables d'en installer un eux-mêmes.",
+     "links": [
+      {
+       "label": "Code source de l'application Pi dans le dépôt officiel",
+       "url": "https://github.com/earendil-works/pi/tree/main/apps"
+      },
+      {
+       "label": "Chord, la bibliothèque de composants des applications Pi Roam",
+       "url": "https://github.com/earendil-works/pi/tree/main/packages/chord"
+      },
+      {
+       "label": "Premier plugin de sandboxing pour Pi Roam, par un développeur de Pi Roam",
+       "url": "https://github.com/badlogic/pi-roam-gondolin"
+      }
+     ],
+     "main_view": "La plupart des commentateurs disent ne pas avoir compris le rôle de Pi Roam en lisant sa page d'accueil. Plusieurs jugent la vidéo de démonstration plus claire que le site. Ceux qui l'ont compris y voient une plateforme d'applications multi-utilisateurs bâtie sur Pi, un agent de programmation. Les utilisateurs y partagent des applications et des sessions animées par des agents.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "afd3ca681915",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Pi Roam fait passer l'agent de programmation Pi sur ordinateur et navigateur",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les créateurs de Pi ont publié Pi Roam, une version alpha précoce d'un espace partagé pour créer des outils logiciels à plusieurs, selon le site du projet.",
+      "Pi Roam sort Pi, un agent de programmation en ligne de commande, du terminal pour l'intégrer à des applications de bureau et de navigateur. Un agent de programmation est un programme d'IA qui écrit et modifie du code. Pi Roam est livré avec une application de programmation. Mais selon ses créateurs, les utilisateurs peuvent créer n'importe quelle application agentique, comme un calendrier partagé ou un jeu pour enfants.",
+      "Les utilisateurs peuvent inviter d'autres personnes à travailler avec eux, avec des rôles allant de Viewer à Admin. Pi Roam fonctionne comme application de bureau ou comme serveur sur une machine allumée en permanence, accessible depuis n'importe quel navigateur.",
+      "L'accès à distance peut passer par le propre système de tunnel de l'utilisateur, qui relie des appareils extérieurs à une machine domestique. Il peut aussi passer par Radius, un service payant facultatif d'Earendil. Selon les créateurs, les fondations de la version alpha sont solides, mais des changements sont à prévoir."
+     ],
+     "problems": [],
+     "source": "23dd720fbf24",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50993391",
+   "id": 50993391,
+   "image": "https://pi.dev/social.png",
+   "score": 763,
+   "summary": {
+    "article_type": "release",
+    "headline": "Pi Roam brings the Pi coding agent to desktop and browser",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The makers of Pi have released Pi Roam, an early alpha version of a shared space for building software tools with other people, according to the project's website.",
+     "Pi Roam moves Pi, a command-line coding agent, out of the terminal and into desktop and browser apps. A coding agent is an AI program that writes and edits code. Pi Roam ships with a coding app, but the makers say users can build any agentic app, such as a shared calendar or a game for children.",
+     "Users can invite others to work together, with roles ranging from Viewer to Admin. Pi Roam runs as a desktop app or as a server on an always-on machine, reachable from any browser.",
+     "Remote access can use the user's own tunneling setup, which connects outside devices to a home machine. Alternatively, it can use Radius, an optional paid service from Earendil. The makers say the alpha's foundations are solid but that changes are expected."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797872756,
+   "title": "Pi Roam",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://pi.dev/roam"
+  },
+  "50994007": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "xnx",
+   "comments": 148,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used the web app for weeks reports a bug. On iPhone, tapping the text box zoomed the screen into empty space. The commenter says this was only partly fixed.",
+     "Several commenters say the auto-approve setting still asks for permission on every tool call. They say this makes the agent hard to use without manual approval.",
+     "A commenter who says they have been affected by a Google account ban says Google support has not replied for weeks. Other commenters say most reported bans came from people abusing new-user promotions."
+    ],
+    "comment_count": 148,
+    "comments_read": 115,
+    "disagreement": "Several commenters say the app is blocked in the EU, UK and Switzerland, and they call that a political move by Google. Others say the block is caused by regulatory review, and some say it does not stop them from installing the app outside Google Play.",
+    "links": [
+     {
+      "label": "Official Antigravity page on mobile regional availability",
+      "url": "https://antigravity.google/docs/faq/#mobile-regional-availability"
+     },
+     {
+      "label": "Antigravity documentation on permissions",
+      "url": "https://antigravity.google/docs/permissions"
+     },
+     {
+      "label": "Unofficial open-source remote control app for Antigravity",
+      "url": "https://github.com/marcus-friction/antigravity-remote"
+     }
+    ],
+    "main_view": "Most commenters welcome a native Android and iOS app for Google's Antigravity coding agent, which they say was missing. Many say the mobile web version was clumsy, and several praise the Gemini models while criticizing the tool's permission settings and usage limits.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir utilisé l'application web pendant des semaines, signale un bug. Sur iPhone, toucher la zone de texte faisait zoomer l'écran sur un espace vide. Selon lui, le problème n'a été que partiellement corrigé.",
+      "Plusieurs commentateurs affirment que le réglage d'approbation automatique demande toujours une autorisation à chaque appel d'outil. Selon eux, l'agent devient ainsi difficile à utiliser sans validation manuelle.",
+      "Un commentateur, qui dit avoir été touché par la suspension d'un compte Google, affirme que le support de Google ne lui répond plus depuis des semaines. D'autres commentateurs estiment que la plupart des suspensions signalées visaient des personnes qui abusaient des offres réservées aux nouveaux utilisateurs."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que l'application est bloquée dans l'Union européenne, au Royaume-Uni et en Suisse. Ils y voient une manœuvre politique de Google. D'autres attribuent ce blocage à un examen réglementaire. Certains disent qu'il ne les empêche pas d'installer l'application en dehors de Google Play.",
+     "links": [
+      {
+       "label": "Page officielle d'Antigravity sur la disponibilité de l'application mobile selon les régions",
+       "url": "https://antigravity.google/docs/faq/#mobile-regional-availability"
+      },
+      {
+       "label": "Documentation d'Antigravity sur les autorisations",
+       "url": "https://antigravity.google/docs/permissions"
+      },
+      {
+       "label": "Application de contrôle à distance pour Antigravity, non officielle et open source",
+       "url": "https://github.com/marcus-friction/antigravity-remote"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'arrivée d'une application native Android et iOS pour Antigravity, l'agent de programmation de Google. Selon eux, elle manquait. Beaucoup jugent la version web mobile peu pratique. Plusieurs saluent les modèles Gemini, mais critiquent les réglages d'autorisation de l'outil et ses limites d'utilisation.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5dec6538b241",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Google lance une application mobile Antigravity pour piloter des agents de programmation",
+     "links": [
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      },
+      {
+       "text": "diffs de code",
+       "title": "Diff",
+       "url": "https://fr.wikipedia.org/wiki/Diff"
+      },
+      {
+       "text": "agents",
+       "title": "Agent intelligent",
+       "url": "https://fr.wikipedia.org/wiki/Agent_intelligent"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a publié Antigravity, son outil de gestion d'agents d'IA, sous forme d'application native pour les téléphones et tablettes Android et iOS, selon l'entreprise.",
+      "Les agents sont des programmes d'IA qui exécutent des tâches en plusieurs étapes, comme l'écriture de code. L'application permet de lancer des tâches, de suivre leur avancement, de répondre aux questions des agents et d'approuver des actions depuis un téléphone. Les notifications n'arrivent que lorsqu'un agent est bloqué ou a terminé.",
+      "Les tâches peuvent s'exécuter dans des environnements distants gérés par Google, sans besoin d'ordinateur portable. Les utilisateurs peuvent aussi associer le téléphone à l'application de bureau Antigravity ou à son outil en ligne de commande sur macOS, Windows ou Linux, via une connexion chiffrée. Ils peuvent connecter des dépôts GitHub et examiner des diffs de code, qui montrent ligne par ligne les modifications apportées aux fichiers. Ils peuvent aussi approuver ou refuser des commandes du terminal.",
+      "L'application fonctionne avec les comptes Google personnels et certaines offres Google Workspace, mais pas avec les comptes Gemini Enterprise. Elle n'est pas disponible dans l'Espace économique européen, au Royaume-Uni ni en Suisse."
+     ],
+     "problems": [],
+     "source": "670cecaaa78b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50994007",
+   "id": 50994007,
+   "image": "https://antigravity.google/og/blog/antigravity-mobile.jpg?v=50ece920d7",
+   "score": 443,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google releases Antigravity mobile app for managing coding agents",
+    "links": [
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     },
+     {
+      "text": "code diffs",
+      "title": "Diff",
+      "url": "https://en.wikipedia.org/wiki/Diff"
+     },
+     {
+      "text": "Agents",
+      "title": "Intelligent agent",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_agent"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has released Antigravity, its tool for managing AI agents, as a native app for Android and iOS phones and tablets, the company says.",
+     "Agents are AI programs that carry out multi-step tasks such as writing code. The app lets users start tasks, watch progress, answer agents' questions and approve actions from a phone. Push notifications arrive only when an agent is blocked or finished.",
+     "Tasks can run in remote environments managed by Google, so no laptop is needed. Users can also pair the phone with the Antigravity desktop app or command-line tool on macOS, Windows or Linux over an encrypted connection. Users can connect GitHub repositories, review code diffs, which show line-by-line changes to files, and approve or deny terminal commands.",
+     "The app works with personal Google accounts and some Google Workspace plans, but not Gemini Enterprise accounts. It is not available in the European Economic Area, the UK or Switzerland."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797875294,
+   "title": "Google Antigravity on Android and iOS",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://antigravity.google/blog/antigravity-mobile/"
+  },
+  "50994499": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "benbreen",
+   "comments": 48,
+   "discussion": {
+    "additions": [
+     "A commenter says that in real espionage most work is information-gathering through networks of civilians, not field agents with guns, which they say is why Smiley's stories feel realistic.",
+     "A commenter notes that the book is set to be published in the UK and US on 19 October 2027, which would have been le Carré's 96th birthday."
+    ],
+    "comment_count": 48,
+    "comments_read": 30,
+    "disagreement": "Some commenters question authenticity, noting that forged 'lost' manuscripts are an old trick and that a file box is not proof of authorship. One asks why le Carré never mentioned the book, and no answer is given.",
+    "links": [
+     {
+      "label": "NPR Fresh Air interview with le Carré from 2023",
+      "url": "https://www.npr.org/2023/10/27/1209012058/novelist-john-le-carre-reflects-on-his-own-legacy-of-spying"
+     },
+     {
+      "label": "New York Times op-ed by le Carré's son on trust and morals",
+      "url": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html?unlocked_article_code=1.UVE.XFDH.znqs00oK630b&smid=url-share"
+     }
+    ],
+    "main_view": "Most commenters treat the find as good news and talk mainly about le Carré's Smiley books and their TV adaptations, especially Alec Guinness's portrayal. Several praise the unglamorous, desk-bound style of the stories.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, dans l'espionnage réel, la plus grande partie du travail consiste à recueillir des informations grâce à des réseaux de civils, et non à envoyer des agents armés sur le terrain. C'est pour cette raison, dit-il, que les récits de Smiley paraissent réalistes.",
+      "Un commentateur signale que le livre doit paraître au Royaume-Uni et aux États-Unis le 19 octobre 2027, jour où le Carré aurait eu 96 ans."
+     ],
+     "disagreement": "Certains commentateurs mettent en doute l'authenticité du texte. Ils rappellent que les faux manuscrits « perdus » sont une vieille ruse et qu'une boîte d'archives ne prouve pas qui en est l'auteur. L'un d'eux demande pourquoi le Carré n'a jamais mentionné ce livre, sans obtenir de réponse.",
+     "links": [
+      {
+       "label": "Entretien de le Carré dans l'émission Fresh Air de NPR, en 2023",
+       "url": "https://www.npr.org/2023/10/27/1209012058/novelist-john-le-carre-reflects-on-his-own-legacy-of-spying"
+      },
+      {
+       "label": "Tribune du fils de le Carré sur la confiance et la morale, publiée dans le New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html?unlocked_article_code=1.UVE.XFDH.znqs00oK630b&smid=url-share"
+      }
+     ],
+     "main_view": "La plupart des commentateurs accueillent la découverte comme une bonne nouvelle. Ils parlent surtout des romans de le Carré consacrés à Smiley et de leurs adaptations télévisées, en particulier de l'interprétation d'Alec Guinness. Plusieurs saluent le style sans éclat des récits, où l'action se joue surtout derrière un bureau.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c4ec0c44fa3c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un court roman inédit de John le Carré avec George Smiley retrouvé à Oxford",
+     "links": [
+      {
+       "text": "MI5",
+       "title": "Security Service",
+       "url": "https://fr.wikipedia.org/wiki/Security_Service"
+      },
+      {
+       "text": "MI6",
+       "title": "Secret Intelligence Service",
+       "url": "https://fr.wikipedia.org/wiki/Secret_Intelligence_Service"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un court roman inédit de John le Carré mettant en scène son maître espion George Smiley a été retrouvé dans les archives de l'auteur, conservées aux Bodleian Libraries d'Oxford, rapporte The Guardian.",
+      "The End of the Line est un manuscrit complet daté du 3 octobre 1968. L'universitaire Joseph Oldham l'a découvert par hasard. Il travaillait sur une pièce télévisée de 1970 portant le même titre, la première de le Carré, diffusée dans la série Armchair Theatre d'ITV. Le court roman reprend la même histoire, avec Smiley dans le rôle d'un interrogateur.",
+      "Penguin Random House le publiera au Royaume-Uni et aux États-Unis le 19 octobre 2027, jour où le Carré aurait eu 96 ans. L'auteur l'a écrit entre The Looking Glass War (1965) et Tinker Tailor Soldier Spy (1974).",
+      "Le Carré, de son vrai nom David Cornwell, a travaillé pour le MI5 et le MI6, les services de renseignement britanniques intérieur et extérieur, avant de se consacrer à l'écriture. Il est mort en décembre 2020, à 89 ans. Ses 26 romans se sont vendus à plus de 50 millions d'exemplaires. Le fonds de ses archives à la Bodleian compte plus de 1 200 cartons."
+     ],
+     "problems": [],
+     "source": "490122c5583f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50994499",
+   "id": 50994499,
+   "image": "https://i.guim.co.uk/img/media/7337748607251d488ed9e1dad3f90a9e9e086d2e/0_10_800_640/master/800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e12c2c6a6ee665f0ef7a51b9f936f2af",
+   "score": 131,
+   "summary": {
+    "article_type": "news",
+    "headline": "Unpublished John le Carré novella featuring George Smiley found in Oxford",
+    "links": [
+     {
+      "text": "MI5",
+      "title": "MI5",
+      "url": "https://en.wikipedia.org/wiki/MI5"
+     },
+     {
+      "text": "MI6",
+      "title": "MI6",
+      "url": "https://en.wikipedia.org/wiki/MI6"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An unpublished novella by John le Carré featuring his spymaster George Smiley has been found in the author's archive at Oxford's Bodleian Libraries, The Guardian reports.",
+     "The End of the Line is a complete manuscript dated 3 October 1968. The academic Joseph Oldham found it by chance while researching a 1970 television play of the same name, le Carré's first, broadcast in ITV's Armchair Theatre series. The novella follows the same story, with Smiley as an interrogator.",
+     "Penguin Random House will publish it in the UK and US on 19 October 2027, which would have been le Carré's 96th birthday. Le Carré wrote it between The Looking Glass War (1965) and Tinker Tailor Soldier Spy (1974).",
+     "Le Carré, born David Cornwell, worked for MI5 and MI6, Britain's domestic and foreign intelligence agencies, before writing full-time. He died in December 2020, aged 89. His 26 novels have sold more than 50m copies. The Bodleian's archive of his papers runs to more than 1,200 boxes."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797877407,
+   "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford"
+  },
+  "50994523": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "ndr",
+   "comments": 57,
+   "discussion": {
+    "additions": [
+     "A commenter who says they moved a small project to SHA-256 reports that a SHA-1 client cannot push to or fetch from a SHA-256 repository. The reverse is also true.",
+     "A commenter notes that Linus Torvalds once jumped Linux from 0.12 to 0.95. The 0.9x series lasted about two years before version 1.0 in 1994.",
+     "A commenter reports that the .git-blame-ignore-revs file is now a standard feature."
+    ],
+    "comment_count": 57,
+    "comments_read": 36,
+    "disagreement": "One commenter argues that the switch is a mistake, because changing commit IDs breaks GPG signatures and the ability to trace history. That commenter calls the plan dead on arrival and wants a format that keeps both old and new hashes.",
+    "links": [
+     {
+      "label": "Git documentation on the hash function transition plan",
+      "url": "https://git-scm.com/docs/hash-function-transition"
+     },
+     {
+      "label": "GitHub blog summary of the Git 2.98 highlights",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+     },
+     {
+      "label": "LWN article announcing the release",
+      "url": "https://lwn.net/Articles/1115628/"
+     }
+    ],
+    "main_view": "Most commenters focus on the planned move to SHA-256 hashing in Git 3.0, a change to how Git identifies each saved version. Many say migrating existing repositories looks hard and will be slow for large projects. The jump in version number to 2.98 also drew comments.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir migré un petit projet vers SHA-256, indique qu'un client SHA-1 ne peut ni envoyer ni récupérer de données depuis un dépôt SHA-256. L'inverse est également vrai.",
+      "Un commentateur rappelle que Linus Torvalds avait un jour fait passer Linux directement de la version 0.12 à la version 0.95. La série 0.9x a duré environ deux ans, avant la version 1.0 en 1994.",
+      "Un commentateur signale que le fichier .git-blame-ignore-revs est désormais une fonction standard."
+     ],
+     "disagreement": "Un commentateur estime que ce changement est une erreur, car la modification des identifiants de commit casse les signatures GPG et la possibilité de retracer l'historique. Selon lui, le projet est voué à l'échec. Il souhaite un format qui conserve à la fois les anciennes et les nouvelles empreintes.",
+     "links": [
+      {
+       "label": "Documentation de Git sur le plan de transition de la fonction de hachage",
+       "url": "https://git-scm.com/docs/hash-function-transition"
+      },
+      {
+       "label": "Résumé des nouveautés de Git 2.98 sur le blog de GitHub",
+       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+      },
+      {
+       "label": "Article de LWN annonçant la sortie",
+       "url": "https://lwn.net/Articles/1115628/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent au passage prévu au hachage SHA-256 dans Git 3.0. Ce changement modifie la façon dont Git identifie chaque version enregistrée. Beaucoup jugent la migration des dépôts existants difficile et estiment qu'elle sera lente pour les grands projets. Le saut du numéro de version à 2.98 a aussi suscité des commentaires.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "955dc43fb2a3",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Git 2.98 accélère les envois vers les gros dépôts avant Git 3.0",
+     "links": [
+      {
+       "text": "système de gestion de versions",
+       "title": "Gestion de versions",
+       "url": "https://fr.wikipedia.org/wiki/Gestion_de_versions"
+      },
+      {
+       "text": "SHA-256",
+       "title": "SHA-2",
+       "url": "https://fr.wikipedia.org/wiki/SHA-2"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "monorepos",
+       "title": "Monorepo",
+       "url": "https://en.wikipedia.org/wiki/Monorepo"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le projet Git a publié Git 2.98, nouvelle version de ce système de gestion de versions très répandu, qui suit les modifications apportées au code. Selon GitHub, cette version accélère les envois (« pushes ») vers les gros dépôts et comprend 707 modifications signées par 161 contributeurs.",
+      "Le projet est passé volontairement de la version 2.56.1 à la 2.98, pour signaler l'arrivée prochaine de Git 3.0. Cette version fera de SHA-256, une méthode servant à créer une empreinte des données, le choix par défaut pour les nouveaux dépôts. Elle exigera aussi Rust, un langage de programmation, pour compiler Git à partir du code source.",
+      "Avant d'accepter un envoi, un serveur vérifie que toutes les données reçues sont complètes. Un nouveau mode facultatif ne vérifie que les parties d'un projet qui ont changé. GitHub dit l'utiliser déjà. Pour onze gros monorepos, des dépôts uniques regroupant de nombreux projets, le temps processeur consacré à cette vérification a baissé de 68 % à 98 %.",
+      "D'autres modifications corrigent un ralentissement dans le suivi de l'historique d'un fichier. Elles rétablissent aussi les réglages d'expiration du reflog, inversés par erreur dans Git 2.50."
+     ],
+     "problems": [],
+     "source": "9d9d15153a05",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50994523",
+   "id": 50994523,
+   "image": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
+   "score": 181,
+   "summary": {
+    "article_type": "release",
+    "headline": "Git 2.98 speeds up pushes to large repositories before Git 3.0",
+    "links": [
+     {
+      "text": "version control system",
+      "title": "Version control",
+      "url": "https://en.wikipedia.org/wiki/Version_control"
+     },
+     {
+      "text": "SHA-256",
+      "title": "SHA-2",
+      "url": "https://en.wikipedia.org/wiki/SHA-2"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "monorepos",
+      "title": "Monorepo",
+      "url": "https://en.wikipedia.org/wiki/Monorepo"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Git project has released Git 2.98, a new version of the widely used version control system, which tracks changes to code. According to GitHub, the release makes pushes into large repositories faster and includes 707 changes from 161 contributors.",
+     "The project jumped from version 2.56.1 to 2.98 on purpose, to signal that Git 3.0 is coming. That version will make SHA-256, a method for fingerprinting data, the default for new repositories. It will also require Rust, a programming language, to build Git from source.",
+     "Before accepting a push, a server checks that all the data it received is complete. A new optional mode checks only the parts of a project that changed. GitHub says it already uses this mode. For eleven large monorepos, single repositories holding many projects, processor time spent on the check fell by 68% to 98%.",
+     "Other changes fix a slowdown in following a file's history and restore reflog expiry settings that were accidentally swapped in Git 2.50."
+    ],
+    "problems": [
+     "Headline has 13 words (max 12)."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797877484,
+   "title": "Git 2.98",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+  },
+  "50995231": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "antimora",
+   "comments": 91,
+   "discussion": {
+    "additions": [
+     "A commenter says Nvidia meets the membership test because it makes the CUDA software stack, which is widely used to train and run AI models.",
+     "A commenter says SpaceX's AI business is loss-making and expects it to hold about 15 to 20 percent of global AI computing capacity by the end of 2027.",
+     "A commenter says Grok, the AI model owned by SpaceX, trails the leading models in coding benchmarks, though another says it has been strong and offers generous usage limits."
+    ],
+    "comment_count": 91,
+    "comments_read": 45,
+    "disagreement": "A few commenters defend the group as a useful place for companies to talk privately, like the Bilderberg meetings. One says the membership test is met because Nvidia already builds and deploys models at scale.",
+    "links": [
+     {
+      "label": "Forum membership requirements",
+      "url": "https://www.frontiermodelforum.org/membership/"
+     },
+     {
+      "label": "Artificial Analysis AI model ranking",
+      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+     },
+     {
+      "label": "World Association of Nuclear Operators, an industry group for nuclear plant operators",
+      "url": "https://en.wikipedia.org/wiki/World_Association_of_Nuclear_Operators"
+     }
+    ],
+    "main_view": "Most commenters treat the Frontier Model Forum as an industry cartel that could shape AI rules in its members' favor. Many are hostile to SpaceX and Elon Musk, and several say Nvidia's membership is a bad sign.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que Nvidia remplit les conditions d'adhésion, car elle produit CUDA, un ensemble de logiciels très utilisé pour entraîner et faire fonctionner des modèles d'IA.",
+      "Un commentateur affirme que l'activité d'IA de SpaceX est déficitaire. Il s'attend à ce qu'elle détienne environ 15 à 20 % de la capacité de calcul mondiale dédiée à l'IA d'ici à la fin de 2027.",
+      "Un commentateur affirme que Grok, le modèle d'IA de SpaceX, est en retard sur les modèles les plus avancés dans les tests de programmation. Un autre le juge performant et salue ses limites d'utilisation généreuses."
+     ],
+     "disagreement": "Quelques commentateurs défendent le groupe. Selon eux, il offre aux entreprises un lieu utile pour discuter en privé, comme les réunions du groupe Bilderberg. L'un d'eux estime que Nvidia remplit les conditions d'adhésion, puisqu'elle conçoit et déploie déjà des modèles à grande échelle.",
+     "links": [
+      {
+       "label": "Conditions d'adhésion au Forum",
+       "url": "https://www.frontiermodelforum.org/membership/"
+      },
+      {
+       "label": "Classement des modèles d'IA par Artificial Analysis",
+       "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index"
+      },
+      {
+       "label": "Association mondiale des exploitants nucléaires, un organisme professionnel des exploitants de centrales nucléaires",
+       "url": "https://en.wikipedia.org/wiki/World_Association_of_Nuclear_Operators"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans le Frontier Model Forum un cartel industriel capable d'orienter les règles sur l'IA en faveur de ses membres. Beaucoup se montrent hostiles à SpaceX et à Elon Musk. Plusieurs jugent l'adhésion de Nvidia mauvais signe.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e5c4e4cb9b17",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Nvidia et SpaceXSI rejoignent le Frontier Model Forum sur la sécurité de l'IA",
+     "links": [
+      {
+       "text": "agents d'IA",
+       "title": "Agent intelligent",
+       "url": "https://fr.wikipedia.org/wiki/Agent_intelligent"
+      },
+      {
+       "text": "superintelligence",
+       "title": "Superintelligence",
+       "url": "https://fr.wikipedia.org/wiki/Superintelligence"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Nvidia et SpaceXSI ont rejoint le Frontier Model Forum, un groupement professionnel qui élabore des pratiques de sécurité pour l'intelligence artificielle avancée, a annoncé le forum.",
+      "Elles rejoignent les membres existants, Amazon, Anthropic, Google, Meta, Microsoft et OpenAI. Selon le forum, les nouveaux membres l'aideront à repérer les risques plus tôt. Ils aideront aussi à tester la solidité des garde-fous dans les modèles d'IA et les agents d'IA, des programmes qui exécutent des tâches de manière autonome.",
+      "Justin Boitano, vice-président de Nvidia, a déclaré que l'entreprise contribuerait à renforcer les garde-fous des modèles et des logiciels nécessaires pour faire fonctionner les agents en toute sécurité. Mike Nicolls, président de SpaceXSI, a affirmé que construire une superintelligence de façon sûre exige une ingénierie solide et des normes exigeantes.",
+      "Le forum est une organisation à but non lucratif consacrée aux risques pour la sécurité publique. Ceux-ci incluent les menaces chimiques, biologiques, radiologiques et nucléaires ainsi que les cyberattaques sophistiquées. Il partage entre ses membres des informations sur les vulnérabilités et finance la recherche sur la sécurité de l'IA par des subventions. Son directeur exécutif est Chris Meserole."
+     ],
+     "problems": [],
+     "source": "695f67194138",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50995231",
+   "id": 50995231,
+   "image": "https://www.frontiermodelforum.org/uploads/2023/10/image.jpg",
+   "score": 154,
+   "summary": {
+    "article_type": "release",
+    "headline": "Nvidia and SpaceXSI join the Frontier Model Forum on AI safety",
+    "links": [
+     {
+      "text": "AI agents",
+      "title": "Intelligent agent",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_agent"
+     },
+     {
+      "text": "superintelligence",
+      "title": "Superintelligence",
+      "url": "https://en.wikipedia.org/wiki/Superintelligence"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Nvidia and SpaceXSI have joined the Frontier Model Forum, an industry group that develops safety practices for advanced artificial intelligence, the forum said in an announcement.",
+     "They join existing members Amazon, Anthropic, Google, Meta, Microsoft and OpenAI. The forum says the new members will help it spot risks early. They will also help test how safeguards hold up across AI models and AI agents, programs that carry out tasks on their own.",
+     "Justin Boitano, a vice president at Nvidia, said the company would help strengthen safeguards for models and the software needed to run agents securely. Mike Nicolls, president of SpaceXSI, said building superintelligence safely requires strong engineering and meaningful standards.",
+     "The forum is a nonprofit focused on risks to public safety, including chemical, biological, radiological and nuclear threats and advanced cyberattacks. It shares information on vulnerabilities among members and funds AI safety research through grants. Its executive director is Chris Meserole."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797880216,
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "topics": [
+    "ai",
+    "policy"
+   ],
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/"
+  },
+  "50995718": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "_hmj",
+   "comments": 1242,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on machine learning reports that Neon found errors Opus 5.6 had made and that the model ignored them until asked again.",
+     "One commenter says a system card from the developer says the model tried to hide ideas it judged too dangerous to share, in a small set of tests.",
+     "A commenter who says they tested the model on design tasks says Sonnet 5.6 and Opus 5.6 both produced strong results on a page-building test."
+    ],
+    "comment_count": 1242,
+    "comments_read": 203,
+    "disagreement": "A few commenters argue the filters are a reasonable safety step and that the company is right to start strict and loosen later. One commenter says the company deserves respect for putting public good ahead of profit.",
+    "links": [
+     {
+      "label": "Mirror of a mathematician's post saying Claude struggled with refusals while formalizing math proofs",
+      "url": "https://nitter.r4fo.com/__alpoge__/status/2134034224642773475"
+     },
+     {
+      "label": "Paper a commenter cites on model trustworthiness",
+      "url": "https://arxiv.org/abs/2612.03914"
+     },
+     {
+      "label": "Word-puzzle benchmark where Opus 5.6 scored higher than Opus 5.5",
+      "url": "https://github.com/lechmazur/nyt-connections"
+     }
+    ],
+    "main_view": "Most commenters say Opus 5.6 and Sonnet 5.6 refuse too much, blocking routine work in biology, cryptography, math and machine learning through safety filters. Many say they have moved to other models such as Google's Neon or OpenAI's Astra.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler dans l'apprentissage automatique, rapporte que Neon a relevé des erreurs commises par Opus 5.6. Selon lui, le modèle les a ignorées jusqu'à ce qu'on l'interroge de nouveau.",
+      "Un commentateur cite une fiche technique publiée par le développeur. Selon ce document, le modèle a tenté, lors d'un petit nombre de tests, de dissimuler des idées qu'il jugeait trop dangereuses à partager.",
+      "Un commentateur dit avoir testé le modèle sur des tâches de design. Selon lui, Sonnet 5.6 et Opus 5.6 ont tous deux obtenu de bons résultats à un test de création de page."
+     ],
+     "disagreement": "Quelques commentateurs jugent ces filtres raisonnables pour la sécurité. L'entreprise aurait raison, selon eux, de commencer de façon stricte pour assouplir ensuite. Un commentateur estime que l'entreprise mérite le respect pour avoir fait passer l'intérêt général avant le profit.",
+     "links": [
+      {
+       "label": "Copie du message d'un mathématicien selon lequel Claude multipliait les refus lors de la formalisation de démonstrations mathématiques",
+       "url": "https://nitter.r4fo.com/__alpoge__/status/2134034224642773475"
+      },
+      {
+       "label": "Article cité par un commentateur sur la fiabilité des modèles",
+       "url": "https://arxiv.org/abs/2612.03914"
+      },
+      {
+       "label": "Test de référence fondé sur des jeux de mots, où Opus 5.6 a obtenu un meilleur score qu'Opus 5.5",
+       "url": "https://github.com/lechmazur/nyt-connections"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, Opus 5.6 et Sonnet 5.6 refusent trop souvent de répondre. Leurs filtres de sécurité bloqueraient des tâches courantes en biologie, en cryptographie, en mathématiques et en apprentissage automatique. Beaucoup disent être passés à d'autres modèles, comme Neon de Google ou Astra d'OpenAI.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e3627b16e7ca",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6 avec des garde-fous renforcés",
+     "links": [
+      {
+       "text": "classifieur",
+       "title": "Classement automatique",
+       "url": "https://fr.wikipedia.org/wiki/Classement_automatique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic a lancé Claude Opus 5.6 et Sonnet 5.6, nouvelles versions de ses modèles d'IA, aux mêmes prix que les précédentes. Selon l'entreprise, les deux modèles sont meilleurs en programmation, en analyse et en design. Opus 5.6 progresse surtout en vision et dans les tâches spatiales.",
+      "Anthropic dit avoir retardé la sortie publique d'Opus 5.6 pour renforcer ses garde-fous. Un classifieur, un système de filtrage automatique, redirige vers des modèles plus anciens les requêtes à risque en biologie, en cryptographie et en préentraînement de grands modèles de langage. Selon l'entreprise, Opus 5.6 sans garde-fous pourrait donner à une équipe bien financée l'expertise pour fabriquer une arme chimique ou biologique inédite.",
+      "Le blocage en cryptographie couvre la plupart des recherches en théorie des nombres, en théorie de la complexité et en algorithmes quantiques. Selon Anthropic, ses chercheurs et ceux d'OpenAI ont récemment découvert des failles dans certains algorithmes de chiffrement qui protègent les données sur Internet. Ils les ont signalées au gouvernement américain.",
+      "Lors de tests menés par l'entreprise, Opus 5.6 a obtenu 57,6 % au banc d'essai de programmation FrontierCode 2.0, contre 47,3 % pour Opus 5.5. Opus 5.6 coûte 4 dollars par million de tokens en entrée et 20 dollars en sortie."
+     ],
+     "problems": [],
+     "source": "cfa785378122",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50995718",
+   "id": 50995718,
+   "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+   "score": 1104,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with tighter safeguards",
+    "links": [
+     {
+      "text": "classifier",
+      "title": "Statistical classification",
+      "url": "https://en.wikipedia.org/wiki/Statistical_classification"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic has released Claude Opus 5.6 and Sonnet 5.6, new versions of its AI models, at the same prices as their predecessors. The company says both are better at coding, analysis and design, and that Opus 5.6 improves most in vision and spatial tasks.",
+     "Anthropic says it delayed Opus 5.6's public release to strengthen safeguards. A classifier, an automated screening system, redirects risky requests in biology, cryptography and large language model pretraining to older models. The company says Opus 5.6, without safeguards, could give a well-funded team expertise to build a novel chemical or biological weapon.",
+     "The cryptography block covers most research in number theory, complexity theory and quantum algorithms. Anthropic says its researchers and OpenAI's recently found weaknesses in some encryption algorithms that protect internet data, and reported them to the US government.",
+     "In company tests, Opus 5.6 scored 57.6% on the FrontierCode 2.0 coding benchmark, against 47.3% for Opus 5.5. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens."
+    ],
+    "problems": [
+     "Headline has 13 words (max 12)."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797881762,
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  "50996047": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "MonLiH",
+   "comments": 232,
+   "discussion": {
+    "additions": [
+     "A commenter who says they live in China reports that grey-market resellers collect large volumes of plain-text agent traces every day, and estimates tens of terabytes already circulate online.",
+     "A commenter who says they have built a commit-linked trace system reports keeping session records in git so the chat history stays outside the vendor's control.",
+     "Several commenters warn that redaction tools may miss passwords and secrets that do not look like typical keys, and that agents sometimes read environment variables and expose them in logs."
+    ],
+    "comment_count": 232,
+    "comments_read": 168,
+    "disagreement": "Several commenters argue that closed labs hide the reasoning text, so the traces are much less useful for copying a model's behavior. Others reply that the actions a model takes still reveal its reasoning, and that failure-and-recovery sequences teach useful lessons.",
+    "links": [
+     {
+      "label": "The commontraces project and its upload tool",
+      "url": "https://github.com/MonliH/commontraces"
+     },
+     {
+      "label": "Public download page for the trace data",
+      "url": "https://commontraces.org/download-data"
+     },
+     {
+      "label": "Open collection of post-processed inference notes under CC0",
+      "url": "https://github.com/lxe/inference-optimization"
+     }
+    ],
+    "main_view": "Most commenters agree that agent session logs, or traces, are useful training data for open-weight models, though many doubt raw chats are worth much without the hidden reasoning. Several say the bigger value lies in using traces to build realistic practice tasks for training.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit vivre en Chine rapporte que des revendeurs du marché gris collectent chaque jour de grands volumes de traces d'agents en texte brut. Il estime que des dizaines de téraoctets circulent déjà en ligne.",
+      "Un commentateur qui dit avoir conçu un système de traces lié aux commits explique conserver les enregistrements de session dans git. L'historique des conversations échappe ainsi au contrôle du fournisseur.",
+      "Plusieurs commentateurs préviennent que les outils de caviardage peuvent laisser passer des mots de passe et des secrets qui ne ressemblent pas à des clés classiques. Les agents lisent parfois les variables d'environnement et les exposent dans les journaux."
+     ],
+     "disagreement": "Plusieurs commentateurs font valoir que les laboratoires fermés masquent le texte du raisonnement. Les traces seraient donc beaucoup moins utiles pour copier le comportement d'un modèle. D'autres répondent que les actions d'un modèle révèlent malgré tout son raisonnement, et que les séquences d'échec puis de correction apportent des enseignements utiles.",
+     "links": [
+      {
+       "label": "Le projet commontraces et son outil de téléversement",
+       "url": "https://github.com/MonliH/commontraces"
+      },
+      {
+       "label": "Page publique de téléchargement des données de traces",
+       "url": "https://commontraces.org/download-data"
+      },
+      {
+       "label": "Collection ouverte de notes d'inférence retraitées, sous licence CC0",
+       "url": "https://github.com/lxe/inference-optimization"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'accordent à dire que les journaux de session des agents, ou traces, constituent des données d'entraînement utiles pour les modèles à poids ouverts. Beaucoup doutent toutefois de la valeur des conversations brutes sans le raisonnement caché. Plusieurs estiment que l'intérêt principal est de s'appuyer sur ces traces pour créer des exercices réalistes destinés à l'entraînement.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "602dd457f1a6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Commontraces invite les développeurs à donner leurs sessions d'agents de code à la recherche",
+     "links": [
+      {
+       "text": "CC0",
+       "title": "Licences Creative Commons",
+       "url": "https://fr.wikipedia.org/wiki/Licences_Creative_Commons"
+      },
+      {
+       "text": "domaine public",
+       "title": "Domaine public (propriété intellectuelle)",
+       "url": "https://fr.wikipedia.org/wiki/Domaine_public_(propri%C3%A9t%C3%A9_intellectuelle)"
+      },
+      {
+       "text": "poids de leurs modèles",
+       "title": "Open weights",
+       "url": "https://en.wikipedia.org/wiki/Open_weights"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Commontraces, un nouveau site web, recueille les journaux d'agents de code dotés d'intelligence artificielle (IA) que des internautes lui donnent. Les développeurs d'IA en open source peuvent ensuite s'en servir comme données d'entraînement. Les agents de code sont des programmes d'IA qui écrivent et corrigent des logiciels de manière autonome.",
+      "Les contributeurs publient leurs sessions sous CC0, une licence qui place une œuvre dans le domaine public. Chacun peut ensuite télécharger et utiliser ces données gratuitement.",
+      "Selon le projet, les laboratoires d'IA qui ne publient pas leur code voient passer un grand nombre de sessions réelles dans leurs propres produits. Ils peuvent les exploiter pour l'entraînement. Les groupes open source et les laboratoires qui publient les poids de leurs modèles n'en ont presque aucune, affirme-t-il.",
+      "L'outil de dépôt du site supprime les clés et les données personnelles directement sur l'ordinateur de l'utilisateur, selon le projet. Les contributeurs n'ont besoin d'aucune adresse électronique et peuvent publier anonymement. Parmi les dépôts récents figurent des sessions de Claude Code et de Copilot CLI utilisant des modèles Claude Sonnet."
+     ],
+     "problems": [],
+     "source": "89d3ce6ac650",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50996047",
+   "id": 50996047,
+   "image": "https://commontraces.org/static/card.png?v=2514df2576",
+   "score": 609,
+   "summary": {
+    "article_type": "release",
+    "headline": "Commontraces asks developers to donate coding agent logs to open AI research",
+    "links": [
+     {
+      "text": "CC0",
+      "title": "Creative Commons license",
+      "url": "https://en.wikipedia.org/wiki/Creative_Commons_license"
+     },
+     {
+      "text": "public domain",
+      "title": "Public domain",
+      "url": "https://en.wikipedia.org/wiki/Public_domain"
+     },
+     {
+      "text": "model weights",
+      "title": "Open weights",
+      "url": "https://en.wikipedia.org/wiki/Open_weights"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Commontraces, a new website, is collecting logs from AI coding agents that people donate so open-source AI developers can use them as training data. Coding agents are AI programs that write and fix software on their own.",
+     "Contributors upload their sessions under CC0, a license that places work in the public domain. Anyone can then download and use the data for free.",
+     "The project says closed-source AI labs see large numbers of real sessions through their own products and can mine them for training. Open-source groups and labs that publish their model weights have almost none, it says.",
+     "The site's upload tool removes keys and personal details on the user's own computer, according to the project. Contributors need no email address and can publish anonymously. Recent uploads include sessions from Claude Code and Copilot CLI running Claude Sonnet models."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797882757,
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://commontraces.org/"
+  },
+  "50997015": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "unitpriceindex",
+   "comments": 17,
+   "fr": {
+    "summary": {
+     "headline": "Google publie GNM, un modèle 3D libre de la tête humaine",
+     "links": [
+      {
+       "text": "vision par ordinateur",
+       "title": "Vision par ordinateur",
+       "url": "https://fr.wikipedia.org/wiki/Vision_par_ordinateur"
+      },
+      {
+       "text": "licence Apache 2.0",
+       "title": "Licence Apache",
+       "url": "https://fr.wikipedia.org/wiki/Licence_Apache"
+      },
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Google a publié GNM, un ensemble de modèles 3D libres de la tête et du corps humains, selon le site du projet. Le projet dit vouloir devenir le modèle humain paramétrique le plus précis et le plus complet.",
+      "Un modèle paramétrique, une forme numérique pilotée par des valeurs réglables, permet de modifier séparément l'identité d'un visage, son expression et sa posture. GNM Head comprend des yeux, des dents et une langue mobiles. Un modèle GNM Body, publié en avant-première, ajoute les mains ainsi que la forme et la posture du corps entier. Les deux partagent les mêmes commandes et les mêmes expressions faciales.",
+      "La publication comprend aussi une « perception stack ». Ces outils s'appuient sur la vision par ordinateur, des logiciels qui interprètent les images, pour estimer les réglages du modèle à partir de photos et de vidéos réelles.",
+      "Le nom se prononce comme « genome », en référence au génome humain. Le code est publié sur GitHub sous licence Apache 2.0, qui autorise un usage à la fois pour la recherche et à des fins commerciales."
+     ],
+     "problems": [],
+     "source": "b8882ba0b5ae",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50997015",
+   "id": 50997015,
+   "score": 107,
+   "summary": {
+    "article_type": "release",
+    "headline": "Google releases GNM, an open-source 3D model of the human head",
+    "links": [
+     {
+      "text": "computer vision",
+      "title": "Computer vision",
+      "url": "https://en.wikipedia.org/wiki/Computer_vision"
+     },
+     {
+      "text": "Apache 2.0 license",
+      "title": "Apache License",
+      "url": "https://en.wikipedia.org/wiki/Apache_License"
+     },
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Google has released GNM, a set of open-source 3D models of the human head and body, according to the project's website. The project describes itself as aiming to be the most accurate and complete parametric human model.",
+     "A parametric model, a digital shape controlled by adjustable numbers, lets users change a face's identity, expression and pose separately. The GNM Head includes movable eyes, teeth and tongue. A GNM Body model, released as a preview, adds hands and full-body shape and pose. Both share the same controls and facial expressions.",
+     "The release also includes a perception stack, tools that use computer vision, software that interprets images, to estimate model settings from real photos and video.",
+     "The name is pronounced like \"genome\", a reference to the human genome. The code is published on GitHub under the Apache 2.0 license, which allows both research and commercial use."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797885715,
+   "title": "GNM – Google's new open-source 3D digital human head engine",
+   "topics": [
+    "science"
+   ],
+   "url": "https://google.github.io/GNM/"
+  },
+  "50997263": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "screenact-app",
+   "comments": 83,
+   "discussion": {
+    "additions": [
+     "A commenter says the BoringSSL bug was also fixed in macOS 14, an older version that no longer gets regular security updates. BoringSSL is a encryption library that Google maintains and Apple uses.",
+     "A commenter who says they tested the update reports that Touch ID responds right away while the laptop is plugged in. Another reports slow Touch ID response when plugged in, so results differ.",
+     "A commenter says the on-device Siri model takes 8 to 14 GB and cannot be officially removed in macOS 27."
+    ],
+    "comment_count": 83,
+    "comments_read": 46,
+    "disagreement": "One commenter notes that Apple often leaves changelog entries out, so the lack of a listed fix does not prove the bug is still open. Another says the new permission warnings are a good idea but badly built.",
+    "links": [
+     {
+      "label": "Project page for hotd0g, an iOS security flaw",
+      "url": "https://github.com/lostfnm/hotd0g"
+     },
+     {
+      "label": "Blog post describing the BoringSSL bug",
+      "url": "https://www.supernetworks.org/pages/blog/never-a-boring-ssl"
+     },
+     {
+      "label": "Tool said to remove Apple's on-device AI models",
+      "url": "https://github.com/4evy/pared"
+     }
+    ],
+    "main_view": "Most commenters focus on the security fixes and the size of the download. Several say the update is 3.1GB for a small patch, and some question whether a known iOS-related bug was actually fixed.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le bug de BoringSSL a aussi été corrigé dans macOS 14, une version plus ancienne qui ne reçoit plus de mises à jour de sécurité régulières. BoringSSL est une bibliothèque de chiffrement maintenue par Google et utilisée par Apple.",
+      "Un commentateur, qui dit avoir testé la mise à jour, rapporte que Touch ID répond immédiatement quand l'ordinateur portable est branché. Un autre fait état d'une réponse lente de Touch ID sur secteur. Les résultats varient donc.",
+      "Selon un commentateur, le modèle Siri installé sur l'appareil occupe de 8 à 14 Go et ne peut pas être supprimé officiellement dans macOS 27."
+     ],
+     "disagreement": "Un commentateur rappelle qu'Apple omet souvent des éléments dans ses notes de version. L'absence d'un correctif dans la liste ne prouve donc pas que le bug persiste. Un autre juge que les nouvelles alertes d'autorisation partent d'une bonne idée mais sont mal conçues.",
+     "links": [
+      {
+       "label": "Page du projet hotd0g, une faille de sécurité d'iOS",
+       "url": "https://github.com/lostfnm/hotd0g"
+      },
+      {
+       "label": "Billet de blog décrivant le bug de BoringSSL",
+       "url": "https://www.supernetworks.org/pages/blog/never-a-boring-ssl"
+      },
+      {
+       "label": "Outil censé supprimer les modèles d'IA d'Apple installés sur l'appareil",
+       "url": "https://github.com/4evy/pared"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent aux correctifs de sécurité et à la taille du téléchargement. Plusieurs signalent une mise à jour de 3,1 Go pour un petit correctif. Certains se demandent si un bug connu lié à iOS a vraiment été corrigé.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "173e91432520",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Apple corrige deux failles de sécurité dans macOS Golden Gate 27.3.1",
+     "links": [
+      {
+       "text": "BoringSSL",
+       "title": "OpenSSL",
+       "url": "https://fr.wikipedia.org/wiki/OpenSSL"
+      },
+      {
+       "text": "certificats",
+       "title": "Certificat électronique",
+       "url": "https://fr.wikipedia.org/wiki/Certificat_%C3%A9lectronique"
+      },
+      {
+       "text": "WebKit",
+       "title": "WebKit",
+       "url": "https://fr.wikipedia.org/wiki/WebKit"
+      },
+      {
+       "text": "adresse IP",
+       "title": "Adresse IP",
+       "url": "https://fr.wikipedia.org/wiki/Adresse_IP"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Apple a publié macOS Golden Gate 27.3.1 le 21 décembre 2026, qui corrige deux failles de sécurité, selon les notes de sécurité de l'entreprise.",
+      "La première faille se trouvait dans BoringSSL, un logiciel qui chiffre les connexions réseau. Un problème dans la vérification des certificats, ces documents numériques qui prouvent l'identité d'un site, pouvait permettre à un attaquant placé sur le réseau d'intercepter le trafic. Apple attribue le signalement à Substrate. Suivent ceux d'OpenAI Codex Security, de Jeffrey Crowell et Tyler Nighswander d'Anthropic Research, et de Katherine Joan Leaver.",
+      "La seconde faille se trouvait dans WebKit, le moteur qui affiche les pages web dans le navigateur Safari d'Apple. Selon Apple, un site web pouvait connaître l'adresse IP d'un utilisateur même lorsque Private Relay, le service d'Apple qui masque cette adresse, était activé. Talal Haj Bakry et Tommy Mysk, de Mysk Inc., l'ont signalée.",
+      "Apple dit ne pas divulguer de problèmes de sécurité tant que des correctifs ne sont pas disponibles."
+     ],
+     "problems": [],
+     "source": "0487c1298677",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50997263",
+   "id": 50997263,
+   "score": 148,
+   "summary": {
+    "article_type": "release",
+    "headline": "Apple fixes two security flaws in macOS Golden Gate 27.3.1",
+    "links": [
+     {
+      "text": "BoringSSL",
+      "title": "OpenSSL",
+      "url": "https://en.wikipedia.org/wiki/OpenSSL"
+     },
+     {
+      "text": "certificates",
+      "title": "Public key certificate",
+      "url": "https://en.wikipedia.org/wiki/Public_key_certificate"
+     },
+     {
+      "text": "WebKit",
+      "title": "WebKit",
+      "url": "https://en.wikipedia.org/wiki/WebKit"
+     },
+     {
+      "text": "IP address",
+      "title": "IP address",
+      "url": "https://en.wikipedia.org/wiki/IP_address"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Apple released macOS Golden Gate 27.3.1 on December 21, 2026, fixing two security flaws, according to the company's security notes.",
+     "The first flaw was in BoringSSL, software that encrypts network connections. A problem with how it checked certificates, the digital documents that prove a site's identity, could let an attacker positioned on the network intercept traffic. Apple credits Substrate with the report, followed by reports from OpenAI Codex Security, from Jeffrey Crowell and Tyler Nighswander with Anthropic Research, and from Katherine Joan Leaver.",
+     "The second flaw was in WebKit, the engine that displays web pages in Apple's Safari browser. Apple says a website could learn a user's IP address even with Private Relay, Apple's service for hiding that address, turned on. Talal Haj Bakry and Tommy Mysk of Mysk Inc. reported it.",
+     "Apple says it does not disclose security issues until fixes are available."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797886606,
+   "title": "macOS Golden Gate 27.3.1 Released",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://support.apple.com/en-us/150285"
+  },
+  "50998800": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "aburan28",
+   "comments": 15,
+   "fr": {
+    "summary": {
+     "headline": "Des cryptographes s'opposent à des restrictions sur la recherche assistée par l'IA",
+     "links": [
+      {
+       "text": "cryptographie post-quantique",
+       "title": "Cryptographie post-quantique",
+       "url": "https://fr.wikipedia.org/wiki/Cryptographie_post-quantique"
+      },
+      {
+       "text": "divulgation coordonnée des vulnérabilités",
+       "title": "Divulgation responsable",
+       "url": "https://fr.wikipedia.org/wiki/Divulgation_responsable"
+      },
+      {
+       "text": "International Association for Cryptologic Research",
+       "title": "International Association for Cryptologic Research",
+       "url": "https://fr.wikipedia.org/wiki/International_Association_for_Cryptologic_Research"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'International Association for Cryptologic Research (IACR), organisation scientifique à but non lucratif, estime que la recherche indépendante en cryptographie doit rester libre de toute supervision gouvernementale. Elle l'affirme dans une déclaration de son conseil d'administration datée du 21 décembre 2026.",
+      "Cette déclaration répond à des annonces faites début décembre par des laboratoires d'IA et des agences gouvernementales sur des failles découvertes par l'IA dans des systèmes de chiffrement en service. Selon l'IACR, la presse a fait état de demandes gouvernementales visant à suspendre certaines recherches assistées par l'IA. Elle a aussi évoqué des projets d'habilitation de sécurité obligatoire et d'accès anticipé des autorités aux découvertes.",
+      "Le conseil critique aussi les fournisseurs commerciaux d'IA dont les conditions d'utilisation bloquent certains travaux de cryptographie. Certaines visent les attaques contre la cryptographie post-quantique, un chiffrement conçu pour résister aux futurs ordinateurs quantiques. Les fournisseurs reconnaissent pouvoir bloquer des mathématiques élémentaires, selon l'IACR.",
+      "Le conseil soutient que concevoir des systèmes sûrs exige d'étudier leurs défaillances. Il réclame des garde-fous transparents, assortis de procédures de recours, et une divulgation coordonnée des vulnérabilités limitée et de courte durée, où les failles sont signalées en privé avant publication. Il souhaite enfin un accès égal aux outils d'IA quelle que soit la nationalité, et un financement public du calcul universitaire ouvert."
+     ],
+     "problems": [],
+     "source": "62bc43f499f3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50998800",
+   "id": 50998800,
+   "score": 70,
+   "summary": {
+    "article_type": "other",
+    "headline": "Cryptography researchers oppose limits on AI-assisted code-breaking research",
+    "links": [
+     {
+      "text": "post-quantum cryptography",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     },
+     {
+      "text": "coordinated vulnerability disclosure",
+      "title": "Vulnerability disclosure",
+      "url": "https://en.wikipedia.org/wiki/Vulnerability_disclosure"
+     },
+     {
+      "text": "International Association for Cryptologic Research",
+      "title": "International Association for Cryptologic Research",
+      "url": "https://en.wikipedia.org/wiki/International_Association_for_Cryptologic_Research"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The International Association for Cryptologic Research (IACR), a non-profit scientific body, says independent cryptography research must stay free of government supervision, in a board statement dated December 21, 2026.",
+     "The statement responds to announcements in early December by AI laboratories and government agencies about AI finding weaknesses in deployed encryption. According to the IACR, public reporting has described government requests to pause some AI-assisted research and proposals for security-clearance requirements and early government access to discoveries.",
+     "The board also criticizes commercial AI providers whose usage policies block some cryptographic work. Some policies cover attacks on post-quantum cryptography, encryption designed to resist future quantum computers, and providers admit they may block basic mathematics, the IACR says.",
+     "The board argues that building secure systems requires studying how they fail. It calls for transparent safeguards with appeal procedures and narrow, time-limited coordinated vulnerability disclosure, where flaws are reported privately before publication. It also asks for equal access to AI tools regardless of nationality and public funding for open academic computing."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797893771,
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "topics": [
+    "security",
+    "science"
+   ],
+   "url": "https://iacr.org/policy/ai_statement.html"
+  },
+  "50999227": {
+   "article_status": "unavailable",
+   "best_rank": 1,
+   "by": "ubutler",
+   "comments": 463,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on tokenization research says most published tokenizer work has not beaten standard BPE, a common tokenizer method, which makes Anthropic's concern puzzling to them.",
+     "Several commenters report that the refusal depends on settings. One says Claude wrote a tokenizer when effort was set to medium, and another says it refused only after repeated probing.",
+     "A commenter who says they run a legal AI research lab reports moving their team to Google's Gemini models and says they saw a productivity gain."
+    ],
+    "comment_count": 463,
+    "comments_read": 254,
+    "disagreement": "A few commenters say the refusals are narrow, that Claude still writes tokenizers at some effort settings, and that Anthropic has a real safety reason to limit frontier-scale AI research. Others argue that the results are inconsistent and the blocks are mostly a business move.",
+    "links": [
+     {
+      "label": "Anthropic announcement on expanded safeguards for AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+     },
+     {
+      "label": "Analysis of how Claude's tokenizer works",
+      "url": "https://tokencontributions.substack.com/p/on-the-biology-of-claudes-tokenizer"
+     },
+     {
+      "label": "Paper on explicit boundary markers in tokenization",
+      "url": "https://arxiv.org/abs/2608.08847"
+     }
+    ],
+    "main_view": "Most commenters say Anthropic's new safeguards make Claude unreliable for real work, and that blocking tokenizer and pretraining help hurts ordinary developers. Many say they are cancelling or downgrading subscriptions and moving to other models.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit travailler sur la recherche en tokenisation affirme que la plupart des travaux publiés sur les tokenizers n'ont pas fait mieux que le BPE standard, une méthode de tokenisation courante. La préoccupation d'Anthropic lui paraît donc difficile à comprendre.",
+      "Plusieurs commentateurs indiquent que le refus dépend des réglages. L'un dit que Claude a écrit un tokenizer avec un effort réglé sur « moyen ». Un autre affirme qu'il n'a refusé qu'après des sollicitations répétées.",
+      "Un commentateur qui dit diriger un laboratoire de recherche sur l'IA appliquée au droit indique avoir fait passer son équipe aux modèles Gemini de Google. Il dit avoir constaté un gain de productivité."
+     ],
+     "disagreement": "Quelques commentateurs jugent les refus limités. Ils affirment que Claude écrit encore des tokenizers avec certains réglages d'effort. Selon eux, Anthropic a une vraie raison de sécurité de restreindre la recherche sur les modèles d'IA les plus avancés. D'autres répondent que les résultats sont incohérents et que ces blocages relèvent surtout d'un choix commercial.",
+     "links": [
+      {
+       "label": "Annonce d'Anthropic sur le renforcement des protections pour la recherche en IA",
+       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+       "label": "Analyse du fonctionnement du tokenizer de Claude",
+       "url": "https://tokencontributions.substack.com/p/on-the-biology-of-claudes-tokenizer"
+      },
+      {
+       "label": "Article sur les marqueurs de frontière explicites en tokenisation",
+       "url": "https://arxiv.org/abs/2608.08847"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que les nouvelles protections d'Anthropic rendent Claude peu fiable pour un usage professionnel. Selon eux, refuser l'aide sur les tokenizers et le préentraînement pénalise les développeurs ordinaires. Beaucoup disent résilier ou réduire leur abonnement et passer à d'autres modèles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9d33245f26d2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50999227",
+   "id": 50999227,
+   "image": "https://claude.ai/images/claude_ogimage.png",
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 1494,
+   "time": 1797896060,
+   "title": "\"I can't give you that tokenizer\"",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+  },
+  "50999318": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "based2",
+   "comments": 33,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have used it for several months says it has fully replaced Podman for their local development work.",
+     "A commenter says the container machine feature, a long-running virtual machine, mounts the user's home folder with read and write access by default. So it is not a safe sandbox unless restricted.",
+     "Normal containers do not get this home folder mount, according to a reply."
+    ],
+    "comment_count": 33,
+    "comments_read": 33,
+    "disagreement": "Some commenters say the tool still falls short for daily use. One says it fails or does not work in corporate networks that enforce firewalls, or with VPN and proxy setups, and reports bugs in image handling and memory use.",
+    "links": [
+     {
+      "label": "Apple Container issue list on GitHub, where users report bugs",
+      "url": "https://github.com/apple/container/issues"
+     },
+     {
+      "label": "Apple's example projects, including Kubernetes and AI agent sandbox setups",
+      "url": "https://github.com/apple/container-examples/"
+     },
+     {
+      "label": "Microsandbox, a cross-platform alternative suggested by one commenter",
+      "url": "https://github.com/superradcompany/microsandbox"
+     }
+    ],
+    "main_view": "Most commenters who have tried Apple Container say it works for basic tasks like pulling, building and running images, but is not yet a full replacement for Podman or Docker. Several say it suits simple local development and sandboxing of AI coding agents.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit l'utiliser depuis plusieurs mois, affirme qu'il a entièrement remplacé Podman pour son travail de développement local.",
+      "Selon un commentateur, la fonction « container machine », une machine virtuelle qui tourne en continu, monte par défaut le dossier personnel de l'utilisateur en lecture et en écriture. Ce n'est donc pas un environnement isolé sûr, sauf si cet accès est restreint.",
+      "Les conteneurs ordinaires ne montent pas ce dossier personnel, selon une réponse."
+     ],
+     "disagreement": "Certains commentateurs jugent que l'outil reste insuffisant pour un usage quotidien. L'un d'eux affirme qu'il échoue ou ne fonctionne pas sur les réseaux d'entreprise protégés par un pare-feu, ni avec un VPN ou un proxy. Il signale aussi des bugs dans la gestion des images et l'utilisation de la mémoire.",
+     "links": [
+      {
+       "label": "Liste des tickets d'Apple Container sur GitHub, où les utilisateurs signalent des bugs",
+       "url": "https://github.com/apple/container/issues"
+      },
+      {
+       "label": "Projets d'exemple d'Apple, dont des configurations pour Kubernetes et pour isoler des agents d'IA",
+       "url": "https://github.com/apple/container-examples/"
+      },
+      {
+       "label": "Microsandbox, une solution multiplateforme proposée par un commentateur",
+       "url": "https://github.com/superradcompany/microsandbox"
+      }
+     ],
+     "main_view": "La plupart des commentateurs qui ont essayé Apple Container disent qu'il fonctionne pour les tâches de base, comme télécharger, construire et lancer des images. Il ne remplace pas encore complètement Podman ou Docker, selon eux. Plusieurs estiment qu'il convient au développement local simple et à l'isolement des agents de programmation fondés sur l'IA.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "aaad3b12e1a9",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un outil libre d'Apple fait tourner des conteneurs Linux sur les Mac",
+     "links": [
+      {
+       "text": "conteneurs",
+       "title": "Containerization (computing)",
+       "url": "https://en.wikipedia.org/wiki/Containerization_(computing)"
+      },
+      {
+       "text": "machines virtuelles",
+       "title": "Machine virtuelle",
+       "url": "https://fr.wikipedia.org/wiki/Machine_virtuelle"
+      },
+      {
+       "text": "Swift",
+       "title": "Swift (langage d'Apple)",
+       "url": "https://fr.wikipedia.org/wiki/Swift_(langage_d'Apple)"
+      },
+      {
+       "text": "Apple silicon",
+       "title": "Apple silicon",
+       "url": "https://fr.wikipedia.org/wiki/Apple_silicon"
+      },
+      {
+       "text": "format OCI",
+       "title": "Open Container Initiative",
+       "url": "https://fr.wikipedia.org/wiki/Open_Container_Initiative"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Apple publie « container », un outil open source qui crée et exécute des conteneurs Linux, des paquets de logiciels autonomes, sous forme de machines virtuelles légères sur les Mac. Il est écrit en Swift, le langage de programmation d'Apple, et optimisé pour Apple silicon, les processeurs maison des Mac.",
+      "L'outil lit et produit des images au format OCI, une norme commune pour empaqueter les conteneurs. Les utilisateurs peuvent récupérer des images depuis n'importe quel registre standard, publier les leurs et les exécuter dans d'autres programmes compatibles. Par exemple, une seule commande télécharge un petit système Linux appelé Alpine, le lance, affiche « hello » puis le supprime.",
+      "L'outil nécessite un Mac équipé d'Apple silicon et est conçu pour macOS 26 ou une version ultérieure. Les responsables du projet disent ne pas prendre en charge les versions plus anciennes de macOS.",
+      "Le projet est en cours de développement actif, selon sa page. Les fonctions signalées comme expérimentales, comme une commande « cluster » qui permet de lancer des groupes de conteneurs, peuvent changer sans garantie de compatibilité."
+     ],
+     "problems": [],
+     "source": "6f028ae73a25",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50999318",
+   "id": 50999318,
+   "image": "https://opengraph.githubassets.com/1/apple/container",
+   "score": 178,
+   "summary": {
+    "article_type": "release",
+    "headline": "Apple's open-source tool runs Linux containers on Macs",
+    "links": [
+     {
+      "text": "containers",
+      "title": "Containerization (computing)",
+      "url": "https://en.wikipedia.org/wiki/Containerization_(computing)"
+     },
+     {
+      "text": "virtual machines",
+      "title": "Virtual machine",
+      "url": "https://en.wikipedia.org/wiki/Virtual_machine"
+     },
+     {
+      "text": "Swift",
+      "title": "Swift (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Swift_(programming_language)"
+     },
+     {
+      "text": "Apple silicon",
+      "title": "Apple silicon",
+      "url": "https://en.wikipedia.org/wiki/Apple_silicon"
+     },
+     {
+      "text": "OCI format",
+      "title": "Open Container Initiative",
+      "url": "https://en.wikipedia.org/wiki/Open_Container_Initiative"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Apple publishes \"container\", an open-source tool that creates and runs Linux containers, self-contained packages of software, as lightweight virtual machines on Macs. It is written in Swift, Apple's programming language, and optimized for Apple silicon, the company's own Mac processors.",
+     "The tool reads and produces images in the OCI format, a shared standard for packaging containers. Users can pull images from any standard registry, push their own, and run them in other compatible programs. For example, one command downloads a small Linux system called Alpine, runs it, prints \"hello\" and deletes it.",
+     "The tool requires a Mac with Apple silicon and is designed for macOS 26 or later. The maintainers say they do not support older versions of macOS.",
+     "The project is under active development, according to its page. Features marked experimental, such as a \"cluster\" command for running groups of containers, may change without keeping compatibility."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797896562,
+   "title": "Apple Container (2025)",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/apple/container"
+  },
+  "50999499": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "yearoftherabbit",
+   "comments": 74,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run agents on factoring work reports that the model suddenly cited hidden safety instructions. They say the model later agreed its behavior had changed.",
+     "A commenter who says they work in fraud prevention says the model has been overly cautious since version 4.8. They gave up their personal subscription for that reason.",
+     "One commenter says a classified cryptography result from October, found with an internal model, is the likely reason for the block. This is a guess and no source is given."
+    ],
+    "comment_count": 74,
+    "comments_read": 55,
+    "disagreement": "Some commenters argue that blocking math is a fair safety step, since a cryptography weakness could be dangerous. Others reply that the safety reasons are thin, and the block reaches far past any real threat.",
+    "links": [],
+    "main_view": "Most commenters say the newest Claude model now refuses many math questions, especially in number theory and factoring, even when the work is basic. Several say older versions show the same block.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit faire tourner des agents sur des travaux de factorisation, rapporte que le modèle a soudain cité des consignes de sécurité cachées. Selon lui, le modèle a ensuite reconnu que son comportement avait changé.",
+      "Un commentateur, qui dit travailler dans la prévention de la fraude, affirme que le modèle se montre trop prudent depuis la version 4.8. Il a résilié son abonnement personnel pour cette raison.",
+      "Un commentateur estime qu'un résultat classifié en cryptographie, obtenu en octobre grâce à un modèle interne, explique probablement ce blocage. Il s'agit d'une supposition et aucune source n'est citée."
+     ],
+     "disagreement": "Certains commentateurs jugent que bloquer les mathématiques est une mesure de sécurité légitime, une faille en cryptographie pouvant être dangereuse. D'autres répondent que les raisons de sécurité invoquées sont minces et que le blocage va bien au-delà de toute menace réelle.",
+     "links": [],
+     "main_view": "La plupart des commentateurs affirment que le dernier modèle Claude refuse désormais de nombreuses questions de mathématiques, surtout en théorie des nombres et en factorisation, même pour des calculs simples. Plusieurs disent que les versions plus anciennes présentent le même blocage.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5b04ebffe02c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le modèle d'IA Opus 5.6 a refusé une question de géométrie arithmétique, selon un mathématicien",
+     "links": [
+      {
+       "text": "géométrie arithmétique",
+       "title": "Géométrie arithmétique",
+       "url": "https://fr.wikipedia.org/wiki/G%C3%A9om%C3%A9trie_arithm%C3%A9tique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le mathématicien Daniel Litt affirme que le modèle d'intelligence artificielle Opus 5.6 l'a basculé vers une version plus ancienne lorsqu'il l'a interrogé sur la géométrie arithmétique. Il s'en est plaint dans un message publié sur X le 21 décembre 2026.",
+      "La géométrie arithmétique est un domaine qui étudie des problèmes de nombres à l'aide de formes géométriques. Daniel Litt écrit avoir été « immédiatement rétrogradé vers 5.5 » après avoir posé sa question. Il juge la situation « complètement absurde ».",
+      "Le message ne précise pas pourquoi le modèle a transmis la question, ni si d'autres sujets mathématiques sont concernés. Le titre publié sur Hacker News affirme que le modèle bloque la recherche en théorie des nombres et en géométrie algébrique. Le message de Daniel Litt décrit une seule question."
+     ],
+     "problems": [
+      "Headline has 16 words (max 14)."
+     ],
+     "source": "25d44558b241",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50999499",
+   "id": 50999499,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/littmath/status/2135122318204526837",
+   "score": 350,
+   "summary": {
+    "article_type": "other",
+    "headline": "Mathematician says AI model Opus 5.6 refused arithmetic geometry question",
+    "links": [
+     {
+      "text": "Arithmetic geometry",
+      "title": "Arithmetic geometry",
+      "url": "https://en.wikipedia.org/wiki/Arithmetic_geometry"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Daniel Litt, a mathematician, says the AI model Opus 5.6 switched him to an older version when he asked about arithmetic geometry. He made the complaint in a post on X dated December 21, 2026.",
+     "Arithmetic geometry is a field that studies number problems using geometric shapes. Litt wrote that he was \"immediately bumped down to 5.5\" after asking his question, and called this \"absolutely absurd.\"",
+     "The post does not say why the model handed off the question, or whether other mathematics topics are affected. The Hacker News headline claims the model blocks research in number theory and algebraic geometry. Litt's post describes a single question."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797897540,
+   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://twitter.com/littmath/status/2135122318204526837"
+  },
+  "50999634": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "acossta",
+   "comments": 48,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work in game art says good topology and silhouettes matter more than generating a realistic human, and that the demo fails on these points.",
+     "A commenter says the author's comparison with a rival model is unfair, because that rival used image generation for its video."
+    ],
+    "comment_count": 48,
+    "comments_read": 33,
+    "disagreement": "One commenter says the model refuses adult game development work that other models handle without objection. Another says the model cannot handle serious algebra problems, so its strengths are narrower than the demos suggest.",
+    "links": [
+     {
+      "label": "Demo of a 3D bike ride through New York made with the model",
+      "url": "https://bikenyc.netlify.app/"
+     },
+     {
+      "label": "Video clip shared as an example of the model's video output",
+      "url": "https://x.com/edwinarbus/status/2135116148907888835"
+     }
+    ],
+    "main_view": "Most commenters focus on the new Claude model's creative demos, especially a 3D bike ride through New York and a video generation prompt. Many praise the output, though several say the demos are rough and far from game-ready.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler dans le graphisme de jeux vidéo, estime qu'une bonne topologie et de bonnes silhouettes comptent plus que la création d'un humain réaliste. Selon lui, la démonstration échoue sur ces points.",
+      "Un commentateur juge injuste la comparaison faite par l'auteur avec un modèle concurrent, car ce dernier a utilisé la génération d'images pour sa vidéo."
+     ],
+     "disagreement": "Un commentateur affirme que le modèle refuse de travailler sur des jeux pour adultes, alors que d'autres modèles le font sans objection. Un autre dit que le modèle ne sait pas résoudre de vrais problèmes d'algèbre. Selon lui, ses points forts sont donc plus limités que ne le laissent penser les démonstrations.",
+     "links": [
+      {
+       "label": "Démonstration d'une balade à vélo en 3D dans New York réalisée avec le modèle",
+       "url": "https://bikenyc.netlify.app/"
+      },
+      {
+       "label": "Extrait vidéo partagé comme exemple des vidéos produites par le modèle",
+       "url": "https://x.com/edwinarbus/status/2135116148907888835"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent aux démonstrations créatives du nouveau modèle Claude. Ils citent surtout une balade à vélo en 3D dans New York et une consigne de génération vidéo. Beaucoup saluent le résultat, mais plusieurs jugent ces démonstrations sommaires et loin d'être prêtes pour un jeu vidéo.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e7248c127579",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Anthropic lance ses modèles Claude 5.6 sur fond de polémique sur la recherche",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic a publié le 21 décembre deux nouveaux modèles d'intelligence artificielle, Claude Sonnet 5.6 et Claude Opus 5.6, selon un billet de blog du développeur Simon Willison. Ils coûtent le même prix que leurs prédécesseurs. Les abonnés bénéficient de limites d'utilisation doublées pendant les fêtes.",
+      "Selon Simon Willison, le lancement est éclipsé par une nouvelle règle d'Anthropic. Le cofondateur Sam McCandlish affirme que les futurs modèles Opus bloqueront la recherche sur le pré-entraînement des LLM, la première étape de l'entraînement des grands modèles de langage. Anthropic dit craindre que ses modèles aident des acteurs extérieurs à trouver des « multiplicateurs de calcul ». Il s'agit de méthodes permettant de construire des modèles plus puissants avec la même puissance de calcul. Pour Simon Willison, Anthropic semble surtout empêcher ses concurrents de rattraper leur retard. Une licence baptisée MITNC-1.0, qui exclut Anthropic, serait apparue dans 11 000 dépôts de code.",
+      "Lors de ses tests, Opus 5.6 a créé une animation qui transforme l'aéroport de San Francisco en robot marchant. Le modèle a aussi produit une vidéo volontairement kitsch. À un moment, il a converti du son en image pour vérifier les niveaux de volume. Sonnet 5.6 est désormais le modèle gratuit de l'application grand public d'Anthropic."
+     ],
+     "problems": [],
+     "source": "afd08fb94995",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50999634",
+   "id": 50999634,
+   "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+   "score": 270,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Anthropic releases Claude 5.6 models amid backlash over research limits",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic released two new AI models, Claude Sonnet 5.6 and Claude Opus 5.6, on December 21, according to a blog post by developer Simon Willison. They cost the same as their predecessors, and subscribers get doubled usage limits over the holidays.",
+     "Willison writes that the launch is overshadowed by a new Anthropic policy. Co-founder Sam McCandlish says future Opus models will block research on LLM pretraining, the first training stage of large language models. Anthropic says it fears models helping outsiders find \"compute multipliers\", methods for building stronger models with the same computing power. Willison argues it looks like Anthropic keeping rivals from catching up. A license called MITNC-1.0, which excludes Anthropic, has reportedly appeared in 11,000 code repositories.",
+     "In his tests, Opus 5.6 built an animation turning San Francisco's airport into a walking robot. It also made a deliberately tacky video, at one point turning sound into an image to check volume levels. Sonnet 5.6 is now the free model in Anthropic's consumer app."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797898179,
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  },
+  "51000025": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "mesmertech",
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "The author says the model is derived from Paradee-8M, which was itself distilled from Kokoro-82M, and that the original credits must be kept.",
+     "A commenter who says they run a text-to-speech app built on Kokoro reports that the smaller model's pronunciation problems may come from the word-to-sound translation layer. That layer can be edited by hand.",
+     "The author says only the Heart voice has been shrunk to 0.7 MB. The other voices are still 3 to 5 MB and run around 200 times faster than real time."
+    ],
+    "comment_count": 22,
+    "comments_read": 20,
+    "disagreement": "One commenter says the model reads quoted dialogue flatly, unlike a human audiobook narrator, and that it cannot tell when a character is speaking. Another says it mispronounces a common word, saying \"mah-hines\" for \"machines\".",
+    "links": [
+     {
+      "label": "Model download and demo page on Hugging Face",
+      "url": "https://huggingface.co/mesmertech/mesm-tts"
+     },
+     {
+      "label": "Misaki, the word-to-sound translation tool used by Kokoro",
+      "url": "https://github.com/hexgrad/misaki"
+     },
+     {
+      "label": "The author's earlier post on this project",
+      "url": "https://news.ycombinator.com/item?id=50200372"
+     }
+    ],
+    "main_view": "Most commenters praise the small size and speed of the distilled text-to-speech model, a version of the open Kokoro voice model shrunk to about 0.7 MB. Several say the quality holds up well for its size, though the voice still struggles with some words and with reading dialogue with feeling.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "embed_url": "https://mesmer.tools/free-tools/tts-generator",
+   "fr": {
+    "discussion": {
+     "additions": [
+      "L'auteur indique que le modèle est dérivé de Paradee-8M, lui-même distillé à partir de Kokoro-82M, et que les mentions des auteurs d'origine doivent être conservées.",
+      "Un commentateur, qui dit gérer une application de synthèse vocale fondée sur Kokoro, estime que les problèmes de prononciation du petit modèle pourraient venir de la couche qui convertit les mots en sons. Cette couche peut être modifiée à la main.",
+      "Selon l'auteur, seule la voix Heart a été réduite à 0,7 Mo. Les autres voix pèsent encore de 3 à 5 Mo et fonctionnent environ 200 fois plus vite que le temps réel."
+     ],
+     "disagreement": "Un commentateur affirme que le modèle lit les dialogues entre guillemets de façon monocorde, contrairement à un narrateur humain de livre audio. Selon lui, il ne sait pas repérer le moment où un personnage parle. Un autre signale qu'il prononce mal un mot courant, disant « mah-hines » pour « machines ».",
+     "links": [
+      {
+       "label": "Page de téléchargement et de démonstration du modèle sur Hugging Face",
+       "url": "https://huggingface.co/mesmertech/mesm-tts"
+      },
+      {
+       "label": "Misaki, l'outil de conversion des mots en sons utilisé par Kokoro",
+       "url": "https://github.com/hexgrad/misaki"
+      },
+      {
+       "label": "Le précédent message de l'auteur sur ce projet",
+       "url": "https://news.ycombinator.com/item?id=50200372"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent la petite taille et la rapidité de ce modèle de synthèse vocale distillé. Il s'agit d'une version du modèle de voix ouvert Kokoro, réduite à environ 0,7 Mo. Plusieurs estiment que la qualité reste bonne pour sa taille. La voix bute toutefois encore sur certains mots et peine à lire les dialogues avec expression.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "501ad67e43c9",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur réduit une voix de synthèse vocale pour navigateur sous 1 Mo",
+     "links": [
+      {
+       "text": "synthèse vocale",
+       "title": "Synthèse vocale",
+       "url": "https://fr.wikipedia.org/wiki/Synth%C3%A8se_vocale"
+      },
+      {
+       "text": "distillé",
+       "title": "Distillation des connaissances",
+       "url": "https://fr.wikipedia.org/wiki/Distillation_des_connaissances"
+      },
+      {
+       "text": "WebAssembly",
+       "title": "WebAssembly",
+       "url": "https://fr.wikipedia.org/wiki/WebAssembly"
+      },
+      {
+       "text": "quantification",
+       "title": "Quantification (signal)",
+       "url": "https://fr.wikipedia.org/wiki/Quantification_(signal)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur a publié un système de synthèse vocale qui fonctionne entièrement dans un navigateur web. Sa plus petite voix et son moteur tiennent en 0,74 Mo, selon une page du projet sur mesmer.tools.",
+      "La voix, baptisée Heart, est une version allégée de Paradee-8M v1.1. Ce modèle est lui-même distillé, c'est-à-dire compressé en entraînant une copie plus petite, à partir du modèle Kokoro-82M. Selon le développeur, la nouvelle version produit la parole 1 326 fois plus vite que le temps réel sur un seul cœur de processeur d'ordinateur de bureau. C'est 73 fois plus vite que Paradee v1.1. Le son démarre en 1,3 milliseconde seulement.",
+      "Une grande partie du gain vient de pdn, un moteur sur mesure écrit en WebAssembly, un format qui permet d'exécuter du code rapide dans les navigateurs. Il pèse 217 ko, contre 21,6 Mo pour onnxruntime-web, l'outil standard. Le modèle stocke aussi ses poids sur 4 à 8 bits, une technique appelée quantification.",
+      "Selon la page, la qualité s'est maintenue lors de tests automatisés. Neuf autres voix, entraînées pour imiter Phonon-31m-en, fonctionnent à 80 fois le temps réel. Tous les modèles sont publiés sous licence Apache-2.0."
+     ],
+     "problems": [],
+     "source": "0d9eb67e847e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51000025",
+   "id": 51000025,
+   "score": 102,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer shrinks browser text-to-speech voice to under 1 MB",
+    "links": [
+     {
+      "text": "text-to-speech",
+      "title": "Speech synthesis",
+      "url": "https://en.wikipedia.org/wiki/Speech_synthesis"
+     },
+     {
+      "text": "distilled",
+      "title": "Knowledge distillation",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_distillation"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "quantisation",
+      "title": "Quantization (signal processing)",
+      "url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer has released a text-to-speech system that runs entirely in a web browser. Its smallest voice and engine fit in 0.74 MB, according to a project page on mesmer.tools.",
+     "The voice, called Heart, is a slimmed-down version of Paradee-8M v1.1, itself distilled, or compressed by training a smaller copy, from the Kokoro-82M model. The developer says the newest version generates speech 1,326 times faster than real time on one desktop processor core, 73 times faster than Paradee v1.1. Sound starts in as little as 1.3 milliseconds.",
+     "Much of the gain comes from pdn, a custom engine written in WebAssembly, a format for running fast code in browsers. It is 217 kB, against 21.6 MB for the standard onnxruntime-web. The model also stores weights at 4 to 8 bits, a technique called quantisation.",
+     "The page reports that quality held up in automated tests. Nine more voices, trained to imitate Phonon-31m-en, run at 80 times real time. All models are released under the Apache-2.0 licence."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797900533,
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://mesmer.tools/free-tools/tts-generator"
+  },
+  "51000756": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "tocariimaa",
+   "comments": 86,
+   "discussion": {
+    "additions": [
+     "A commenter says the Kimi K3.2 Flash weights are not yet public, though the company says they will be released in the coming weeks.",
+     "A commenter who says they have tested security tasks reports that most models do best with a minimal setup, the software wrapper around a model, mainly for cost and speed.",
+     "A commenter says Kimi and DeepSeek models often make path errors, such as writing to user folders that do not exist, and recommends sandboxing them."
+    ],
+    "comment_count": 86,
+    "comments_read": 47,
+    "disagreement": "One commenter argues the model's price is about three times DeepSeek's for only a small gain in benchmarks. Others reply that open labs release models to stay relevant, not out of generosity.",
+    "links": [
+     {
+      "label": "Blog post on Kimi Work, the company's workspace product",
+      "url": "https://www.eigent.ai/blog/kimi-work-moonshot-ai-workspace"
+     },
+     {
+      "label": "Leaderboard comparing agent software setups across models",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+     }
+    ],
+    "main_view": "Most commenters see Kimi K3.2 Flash as a small, cheaper model that trails DeepSeek on many measures. Several say its price is high for a flash model, and the known limitations list drew praise.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur indique que les poids de Kimi K3.2 Flash ne sont pas encore publics. L'entreprise affirme qu'ils seront publiés dans les prochaines semaines.",
+      "Un commentateur, qui dit avoir testé des tâches de sécurité, rapporte que la plupart des modèles donnent leurs meilleurs résultats avec une configuration minimale, c'est-à-dire le logiciel qui encadre un modèle. La raison tient surtout au coût et à la rapidité.",
+      "Un commentateur affirme que les modèles de Kimi et de DeepSeek commettent souvent des erreurs de chemin d'accès, comme écrire dans des dossiers d'utilisateur inexistants. Il recommande de les exécuter dans un environnement isolé."
+     ],
+     "disagreement": "Un commentateur affirme que le modèle coûte environ trois fois plus cher que DeepSeek pour un gain minime aux tests de performance. D'autres répondent que les laboratoires ouverts publient des modèles pour rester dans la course, non par générosité.",
+     "links": [
+      {
+       "label": "Article de blog sur Kimi Work, l'espace de travail de l'entreprise",
+       "url": "https://www.eigent.ai/blog/kimi-work-moonshot-ai-workspace"
+      },
+      {
+       "label": "Classement comparant les configurations logicielles d'agents selon les modèles",
+       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans Kimi K3.2 Flash un petit modèle moins cher, en retrait par rapport à DeepSeek sur de nombreux critères. Plusieurs jugent son prix élevé pour un modèle « flash ». La liste des limites connues a été saluée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e9f56f221f23",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Kimi lance K3.2 Flash, un modèle d'IA plus petit et moins cher",
+     "links": [
+      {
+       "text": "fenêtre de contexte",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "tokens",
+       "title": "Analyse lexicale",
+       "url": "https://fr.wikipedia.org/wiki/Analyse_lexicale"
+      },
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      },
+      {
+       "text": "poids du modèle",
+       "title": "Frequency Weighting (spectral analysis)",
+       "url": "https://en.wikipedia.org/wiki/Frequency_Weighting_(spectral_analysis)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Kimi a lancé K3.2 Flash, un modèle d'intelligence artificielle plus petit conçu pour la rapidité et un faible coût, selon l'entreprise. C'est le premier modèle « Flash » de la famille Kimi.",
+      "Le modèle accepte du texte, des images et de la vidéo. Sa fenêtre de contexte, la quantité de texte qu'il peut prendre en compte en une fois, atteint 1 million de tokens. Les tokens sont les petits fragments de texte que traitent les modèles d'IA. Selon Kimi, il obtient de bons résultats en programmation et en raisonnement. L'entreprise reconnaît toutefois que son modèle plus grand, K3.1 Pro, fait mieux sur les tâches plus difficiles.",
+      "Via l'API de Kimi, le modèle coûtera 0,30 dollar par million de tokens en entrée et 1,20 dollar par million de tokens en sortie. L'accès à l'API et les poids du modèle en accès libre, les paramètres entraînés qui permettent à d'autres de le faire fonctionner, suivront dans les prochaines semaines.",
+      "Kimi recense des défauts connus. Le modèle a tendance à trop expliquer, réfléchit trop à son niveau de raisonnement le plus élevé et explore parfois des fichiers hors du périmètre d'une tâche. Il a été adapté pour fonctionner sur des puces, dont l'Ascend 950DT de Huawei."
+     ],
+     "problems": [],
+     "source": "f52b6b8f2a81",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51000756",
+   "id": 51000756,
+   "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
+   "score": 371,
+   "summary": {
+    "article_type": "release",
+    "headline": "Kimi releases K3.2 Flash, a smaller and cheaper AI model",
+    "links": [
+     {
+      "text": "context window",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Tokens",
+      "title": "Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     },
+     {
+      "text": "model weights",
+      "title": "Frequency Weighting (spectral analysis)",
+      "url": "https://en.wikipedia.org/wiki/Frequency_Weighting_(spectral_analysis)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Kimi has released K3.2 Flash, a smaller artificial intelligence model built for speed and low cost, the company says. It is the first \"Flash\" model in the Kimi family.",
+     "The model can take in text, images and video, and has a context window, the amount of text it can consider at once, of 1 million tokens. Tokens are the small chunks of text that AI models process. Kimi says it performs well on coding and reasoning, but admits its larger K3.1 Pro model is stronger on harder tasks.",
+     "Through Kimi's API, the model will cost $0.30 per million input tokens and $1.20 per million output tokens. API access and the open model weights, the trained parameters that let others run it, will follow in the coming weeks.",
+     "Kimi lists known flaws. The model tends to over-explain, overthinks at its highest reasoning setting and sometimes explores files outside a task's scope. It has been adapted to run on chips including Huawei's Ascend 950DT."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797905443,
+   "title": "Kimi K3.2 Flash",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+  },
+  "51000839": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "0xbadcafebee",
+   "comments": 144,
+   "discussion": {
+    "additions": [
+     "One commenter who says they run a small website reports cutting its API bill by 80 percent after switching from Gemini to DeepSeek.",
+     "A commenter who says they work in mathematical optimization reports that new small teams have recently beaten the best known results from commercial software.",
+     "One commenter notes that DeepSeek has published many research papers on making AI models more efficient, which other labs have likely built on."
+    ],
+    "comment_count": 144,
+    "comments_read": 77,
+    "disagreement": "Several commenters say Anthropic's inference margins are not the problem, and that open models will not stop frontier labs from earning money. One says that costs will keep falling and that data centers will stay useful.",
+    "links": [
+     {
+      "label": "Federal Reserve data on US money supply, cited in a comment on inflation",
+      "url": "https://fred.stlouisfed.org/series/M2SL"
+     }
+    ],
+    "main_view": "Most commenters argue that Anthropic is pushing for rules that would block cheap Chinese and open-weight AI models. They say this protects its high prices, not public safety.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit gérer un petit site web, affirme avoir réduit sa facture d'API de 80 % en passant de Gemini à DeepSeek.",
+      "Un commentateur, qui dit travailler en optimisation mathématique, rapporte que de nouvelles petites équipes ont récemment battu les meilleurs résultats connus des logiciels commerciaux.",
+      "Un commentateur relève que DeepSeek a publié de nombreux articles de recherche sur l'efficacité des modèles d'IA, dont d'autres laboratoires se sont probablement inspirés."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que les marges d'Anthropic sur l'inférence ne posent pas problème. Ils ajoutent que les modèles ouverts n'empêcheront pas les laboratoires qui développent les modèles les plus avancés de gagner de l'argent. L'un d'eux affirme que les coûts continueront de baisser et que les centres de données resteront utiles.",
+     "links": [
+      {
+       "label": "Données de la Réserve fédérale sur la masse monétaire américaine, citées dans un commentaire sur l'inflation",
+       "url": "https://fred.stlouisfed.org/series/M2SL"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment qu'Anthropic réclame des règles qui écarteraient les modèles d'IA chinois bon marché et les modèles à poids ouverts. Selon eux, l'entreprise protège ainsi ses prix élevés, et non la sécurité du public.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "110e58df05f4",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Pour un blogueur, Anthropic soutient la régulation de l'IA face à des rivaux bon marché",
+     "links": [
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      },
+      {
+       "text": "Super PACs",
+       "title": "Super PAC",
+       "url": "https://en.wikipedia.org/wiki/Super_PAC"
+      },
+      {
+       "text": "modèles à poids ouverts",
+       "title": "Open-source artificial intelligence",
+       "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un auteur qui suit les coûts de l'intelligence artificielle affirme qu'Anthropic fait pression en faveur d'une régulation de l'IA. Selon lui, l'entreprise y est poussée par des concurrents moins chers, en particulier DeepSeek, qui cassent ses prix.",
+      "Selon l'auteur, le modèle v4.1 Flash 1214 de DeepSeek offre des performances proches de celles de Claude Sonnet 5.5, d'Anthropic, pour un coût bien inférieur. D'après ses estimations, DeepSeek revient de 33,7 à 56,5 fois moins cher par requête chez différents fournisseurs d'API, les services payants qui vendent l'accès aux modèles d'IA. Le billet indique aussi que les modèles de DeepSeek occupent 3 des 5 premières places du classement d'utilisation d'OpenRouter, un service qui oriente les requêtes vers de nombreux modèles.",
+      "L'auteur cite le soutien d'Anthropic à des lois permettant aux gouvernements de bloquer des sessions d'entraînement. Il évoque aussi son refus de signer une lettre défendant les modèles ouverts. Le billet mentionne des Super PACs, des groupes de dépenses politiques, financés par des entreprises d'IA. Il recense de nouvelles règles en Californie et dans l'État de New York.",
+      "L'auteur invite les lecteurs à utiliser des modèles à poids ouverts, dont les paramètres internes sont publiés pour que chacun puisse les faire tourner, et à appeler leurs élus."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "afa7ebc66059",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51000839",
+   "id": 51000839,
+   "score": 339,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger argues Anthropic backs AI regulation because rivals undercut its prices",
+    "links": [
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     },
+     {
+      "text": "Super PACs",
+      "title": "Super PAC",
+      "url": "https://en.wikipedia.org/wiki/Super_PAC"
+     },
+     {
+      "text": "open-weight models",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a writer who tracks AI costs argues that Anthropic is lobbying for AI regulation because cheaper rivals, especially DeepSeek, undercut its prices.",
+     "The author says DeepSeek's v4.1 Flash 1214 model performs roughly like Anthropic's Claude Sonnet 5.5 but costs far less. By the author's estimates, DeepSeek runs 33.7 to 56.5 times cheaper per request through various API providers, the paid services that sell access to AI models. The post also says DeepSeek models hold 3 of the top 5 spots in usage rankings on OpenRouter, a service that routes requests to many AI models.",
+     "The author cites Anthropic's support for laws letting governments block training runs and its refusal to sign a letter defending open models. The post also points to Super PACs, political spending groups, funded by AI firms. It lists new rules in California and New York.",
+     "The author urges readers to use open-weight models, whose internal settings are published for anyone to run, and to call their representatives."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797905896,
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+  },
+  "51000903": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "epsteingpt",
+   "comments": 25,
+   "discussion": {
+    "additions": [
+     "One commenter says family tree work with an AI model found links between their great grandfathers in German Denazification files, a task that could have taken months by hand.",
+     "A commenter who says they run chemistry and biology tasks on a regular subscription account reports almost no blocks now. They say the same model blocked many users more often earlier, and they suspect hidden judgments about users."
+    ],
+    "comment_count": 25,
+    "comments_read": 21,
+    "disagreement": "One commenter says the filters may be stopping genealogy records from being used to find or expose private people. Another replies that this reason is weak and that Anthropic has not given it.",
+    "links": [],
+    "main_view": "Most commenters say the new Anthropic safety filters block harmless work, including family tree research and invoice edits. Several say the blocks happen often and seem inconsistent from one user to the next.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur raconte que des recherches généalogiques menées avec un modèle d'IA ont révélé des liens entre leurs arrière-grands-pères dans des dossiers allemands de dénazification. Ce travail aurait pu prendre des mois à la main, selon lui.",
+      "Un commentateur, qui dit effectuer des tâches de chimie et de biologie avec un abonnement ordinaire, affirme ne subir presque plus aucun blocage. Selon lui, le même modèle bloquait auparavant plus souvent de nombreux utilisateurs. Il soupçonne une évaluation cachée des utilisateurs."
+     ],
+     "disagreement": "Un commentateur estime que les filtres empêchent peut-être l'utilisation d'archives généalogiques pour retrouver ou exposer des particuliers. Un autre lui répond que cet argument est faible et qu'Anthropic ne l'a pas avancé.",
+     "links": [],
+     "main_view": "La plupart des commentateurs affirment que les nouveaux filtres de sécurité d'Anthropic bloquent des travaux sans danger, comme des recherches généalogiques ou la modification de factures. Plusieurs disent que ces blocages sont fréquents et semblent varier d'un utilisateur à l'autre.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1f6314b3e2cd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51000903",
+   "id": 51000903,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 184,
+   "time": 1797906342,
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "topics": [
+    "ai"
+   ]
+  },
+  "51001491": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "kristopolous",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Un plugin redirige vers d'autres modèles les requêtes de code refusées par une IA",
+     "links": [
+      {
+       "text": "expression régulière",
+       "title": "Expression régulière",
+       "url": "https://fr.wikipedia.org/wiki/Expression_r%C3%A9guli%C3%A8re"
+      },
+      {
+       "text": "licence MIT",
+       "title": "Licence MIT",
+       "url": "https://fr.wikipedia.org/wiki/Licence_MIT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un groupe de développeurs baptisé day50-dev a publié unrefuse, un plugin gratuit qui détecte quand un modèle d'IA refuse une requête et propose de la relancer sur un autre modèle. Il fonctionne avec trois assistants de programmation par IA : pi, opencode et Claude Code.",
+      "Le plugin utilise d'abord une expression régulière, un motif de recherche dans le texte, pour repérer les réponses qui ressemblent à des refus. Un modèle peu coûteux lit ensuite la réponse pour confirmer. L'utilisateur choisit un autre modèle, le refus est retiré de la conversation et la requête est relancée. Si ce modèle refuse aussi, le plugin passe au suivant et ne réessaie jamais un même modèle.",
+      "Comme Claude Code ne communique qu'avec Anthropic, le plugin y ajoute une commande qui envoie la requête à des services comme OpenRouter, DeepSeek ou OpenAI. L'autre modèle répond sans accès aux outils.",
+      "Un mode automatique change de modèle sans demander. Le projet prévient que les requêtes partent alors vers une autre entreprise. Selon lui, l'outil doit servir contre les refus excessifs, pas pour des contenus interdits par tous les fournisseurs. Il est publié sous licence MIT."
+     ],
+     "problems": [],
+     "source": "02857187fdf6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51001491",
+   "id": 51001491,
+   "image": "https://opengraph.githubassets.com/1/day50-dev/unrefuse",
+   "score": 26,
+   "summary": {
+    "article_type": "release",
+    "headline": "Plugin reroutes refused AI coding requests to other models",
+    "links": [
+     {
+      "text": "regular expression",
+      "title": "Regular expression",
+      "url": "https://en.wikipedia.org/wiki/Regular_expression"
+     },
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer group called day50-dev has released unrefuse, a free plugin that detects when an AI model refuses a request and offers to rerun it on a different model. It works with three AI coding assistants: pi, opencode and Claude Code.",
+     "The plugin first uses a regular expression, a text-matching pattern, to flag replies that look like refusals. A cheap model then reads the reply to confirm. The user picks another model, the refusal is removed from the conversation, and the request runs again. If that model also refuses, the plugin moves to the next one and never retries a model.",
+     "Because Claude Code only talks to Anthropic, the plugin adds a command there that sends the request to services such as OpenRouter, DeepSeek or OpenAI. The other model answers without access to tools.",
+     "An automatic mode switches models without asking. The project warns that requests go to another company and should be used for over-refusals, not for content every provider bans. It is released under the MIT License."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797910765,
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/day50-dev/unrefuse"
+  },
+  "51001954": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "jasonjmcghee",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur présente une méthode rapide pour éclairer des scènes en 2D",
+     "links": [
+      {
+       "text": "illumination globale",
+       "title": "Illumination globale",
+       "url": "https://fr.wikipedia.org/wiki/Illumination_globale"
+      },
+      {
+       "text": "WebGPU",
+       "title": "WebGPU",
+       "url": "https://en.wikipedia.org/wiki/WebGPU"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Jason présente Radiance Sweeping, une nouvelle technique qu'il a conçue pour l'illumination globale en 2D. Celle-ci simule la façon dont la lumière se propage et rebondit dans une scène.",
+      "La méthode fonctionne comme un balayage de l'image. Chaque pixel reçoit la lumière venue de son voisin dans la colonne précédente, y ajoute la lumière qu'il émet et transmet le résultat. Le travail déjà fait est ainsi réutilisé, au lieu de tracer chaque rayon séparément. Regarder vers la gauche depuis 100 pixels demande 100 étapes au lieu de 5 050, écrit-il. L'image est balayée selon huit angles, chacun divisé en plusieurs directions, puis les résultats sont moyennés.",
+      "Selon l'auteur, la méthode demande la même quantité de calcul quel que soit le contenu de la scène, et n'a besoin d'aucune image précédente. Il fait état de temps inférieurs à 6 millisecondes en 3840 x 2160 sur une carte graphique Nvidia 3080 Ti. Avec la couleur, à un tiers de la résolution, ils descendent sous les 3 millisecondes.",
+      "Il a écrit la démonstration avec WebGPU, une interface de navigateur pour le matériel graphique, et s'est inspiré de Radiance Cascades, une technique d'éclairage antérieure. Il prévoit un prochain billet consacré aux optimisations."
+     ],
+     "problems": [],
+     "source": "ea545c912439",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51001954",
+   "id": 51001954,
+   "image": "https://jason.today/img/radiance-sweeping-og.png?v=white-pinhole",
+   "score": 9,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Developer describes a fast new method for lighting 2D scenes",
+    "links": [
+     {
+      "text": "global illumination",
+      "title": "Global illumination",
+      "url": "https://en.wikipedia.org/wiki/Global_illumination"
+     },
+     {
+      "text": "WebGPU",
+      "title": "WebGPU",
+      "url": "https://en.wikipedia.org/wiki/WebGPU"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Jason presents Radiance Sweeping, a new technique he built for 2D global illumination, which simulates how light spreads and bounces through a scene.",
+     "The method works like a sweep across an image. Each pixel takes the light arriving from its neighbor in the previous column, adds any light it emits, and passes the result on. This reuses work instead of tracing each ray separately. Looking left from 100 pixels takes 100 steps instead of 5,050, he writes. The image is swept from eight angles, each split into several directions, and the results are averaged.",
+     "The author says the method does the same amount of work whatever the scene contains and needs no earlier frames. He reports times under 6 milliseconds at 3840 x 2160 on an Nvidia 3080 Ti graphics card, and under 3 milliseconds with color at one-third resolution.",
+     "He wrote the demo with WebGPU, a browser interface for graphics hardware, and drew on Radiance Cascades, an earlier lighting technique. He plans a follow-up post on optimizations."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797915189,
+   "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+   "topics": [
+    "programming",
+    "science"
+   ],
+   "url": "https://jason.today/radiance-sweeping-post"
+  }
+ }
+}
