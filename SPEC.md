@@ -336,6 +336,14 @@ So the clock moved to Railway and the work stayed on GitHub. A Railway cron serv
 
 Moving the whole site to Railway was considered and set aside. It would need a paid always-on web service, a volume or git pushes for `state.json` and the archive, and a new address, for no gain in reliability over a clock that only presses GitHub's button. GitHub's own cron lines stay as a backup.
 
+## 16. One feed (v0.11)
+
+Decided on 22 December 2026: no more tabs. The site is one feed that mixes the Hacker News front page, the latest Wikipedia most-read list (English or French, by edition) and the seven daily finds.
+
+Mixing. `mix()` in `render.py` keeps each source's own order and spreads it evenly over the feed: item i of a list of n sits at (i + offset) / n, with offsets 0 for Hacker News, 0.5 for Wikipedia and 0.8 for the daily finds. With 30 stories, 10 articles and 7 finds the feed opens with two stories, then a Wikipedia article, two stories, a daily find, and so on to the end. While stories remain, two items that aren't stories never follow each other. Each card has a coloured line saying where it comes from ("Hacker News · No. 3", "Most read on Wikipedia · No. 2", "Artwork of the day"). The topic buttons still filter the stories; choosing one hides the other cards.
+
+Past days. `archive/YYYY-MM-DD.html` is the same feed for that day: every story seen on the front page that day, the Wikipedia list published that day (the one for the day before) and that day's finds. `archive/index.html` lists the days. The old `wikipedia/index.html` and `today/index.html` addresses forward to the feed. The RSS feed still carries the Hacker News summaries only.
+
 ## Appendix: sample output
 
 Written by hand to show the target style, using a real 2014 event.

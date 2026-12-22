@@ -16,8 +16,12 @@ STRINGS = {
     "en": {
         "lang": "en",
         "tagline": "Tech and world news, explained in plain English.",
-        "tab_hn": "Hacker News", "tab_wiki": "Wikipedia", "tab_about": "About",
-        "sections": "Sections",
+        "feed_title": "newshacker: tech and world news, explained in plain English",
+        "feed_description": "The Hacker News front page, Wikipedia's most-read articles and a few daily finds, "
+                            "summarized in plain English.",
+        "feed_empty": "Nothing here yet. The next update fills this page.",
+        "day_title": "newshacker: {day}", "days_title": "newshacker: past days",
+        "hn_kicker": "Hacker News · No. {n}", "wiki_kicker": "Most read on Wikipedia · No. {n}",
         "updated": "Updated",
         "switch_label": "Lire en français", "switch_short": "FR", "switch_lang": "fr",
         "how": "How this works",
@@ -36,10 +40,8 @@ STRINGS = {
         "topics": {"ai": "AI", "programming": "Programming", "security": "Security", "science": "Science",
                    "hardware": "Hardware", "business": "Business", "policy": "Policy & law", "culture": "Culture"},
         "all_topics": "All", "filter_label": "Filter by topic",
-        "hn_day_title": "newshacker: Hacker News, {day}",
-        "hn_days_title": "newshacker: Hacker News, past days",
-        "all_days": "All days", "past_days": "Past 7 days", "front_now": "Front page now",
-        "stories": "stories", "no_days": "No past days yet.", "other_days": "Other days",
+        "all_days": "All days", "past_days": "Past 7 days", "front_now": "Back to the latest",
+        "stories": "items", "item": "item", "no_days": "No past days yet.", "other_days": "Other days",
         "new": "New", "points": "points", "comments_on_hn": "{n} comments on HN",
         "original_title": "Original title: “{title}”", "read_more": "Read more",
         "partial": "Summary of the first part of a long article.",
@@ -55,22 +57,13 @@ STRINGS = {
         "archive_note": "Read from the <a href=\"{url}\">Internet Archive's copy</a> of the page.",
         "ago_min": "{n} min ago", "ago_h": "{n} h ago", "ago_d": "{n} days ago",
         # Wikipedia
-        "wiki_title": "newshacker: Wikipedia's most read",
-        "wiki_description": "Why people read these Wikipedia articles yesterday, explained in plain English.",
         "views": "views", "likely": "Likely reason", "unclear": "No clear reason", "sources": "Sources",
         "no_explanation": "No explanation", "coming": "Explanation coming in the next update.",
-        "not_ready": "The list for the latest day isn't ready yet. Wikipedia publishes it a few hours "
-                     "after midnight UTC.",
         "fold_summary": "{label}: {n} hidden",
         "spark_label": "Views per day over {days} days: {first} on the first day, {last} on the last, peak {peak}",
         "fold_note": "Hidden by default because these pages often fill half the list. "
                      "Listed by views, without an explanation.",
         # Today
-        "tab_today": "Today",
-        "today_title": "newshacker: today",
-        "today_description": "A space picture, a chart, a nature photo, an artwork, a front page from 100 years ago, "
-                             "a word and a chess puzzle, every day.",
-        "today_none": "Nothing here yet. The first update after midnight UTC fills this page.",
         "kicker": {"space": "Space picture of the day", "chart": "Chart of the day", "nature": "Nature photo of the day",
                    "art": "Artwork of the day", "history": "100 years ago today", "word": "Word of the day",
                    "chess": "Chess puzzle of the day"},
@@ -83,7 +76,6 @@ STRINGS = {
         "public_domain": "public domain", "cc_by": "CC BY",
         "front_page_of": "Front page of {paper}, {day}",
         "story_unread": "The main story couldn't be read automatically from the scan. Open the page to read it.",
-        "untranslated_note": "",
         "white_to_move": "White to move", "black_to_move": "Black to move",
         "find_best": "Find the best move.", "rating": "Puzzle rating {n}",
         "last_move": "The opponent's last move is highlighted.",
@@ -95,8 +87,12 @@ STRINGS = {
     "fr": {
         "lang": "fr",
         "tagline": "L'actualité tech et du monde, expliquée simplement.",
-        "tab_hn": "Hacker News", "tab_wiki": "Wikipédia", "tab_about": "À propos",
-        "sections": "Rubriques",
+        "feed_title": "newshacker : l'actualité tech et du monde, expliquée simplement",
+        "feed_description": "La une de Hacker News, les articles les plus lus de Wikipédia et quelques "
+                            "trouvailles du jour, résumés en français.",
+        "feed_empty": "Rien pour l'instant. La prochaine mise à jour remplit cette page.",
+        "day_title": "newshacker : {day}", "days_title": "newshacker : jours précédents",
+        "hn_kicker": "Hacker News · n° {n}", "wiki_kicker": "Les plus lus de Wikipédia · n° {n}",
         "updated": "Mis à jour",
         "switch_label": "Read in English", "switch_short": "EN", "switch_lang": "en",
         "how": "Comment ça marche",
@@ -115,10 +111,8 @@ STRINGS = {
         "topics": {"ai": "IA", "programming": "Programmation", "security": "Sécurité", "science": "Sciences",
                    "hardware": "Matériel", "business": "Économie", "policy": "Droit et politique", "culture": "Culture"},
         "all_topics": "Tout", "filter_label": "Filtrer par sujet",
-        "hn_day_title": "newshacker : Hacker News, {day}",
-        "hn_days_title": "newshacker : Hacker News, jours précédents",
-        "all_days": "Tous les jours", "past_days": "7 derniers jours", "front_now": "La une maintenant",
-        "stories": "articles", "no_days": "Pas encore de jours précédents.", "other_days": "Autres jours",
+        "all_days": "Tous les jours", "past_days": "7 derniers jours", "front_now": "Retour au fil",
+        "stories": "éléments", "item": "élément", "no_days": "Pas encore de jours précédents.", "other_days": "Autres jours",
         "new": "Nouveau", "points": "points", "comments_on_hn": "{n} commentaires sur HN",
         "original_title": "Titre original : « {title} »", "read_more": "Lire la suite",
         "partial": "Résumé de la première partie d'un long article.",
@@ -134,22 +128,13 @@ STRINGS = {
         "archive_note": "Lu dans la <a href=\"{url}\">copie de l'Internet Archive</a>.",
         "ago_min": "il y a {n} min", "ago_h": "il y a {n} h", "ago_d": "il y a {n} jours",
         # Wikipedia
-        "wiki_title": "newshacker : les articles les plus lus de Wikipédia",
-        "wiki_description": "Pourquoi ces articles de Wikipédia en français ont été lus hier, expliqué simplement.",
         "views": "vues", "likely": "Raison probable", "unclear": "Pas de raison claire", "sources": "Sources",
         "no_explanation": "Pas d'explication", "coming": "Explication à la prochaine mise à jour.",
-        "not_ready": "La liste de la veille n'est pas encore prête. Wikipédia la publie quelques heures "
-                     "après minuit UTC.",
         "fold_summary": "{label} : {n} masqués",
         "spark_label": "Vues par jour sur {days} jours : {first} le premier jour, {last} le dernier, pic à {peak}",
         "fold_note": "Masqués par défaut, car ces pages occupent souvent la moitié de la liste. "
                      "Classés par vues, sans explication.",
         # Today
-        "tab_today": "Aujourd'hui",
-        "today_title": "newshacker : aujourd'hui",
-        "today_description": "Une image de l'espace, un graphique, une photo de nature, une œuvre, une une d'il y a "
-                             "cent ans, un mot anglais et un problème d'échecs, chaque jour.",
-        "today_none": "Rien pour l'instant. La première mise à jour après minuit UTC remplit cette page.",
         "kicker": {"space": "L'image de l'espace", "chart": "Le graphique du jour", "nature": "La photo nature du jour",
                    "art": "L'œuvre du jour", "history": "Il y a 100 ans", "word": "Le mot anglais du jour",
                    "chess": "Le problème d'échecs du jour"},
@@ -163,7 +148,6 @@ STRINGS = {
         "front_page_of": "{paper}, une du {day}",
         "story_unread": "L'article principal n'a pas pu être lu automatiquement sur la numérisation. Ouvrez la "
                         "page pour le lire.",
-        "untranslated_note": "Pas encore traduit : version anglaise en attendant la prochaine mise à jour.",
         "white_to_move": "Les Blancs jouent", "black_to_move": "Les Noirs jouent",
         "find_best": "Trouvez le meilleur coup.", "rating": "Difficulté {n}",
         "last_move": "Le dernier coup de l'adversaire est surligné.",

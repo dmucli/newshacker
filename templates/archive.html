@@ -8,7 +8,7 @@
 {% if days %}
 <ul class="days">
 {% for d in days %}
-  <li><a href="{{ d.day }}.html">{{ d.label }}</a> <span class="count">· {{ d.count }} {{ t.stories }}</span></li>
+  <li><a href="{{ d.day }}.html">{{ d.label }}</a> <span class="count">· {{ d.count }} {{ t.item if d.count == 1 else t.stories }}</span></li>
 {% endfor %}
 </ul>
 {% else %}

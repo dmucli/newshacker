@@ -290,7 +290,7 @@ def test_unreadable_front_page_and_failed_notes():
     app.run_today(internet(), Summarizer(FakeClaude([notes, {"items": []}]), Budget({})), data, now=NOW)
     history = data["today"][DAY]["sections"]["history"]
     assert history["note"]["found"] is False
-    page = render.Site(NOW).today_day(data["today"][DAY], None, None, "today/index.html")
+    page = render.Site(NOW).feed("index.html", [], None, data["today"][DAY])
     assert "be read automatically from the scan" in page
 
     # A refused call is tried once more on a later run, then left alone.
@@ -309,8 +309,9 @@ def test_artwork_picture_is_saved_on_the_site(tmp_path):
     saved = site / "today" / "media" / f"{DAY}-art.jpg"
     assert saved.read_bytes().startswith(b"\xff\xd8")
     render.write_site(data, now=NOW, site_dir=site, archive_dir=tmp_path / "archive")
-    assert f'src="../today/media/{DAY}-art.jpg"' in (site / "today" / "index.html").read_text()
-    assert f'src="../../today/media/{DAY}-art.jpg"' in (site / "fr" / "today" / "index.html").read_text()
+    assert f'src="today/media/{DAY}-art.jpg"' in (site / "index.html").read_text()
+    assert f'src="../today/media/{DAY}-art.jpg"' in (site / "fr" / "index.html").read_text()
+    assert f'src="../today/media/{DAY}-art.jpg"' in (site / "archive" / f"{DAY}.html").read_text()
 
 
 def test_artwork_falls_back_to_the_museum_address(tmp_path):
@@ -319,7 +320,7 @@ def test_artwork_falls_back_to_the_museum_address(tmp_path):
     app.run_today(internet(broken={"openaccess-cdn"}), app.DryRunSummarizer(), data, now=NOW, site_dir=site)
     assert not (site / "today" / "media").exists()
     render.write_site(data, now=NOW, site_dir=site, archive_dir=tmp_path / "archive")
-    assert 'src="https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg"' in (site / "today" / "index.html").read_text()
+    assert 'src="https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg"' in (site / "index.html").read_text()
 
 
 def test_todays_old_chicago_artwork_is_replaced_when_its_picture_is_refused(tmp_path):
@@ -370,33 +371,32 @@ def built(tmp_path, monkeypatch):
 
 def test_today_pages_in_both_languages(tmp_path, monkeypatch):
     site = built(tmp_path, monkeypatch)
-    page = (site / "today" / "index.html").read_text()
-    assert (site / "today" / f"{DAY}.html").exists() and (site / "fr" / "today" / "index.html").exists()
+    page = (site / "index.html").read_text()
+    assert (site / "archive" / f"{DAY}.html").exists()
     for kicker in ("Space picture of the day", "Chart of the day", "Nature photo of the day", "Artwork of the day",
                    "100 years ago today", "Word of the day", "Chess puzzle of the day"):
         assert kicker in page
     assert page.index("Space picture") < page.index("Chart of the day") < page.index("Chess puzzle")
-    assert 'href="../today/index.html" class="current"' in page
     assert "<i>Pantera pardus</i>" in page and "Photographed in Kruger" in page
     assert "Senate passed the tax bill" in page and "Front page of Evening star" in page
     assert 'class="board"' in page and "Qf3xf7" in page and "White to move" in page
     assert "petrichor" in page and "The distinctive scent of rain" in page
     assert 'referrerpolicy="no-referrer"' in page
 
-    fr = (site / "fr" / "today" / "index.html").read_text()
+    fr = (site / "fr" / "index.html").read_text()
     assert "Un dimanche à la Grande Jatte" in fr and ">Léopard<" in fr
     assert "Le mot anglais du jour" in fr and "Les Blancs jouent" in fr and ">nom<" in fr
     assert "Pas encore traduit" in fr   # most texts had no French in this test
-    assert 'href="../../today/index.html"' in fr or 'href="../today/index.html"' in fr
+    assert 'data-track="td-' + DAY + '-art"' in page
 
-    front = (site / "index.html").read_text()
-    assert 'href="today/index.html">Today</a>' in front
+    # The old tab's address sends readers to the feed.
+    assert 'url=../index.html' in (site / "today" / "index.html").read_text()
 
 
 def test_empty_today_page(tmp_path):
     site = tmp_path / "site"
     render.write_site({"stories": {}, "front_page": []}, now=NOW, site_dir=site, archive_dir=tmp_path / "archive")
-    assert "Nothing here yet" in (site / "today" / "index.html").read_text()
+    assert "Nothing here yet" in (site / "index.html").read_text()
 
 
 def test_dry_run_today():

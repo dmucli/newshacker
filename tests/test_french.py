@@ -107,7 +107,11 @@ def test_french_wikipedia_list(monkeypatch):
 def test_french_pages(http, tmp_path):
     data = summarized(http)
     app.run_french(http, Summarizer(FakeClaude([FR_ARTICLE, FR_DISCUSSION]), Budget({})), data)
-    data["wikipedia_fr"] = {"2026-12-07": {"day": "2026-12-07", "articles": []}}
+    data["wikipedia_fr"] = {"2026-12-07": {"day": "2026-12-07", "articles": [
+        {"title": "Johnny Hallyday", "key": "Johnny_Hallyday", "views": 90_000,
+         "url": "https://fr.wikipedia.org/wiki/Johnny_Hallyday"}]}}
+    data["wikipedia"] = {"2026-12-07": {"day": "2026-12-07", "articles": [
+        {"title": "Jane Doe", "key": "Jane_Doe", "views": 800_000, "url": "https://en.wikipedia.org/wiki/Jane_Doe"}]}}
     now = datetime(2026, 12, 8, 10, tzinfo=timezone.utc).timestamp()
     render.write_site(data, now=now, site_dir=tmp_path / "site", archive_dir=tmp_path / "archive")
 
@@ -119,8 +123,9 @@ def test_french_pages(http, tmp_path):
     en = (tmp_path / "site" / "index.html").read_text()
     assert 'class="lang-switch" href="fr/index.html"' in en and FR_ARTICLE["headline"] not in en
 
-    wiki_fr = (tmp_path / "site" / "fr" / "wikipedia" / "2026-12-07.html").read_text()
-    assert "lundi 7 décembre 2026" in wiki_fr and 'href="../../wikipedia/index.html"' in wiki_fr
+    # Each edition mixes in its own Wikipedia's list.
+    assert "Johnny Hallyday" in fr and "Les plus lus de Wikipédia · n° 1" in fr and "90 k vues" in fr
+    assert "Jane Doe" in en and "Johnny Hallyday" not in en and "Jane Doe" not in fr
     assert "Comment les textes sont vérifiés" in (tmp_path / "site" / "fr" / "about.html").read_text()
 
 
