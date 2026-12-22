@@ -167,6 +167,144 @@
    ],
    "url": "https://andonlabs.com/evals/vending-bench-3"
   },
+  "50970088": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "bookofjoe",
+   "comments": 12,
+   "fr": {
+    "summary": {
+     "headline": "Un polisseur de sabres japonais dit laisser volontairement ses lames inachevées",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un entretien publié par Bespoke Discovery, le polisseur de sabres japonais Nagaoka dit éviter délibérément de parfaire les lames. Il veut ainsi qu'elles conservent davantage d'acier pour les générations futures.",
+      "Le polissage enlève du métal, explique-t-il, si bien que chaque polissage raccourcit la vie d'un sabre. Il présente son travail comme de la conservation de biens culturels, et non comme de l'affûtage. Il laisse un togishiro, une « marge de polissage » d'acier intact, pour celui qui polira la lame des siècles plus tard. Le nom des forgerons de sabres traverse le temps, relève-t-il, mais les polisseurs restent anonymes.",
+      "Nagaoka est venu au métier en dehors de l'apprentissage habituel. Collectionneur, il a dirigé des entreprises, dont un studio photo, et s'est formé en grande partie en interrogeant d'autres artisans. Il reproche au système traditionnel de garder les techniques secrètes et de faire attendre les apprentis pendant des années.",
+      "Il dit former ses apprentis rapidement et leur enseigner la gestion d'entreprise. Les nouvelles commandes de polissage attendent désormais trois ans dans son atelier. Selon son estimation, le Japon compte au plus 100 polisseurs de sabres."
+     ],
+     "problems": [],
+     "source": "493bf35ee26e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50970088",
+   "id": 50970088,
+   "image": "https://masters.bespoke-discovery.com/hubfs/InterviewArticles/Nagaoka-Japanese-Sword-Sharpener/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88/260512_togishi%20nagaoka8063.webp",
+   "score": 54,
+   "summary": {
+    "article_type": "other",
+    "headline": "Japanese sword polisher says he deliberately leaves blades unfinished",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an interview published by Bespoke Discovery, Japanese sword polisher Nagaoka says he deliberately avoids perfecting blades so that they keep more of their steel for future generations.",
+     "Polishing removes metal, he says, so each polish shortens a sword's life. He calls his work the conservation of cultural property, not sharpening. He leaves togishiro, a \"polishing allowance\" of unspent steel, for whoever polishes the blade centuries later. Swordsmiths' names survive, he notes, but polishers stay anonymous.",
+     "Nagaoka came to the craft from outside the usual apprenticeship. He was a collector and ran businesses, including a photo studio, and learned largely by asking other craftsmen. He criticizes the traditional system for keeping techniques secret and making apprentices wait years.",
+     "He says he trains apprentices quickly and teaches them business skills. New polishing orders at his workshop now wait three years. He estimates there are at most 100 sword polishers in Japan."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797713911,
+   "title": "The Sword Polisher Who Chooses Not to Finish",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish"
+  },
+  "50971442": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "rbanffy",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie une version Linux du gestionnaire de dialogues ISPF des mainframes IBM",
+     "links": [
+      {
+       "text": "z/OS",
+       "title": "Z/OS",
+       "url": "https://fr.wikipedia.org/wiki/Z%2FOS"
+      },
+      {
+       "text": "ISPF",
+       "title": "Interactive System Productivity Facility",
+       "url": "https://fr.wikipedia.org/wiki/Interactive_System_Productivity_Facility"
+      },
+      {
+       "text": "C++, un langage de programmation généraliste",
+       "title": "C++",
+       "url": "https://fr.wikipedia.org/wiki/C%2B%2B"
+      },
+      {
+       "text": "Open Object Rexx, un langage de script",
+       "title": "Object REXX",
+       "url": "https://en.wikipedia.org/wiki/Object_REXX"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur connu sur GitHub sous le nom de Daniel64 a publié lspf, une version Linux en logiciel libre de l'ISPF Dialogue Manager, issu de z/OS, le système d'exploitation des mainframes d'IBM. ISPF est une interface en mode texte, organisée en menus, qui sert à travailler sur les mainframes IBM.",
+      "Le projet est écrit en C++, un langage de programmation généraliste. Les programmes qui utilisent ses services peuvent être écrits en C++ ou en Open Object Rexx, un langage de script. Selon l'auteur, la plupart des services sont pris en charge. Il cite les tables, la personnalisation de fichiers, les champs défilants et une grande partie du langage de panneaux d'ISPF, qui sert à définir les écrans.",
+      "L'auteur dit que le projet est né d'un exercice pour apprendre le C++ et la programmation orientée objet. Il compte encore peu d'applications. On y trouve un explorateur de fichiers et un éditeur inspiré de l'éditeur PDF des mainframes, avec macros et coloration syntaxique. S'y ajoutent un outil de liste de fichiers, un utilitaire de comparaison et des utilitaires système, dont certains pour systemd.",
+      "Le logiciel propose aussi l'écran partagé, l'historique des commandes et une aide qui dépend de la position du curseur."
+     ],
+     "problems": [],
+     "source": "77bcb9d74ca7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50971442",
+   "id": 50971442,
+   "image": "https://opengraph.githubassets.com/1/daniel64/lspf",
+   "score": 11,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Linux copy of IBM mainframe's ISPF dialogue manager",
+    "links": [
+     {
+      "text": "z/OS",
+      "title": "Z/OS",
+      "url": "https://en.wikipedia.org/wiki/Z%2FOS"
+     },
+     {
+      "text": "ISPF",
+      "title": "ISPF",
+      "url": "https://en.wikipedia.org/wiki/ISPF"
+     },
+     {
+      "text": "C++, a general-purpose programming language",
+      "title": "C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+     },
+     {
+      "text": "Open Object Rexx, a scripting language",
+      "title": "Object REXX",
+      "url": "https://en.wikipedia.org/wiki/Object_REXX"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer known on GitHub as Daniel64 has published lspf, an open-source Linux version of the ISPF Dialogue Manager from IBM's z/OS mainframe operating system. ISPF is a menu-driven, text-screen interface used to work on IBM mainframes.",
+     "The project is written in C++, a general-purpose programming language. Programs that use its services can be written in C++ or in Open Object Rexx, a scripting language. The author says most services are supported, including tables, file tailoring, scrollable fields and a large part of ISPF's panel language for defining screens.",
+     "The author says the project began as an exercise in learning C++ and object-oriented programming. It has few applications so far. They include a file browser and an editor modeled on the mainframe PDF editor, with macros and syntax highlighting. There is also a file list tool, a compare utility and system utilities, including some for systemd.",
+     "Other features include split screen, command history and cursor-sensitive help."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797722753,
+   "title": "Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/daniel64/lspf"
+  },
   "50974172": {
    "article_status": "unavailable",
    "best_rank": 29,
@@ -234,6 +372,165 @@
     "programming"
    ],
    "url": "https://quanta.moonlabs.one/"
+  },
+  "50975459": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "ksec",
+   "comments": 56,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have used Ruby since 2015 praises its metaprogramming, which lets code change its own structure while it runs.",
+     "A commenter says the benchmark uses a small fake version of the Rails web framework in one file, to measure memory use across Ruby versions back to 1.8.7.",
+     "One commenter says studies comparing programming languages for AI coding find no clear gap between typed and untyped languages, and that Python often ranks near the top."
+    ],
+    "comment_count": 56,
+    "comments_read": 19,
+    "disagreement": "One commenter says the title insults readers, since newer versions that use more memory than their predecessors are common. Another replies that the article shows 4.1 is more memory efficient than all earlier versions, so the complaint misreads the piece.",
+    "links": [
+     {
+      "label": "Mini Rails clone used in the memory benchmark",
+      "url": "https://github.com/peterzhu2118/ruby-mem-benchmark/blob/main/bench/framework/minirails.rb"
+     },
+     {
+      "label": "Study on programming language token use with language models",
+      "url": "https://danluu.com/pl-tokens/"
+     },
+     {
+      "label": "Blog post by a developer who left Ruby over community changes",
+      "url": "https://po-ru.com/2026/10/18/why-im-no-longer-updating-this-repository"
+     }
+    ],
+    "main_view": "Most commenters welcome the memory gains in Ruby 4.1 but say they matter less than the language's feel and community. Several worry that AI coding tools and cheap cloud models are reshaping how Ruby is written and who uses it.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser Ruby depuis 2015, salue sa métaprogrammation, qui permet au code de modifier sa propre structure pendant son exécution.",
+      "Selon un commentateur, le test de performance s'appuie sur une petite imitation du framework web Rails tenant dans un seul fichier. Elle sert à mesurer la consommation de mémoire des versions de Ruby jusqu'à la 1.8.7.",
+      "Un commentateur affirme que les études comparant les langages de programmation pour le codage par IA ne montrent pas d'écart net entre langages typés et non typés. Python, ajoute-t-il, figure souvent parmi les mieux classés."
+     ],
+     "disagreement": "Un commentateur estime que le titre insulte les lecteurs, car il est courant que les nouvelles versions consomment plus de mémoire que les précédentes. Un autre lui répond que l'article montre que la version 4.1 est plus économe en mémoire que toutes les versions antérieures. Selon lui, la critique repose sur une mauvaise lecture du texte.",
+     "links": [
+      {
+       "label": "Mini-clone de Rails utilisé pour le test de mémoire",
+       "url": "https://github.com/peterzhu2118/ruby-mem-benchmark/blob/main/bench/framework/minirails.rb"
+      },
+      {
+       "label": "Étude sur la consommation de tokens des langages de programmation par les modèles de langage",
+       "url": "https://danluu.com/pl-tokens/"
+      },
+      {
+       "label": "Billet d'un développeur qui a quitté Ruby en raison des changements dans sa communauté",
+       "url": "https://po-ru.com/2026/10/18/why-im-no-longer-updating-this-repository"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent les gains de mémoire de Ruby 4.1. Ils jugent toutefois que ces progrès comptent moins que le style du langage et sa communauté. Plusieurs s'inquiètent de voir les outils de programmation par IA et les modèles bon marché dans le cloud transformer la façon d'écrire du Ruby et le profil de ses utilisateurs.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "ae73bcf2c031",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Ruby 4.1 consomme moins de mémoire que toutes les versions précédentes, disent ses développeurs",
+     "links": [
+      {
+       "text": "Ruby 4.1",
+       "title": "Ruby (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Ruby_(informatique)"
+      },
+      {
+       "text": "framework web Rails",
+       "title": "Ruby on Rails",
+       "url": "https://fr.wikipedia.org/wiki/Ruby_on_Rails"
+      },
+      {
+       "text": "ramasse-miettes",
+       "title": "Ramasse-miettes (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Ramasse-miettes_(informatique)"
+      },
+      {
+       "text": "tables de hachage",
+       "title": "Table de hachage",
+       "url": "https://fr.wikipedia.org/wiki/Table_de_hachage"
+      },
+      {
+       "text": "compilateurs JIT",
+       "title": "Compilation à la volée",
+       "url": "https://fr.wikipedia.org/wiki/Compilation_%C3%A0_la_vol%C3%A9e"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Ruby 4.1, la prochaine version de ce langage de programmation, consomme moins de mémoire que toutes les versions précédentes, selon un billet de blog de l'équipe Rails at Scale de Shopify. Les auteurs évoquent une pénurie de mémoire informatique. Liée à l'essor de l'IA, elle fait grimper les prix depuis fin 2025.",
+      "Sur railsbench, un test fondé sur le framework web Rails, la version 4.1.0-preview2 a utilisé 96 Mo, soit 18,4 Mo de moins que Ruby 4.0. La plus grande partie du gain, 13 Mo, vient de la réduction des séquences d'instructions, les objets internes qui représentent le code d'un programme.",
+      "Parmi les autres changements, le ramasse-miettes, qui libère la mémoire inutilisée, compte désormais 12 tailles d'emplacements mémoire au lieu de cinq. Les petites tables de hachage, des tableaux associant clés et valeurs, peuvent désormais occuper 64 octets au lieu de 160.",
+      "Une correction apportée aux compilateurs JIT, qui traduisent le code en instructions machine pendant son exécution, empêche un compteur de mettre à jour du code qui n'est jamais compilé. Selon les auteurs, cela permet d'économiser des centaines de mégaoctets par processus de travail sur les serveurs de Shopify."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "b24984fbfb44",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50975459",
+   "id": 50975459,
+   "image": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/31c8bff3058f0615265eb509a2375fda8bffb210.png",
+   "score": 113,
+   "summary": {
+    "article_type": "release",
+    "headline": "Ruby 4.1 uses less memory than any earlier version, developers say",
+    "links": [
+     {
+      "text": "Ruby 4.1",
+      "title": "Ruby (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)"
+     },
+     {
+      "text": "Rails web framework",
+      "title": "Ruby on Rails",
+      "url": "https://en.wikipedia.org/wiki/Ruby_on_Rails"
+     },
+     {
+      "text": "garbage collector",
+      "title": "Garbage collection (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)"
+     },
+     {
+      "text": "hashes",
+      "title": "Hash table",
+      "url": "https://en.wikipedia.org/wiki/Hash_table"
+     },
+     {
+      "text": "JIT compilers",
+      "title": "Just-in-time compilation",
+      "url": "https://en.wikipedia.org/wiki/Just-in-time_compilation"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Ruby 4.1, the next version of the programming language, uses less memory than any earlier release, according to a blog post from Shopify's Rails at Scale team. The authors cite a shortage of computer memory, driven by the AI boom, that has pushed up prices since late 2025.",
+     "On railsbench, a test based on the Rails web framework, the 4.1.0-preview2 release used 96MB, 18.4MB less than Ruby 4.0. Most of the saving, 13MB, came from shrinking instruction sequences, the internal objects that represent a program's code.",
+     "Other changes include 12 memory slot sizes in the garbage collector, which frees unused memory, instead of five. Small hashes, a kind of key-value table, can now take 64 bytes instead of 160.",
+     "A fix to JIT compilers, which turn code into machine instructions while it runs, stops a counter from updating code that is never compiled. The authors say this saves hundreds of megabytes per worker process on Shopify's servers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797763470,
+   "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
   },
   "50981693": {
    "article_status": "full",
@@ -403,9 +700,57 @@
    "article_status": "full",
    "best_rank": 9,
    "by": "janmo",
-   "comments": 8,
+   "comments": 52,
+   "discussion": {
+    "additions": [
+     "Commenters say Warsaw, Cyprus, Poland, Hungary and Slovenia are missing. Their exchanges have not yet published the required post-trade data. MiFID II, the EU markets law, has required this since 2018.",
+     "The maker says the full dataset is about 800 GB uncompressed and plans a daily file download, but gives no guarantee the service will last.",
+     "A commenter who says they work with paid market data says professional firms usually buy bond and derivative feeds. They say these feeds are costly. The commenter adds that this service may help them compare prices."
+    ],
+    "comment_count": 52,
+    "comments_read": 42,
+    "disagreement": "Some commenters argue a fifteen-minute delay makes the service weak, since other sources offer live data. One commenter asks where live data for all European instruments can be found without an API key, and the thread does not answer clearly.",
+    "links": [
+     {
+      "label": "Nasdaq page on MiFID II data for Nordic markets",
+      "url": "https://www.nasdaq.com/market-regulation/nordic/mifid-ii"
+     },
+     {
+      "label": "Euronext page on MiFID II compliant data pricing",
+      "url": "https://www.euronext.com/en/data/pricing-specs-agreements/mifid-ii-compliant-data"
+     }
+    ],
+    "main_view": "Most commenters welcome the free API and say the EU rule that forces exchanges to publish trade data makes it possible. Several note that the data is delayed by fifteen minutes and that historical coverage is limited.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "embed_url": "https://sparcero.com/apis/eu-uk-exchanges/",
    "fr": {
+    "discussion": {
+     "additions": [
+      "Selon des commentateurs, Varsovie, Chypre, la Pologne, la Hongrie et la Slovénie manquent à l'appel. Leurs Bourses n'ont pas encore publié les données post-négociation requises. MiFID II, la loi européenne sur les marchés financiers, l'exige depuis 2018.",
+      "Selon son créateur, l'ensemble des données pèse environ 800 Go non compressé. Il prévoit un téléchargement quotidien sous forme de fichier, mais ne garantit pas la pérennité du service.",
+      "Un commentateur, qui dit travailler avec des données de marché payantes, explique que les sociétés professionnelles achètent généralement des flux de données sur les obligations et les produits dérivés. Selon lui, ces flux coûtent cher. Il ajoute que ce service pourrait les aider à comparer les prix."
+     ],
+     "disagreement": "Certains commentateurs jugent le service faible en raison de ce retard de quinze minutes, car d'autres sources proposent des données en temps réel. Un commentateur demande où trouver des données en temps réel sur tous les instruments européens sans clé d'API. La discussion n'apporte pas de réponse claire.",
+     "links": [
+      {
+       "label": "Page de Nasdaq sur les données MiFID II pour les marchés nordiques",
+       "url": "https://www.nasdaq.com/market-regulation/nordic/mifid-ii"
+      },
+      {
+       "label": "Page d'Euronext sur la tarification des données conformes à MiFID II",
+       "url": "https://www.euronext.com/en/data/pricing-specs-agreements/mifid-ii-compliant-data"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent cette API gratuite. Selon eux, elle est rendue possible par la règle européenne qui oblige les Bourses à publier leurs données de transactions. Plusieurs relèvent que les données sont publiées avec quinze minutes de retard et que l'historique disponible est limité.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9d3fccbeddbb",
+     "unchecked": false
+    },
     "summary": {
      "headline": "Sparcero propose gratuitement les données boursières européennes publiées en vertu des règles de l'UE",
      "links": [
@@ -439,7 +784,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50987780",
    "id": 50987780,
-   "score": 66,
+   "score": 301,
    "summary": {
     "article_type": "release",
     "headline": "Sparcero offers free European stock trade data under EU rules",
@@ -478,6 +823,143 @@
     "business"
    ],
    "url": "https://sparcero.com/apis/eu-uk-exchanges/"
+  },
+  "50988579": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "chaosprint",
+   "comments": 38,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are a violinist calls the Bach Chaconne the peak of violin playing. They say the Bach solo works were largely ignored for over a century after they were written.",
+     "A commenter who says they know the piece well and have played it judges the simulation like a high school student with five or six years of lessons. They say the bow strokes sound like sawing.",
+     "A commenter notes that earlier physical models of violins date back to the 1970s. A composer, Paul Lansky, gave up computer music because he could not get the violin sound right."
+    ],
+    "comment_count": 38,
+    "comments_read": 36,
+    "disagreement": "Some commenters doubt the article's claim of no machine learning or signal processing, saying the phrasing and the physics-based input suggest a generative music model or ordinary signal processing. One commenter asks how the project avoids being called signal processing at all.",
+    "links": [
+     {
+      "label": "Recording of Bach Chaconne from Partita no. 2",
+      "url": "https://www.youtube.com/watch?v=NTu2Y3l8z3w"
+     },
+     {
+      "label": "Guide to violin techniques used in tango",
+      "url": "https://www.tangoviolin.com/techniques.html"
+     },
+     {
+      "label": "Instrument X, a commercial string instrument product",
+      "url": "https://store.dreamtonics.com/product/instrument-x"
+     }
+    ],
+    "main_view": "Most commenters praise the project as an impressive physical model of a violin, though many say the playback still sounds stiff, especially in fast bowing and phrasing. Several note that the simulation misses how a real bow and hair behave, such as separate up and down strokes.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui se présente comme violoniste qualifie la Chaconne de Bach de sommet du répertoire pour violon. Selon lui, les œuvres pour violon seul de Bach ont été largement ignorées pendant plus d'un siècle après leur composition.",
+      "Un commentateur qui dit bien connaître le morceau et l'avoir joué compare la simulation au niveau d'un lycéen ayant cinq ou six ans de cours. Selon lui, les coups d'archet donnent l'impression de scier.",
+      "Un commentateur rappelle que les premiers modèles physiques de violon remontent aux années 1970. Le compositeur Paul Lansky a abandonné la musique par ordinateur faute de parvenir à obtenir un son de violon satisfaisant."
+     ],
+     "disagreement": "Certains commentateurs mettent en doute l'affirmation de l'article selon laquelle le projet n'utilise ni apprentissage automatique ni traitement du signal. Selon eux, le phrasé et les données d'entrée fondées sur la physique évoquent un modèle génératif de musique ou un traitement du signal classique. Un commentateur demande comment le projet peut échapper à l'étiquette de traitement du signal.",
+     "links": [
+      {
+       "label": "Enregistrement de la Chaconne de Bach extraite de la Partita n° 2",
+       "url": "https://www.youtube.com/watch?v=NTu2Y3l8z3w"
+      },
+      {
+       "label": "Guide des techniques de violon utilisées dans le tango",
+       "url": "https://www.tangoviolin.com/techniques.html"
+      },
+      {
+       "label": "Instrument X, un produit commercial d'instrument à cordes",
+       "url": "https://store.dreamtonics.com/product/instrument-x"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le projet, un modèle physique de violon jugé réussi. Beaucoup estiment toutefois que le rendu sonore reste raide, surtout dans les coups d'archet rapides et le phrasé. Plusieurs relèvent que la simulation ne reproduit pas le comportement d'un archet réel et de sa mèche, par exemple la distinction entre tiré et poussé.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9bb39ebaf356",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur crée un violon jouable entièrement simulé par la physique",
+     "links": [
+      {
+       "text": "colophane",
+       "title": "Colophane",
+       "url": "https://fr.wikipedia.org/wiki/Colophane"
+      },
+      {
+       "text": "note du loup",
+       "title": "Wolf tone",
+       "url": "https://en.wikipedia.org/wiki/Wolf_tone"
+      },
+      {
+       "text": "Blender",
+       "title": "Blender",
+       "url": "https://fr.wikipedia.org/wiki/Blender"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur explique avoir construit un violon jouable qui produit du son uniquement à partir d'un modèle physique. Il n'utilise ni échantillons enregistrés, ni apprentissage automatique, ni traitement du signal.",
+      "Les cordes, le chevalet et la caisse sont réunis en un seul ensemble de résonances, que le programme calcule 96 000 fois par seconde. L'archet s'appuie sur des travaux publiés sur le frottement de la colophane, la résine collante qui fait vibrer les cordes. Le bout des doigts est modélisé par deux points de contact espacés de 8 mm. Selon l'auteur, le modèle a reproduit des effets comme la résonance par sympathie des cordes et l'amorce d'une note du loup, un son rauque et instable.",
+      "Un programme fondé sur des règles a appris à jouer de l'instrument. L'auteur a construit des versions alto, violoncelle et contrebasse, et a produit un concerto baroque sans aucun échantillon de cordes. Une vidéo en 3D, rendue avec Blender, un logiciel d'animation, montre des mains reconstituées à partir des données de doigts et d'archet de la simulation.",
+      "L'auteur reconnaît que le phrasé est faux par endroits et que l'animation des mains tourne à environ 0,15 fois le temps réel."
+     ],
+     "problems": [],
+     "source": "51c6ad9bb4c4",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50988579",
+   "id": 50988579,
+   "image": "https://substackcdn.com/image/fetch/$s_!G3G-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04f9e3fb-b1a0-441d-a4f4-90d26df91524_1920x1080.png",
+   "score": 177,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developer builds a playable violin simulated entirely from physics",
+    "links": [
+     {
+      "text": "rosin",
+      "title": "Rosin",
+      "url": "https://en.wikipedia.org/wiki/Rosin"
+     },
+     {
+      "text": "wolf note",
+      "title": "Wolf tone",
+      "url": "https://en.wikipedia.org/wiki/Wolf_tone"
+     },
+     {
+      "text": "Blender",
+      "title": "Blender (software)",
+      "url": "https://en.wikipedia.org/wiki/Blender_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a developer describes building a playable violin that makes sound purely from a physical model, with no recorded samples, machine learning or signal processing.",
+     "The strings, bridge and body are combined into one set of resonances, which the program calculates 96,000 times a second. The bow uses published research on rosin friction, the sticky resin that makes strings vibrate. Fingertips are modeled as two contact points 8mm apart. The author says the model reproduced effects such as strings ringing in sympathy and the start of a wolf note, a harsh unstable tone.",
+     "A rule-based program learned to play the instrument. The author built viola, cello and double-bass versions and produced a Baroque concerto with no string samples. A 3D video, rendered in Blender, animation software, shows hands derived from the simulation's finger and bow data.",
+     "The author says the phrasing is wrong in places and the hand animation runs at about 0.15 times real time."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797849180,
+   "title": "Simulated Violin",
+   "topics": [
+    "science",
+    "culture"
+   ],
+   "url": "https://www.virtu.is/p/simulated-violin"
   },
   "50990663": {
    "article_status": "full",
@@ -913,6 +1395,98 @@
     "ai"
    ],
    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/"
+  },
+  "50991524": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "petters",
+   "comments": 8,
+   "fr": {
+    "summary": {
+     "headline": "Un outil dans le navigateur élimine les quantificateurs pour résoudre des problèmes mathématiques",
+     "links": [
+      {
+       "text": "élimination des quantificateurs",
+       "title": "Élimination des quantificateurs",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89limination_des_quantificateurs"
+      },
+      {
+       "text": "ensemble de Mandelbrot",
+       "title": "Ensemble de Mandelbrot",
+       "url": "https://fr.wikipedia.org/wiki/Ensemble_de_Mandelbrot"
+      },
+      {
+       "text": "conjecture jacobienne",
+       "title": "Conjecture jacobienne",
+       "url": "https://fr.wikipedia.org/wiki/Conjecture_jacobienne"
+      },
+      {
+       "text": "WebAssembly",
+       "title": "WebAssembly",
+       "url": "https://fr.wikipedia.org/wiki/WebAssembly"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une page web publiée sur strandmark.net présente un moteur interactif d'élimination des quantificateurs. Il réécrit les formules contenant « il existe » et « pour tout » en formules équivalentes qui en sont dépourvues. Le moteur fonctionne localement dans le navigateur, et chaque exemple de la page peut être modifié et relancé.",
+      "La page précise qu'aucune méthode générale de ce type n'existe pour les nombres entiers. Pour les nombres réels, Alfred Tarski a démontré dans les années 1930 que les formules polynomiales peuvent toujours être réduites de cette façon.",
+      "Parmi les exemples figurent le calcul de dérivées à partir de leur définition et la cardioïde centrale de l'ensemble de Mandelbrot. On y trouve aussi l'algorithme de Strassen, qui multiplie des matrices en 7 multiplications, des équilibres de Nash et un Sudoku complet de 9×9. La page vérifie aussi un contre-exemple à la conjecture jacobienne, publié selon elle par Levent Alpöge en juillet 2026.",
+      "Le moteur n'accepte que des polynômes à exposants entiers et refuse les fonctions exp, log et sinus. Dans le pire des cas, la taille du résultat croît de façon doublement exponentielle avec l'alternance des quantificateurs. Les exemples aboutissent donc en quelques millisecondes ou pas du tout. Le moteur est écrit en C++ et compilé en WebAssembly, un format qui permet d'exécuter rapidement du code dans les navigateurs."
+     ],
+     "problems": [
+      "Summary has 218 words (max 215). Cut background first."
+     ],
+     "source": "ca65b543b7b9",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50991524",
+   "id": 50991524,
+   "score": 44,
+   "summary": {
+    "article_type": "other",
+    "headline": "Browser tool eliminates quantifiers to solve problems across mathematics",
+    "links": [
+     {
+      "text": "quantifier elimination",
+      "title": "Quantifier elimination",
+      "url": "https://en.wikipedia.org/wiki/Quantifier_elimination"
+     },
+     {
+      "text": "Mandelbrot set",
+      "title": "Mandelbrot set",
+      "url": "https://en.wikipedia.org/wiki/Mandelbrot_set"
+     },
+     {
+      "text": "Jacobian conjecture",
+      "title": "Jacobian conjecture",
+      "url": "https://en.wikipedia.org/wiki/Jacobian_conjecture"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A web page on strandmark.net presents an interactive engine for quantifier elimination, which rewrites formulas containing \"there exists\" and \"for all\" as equivalent formulas without them. The engine runs locally in the browser, and every example on the page can be edited and rerun.",
+     "The page notes that no such general method exists over the integers. Over the real numbers, Alfred Tarski proved in the 1930s that polynomial formulas can always be reduced this way.",
+     "Examples include deriving derivatives from their definition, the Mandelbrot set's central cardioid, Strassen's 7-multiplication matrix algorithm, Nash equilibria and a full 9×9 Sudoku. The page also verifies a counterexample to the Jacobian conjecture, which it says Levent Alpöge published in July 2026.",
+     "The engine accepts only polynomials with integer exponents and rejects exp, log and sine. Worst-case output grows doubly exponentially with alternating quantifiers, so examples finish in milliseconds or not at all. It is written in C++ and compiled to WebAssembly, a format for running fast code in browsers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797865130,
+   "title": "Quantifier Elimination",
+   "topics": [
+    "science",
+    "programming"
+   ],
+   "url": "https://www.strandmark.net/noquant.html"
   },
   "50992330": {
    "article_status": "full",
@@ -2214,7 +2788,7 @@
    "article_status": "unavailable",
    "best_rank": 1,
    "by": "ubutler",
-   "comments": 463,
+   "comments": 737,
    "discussion": {
     "additions": [
      "A commenter who says they work on tokenization research says most published tokenizer work has not beaten standard BPE, a common tokenizer method, which makes Anthropic's concern puzzling to them.",
@@ -2277,7 +2851,7 @@
    "id": 50999227,
    "image": "https://claude.ai/images/claude_ogimage.png",
    "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 1494,
+   "score": 2711,
    "time": 1797896060,
    "title": "\"I can't give you that tokenizer\"",
    "topics": [
@@ -2537,7 +3111,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "acossta",
-   "comments": 48,
+   "comments": 101,
    "discussion": {
     "additions": [
      "A commenter who says they work in game art says good topology and silhouettes matter more than generating a realistic human, and that the demo fails on these points.",
@@ -2608,7 +3182,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=50999634",
    "id": 50999634,
    "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
-   "score": 270,
+   "score": 686,
    "summary": {
     "article_type": "opinion",
     "headline": "Anthropic releases Claude 5.6 models amid backlash over research limits",
@@ -2787,7 +3361,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "tocariimaa",
-   "comments": 86,
+   "comments": 164,
    "discussion": {
     "additions": [
      "A commenter says the Kimi K3.2 Flash weights are not yet public, though the company says they will be released in the coming weeks.",
@@ -2876,7 +3450,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51000756",
    "id": 51000756,
    "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
-   "score": 371,
+   "score": 860,
    "summary": {
     "article_type": "release",
     "headline": "Kimi releases K3.2 Flash, a smaller and cheaper AI model",
@@ -2925,46 +3499,62 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "0xbadcafebee",
-   "comments": 144,
+   "comments": 556,
    "discussion": {
     "additions": [
-     "One commenter who says they run a small website reports cutting its API bill by 80 percent after switching from Gemini to DeepSeek.",
-     "A commenter who says they work in mathematical optimization reports that new small teams have recently beaten the best known results from commercial software.",
-     "One commenter notes that DeepSeek has published many research papers on making AI models more efficient, which other labs have likely built on."
+     "A commenter who says they cancelled a paid Claude plan and switched to DeepSeek reports better results on large coding tasks.",
+     "Another commenter says a DeepSeek API bill was about one-fiftieth of a rival model's cost for similar tasks, but that the rival was smarter on hard problems.",
+     "A commenter who says they work as an experimental physicist says AI helps their lab work but cannot do hands-on tasks."
     ],
-    "comment_count": 144,
-    "comments_read": 77,
-    "disagreement": "Several commenters say Anthropic's inference margins are not the problem, and that open models will not stop frontier labs from earning money. One says that costs will keep falling and that data centers will stay useful.",
+    "comment_count": 556,
+    "comments_read": 176,
+    "disagreement": "Several commenters argue that AI safety risks are real and that restricting fast-moving open models is a fair response. They say critics dismiss these risks too quickly.",
     "links": [
      {
-      "label": "Federal Reserve data on US money supply, cited in a comment on inflation",
-      "url": "https://fred.stlouisfed.org/series/M2SL"
+      "label": "Essay arguing AI safety concerns are not a corporate plot",
+      "url": "https://www.astralcodexten.com/p/ai-safety-is-not-a-corporate-plot"
+     },
+     {
+      "label": "OpenCode desktop app, a coding tool used with cheap models",
+      "url": "https://opencode.ai/desktop"
+     },
+     {
+      "label": "Report on US Treasury warning about Chinese AI models and cyberattacks",
+      "url": "https://cryptobriefing.com/bessent-chinese-ai-models-cyberattacks-distilled/"
      }
     ],
-    "main_view": "Most commenters argue that Anthropic is pushing for rules that would block cheap Chinese and open-weight AI models. They say this protects its high prices, not public safety.",
+    "main_view": "Most commenters think Anthropic wants rules that would shut out cheap open-weight models like DeepSeek, to protect its market position. Many say the low prices are the threat, not the price gap alone.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit gérer un petit site web, affirme avoir réduit sa facture d'API de 80 % en passant de Gemini à DeepSeek.",
-      "Un commentateur, qui dit travailler en optimisation mathématique, rapporte que de nouvelles petites équipes ont récemment battu les meilleurs résultats connus des logiciels commerciaux.",
-      "Un commentateur relève que DeepSeek a publié de nombreux articles de recherche sur l'efficacité des modèles d'IA, dont d'autres laboratoires se sont probablement inspirés."
+      "Un commentateur, qui dit avoir résilié un abonnement payant à Claude pour passer à DeepSeek, fait état de meilleurs résultats sur de grosses tâches de programmation.",
+      "Un autre affirme que sa facture d'API chez DeepSeek représentait environ un cinquantième du coût d'un modèle concurrent pour des tâches similaires. Il précise toutefois que le concurrent était plus performant sur les problèmes difficiles.",
+      "Un commentateur, qui se présente comme physicien expérimentateur, dit que l'IA l'aide dans son travail de laboratoire mais ne peut pas accomplir les tâches manuelles."
      ],
-     "disagreement": "Plusieurs commentateurs jugent que les marges d'Anthropic sur l'inférence ne posent pas problème. Ils ajoutent que les modèles ouverts n'empêcheront pas les laboratoires qui développent les modèles les plus avancés de gagner de l'argent. L'un d'eux affirme que les coûts continueront de baisser et que les centres de données resteront utiles.",
+     "disagreement": "Plusieurs commentateurs soutiennent que les risques liés à la sécurité de l'IA sont réels. Selon eux, restreindre des modèles ouverts qui progressent vite est une réponse justifiée. Ils reprochent aux critiques d'écarter ces risques trop vite.",
      "links": [
       {
-       "label": "Données de la Réserve fédérale sur la masse monétaire américaine, citées dans un commentaire sur l'inflation",
-       "url": "https://fred.stlouisfed.org/series/M2SL"
+       "label": "Essai soutenant que les inquiétudes sur la sécurité de l'IA ne relèvent pas d'un complot des entreprises",
+       "url": "https://www.astralcodexten.com/p/ai-safety-is-not-a-corporate-plot"
+      },
+      {
+       "label": "Application de bureau OpenCode, un outil de programmation utilisé avec des modèles bon marché",
+       "url": "https://opencode.ai/desktop"
+      },
+      {
+       "label": "Article sur une mise en garde du Trésor américain concernant les modèles d'IA chinois et les cyberattaques",
+       "url": "https://cryptobriefing.com/bessent-chinese-ai-models-cyberattacks-distilled/"
       }
      ],
-     "main_view": "La plupart des commentateurs estiment qu'Anthropic réclame des règles qui écarteraient les modèles d'IA chinois bon marché et les modèles à poids ouverts. Selon eux, l'entreprise protège ainsi ses prix élevés, et non la sécurité du public.",
+     "main_view": "La plupart des commentateurs estiment qu'Anthropic veut des règles qui écarteraient les modèles open-weight bon marché comme DeepSeek, afin de protéger sa position sur le marché. Beaucoup jugent que la menace vient des prix bas, et pas seulement de l'écart de prix.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "110e58df05f4",
+     "source": "fb0378415945",
      "unchecked": false
     },
     "summary": {
@@ -3002,7 +3592,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51000839",
    "id": 51000839,
-   "score": 339,
+   "score": 1103,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger argues Anthropic backs AI regulation because rivals undercut its prices",
@@ -3047,17 +3637,104 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "epsteingpt",
-   "comments": 25,
+   "comments": 121,
    "discussion": {
     "additions": [
-     "One commenter says family tree work with an AI model found links between their great grandfathers in German Denazification files, a task that could have taken months by hand.",
-     "A commenter who says they run chemistry and biology tasks on a regular subscription account reports almost no blocks now. They say the same model blocked many users more often earlier, and they suspect hidden judgments about users."
+     "A commenter who says they are a genealogist describes AI as useful for reading historical handwriting and comparing records written in several languages.",
+     "A commenter who says they used Claude for family research says the model listed some requests it would decline. Examples include building a profile of a living person's home address.",
+     "One commenter who says they have used a chemistry and biology model says its safeguards once blocked many ordinary tasks but later stopped blocking them for that user."
     ],
-    "comment_count": 25,
-    "comments_read": 21,
-    "disagreement": "One commenter says the filters may be stopping genealogy records from being used to find or expose private people. Another replies that this reason is weak and that Anthropic has not given it.",
-    "links": [],
-    "main_view": "Most commenters say the new Anthropic safety filters block harmless work, including family tree research and invoice edits. Several say the blocks happen often and seem inconsistent from one user to the next.",
+    "comment_count": 121,
+    "comments_read": 83,
+    "disagreement": "A few commenters say the limits are reasonable because genealogy records can be used for doxxing and stalking. One says people in some places treat such tools with caution for good reason.",
+    "links": [
+     {
+      "label": "A user's write-up of using AI for genealogy and hitting the block",
+      "url": "https://jonas.gustavsson.ax/how-i-accidentally-became-a-genealogist/"
+     },
+     {
+      "label": "Command-line tool for auditing family tree data in Gramps",
+      "url": "https://github.com/Loufe/grmps"
+     },
+     {
+      "label": "DeepSeek's tool for running its AI models through a wrapper program",
+      "url": "https://www.deepseek.com/en/harness/"
+     }
+    ],
+    "main_view": "Most commenters say Anthropic's safeguards on Opus 5.5 and 5.6 blocked routine family tree research, such as linking records and reading old handwriting. Many say the blocks were inconsistent and hit ordinary tasks as well as sensitive ones.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui se présente comme généalogiste juge l'IA utile pour déchiffrer des écritures manuscrites anciennes et comparer des archives rédigées en plusieurs langues.",
+      "Un commentateur qui dit avoir utilisé Claude pour des recherches familiales affirme que le modèle a énuméré certaines demandes qu'il refuserait. Parmi elles, établir un profil de l'adresse personnelle d'une personne vivante.",
+      "Un commentateur qui dit avoir utilisé un modèle spécialisé en chimie et en biologie affirme que ses garde-fous bloquaient autrefois de nombreuses tâches ordinaires. Selon lui, ils ont ensuite cessé de le faire pour son compte."
+     ],
+     "disagreement": "Quelques commentateurs jugent ces limites raisonnables, car les archives généalogiques peuvent servir au doxxing, la divulgation de données personnelles en ligne, et au harcèlement. L'un d'eux affirme que, dans certains pays, on se méfie de ces outils pour de bonnes raisons.",
+     "links": [
+      {
+       "label": "Le récit d'un utilisateur sur l'IA appliquée à la généalogie et le blocage rencontré",
+       "url": "https://jonas.gustavsson.ax/how-i-accidentally-became-a-genealogist/"
+      },
+      {
+       "label": "Un outil en ligne de commande pour vérifier les données d'arbres généalogiques dans Gramps",
+       "url": "https://github.com/Loufe/grmps"
+      },
+      {
+       "label": "L'outil de DeepSeek pour faire fonctionner ses modèles d'IA via un programme intermédiaire",
+       "url": "https://www.deepseek.com/en/harness/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs affirment que les garde-fous d'Anthropic sur Opus 5.5 et 5.6 ont bloqué des recherches généalogiques courantes, comme le rapprochement d'archives ou la lecture d'écritures anciennes. Beaucoup jugent ces blocages incohérents. Selon eux, ils ont touché des tâches ordinaires autant que des demandes sensibles.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b3f32c16876b",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51000903",
+   "id": 51000903,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 781,
+   "time": 1797906342,
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "topics": [
+    "ai"
+   ]
+  },
+  "51001011": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "jonathanmkeegan",
+   "comments": 93,
+   "discussion": {
+    "additions": [
+     "A commenter who says they grew up near Squaw Bay in Lake Huron says it was renamed Birdsong Bay recently. They say the old name referred to where Native women once washed clothes.",
+     "A commenter notes that the 2017 renaming of Negro Bill Canyon to Grandstaff Canyon honored a slave owner, since freed slaves often kept their owners' surnames.",
+     "A commenter from Brno, Czech Republic, lists how one street there changed names at least nine times, following the country's changing governments."
+    ],
+    "comment_count": 93,
+    "comments_read": 35,
+    "disagreement": "One commenter argues that the Gulf of Mexico name has not really changed outside the United States, so the renaming matters less than the map suggests. Another replies that federal databases and private map services now use the new name.",
+    "links": [
+     {
+      "label": "Interactive version of the map, easier to use on mobile",
+      "url": "https://apps.beautifulpublicdata.com/places-renamed/"
+     },
+     {
+      "label": "Wikipedia article on the word squaw and its history",
+      "url": "https://en.wikipedia.org/wiki/Squaw"
+     },
+     {
+      "label": "USGS official database entry for the Gulf of America name",
+      "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/558730"
+     }
+    ],
+    "main_view": "Most commenters treat the map as useful and well made, though several say it misses places they know. Many discussion threads turn to whether the author's self-censored slurs make sense, and to the history of specific renamed places.",
     "model": "claude-haiku-5-5",
     "passes": 1,
     "problems": [],
@@ -3066,27 +3743,94 @@
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur raconte que des recherches généalogiques menées avec un modèle d'IA ont révélé des liens entre leurs arrière-grands-pères dans des dossiers allemands de dénazification. Ce travail aurait pu prendre des mois à la main, selon lui.",
-      "Un commentateur, qui dit effectuer des tâches de chimie et de biologie avec un abonnement ordinaire, affirme ne subir presque plus aucun blocage. Selon lui, le même modèle bloquait auparavant plus souvent de nombreux utilisateurs. Il soupçonne une évaluation cachée des utilisateurs."
+      "Un commentateur, qui dit avoir grandi près de Squaw Bay, sur le lac Huron, affirme que la baie a récemment été rebaptisée Birdsong Bay. Selon lui, l'ancien nom désignait l'endroit où des femmes autochtones lavaient autrefois le linge.",
+      "Un commentateur relève que le changement de nom de Negro Bill Canyon en Grandstaff Canyon, en 2017, a rendu hommage à un propriétaire d'esclaves. Les esclaves affranchis gardaient souvent le nom de famille de leur maître, explique-t-il.",
+      "Un commentateur de Brno, en République tchèque, énumère les changements de nom d'une rue de la ville. Elle en a changé au moins neuf fois, au gré des régimes successifs du pays."
      ],
-     "disagreement": "Un commentateur estime que les filtres empêchent peut-être l'utilisation d'archives généalogiques pour retrouver ou exposer des particuliers. Un autre lui répond que cet argument est faible et qu'Anthropic ne l'a pas avancé.",
-     "links": [],
-     "main_view": "La plupart des commentateurs affirment que les nouveaux filtres de sécurité d'Anthropic bloquent des travaux sans danger, comme des recherches généalogiques ou la modification de factures. Plusieurs disent que ces blocages sont fréquents et semblent varier d'un utilisateur à l'autre.",
+     "disagreement": "Un commentateur estime que le nom du golfe du Mexique n'a pas vraiment changé hors des États-Unis. Selon lui, ce changement de nom compte donc moins que la carte ne le laisse penser. Un autre répond que les bases de données fédérales et les services de cartographie privés utilisent désormais le nouveau nom.",
+     "links": [
+      {
+       "label": "Version interactive de la carte, plus facile à utiliser sur mobile",
+       "url": "https://apps.beautifulpublicdata.com/places-renamed/"
+      },
+      {
+       "label": "Article de Wikipédia sur le mot « squaw » et son histoire",
+       "url": "https://en.wikipedia.org/wiki/Squaw"
+      },
+      {
+       "label": "Fiche de la base de données officielle de l'USGS pour le nom « golfe d'Amérique »",
+       "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/558730"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent la carte utile et bien faite. Plusieurs disent toutefois qu'elle oublie des lieux qu'ils connaissent. De nombreuses discussions portent sur la pertinence des insultes autocensurées par l'auteur, et sur l'histoire de certains lieux rebaptisés.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "1f6314b3e2cd",
+     "source": "7040be540973",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un journaliste de données cartographie 38 000 lieux américains qui ont changé de nom",
+     "links": [
+      {
+       "text": "Geographic Names Information System",
+       "title": "Geographic Names Information System",
+       "url": "https://fr.wikipedia.org/wiki/Geographic_Names_Information_System"
+      },
+      {
+       "text": "US Board on Geographic Names",
+       "title": "United States Board on Geographic Names",
+       "url": "https://fr.wikipedia.org/wiki/United_States_Board_on_Geographic_Names"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Jon Keegan, auteur de la newsletter Beautiful Public Data, a conçu une carte interactive d'environ 38 000 lieux américains qui ont porté d'autres noms. La carte recense aussi leurs 80 000 anciens noms.",
+      "Les données proviennent du Geographic Names Information System, une base fédérale de près d'un million de noms de lieux officiels tenue par l'US Geological Survey. Selon Jon Keegan, ces anciens noms incluent des graphies d'anciennes cartes et des usages locaux, et tous n'étaient pas officiels. Le lac Winnipesaukee, dans le New Hampshire, compte le plus de variantes, avec 165. Les archives contiennent aussi 249 entrées comportant le « N-word », une insulte raciste qui ne figure plus dans aucun nom officiel.",
+      "Les décisions reviennent à l'US Board on Geographic Names, mais le Congrès, le secrétaire à l'Intérieur ou le président peuvent aussi imposer des changements. En 2022, 643 noms contenant une insulte visant les femmes amérindiennes ont été modifiés. En février 2025, le secrétaire à l'Intérieur Doug Burgum a dissous le comité consultatif à l'origine de ce travail.",
+      "Jon Keegan recense aussi les décrets récents du président Trump. L'un d'eux redonne au Denali le nom de mont McKinley, un autre rebaptise Santiago Peak, en Californie, en John Wayne Peak."
+     ],
+     "problems": [],
+     "source": "35f9b4c120b9",
      "unchecked": false
     }
    },
-   "hn_url": "https://news.ycombinator.com/item?id=51000903",
-   "id": 51000903,
-   "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 184,
-   "time": 1797906342,
-   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "hn_url": "https://news.ycombinator.com/item?id=51001011",
+   "id": 51001011,
+   "image": "https://storage.ghost.io/c/7e/ed/7eed3692-c4ce-47fb-af77-6293d8e19002/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-1.36.40---PM.png",
+   "score": 79,
+   "summary": {
+    "article_type": "other",
+    "headline": "Data journalist maps 38,000 US places whose names have changed",
+    "links": [
+     {
+      "text": "Geographic Names Information System",
+      "title": "Geographic Names Information System",
+      "url": "https://en.wikipedia.org/wiki/Geographic_Names_Information_System"
+     },
+     {
+      "text": "US Board on Geographic Names",
+      "title": "United States Board on Geographic Names",
+      "url": "https://en.wikipedia.org/wiki/United_States_Board_on_Geographic_Names"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Jon Keegan, who writes the Beautiful Public Data newsletter, has built an interactive map of about 38,000 US places that have had other names. The map also lists their 80,000 former names.",
+     "The data comes from the Geographic Names Information System, a federal database of nearly a million official place names kept by the US Geological Survey. Keegan notes that the former names include old map spellings and local usage, and not all were official. New Hampshire's Lake Winnipesaukee has the most variants, at 165. The archive also holds 249 records containing the N-word, which no longer appears in any official name.",
+     "Decisions are made by the US Board on Geographic Names, though Congress, the Interior Secretary or the President can also order changes. In 2022, 643 names containing a slur against Native American women were changed. In February 2025, Interior Secretary Doug Burgum ended the advisory committee behind that work.",
+     "Keegan also lists recent orders by President Trump, including renaming Denali back to Mount McKinley and Santiago Peak in California to John Wayne Peak."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797907185,
+   "title": "A map of almost 40k places in the US that have been renamed",
    "topics": [
-    "ai"
-   ]
+    "culture"
+   ],
+   "url": "https://www.beautifulpublicdata.com/places-renamed/"
   },
   "51001491": {
    "article_status": "full",
@@ -3229,6 +3973,2050 @@
     "science"
    ],
    "url": "https://jason.today/radiance-sweeping-post"
+  },
+  "51002321": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "thelastgallon",
+   "comments": 55,
+   "discussion": {
+    "additions": [
+     "A commenter says the company plans to publish its animal findings in a peer-reviewed journal later this year. Another notes that the article lists no specific studies.",
+     "A commenter says a related osteoarthritis trial, NCT03072147, ended in 2022 without public results. Trial results that stay hidden often mean the treatment failed, the commenter says.",
+     "A commenter who says they had platelet-rich plasma injections, made from a patient's own blood, reports years of relief from back problems."
+    ],
+    "comment_count": 55,
+    "comments_read": 35,
+    "disagreement": "One commenter argues the drug is an old injectable, teriparatide, approved for osteoporosis, and says it is unlikely to work on cartilage. Another says cartilage repair often does little more than placebo for pain, so the approach may miss the real cause.",
+    "links": [
+     {
+      "label": "Personal tracker of osteoarthritis research, shared by a commenter",
+      "url": "https://osteoarthritis-watch.pages.dev/"
+     },
+     {
+      "label": "Journal article on the research group's recent TGF-beta3 work, per a commenter",
+      "url": "https://www.oarsijournal.com/article/S1063-4584(23)00534-4/fulltext"
+     }
+    ],
+    "main_view": "Most commenters doubt the osteoarthritis cure will reach patients soon. Many point out that the claims rest on animal studies and a company's press material, with no published data yet.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur indique que l'entreprise prévoit de publier cette année ses résultats chez l'animal dans une revue à comité de lecture. Un autre relève que l'article ne cite aucune étude précise.",
+      "Un commentateur signale qu'un essai clinique apparenté sur l'arthrose, NCT03072147, s'est achevé en 2022 sans résultats publics. Selon lui, des résultats d'essai qui restent cachés signifient souvent que le traitement a échoué.",
+      "Un commentateur, qui dit avoir reçu des injections de plasma riche en plaquettes, préparé à partir du sang du patient, fait état d'années de soulagement de ses problèmes de dos."
+     ],
+     "disagreement": "Un commentateur affirme que le médicament est un ancien produit injectable, le tériparatide, autorisé contre l'ostéoporose. Selon lui, il a peu de chances d'agir sur le cartilage. Un autre explique que la réparation du cartilage ne fait souvent guère mieux qu'un placebo contre la douleur. L'approche pourrait donc passer à côté de la vraie cause, selon lui.",
+     "links": [
+      {
+       "label": "Suivi personnel de la recherche sur l'arthrose, partagé par un commentateur",
+       "url": "https://osteoarthritis-watch.pages.dev/"
+      },
+      {
+       "label": "Article scientifique sur les récents travaux du groupe de recherche consacrés au TGF-bêta3, selon un commentateur",
+       "url": "https://www.oarsijournal.com/article/S1063-4584(23)00534-4/fulltext"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que ce traitement de l'arthrose arrive bientôt jusqu'aux patients. Beaucoup soulignent que les affirmations reposent sur des études animales et sur des documents de communication de l'entreprise. Aucune donnée n'a encore été publiée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "b7df52e67721",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Au Colorado, des injections inversent l'arthrose chez l'animal",
+     "links": [
+      {
+       "text": "L'arthrose",
+       "title": "Arthrose",
+       "url": "https://fr.wikipedia.org/wiki/Arthrose"
+      },
+      {
+       "text": "cellules progénitrices",
+       "title": "Progenitor cell",
+       "url": "https://en.wikipedia.org/wiki/Progenitor_cell"
+      },
+      {
+       "text": "ARPA-H",
+       "title": "Advanced Research Projects Agency for Health",
+       "url": "https://en.wikipedia.org/wiki/Advanced_Research_Projects_Agency_for_Health"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs de CU Boulder, de CU Anschutz et de Colorado State University disent avoir mis au point des injections. Lors d'études sur l'animal, elles ont permis à des articulations abîmées de se réparer d'elles-mêmes en quelques semaines.",
+      "L'arthrose dégrade le cartilage, le tissu qui amortit les os dans une articulation. Aujourd'hui, les patients ne peuvent que soigner la douleur ou remplacer l'articulation. L'équipe suit deux approches. La première détourne un médicament déjà autorisé par la Food and Drug Administration. Il est administré par des particules injectées qui le libèrent par vagues pendant des mois. La seconde est un mélange de protéines modifiées qui se fige sur place. Il attire les cellules progénitrices de l'organisme, capables de devenir un nouveau tissu, pour combler les trous.",
+      "Les articulations traitées des animaux ont retrouvé un état sain en quatre à huit semaines, selon la responsable de l'étude, Stephanie Bryant. Les résultats n'ont pas encore été publiés dans une revue à comité de lecture.",
+      "L'ARPA-H, l'agence fédérale de recherche en santé, a fait passer l'équipe à la deuxième phase d'un projet doté de 33,5 millions de dollars au maximum. L'équipe a créé une entreprise, Renovare Therapeutics. Selon Stephanie Bryant, des essais cliniques pourraient commencer d'ici 18 mois."
+     ],
+     "problems": [],
+     "source": "8a8c37958409",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51002321",
+   "id": 51002321,
+   "image": "https://www.colorado.edu/today/sites/default/files/2026-04/Osteoarthritis_Grant.CC_.098.jpg",
+   "score": 236,
+   "summary": {
+    "article_type": "release",
+    "headline": "Colorado team's joint injections reverse osteoarthritis in animal studies",
+    "links": [
+     {
+      "text": "Osteoarthritis",
+      "title": "Osteoarthritis",
+      "url": "https://en.wikipedia.org/wiki/Osteoarthritis"
+     },
+     {
+      "text": "progenitor cells",
+      "title": "Progenitor cell",
+      "url": "https://en.wikipedia.org/wiki/Progenitor_cell"
+     },
+     {
+      "text": "ARPA-H",
+      "title": "Advanced Research Projects Agency for Health",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Research_Projects_Agency_for_Health"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers from CU Boulder, CU Anschutz and Colorado State University say they have developed injections that made damaged joints repair themselves within weeks in animal studies.",
+     "Osteoarthritis causes cartilage, the tissue that cushions bones in a joint, to break down. Patients can now only treat the pain or replace the joint. The team uses two approaches. One repurposes a drug already approved by the Food and Drug Administration, delivered by injected particles that release it in bursts for months. The other is a mix of engineered proteins that sets in place and draws in the body's own progenitor cells, which can become new tissue, to fill holes.",
+     "Treated animal joints returned to a healthy state within four to eight weeks, according to lead investigator Stephanie Bryant. The findings have not yet been published in a peer-reviewed journal.",
+     "The federal health research agency ARPA-H has moved the team to the second phase of a project worth up to $33.5 million. The team has formed a company, Renovare Therapeutics, and Bryant says clinical trials could start in 18 months."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797918515,
+   "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks"
+  },
+  "51002442": {
+   "article_status": "unavailable",
+   "best_rank": 4,
+   "by": "hoodied",
+   "comments": 451,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are in Anthropic's verification program reports that a model found a new bug and wrote an exploit. A later model refused to explain the same bug.",
+     "One commenter says Anthropic's Defense Access now requires a government ID for continued use, based on an email they received."
+    ],
+    "comment_count": 451,
+    "comments_read": 220,
+    "disagreement": "A few commenters argue the refusals are reasonable because attackers can claim to own a target. One says Anthropic is right that offense and defense look alike to a model, so it cannot easily tell them apart.",
+    "links": [
+     {
+      "label": "Anthropic help page on built-in security review in Claude Code, which one commenter says works without Defense Access",
+      "url": "https://support.claude.com/en/articles/11932705-automated-security-reviews-in-claude-code"
+     },
+     {
+      "label": "Anthropic page listing security requirements for its cyber verification program",
+      "url": "https://support.claude.com/en/articles/17202708-cyber-verification-program-security-requirements"
+     },
+     {
+      "label": "CrowdStrike study on security flaws in code written by DeepSeek-R1",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-researchers-identify-hidden-vulnerabilities-ai-coded-software/"
+     }
+    ],
+    "main_view": "Most commenters say Claude refuses routine security work, such as auditing a person's own website, even for users who own the code. Many say the refusals hit defensive tasks hardest and that the rules are inconsistent.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit faire partie du programme de vérification d'Anthropic, rapporte qu'un modèle a découvert une nouvelle faille et rédigé un exploit, un programme qui en tire parti. Un modèle plus récent a refusé d'expliquer cette même faille.",
+      "Selon un commentateur, Defense Access, le service d'Anthropic, exige désormais une pièce d'identité officielle pour continuer à l'utiliser. Il s'appuie sur un courriel qu'il a reçu."
+     ],
+     "disagreement": "Quelques commentateurs jugent ces refus raisonnables, car un attaquant peut prétendre être propriétaire d'une cible. L'un d'eux estime qu'Anthropic a raison : pour un modèle, attaque et défense se ressemblent, et il peut difficilement les distinguer.",
+     "links": [
+      {
+       "label": "Page d'aide d'Anthropic sur la revue de sécurité intégrée à Claude Code, qui fonctionne sans Defense Access selon un commentateur",
+       "url": "https://support.claude.com/en/articles/11932705-automated-security-reviews-in-claude-code"
+      },
+      {
+       "label": "Page d'Anthropic listant les exigences de sécurité de son programme de vérification en cybersécurité",
+       "url": "https://support.claude.com/en/articles/17202708-cyber-verification-program-security-requirements"
+      },
+      {
+       "label": "Étude de CrowdStrike sur les failles de sécurité du code écrit par DeepSeek-R1",
+       "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-researchers-identify-hidden-vulnerabilities-ai-coded-software/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs affirment que Claude refuse des tâches de sécurité courantes, comme l'audit de son propre site web, même quand l'utilisateur est propriétaire du code. Beaucoup disent que ces refus pénalisent surtout les tâches défensives et que les règles manquent de cohérence.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "78a0884894cf",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur dit que Claude a interrompu l'audit de sécurité de son propre site",
+     "links": [
+      {
+       "text": "XSS, ou cross-site scripting",
+       "title": "Cross-site scripting",
+       "url": "https://fr.wikipedia.org/wiki/Cross-site_scripting"
+      },
+      {
+       "text": "Claude",
+       "title": "Claude (modèle de langage)",
+       "url": "https://fr.wikipedia.org/wiki/Claude_(mod%C3%A8le_de_langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur qui signe Ian affirme que Claude, le chatbot d'intelligence artificielle conçu par Anthropic, a refusé de terminer un contrôle de sécurité de son propre site web. Il a fait part de sa plainte dans un message publié sur le site de discussion Comentr.",
+      "Selon le titre du message, Claude exigeait un « Defense Access » avant de mener à bien un audit portant sur le XSS, ou cross-site scripting. Cette faille permet à des attaquants d'injecter du code dans des pages web. Le message se compose surtout de captures d'écran de l'échange.",
+      "Dans ses réponses, Ian reconnaît que sa méthode a pu provoquer le refus. Il demande au modèle de prouver chaque bogue avec un code de test, puis de le corriger et de relancer le test. Il dit agir ainsi parce que les chatbots signalent souvent des bogues qu'ils ne peuvent pas démontrer.",
+      "Un autre utilisateur a avancé que Claude signale les points faibles d'un code si on ne lui demande pas d'écrire des scripts d'exploitation. Ian répond que le formulaire de demande d'accès décrit des employés travaillant pour des clients, alors qu'il travaille seul."
+     ],
+     "problems": [],
+     "source": "07550b2130ea",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51002442",
+   "id": 51002442,
+   "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
+   "score": 1465,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developer says Claude stopped a security audit of his own website",
+    "links": [
+     {
+      "text": "XSS, or cross-site scripting",
+      "title": "Cross-site scripting",
+      "url": "https://en.wikipedia.org/wiki/Cross-site_scripting"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer posting as Ian says Claude, the AI chatbot made by Anthropic, would not finish a security check of his own website. He shared the complaint in a forum post on the discussion site Comentr.",
+     "According to the post's title, Claude wanted \"Defense Access\" before completing an audit for XSS, or cross-site scripting, a flaw that lets attackers inject code into web pages. The post consists mainly of screenshots of the exchange.",
+     "In replies, Ian says his method may have caused the refusal. He asks the model to prove each bug with test code, then fix it and rerun the test. He says he does this because chatbots often claim bugs they cannot demonstrate.",
+     "Another user suggested Claude will point out weak spots in code if not asked to write exploit scripts. Ian says the access application describes staff doing work for customers, while he works alone."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797919514,
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+  },
+  "51002896": {
+   "article_status": "unavailable",
+   "best_rank": 12,
+   "by": "fnoef",
+   "comments": 420,
+   "discussion": {
+    "additions": [
+     "A commenter who says they spent about $5000 a month on Anthropic usage says a model from OpenAI cut their costs by roughly ten times for similar signal-processing work.",
+     "A commenter reports being banned from Gemini in Antigravity for using a third-party tool, then reinstated on appeal. Another says Google changed its terms so that a Gemini ban does not cover the whole Google account.",
+     "Several commenters say OpenAI and Google models still answer security and reverse-engineering questions that Claude refuses."
+    ],
+    "comment_count": 420,
+    "comments_read": 149,
+    "disagreement": "One commenter argues that cheap open-weight models are only lower-tier substitutes and cannot match frontier models like Claude. Another notes that the $200 flat subscription is hard to beat on cost, so cheaper per-token options may not save money.",
+    "links": [
+     {
+      "label": "Codex issue on how OpenAI keeps data from cloud sessions",
+      "url": "https://github.com/openai/codex/issues/42613"
+     },
+     {
+      "label": "Artificial Analysis benchmark measuring filler text in model replies",
+      "url": "https://artificialanalysis.ai/evaluations/aa-personalitybench/traits/slop"
+     },
+     {
+      "label": "Leaderboard comparing coding tool task success rates",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+     }
+    ],
+    "main_view": "Most commenters say they have moved to other tools, mainly Google's Antigravity with the Gemini Neon model, OpenAI's Codex, or open-weight models such as DeepSeek Flash served through third-party providers. Many say the switch was driven by cost, usage limits, or Anthropic's policy changes on third-party tools.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir dépensé environ 5 000 dollars par mois en utilisation d'Anthropic, affirme qu'un modèle d'OpenAI a divisé ses coûts par dix environ pour un travail similaire de traitement du signal.",
+      "Un commentateur raconte avoir été banni de Gemini dans Antigravity pour avoir utilisé un outil tiers, puis réintégré après un recours. Un autre affirme que Google a modifié ses conditions pour qu'un bannissement de Gemini ne s'étende pas à tout le compte Google.",
+      "Plusieurs commentateurs disent que les modèles d'OpenAI et de Google répondent encore aux questions de sécurité et de rétro-ingénierie que Claude refuse de traiter."
+     ],
+     "disagreement": "Un commentateur estime que les modèles à poids ouverts bon marché ne sont que des substituts de second rang. Selon lui, ils ne peuvent pas égaler les modèles les plus avancés comme Claude. Un autre note que l'abonnement forfaitaire à 200 dollars est difficile à battre sur le coût. Les options moins chères facturées au token ne permettraient donc pas forcément d'économiser.",
+     "links": [
+      {
+       "label": "Ticket Codex sur la conservation par OpenAI des données des sessions dans le cloud",
+       "url": "https://github.com/openai/codex/issues/42613"
+      },
+      {
+       "label": "Test d'Artificial Analysis mesurant le remplissage dans les réponses des modèles",
+       "url": "https://artificialanalysis.ai/evaluations/aa-personalitybench/traits/slop"
+      },
+      {
+       "label": "Classement comparant les taux de réussite des outils de programmation",
+       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+      }
+     ],
+     "main_view": "La plupart des commentateurs disent être passés à d'autres outils. Ils citent surtout Antigravity, de Google, avec le modèle Gemini Neon, Codex, d'OpenAI, ou des modèles à poids ouverts comme DeepSeek Flash, proposés par des fournisseurs tiers. Beaucoup disent avoir changé en raison du coût, des limites d'utilisation ou des changements de politique d'Anthropic sur les outils tiers.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "007074e93ae9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51002896",
+   "id": 51002896,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 952,
+   "time": 1797924088,
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "topics": [
+    "ai",
+    "programming"
+   ]
+  },
+  "51002970": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "y1zhou",
+   "comments": 19,
+   "fr": {
+    "summary": {
+     "headline": "Zotero 11 ajoute plusieurs fenêtres, une syntaxe de recherche et un chargement plus rapide",
+     "links": [
+      {
+       "text": "logiciel libre de gestion bibliographique",
+       "title": "Logiciel de gestion bibliographique",
+       "url": "https://fr.wikipedia.org/wiki/Logiciel_de_gestion_bibliographique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Zotero 11, nouvelle version de ce logiciel libre de gestion bibliographique, permet d'ouvrir plusieurs fenêtres principales et plusieurs onglets de bibliothèque, selon ses développeurs.",
+      "Zotero conserve les sources de recherche et met en forme citations et bibliographies. Les onglets peuvent désormais être déplacés d'une fenêtre à l'autre, épinglés et restaurés à la réouverture de l'application. Chaque fenêtre garde ses propres réglages de colonnes et de recherche.",
+      "La barre de recherche rapide accepte désormais des conditions saisies au clavier, comme « crispr by:smith after:2020 », et met en évidence chaque condition reconnue. Pour citer un document ouvert dans la liseuse, Zotero propose comme numéro de page la page affichée. Les citations peuvent aussi comporter des intervalles de dates, des dates approximatives et des dates avant notre ère.",
+      "Selon les tests des développeurs, une bibliothèque de 20 000 éléments s'affiche environ 30 % plus tôt après le lancement. Les bibliothèques de 50 000 éléments se chargent deux fois plus vite. La mémoire utilisée au démarrage baisse jusqu'à 30 %. Dans Word pour Mac, ajouter une citation à un long document prend environ une seconde, contre 15 à 30 secondes auparavant."
+     ],
+     "problems": [],
+     "source": "f8b3c69fc850",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51002970",
+   "id": 51002970,
+   "score": 170,
+   "summary": {
+    "article_type": "release",
+    "headline": "Zotero 11 adds multiple windows, search syntax and faster loading",
+    "links": [
+     {
+      "text": "reference manager",
+      "title": "Reference management software",
+      "url": "https://en.wikipedia.org/wiki/Reference_management_software"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Zotero 11, a new version of the free reference manager, lets users open several main windows and multiple library tabs, its developers say.",
+     "Zotero stores research sources and formats citations and bibliographies. Tabs can now be dragged between windows, pinned and restored when the app reopens. Each window keeps its own column and search settings.",
+     "The quick search bar now accepts typed search conditions, such as \"crispr by:smith after:2020\", and highlights each condition it recognizes. When citing a document open in the reader, Zotero suggests the page being viewed as the page number. Citations can also use date ranges, approximate dates and BCE dates.",
+     "According to the developers' tests, a library of 20,000 items appears about 30% sooner after launch, and 50,000-item libraries load twice as fast. Startup memory use falls by up to 30%. In Word for Mac, adding a citation to a long document takes about a second instead of 15 to 30 seconds."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797924778,
+   "title": "Zotero 11",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://www.zotero.org/blog/zotero-11/"
+  },
+  "51004044": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "pif",
+   "comments": 486,
+   "discussion": {
+    "additions": [
+     "Moderators point out that a page called second chance pool, at news.ycombinator.com/pool, already lists older or less tech-focused stories chosen by staff. One moderator says the team will look at how to surface more of these on the front page.",
+     "A commenter who says they built a filter that hides AI stories reports that it blocks about half of the current front page, and that false matches are common.",
+     "A commenter notes that Lobsters, a similar site, tried tagging AI posts and later dropped the tags because people disagreed on what counted as AI."
+    ],
+    "comment_count": 486,
+    "comments_read": 261,
+    "disagreement": "Several commenters argue that AI is the most consequential topic in tech, so filtering it out would hide news readers need. Others warn that a separate page would seem like the site is ignoring the subject, and that filters would split the community into different front pages.",
+    "links": [
+     {
+      "label": "unslop.news, a version of the front page with AI stories removed",
+      "url": "https://www.unslop.news/"
+     },
+     {
+      "label": "hcker.news, front page with AI stories excluded",
+      "url": "https://hcker.news/?view=frontpage&ai=exclude"
+     },
+     {
+      "label": "Second chance pool, staff-picked older stories on Hacker News",
+      "url": "https://news.ycombinator.com/pool"
+     }
+    ],
+    "main_view": "Most commenters say the Hacker News front page is dominated by AI stories right now, mostly about Anthropic, and they want a way to see fewer of them. Many others say the flood is temporary and that AI is a real, important topic the site should keep showing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Les modérateurs rappellent qu'une page baptisée « second chance pool », à l'adresse news.ycombinator.com/pool, recense déjà des articles plus anciens ou moins axés sur la technique, choisis par l'équipe. Un modérateur dit que l'équipe va étudier comment en faire remonter davantage en page d'accueil.",
+      "Un commentateur, qui dit avoir conçu un filtre masquant les articles sur l'IA, indique qu'il bloque environ la moitié de la page d'accueil actuelle. Les erreurs de détection sont fréquentes, selon lui.",
+      "Un commentateur note que Lobsters, un site similaire, a essayé d'étiqueter les publications sur l'IA. Il a ensuite abandonné ces étiquettes, faute d'accord sur ce qui relevait de l'IA."
+     ],
+     "disagreement": "Plusieurs commentateurs font valoir que l'IA est le sujet le plus lourd de conséquences dans la tech. La filtrer cacherait donc des informations utiles aux lecteurs. D'autres préviennent qu'une page à part donnerait l'impression que le site ignore le sujet. Des filtres diviseraient selon eux la communauté entre plusieurs pages d'accueil.",
+     "links": [
+      {
+       "label": "unslop.news, une version de la page d'accueil sans les articles sur l'IA",
+       "url": "https://www.unslop.news/"
+      },
+      {
+       "label": "hcker.news, page d'accueil excluant les articles sur l'IA",
+       "url": "https://hcker.news/?view=frontpage&ai=exclude"
+      },
+      {
+       "label": "Second chance pool, articles plus anciens choisis par l'équipe de Hacker News",
+       "url": "https://news.ycombinator.com/pool"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, la page d'accueil de Hacker News est en ce moment dominée par les articles sur l'IA, surtout consacrés à Anthropic. Ils veulent un moyen d'en voir moins. Beaucoup d'autres jugent ce flot passager. Pour eux, l'IA est un sujet réel et important que le site doit continuer à montrer.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "988776c7fdc6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un utilisateur de Hacker News demande une page d'accueil sans sujets sur l'IA",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un utilisateur de Hacker News a demandé si le site pourrait proposer une seconde page d'accueil sans les discussions consacrées à l'intelligence artificielle.",
+      "Dans un court message « Ask HN », un format réservé aux questions posées à la communauté, l'utilisateur explique vouloir filtrer les sujets liés à l'IA. Selon lui, cela permettrait aux lecteurs de « retrouver la diversité que nous appréciions sur ce site ».",
+      "Le message ne précise pas comment une telle page fonctionnerait. Hacker News est un site d'actualité et de discussion géré par Y Combinator, un investisseur spécialisé dans les start-up. Les utilisateurs y publient des liens et votent pour eux."
+     ],
+     "problems": [],
+     "source": "a569e98a91d9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51004044",
+   "id": 51004044,
+   "score": 1111,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News user asks for a front page without AI posts",
+    "links": [
+     {
+      "text": "Hacker News",
+      "title": "Hacker News",
+      "url": "https://en.wikipedia.org/wiki/Hacker_News"
+     },
+     {
+      "text": "Y Combinator",
+      "title": "Y Combinator",
+      "url": "https://en.wikipedia.org/wiki/Y_Combinator"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A Hacker News user has asked whether the site could offer a second front page that leaves out discussions about artificial intelligence.",
+     "In a short \"Ask HN\" post, a format for questions to the community, the user says the goal is to filter out AI-related topics. The user writes that this would let readers \"go back to the variety we used to enjoy on this site.\"",
+     "The post gives no further detail on how such a page would work. Hacker News is a news and discussion site run by the startup investor Y Combinator, where users submit and vote on links."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797932174,
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "topics": [
+    "ai",
+    "culture"
+   ]
+  },
+  "51004152": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "8lamaster8",
+   "comments": 133,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested the model on a MySQL query says it refused to write tests that checked the new query was faster and returned the same results.",
+     "A commenter who says they work in life sciences says Claude and ChatGPT policies are hard to read, so users cannot easily tell whether a project will be blocked.",
+     "A commenter says that switching to a different model for one turn, or removing poisoned text from the conversation with compaction, sometimes gets past a refusal."
+    ],
+    "comment_count": 133,
+    "comments_read": 102,
+    "disagreement": "A few commenters argue the refusals are reasonable safety limits, and that a model can give vague or wrong answers on hard problems, so the company is protecting users. Others reply that the refusals are unpredictable and that users cannot tell in advance what will be blocked.",
+    "links": [
+     {
+      "label": "Author's SAT solver project on GitHub, cited as an example of blocked work",
+      "url": "https://github.com/CarloNicolini/BSP.rs"
+     },
+     {
+      "label": "Atuin documentation on moving AI conversation threads between tools",
+      "url": "https://docs.atuin.sh/latest/ai/threads/"
+     }
+    ],
+    "main_view": "Most commenters say the newer Astra model now refuses routine coding work, often flagging it as cybersecurity or cryptography, even when the task has nothing to do with security. Several say the refusals began around version 6.2 or 6.3 and appear to be triggered by context rather than by any single word.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir testé le modèle sur une requête MySQL, affirme que celui-ci a refusé d'écrire des tests. Ces tests devaient vérifier que la nouvelle requête était plus rapide et renvoyait les mêmes résultats.",
+      "Un commentateur, qui dit travailler dans les sciences de la vie, affirme que les règles d'utilisation de Claude et de ChatGPT sont difficiles à comprendre. Les utilisateurs ne peuvent donc pas facilement savoir si un projet sera bloqué.",
+      "Un commentateur affirme qu'il est parfois possible de contourner un refus. Il suffit de passer à un autre modèle le temps d'un échange, ou de retirer de la conversation le texte « contaminé » grâce à la compaction, une fonction qui condense l'historique."
+     ],
+     "disagreement": "Quelques commentateurs jugent ces refus raisonnables, au titre de limites de sécurité. Selon eux, un modèle peut donner des réponses vagues ou fausses sur des problèmes difficiles, et l'entreprise protège donc ses utilisateurs. D'autres répondent que ces refus sont imprévisibles et que les utilisateurs ne peuvent pas savoir à l'avance ce qui sera bloqué.",
+     "links": [
+      {
+       "label": "Le projet de solveur SAT de l'auteur sur GitHub, cité comme exemple de travail bloqué",
+       "url": "https://github.com/CarloNicolini/BSP.rs"
+      },
+      {
+       "label": "Documentation d'Atuin sur le transfert de conversations avec une IA d'un outil à l'autre",
+       "url": "https://docs.atuin.sh/latest/ai/threads/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs affirment que le nouveau modèle Astra refuse désormais des tâches de programmation courantes. Il les classe souvent dans la cybersécurité ou la cryptographie, même quand elles n'ont aucun rapport avec la sécurité. Plusieurs disent que ces refus ont commencé vers la version 6.2 ou 6.3. Selon eux, ils semblent déclenchés par le contexte plutôt que par un mot précis.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "676188a94e08",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur dit qu'une IA a refusé d'intégrer le code de son solveur SAT",
+     "links": [
+      {
+       "text": "solveur SAT",
+       "title": "SAT solver",
+       "url": "https://en.wikipedia.org/wiki/SAT_solver"
+      },
+      {
+       "text": "ChatGPT",
+       "title": "ChatGPT",
+       "url": "https://fr.wikipedia.org/wiki/ChatGPT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un court message publié sur Hacker News, un développeur affirme qu'un assistant d'intelligence artificielle, qu'il appelle Astra, a refusé d'intégrer du nouveau code à son solveur. Ce programme est un solveur SAT, qui vérifie si des formules logiques peuvent être satisfaites.",
+      "L'auteur dit avoir passé quatre mois à construire ce solveur, baptisé MARK, avec l'aide de ChatGPT et d'outils d'IA qu'il nomme DS et GIN. Il écrit avoir eu une idée pour aborder sous un autre angle le problème du temps polynomial.",
+      "Selon le message, lui et les outils d'IA ont travaillé sur les mathématiques, écrit du code expérimental et mené des tests préliminaires. Il a ensuite téléversé le code fonctionnel et demandé à Astra de l'ajouter à son solveur existant. L'assistant a refusé, dit-il. Le message ne donne pas la raison de ce refus et ne montre pas le code."
+     ],
+     "problems": [],
+     "source": "3234ebf22d97",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51004152",
+   "id": 51004152,
+   "score": 317,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developer says AI assistant refused to integrate his SAT solver code",
+    "links": [
+     {
+      "text": "SAT solver",
+      "title": "SAT solver",
+      "url": "https://en.wikipedia.org/wiki/SAT_solver"
+     },
+     {
+      "text": "ChatGPT",
+      "title": "ChatGPT",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a short post on Hacker News, a developer says an AI assistant he calls Astra refused to integrate new code into his solver. The program is a SAT solver, which tests whether logical formulas can be satisfied.",
+     "The author says he has spent four months building the solver, named MARK, with help from ChatGPT and AI tools he calls DS and GIN. He writes that he had an idea for approaching the problem of polynomial time from a different perspective.",
+     "According to the post, he and the AI tools worked through the mathematics, wrote experimental code and ran preliminary tests. He then uploaded the working code and asked Astra to add it to his existing solver. It refused, he says. The post does not give a reason for the refusal or show the code."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797932786,
+   "title": "Astra Refuses to Write Code",
+   "topics": [
+    "ai",
+    "programming"
+   ]
+  },
+  "51004507": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "xlii",
+   "comments": 46,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested the app on Debian Linux with the i3 window manager reports it builds after adding one package. They also report a bug where keystrokes leaked into the app, which the author fixed.",
+     "The author says the app's main strength is searching instead of sorting mail, plus batch actions on search results.",
+     "The author says builds for macOS disk images were being set up in continuous integration, the automated build system."
+    ],
+    "comment_count": 46,
+    "comments_read": 23,
+    "disagreement": "Some commenters say the license breaks the spirit and definition of open source, and that a license excluding a named company is a weak and unusual move. Others reply that the author may choose any license for their own software.",
+    "links": [
+     {
+      "label": "Open Source Definition, which bars license limits on who may use the software",
+      "url": "https://opensource.org/osd#persons-or-groups"
+     },
+     {
+      "label": "Richard Stallman essay on why programs must not limit freedom to run",
+      "url": "http://www.gnu.org/philosophy/programs-must-not-limit-freedom-to-run.html"
+     },
+     {
+      "label": "Bruce Perens essay on why the Hippocratic License cannot work",
+      "url": "https://perens.com/blog/bruce-perens-blog-5/sorry-ms-ehmke-the-hippocratic-license-can-t-work-76"
+     }
+    ],
+    "main_view": "Most commenters say the app is a niche tool with little that is new, and that email clients are hard to sell to a broad audience. Several focus on its custom license that bars Anthropic.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir testé l'application sous Debian Linux avec le gestionnaire de fenêtres i3. Selon lui, elle se compile après l'ajout d'un seul paquet. Il signale aussi un bug, corrigé depuis par l'auteur : des frappes au clavier passaient dans l'application.",
+      "Selon l'auteur, le principal atout de l'application est la recherche plutôt que le tri du courrier, ainsi que les actions groupées sur les résultats de recherche.",
+      "L'auteur dit que la compilation d'images disque pour macOS était en cours de mise en place dans l'intégration continue, le système de compilation automatisée."
+     ],
+     "disagreement": "Certains commentateurs estiment que cette licence trahit l'esprit et la définition de l'open source. Une licence qui exclut une entreprise nommément est, selon eux, une démarche fragile et inhabituelle. D'autres répondent que l'auteur peut choisir la licence qu'il veut pour son propre logiciel.",
+     "links": [
+      {
+       "label": "Open Source Definition, qui interdit aux licences de restreindre qui peut utiliser le logiciel",
+       "url": "https://opensource.org/osd#persons-or-groups"
+      },
+      {
+       "label": "Essai de Richard Stallman expliquant pourquoi un programme ne doit pas limiter la liberté de l'exécuter",
+       "url": "http://www.gnu.org/philosophy/programs-must-not-limit-freedom-to-run.html"
+      },
+      {
+       "label": "Essai de Bruce Perens expliquant pourquoi la Hippocratic License ne peut pas fonctionner",
+       "url": "https://perens.com/blog/bruce-perens-blog-5/sorry-ms-ehmke-the-hippocratic-license-can-t-work-76"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que l'application est un outil de niche qui apporte peu de nouveautés. Selon eux, les logiciels de messagerie sont difficiles à vendre au grand public. Plusieurs s'attardent sur sa licence sur mesure, qui exclut Anthropic.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "afb3d11a4890",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur publie Inboxctl en logiciel libre faute d'avoir vendu une seule licence",
+     "links": [
+      {
+       "text": "open source",
+       "title": "Logiciel open source",
+       "url": "https://fr.wikipedia.org/wiki/Logiciel_open_source"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Przemysław Alexander Kamiński, un développeur qui écrit sous le nom de xlii, a rendu son outil de messagerie Inboxctl open source en guise de cadeau de Noël, affirme-t-il dans un billet de blog.",
+      "Open source signifie que le code du programme est publié pour que chacun puisse l'utiliser et le modifier. Kamiński précise que cette publication est « en grande partie » ouverte et invite les lecteurs à consulter la licence.",
+      "Il dit avoir renoncé à vendre le programme parce qu'il n'a vendu aucune licence. Selon le billet, l'outil compte deux utilisateurs : lui-même et un certain Thomas, qui a signalé des bugs.",
+      "Kamiński écrit que l'outil est rapide et riche en fonctionnalités, mais trop compliqué pour la plupart des gens. Il indique qu'il est testé sur macOS et devrait fonctionner sous Linux, même s'il n'a jamais publié de version Linux."
+     ],
+     "problems": [],
+     "source": "25a470180fbc",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51004507",
+   "id": 51004507,
+   "score": 99,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Inboxctl as open source after selling no licenses",
+    "links": [
+     {
+      "text": "open source",
+      "title": "Open-source software",
+      "url": "https://en.wikipedia.org/wiki/Open-source_software"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Przemysław Alexander Kamiński, a developer who writes as xlii, has made his email tool Inboxctl open source as a Christmas gift, he says in a blog post.",
+     "Open source means the program's code is published for anyone to use and change. Kamiński notes the release is \"mostly\" open and tells readers to check the license.",
+     "He says he decided to stop trying to sell the program because he sold zero licenses. According to the post, it has two users: himself and a man named Thomas, who reported bugs.",
+     "Kamiński writes that the tool is fast and has many features but is too complicated for most people. He says it is tested on macOS and should work on Linux, though he never built a Linux release."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797935253,
+   "title": "A Little Gift: Inboxctl",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://xlii.space/eng/little-gift-inboxctl/"
+  },
+  "51005157": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "n03dic0de3",
+   "comments": 172,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are a former installer notes many smart thermostats have a setting that turns off the Wi-Fi chip completely.",
+     "A commenter says that under EU data rules, some companies may be required to open their device interfaces, which may explain why Bosch is doing this.",
+     "A commenter says that in Germany, a certified installer must connect refrigerant parts, so a homeowner cannot fully install the unit alone. Monobloc units, where the refrigerant stays in the outdoor unit, are an exception."
+    ],
+    "comment_count": 172,
+    "comments_read": 87,
+    "disagreement": "A few commenters say the local API is a real step forward, and that a heat pump owner who wants remote access can still keep the device off the internet. One commenter who says they own a Bosch-made unit says they are happy with it.",
+    "links": [
+     {
+      "label": "Open-source interface for Panasonic heat pumps",
+      "url": "https://github.com/heishamon/HeishaMon"
+     },
+     {
+      "label": "Explainer on the EU Data Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained"
+     },
+     {
+      "label": "Adapter that adds smart control to older heat pumps",
+      "url": "https://husdata.se/produkt/h66-wifi-gateway/"
+     }
+    ],
+    "main_view": "Most commenters are wary of Bosch's new heat pump interface. Many say internet-connected heating gear adds security risk for little benefit, and they prefer local control or open projects.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui se présente comme un ancien installateur relève que beaucoup de thermostats connectés disposent d'un réglage qui désactive complètement la puce Wi-Fi.",
+      "Selon un commentateur, les règles européennes sur les données peuvent obliger certaines entreprises à ouvrir les interfaces de leurs appareils. Cela pourrait expliquer la démarche de Bosch.",
+      "Un commentateur affirme qu'en Allemagne, seul un installateur certifié peut raccorder les éléments contenant le fluide frigorigène. Un particulier ne peut donc pas installer seul l'appareil en entier. Les unités monobloc, où le fluide reste dans le module extérieur, font exception."
+     ],
+     "disagreement": "Quelques commentateurs jugent que l'API locale, une interface permettant de piloter l'appareil sans passer par Internet, constitue un réel progrès. Selon eux, un propriétaire de pompe à chaleur qui veut un accès à distance peut quand même garder l'appareil hors ligne. Un commentateur qui dit posséder un modèle fabriqué par Bosch s'en déclare satisfait.",
+     "links": [
+      {
+       "label": "Interface open source pour les pompes à chaleur Panasonic",
+       "url": "https://github.com/heishamon/HeishaMon"
+      },
+      {
+       "label": "Explications sur le règlement européen sur les données (Data Act)",
+       "url": "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained"
+      },
+      {
+       "label": "Adaptateur qui ajoute un pilotage connecté aux anciennes pompes à chaleur",
+       "url": "https://husdata.se/produkt/h66-wifi-gateway/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se méfient de la nouvelle interface de Bosch pour ses pompes à chaleur. Beaucoup estiment qu'un équipement de chauffage connecté à Internet ajoute un risque de sécurité pour peu d'avantages. Ils préfèrent un contrôle local ou des projets ouverts.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "61c8aaff8834",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Bosch ouvre les API de ses pompes à chaleur au pilotage local et distant",
+     "links": [
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      },
+      {
+       "text": "API REST",
+       "title": "Representational state transfer",
+       "url": "https://fr.wikipedia.org/wiki/Representational_state_transfer"
+      },
+      {
+       "text": "KNX",
+       "title": "KNX (standard)",
+       "url": "https://fr.wikipedia.org/wiki/KNX_(standard)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Bosch Home Comfort Group a publié un portail pour développeurs. Il propose des API officielles, des interfaces qui permettent à d'autres logiciels de dialoguer avec ses systèmes, pour ses pompes à chaleur et ses autres équipements de chauffage.",
+      "Une API cloud à distance permet aux particuliers de surveiller et de piloter leur chauffage depuis n'importe où. Ils peuvent régler les températures, les modes et les programmations. Il s'agit d'une API REST, un type d'interface web courant. Son usage est limité au cadre non commercial et à 1 000 appels en lecture et en écriture par jour.",
+      "Une option locale lit les valeurs en temps réel d'un système via le réseau domestique, sans connexion à internet. D'autres interfaces relient les systèmes à la gestion énergétique du foyer. Elles partagent les données de puissance et respectent les limites de puissance prévues par le §14a EnWG, une disposition de la loi allemande sur l'énergie. Le portail mentionne aussi le pilotage de climatiseurs et de purificateurs d'air depuis une maison connectée.",
+      "Pour les professionnels, Bosch mentionne la gestion dans le cloud des systèmes de ses clients et l'intégration avec KNX, une norme d'automatisation des bâtiments. L'entreprise mentionne aussi l'échange de données filaire avec les automates de gestion des bâtiments."
+     ],
+     "problems": [],
+     "source": "a060ba443757",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51005157",
+   "id": 51005157,
+   "image": "https://developer.bosch-homecomfortgroup.com/og-image.png",
+   "score": 325,
+   "summary": {
+    "article_type": "release",
+    "headline": "Bosch opens heat pump APIs for local and remote control",
+    "links": [
+     {
+      "text": "APIs",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     },
+     {
+      "text": "REST API",
+      "title": "REST",
+      "url": "https://en.wikipedia.org/wiki/REST"
+     },
+     {
+      "text": "KNX",
+      "title": "KNX",
+      "url": "https://en.wikipedia.org/wiki/KNX"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Bosch Home Comfort Group has published a developer portal offering official APIs, interfaces that let other software talk to its systems, for its heat pumps and other heating equipment.",
+     "A remote cloud API lets home users monitor and control heating from anywhere. They can adjust temperatures, modes and schedules. It is a REST API, a common style of web interface, limited to non-commercial use and 1,000 read and write calls per day.",
+     "A local option reads live values from a system over the home network without an internet connection. Other interfaces connect systems to home energy management, sharing power data and following power limits under §14a EnWG, a German energy law provision. The portal also lists control of air conditioners and air purifiers from a smart home.",
+     "For professionals, Bosch lists cloud management of customer systems and integration with KNX, a standard for building automation. It also lists wired data exchange with building controllers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797939366,
+   "title": "Bosch launches official heat pump APIs for local and remote access",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://developer.bosch-homecomfortgroup.com/"
+  },
+  "51005287": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "bearbin",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "A commenter says the article is really about using a swarm of agents to build a language model, which is a different claim from the headline. Another says the work is only about three-quarters finished and the output is barely usable.",
+     "A commenter notes that the model appears to work only at 32-bit floating point precision, so shrinking it further would likely break it.",
+     "A commenter argues that the article's claim that nobody trained the model may itself be a sign of AI writing, since 'nobody' is common in Claude's output. Another says people pick up AI writing habits from constant exposure, so style alone proves little."
+    ],
+    "comment_count": 29,
+    "comments_read": 23,
+    "disagreement": "One commenter argues the result is still a big deal, since AI wrote competitive model weights directly, and that the objections are pedantic.",
+    "links": [
+     {
+      "label": "New York Times opinion piece on whether AI writing can be identified by its style",
+      "url": "https://www.nytimes.com/2026/11/22/opinion/ai-writing-technology-human-colonialism.html"
+     }
+    ],
+    "main_view": "Most commenters say the title is misleading because AI agents, not people, wrote the model's weights. Several argue that 'by hand' cannot describe work done by agents.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que l'article porte en réalité sur l'utilisation d'un essaim d'agents pour construire un modèle de langage, ce qui diffère de ce qu'annonce le titre. Un autre dit que le travail n'est achevé qu'aux trois quarts environ et que le résultat est à peine utilisable.",
+      "Un commentateur relève que le modèle semble ne fonctionner qu'avec une précision en virgule flottante sur 32 bits. Le réduire davantage risquerait donc de le rendre inopérant.",
+      "Un commentateur avance que l'affirmation de l'article selon laquelle personne n'a entraîné le modèle pourrait elle-même trahir une écriture par IA, car « personne » revient souvent dans les textes de Claude. Un autre répond que l'exposition constante aux textes d'IA fait adopter leurs tics d'écriture, si bien que le style seul ne prouve pas grand-chose."
+     ],
+     "disagreement": "Un commentateur estime que le résultat reste important, puisqu'une IA a écrit directement des poids de modèle compétitifs. Selon lui, les objections relèvent du pinaillage.",
+     "links": [
+      {
+       "label": "Tribune du New York Times sur la possibilité d'identifier un texte écrit par une IA à son style",
+       "url": "https://www.nytimes.com/2026/11/22/opinion/ai-writing-technology-human-colonialism.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent le titre trompeur, car ce sont des agents d'IA, et non des humains, qui ont écrit les poids du modèle. Plusieurs estiment que l'expression « à la main » ne peut pas décrire un travail fait par des agents.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c2e3f51a4d4a",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des agents d'IA écrivent à la main un modèle de langage, sans entraînement",
+     "links": [
+      {
+       "text": "descente de gradient",
+       "title": "Algorithme du gradient",
+       "url": "https://fr.wikipedia.org/wiki/Algorithme_du_gradient"
+      },
+      {
+       "text": "transformer",
+       "title": "Transformeur",
+       "url": "https://fr.wikipedia.org/wiki/Transformeur"
+      },
+      {
+       "text": "GPT-2",
+       "title": "GPT-2",
+       "url": "https://fr.wikipedia.org/wiki/GPT-2"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une équipe de 200 agents de programmation d'IA a écrit à la main les poids d'un modèle de langage en trois jours, sans aucun entraînement, selon un billet publié sur vals.ai. Le modèle a fait mieux que PPMd, l'algorithme du logiciel de compression 7-Zip, pour prédire du texte de Wikipédia.",
+      "D'ordinaire, les poids d'un modèle, les nombres qui fixent son comportement, sont trouvés automatiquement par un optimiseur nourri de grandes quantités de données. Ici, les agents ne pouvaient utiliser ni la descente de gradient, une méthode d'entraînement classique, ni des comptages de mots tirés de textes. Le résultat est un transformer, l'architecture de la plupart des chatbots, doté de 1 024 couches.",
+      "Sur les 5 derniers Mo d'enwik8, un jeu de test tiré de Wikipédia, le modèle a obtenu 1,54 bit par octet, contre 1,85 pour PPMd et 2,82 pour gzip. Le plus petit modèle GPT-2 a obtenu 1,16. Le modèle fait main a résolu les 400 problèmes d'arithmétique et environ 94 % des questions de raisonnement de BIG-Bench Hard. Il n'a réussi qu'environ 28 % des problèmes de mathématiques rédigés.",
+      "Selon l'auteur, l'entraînement reste « de loin » supérieur pour le langage. Quand il écrit, le modèle répète souvent des expressions comme « the city of the city of »."
+     ],
+     "problems": [],
+     "source": "2ccd46dfb3ad",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51005287",
+   "id": 51005287,
+   "image": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
+   "score": 78,
+   "summary": {
+    "article_type": "other",
+    "headline": "AI agents build a language model by hand without training",
+    "links": [
+     {
+      "text": "gradient descent",
+      "title": "Gradient descent",
+      "url": "https://en.wikipedia.org/wiki/Gradient_descent"
+     },
+     {
+      "text": "transformer",
+      "title": "Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+     },
+     {
+      "text": "GPT-2",
+      "title": "GPT-2",
+      "url": "https://en.wikipedia.org/wiki/GPT-2"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A team of 200 AI coding agents wrote a language model's weights by hand over three days, without any training, according to a blog post on vals.ai. The model beat the compression program 7-Zip's PPMd at predicting Wikipedia text.",
+     "Normally, a model's weights, the numbers that set its behavior, are found automatically by an optimizer fed large amounts of data. Here the agents could not use gradient descent, a standard training method, or word counts from text. The result is a transformer, the design behind most chatbots, with 1,024 layers.",
+     "On the final 5 MB of enwik8, a Wikipedia test set, the model scored 1.54 bits per byte, against 1.85 for PPMd and 2.82 for gzip. The smallest GPT-2 model scored 1.16. The hand-built model solved all 400 arithmetic problems and about 94% of BIG-Bench Hard reasoning questions, but about 28% of math word problems.",
+     "The author says training still wins \"by a lot\" for language. The model often repeats phrases such as \"the city of the city of\" when writing."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797940233,
+   "title": "A Language Model Built by Hand",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://www.vals.ai/research/hand-built-language-model"
+  },
+  "51006467": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "trelane",
+   "comments": 36,
+   "discussion": {
+    "additions": [
+     "A commenter says the flaw is in ubus, a messaging service inside OpenWrt, and that it was discussed on Hacker News three years ago.",
+     "A commenter who says they replaced the original software on several home switches says the stock firmware was hard to trust and had bugs."
+    ],
+    "comment_count": 36,
+    "comments_read": 17,
+    "disagreement": "One commenter says default installs do not expose the web service to the outside, so the risk is mainly from untrusted devices on the home network. Another says a minimal web server should not have such a flaw, and that trust in the project should drop.",
+    "links": [
+     {
+      "label": "OpenWrt forum post requesting testing of the 25.12.7 snapshot builds",
+      "url": "https://forum.openwrt.org/t/request-for-testing-openwrt-25-12-snapshots-25-12-7/"
+     },
+     {
+      "label": "Earlier Hacker News discussion of the ubus issue",
+      "url": "https://news.ycombinator.com/item?id=37279773"
+     }
+    ],
+    "main_view": "Most commenters focus on slow security updates for OpenWrt, a Linux-based router software, and on the flaw being in its built-in web management service. Several say the release cadence needs to speed up.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que la faille se situe dans ubus, un service de messagerie interne à OpenWrt, et qu'elle a été discutée sur Hacker News il y a trois ans.",
+      "Un commentateur, qui dit avoir remplacé le logiciel d'origine de plusieurs commutateurs domestiques, affirme que le firmware d'origine inspirait peu confiance et comportait des bugs."
+     ],
+     "disagreement": "Selon un commentateur, les installations par défaut n'exposent pas le service web vers l'extérieur. Le risque viendrait donc surtout d'appareils non fiables présents sur le réseau domestique. Un autre juge qu'un serveur web minimal ne devrait pas comporter une telle faille et que la confiance dans le projet devrait baisser.",
+     "links": [
+      {
+       "label": "Message du forum OpenWrt demandant de tester les versions snapshot 25.12.7",
+       "url": "https://forum.openwrt.org/t/request-for-testing-openwrt-25-12-snapshots-25-12-7/"
+      },
+      {
+       "label": "Discussion antérieure sur Hacker News à propos du problème d'ubus",
+       "url": "https://news.ycombinator.com/item?id=37279773"
+      }
+     ],
+     "main_view": "La plupart des commentateurs soulignent la lenteur des mises à jour de sécurité d'OpenWrt, un logiciel pour routeurs fondé sur Linux. Ils relèvent aussi que la faille se trouve dans son service intégré d'administration par le web. Plusieurs estiment que le rythme des versions doit s'accélérer.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9457100ecf79",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "OpenWrt 25.12.7 corrige une faille permettant d'exécuter des commandes en root",
+     "links": [
+      {
+       "text": "OpenWrt",
+       "title": "OpenWrt",
+       "url": "https://fr.wikipedia.org/wiki/OpenWrt"
+      },
+      {
+       "text": "root",
+       "title": "Utilisateur root",
+       "url": "https://fr.wikipedia.org/wiki/Utilisateur_root"
+      },
+      {
+       "text": "WAN",
+       "title": "Réseau étendu",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_%C3%A9tendu"
+      },
+      {
+       "text": "LAN",
+       "title": "Réseau local",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_local"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "La version 25.12.7 d'OpenWrt, un logiciel libre qui équipe des routeurs domestiques et professionnels, a été publiée avec des correctifs pour plusieurs problèmes de sécurité.",
+      "Le plus grave concerne uHTTPd, le petit serveur web qui fournit la page de réglages d'OpenWrt. Toute personne capable d'accéder à cette interface web pouvait exécuter des commandes en tant que root, le compte qui contrôle entièrement l'appareil, sans se connecter.",
+      "Les réglages par défaut du pare-feu d'OpenWrt bloquent l'accès à uHTTPd depuis le WAN, le côté du routeur tourné vers internet. Mais un attaquant situé sur le LAN, le réseau local, ou sur un autre réseau autorisé à joindre l'interface pouvait exploiter la faille.",
+      "Cette version corrige aussi des vulnérabilités dans plusieurs autres composants, détaillées dans les notes de version. Le projet recommande vivement la mise à jour."
+     ],
+     "problems": [],
+     "source": "cdc9866dc903",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51006467",
+   "id": 51006467,
+   "score": 97,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenWrt 25.12.7 fixes flaw letting attackers run commands as root",
+    "links": [
+     {
+      "text": "OpenWrt",
+      "title": "OpenWrt",
+      "url": "https://en.wikipedia.org/wiki/OpenWrt"
+     },
+     {
+      "text": "root",
+      "title": "Superuser",
+      "url": "https://en.wikipedia.org/wiki/Superuser"
+     },
+     {
+      "text": "WAN",
+      "title": "Wide area network",
+      "url": "https://en.wikipedia.org/wiki/Wide_area_network"
+     },
+     {
+      "text": "LAN",
+      "title": "Local area network",
+      "url": "https://en.wikipedia.org/wiki/Local_area_network"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Version 25.12.7 of OpenWrt, free software that runs on home and office routers, has been released with fixes for several security problems.",
+     "The most serious is in uHTTPd, the small web server that provides OpenWrt's settings page. Anyone who can reach that web interface could run commands as root, the account with full control of the device, without logging in.",
+     "OpenWrt's default firewall settings block access to uHTTPd from the WAN, the internet-facing side of the router. But an attacker on the LAN, the local network, or on another network allowed to reach the interface could exploit the flaw.",
+     "The release also fixes vulnerabilities in several other components, listed in the release notes. The project strongly recommends updating."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797946625,
+   "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://lwn.net/Articles/1115634/"
+  },
+  "51006486": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "jgoyvaerts",
+   "comments": 375,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have used Aurora on an M6 Mac Mini reports that many display and GPU fixes were made quickly by the project's AI tools.",
+     "A commenter says the Aurora installer can set up Fedora, Debian, NixOS, Arch Linux ARM and other systems, so users need not choose Omarchy.",
+     "A commenter who says they tested the system on a battery study site reports battery life is slightly worse than macOS in daily use, and that deep sleep works."
+    ],
+    "comment_count": 375,
+    "comments_read": 179,
+    "disagreement": "Several commenters argue that Aurora's use of AI code and its focus on downstream maintenance will keep it from joining mainline Linux. They say it will need its own upkeep forever. Others reply that the project does send patches upstream and that AI makes maintenance easier.",
+    "links": [
+     {
+      "label": "Aurora Silicon beta announcement",
+      "url": "https://aurorasilicon.org/blog/aurora-beta/"
+     },
+     {
+      "label": "Aurora Silicon policy on upstream projects",
+      "url": "https://aurorasilicon.org/docs/policies/#do-not-contact-upstream-projects"
+     },
+     {
+      "label": "Battery energy study on a 16-inch M5 Max MacBook Pro",
+      "url": "https://weirdware.io/aurora/j716c-energy.html"
+     }
+    ],
+    "main_view": "Most commenters say the Aurora project works well on recent Apple Silicon Macs, with several reporting daily use on M1 through M6 machines. Many also object to its link with Omarchy, a distribution run by David Heinemeier Hansson, and to its use of AI-written code.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir utilisé Aurora sur un Mac Mini M6 rapporte que de nombreuses corrections liées à l'affichage et au processeur graphique ont été apportées rapidement par les outils d'IA du projet.",
+      "Selon un commentateur, l'installateur d'Aurora permet d'installer Fedora, Debian, NixOS, Arch Linux ARM et d'autres systèmes. Les utilisateurs ne sont donc pas obligés de choisir Omarchy.",
+      "Un commentateur dit avoir testé le système sur un site d'études d'autonomie. Selon lui, l'autonomie de la batterie est un peu inférieure à celle de macOS en usage quotidien, et la mise en veille profonde fonctionne."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que le recours d'Aurora au code généré par l'IA et sa priorité donnée à la maintenance en aval l'empêcheront d'intégrer la branche principale de Linux. Selon eux, le projet devra assurer sa propre maintenance indéfiniment. D'autres répondent que le projet envoie bien des correctifs en amont et que l'IA facilite la maintenance.",
+     "links": [
+      {
+       "label": "Annonce de la version bêta d'Aurora Silicon",
+       "url": "https://aurorasilicon.org/blog/aurora-beta/"
+      },
+      {
+       "label": "Politique d'Aurora Silicon envers les projets en amont",
+       "url": "https://aurorasilicon.org/docs/policies/#do-not-contact-upstream-projects"
+      },
+      {
+       "label": "Étude de consommation de la batterie d'un MacBook Pro M5 Max de 16 pouces",
+       "url": "https://weirdware.io/aurora/j716c-energy.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le projet Aurora fonctionne bien sur les Mac récents équipés de puces Apple Silicon. Plusieurs disent l'utiliser au quotidien sur des machines allant du M1 au M6. Beaucoup critiquent aussi son lien avec Omarchy, une distribution dirigée par David Heinemeier Hansson, et son recours à du code écrit par l'IA.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "78d412e39a2b",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Aurora Silicon publie un installateur Linux en version bêta pour les Mac Apple Silicon",
+     "links": [
+      {
+       "text": "distributions Linux",
+       "title": "Distribution Linux",
+       "url": "https://fr.wikipedia.org/wiki/Distribution_Linux"
+      },
+      {
+       "text": "noyau",
+       "title": "Noyau de système d'exploitation",
+       "url": "https://fr.wikipedia.org/wiki/Noyau_de_syst%C3%A8me_d'exploitation"
+      },
+      {
+       "text": "pilotes",
+       "title": "Pilote informatique",
+       "url": "https://fr.wikipedia.org/wiki/Pilote_informatique"
+      },
+      {
+       "text": "Apple Silicon",
+       "title": "Apple silicon",
+       "url": "https://fr.wikipedia.org/wiki/Apple_silicon"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Aurora Silicon, un projet qui permet d'utiliser Linux sur les Mac équipés de puces conçues par Apple, a publié une version bêta de son installateur. Celui-ci prend en charge les puces M1 à M6 et le MacBook Neo, selon le site du projet.",
+      "Le projet conçoit des installateurs pour plusieurs distributions Linux, des versions prêtes à l'emploi du système d'exploitation Linux. Il adapte aussi le noyau, le cœur du système d'exploitation, et les pilotes, les logiciels qui commandent le matériel. L'écran, les haut-parleurs et le Wi-Fi du Mac peuvent ainsi fonctionner.",
+      "Sa distribution principale est Omarchy. L'installateur peut aussi mettre en place Fedora, Arch Linux ARM, Debian et NixOS, avec au choix l'environnement de bureau KDE Plasma ou GNOME, ou une interface minimale. Une édition basée sur Ubuntu propose GNOME ou une interface minimale.",
+      "Le projet dit développer également des pilotes qui permettraient de faire fonctionner Windows directement sur les Mac Apple Silicon."
+     ],
+     "problems": [],
+     "source": "ba8a600d8316",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51006486",
+   "id": 51006486,
+   "image": "https://aurorasilicon.org/og-image.png",
+   "score": 488,
+   "summary": {
+    "article_type": "release",
+    "headline": "Aurora Silicon releases beta Linux installer for Apple Silicon Macs",
+    "links": [
+     {
+      "text": "Linux distributions",
+      "title": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Linux_distribution"
+     },
+     {
+      "text": "kernel",
+      "title": "Kernel (operating system)",
+      "url": "https://en.wikipedia.org/wiki/Kernel_(operating_system)"
+     },
+     {
+      "text": "drivers",
+      "title": "Device driver",
+      "url": "https://en.wikipedia.org/wiki/Device_driver"
+     },
+     {
+      "text": "Apple Silicon",
+      "title": "Apple silicon",
+      "url": "https://en.wikipedia.org/wiki/Apple_silicon"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Aurora Silicon, a project that brings Linux to Apple's own-chip Macs, has released a beta of its installer. It covers M1 through M6 chips and the MacBook Neo, according to its website.",
+     "The project builds installers for several Linux distributions, packaged versions of the Linux operating system. It also adapts the kernel, the core of the operating system, and drivers, the software that controls hardware, so the Mac's display, speakers and Wi-Fi work.",
+     "Its main distribution is Omarchy. The installer can also set up Fedora, Arch Linux ARM, Debian and NixOS, each with the KDE Plasma or GNOME desktop or a minimal shell. An edition based on Ubuntu offers GNOME or a minimal shell.",
+     "The project says it is also developing drivers that would let Windows run directly on Apple Silicon Macs."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797946706,
+   "title": "Linux on Apple Silicon M1-M6",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://aurorasilicon.org/"
+  },
+  "51006898": {
+   "article_status": "unavailable",
+   "best_rank": 19,
+   "by": "prototo3",
+   "comments": 23,
+   "discussion": {
+    "additions": [
+     "The creator says the site now runs in the background and with the screen off on phones, and it plays an audio notification. A full offline app is not yet available, partly because the audio clips total a few hundred megabytes.",
+     "The creator says they are still testing a lo-fi mode. It is harder to get right than the ambient music, and a write-up on how the music is generated is planned.",
+     "One commenter says they found the moon visuals captivating and spent time watching them. The creator describes the design as a moonlit wall seen through a pinhole."
+    ],
+    "comment_count": 23,
+    "comments_read": 23,
+    "disagreement": "Several commenters find any speech distracting while working, which runs against the voice track that is the project's main feature. The creator says the voices can be turned to zero volume.",
+    "links": [
+     {
+      "label": "Soma FM Mission Control, a similar music station",
+      "url": "https://somafm.com/missioncontrol/"
+     },
+     {
+      "label": "Ambient Garden, a project that shows how its music is organised and generated",
+      "url": "https://ambient.garden/"
+     },
+     {
+      "label": "Brain.fm, a focus music service one commenter uses",
+      "url": "https://www.brain.fm"
+     }
+    ],
+    "main_view": "Most commenters like the mix of focus music and Apollo 11 voices, and several say it suits their work sessions. Many ask for more detail on how the ambient music is generated.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon le créateur, le site fonctionne désormais en arrière-plan et écran éteint sur téléphone, et il émet une notification sonore. Aucune application complète hors ligne n'existe encore, en partie parce que les extraits audio pèsent au total quelques centaines de mégaoctets.",
+      "Le créateur dit tester encore un mode lo-fi. Celui-ci est plus difficile à réussir que la musique d'ambiance. Un article expliquant comment la musique est générée est prévu.",
+      "Un commentateur dit avoir été absorbé par les images de la Lune et avoir passé du temps à les regarder. Le créateur décrit le visuel comme un mur éclairé par la Lune, vu à travers un trou d'épingle."
+     ],
+     "disagreement": "Plusieurs commentateurs trouvent toute parole gênante pendant le travail. Cela va à l'encontre de la piste vocale, principal atout du projet. Le créateur précise que le volume des voix peut être réglé à zéro.",
+     "links": [
+      {
+       "label": "Soma FM Mission Control, une station musicale similaire",
+       "url": "https://somafm.com/missioncontrol/"
+      },
+      {
+       "label": "Ambient Garden, un projet qui montre comment sa musique est organisée et générée",
+       "url": "https://ambient.garden/"
+      },
+      {
+       "label": "Brain.fm, un service de musique de concentration qu'utilise un commentateur",
+       "url": "https://www.brain.fm"
+      }
+     ],
+     "main_view": "La plupart des commentateurs apprécient le mélange de musique de concentration et de voix d'Apollo 11. Plusieurs disent qu'il convient à leurs séances de travail. Beaucoup demandent plus de détails sur la façon dont la musique d'ambiance est générée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "30c14e75d578",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un site associe musique de concentration sans fin et voix du contrôle de mission d'Apollo 11",
+     "links": [
+      {
+       "text": "Apollo 11",
+       "title": "Apollo 11",
+       "url": "https://fr.wikipedia.org/wiki/Apollo_11"
+      },
+      {
+       "text": "lofi beats",
+       "title": "Lo-fi",
+       "url": "https://fr.wikipedia.org/wiki/Lo-fi"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un site baptisé Apollo Ambient diffuse une musique de fond pour se concentrer, étudier ou travailler. Il la mêle aux échanges radio authentiques du contrôle de mission d'Apollo 11, l'équipe au sol qui a guidé l'alunissage de 1969.",
+      "Les auditeurs peuvent choisir entre de la musique ambient et des « lofi beats », un style de hip-hop détendu souvent écouté pour étudier. Selon le site, la musique est générée en direct dans le navigateur au lieu d'être lue à partir d'enregistrements. Elle ne se répète donc pas.",
+      "Les enregistrements de la mission proviennent de la NASA, indique le site. Le projet n'est ni affilié à l'agence ni soutenu par elle. Il est accessible à l'adresse apollo.rokas.dev et a été partagé sur Hacker News dans un billet « Show HN », où chacun présente ses propres projets."
+     ],
+     "problems": [
+      "Headline has 16 words (max 14)."
+     ],
+     "source": "f3cbd8891cb9",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51006898",
+   "id": 51006898,
+   "score": 37,
+   "summary": {
+    "article_type": "release",
+    "headline": "Website mixes endless focus music with Apollo 11 Mission Control voices",
+    "links": [
+     {
+      "text": "Apollo 11",
+      "title": "Apollo 11",
+      "url": "https://en.wikipedia.org/wiki/Apollo_11"
+     },
+     {
+      "text": "lofi beats",
+      "title": "Lo-fi music",
+      "url": "https://en.wikipedia.org/wiki/Lo-fi_music"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A website called Apollo Ambient plays background music for focus, study and work. It mixes the music with real radio voices from Apollo 11 Mission Control, the ground team that guided the 1969 Moon landing.",
+     "Listeners can choose ambient music or lofi beats, a relaxed hip-hop style often used for studying. According to the site, the music is made live in the browser rather than played from recordings, so it does not repeat.",
+     "The mission audio comes from NASA, the site says, and the project is not affiliated with or endorsed by the agency. It runs at apollo.rokas.dev and was shared on Hacker News as a \"Show HN\" post, where people present their own projects."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797948454,
+   "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+   "topics": [
+    "culture",
+    "science"
+   ],
+   "url": "https://apollo.rokas.dev/"
+  },
+  "51006911": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "Topfi",
+   "comments": 91,
+   "discussion": {
+    "additions": [
+     "A commenter whose wife has the condition says she has had three operations, and another says his wife had seven surgeries before a full hysterectomy, which removes the womb.",
+     "A commenter who says they have looked at NIH figures says the agency spent about $28 million on endometriosis research in 2024. They describe that as small compared with the number of people affected.",
+     "A commenter says that excision surgery, which cuts out the abnormal tissue, works well but is rarely recommended by general doctors. They add that insurance often does not cover it."
+    ],
+    "comment_count": 91,
+    "comments_read": 62,
+    "disagreement": "Several commenters push back on the idea that women's diseases are neglected because of sexism. They point to funding data showing breast cancer is heavily funded, and argue that hard-to-treat conditions get less money whoever they affect.",
+    "links": [
+     {
+      "label": "Reference cited for the claim that about 10% of reproductive-age women have endometriosis",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK567777/"
+     },
+     {
+      "label": "Study comparing research funding to deaths for 18 cancers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30404721/"
+     },
+     {
+      "label": "Article on endometriosis tissue producing its own estrogen",
+      "url": "https://internationalendo.com/endometriosis-makes-its-own-estrogen/"
+     }
+    ],
+    "main_view": "Most commenters say endometriosis is under-diagnosed, under-funded and poorly treated, and that women with it are often dismissed by doctors. Several compare it to cancer, though others say the comparison does not hold.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dont l'épouse est atteinte de la maladie dit qu'elle a subi trois opérations. Un autre affirme que sa femme a été opérée sept fois avant une hystérectomie totale, qui consiste à retirer l'utérus.",
+      "Un commentateur, qui dit avoir consulté les chiffres des NIH, affirme que l'agence a consacré environ 28 millions de dollars à la recherche sur l'endométriose en 2024. Il juge ce montant faible au regard du nombre de personnes touchées.",
+      "Un commentateur affirme que la chirurgie d'exérèse, qui retire le tissu anormal, donne de bons résultats mais est rarement conseillée par les médecins généralistes. Il ajoute que l'assurance ne la rembourse souvent pas."
+     ],
+     "disagreement": "Plusieurs commentateurs contestent l'idée que les maladies des femmes soient négligées par sexisme. Ils citent des données de financement montrant que le cancer du sein reçoit beaucoup d'argent. Selon eux, les maladies difficiles à soigner sont moins financées, quelles que soient les personnes touchées.",
+     "links": [
+      {
+       "label": "Référence citée pour l'affirmation selon laquelle environ 10 % des femmes en âge de procréer ont une endométriose",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK567777/"
+      },
+      {
+       "label": "Étude comparant le financement de la recherche et le nombre de décès pour 18 cancers",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/30404721/"
+      },
+      {
+       "label": "Article sur le tissu endométriosique qui produit ses propres œstrogènes",
+       "url": "https://internationalendo.com/endometriosis-makes-its-own-estrogen/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'endométriose est sous-diagnostiquée, sous-financée et mal soignée. Selon eux, les femmes qui en souffrent sont souvent ignorées par les médecins. Plusieurs la comparent au cancer, d'autres jugent la comparaison infondée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "284e36f90196",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "L'endométriose est bénigne mais ressemble au cancer sur certains points, selon une revue",
+     "links": [
+      {
+       "text": "endométriose",
+       "title": "Endométriose",
+       "url": "https://fr.wikipedia.org/wiki/Endom%C3%A9triose"
+      },
+      {
+       "text": "apoptose",
+       "title": "Apoptose",
+       "url": "https://fr.wikipedia.org/wiki/Apoptose"
+      },
+      {
+       "text": "cœlioscopie",
+       "title": "Cœlioscopie",
+       "url": "https://fr.wikipedia.org/wiki/C%C5%93lioscopie"
+      },
+      {
+       "text": "adénomyose",
+       "title": "Adénomyose",
+       "url": "https://fr.wikipedia.org/wiki/Ad%C3%A9nomyose"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un chapitre de synthèse publié par IntechOpen affirme que l'endométriose, une maladie bénigne qui touche environ 10 % de la population, partage plusieurs caractéristiques avec les tumeurs malignes. L'endométriose est une maladie inflammatoire chronique. Un tissu semblable à la muqueuse de l'utérus se développe hors de l'utérus.",
+      "Selon le chapitre, la maladie et sa proche parente, l'adénomyose, présentent une apoptose réduite, une forme de mort cellulaire programmée. Elles montrent aussi une croissance cellulaire plus rapide et une invasion des tissus voisins. Les lésions profondes peuvent s'étendre à l'intestin, aux voies urinaires, au foie, aux poumons et au cerveau. Elles partagent aussi certaines mutations génétiques avec les cancers de l'ovaire, dont KRAS, PIK3CA et ARID1A.",
+      "Les auteurs relèvent aussi des différences. Les nodules d'endométriose grossissent d'environ 0,09 mm par an, alors que certains cancers de l'ovaire doublent de volume tous les deux mois. Au microscope, le tissu paraît normal, simplement mal placé.",
+      "Le risque supplémentaire de cancer est faible, selon le chapitre : 1,2 point de pourcentage pour le cancer de l'ovaire et 0,5 pour les cancers du sein et de la thyroïde. Le diagnostic prend en médiane 7 ans. La cœlioscopie, une chirurgie pratiquée par de petites incisions abdominales, reste la référence pour le diagnostic et le traitement."
+     ],
+     "problems": [],
+     "source": "4d50dab850bd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51006911",
+   "id": 51006911,
+   "image": "https://cdnintech.com/books/1005100/1785217881-295507971/web-cover.jpg",
+   "score": 326,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Review says endometriosis is benign but behaves in some ways like cancer",
+    "links": [
+     {
+      "text": "endometriosis",
+      "title": "Endometriosis",
+      "url": "https://en.wikipedia.org/wiki/Endometriosis"
+     },
+     {
+      "text": "apoptosis",
+      "title": "Apoptosis",
+      "url": "https://en.wikipedia.org/wiki/Apoptosis"
+     },
+     {
+      "text": "laparoscopy",
+      "title": "Laparoscopy",
+      "url": "https://en.wikipedia.org/wiki/Laparoscopy"
+     },
+     {
+      "text": "adenomyosis",
+      "title": "Adenomyosis",
+      "url": "https://en.wikipedia.org/wiki/Adenomyosis"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A review chapter published by IntechOpen argues that endometriosis, a benign disease affecting about 10% of the population, shares several traits with malignant tumors. Endometriosis is a chronic inflammatory condition in which tissue resembling the uterine lining grows outside the uterus.",
+     "According to the chapter, the disease and its relative adenomyosis show reduced apoptosis, a form of programmed cell death, along with faster cell growth and invasion of nearby tissue. Deep lesions can spread to the bowel, urinary tract, liver, lungs and brain. They also share some gene mutations with ovarian cancers, including KRAS, PIK3CA and ARID1A.",
+     "The authors also list differences. Endometriosis nodules grow about 0.09 mm a year, while some ovarian cancers double in volume every two months. The tissue looks normal under a microscope, just misplaced.",
+     "The added cancer risk is small, the chapter says: 1.2 percentage points for ovarian cancer and 0.5 for breast and thyroid cancer. Diagnosis takes a median of 7 years, and laparoscopy, keyhole surgery through small abdominal cuts, remains the standard for diagnosis and treatment."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797948505,
+   "title": "Endometriosis: A Cancer-Like Phenomenon",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.intechopen.com/chapters/1241764"
+  },
+  "51008514": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "ricobecks",
+   "comments": 14,
+   "embed_url": "https://semblense.ricobeck.de",
+   "fr": {
+    "summary": {
+     "headline": "Un développeur publie Semblense, une application Mac pour les serveurs photo Immich",
+     "links": [
+      {
+       "text": "clé API",
+       "title": "API key",
+       "url": "https://en.wikipedia.org/wiki/API_key"
+      },
+      {
+       "text": "OCR",
+       "title": "Reconnaissance optique de caractères",
+       "url": "https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res"
+      },
+      {
+       "text": "effet Ken Burns",
+       "title": "Effet Ken Burns",
+       "url": "https://fr.wikipedia.org/wiki/Effet_Ken_Burns"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Semblense, une nouvelle application pour macOS, permet de parcourir et de gérer des photos stockées sur Immich, une solution auto-hébergée qui remplace les services photo en ligne. Le guide d'utilisation de l'application décrit ses fonctions.",
+      "Pour se connecter, l'utilisateur saisit l'adresse de son serveur Immich et une clé API, un code qui donne accès à l'application. Celle-ci affiche une grille de la photothèque, une visionneuse et un panneau d'informations. La recherche s'appuie sur Smart Search d'Immich ou sur l'OCR, un logiciel qui lit le texte dans les images. Les résultats peuvent s'afficher sur une carte Apple Maps.",
+      "Les albums, les favoris et les notes de une à cinq étoiles sont enregistrés dans Immich. L'utilisateur peut importer des photos depuis le Mac, recadrer et faire pivoter les images, parcourir les visages reconnus par Immich et consulter la photothèque partagée d'un partenaire.",
+      "Les diaporamas utilisent l'effet Ken Burns, un lent mouvement de panoramique et de zoom. Par défaut, chaque photo reste affichée sept secondes, avec des fondus enchaînés de deux secondes. La musique peut venir de Jellyfin, Navidrome, Music Assistant ou Apple Music. Les vignettes et les aperçus déjà consultés sont mis en cache pour une navigation hors connexion."
+     ],
+     "problems": [],
+     "source": "ec01502a62cb",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51008514",
+   "id": 51008514,
+   "image": "https://semblense.ricobeck.de/assets/social-preview.jpg",
+   "score": 34,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Semblense, a Mac app for Immich photo servers",
+    "links": [
+     {
+      "text": "API key",
+      "title": "API key",
+      "url": "https://en.wikipedia.org/wiki/API_key"
+     },
+     {
+      "text": "OCR",
+      "title": "Optical character recognition",
+      "url": "https://en.wikipedia.org/wiki/Optical_character_recognition"
+     },
+     {
+      "text": "Ken Burns effect",
+      "title": "Ken Burns effect",
+      "url": "https://en.wikipedia.org/wiki/Ken_Burns_effect"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Semblense, a new macOS app, lets users browse and manage photos stored on Immich, a self-hosted alternative to cloud photo services. The app's user guide describes its features.",
+     "Users connect by entering their Immich server address and an API key, a code that grants the app access. The app shows a library grid, a photo viewer and an information panel. Search uses Immich's Smart Search or OCR, software that reads text in images, and results can be shown on an Apple Maps view.",
+     "Albums, favorites and one-to-five-star ratings are stored in Immich. Users can import photos from the Mac, crop and rotate images, browse faces recognized by Immich and view a partner's shared library.",
+     "Slideshows use the Ken Burns effect, slow panning and zooming, with seven-second photos and two-second crossfades by default. Music can come from Jellyfin, Navidrome, Music Assistant or Apple Music. Thumbnails and viewed previews are cached for offline browsing."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797954788,
+   "title": "Show HN: Native macOS Immich App",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://semblense.ricobeck.de"
+  },
+  "51008586": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "notfried",
+   "comments": 103,
+   "discussion": {
+    "additions": [
+     "A commenter says Mistral's new Nano model scores about the same as a rival Chinese model on a cyber security index from Artificial Analysis.",
+     "A commenter says Mistral's models answer more questions than US models do, and compares its openness to a local shop rather than a court room.",
+     "A commenter notes that the program lists public institutions first, but also includes for-profit companies such as ASML and Samsung."
+    ],
+    "comment_count": 103,
+    "comments_read": 65,
+    "disagreement": "Some commenters say Mistral is not competitive with top closed models and that its science program has shown few results so far. One says it mainly markets itself as an alternative to US labs.",
+    "links": [
+     {
+      "label": "Mistral 7B announcement, the company's earlier open model",
+      "url": "https://mistral.ai/news/announcing-mistral-7b/"
+     },
+     {
+      "label": "Related Hacker News discussion linked by a commenter",
+      "url": "https://news.ycombinator.com/item?id=51009480"
+     }
+    ],
+    "main_view": "Most commenters praise Mistral's open approach to science, saying it releases methods, datasets and thinking traces that others can reuse. Several say its small new models are strong for their size, though some doubt they match the best closed models.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que le nouveau modèle Nano de Mistral obtient à peu près le même score qu'un modèle chinois concurrent sur un indice de cybersécurité établi par Artificial Analysis.",
+      "Un commentateur affirme que les modèles de Mistral répondent à plus de questions que les modèles américains. Il compare son ouverture à celle d'une boutique de quartier plutôt qu'à celle d'un tribunal.",
+      "Un commentateur relève que le programme cite d'abord des institutions publiques, mais qu'il compte aussi des entreprises à but lucratif comme ASML et Samsung."
+     ],
+     "disagreement": "Certains commentateurs estiment que Mistral ne rivalise pas avec les meilleurs modèles fermés et que son programme scientifique a produit peu de résultats jusqu'ici. L'un d'eux affirme que l'entreprise se présente surtout comme une alternative aux laboratoires américains.",
+     "links": [
+      {
+       "label": "Annonce de Mistral 7B, précédent modèle ouvert de l'entreprise",
+       "url": "https://mistral.ai/news/announcing-mistral-7b/"
+      },
+      {
+       "label": "Discussion liée sur Hacker News, signalée par un commentateur",
+       "url": "https://news.ycombinator.com/item?id=51009480"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'approche ouverte de Mistral en matière de science. Selon eux, l'entreprise publie des méthodes, des jeux de données et des traces de raisonnement que d'autres peuvent réutiliser. Plusieurs jugent ses nouveaux petits modèles performants pour leur taille, même si certains doutent qu'ils égalent les meilleurs modèles fermés.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e50648518757",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Mistral AI crée une équipe de recherche consacrée à des outils d'IA ouverts pour la science",
+     "links": [
+      {
+       "text": "modèles à poids ouverts",
+       "title": "Open-source artificial intelligence",
+       "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+      },
+      {
+       "text": "Olympiades internationales de mathématiques",
+       "title": "Olympiades internationales de mathématiques",
+       "url": "https://fr.wikipedia.org/wiki/Olympiades_internationales_de_math%C3%A9matiques"
+      },
+      {
+       "text": "Grand collisionneur de hadrons",
+       "title": "Grand collisionneur de hadrons",
+       "url": "https://fr.wikipedia.org/wiki/Grand_collisionneur_de_hadrons"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Mistral AI, une entreprise française d'intelligence artificielle, a lancé Mistral Discovery, une équipe de recherche chargée de créer des modèles et des outils d'IA ouverts pour les scientifiques. Selon l'entreprise, les scientifiques ont de moins en moins d'accès garanti aux modèles fermés que contrôlent quelques sociétés.",
+      "L'équipe compte une douzaine de scientifiques et travaille depuis quelques mois, surtout sur la physique. Elle prévoit des simulations d'atomes, de molécules et de matériaux fondées sur l'apprentissage automatique, pour l'énergie propre, le génie chimique et la découverte de médicaments.",
+      "Mistral affirme que ses modèles Mistral 5 Flash et Nano dominent les modèles à poids ouverts, dont les paramètres internes sont publiés, sur les tests en physique et en mathématiques. Selon l'entreprise, Flash a obtenu 42 sur 42 aux Olympiades internationales de mathématiques de cette année, pour moins de 1 dollar. Nano aurait trouvé quatre solutions à des problèmes d'Erdős sur un ordinateur portable d'étudiant, pour moins de 3 dollars.",
+      "Parmi les partenaires figurent le CNRS, l'INRIA, le CERN, ASML et Samsung. Avec le CERN, Mistral a signé une déclaration d'intention pour entraîner un modèle sur des milliards de collisions simulées du Grand collisionneur de hadrons, le plus grand accélérateur de particules au monde."
+     ],
+     "problems": [
+      "Headline has 16 words (max 14)."
+     ],
+     "source": "ad1f9caa828b",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51008586",
+   "id": 51008586,
+   "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+   "score": 503,
+   "summary": {
+    "article_type": "release",
+    "headline": "Mistral AI launches research team to build open AI tools for science",
+    "links": [
+     {
+      "text": "open-weight models",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     },
+     {
+      "text": "International Mathematical Olympiad",
+      "title": "International Mathematical Olympiad",
+      "url": "https://en.wikipedia.org/wiki/International_Mathematical_Olympiad"
+     },
+     {
+      "text": "Large Hadron Collider",
+      "title": "Large Hadron Collider",
+      "url": "https://en.wikipedia.org/wiki/Large_Hadron_Collider"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mistral AI, a French artificial intelligence company, has launched Mistral Discovery, a research team that will build open AI models and tools for scientists. The company says scientists increasingly lack guaranteed access to the closed models a few firms control.",
+     "The team has about a dozen scientists and has worked for a few months, mainly on physics. It plans to build machine-learning simulations of atoms, molecules and materials for clean energy, chemical engineering and drug discovery.",
+     "Mistral says its Mistral 5 Flash and Nano models lead open-weight models, whose internal settings are published for anyone to run, on physics and mathematics benchmarks. According to the company, Flash scored a perfect 42 out of 42 on this year's International Mathematical Olympiad for under $1. It says Nano found four solutions to Erdős problems on a student laptop for under $3.",
+     "Partners include CNRS, INRIA, CERN, ASML and Samsung. With CERN, Mistral signed a statement of intent to train a model on billions of simulated collisions from the Large Hadron Collider, the world's largest particle accelerator."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797955089,
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  },
+  "51009012": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "mooreds",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Un pirate a pénétré les systèmes du W3C par son validateur HTML",
+     "links": [
+      {
+       "text": "W3C",
+       "title": "World Wide Web Consortium",
+       "url": "https://fr.wikipedia.org/wiki/World_Wide_Web_Consortium"
+      },
+      {
+       "text": "clés SSH",
+       "title": "Secure Shell",
+       "url": "https://fr.wikipedia.org/wiki/Secure_Shell"
+      },
+      {
+       "text": "hachée",
+       "title": "Fonction de hachage cryptographique",
+       "url": "https://fr.wikipedia.org/wiki/Fonction_de_hachage_cryptographique"
+      },
+      {
+       "text": "hameçonnage",
+       "title": "Hameçonnage",
+       "url": "https://fr.wikipedia.org/wiki/Hame%C3%A7onnage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un pirate s'est introduit dans une partie des systèmes internes du W3C, l'organisme qui fixe les normes du web, les 19 et 20 décembre 2026, selon l'organisation.",
+      "L'intrus est entré par une faille du Nu HTML Checker, le service derrière le validateur HTML du W3C, et a exécuté des commandes sur ses serveurs. Pendant 32 heures, il a utilisé des clés SSH, des identifiants numériques de connexion aux serveurs, et des mots de passe trouvés en chemin pour atteindre d'autres systèmes.",
+      "Selon le W3C, le pirate a pu lire les mots de passe des comptes sous forme hachée, une version brouillée qui peut être cassée hors ligne. Des fiches de membres, certaines boîtes mail d'employés et du conseil d'administration, des documents internes et du code source ont aussi été exposés. Le pirate a cherché dans les courriels volés des termes liés aux paiements et à la banque, ce qui suggère un mobile financier. Le W3C affirme que ses spécifications n'ont pas été modifiées.",
+      "Une alerte sur un jeton d'accès inconnu a révélé l'intrusion. Le W3C a réinitialisé tous les mots de passe, révoqué les identifiants volés et mis tous ses validateurs hors ligne. Il appelle les utilisateurs à se méfier de l'hameçonnage et des fausses demandes de paiement."
+     ],
+     "problems": [],
+     "source": "b1f20d3e15ad",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51009012",
+   "id": 51009012,
+   "image": "https://www.w3.org/assets/website-2021/images/w3c-opengraph-image.png",
+   "score": 36,
+   "summary": {
+    "article_type": "news",
+    "headline": "Attacker breached W3C systems through its HTML validator",
+    "links": [
+     {
+      "text": "W3C",
+      "title": "World Wide Web Consortium",
+      "url": "https://en.wikipedia.org/wiki/World_Wide_Web_Consortium"
+     },
+     {
+      "text": "SSH keys",
+      "title": "SSH",
+      "url": "https://en.wikipedia.org/wiki/SSH"
+     },
+     {
+      "text": "hashed",
+      "title": "Cryptographic hash function",
+      "url": "https://en.wikipedia.org/wiki/Cryptographic_hash_function"
+     },
+     {
+      "text": "phishing",
+      "title": "Phishing",
+      "url": "https://en.wikipedia.org/wiki/Phishing"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "An attacker broke into part of the internal systems of the W3C, the body that sets standards for the web, on 19 and 20 December 2026, the organization says.",
+     "The intruder got in through a flaw in the Nu HTML Checker, the service behind W3C's HTML validator, and ran commands on its servers. Over 32 hours, the attacker used SSH keys, digital credentials for logging into servers, and passwords found along the way to reach other systems.",
+     "W3C says the attacker could read hashed account passwords, scrambled forms that can still be cracked offline. Member records, some staff and board mailboxes, internal documents and source code were also exposed. The attacker searched stolen mail for payment and banking terms, suggesting a financial motive. W3C says its specifications were not changed.",
+     "An alert about an unknown access token revealed the intrusion. W3C has reset all account passwords, revoked stolen credentials and taken all its validators offline. It warns users to watch for phishing and fake payment requests."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797956606,
+   "title": "W3C Security incident of 19–20 December 2026",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+  },
+  "51009951": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "borisjabes",
+   "comments": 106,
+   "discussion": {
+    "additions": [
+     "One commenter says a conversation was moved from Opus 5.5 to 5.6 automatically, and the opt-out setting was no longer available on their account.",
+     "A commenter points to company support notes. They say the same retention rule already applies to its Mythos model, so the change was not a surprise to those who read the policy.",
+     "Several commenters say the model refuses more requests than rival models do, which they count as a separate reason to leave."
+    ],
+    "comment_count": 106,
+    "comments_read": 75,
+    "disagreement": "A few commenters argue that the backlash will not matter much, since the company has grown large and power users have few easy alternatives. Others note that data retention is not the same as training on data, and that the company already kept logs for its other models.",
+    "links": [
+     {
+      "label": "Anthropic support page on data retention for covered models",
+      "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+     }
+    ],
+    "main_view": "Most commenters are angry that Anthropic now keeps data from its new Opus 5.6 model by default, and many say they plan to cancel or switch to rival services. Several link the move to the company's recent public listing and to a pattern of changes that users did not expect.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme qu'une conversation a été basculée automatiquement d'Opus 5.5 vers 5.6, et que l'option de refus n'était plus disponible sur son compte.",
+      "Un commentateur cite des notes d'assistance de l'entreprise. Selon lui, la même règle de conservation s'applique déjà à son modèle Mythos, si bien que le changement n'a pas surpris ceux qui avaient lu la politique.",
+      "Plusieurs commentateurs disent que le modèle refuse davantage de requêtes que les modèles concurrents. Ils y voient une raison supplémentaire de partir."
+     ],
+     "disagreement": "Quelques commentateurs estiment que cette fronde aura peu d'effet. Selon eux, l'entreprise a pris beaucoup d'ampleur et les utilisateurs intensifs ont peu d'alternatives simples. D'autres rappellent que conserver des données n'équivaut pas à s'en servir pour l'entraînement, et que l'entreprise gardait déjà des journaux pour ses autres modèles.",
+     "links": [
+      {
+       "label": "Page d'assistance d'Anthropic sur la conservation des données des modèles concernés",
+       "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models"
+      }
+     ],
+     "main_view": "La plupart des commentateurs reprochent à Anthropic de conserver désormais par défaut les données de son nouveau modèle, Opus 5.6. Beaucoup disent vouloir résilier leur abonnement ou passer à des services concurrents. Plusieurs relient cette décision à la récente introduction en Bourse de l'entreprise et à une série de changements que les utilisateurs n'attendaient pas.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "44ba30096550",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Le modèle Claude Opus 5.6 d'Anthropic conserve les données des clients par défaut",
+     "links": [
+      {
+       "text": "Anthropic",
+       "title": "Anthropic",
+       "url": "https://fr.wikipedia.org/wiki/Anthropic"
+      },
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Claude Opus 5.6, la nouvelle version du modèle d'IA d'Anthropic, conserve par défaut les données des clients, selon un avis publié sur la page des mises à jour de l'entreprise. La règle s'applique que les clients utilisent le modèle directement auprès d'Anthropic ou via un fournisseur de cloud.",
+      "Certains clients bénéficient d'une « conservation zéro des données », ou ZDR, un dispositif par lequel Anthropic ne stocke pas leurs données. L'API Claude est l'interface qu'utilisent les programmes pour envoyer des requêtes au modèle. Sur celle-ci, les clients sous ZDR qui ne peuvent pas la conserver avec Opus 5.6 recevront un message d'erreur jusqu'à ce qu'ils activent la conservation. Anthropic leur demande de vérifier leur éligibilité avant de basculer.",
+      "Des mises à jour antérieures sur la même page portent sur les sorties structurées, une fonction qui impose aux réponses un format fixe. Selon la page, la conformité à ce format n'est plus garantie sur Opus 5.6 et Sonnet 5.6. À partir du 5 janvier 2027, une fonction expérimentale de « conseiller » dans Claude Code, l'outil de programmation d'Anthropic, sera désactivée par défaut."
+     ],
+     "problems": [],
+     "source": "713b89255d62",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51009951",
+   "id": 51009951,
+   "image": "https://assets.claude.com/26405c035709d52fa89dc05b741a4bf2a229fac9.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+   "score": 207,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic's Claude Opus 5.6 model requires data retention by default",
+    "links": [
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Claude Opus 5.6, the newest version of Anthropic's AI model, keeps customer data by default, according to a notice on the company's update page. The rule applies whether customers use the model directly from Anthropic or through a cloud provider.",
+     "Some customers have zero data retention, or ZDR, an arrangement under which Anthropic does not store their data. The Claude API is the interface programs use to send requests to the model. On it, customers with ZDR who are not eligible to keep it with Opus 5.6 will get an error until they turn retention on. Anthropic tells them to check their eligibility before switching.",
+     "Earlier updates on the same page cover structured outputs, a feature that forces answers into a fixed format. The page says they no longer guarantee a match on Opus 5.6 and Sonnet 5.6. From January 5, 2027, an experimental \"advisor\" feature in Claude Code, Anthropic's coding tool, will be off by default."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797960092,
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+  },
+  "51010508": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "garygitton",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Le langage Rattle d'Anthropic repose surtout sur du code libre, selon un audit",
+     "links": [
+      {
+       "text": "compilateurs",
+       "title": "Compilateur",
+       "url": "https://fr.wikipedia.org/wiki/Compilateur"
+      },
+      {
+       "text": "GPL",
+       "title": "Licence publique générale GNU",
+       "url": "https://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_GNU"
+      },
+      {
+       "text": "licence Apache-2.0",
+       "title": "Licence Apache",
+       "url": "https://fr.wikipedia.org/wiki/Licence_Apache"
+      },
+      {
+       "text": "C++",
+       "title": "C++",
+       "url": "https://fr.wikipedia.org/wiki/C%2B%2B"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Gary Gitton dit avoir audité Rattle, un langage de programmation publié par Anthropic le 17 décembre 2026. Selon lui, environ 70 % de ses 13,28 millions de lignes traduisent ou réécrivent des projets libres existants.",
+      "Gary Gitton a comparé le code à celui de 68 dépôts. Il affirme que seuls 0,003 % correspondent à un copier-coller littéral, car le code a été réécrit dans une nouvelle syntaxe. Selon son décompte, 52,0 % sont traduits ou adaptés, surtout à partir de Mathlib4, une bibliothèque de démonstrations mathématiques. Encore 18,3 % réécrivent des compilateurs, des programmes qui transforment le code en instructions machine, et d'autres travaux antérieurs. Les scripts de démonstration générés par IA représentent 20,4 %, les tests et documents 9,3 %. Il estime que 5,8 %, soit environ 773 000 lignes, sont réellement nouveaux.",
+      "Il n'a trouvé aucun code sous licence GPL copié, une licence qui impose que les œuvres dérivées restent libres, et dit n'avoir constaté aucune copie illégale. Mais un fichier contient 653 des 668 constantes de fast_float, une bibliothèque libre écrite en C++. Ce fichier porte un en-tête de copyright d'Anthropic et ne figure pas dans le fichier de crédits du projet.",
+      "Rattle est publié sous licence Apache-2.0, qui autorise une large réutilisation."
+     ],
+     "problems": [],
+     "source": "3fe165e7aaa2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51010508",
+   "id": 51010508,
+   "image": "https://www.garygitton.com/assets/card_rattle_audit_og.png",
+   "score": 7,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Audit says most of Anthropic's Rattle language derives from open-source code",
+    "links": [
+     {
+      "text": "compilers",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     },
+     {
+      "text": "GPL",
+      "title": "GNU General Public License",
+      "url": "https://en.wikipedia.org/wiki/GNU_General_Public_License"
+     },
+     {
+      "text": "Apache-2.0 license",
+      "title": "Apache License",
+      "url": "https://en.wikipedia.org/wiki/Apache_License"
+     },
+     {
+      "text": "C++",
+      "title": "C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Gary Gitton says he audited Rattle, a programming language Anthropic released on December 17, 2026. He says about 70% of its 13.28 million lines translate or re-implement existing open-source projects.",
+     "Gitton compared the code against 68 repositories. He says only 0.003% matched as literal copy-paste, because the code was rewritten in a new syntax. By his count, 52.0% is translated or ported, mostly from Mathlib4, a library of mathematical proofs. Another 18.3% re-implements compilers, programs that turn code into machine instructions, and other prior work. AI-generated proof scripts make up 20.4%, and tests and documents 9.3%. He estimates 5.8%, about 773,000 lines, is genuinely new.",
+     "He found no copied GPL code, licensed under rules requiring derived works stay open, and says he saw no illegal copying. But one file holds 653 of 668 constants from fast_float, an open-source C++ library, under an Anthropic copyright header and is missing from the project's credits file.",
+     "Rattle is published under the Apache-2.0 license, which allows broad reuse."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797962205,
+   "title": "I Audited Rattle, Anthropic's New Language: 70% Open Source, 6% New Code",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://www.garygitton.com/notes/rattle-lineage-audit"
   }
  }
 }
