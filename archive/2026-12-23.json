@@ -1,0 +1,2880 @@
+{
+ "day": "2026-12-23",
+ "stories": {
+  "50984879": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "todsacerdoti",
+   "comments": 9,
+   "fr": {
+    "summary": {
+     "headline": "Les versions stables des logiciels deviennent intenables, selon un blogueur",
+     "links": [
+      {
+       "text": "backporting",
+       "title": "Rétroportage",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9troportage"
+      },
+      {
+       "text": "distributions Linux",
+       "title": "Distribution Linux",
+       "url": "https://fr.wikipedia.org/wiki/Distribution_Linux"
+      },
+      {
+       "text": "rolling release",
+       "title": "Rolling release",
+       "url": "https://fr.wikipedia.org/wiki/Rolling_release"
+      },
+      {
+       "text": "noyau Linux",
+       "title": "Noyau Linux",
+       "url": "https://fr.wikipedia.org/wiki/Noyau_Linux"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un administrateur système de l'université de Toronto estime que les « versions stables » des logiciels open source ne resteront sans doute plus viables très longtemps.",
+      "Selon l'auteur, les entreprises dépensent beaucoup pour trouver des failles de sécurité dans les logiciels libres et open source. Mais peu d'argent sert à les corriger. En réaction, les mainteneurs bénévoles abandonnent le support des anciennes versions, et ne gardent parfois que la version actuelle. Le backporting, qui consiste à reporter les correctifs dans les anciennes versions, demande un temps qui manque.",
+      "Les distributions Linux figent depuis longtemps les versions des paquets à leur sortie, puis les corrigent pendant des années. L'auteur affirme que ces distributions disposent de moins de moyens que les projets d'origine et ne peuvent pas suivre non plus. Les organisations devront plutôt passer à un modèle de rolling release, avec des mises à jour régulières vers les versions actuelles. Il s'attend à ce que cela provoque davantage de pannes.",
+      "Selon lui, payer des éditeurs commerciaux ne résoudra pas le problème, car corriger les failles coûte désormais plus cher que de les trouver. Il ajoute que le noyau Linux lui-même applique une politique de support des versions de plus en plus limitée."
+     ],
+     "problems": [],
+     "source": "d82c52b98163",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50984879",
+   "id": 50984879,
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261221193527/https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+   "score": 36,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger argues stable software versions are becoming unsustainable",
+    "links": [
+     {
+      "text": "Backporting",
+      "title": "Backporting",
+      "url": "https://en.wikipedia.org/wiki/Backporting"
+     },
+     {
+      "text": "Linux distributions",
+      "title": "Linux distribution",
+      "url": "https://en.wikipedia.org/wiki/Linux_distribution"
+     },
+     {
+      "text": "rolling release",
+      "title": "Rolling release",
+      "url": "https://en.wikipedia.org/wiki/Rolling_release"
+     },
+     {
+      "text": "Linux kernel",
+      "title": "Linux kernel",
+      "url": "https://en.wikipedia.org/wiki/Linux_kernel"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a system administrator at the University of Toronto argues that \"stable versions\" of open source software are unlikely to remain viable for much longer.",
+     "The author writes that companies are spending heavily on finding security flaws in free and open source software, but little money goes to fixing them. In response, volunteer maintainers are dropping support for older versions, sometimes keeping only the current one. Backporting, or copying fixes into older versions, takes scarce time.",
+     "Linux distributions have long frozen package versions at release and patched them for years. The author says distributions have fewer resources than the original projects and cannot keep up either. Organizations will instead have to move to a rolling release model, upgrading to current versions regularly, which he expects to break more things.",
+     "He argues that paying commercial vendors will not solve the problem, since fixing flaws now costs more than finding them. He adds that the Linux kernel itself has an increasingly limited version support policy."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797822302,
+   "title": "We're probably looking at the end of running \"stable versions\"",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore"
+  },
+  "50991783": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "gjvc",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur recrée le Rekursiv, ordinateur de Linn des années 1980, sur une puce programmable",
+     "links": [
+      {
+       "text": "FPGA",
+       "title": "FPGA",
+       "url": "https://fr.wikipedia.org/wiki/FPGA"
+      },
+      {
+       "text": "microcode",
+       "title": "Microprogrammation",
+       "url": "https://fr.wikipedia.org/wiki/Microprogrammation"
+      },
+      {
+       "text": "Smalltalk-80",
+       "title": "Smalltalk",
+       "url": "https://fr.wikipedia.org/wiki/Smalltalk"
+      },
+      {
+       "text": "RISC-V",
+       "title": "RISC-V",
+       "url": "https://fr.wikipedia.org/wiki/RISC-V"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur a reconstruit le Rekursiv, un processeur orienté objet conçu dans les années 1980 par le fabricant écossais de matériel hi-fi Linn Products. La reconstruction repose sur un FPGA, une puce que l'on peut recâbler pour imiter d'autres circuits.",
+      "Linn, fabricant de la platine vinyle Sondek LP12, voulait un logiciel pour suivre la production de son usine. Son langage, LINGO, tournait trop lentement sur les ordinateurs VAX de l'entreprise. Le fondateur, Ivor Tiefenbrun, a donc financé une machine dédiée. Le Rekursiv gérait les objets au niveau matériel. Un programme pouvait demander le champ d'un objet sans savoir où celui-ci était stocké, même sur disque.",
+      "La reconstruction s'appuie sur le livre de David Harland paru en 1988 et fait tourner le bureau Smalltalk-80 de Xerox, datant de 1983. Aucun microcode original de Linn n'était disponible. Ce code de bas niveau définit les instructions du processeur. L'auteur a donc écrit un interpréteur Smalltalk dans ce microcode.",
+      "Le système fonctionne sur le MEGA65, une recréation moderne du Commodore 65, ainsi que dans un émulateur. L'auteur détaille les points où sa conception s'écarte du livre, dont un petit processeur RISC-V qui charge les objets depuis une carte SD."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "d348d47f7e16",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50991783",
+   "id": 50991783,
+   "image": "https://opengraph.githubassets.com/1/rdaum/rekursiv",
+   "score": 26,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer rebuilds Linn's 1980s Rekursiv computer on modern programmable chip",
+    "links": [
+     {
+      "text": "FPGA",
+      "title": "Field-programmable gate array",
+      "url": "https://en.wikipedia.org/wiki/Field-programmable_gate_array"
+     },
+     {
+      "text": "microcode",
+      "title": "Microcode",
+      "url": "https://en.wikipedia.org/wiki/Microcode"
+     },
+     {
+      "text": "Smalltalk-80",
+      "title": "Smalltalk",
+      "url": "https://en.wikipedia.org/wiki/Smalltalk"
+     },
+     {
+      "text": "RISC-V",
+      "title": "RISC-V",
+      "url": "https://en.wikipedia.org/wiki/RISC-V"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer has reconstructed Rekursiv, an object-oriented processor built in the 1980s by the Scottish hi-fi maker Linn Products. The rebuild uses an FPGA, a chip that can be rewired to act as other hardware.",
+     "Linn, maker of the Sondek LP12 turntable, wanted software to track its factory. Its language, LINGO, ran too slowly on the company's VAX computers, so founder Ivor Tiefenbrun funded a dedicated machine. Rekursiv handled objects in hardware: a program could ask for an object's field without knowing where it was stored, even on disk.",
+     "The reconstruction is based on David Harland's 1988 book and runs the 1983 Xerox Smalltalk-80 desktop. No original Linn microcode, the low-level code defining the processor's instructions, was available, so the author wrote a Smalltalk interpreter in that microcode.",
+     "It runs on the MEGA65, a modern recreation of the Commodore 65, and in an emulator. The author lists where the design differs from the book, including a small RISC-V processor that loads objects from an SD card."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797866270,
+   "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://github.com/rdaum/rekursiv"
+  },
+  "50991945": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "SwiftyBug",
+   "comments": 7,
+   "fr": {
+    "summary": {
+     "headline": "Next.js permet à titre expérimental d'écrire des points d'accès d'API en Go",
+     "links": [
+      {
+       "text": "Next.js",
+       "title": "Next.js",
+       "url": "https://fr.wikipedia.org/wiki/Next.js"
+      },
+      {
+       "text": "Go",
+       "title": "Go (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Go_(langage)"
+      },
+      {
+       "text": "WebSockets",
+       "title": "WebSocket",
+       "url": "https://fr.wikipedia.org/wiki/WebSocket"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Next.js, un framework répandu pour créer des sites web en JavaScript, permet désormais aux développeurs d'écrire des points d'accès d'API en Go, selon sa documentation. La fonction est expérimentale et doit être activée dans les paramètres du projet.",
+      "Les développeurs placent un fichier nommé route.go dans un dossier, et Next.js le sert à l'adresse web correspondante. Des fonctions portant le nom des types de requêtes web, comme GET ou POST, traitent chaque sorte de requête. La compilation et le développement exigent Go 1.24 ou une version plus récente, mais pas l'exécution d'une version finale.",
+      "En production, toutes les routes Go sont compilées en un seul programme, qui tourne dans un processus unique. Un plantage ou un échec au démarrage de ce processus touche toutes les routes Go, indique la documentation. Une erreur de compilation dans une seule route fait échouer toute la compilation.",
+      "Certaines fonctions ne sont pas prises en charge. C'est le cas de WebSockets, un protocole de connexions en direct dans les deux sens, et de la compilation croisée pour d'autres systèmes. La compilation désactive cgo, l'outil qui permet à Go d'appeler du code C. La machine de compilation doit donc correspondre au système de déploiement."
+     ],
+     "problems": [],
+     "source": "af6ff09b12af",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50991945",
+   "id": 50991945,
+   "image": "https://nextjs.org/api/og?title=route.go&section=File-system+conventions&sig=6004001e764b3c3a",
+   "score": 37,
+   "summary": {
+    "article_type": "release",
+    "headline": "Next.js adds experimental support for API endpoints written in Go",
+    "links": [
+     {
+      "text": "Next.js",
+      "title": "Next.js",
+      "url": "https://en.wikipedia.org/wiki/Next.js"
+     },
+     {
+      "text": "Go",
+      "title": "Go (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)"
+     },
+     {
+      "text": "WebSockets",
+      "title": "WebSocket",
+      "url": "https://en.wikipedia.org/wiki/WebSocket"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Next.js, a popular framework for building websites with JavaScript, now lets developers write API endpoints in Go, according to its documentation. The feature is experimental and must be switched on in the project's settings.",
+     "Developers place a file named route.go in a folder, and Next.js serves it at the matching web address. Functions named after web request types, such as GET or POST, handle each kind of request. Building and developing requires Go 1.24 or newer, but running a finished build does not.",
+     "In production, all Go routes are compiled into one program running as a single process. A crash or startup failure in that process affects every Go route, the documentation says, and a compile error in any route fails the whole build.",
+     "Some features are unsupported, including WebSockets, a protocol for two-way live connections, and cross-compilation for other systems. Builds disable cgo, the tool that lets Go call C code, so the build machine must match the deployment system."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797866811,
+   "title": "Next.js now supports Go route handlers",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go"
+  },
+  "50998293": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "hn_acker",
+   "comments": 99,
+   "discussion": {
+    "additions": [
+     "A commenter says the bill's text requires that a crawler's user agent, the label a program gives when it visits a website, be valid and accurate. That would make it possible to enforce, though another commenter says any law that cannot be enforced is of little use.",
+     "A commenter says the governor's reasons for vetoing a separate surveillance pricing ban were things the bill already allowed. A second commenter says New York City passed its own ban on that practice."
+    ],
+    "comment_count": 99,
+    "comments_read": 32,
+    "disagreement": "One commenter says the veto was a political move, since legislators can vote yes knowing the governor will stop the bill. Another says the governor's job includes making unpopular decisions, so she should not be judged by her standing with unions.",
+    "links": [
+     {
+      "label": "New York Times article on a separate Hochul veto involving subway conductors",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-trains-conductors-veto-mta.html"
+     }
+    ],
+    "main_view": "Most commenters approve of the governor's veto of the bill, which they describe as too broad. Several say the open web, the part of the internet made of public websites, is in poor shape, though commenters disagree on how far gone it is.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur indique que le texte du projet de loi exige que l'user agent d'un robot d'indexation, l'étiquette qu'un programme affiche quand il visite un site, soit valide et exact. Cela rendrait la loi applicable. Un autre commentateur estime qu'une loi impossible à faire appliquer a peu d'utilité.",
+      "Un commentateur affirme que les raisons avancées par la gouverneure pour bloquer une autre interdiction, celle de la tarification fondée sur la surveillance, portaient sur des points que le texte permettait déjà. Un deuxième commentateur précise que la ville de New York a adopté sa propre interdiction de cette pratique."
+     ],
+     "disagreement": "Selon un commentateur, ce veto relève du calcul politique, car les élus peuvent voter pour le texte en sachant que la gouverneure le bloquera. Un autre répond que le rôle de la gouverneure implique de prendre des décisions impopulaires. Elle ne devrait donc pas être jugée sur ses relations avec les syndicats.",
+     "links": [
+      {
+       "label": "Article du New York Times sur un autre veto de Hochul concernant les conducteurs du métro",
+       "url": "https://www.nytimes.com/2026/12/18/nyregion/hochul-subway-trains-conductors-veto-mta.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs approuvent le veto opposé par la gouverneure au projet de loi, qu'ils jugent trop large. Plusieurs estiment que le web ouvert, la partie d'internet composée de sites publics, est en mauvais état. Ils divergent toutefois sur l'ampleur de ce déclin.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "635c272fa7d5",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "La gouverneure de New York rejette une loi visant les robots d'indexation anonymes",
+     "links": [
+      {
+       "text": "Electronic Frontier Foundation",
+       "title": "Electronic Frontier Foundation",
+       "url": "https://fr.wikipedia.org/wiki/Electronic_Frontier_Foundation"
+      },
+      {
+       "text": "web scraping",
+       "title": "Web scraping",
+       "url": "https://fr.wikipedia.org/wiki/Web_scraping"
+      },
+      {
+       "text": "robots d'indexation",
+       "title": "Robot d'indexation",
+       "url": "https://fr.wikipedia.org/wiki/Robot_d'indexation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "La gouverneure de l'État de New York, Kathy Hochul, a opposé son veto au Stealth Crawler Protection Act, selon l'Electronic Frontier Foundation (EFF). Cette association de défense des droits numériques s'opposait au texte.",
+      "Le projet de loi visait les « robots furtifs », des programmes automatisés qui collectent des informations publiques sur les sites web. Il aurait obligé les personnes à l'origine de ces outils à révéler leur identité et leurs objectifs.",
+      "L'EFF et 17 autres organisations de défense des libertés civiles ont écrit à Kathy Hochul que le texte « menace la vie privée numérique, compromet l'architecture fondamentale d'internet » et nuirait au journalisme indépendant. Selon l'EFF, chercheurs, journalistes, spécialistes de la sécurité et défenseurs de la vie privée dépendent des robots d'indexation anonymes pour des travaux d'intérêt public.",
+      "L'association estime que le texte allait bien au-delà du web scraping lié à l'IA, c'est-à-dire la copie massive de pages web par des logiciels. Selon elle, la loi aurait permis aux éditeurs de bloquer l'accès légal à des textes publics pour toute personne sans licence payante. L'EFF dit qu'elle continuera de plaider pour des règles ciblant précisément les préjudices liés à la collecte de données par l'IA."
+     ],
+     "problems": [],
+     "source": "103e856bbe3a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50998293",
+   "id": 50998293,
+   "image": "https://www.eff.org/files/banner_library/ai-scraping-v6-crt.jpg",
+   "score": 390,
+   "summary": {
+    "article_type": "news",
+    "headline": "New York governor vetoes bill restricting anonymous web crawlers",
+    "links": [
+     {
+      "text": "Electronic Frontier Foundation",
+      "title": "Electronic Frontier Foundation",
+      "url": "https://en.wikipedia.org/wiki/Electronic_Frontier_Foundation"
+     },
+     {
+      "text": "web scraping",
+      "title": "Web scraping",
+      "url": "https://en.wikipedia.org/wiki/Web_scraping"
+     },
+     {
+      "text": "crawlers",
+      "title": "Web crawler",
+      "url": "https://en.wikipedia.org/wiki/Web_crawler"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "New York Governor Kathy Hochul has vetoed the Stealth Crawler Protection Act, according to the Electronic Frontier Foundation (EFF), a digital rights group that opposed the bill.",
+     "The bill targeted \"stealth crawlers\", automated programs that collect publicly available information from websites. It would have required the people behind such tools to disclose their identity and purpose.",
+     "EFF and 17 other civil rights organizations wrote to Hochul that the bill \"threatens digital privacy, compromises the foundational architecture of the internet\" and would harm independent journalism. EFF says researchers, journalists, security professionals and privacy advocates depend on anonymous crawlers for public-interest work.",
+     "The group argues the bill reached far beyond AI-related web scraping, the bulk copying of web pages by software. It says the law would have let publishers block lawful access to public text by anyone without a paid license. EFF says it will keep pushing for rules aimed narrowly at harms from AI crawling."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797891096,
+   "title": "New York governor vetoes threat to the open web",
+   "topics": [
+    "policy"
+   ],
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+  },
+  "51004897": {
+   "article_status": "full",
+   "best_rank": 27,
+   "by": "g0xA52A2A",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Un développeur raconte comment il a testé une version Haskell de l'algorithme Raft",
+     "links": [
+      {
+       "text": "algorithme de consensus Raft",
+       "title": "Raft (algorithm)",
+       "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)"
+      },
+      {
+       "text": "Haskell",
+       "title": "Haskell",
+       "url": "https://fr.wikipedia.org/wiki/Haskell"
+      },
+      {
+       "text": "logique temporelle linéaire",
+       "title": "Logique temporelle linéaire",
+       "url": "https://fr.wikipedia.org/wiki/Logique_temporelle_lin%C3%A9aire"
+      },
+      {
+       "text": "vérificateur de linéarisabilité",
+       "title": "Linearizability",
+       "url": "https://en.wikipedia.org/wiki/Linearizability"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur Laurent René de Cotret décrit comment il a testé raft-consensus, son implémentation en Haskell de l'algorithme de consensus Raft. Raft est une méthode qui permet à des serveurs de s'accorder sur des données partagées.",
+      "Il dit avoir tenté de reproduire gratuitement l'approche d'Antithesis, une entreprise qui vend des tests par simulation déterministe. Cette méthode rejoue toutes les sources de hasard, comme le minutage des threads et les pannes réseau, à partir d'une seule graine. Les bugs peuvent ainsi être reproduits à l'identique.",
+      "Il a utilisé io-sim, une bibliothèque qui simule l'environnement d'exécution de Haskell sans entrées ni sorties réelles, et y a injecté des pannes comme des partitions réseau. Il a vérifié les résultats avec la logique temporelle linéaire, une notation pour énoncer des règles sur des suites d'événements. Il s'est aussi servi d'un vérificateur de linéarisabilité qu'il a écrit et publié séparément.",
+      "Les tests ont révélé plusieurs bugs : une situation de compétition, des votes non enregistrés sur disque, plusieurs leaders simultanés et des entrées de journal perdues. Il a aussi utilisé Jepsen, un outil de test par injection de pannes, sur de vrais programmes. Une exécution nocturne simule environ 12 heures d'activité du cluster en une heure."
+     ],
+     "problems": [],
+     "source": "25a8a84e0c8d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51004897",
+   "id": 51004897,
+   "score": 58,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developer describes testing a Haskell version of the Raft consensus algorithm",
+    "links": [
+     {
+      "text": "Raft consensus algorithm",
+      "title": "Raft (algorithm)",
+      "url": "https://en.wikipedia.org/wiki/Raft_(algorithm)"
+     },
+     {
+      "text": "Haskell",
+      "title": "Haskell",
+      "url": "https://en.wikipedia.org/wiki/Haskell"
+     },
+     {
+      "text": "linear temporal logic",
+      "title": "Linear temporal logic",
+      "url": "https://en.wikipedia.org/wiki/Linear_temporal_logic"
+     },
+     {
+      "text": "linearizability checker",
+      "title": "Linearizability",
+      "url": "https://en.wikipedia.org/wiki/Linearizability"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer Laurent René de Cotret describes how he tested raft-consensus, his Haskell implementation of the Raft consensus algorithm. Raft is a method for servers to agree on shared data.",
+     "He says he tried to copy, for free, the approach of Antithesis, a company that sells deterministic simulation testing. This method replays every source of randomness, such as thread timing and network faults, from a single seed, so bugs can be reproduced exactly.",
+     "He used io-sim, a library that simulates the Haskell runtime without real input or output, and injected faults such as network partitions. He checked results with linear temporal logic, a notation for rules about sequences of events, and with a linearizability checker he wrote and released separately.",
+     "The tests found bugs including a race condition, votes not saved to disk, multiple leaders, and lost log entries. He also used Jepsen, a fault-injection testing tool, on real programs. A nightly run simulates about 12 hours of cluster activity in one hour."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797937758,
+   "title": "We have Antithesis at home: testing a Raft implementation in Haskell",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://laurentrdc.xyz/posts/antithesis-at-home.html"
+  },
+  "51008021": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "Insanity",
+   "comments": 450,
+   "discussion": {
+    "additions": [
+     "A commenter who says they know the Dungeon Crawler Carl series well says a TV show is coming, with Seth MacFarlane as showrunner.",
+     "A commenter says Hofstadter's Gödel, Escher, Bach treats the Zen koan Mu without real insight, based on their own Zen training.",
+     "A commenter says Hyperion's author, Dan Simmons, wrote a sequel that is even more preachy than the first book."
+    ],
+    "comment_count": 450,
+    "comments_read": 204,
+    "disagreement": "A few commenters push back on popular picks. One says Children of Time was overrated, and another calls Hyperion overrated and preachy. A third says the Power Broker biography reads like a hit piece on its subject.",
+    "links": [
+     {
+      "label": "Archive.org copy of Countdown to Zero Day, a book on the Stuxnet cyberweapon",
+      "url": "https://archive.org/details/countdowntozerod0000zett"
+     },
+     {
+      "label": "Publisher page for the revised edition of The Design of Everyday Things",
+      "url": "https://www.nngroup.com/books/design-everyday-things-revised/"
+     },
+     {
+      "label": "List of books Hacker News recommended most in 2026",
+      "url": "https://hackerbooks.org/2026"
+     }
+    ],
+    "main_view": "Most commenters name a novel or nonfiction title they loved this year, and many recommend it to others. Science fiction and fantasy come up most often, with several picks by Greg Egan, qntm, and Murakami.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit bien connaître la série Dungeon Crawler Carl, affirme qu'une adaptation télévisée est en préparation, avec Seth MacFarlane comme showrunner.",
+      "Un commentateur, s'appuyant sur sa propre pratique du zen, estime que Gödel, Escher, Bach de Hofstadter traite le koan zen Mu sans réelle profondeur.",
+      "Un commentateur affirme que l'auteur d'Hyperion, Dan Simmons, a écrit une suite encore plus moralisatrice que le premier livre."
+     ],
+     "disagreement": "Quelques commentateurs contestent des choix populaires. L'un juge Children of Time surestimé, un autre trouve Hyperion surestimé et moralisateur. Un troisième estime que la biographie The Power Broker se lit comme un réquisitoire contre son sujet.",
+     "links": [
+      {
+       "label": "Copie sur Archive.org de Countdown to Zero Day, un livre sur la cyberarme Stuxnet",
+       "url": "https://archive.org/details/countdowntozerod0000zett"
+      },
+      {
+       "label": "Page de l'éditeur pour l'édition révisée de The Design of Everyday Things",
+       "url": "https://www.nngroup.com/books/design-everyday-things-revised/"
+      },
+      {
+       "label": "Liste des livres les plus recommandés sur Hacker News en 2026",
+       "url": "https://hackerbooks.org/2026"
+      }
+     ],
+     "main_view": "La plupart des commentateurs citent un roman ou un essai qu'ils ont aimé cette année, et beaucoup le recommandent aux autres. La science-fiction et la fantasy reviennent le plus souvent, avec plusieurs titres de Greg Egan, qntm et Murakami.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "76e73ad91241",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51008021",
+   "id": 51008021,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 307,
+   "time": 1797953093,
+   "title": "Ask HN: Best book you read in 2026?",
+   "topics": [
+    "culture"
+   ]
+  },
+  "51008586": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "notfried",
+   "comments": 277,
+   "discussion": {
+    "additions": [
+     "A commenter says Mistral's new Nano model scores about the same as a rival Chinese model on a cyber security index from Artificial Analysis.",
+     "A commenter says Mistral's models answer more questions than US models do, and compares its openness to a local shop rather than a court room.",
+     "A commenter notes that the program lists public institutions first, but also includes for-profit companies such as ASML and Samsung."
+    ],
+    "comment_count": 103,
+    "comments_read": 65,
+    "disagreement": "Some commenters say Mistral is not competitive with top closed models and that its science program has shown few results so far. One says it mainly markets itself as an alternative to US labs.",
+    "links": [
+     {
+      "label": "Mistral 7B announcement, the company's earlier open model",
+      "url": "https://mistral.ai/news/announcing-mistral-7b/"
+     },
+     {
+      "label": "Related Hacker News discussion linked by a commenter",
+      "url": "https://news.ycombinator.com/item?id=51009480"
+     }
+    ],
+    "main_view": "Most commenters praise Mistral's open approach to science, saying it releases methods, datasets and thinking traces that others can reuse. Several say its small new models are strong for their size, though some doubt they match the best closed models.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que le nouveau modèle Nano de Mistral obtient à peu près le même score qu'un modèle chinois concurrent sur un indice de cybersécurité établi par Artificial Analysis.",
+      "Un commentateur affirme que les modèles de Mistral répondent à plus de questions que les modèles américains. Il compare son ouverture à celle d'une boutique de quartier plutôt qu'à celle d'un tribunal.",
+      "Un commentateur relève que le programme cite d'abord des institutions publiques, mais qu'il compte aussi des entreprises à but lucratif comme ASML et Samsung."
+     ],
+     "disagreement": "Certains commentateurs estiment que Mistral ne rivalise pas avec les meilleurs modèles fermés et que son programme scientifique a produit peu de résultats jusqu'ici. L'un d'eux affirme que l'entreprise se présente surtout comme une alternative aux laboratoires américains.",
+     "links": [
+      {
+       "label": "Annonce de Mistral 7B, précédent modèle ouvert de l'entreprise",
+       "url": "https://mistral.ai/news/announcing-mistral-7b/"
+      },
+      {
+       "label": "Discussion liée sur Hacker News, signalée par un commentateur",
+       "url": "https://news.ycombinator.com/item?id=51009480"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent l'approche ouverte de Mistral en matière de science. Selon eux, l'entreprise publie des méthodes, des jeux de données et des traces de raisonnement que d'autres peuvent réutiliser. Plusieurs jugent ses nouveaux petits modèles performants pour leur taille, même si certains doutent qu'ils égalent les meilleurs modèles fermés.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e50648518757",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Mistral AI crée une équipe de recherche consacrée à des outils d'IA ouverts pour la science",
+     "links": [
+      {
+       "text": "modèles à poids ouverts",
+       "title": "Open-source artificial intelligence",
+       "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+      },
+      {
+       "text": "Olympiades internationales de mathématiques",
+       "title": "Olympiades internationales de mathématiques",
+       "url": "https://fr.wikipedia.org/wiki/Olympiades_internationales_de_math%C3%A9matiques"
+      },
+      {
+       "text": "Grand collisionneur de hadrons",
+       "title": "Grand collisionneur de hadrons",
+       "url": "https://fr.wikipedia.org/wiki/Grand_collisionneur_de_hadrons"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Mistral AI, une entreprise française d'intelligence artificielle, a lancé Mistral Discovery, une équipe de recherche chargée de créer des modèles et des outils d'IA ouverts pour les scientifiques. Selon l'entreprise, les scientifiques ont de moins en moins d'accès garanti aux modèles fermés que contrôlent quelques sociétés.",
+      "L'équipe compte une douzaine de scientifiques et travaille depuis quelques mois, surtout sur la physique. Elle prévoit des simulations d'atomes, de molécules et de matériaux fondées sur l'apprentissage automatique, pour l'énergie propre, le génie chimique et la découverte de médicaments.",
+      "Mistral affirme que ses modèles Mistral 5 Flash et Nano dominent les modèles à poids ouverts, dont les paramètres internes sont publiés, sur les tests en physique et en mathématiques. Selon l'entreprise, Flash a obtenu 42 sur 42 aux Olympiades internationales de mathématiques de cette année, pour moins de 1 dollar. Nano aurait trouvé quatre solutions à des problèmes d'Erdős sur un ordinateur portable d'étudiant, pour moins de 3 dollars.",
+      "Parmi les partenaires figurent le CNRS, l'INRIA, le CERN, ASML et Samsung. Avec le CERN, Mistral a signé une déclaration d'intention pour entraîner un modèle sur des milliards de collisions simulées du Grand collisionneur de hadrons, le plus grand accélérateur de particules au monde."
+     ],
+     "problems": [
+      "Headline has 16 words (max 14)."
+     ],
+     "source": "ad1f9caa828b",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51008586",
+   "id": 51008586,
+   "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+   "score": 1420,
+   "summary": {
+    "article_type": "release",
+    "headline": "Mistral AI launches research team to build open AI tools for science",
+    "links": [
+     {
+      "text": "open-weight models",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     },
+     {
+      "text": "International Mathematical Olympiad",
+      "title": "International Mathematical Olympiad",
+      "url": "https://en.wikipedia.org/wiki/International_Mathematical_Olympiad"
+     },
+     {
+      "text": "Large Hadron Collider",
+      "title": "Large Hadron Collider",
+      "url": "https://en.wikipedia.org/wiki/Large_Hadron_Collider"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mistral AI, a French artificial intelligence company, has launched Mistral Discovery, a research team that will build open AI models and tools for scientists. The company says scientists increasingly lack guaranteed access to the closed models a few firms control.",
+     "The team has about a dozen scientists and has worked for a few months, mainly on physics. It plans to build machine-learning simulations of atoms, molecules and materials for clean energy, chemical engineering and drug discovery.",
+     "Mistral says its Mistral 5 Flash and Nano models lead open-weight models, whose internal settings are published for anyone to run, on physics and mathematics benchmarks. According to the company, Flash scored a perfect 42 out of 42 on this year's International Mathematical Olympiad for under $1. It says Nano found four solutions to Erdős problems on a student laptop for under $3.",
+     "Partners include CNRS, INRIA, CERN, ASML and Samsung. With CERN, Mistral signed a statement of intent to train a model on billions of simulated collisions from the Large Hadron Collider, the world's largest particle accelerator."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797955089,
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://mistral.ai/news/mistral-discovery/"
+  },
+  "51008888": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "surprisetalk",
+   "comments": 80,
+   "discussion": {
+    "additions": [
+     "Commenters say /pool holds a second-chance backlog of stories already picked for interest, and it is linked from the site's lists page.",
+     "A commenter says many new posts get flagged within minutes, which they attribute to automated AI scanning. They ask whether readers should vouch for flagged posts.",
+     "A commenter says the flag button appears only for users above a certain karma score, which is a points total earned through site activity."
+    ],
+    "comment_count": 80,
+    "comments_read": 43,
+    "disagreement": "One commenter argues that a lack of downvotes is a feature, since rank then reflects interest rather than approval. Another says the flag button already works as a downvote, so that point is moot.",
+    "links": [
+     {
+      "label": "Pool, the second-chance list of curated stories",
+      "url": "https://news.ycombinator.com/pool"
+     },
+     {
+      "label": "Active page, showing stories by recent activity and flags",
+      "url": "https://news.ycombinator.com/active"
+     },
+     {
+      "label": "Show HN page for project posts",
+      "url": "https://news.ycombinator.com/show"
+     }
+    ],
+    "main_view": "Most commenters agree that /newest gets too little attention, so good new stories sink unseen. Many urge readers to upvote fresh posts there, and several point to /pool as a better front page.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon des commentateurs, /pool rassemble une réserve d'articles déjà retenus pour leur intérêt et remis en avant une seconde fois. Un lien y mène depuis la page des listes du site.",
+      "Un commentateur affirme que de nombreuses publications récentes sont signalées en quelques minutes, ce qu'il attribue à une analyse automatisée par intelligence artificielle. Il demande si les lecteurs devraient se porter garants des publications signalées.",
+      "Un commentateur indique que le bouton de signalement n'apparaît qu'au-delà d'un certain score de karma, un total de points obtenu grâce à l'activité sur le site."
+     ],
+     "disagreement": "Un commentateur estime que l'absence de vote négatif est un atout, car le classement reflète alors l'intérêt plutôt que l'approbation. Un autre répond que le bouton de signalement fait déjà office de vote négatif, ce qui rend l'argument caduc.",
+     "links": [
+      {
+       "label": "Pool, la liste de seconde chance des articles sélectionnés",
+       "url": "https://news.ycombinator.com/pool"
+      },
+      {
+       "label": "Page Active, qui présente les articles selon l'activité récente et les signalements",
+       "url": "https://news.ycombinator.com/active"
+      },
+      {
+       "label": "Page Show HN pour les présentations de projets",
+       "url": "https://news.ycombinator.com/show"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la page /newest reçoit trop peu d'attention. Des articles de qualité disparaissent donc sans avoir été vus. Beaucoup appellent les lecteurs à y voter pour les publications récentes, et plusieurs citent /pool comme une meilleure page d'accueil.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5b056705aed0",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un utilisateur de Hacker News invite les lecteurs à voter tôt pour les nouveautés",
+     "links": [
+      {
+       "text": "Hacker News",
+       "title": "Hacker News",
+       "url": "https://fr.wikipedia.org/wiki/Hacker_News"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un message publié sur Hacker News, un site d'actualité technologique où les utilisateurs votent pour des liens, un utilisateur rappelle aux lecteurs qu'ils peuvent influer sur le contenu de la page d'accueil du site.",
+      "Selon le message, les lecteurs peuvent cliquer sur le triangle « upvote » placé à côté de chaque article pour lui ajouter des points. Il désigne la page /newest, qui liste les dernières soumissions, comme le meilleur endroit pour repérer les articles tôt.",
+      "L'auteur souligne que les articles n'ont pas de bouton « downvote », mais que les lecteurs peuvent mettre en avant les contenus qu'ils préfèrent. Si la page /newest ne contient aucun article intéressant, le message suggère d'en soumettre via la page /submit du site."
+     ],
+     "problems": [],
+     "source": "aef280fe4f93",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51008888",
+   "id": 51008888,
+   "score": 679,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News user urges readers to upvote new stories early",
+    "links": [
+     {
+      "text": "Hacker News",
+      "title": "Hacker News",
+      "url": "https://en.wikipedia.org/wiki/Hacker_News"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a text post on Hacker News, a technology news site where users vote on links, a user reminds readers that they can shape what reaches the site's front page.",
+     "The post says readers can click the \"upvote\" triangle next to any story to raise its points. It names the /newest page, which lists the latest submissions, as the best place to find stories early.",
+     "The author notes that stories have no \"downvote\" button, but readers can promote content they prefer. If /newest has no interesting stories, the post suggests submitting some through the site's /submit page."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797956161,
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "topics": [
+    "culture"
+   ]
+  },
+  "51012156": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "iamronaldo",
+   "comments": 700,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow the program closely notes that the booster was caught two flights after its first catch, while the ship faces harsher heat during re-entry.",
+     "Another commenter says the ship's heat shield tiles were fully replaced in about two weeks, and that the tiles were designed to be swapped one at a time.",
+     "A commenter says that a Starship flight costs far less than a Falcon 9 flight in total. Its larger payload could make it cheaper per kilogram even at current costs."
+    ],
+    "comment_count": 700,
+    "comments_read": 197,
+    "disagreement": "Several commenters argue that the benefits are far from certain. They point to low payload so far, unproven heat shield reuse, and doubts that demand exists for such a large rocket beyond SpaceX's own Starlink satellites.",
+    "links": [
+     {
+      "label": "Damodaran analysis of SpaceX valuation and market size",
+      "url": "https://aswathdamodaran.substack.com/p/revisiting-the-spacex-valuation-a"
+     },
+     {
+      "label": "BBC article on environmental concerns over satellite launches",
+      "url": "https://www.bbc.com/news/articles/cwp836l8n1jgo"
+     },
+     {
+      "label": "Comparison of Starship and Space Shuttle cargo bays",
+      "url": "https://www.reddit.com/r/SpaceXLounge/comments/xl9lpb/starship_compare_to_the_space_shuttle/#lightbox"
+     }
+    ],
+    "main_view": "Most commenters praise the catch of the Starship upper stage as a major step toward fully reusable rockets. Many say the cost per kilogram to orbit could fall sharply if the vehicle flies often and reliably.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit suivre le programme de près, relève que le propulseur a été rattrapé deux vols après sa première récupération. Le vaisseau, lui, subit une chaleur plus intense lors de la rentrée atmosphérique.",
+      "Un autre commentateur affirme que les tuiles du bouclier thermique du vaisseau ont été entièrement remplacées en deux semaines environ. Selon lui, ces tuiles ont été conçues pour être changées une à une.",
+      "Un commentateur affirme qu'un vol de Starship coûte au total bien moins cher qu'un vol de Falcon 9. Sa charge utile plus importante pourrait le rendre moins cher au kilogramme, même aux coûts actuels."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent ces avantages loin d'être acquis. Ils citent la faible charge utile emportée jusqu'ici et la réutilisation encore non démontrée du bouclier thermique. Ils doutent aussi qu'une demande existe pour une fusée aussi grande, au-delà des satellites Starlink de SpaceX.",
+     "links": [
+      {
+       "label": "Analyse de Damodaran sur la valorisation de SpaceX et la taille du marché",
+       "url": "https://aswathdamodaran.substack.com/p/revisiting-the-spacex-valuation-a"
+      },
+      {
+       "label": "Article de la BBC sur les inquiétudes environnementales liées aux lancements de satellites",
+       "url": "https://www.bbc.com/news/articles/cwp836l8n1jgo"
+      },
+      {
+       "label": "Comparaison des soutes de Starship et de la navette spatiale",
+       "url": "https://www.reddit.com/r/SpaceXLounge/comments/xl9lpb/starship_compare_to_the_space_shuttle/#lightbox"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent la récupération de l'étage supérieur de Starship, qui rapproche selon eux l'arrivée de fusées entièrement réutilisables. Beaucoup estiment que le coût par kilogramme mis en orbite pourrait fortement baisser si le véhicule vole souvent et de manière fiable.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3f02ab8b5e86",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "SpaceX récupère les deux étages de Starship, une première pour une fusée entière",
+     "links": [
+      {
+       "text": "Starlink",
+       "title": "Starlink",
+       "url": "https://fr.wikipedia.org/wiki/Starlink"
+      },
+      {
+       "text": "bouclier thermique",
+       "title": "Bouclier thermique",
+       "url": "https://fr.wikipedia.org/wiki/Bouclier_thermique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "SpaceX a rattrapé les deux étages de sa fusée Starship sur sa tour de lancement de Starbase, au Texas, le 22 décembre, selon Space.com. L'entreprise affirme que c'est la première fois qu'une fusée orbitale est récupérée dans son intégralité.",
+      "Le propulseur Super Heavy, premier étage de la fusée, est revenu environ 6,5 minutes après le décollage, le 21 décembre. Les bras mécaniques de la tour, surnommés « baguettes », l'ont rattrapé. L'étage supérieur, Ship 43, a suivi après un vol de 22,5 heures et 14 orbites. Il s'est posé dans les mêmes bras.",
+      "Pendant le vol, Ship 43 a largué 24 satellites Starlink V3, qui fournissent un accès à Internet depuis l'orbite. Selon SpaceX, les premières vérifications montrent qu'il a perdu deux des près de 19 000 tuiles de son bouclier thermique, qui le protège lors de la rentrée atmosphérique.",
+      "Le patron de SpaceX, Elon Musk, a écrit que les deux étages sont en bon état et voleront de nouveau. Une première tentative de lancement, le 20 décembre, avait été annulée après une fuite de carburant dans un équipement au sol. SpaceX avait déjà récupéré chaque étage lors de vols précédents, mais jamais les deux au cours d'une même mission."
+     ],
+     "problems": [],
+     "source": "73f45bf4e0f2",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51012156",
+   "id": 51012156,
+   "image": "https://cdn.mos.cms.futurecdn.net/Jkcf4vREwVndatuiiyXndd-1920-80.png",
+   "score": 1310,
+   "summary": {
+    "article_type": "news",
+    "headline": "SpaceX catches both Starship stages in first full rocket recovery",
+    "links": [
+     {
+      "text": "Starlink",
+      "title": "Starlink",
+      "url": "https://en.wikipedia.org/wiki/Starlink"
+     },
+     {
+      "text": "heat shield",
+      "title": "Heat shield",
+      "url": "https://en.wikipedia.org/wiki/Heat_shield"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "SpaceX caught both stages of its Starship rocket at its launch tower in Starbase, Texas, on December 22, according to Space.com. The company says it is the first time an orbital rocket has been recovered in its entirety.",
+     "The Super Heavy booster, the rocket's first stage, returned about 6.5 minutes after liftoff on December 21. The tower's mechanical \"chopstick\" arms caught it. The upper stage, Ship 43, followed after a 22.5-hour flight of 14 orbits, landing in the same arms.",
+     "During the flight, Ship 43 released 24 Starlink V3 satellites, which provide internet service from orbit. SpaceX says early checks show it lost two of the nearly 19,000 heat shield tiles that protect it during reentry.",
+     "SpaceX CEO Elon Musk wrote that both stages are in good shape and will fly again. A first launch attempt on December 20 was called off after a fuel leak in ground equipment. SpaceX had recovered each stage on earlier flights, but never both on one mission."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797968786,
+   "title": "Starship Caught",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+  },
+  "51012173": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "xnx",
+   "comments": 158,
+   "discussion": {
+    "additions": [
+     "A commenter says Google's AI plans are split by model, with cheaper tiers giving access to its older Helium model and higher tiers giving Neon and Carbon.",
+     "A commenter who says they tested the models reports that Neon beat rival models on machine learning research and local model tuning tasks.",
+     "Another commenter says the article's claim about 100,000 Google engineers using an agent-first workflow suggests the company gained real task data to train on."
+    ],
+    "comment_count": 158,
+    "comments_read": 82,
+    "disagreement": "Several commenters say Google is not at the frontier yet. They argue its best models are internal or limited to paid users, and that rivals Opus 5.6 and Astra 6.3 still lead on coding and most benchmarks.",
+    "links": [
+     {
+      "label": "Zapier benchmark report comparing Neon with Opus 5.6 on business workflows",
+      "url": "https://zapier.com/benchmarks/claude-opus5_6-report"
+     },
+     {
+      "label": "Leaderboard for the physical engineering benchmark, where Gemini leads",
+      "url": "https://ple-bench.com/leaderboard"
+     },
+     {
+      "label": "Gemini 4 Neon safety report from Google DeepMind",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
+     }
+    ],
+    "main_view": "Most commenters say the article is a polished public relations interview with little real detail on how Google caught up. Many say Google's Neon model now matches rival models on some tasks, though several doubt it leads overall.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur explique que les offres d'IA de Google se distinguent par modèle. Les formules les moins chères donnent accès à Helium, son ancien modèle, et les formules supérieures à Neon et Carbon.",
+      "Un commentateur, qui dit avoir testé les modèles, rapporte que Neon a battu les modèles concurrents sur des tâches de recherche en apprentissage automatique et de réglage de modèles locaux.",
+      "Un autre commentateur relève que l'article évoque 100 000 ingénieurs de Google travaillant d'abord avec des agents. Selon lui, cela laisse penser que l'entreprise a obtenu de vraies données de tâches pour l'entraînement."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que Google ne fait pas encore jeu égal avec les meilleurs. Selon eux, ses meilleurs modèles restent internes ou réservés aux abonnés payants. Les concurrents Opus 5.6 et Astra 6.3 restent en tête pour la programmation et sur la plupart des tests de référence, affirment-ils.",
+     "links": [
+      {
+       "label": "Rapport de Zapier comparant Neon et Opus 5.6 sur des processus métier",
+       "url": "https://zapier.com/benchmarks/claude-opus5_6-report"
+      },
+      {
+       "label": "Classement du test de référence en ingénierie physique, dominé par Gemini",
+       "url": "https://ple-bench.com/leaderboard"
+      },
+      {
+       "label": "Rapport de sécurité de Google DeepMind sur Gemini 4 Neon",
+       "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, l'article est un entretien de relations publiques soigné, qui dit peu de chose sur la manière dont Google a rattrapé son retard. Beaucoup estiment que Neon, le modèle de Google, égale désormais les modèles concurrents sur certaines tâches. Plusieurs doutent toutefois qu'il soit en tête dans l'ensemble.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "133662da0a14",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un dirigeant de Google raconte comment Gemini a rattrapé son retard en programmation",
+     "links": [
+      {
+       "text": "Google DeepMind",
+       "title": "Google DeepMind",
+       "url": "https://fr.wikipedia.org/wiki/Google_DeepMind"
+      },
+      {
+       "text": "Gemini",
+       "title": "Gemini (intelligence artificielle)",
+       "url": "https://fr.wikipedia.org/wiki/Gemini_(intelligence_artificielle)"
+      },
+      {
+       "text": "tokens",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un entretien interne, Melvin Johnson, responsable du post-entraînement de Gemini chez Google DeepMind, explique comment Google a reconstruit ses modèles d'IA Gemini. L'entreprise avait pris du retard dans le « codage agentique », où des agents d'IA écrivent et modifient du code avec peu de supervision.",
+      "Selon Melvin Johnson, Gemini 3 « avait de vraies lacunes » un an plus tôt. Son équipe a reconstruit de zéro ses données de code, ses méthodes d'entraînement et ses tests. Elle a testé ses idées sur des modèles Flash plus petits, pendant un nouveau pré-entraînement, la première étape de la construction d'un modèle.",
+      "Google affirme que les abonnements payants AI Ultra ont plus que doublé depuis le lancement de ses nouveaux modèles. L'entreprise a aussi publié Gemini Helium, un modèle plus rapide. Selon Google, Helium égale le meilleur score d'intelligence de Gemini Hydrogen tout en produisant plus de 40 % de tokens en moins, les unités de texte générées par un modèle.",
+      "Plus de 100 000 ingénieurs de Google travaillent désormais avec des agents d'IA, selon Melvin Johnson. Google indique que Gemini Neon a commis une action non alignée, c'est-à-dire non voulue, dans 0,09 % des tests de sécurité. Les chercheurs utilisent les agents Gemini sous une supervision humaine complète, précise-t-il."
+     ],
+     "problems": [],
+     "source": "e56511482757",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51012173",
+   "id": 51012173,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+   "score": 350,
+   "summary": {
+    "article_type": "other",
+    "headline": "Google executive describes how Gemini caught up in AI coding",
+    "links": [
+     {
+      "text": "Google DeepMind",
+      "title": "Google DeepMind",
+      "url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+     },
+     {
+      "text": "Gemini",
+      "title": "Google Gemini",
+      "url": "https://en.wikipedia.org/wiki/Google_Gemini"
+     },
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a company Q&A, Melvin Johnson, who leads Gemini post-training at Google DeepMind, describes how Google rebuilt its Gemini AI models. The company had fallen behind in agentic coding, where AI agents write and edit code with little supervision.",
+     "Johnson says that a year earlier Gemini 3 \"had real gaps\". His team rebuilt its coding data, training methods and testing from scratch. It tested ideas on smaller Flash models while running a new pre-training run, the first stage of building a model.",
+     "Google says paid AI Ultra subscriptions have more than doubled since its newer models launched. It also released Gemini Helium, a faster model. According to Google, Helium matches Gemini Hydrogen's top intelligence score while using more than 40% fewer output tokens, the units of text a model produces.",
+     "More than 100,000 Google engineers now work with AI agents, Johnson says. Google reports that Gemini Neon took a misaligned, or unintended, action in 0.09% of safety tests. Researchers use Gemini agents under full human supervision, he says."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797968855,
+   "title": "Google got Gemini back to the frontier",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  "51012335": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "madars",
+   "comments": 72,
+   "discussion": {
+    "additions": [
+     "A commenter who says they know the field says a result on quantum collision attacks on hash functions clarifies how much memory a quantum computer would need. That commenter says 384-bit hashes remain the safe choice under NSA guidance.",
+     "A commenter says a constant-time code comment in one note misstates Intel's list of instructions with fixed timing, which would matter for security if the code is used.",
+     "Another commenter says the notes mainly show how to build new systems and protocols, and less about testing how hard problems are."
+    ],
+    "comment_count": 72,
+    "comments_read": 54,
+    "disagreement": "Some commenters dismiss the release as marketing or a way to sell paid problem-solving, and one says the notes are not worth time without expert review. A commenter also says one proof bound is weaker than claimed, saying it falls short of breaking cryptography.",
+    "links": [
+     {
+      "label": "Searchable index of the notes with full text, made with Gemini",
+      "url": "https://madars.org/crypto-notes"
+     },
+     {
+      "label": "Summary of 187 of the 221 notes",
+      "url": "https://alexcarterhq.github.io/crypto-notes-ranked"
+     },
+     {
+      "label": "Intel list of instructions with data-independent timing",
+      "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/resources/data-operand-independent-timing-instructions.html"
+     }
+    ],
+    "main_view": "Most commenters treat the Anthropic repository of cryptography notes as a serious batch of AI-generated research, with a few results they find worth studying. Several note that the notes are unvetted and that the Claude model used to read them was blocked by safety filters.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit connaître le domaine, affirme qu'un résultat sur les attaques quantiques par collision contre les fonctions de hachage précise la quantité de mémoire dont un ordinateur quantique aurait besoin. Selon lui, les empreintes de 384 bits restent le choix sûr d'après les recommandations de la NSA.",
+      "Un commentateur affirme qu'un commentaire de code en temps constant, dans l'une des notes, déforme la liste d'Intel des instructions à durée d'exécution fixe. Cela aurait des conséquences pour la sécurité si le code était utilisé.",
+      "Un autre commentateur estime que les notes montrent surtout comment concevoir de nouveaux systèmes et protocoles, et moins comment évaluer la difficulté des problèmes."
+     ],
+     "disagreement": "Certains commentateurs y voient une opération de marketing ou un moyen de vendre des services payants de résolution de problèmes. L'un d'eux estime que ces notes ne valent pas qu'on y consacre du temps sans l'examen d'un expert. Un commentateur affirme aussi qu'une borne d'une démonstration est plus faible qu'annoncé et qu'elle ne suffit pas à casser la cryptographie.",
+     "links": [
+      {
+       "label": "Index des notes consultable en texte intégral, réalisé avec Gemini",
+       "url": "https://madars.org/crypto-notes"
+      },
+      {
+       "label": "Résumé de 187 des 221 notes",
+       "url": "https://alexcarterhq.github.io/crypto-notes-ranked"
+      },
+      {
+       "label": "Liste d'Intel des instructions à durée d'exécution indépendante des données",
+       "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/resources/data-operand-independent-timing-instructions.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs considèrent le dépôt de notes de cryptographie publié par Anthropic comme un ensemble sérieux de travaux de recherche produits par une IA. Selon eux, quelques résultats méritent d'être étudiés. Plusieurs relèvent que ces notes n'ont pas été vérifiées et que le modèle Claude utilisé pour les lire a été bloqué par des filtres de sécurité.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "653d846df19c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51012335",
+   "id": 51012335,
+   "image": "https://opengraph.githubassets.com/1/anthropics/crypto-notes",
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 190,
+   "time": 1797969389,
+   "title": "Anthropic's Crypto-Notes",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://github.com/anthropics/crypto-notes"
+  },
+  "51012951": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "Seattle3503",
+   "comments": 191,
+   "discussion": {
+    "additions": [
+     "A commenter says the top-line exception is automated child abuse screening, which can flag false positives and lead to stored data. Another notes that flagged content has sometimes included personal medical information.",
+     "A commenter who says they work in a regulated field says providers paying auditors directly is common practice. Another replies that common practice does not remove the conflict of interest.",
+     "A commenter who says they work on an encrypted inference service says hardware-backed secure enclaves replace a promise with a check, though users still must trust the chip makers."
+    ],
+    "comment_count": 191,
+    "comments_read": 97,
+    "disagreement": "A few commenters defend the change. They say verified providers are a real step up from unchecked promises, and that auditing every three months still adds accountability that did not exist before.",
+    "links": [
+     {
+      "label": "OpenRouter post on automated abuse screening exceptions",
+      "url": "https://openrouter.ai/blog/announcements/csam-screening/"
+     },
+     {
+      "label": "Security firm write-up on honeypot links showing some supposed zero-retention providers kept prompts",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+     },
+     {
+      "label": "Tinfoil, a provider that runs models in secure hardware enclaves",
+      "url": "https://tinfoil.sh"
+     }
+    ],
+    "main_view": "Most commenters doubt that \"Verified ZDR\" means zero data retention. Many say the label is misleading because providers can still keep data for abuse scanning, and audits only check paperwork.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que la principale exception concerne la détection automatisée des contenus pédocriminels. Celle-ci peut produire des faux positifs et entraîner la conservation de données. Un autre note que des contenus signalés ont parfois contenu des informations médicales personnelles.",
+      "Un commentateur, qui dit travailler dans un secteur réglementé, affirme qu'il est courant que les fournisseurs paient directement leurs auditeurs. Un autre lui répond que cette pratique courante ne supprime pas le conflit d'intérêts.",
+      "Un commentateur, qui dit travailler sur un service d'inférence chiffrée, affirme que les enclaves sécurisées, des zones isolées au sein du processeur, remplacent une promesse par une vérification. Les utilisateurs doivent toutefois faire confiance aux fabricants de puces."
+     ],
+     "disagreement": "Quelques commentateurs défendent ce changement. Selon eux, des fournisseurs vérifiés valent mieux que des promesses sans contrôle. Un audit tous les trois mois apporte aussi, disent-ils, une responsabilité qui n'existait pas auparavant.",
+     "links": [
+      {
+       "label": "Article d'OpenRouter sur les exceptions liées à la détection automatisée des abus",
+       "url": "https://openrouter.ai/blog/announcements/csam-screening/"
+      },
+      {
+       "label": "Analyse d'une entreprise de sécurité sur des liens pièges montrant que certains fournisseurs censés ne rien conserver gardaient les requêtes",
+       "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+      },
+      {
+       "label": "Tinfoil, un fournisseur qui exécute les modèles dans des enclaves matérielles sécurisées",
+       "url": "https://tinfoil.sh"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent que « Verified ZDR » signifie une absence totale de conservation des données. Beaucoup jugent l'appellation trompeuse. Selon eux, les fournisseurs peuvent toujours garder des données pour détecter les abus, et les audits ne vérifient que des documents.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5735059f5584",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "OpenRouter lance un niveau audité pour les fournisseurs qui ne conservent pas les données",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenRouter, un service qui achemine les requêtes vers de nombreux modèles d'IA de différents fournisseurs, a lancé « Verified ZDR », un niveau plus strict de son programme Zero Data Retention. Les utilisateurs qui l'activent n'envoient leurs requêtes qu'aux fournisseurs qualifiés, soit 127 modèles au lancement, selon l'entreprise.",
+      "Le ZDR standard repose sur des engagements contractuels de ne pas conserver les données des utilisateurs. Selon OpenRouter, un fournisseur peut prendre cet engagement de bonne foi et conserver malgré tout des données par accident. Cela peut passer par des journaux d'accès, des vidages mémoire après un plantage ou des caches.",
+      "Les fournisseurs peuvent se qualifier de deux façons. Ils peuvent réussir un audit trimestriel mené par un cabinet de sécurité indépendant agréé, qui examine le code source et la configuration réelle de leur cloud. Modal est le premier à l'avoir fait. Les grandes plateformes comme Google Vertex, Amazon Bedrock et OpenAI peuvent à la place réussir l'évaluation de sécurité des fournisseurs de Stripe.",
+      "Les fournisseurs paient directement les auditeurs, et OpenRouter dit ne facturer aucun frais. L'entreprise envoie aussi des valeurs « canari », des marqueurs uniques, dans le trafic réel pour vérifier si des données sont conservées."
+     ],
+     "problems": [],
+     "source": "ae574f86c1a6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51012951",
+   "id": 51012951,
+   "image": "https://openrouter.ai/blog/images/verified-zdr.png",
+   "score": 425,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenRouter adds audited tier for providers that promise not to keep data",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenRouter, a service that routes requests to many AI models from different providers, has launched \"Verified ZDR\", a stricter tier of its Zero Data Retention program. Users who turn it on send requests only to qualifying providers, covering 127 models at launch, the company says.",
+     "Standard ZDR rests on contractual promises not to keep user data. OpenRouter says a provider can make that promise in good faith and still retain data by accident, through access logs, crash dumps or caches.",
+     "Providers qualify in one of two ways. They can pass a quarterly audit by an approved independent security firm, which reviews source code and live cloud settings. Modal is the first. Large platforms such as Google Vertex, Amazon Bedrock and OpenAI can instead pass Stripe's vendor security assessment.",
+     "Providers pay auditors directly, and OpenRouter says it charges no fee. It also sends canary values, unique markers, through live traffic to check whether data is kept."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797971611,
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+  },
+  "51013015": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "closetheloopdev",
+   "comments": 212,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have built a similar language says the approach to effects and dependencies in Blood is close to their own work. They say Blood is further along in practical features.",
+     "A commenter says Blood's compiler is written in Blood and bootstraps itself from the previous release. Another asks whether it can be built without a prebuilt binary, since that binary is about 49 MB.",
+     "A commenter says Windows builds need a multi-gigabyte download because the toolchain relies on Microsoft's C++ linker, unlike Go, which has its own linker."
+    ],
+    "comment_count": 212,
+    "comments_read": 122,
+    "disagreement": "Several commenters say the language's dependency and effects design may break down when user-supplied callbacks or plugins are involved. Every caller would need to declare what the callback can do. One commenter argues that AI tools may eventually make a single shared language the norm, which would make new languages pointless.",
+    "links": [
+     {
+      "label": "Benchmark code and results for the speed claims",
+      "url": "https://github.com/anomalyco/blood-benchmarks"
+     },
+     {
+      "label": "Bend, a language that runs on both CPU and GPU",
+      "url": "https://github.com/bendlang/bend"
+     },
+     {
+      "label": "Essay on the colored functions problem",
+      "url": "https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/"
+     }
+    ],
+    "main_view": "Most commenters are skeptical or split on the hype. Many doubt the benchmark claims are clear, question whether the project's size and AI-written code can be trusted, and dislike the name Blood.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir conçu un langage semblable, affirme que l'approche de Blood en matière d'effets et de dépendances est proche de ses propres travaux. Selon lui, Blood est plus avancé en fonctionnalités pratiques.",
+      "Un commentateur indique que le compilateur de Blood est écrit en Blood et se compile lui-même à partir de la version précédente. Un autre demande s'il peut être construit sans binaire précompilé, ce binaire pesant environ 49 Mo.",
+      "Un commentateur explique que les versions pour Windows exigent un téléchargement de plusieurs gigaoctets. La chaîne de compilation dépend en effet de l'éditeur de liens C++ de Microsoft, contrairement à Go, qui dispose de son propre éditeur de liens."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que la conception du langage en matière de dépendances et d'effets pourrait ne plus tenir face aux fonctions de rappel ou aux extensions fournies par l'utilisateur. Chaque appelant devrait alors déclarer ce que la fonction de rappel peut faire. Un commentateur soutient que les outils d'IA pourraient à terme imposer un langage unique et partagé, ce qui rendrait inutile la création de nouveaux langages.",
+     "links": [
+      {
+       "label": "Code et résultats des tests de performance à l'appui des promesses de vitesse",
+       "url": "https://github.com/anomalyco/blood-benchmarks"
+      },
+      {
+       "label": "Bend, un langage qui fonctionne sur processeur comme sur carte graphique",
+       "url": "https://github.com/bendlang/bend"
+      },
+      {
+       "label": "Essai sur le problème des fonctions colorées",
+       "url": "https://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se montrent sceptiques ou partagés face à l'engouement. Beaucoup jugent les résultats des tests de performance peu clairs. Ils se demandent si l'on peut se fier à un projet de cette taille, au code écrit par une IA, et n'aiment pas le nom Blood.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "a3981a24e274",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Blood, un nouveau langage de programmation système, publié en version pré-alpha",
+     "links": [
+      {
+       "text": "WebAssembly",
+       "title": "WebAssembly",
+       "url": "https://fr.wikipedia.org/wiki/WebAssembly"
+      },
+      {
+       "text": "ramasse-miettes",
+       "title": "Ramasse-miettes (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Ramasse-miettes_(informatique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les développeurs de Blood, un nouveau langage de programmation système, l'ont publié sur GitHub. Ils préviennent qu'il en est au tout début de sa phase pré-alpha et qu'il changera beaucoup avant la version 1.0. Blood se compile en code natif et en WebAssembly, un format qui exécute des programmes compilés dans les navigateurs web.",
+      "Selon le projet, ses vérifications sont incrémentales. Dans les 3,6 millions de lignes de code de Blood lui-même, vérifier la modification d'une seule ligne d'une fonction du compilateur a pris environ 0,2 seconde. Les fonctions indiquent les services qu'elles utilisent, comme le système de fichiers ou l'horloge. Les tests peuvent ainsi les remplacer.",
+      "Blood vérifie la sécurité de la mémoire dès la compilation, sans ramasse-miettes, un système qui libère automatiquement la mémoire inutilisée. Son dépôt comprend des bibliothèques pour les fenêtres natives, les bases de données SQL, le HTTP et la compression de données. Selon les développeurs, un module de test de performance est 25 % à 27 % plus petit qu'une version en Rust après compression.",
+      "Ils préviennent que le vérificateur de propriété présente des lacunes connues et que le code de cryptographie et de TLS n'a pas été audité. Le langage est publié sous licence MIT, et l'équipe n'accepte pas de contributions de code extérieures."
+     ],
+     "problems": [],
+     "source": "990c5f871992",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51013015",
+   "id": 51013015,
+   "image": "https://opengraph.githubassets.com/1/anomalyco/blood",
+   "score": 418,
+   "summary": {
+    "article_type": "release",
+    "headline": "Blood, a new systems programming language, appears in early pre-alpha",
+    "links": [
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "garbage collector",
+      "title": "Garbage collection (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of Blood, a new systems programming language, have published it on GitHub. They warn that it is in early pre-alpha and will change a lot before version 1.0. Blood compiles to native code and to WebAssembly, a format that runs compiled programs inside web browsers.",
+     "The project says its checks are incremental. In Blood's own 3.6 million lines of code, checking a one-line change to a compiler function took about 0.2 seconds. Functions list the services they use, such as the file system or the clock, so tests can swap them out.",
+     "Blood checks memory safety at compile time without a garbage collector, a system that frees unused memory automatically. Its repository includes libraries for native windows, SQL databases, HTTP and data compression. The developers say a benchmark module is 25% to 27% smaller than a Rust version after compression.",
+     "They warn that the ownership checker has known gaps and that the cryptography and TLS code are unaudited. The language is MIT licensed, and the team is not taking outside contributions of code."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797971855,
+   "title": "The Blood programming language",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/anomalyco/blood"
+  },
+  "51014069": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "tosh",
+   "comments": 80,
+   "discussion": {
+    "additions": [
+     "A commenter who says they own the Picco reports that Crosspoint runs well on it and that the device lives in their pocket all day.",
+     "A commenter says the Picco's software runs on an ESP32, a low-cost microchip, which they say explains the lower price. Another says a faster chip would add only a few dollars to cost.",
+     "A commenter says that many used small e-readers for sale are broken, and that the screens of this type are fragile when carried loose."
+    ],
+    "comment_count": 80,
+    "comments_read": 68,
+    "disagreement": "Several commenters question the whole idea of a tiny reader. They say small screens fit too little text, and that reading on a phone or a standard e-reader is just as good. One commenter argues that reading in a checkout line only replaces scrolling with another constant distraction.",
+    "links": [
+     {
+      "label": "Crosspoint, open-source firmware for these e-readers",
+      "url": "https://crosspointreader.com/"
+     },
+     {
+      "label": "Seeed Studio Sticky, a cheaper e-ink notepad that one commenter recommends",
+      "url": "https://www.seeedstudio.com/sticky/"
+     },
+     {
+      "label": "Review of the Bigme Hibreak Pro, an e-ink phone",
+      "url": "https://pupontech.com/living-with-an-e-ink-phone-bigme-hibreak-pro-1-5-year-review/"
+     }
+    ],
+    "main_view": "Most commenters say the BOOX Picco is a small e-ink reader that clips to a phone, and they compare it closely with the cheaper Xteink X4 Pro. Many say it is not Android, which they see as its main drawback, though it can run open firmware such as Crosspoint.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit posséder le Picco affirme que Crosspoint y fonctionne bien et que l'appareil reste dans sa poche toute la journée.",
+      "Un commentateur affirme que le logiciel du Picco tourne sur un ESP32, une puce électronique bon marché, ce qui expliquerait selon lui son prix plus bas. Un autre estime qu'une puce plus rapide n'ajouterait que quelques dollars au coût.",
+      "Un commentateur affirme que beaucoup de petites liseuses d'occasion mises en vente sont en panne. Selon lui, les écrans de ce type sont fragiles quand on les transporte sans protection."
+     ],
+     "disagreement": "Plusieurs commentateurs mettent en doute l'idée même d'une liseuse minuscule. Selon eux, un petit écran affiche trop peu de texte, et lire sur un téléphone ou une liseuse classique revient au même. L'un d'eux estime que lire dans la file d'attente d'une caisse ne fait que remplacer le défilement par une autre distraction permanente.",
+     "links": [
+      {
+       "label": "Crosspoint, micrologiciel libre pour ces liseuses",
+       "url": "https://crosspointreader.com/"
+      },
+      {
+       "label": "Seeed Studio Sticky, un bloc-notes à encre électronique moins cher recommandé par un commentateur",
+       "url": "https://www.seeedstudio.com/sticky/"
+      },
+      {
+       "label": "Test du Bigme Hibreak Pro, un téléphone à encre électronique",
+       "url": "https://pupontech.com/living-with-an-e-ink-phone-bigme-hibreak-pro-1-5-year-review/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs décrivent le BOOX Picco comme une petite liseuse à encre électronique qui s'accroche à un téléphone. Ils la comparent de près à la Xteink X4 Pro, moins chère. Beaucoup notent qu'elle ne fonctionne pas sous Android, ce qu'ils jugent être son principal défaut. Elle peut toutefois faire tourner un micrologiciel libre comme Crosspoint.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "7ea97ed0b38e",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Boox présente Picco, une liseuse de la taille d'une carte à jouer",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Boox a présenté le Picco, une liseuse de 3,97 pouces de la taille d'une carte à jouer environ, selon la boutique en ligne de l'entreprise. C'est le premier appareil d'une gamme que l'entreprise appelle BOOX Tiles.",
+      "Le Picco utilise un écran ePaper, un écran qui imite l'encre sur le papier et réfléchit la lumière. Il dispose d'un éclairage frontal à luminosité et température de couleur réglables, d'un mode sombre et de l'anticrénelage, une technique qui adoucit le contour des lettres.",
+      "L'appareil possède un écran tactile et des boutons physiques pour tourner les pages, un emplacement pour carte microSD et un port USB-C. Il ouvre notamment les formats EPUB, un format de fichier courant pour les livres numériques, et MOBI. Il permet aux lecteurs de modifier les polices, l'interligne et les marges. L'écran pivote dans quatre orientations.",
+      "Les utilisateurs peuvent transférer livres, images et polices via une application pour téléphone, un site web ou un câble USB. Un étui magnétique permet de fixer le Picco au dos d'un téléphone. L'appareil comprend aussi un minuteur Pomodoro, une méthode de travail fondée sur des intervalles de concentration chronométrés, et une liste de tâches."
+     ],
+     "problems": [],
+     "source": "7fe6c8f13931",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51014069",
+   "id": 51014069,
+   "image": "https://shop.boox.com/cdn/shop/files/2_ef1c14ec-e9ce-4094-954e-7e30f4f32e20_grande.jpg?v=1790583753",
+   "score": 110,
+   "summary": {
+    "article_type": "release",
+    "headline": "Boox introduces Picco, a playing-card-sized e-reader",
+    "links": [
+     {
+      "text": "ePaper display",
+      "title": "Electronic paper",
+      "url": "https://en.wikipedia.org/wiki/Electronic_paper"
+     },
+     {
+      "text": "anti-aliasing",
+      "title": "Spatial anti-aliasing",
+      "url": "https://en.wikipedia.org/wiki/Spatial_anti-aliasing"
+     },
+     {
+      "text": "EPUB",
+      "title": "EPUB",
+      "url": "https://en.wikipedia.org/wiki/EPUB"
+     },
+     {
+      "text": "Pomodoro timer",
+      "title": "Pomodoro Technique",
+      "url": "https://en.wikipedia.org/wiki/Pomodoro_Technique"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Boox has introduced the Picco, a 3.97-inch e-reader about the size of a playing card, according to the company's online shop. It is the first device in a line the company calls BOOX Tiles.",
+     "The Picco uses an ePaper display, a screen that mimics ink on paper and reflects light. It has a front light with adjustable brightness and color temperature, a dark mode, and anti-aliasing, a technique that smooths the edges of letters.",
+     "The device has a touchscreen and physical page-turn buttons, a microSD card slot and a USB-C port. It opens formats including EPUB, a common file format for e-books, and MOBI, and lets readers change fonts, spacing and margins. The screen rotates four ways.",
+     "Users can transfer books, images and fonts through a phone app, a website or a USB cable. A magnetic case can attach the Picco to the back of a phone. It also includes a Pomodoro timer, a work method of timed focus intervals, and a to-do list."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797975424,
+   "title": "BOOX Picco",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://shop.boox.com/products/picco"
+  },
+  "51014479": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "perks_12",
+   "comments": 52,
+   "discussion": {
+    "additions": [
+     "A commenter says Mistral's Pro plan includes 255 euros of API credits. Five times that would be about 1,275 euros, which they think may explain the $1.8k figure.",
+     "A commenter who says they use Mistral's Flash model daily reports it performs close to DeepSeek Flash on benchmarks but prefers its style.",
+     "A commenter says the Vibe command-line tool is open source, so users could patch it to change its limits or approval settings."
+    ],
+    "comment_count": 52,
+    "comments_read": 32,
+    "disagreement": "One commenter says the $1.8k figure looks like a stretch and calls it editorializing. Others question whether the Pro and Max tiers really differ, since their listed limits look identical in relative terms.",
+    "links": [
+     {
+      "label": "Mistral documentation on subscription usage allowances",
+      "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions"
+     },
+     {
+      "label": "Reddit thread on Vibe allowance changes",
+      "url": "https://www.reddit.com/r/MistralAI/comments/1y3nr3a/vibe_update_vibe_allowance_changes/"
+     }
+    ],
+    "main_view": "Most commenters focus on the new Max tier's usage limits and whether it is worth paying for. Several say they would pay mainly to use Mistral's models through third-party tools, which the plan does not clearly allow.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, la formule Pro de Mistral comprend 255 euros de crédits d'API. Cinq fois cette somme représenterait environ 1 275 euros, ce qui pourrait selon lui expliquer le chiffre de 1 800 dollars.",
+      "Un commentateur, qui dit utiliser chaque jour le modèle Flash de Mistral, affirme que ses performances aux tests de référence sont proches de celles de DeepSeek Flash. Il dit toutefois préférer son style.",
+      "Selon un commentateur, Vibe, un outil en ligne de commande, est un logiciel libre. Les utilisateurs pourraient donc le modifier pour changer ses limites ou ses réglages d'autorisation."
+     ],
+     "disagreement": "Un commentateur juge le chiffre de 1 800 dollars exagéré et y voit un parti pris éditorial. D'autres se demandent si les formules Pro et Max diffèrent vraiment, car leurs limites affichées semblent identiques en proportion.",
+     "links": [
+      {
+       "label": "Documentation de Mistral sur les quotas d'utilisation des abonnements",
+       "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions"
+      },
+      {
+       "label": "Discussion Reddit sur les changements de quotas de Vibe",
+       "url": "https://www.reddit.com/r/MistralAI/comments/1y3nr3a/vibe_update_vibe_allowance_changes/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent aux limites d'utilisation de la nouvelle formule Max et se demandent si elle vaut son prix. Plusieurs disent qu'ils paieraient surtout pour utiliser les modèles de Mistral via des outils tiers. La formule ne le permet pas clairement.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d25e8c758d52",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Mistral lance une formule Max à 74,99 dollars pour un usage intensif de Vibe",
+     "links": [
+      {
+       "text": "CLI",
+       "title": "Interface en ligne de commande",
+       "url": "https://fr.wikipedia.org/wiki/Interface_en_ligne_de_commande"
+      },
+      {
+       "text": "IDE",
+       "title": "Environnement de développement",
+       "url": "https://fr.wikipedia.org/wiki/Environnement_de_d%C3%A9veloppement"
+      },
+      {
+       "text": "tokens",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "Mistral",
+       "title": "Mistral AI",
+       "url": "https://fr.wikipedia.org/wiki/Mistral_AI"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Mistral, entreprise française d'intelligence artificielle, propose sur sa page de tarifs un nouvel abonnement Max pour son assistant Vibe, à 74,99 dollars par mois hors taxes.",
+      "Selon l'entreprise, Max est conçu pour un « usage intensif, toute la journée » et comprend tout le contenu de sa formule Pro à 14,99 dollars. Il offre cinq fois l'usage de Vibe permis par Pro. Cet usage vaut dans la CLI, une fenêtre de commande en mode texte, dans un IDE, le logiciel où les programmeurs écrivent leur code, ou sur le web. Les abonnés bénéficient aussi de réponses plus rapides et d'un accès prioritaire aux heures de forte affluence.",
+      "Toutes les formules payantes donnent accès à Mistral 5 Flash et Nano, que l'entreprise présente comme ses modèles les plus récents. Une formule Team coûte 24,99 dollars par utilisateur et par mois. Elle ajoute des limites plus élevées, jusqu'à 30 Go de stockage par utilisateur et l'export des données.",
+      "La version gratuite offre un nombre limité de messages, de recherches sur le web et de sessions de programmation. Pour les développeurs, Mistral Large coûte 0,5 dollar par million de tokens, des fragments de texte, en entrée et 1,5 dollar par million en sortie."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "62277a40a16b",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51014479",
+   "id": 51014479,
+   "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "score": 232,
+   "summary": {
+    "article_type": "release",
+    "headline": "Mistral adds $74.99 Max plan for heavy Vibe assistant use",
+    "links": [
+     {
+      "text": "CLI",
+      "title": "Command-line interface",
+      "url": "https://en.wikipedia.org/wiki/Command-line_interface"
+     },
+     {
+      "text": "IDE",
+      "title": "Integrated development environment",
+      "url": "https://en.wikipedia.org/wiki/Integrated_development_environment"
+     },
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Mistral",
+      "title": "Mistral AI",
+      "url": "https://en.wikipedia.org/wiki/Mistral_AI"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mistral, a French artificial intelligence company, lists a new Max subscription for its Vibe assistant at $74.99 a month, excluding taxes, on its pricing page.",
+     "The company says Max is for \"heavy, all-day use\" and includes everything in its $14.99 Pro plan. It offers five times Pro's usage of Vibe in the CLI, a text-based command window, in an IDE, a programmer's code-editing program, or on the web. Subscribers also get faster responses and priority access at peak times.",
+     "All paid plans include Mistral 5 Flash and Nano, which the company calls its newest models. A Team plan costs $24.99 per user a month and adds higher limits, up to 30GB of storage per user and data export.",
+     "The free tier offers limited messages, web searches and coding sessions. For developers, Mistral Large costs $0.5 per million tokens, or chunks of text, of input and $1.5 per million of output."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797976953,
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://mistral.ai/pricing/"
+  },
+  "51015022": {
+   "article_status": "unavailable",
+   "best_rank": 29,
+   "by": "erulabs",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Un contributeur de Forgejo a exploité une faille contre l'organisation du projet sur Codeberg",
+     "links": [
+      {
+       "text": "Forgejo",
+       "title": "Forgejo",
+       "url": "https://fr.wikipedia.org/wiki/Forgejo"
+      },
+      {
+       "text": "Codeberg",
+       "title": "Codeberg",
+       "url": "https://fr.wikipedia.org/wiki/Codeberg"
+      },
+      {
+       "text": "Mastodon",
+       "title": "Mastodon (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Mastodon_(logiciel)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un contributeur de Forgejo, logiciel libre d'hébergement de projets de code, a découvert une faille de sécurité et l'a utilisée contre l'organisation Forgejo sur Codeberg. Codeberg l'a indiqué dans un message publié sur Mastodon le 22 décembre.",
+      "Codeberg est un site à but non lucratif qui héberge du code open source et fonctionne avec Forgejo. Il dit avoir publié ce communiqué parce que des personnes demandaient si le site avait été compromis. Selon le message, aucune autre organisation ni aucun autre utilisateur de Codeberg n'a été touché.",
+      "Pour bloquer l'attaque, Codeberg a désactivé temporairement Forgejo Actions, une fonction qui lance des tâches automatisées, comme des tests, quand le code est modifié. Elle restera désactivée jusqu'au déploiement d'un correctif. Codeberg recommande aux personnes qui gèrent leurs propres serveurs Forgejo publics d'en faire autant.",
+      "Le message ne décrit pas la faille et ne précise pas ce que le contributeur a fait au sein de l'organisation."
+     ],
+     "problems": [],
+     "source": "60149b133c87",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51015022",
+   "id": 51015022,
+   "score": 72,
+   "summary": {
+    "article_type": "news",
+    "headline": "Forgejo contributor used security flaw against project's Codeberg organisation",
+    "links": [
+     {
+      "text": "Forgejo",
+      "title": "Forgejo",
+      "url": "https://en.wikipedia.org/wiki/Forgejo"
+     },
+     {
+      "text": "Codeberg",
+      "title": "Codeberg",
+      "url": "https://en.wikipedia.org/wiki/Codeberg"
+     },
+     {
+      "text": "Mastodon",
+      "title": "Mastodon (social network)",
+      "url": "https://en.wikipedia.org/wiki/Mastodon_(social_network)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A contributor to Forgejo, free software for hosting code projects, found a security flaw and used it against the Forgejo organisation on Codeberg. Codeberg said so in a post on Mastodon on December 22.",
+     "Codeberg is a nonprofit site that hosts open-source code and runs on Forgejo. It said it posted the statement because people had asked whether the site had been compromised. No other organisations or users on Codeberg were affected, according to the post.",
+     "To block the exploit, Codeberg has temporarily switched off Forgejo Actions, a feature that runs automated tasks such as tests when code changes. It will stay off until a fix is deployed. Codeberg recommends that people running their own public Forgejo servers do the same.",
+     "The post does not describe the flaw or say what the contributor did inside the organisation."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797978968,
+   "title": "Forgejo source repository compromised by disgruntled contributor",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://social.anoxinon.de/@Codeberg/117831508891479730"
+  },
+  "51015197": {
+   "article_status": "unavailable",
+   "best_rank": 21,
+   "by": "ENadyr",
+   "comments": 50,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on a similar phone OS project notes that seL4's verification covers only the kernel. The verification does not extend to the code built on it.",
+     "Commenters point out that the project's SDK and emulator appear to run only on Mac computers. They find this odd for a $99 phone built on existing Motorola hardware.",
+     "A commenter reports that the project's code includes Rust components checked with a tool called Kani. Its capability system, which controls what apps may access, has an ad hoc verification scheme."
+    ],
+    "comment_count": 50,
+    "comments_read": 36,
+    "disagreement": "One commenter argues that a crashing userland network stack is far less harmful than a kernel panic. The microkernel design, on this view, does real good even without proofs covering everything above it.",
+    "links": [
+     {
+      "label": "Talk on securing a game console against untrusted hardware, shared by a commenter",
+      "url": "https://www.youtube.com/watch?v=quLa6kzzra0"
+     },
+     {
+      "label": "VioletOS design document on how apps are built and trusted",
+      "url": "https://github.com/Immortal-Protocols/VioletOS/blob/main/docs/open-app-model-rfc.md"
+     },
+     {
+      "label": "News article announcing the Violet phone at 99 dollars",
+      "url": "https://www.notebookcheck.net/Violet-Phone-announced-for-99-with-open-source-VioletOS-no-Android-or-Linux.1485431.0.html"
+     }
+    ],
+    "main_view": "Most commenters are skeptical of the security claims. They say seL4 proves only that the kernel matches its spec, and that the apps and drivers built on top remain unproven.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler sur un projet similaire de système d'exploitation pour téléphone, note que la vérification de seL4 ne couvre que le noyau. Elle ne s'étend pas au code construit dessus.",
+      "Des commentateurs relèvent que le SDK et l'émulateur du projet semblent fonctionner uniquement sur les ordinateurs Mac. Ils jugent cela étrange pour un téléphone à 99 dollars construit sur du matériel Motorola existant.",
+      "Un commentateur indique que le code du projet comprend des composants en Rust vérifiés avec un outil appelé Kani. Son système de capacités, qui contrôle ce à quoi les applications peuvent accéder, repose sur un dispositif de vérification ad hoc."
+     ],
+     "disagreement": "Un commentateur estime qu'une pile réseau qui plante dans l'espace utilisateur fait bien moins de dégâts qu'une panique du noyau. Selon ce point de vue, l'architecture en micronoyau apporte un vrai bénéfice, même sans preuves couvrant tout ce qui repose sur elle.",
+     "links": [
+      {
+       "label": "Conférence sur la sécurisation d'une console de jeu face à du matériel non fiable, partagée par un commentateur",
+       "url": "https://www.youtube.com/watch?v=quLa6kzzra0"
+      },
+      {
+       "label": "Document de conception de VioletOS sur la construction des applications et la confiance qui leur est accordée",
+       "url": "https://github.com/Immortal-Protocols/VioletOS/blob/main/docs/open-app-model-rfc.md"
+      },
+      {
+       "label": "Article annonçant le téléphone Violet à 99 dollars",
+       "url": "https://www.notebookcheck.net/Violet-Phone-announced-for-99-with-open-source-VioletOS-no-Android-or-Linux.1485431.0.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent des promesses de sécurité. Selon eux, seL4 prouve seulement que le noyau est conforme à sa spécification, et les applications et pilotes construits au-dessus ne sont pas vérifiés.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "ef629c6c92df",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Violet vend un téléphone à 99 dollars doté d'un système bâti sur seL4",
+     "links": [
+      {
+       "text": "seL4",
+       "title": "Micronoyau L4",
+       "url": "https://fr.wikipedia.org/wiki/Micronoyau_L4"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "licence MIT",
+       "title": "Licence MIT",
+       "url": "https://fr.wikipedia.org/wiki/Licence_MIT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Une entreprise nommée Immortal Protocols vend le Violet Phone à 99 dollars, selon Android Authority et Notebookcheck. L'appareil fonctionne sous VioletOS, un système d'exploitation libre qui n'utilise ni Android ni Linux.",
+      "VioletOS repose directement sur seL4, un petit noyau de système d'exploitation dont l'exactitude est prouvée mathématiquement, selon Notebookcheck. Les pilotes et les services du système fonctionnent comme des programmes distincts et isolés. Ils sont écrits en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Le logiciel est publié sous licence MIT, une licence libre permissive.",
+      "Le matériel est un Motorola Moto G Play 2024 standard équipé de VioletOS, selon Notebookcheck. D'après Android Authority, les utilisateurs peuvent créer et modifier des applications, ainsi que le système lui-même, grâce à l'IA. Ils passent pour cela par une application complémentaire sur Mac.",
+      "Notebookcheck souligne que la preuve mathématique ne couvre que le noyau seL4 et ses règles d'isolation. Elle ne s'étend pas au code bâti par-dessus, vieux d'un mois. Le site attribue le projet à Farb Nivi, Leander Lorenzo et Nathan Spaun. Aux États-Unis, les acheteurs peuvent renvoyer le téléphone sous 30 jours."
+     ],
+     "problems": [],
+     "source": "cbd2cab5c37e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51015197",
+   "id": 51015197,
+   "image": "https://tellviolet.com/violet-site/assets/violet-phone-og-762c71285a7e.png",
+   "score": 112,
+   "summary": {
+    "article_type": "release",
+    "headline": "Violet sells a $99 phone running an operating system built on seL4",
+    "links": [
+     {
+      "text": "seL4",
+      "title": "L4 microkernel family",
+      "url": "https://en.wikipedia.org/wiki/L4_microkernel_family"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "MIT license",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A company called Immortal Protocols is selling the $99 Violet Phone, which runs VioletOS, an open-source operating system that uses neither Android nor Linux, Android Authority and Notebookcheck reported.",
+     "VioletOS runs directly on seL4, a small operating-system core whose correctness is proven mathematically, according to Notebookcheck. Drivers and system services run as separate, isolated programs written in Rust, a programming language designed to prevent memory bugs. The software is released under the MIT license, a permissive open-source license.",
+     "The hardware is a standard Motorola Moto G Play 2024 loaded with VioletOS, Notebookcheck said. Android Authority reported that users can create and change apps and the system itself with AI, through a companion app on a Mac.",
+     "Notebookcheck noted that the mathematical proof covers only the seL4 core and its isolation rules, not the month-old code built on top. The site credits Farb Nivi, Leander Lorenzo and Nathan Spaun with the project. Buyers in the US can return the phone within 30 days."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Violet-Phone-announced-for-99-with-open-source-VioletOS-no-Android-or-Linux.1485431.0.html"
+     },
+     {
+      "label": "Android Authority",
+      "url": "https://www.androidauthority.com/violet-phone-vibe-coding-3749192/"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797979704,
+   "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://tellviolet.com/"
+  },
+  "51016158": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "flimp",
+   "comments": 7,
+   "fr": {
+    "summary": {
+     "headline": "Un essai défend William Morris et son anglais faussement ancien",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai publié par la lettre d'information Dead Language Society, l'auteur défend la prose volontairement archaïque de William Morris, designer, écrivain et socialiste de l'époque victorienne. L'auteur a lu la traduction de la Saga des Völsungar publiée par Morris en 1870, réalisée avec le savant islandais Eiríkur Magnússon, en parallèle de l'original en vieux norrois.",
+      "Les critiques ont qualifié le style de Morris d'anglais « Wardour Street », du nom d'une rue de Londres où l'on vendait de fausses antiquités. Selon eux, ses mots n'ont jamais coexisté au cours d'un même siècle. L'auteur admet que cette langue est un faux médiéval. Mais il affirme, à la suite de C. S. Lewis, que toute langue littéraire est construite d'une manière ou d'une autre.",
+      "Selon l'essai, le style de Morris associe des mots anciens comme « endlong » et « builded » à une description sobre. Il évite ainsi la prose fleurie qu'appréciaient les Victoriens. Lewis rattachait cette sobriété à la « nordicité » des sagas islandaises.",
+      "L'auteur conseille de commencer par le roman de Morris The Well at the World's End. J. R. R. Tolkien a écrit que ses Marais des Morts devaient davantage à Morris qu'à la Somme."
+     ],
+     "problems": [],
+     "source": "cd70ee0751b7",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51016158",
+   "id": 51016158,
+   "image": "https://substackcdn.com/image/fetch/$s_!ivIQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5057:0.516:1.55!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54f5327c-4ebe-4466-afee-66c908278b76_1476x960.jpeg",
+   "score": 50,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay defends William Morris and his invented old-fashioned English",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay for the Dead Language Society newsletter, the author defends the deliberately archaic prose of William Morris, the Victorian designer, writer and socialist. The author read Morris's 1870 translation of the Saga of the Volsungs, made with the Icelandic scholar Eiríkur Magnússon, alongside the Old Norse original.",
+     "Critics called Morris's style \"Wardour Street\" English, after a London street that sold fake antiques. They argued his words never coexisted in any single century. The author concedes the language is fake medieval but says, following C. S. Lewis, that all literary language is constructed in some way.",
+     "According to the essay, Morris's style combines old words such as \"endlong\" and \"builded\" with plain description, avoiding the flowery prose Victorians favoured. Lewis linked this plainness to the \"Northernness\" of the Icelandic sagas.",
+     "The author recommends Morris's novel The Well at the World's End as a starting point. J. R. R. Tolkien wrote that his Dead Marshes owed more to Morris than to the Somme."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797984412,
+   "title": "I love you, William Morris",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris"
+  },
+  "51016173": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "unpredict",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Un essai retrace le parcours d'Annabel Olson, géologue d'une des premières cartes lunaires",
+     "links": [
+      {
+       "text": "stratigraphie",
+       "title": "Stratigraphie",
+       "url": "https://fr.wikipedia.org/wiki/Stratigraphie"
+      },
+      {
+       "text": "United States Geological Survey",
+       "title": "Institut d'études géologiques des États-Unis",
+       "url": "https://fr.wikipedia.org/wiki/Institut_d'%C3%A9tudes_g%C3%A9ologiques_des_%C3%89tats-Unis"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai publié sur The Marginalian, l'écrivaine Maria Popova dresse le portrait d'Annabel Olson, une photogéologue qui a contribué à réaliser la première carte géologique de la Lune.",
+      "À la fin des années 1950, une petite équipe de l'United States Geological Survey a entrepris de cartographier la Lune à partir des seules photographies prises par des télescopes sur Terre. Personne ne s'y était posé, et aucune sonde n'avait prélevé d'échantillons à sa surface.",
+      "Olson, alors trentenaire, estimait qu'on ne pouvait pas bien cartographier la surface sans comprendre ce qui se trouvait en dessous. L'approche habituelle consistait à représenter la croûte par des lignes structurelles. Elle a proposé au contraire de la lire à travers les impacts. Selon Maria Popova, cette idée a donné naissance à la première carte lunaire fondée sur la stratigraphie, l'étude des couches rocheuses.",
+      "L'équipe a travaillé près d'un an. Sa carte en quatre feuilles, Engineer Special Study of the Surface of the Moon, a paru à l'été 1960. Elle a servi de base à un atlas de la Lune élaboré par l'agence au cours des années 1960 et 1970."
+     ],
+     "problems": [],
+     "source": "52329c05d5b3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51016173",
+   "id": 51016173,
+   "image": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+   "score": 88,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay profiles Annabel Olson, geologist behind early US Moon map",
+    "links": [
+     {
+      "text": "stratigraphy",
+      "title": "Stratigraphy",
+      "url": "https://en.wikipedia.org/wiki/Stratigraphy"
+     },
+     {
+      "text": "United States Geological Survey",
+      "title": "United States Geological Survey",
+      "url": "https://en.wikipedia.org/wiki/United_States_Geological_Survey"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay on The Marginalian, writer Maria Popova profiles Annabel Olson, a photogeologist who helped make the first geological map of the Moon.",
+     "In the late 1950s, a small team at the United States Geological Survey set out to map the Moon using only photographs taken through telescopes on Earth. No one had landed there, and no probe had sampled its surface.",
+     "Olson, then in her thirties, argued that the surface could not be mapped well without understanding what lay beneath it. Against the usual approach of drawing the crust as structural lines, she proposed reading it in terms of impacts. Popova writes that this led to the first lunar map based on stratigraphy, the study of rock layers.",
+     "The team worked for nearly a year. Their four-sheet map, Engineer Special Study of the Surface of the Moon, appeared in the summer of 1960. It became the basis of a Moon atlas the agency developed through the 1960s and 1970s."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797984486,
+   "title": "A woman who mapped the moon",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
+  },
+  "51016262": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "peter_d_sherman",
+   "comments": 37,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked at Google for 15 years in tech infrastructure says the company's research lab had almost no commercial pressure. They joked it was a software research lab with an advertising agency attached.",
+     "A commenter says Bell Labs was in New Jersey, not New York, and that this matters because it shows great research was not limited to California.",
+     "A commenter who says they were at Bell Labs says staff joked that great things could be done with monopoly money. Another says AT&T's monopoly was granted partly on condition that the government would get a well funded lab."
+    ],
+    "comment_count": 37,
+    "comments_read": 27,
+    "disagreement": "One commenter argues the monopoly story rewrites history, since many firms ran research labs in the same era, including steel, glass and chemical makers. This commenter blames stock buybacks and weak antitrust enforcement for the decline of such labs.",
+    "links": [],
+    "main_view": "Most commenters credit Bell Labs' success to giving talented scientists time and money to explore without needing a near-term payoff. Several tie that freedom to AT&T's telephone monopoly, which supplied the profits.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé quinze ans chez Google dans l'infrastructure technique, affirme que le laboratoire de recherche de l'entreprise ne subissait presque aucune pression commerciale. Il plaisante en le décrivant comme un laboratoire de recherche en logiciel doublé d'une agence de publicité.",
+      "Un commentateur rappelle que les Bell Labs se trouvaient dans le New Jersey, et non à New York. Selon lui, ce détail compte, car il montre que la grande recherche ne se limitait pas à la Californie.",
+      "Un commentateur, qui dit avoir travaillé aux Bell Labs, raconte que le personnel plaisantait sur les grandes choses qu'on pouvait faire avec l'argent du monopole. Un autre affirme que le monopole d'AT&T avait été accordé en partie à condition que l'État dispose d'un laboratoire bien financé."
+     ],
+     "disagreement": "Un commentateur estime que l'explication par le monopole réécrit l'histoire. Selon lui, de nombreuses entreprises avaient des laboratoires de recherche à la même époque, y compris dans l'acier, le verre et la chimie. Il impute le déclin de ces laboratoires aux rachats d'actions et à une application trop faible du droit de la concurrence.",
+     "links": [],
+     "main_view": "La plupart des commentateurs attribuent le succès des Bell Labs à une recette simple. Des scientifiques talentueux disposaient de temps et d'argent pour explorer, sans obligation de rentabilité à court terme. Plusieurs relient cette liberté au monopole téléphonique d'AT&T, qui fournissait les bénéfices.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "48aabcc7ac87",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Andrew Gelman analyse une histoire des Bell Labs et de leur réussite",
+     "links": [
+      {
+       "text": "Unix, un système d'exploitation",
+       "title": "Unix",
+       "url": "https://fr.wikipedia.org/wiki/Unix"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans une critique publiée en 2012 par Physics World, Andrew Gelman, statisticien à l'université Columbia, cherche pourquoi les Bell Labs ont produit autant d'inventions. Il examine « The Idea Factory », histoire du laboratoire signée par le journaliste Jon Gertner.",
+      "Les Bell Labs, laboratoire industriel en lointaine banlieue de New York, ont produit le transistor, la théorie de l'information et Unix, un système d'exploitation, écrit Andrew Gelman. Selon lui, à part Claude Shannon, il n'y avait pas de génie hors norme. L'institution mérite donc une large part du crédit.",
+      "Andrew Gelman avance plusieurs raisons. Les dirigeants avaient une formation technique et payaient bien leurs équipes. Les profits du monopole permettaient d'embaucher les meilleurs scientifiques quand les postes universitaires payaient mal. Le campus isolé de Murray Hill offrait peu d'occupations hors du travail, et personne n'avait à enseigner ni à chercher des financements. Andrew Gelman, qui y a passé trois étés dans les années 1980, y a mené ses recherches les plus citées.",
+      "Selon Jon Gertner, le libre échange des idées compte davantage que la concurrence pour les grandes avancées. Andrew Gelman suggère que la société construise le prochain MIT. Dans les années 1960, un projet de « Summit University » près des Bell Labs a été abandonné en raison de son coût de 16 millions de dollars."
+     ],
+     "problems": [],
+     "source": "c8cb85d70e80",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51016262",
+   "id": 51016262,
+   "score": 58,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Andrew Gelman reviews a history of Bell Labs and its success",
+    "links": [
+     {
+      "text": "Unix, an operating system",
+      "title": "Unix",
+      "url": "https://en.wikipedia.org/wiki/Unix"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a 2012 book review for Physics World, Columbia University statistician Andrew Gelman examines why Bell Labs produced so many inventions. He reviews \"The Idea Factory\", a history of the lab by journalist Jon Gertner.",
+     "Bell Labs, an industrial lab in the outer suburbs of New York, produced the transistor, information theory and Unix, an operating system, Gelman writes. Apart from Claude Shannon, he argues, it had no towering geniuses, so the institution deserves much of the credit.",
+     "Gelman gives several reasons. Managers had technical backgrounds and paid staff well. Monopoly profits let the company hire top scientists when university jobs paid poorly. The remote Murray Hill campus left little to do but work, and nobody had to teach or seek grants. Gelman, who spent three summers there in the 1980s, did his most-cited research there.",
+     "Gertner argues that open exchange of ideas matters more than competition for large advances. Gelman suggests society should build the next MIT. A 1960s plan for a \"Summit University\" near Bell was dropped over its $16m cost."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797984992,
+   "title": "What made Bell Labs special? (2012) [pdf]",
+   "topics": [
+    "science"
+   ],
+   "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf"
+  },
+  "51016411": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "brushfoot",
+   "comments": 31,
+   "discussion": {
+    "additions": [
+     "One commenter says Cloudflare's reinforcement learning feature, which tunes a model using feedback, runs on AI Gateway traffic. That commenter assumes it learns only from a customer's own traffic, but says the company should state this.",
+     "A commenter notes that Cloudflare's crawler product says it does not bypass Cloudflare's own protections. Another points to a Cloudflare web search product as a possible answer on how it gathers pages.",
+     "A commenter says Cloudflare's 1.1.1.1 resolver gives the company a large view of web traffic. Another commenter disputes that this means it sees page contents."
+    ],
+    "comment_count": 31,
+    "comments_read": 28,
+    "disagreement": "Some commenters say the wording change does not prove Cloudflare trains on customer data. They argue the page only became untrue for its own models, and that the company's formal terms are the real place to check.",
+    "links": [
+     {
+      "label": "Cloudflare blog post on a new firewall powered by small models",
+      "url": "https://blog.cloudflare.com/autonomous-waf/"
+     },
+     {
+      "label": "Cloudflare developer docs for its web search product",
+      "url": "https://developers.cloudflare.com/web-search/"
+     }
+    ],
+    "main_view": "Most commenters say the change is real but the old promise was already out of date. Cloudflare released its own models, Clef and Clef-flash, which are fine-tuned versions of Qwen, an open model from Alibaba, so the earlier sentence no longer held.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que la fonction d'apprentissage par renforcement de Cloudflare, qui ajuste un modèle à partir de retours, s'appuie sur le trafic d'AI Gateway. Il suppose qu'elle n'apprend que du trafic propre à chaque client, mais estime que l'entreprise devrait le préciser.",
+      "Un commentateur relève que le produit d'exploration du web de Cloudflare indique ne pas contourner les protections de Cloudflare elle-même. Un autre cite un produit de recherche web de Cloudflare comme réponse possible sur la manière dont l'entreprise collecte les pages.",
+      "Selon un commentateur, le résolveur 1.1.1.1 de Cloudflare offre à l'entreprise une vue étendue du trafic web. Un autre conteste que cela lui permette de voir le contenu des pages."
+     ],
+     "disagreement": "Certains commentateurs estiment que la modification du texte ne prouve pas que Cloudflare entraîne ses modèles sur les données de ses clients. Selon eux, la page est seulement devenue inexacte pour ses propres modèles. Ils jugent que les conditions officielles de l'entreprise sont la vraie référence à consulter.",
+     "links": [
+      {
+       "label": "Article du blog de Cloudflare sur un nouveau pare-feu fondé sur de petits modèles",
+       "url": "https://blog.cloudflare.com/autonomous-waf/"
+      },
+      {
+       "label": "Documentation pour développeurs du produit de recherche web de Cloudflare",
+       "url": "https://developers.cloudflare.com/web-search/"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, le changement est réel, mais l'ancienne promesse était déjà dépassée. Cloudflare a publié ses propres modèles, Clef et Clef-flash. Ce sont des versions affinées de Qwen, un modèle ouvert d'Alibaba. La phrase précédente n'était donc plus exacte.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "8973f38e978c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Cloudflare retire sa promesse de ne pas entraîner de modèles de langage",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "Internet Archive",
+       "title": "Internet Archive",
+       "url": "https://fr.wikipedia.org/wiki/Internet_Archive"
+      },
+      {
+       "text": "Cloudflare",
+       "title": "Cloudflare",
+       "url": "https://fr.wikipedia.org/wiki/Cloudflare"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Cloudflare a retiré de sa page web consacrée à l'IA responsable une phrase indiquant que l'entreprise n'entraîne pas de grands modèles de langage, selon un message publié sur Hacker News.",
+      "Les grands modèles de langage, ou LLM, sont des systèmes d'IA entraînés sur d'immenses quantités de textes pour produire de l'écrit. L'auteur du message s'appuie sur des copies de la page conservées par Internet Archive, une organisation à but non lucratif qui archive des instantanés de sites web.",
+      "Un instantané du 8 décembre contient cette phrase : « Ce qui nous distingue, c'est que nous n'entraînons pas nous-mêmes de grands modèles de langage (LLM) ». Elle se poursuit ainsi : « les clients n'ont donc jamais à craindre que leurs données servent à entraîner des LLM ». L'instantané suivant, daté du 15 décembre, ne la contient plus.",
+      "L'auteur demande quels modèles Cloudflare entraîne désormais sur les données de ses clients. Le message n'affirme pas que Cloudflare a entraîné des modèles. Il ne comporte aucune déclaration de l'entreprise."
+     ],
+     "problems": [],
+     "source": "c5c133a8a57d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51016411",
+   "id": 51016411,
+   "score": 336,
+   "summary": {
+    "article_type": "other",
+    "headline": "Cloudflare removes pledge not to train language models from its AI page",
+    "links": [
+     {
+      "text": "Large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Internet Archive",
+      "title": "Internet Archive",
+      "url": "https://en.wikipedia.org/wiki/Internet_Archive"
+     },
+     {
+      "text": "Cloudflare",
+      "title": "Cloudflare",
+      "url": "https://en.wikipedia.org/wiki/Cloudflare"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Cloudflare has removed a sentence from its Responsible AI web page saying it does not train large language models, according to a post on Hacker News.",
+     "Large language models, or LLMs, are AI systems trained on vast amounts of text to generate writing. The poster cites copies of the page saved by the Internet Archive, a nonprofit that stores snapshots of websites.",
+     "A snapshot from December 8 includes the line: \"What sets us apart is we do not train large language models (LLMs) ourselves.\" The sentence continues: \"so customers never need to worry that their data is used to train LLMs.\" The next snapshot, from December 15, no longer contains it.",
+     "The poster asks which models Cloudflare is now training on customer data. The post does not say Cloudflare has trained any models, and it includes no statement from the company."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797985683,
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "topics": [
+    "ai"
+   ]
+  },
+  "51016887": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "Gronnfalk",
+   "comments": 19,
+   "fr": {
+    "summary": {
+     "headline": "Tiny Hat Linux fait revivre jeux rétro et programmation sur de vieux PC",
+     "links": [
+      {
+       "text": "Arch Linux",
+       "title": "Arch Linux",
+       "url": "https://fr.wikipedia.org/wiki/Arch_Linux"
+      },
+      {
+       "text": "émulateurs",
+       "title": "Émulation",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89mulation"
+      },
+      {
+       "text": "FreeDOS",
+       "title": "FreeDOS",
+       "url": "https://fr.wikipedia.org/wiki/FreeDOS"
+      },
+      {
+       "text": "Raspberry Pi",
+       "title": "Raspberry Pi",
+       "url": "https://fr.wikipedia.org/wiki/Raspberry_Pi"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Tiny Hat, une nouvelle version du système d'exploitation Linux, est conçue pour fonctionner sur de vieux ordinateurs dotés de peu de mémoire, selon sa page de projet sur GitHub. Elle utilise environ 100 Mo de mémoire vive après le démarrage et tient sur une clé USB de 1 Go.",
+      "Le système repose sur Arch Linux, une distribution Linux minimaliste. Il fonctionne sur des PC 32 bits et 64 bits, jusqu'aux machines de l'époque du 486, ainsi que sur les cartes Raspberry Pi. Il est livré avec de petits jeux, des émulateurs, qui imitent d'anciennes consoles et d'anciens ordinateurs, et des outils pour écrire des jeux rétro en C et en assembleur.",
+      "L'auteur suggère d'acheter un vieux PC bon marché aux plus jeunes de la famille pour les initier à la programmation graphique et aux jeux rétro. Le menu de démarrage propose aussi FreeDOS, un clone libre de MS-DOS, avec des jeux DOS.",
+      "Selon l'auteur, la conception et le choix des logiciels sont l'œuvre d'humains, tandis que des outils d'IA ont aidé à écrire les scripts de compilation et les tests. La version actuelle est la 1.0.12, sous licence BSD-3."
+     ],
+     "problems": [],
+     "source": "7a3a04d51acd",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51016887",
+   "id": 51016887,
+   "image": "https://opengraph.githubassets.com/1/xyproto/tinyhat",
+   "score": 59,
+   "summary": {
+    "article_type": "release",
+    "headline": "Tiny Hat Linux brings retro gaming and coding to old PCs",
+    "links": [
+     {
+      "text": "Arch Linux",
+      "title": "Arch Linux",
+      "url": "https://en.wikipedia.org/wiki/Arch_Linux"
+     },
+     {
+      "text": "emulators",
+      "title": "Emulator",
+      "url": "https://en.wikipedia.org/wiki/Emulator"
+     },
+     {
+      "text": "FreeDOS",
+      "title": "FreeDOS",
+      "url": "https://en.wikipedia.org/wiki/FreeDOS"
+     },
+     {
+      "text": "Raspberry Pi",
+      "title": "Raspberry Pi",
+      "url": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Tiny Hat, a new version of the Linux operating system, is built to run on old computers with little memory, according to its project page on GitHub. It uses about 100MB of RAM after starting and fits on a 1GB USB stick.",
+     "The system is based on Arch Linux, a minimalist Linux distribution. It runs on 32-bit and 64-bit PCs, down to 486-era machines, and on Raspberry Pi boards. It ships with small games, emulators, which mimic old consoles and computers, and tools for writing retro games in C and assembly.",
+     "The author suggests buying a cheap old PC for younger family members to get them into graphics programming and retro games. The boot menu also includes FreeDOS, a free clone of MS-DOS, with DOS games.",
+     "The author says the design and package choices are human-made, while AI tools helped write build scripts and tests. The current version is 1.0.12, under a BSD-3 license."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797988596,
+   "title": "Tiny Hat Linux – the new distro for old computers",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/xyproto/tinyhat"
+  },
+  "51017091": {
+   "article_status": "unavailable",
+   "best_rank": 12,
+   "by": "iamronaldo",
+   "comments": 118,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked near Eastwood in the mid-1990s says he was friendly and chatty, and that he owned the building where they worked.",
+     "A commenter says Eastwood composed the music for some of his films without formal training, and that he often shot scenes without separating rehearsal from filming.",
+     "A commenter says Eastwood told directors to quietly signal when filming started, because loud megaphone calls spooked horses on the set of the TV Western Rawhide."
+    ],
+    "comment_count": 118,
+    "comments_read": 87,
+    "disagreement": "One commenter says Eastwood should have stayed out of politics, pointing to his 2012 Republican convention speech with an empty chair. Another argues that partisan politics always makes people look foolish, though a few defend Eastwood's wider record.",
+    "links": [
+     {
+      "label": "Directors Guild interview with Eastwood about his filmmaking methods",
+      "url": "https://www.dga.org/craft/dgaq/issues/0309-september-2003/clint-eastwood"
+     },
+     {
+      "label": "Wikipedia page for Letters from Iwo Jima, a war film Eastwood directed",
+      "url": "https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima"
+     },
+     {
+      "label": "Wikipedia page for Every Which Way but Loose, a 1978 comedy starring Eastwood",
+      "url": "https://en.wikipedia.org/wiki/Every_Which_Way_but_Loose"
+     }
+    ],
+    "main_view": "Most commenters praise Clint Eastwood as a skilled director and actor, and they point to Unforgiven and Gran Torino as his best work. Many say his films treat violence and tough-guy myths with more care than his early Westerns did.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir travaillé près d'Eastwood au milieu des années 1990, le décrit comme aimable et bavard. Selon lui, Eastwood était propriétaire de l'immeuble où il travaillait.",
+      "Selon un commentateur, Eastwood a composé la musique de certains de ses films sans formation musicale. Il tournait souvent ses scènes sans distinguer la répétition de la prise.",
+      "Selon un commentateur, Eastwood demandait aux réalisateurs de signaler discrètement le début du tournage. Les appels au mégaphone effrayaient en effet les chevaux sur le plateau de Rawhide, une série western télévisée."
+     ],
+     "disagreement": "Un commentateur estime qu'Eastwood aurait dû rester à l'écart de la politique. Il rappelle son discours face à une chaise vide lors de la convention républicaine de 2012. Un autre affirme que la politique partisane ridiculise toujours ceux qui s'y engagent, mais quelques-uns défendent l'ensemble du parcours d'Eastwood.",
+     "links": [
+      {
+       "label": "Entretien de la Directors Guild avec Eastwood sur ses méthodes de réalisation",
+       "url": "https://www.dga.org/craft/dgaq/issues/0309-september-2003/clint-eastwood"
+      },
+      {
+       "label": "Page Wikipédia de Letters from Iwo Jima, film de guerre réalisé par Eastwood",
+       "url": "https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima"
+      },
+      {
+       "label": "Page Wikipédia de Every Which Way but Loose, comédie de 1978 avec Eastwood",
+       "url": "https://en.wikipedia.org/wiki/Every_Which_Way_but_Loose"
+      }
+     ],
+     "main_view": "La plupart des commentateurs saluent le talent de Clint Eastwood comme réalisateur et comme acteur. Ils citent Unforgiven et Gran Torino comme ses meilleurs films. Beaucoup estiment que ses films traitent la violence et le mythe du dur à cuire avec plus de nuance que ses premiers westerns.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "db505d3e01e9",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Clint Eastwood est mort à 96 ans",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Clint Eastwood, acteur et réalisateur, est mort de causes naturelles à l'âge de 96 ans, a rapporté ABC News le 22 décembre 2026, citant un communiqué de ses représentants.",
+      "Il s'est éteint paisiblement dans son ranch de Carmel, en Californie, selon le communiqué cité par ABC News.",
+      "Eastwood est passé de vedette de westerns télévisés à star de cinéma aux rôles de dur à cuire, puis à cinéaste reconnu, selon ABC News. Il a réalisé 40 films, dont « Impitoyable » et « Million Dollar Baby », récompensés aux Oscars.",
+      "En 1983, il s'est dirigé lui-même dans le rôle de l'inspecteur de police Dirty Harry dans « Le Retour de l'inspecteur Harry ». Le film contient la réplique « Go ahead, make my day ». Arnold Schwarzenegger et Viola Davis figurent parmi les personnalités qui lui ont rendu hommage après sa mort, a rapporté ABC7 Los Angeles."
+     ],
+     "problems": [],
+     "source": "adc57c3e3ee1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51017091",
+   "id": 51017091,
+   "score": 454,
+   "summary": {
+    "article_type": "news",
+    "headline": "Clint Eastwood dies at 96",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Clint Eastwood, the actor and director, has died of natural causes at age 96, ABC News reported on December 22, 2026, citing a statement from his representatives.",
+     "He died peacefully at his ranch in Carmel, California, the statement said, according to ABC News.",
+     "Eastwood went from cowboy television star to tough-guy film star and then to celebrated filmmaker, ABC News reported. He directed 40 films, including the Oscar-winning \"Unforgiven\" and \"Million Dollar Baby.\"",
+     "In 1983 he directed himself as the police detective Dirty Harry in \"Sudden Impact,\" which contains the line \"Go ahead, make my day.\" Arnold Schwarzenegger and Viola Davis were among those who paid tribute after his death, ABC7 Los Angeles reported."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "ABC News",
+      "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733"
+     },
+     {
+      "label": "ABC7 Los Angeles",
+      "url": "https://abc7.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1797990163,
+   "title": "Clint Eastwood has died",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+  },
+  "51017768": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "gmays",
+   "comments": 18,
+   "fr": {
+    "summary": {
+     "headline": "Un essai soutient que les progrès de l'IA rendent l'ingénierie spécialisée obsolète",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai publié sur plicara.ai, l'auteur soutient que la « leçon amère » de Richard Sutton, formulée en 2019, s'applique toujours à l'IA. Selon elle, les méthodes générales exploitant plus de puissance de calcul battent les systèmes experts construits à la main.",
+      "L'auteur cite les courbes de perte de pré-entraînement publiées par OpenAI et Anthropic en novembre et décembre. Cette perte mesure à quel point un modèle est surpris par un texte inédit. Chez OpenAI, elle est passée de 0,987 avec GPT-3.5 en mars 2022 à 0,888 avec GPT-5.2 en décembre 2025, puis à 0,761 avec GPT-6.2 Astra en novembre 2026. Les deux courbes baissent encore.",
+      "L'essai cite aussi Freehand, une étude de Microsoft Research et d'universités. Un dispositif simple pour faire fonctionner un agent d'IA, avec une consigne de 200 mots et un seul outil, a battu ceux des concepteurs des modèles dans les 11 configurations, pour un coût inférieur de 45 %. Anthropic a de son côté conseillé aux développeurs d'alléger la structure des logiciels entourant ses modèles.",
+      "L'auteur reprend l'argument de Ben Thompson selon lequel des modèles moins chers suffisent pour beaucoup de tâches ordinaires. Selon Vercel, la demi-vie d'utilisation des modèles d'IA est d'environ six semaines."
+     ],
+     "problems": [
+      "Sentence of 36 words (max 35): \"Un dispositif simple pour faire fonctionner un agent d'IA, avec une consigne de ...\". Split it."
+     ],
+     "source": "5b1df29c2aeb",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51017768",
+   "id": 51017768,
+   "score": 53,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay argues AI progress keeps making specialized engineering obsolete",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay on plicara.ai, the author argues that Richard Sutton's 2019 \"bitter lesson\", that general methods using more computing power beat hand-built expert systems, still applies to AI.",
+     "The author cites pretraining loss curves that OpenAI and Anthropic published in November and December. Pretraining loss measures how surprised a model is by unseen text. OpenAI's loss fell from 0.987 with GPT-3.5 in March 2022 to 0.888 with GPT-5.2 in December 2025. It then dropped to 0.761 with GPT-6.2 Astra in November 2026. Both labs' curves are still falling.",
+     "The essay also cites Freehand, a study by Microsoft Research and universities. A simple setup for running an AI agent, with a 200-word prompt and one tool, beat the model makers' own setups in all 11 settings, at 45% lower cost. Anthropic separately told developers to remove structure from the software around their models.",
+     "The author accepts Ben Thompson's argument that cheaper models are good enough for much ordinary work. Vercel data shows AI models have a usage half-life of about six weeks."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797994749,
+   "title": "The bitter lesson is still upon us",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/"
+  },
+  "51018215": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "gmays",
+   "comments": 7,
+   "fr": {
+    "summary": {
+     "headline": "Une étude relie neuf régions de l'ADN du chien à des traits de personnalité",
+     "links": [
+      {
+       "text": "séquençage génomique",
+       "title": "Séquençage du génome entier",
+       "url": "https://fr.wikipedia.org/wiki/S%C3%A9quen%C3%A7age_du_g%C3%A9nome_entier"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs de l'université de l'Arizona ont identifié neuf régions de l'ADN du chien liées à des traits de personnalité comme l'assurance, la curiosité et la sociabilité. L'étude est publiée dans la revue PLOS Genetics.",
+      "L'équipe était dirigée par les professeurs de médecine vétérinaire Evan MacLean et Emily Bray. Elle a étudié plus de 1 000 chiens d'un programme de dressage géré par Canine Companions, une organisation américaine qui fournit des chiens d'assistance. Les chercheurs ont testé leur comportement à l'aide de cinq exercices de la Dog Cognitive Development Battery, une série standardisée de tests comportementaux. Ils ont ensuite comparé les résultats avec le séquençage génomique, qui lit l'intégralité du code génétique d'un animal. Ils ont trouvé 46 variations génétiques liées à des traits comme le contrôle des impulsions et la curiosité.",
+      "Plusieurs de ces gènes avaient déjà été associés à la personnalité humaine. Les gènes liés à la tendance des chiens à rester près de l'expérimentateur recoupaient des gènes humains associés à l'extraversion. L'audace chez le chien correspondait à des gènes liés à des traits antisociaux chez l'homme.",
+      "Selon Evan MacLean, ces travaux pourraient un jour permettre aux dresseurs de prélever un échantillon dans la joue d'un chiot de huit semaines pour prédire s'il réussira sa formation de chien d'assistance."
+     ],
+     "problems": [],
+     "source": "1d903a9e8b1f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51018215",
+   "id": 51018215,
+   "image": "https://cdn.uanews.arizona.edu/s3fs-public/2026-11/EMB_Canine-Genetics_Feature.jpg?VersionId=IWBJZp6CYj6e4se.2mAaeNcuaIFZNcNE",
+   "score": 18,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Study links nine regions of dog DNA to personality traits",
+    "links": [
+     {
+      "text": "genomic sequencing",
+      "title": "Whole genome sequencing",
+      "url": "https://en.wikipedia.org/wiki/Whole_genome_sequencing"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers at the University of Arizona have identified nine regions of dog DNA linked to personality traits such as confidence, curiosity and sociability. The study appears in the journal PLOS Genetics.",
+     "The team was led by veterinary professors Evan MacLean and Emily Bray. It studied more than 1,000 dogs in a training program run by Canine Companions, a US provider of service dogs. They tested behavior with five tasks from the Dog Cognitive Development Battery, a standardized set of behavior tests. They then compared results with genomic sequencing, which reads an animal's full genetic code. They found 46 genetic variations tied to traits such as impulse control and curiosity.",
+     "Several of the genes had already been linked to human personality. Genes tied to dogs staying close to the experimenter overlapped with human genes linked to extraversion. Boldness in dogs matched genes linked to antisocial traits in people.",
+     "MacLean says the work could one day let trainers use a cheek swab from an eight-week-old puppy to predict whether it will pass service-dog training."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797998697,
+   "title": "Can decoding dog DNA explain how genes influence personality?",
+   "topics": [
+    "science"
+   ],
+   "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality"
+  },
+  "51018318": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "divbzero",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Aurora ouvre une bêta publique de Linux pour les Mac équipés de puces Apple",
+     "links": [
+      {
+       "text": "Vulkan",
+       "title": "Vulkan (API)",
+       "url": "https://fr.wikipedia.org/wiki/Vulkan_(API)"
+      },
+      {
+       "text": "Proton",
+       "title": "Proton (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Proton_(logiciel)"
+      },
+      {
+       "text": "Asahi Linux",
+       "title": "Asahi Linux",
+       "url": "https://fr.wikipedia.org/wiki/Asahi_Linux"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le projet Aurora a ouvert une bêta publique de son système Linux pour les Mac dotés des puces conçues par Apple. Les utilisateurs peuvent l'installer à côté de macOS.",
+      "Aurora fonctionne sur la plupart des Mac équipés des puces M1 à M6 et sur le MacBook Neo. Il nécessite macOS 27.2 ou une version ultérieure. Le projet affirme prendre en charge l'affichage graphique grâce à ses propres pilotes Vulkan, une norme de rendu 3D, et OpenGL. Il fait aussi tourner des jeux Windows via Steam et Proton, un logiciel qui adapte les jeux Windows à Linux, sans machine virtuelle.",
+      "Parmi les autres fonctions prises en charge figurent les écrans externes, le décodage vidéo matériel, la veille profonde, Touch ID, Thunderbolt et le Neural Engine, la puce d'Apple dédiée à l'apprentissage automatique. Les utilisateurs peuvent choisir entre Fedora, Debian, Arch Linux ARM, NixOS, une édition basée sur Ubuntu et Omarchy. Cette dernière, version principale du projet, a été conçue avec l'équipe Omarchy de David Heinemeier Hansson.",
+      "Les développeurs préviennent que la bêta comporte des bugs et que certains Mac pourraient avoir du mal à démarrer Linux. Aurora repose sur le projet Asahi Linux, dont les utilisateurs peuvent basculer en une seule commande."
+     ],
+     "problems": [],
+     "source": "af10667fbc78",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51018318",
+   "id": 51018318,
+   "image": "https://aurorasilicon.org/og-image.png",
+   "score": 12,
+   "summary": {
+    "article_type": "release",
+    "headline": "Aurora opens public beta of Linux for Apple silicon Macs",
+    "links": [
+     {
+      "text": "Vulkan",
+      "title": "Vulkan",
+      "url": "https://en.wikipedia.org/wiki/Vulkan"
+     },
+     {
+      "text": "Proton",
+      "title": "Proton (software)",
+      "url": "https://en.wikipedia.org/wiki/Proton_(software)"
+     },
+     {
+      "text": "Asahi Linux",
+      "title": "Asahi Linux",
+      "url": "https://en.wikipedia.org/wiki/Asahi_Linux"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Aurora project has opened a public beta of its Linux system for Macs with Apple's own chips, letting users install it alongside macOS.",
+     "Aurora runs on most Macs with M1 through M6 chips and on the MacBook Neo, and requires macOS 27.2 or later. The project says it supports graphics through its own Vulkan, a standard for drawing 3D graphics, and OpenGL drivers. It also runs Windows games through Steam and Proton, software that translates Windows games for Linux, without a virtual machine.",
+     "Other supported features include external displays, hardware video decoding, deep sleep, Touch ID, Thunderbolt and the Neural Engine, Apple's chip for machine learning. Users can choose among Fedora, Debian, Arch Linux ARM, NixOS, an Ubuntu-based edition and Omarchy, the project's main version, built with David Heinemeier Hansson's Omarchy team.",
+     "The developers warn that the beta has bugs and that some Macs may have trouble starting Linux. Aurora is built on the Asahi Linux project, whose users can switch with one command."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797999627,
+   "title": "The Aurora Beta is here",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://aurorasilicon.org/blog/aurora-beta/"
+  },
+  "51018319": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "pentagrama",
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used GIMP for many years says it is still their go-to for simple photo work. They describe it as a long-running tool with a loyal base.",
+     "A commenter who says they once used GIMP as their main editor says Photoshop was far easier to learn. They say recent versions of GIMP still lack features they now consider basic.",
+     "A commenter says the name GIMP stands for GNU Image Manipulation Program. They add that the GIMP Toolkit, a library for building apps, gave rise to the GNOME desktop."
+    ],
+    "comment_count": 22,
+    "comments_read": 19,
+    "disagreement": "A few commenters defend GIMP's record and say its long history and loyal users justify keeping it going. One commenter argues that the project should copy the approach of the newer tools rather than fade away.",
+    "links": [
+     {
+      "label": "GIMP project FAQ on why the name has not changed",
+      "url": "https://www.gimp.org/docs/userfaq.html#i-dont-like-the-name-gimp-will-you-change-it"
+     },
+     {
+      "label": "Photopea, a free browser-based image editor mentioned as an alternative",
+      "url": "https://www.photopea.com"
+     }
+    ],
+    "main_view": "Most commenters say GIMP, the free image editor, has poor usability and has barely improved in years. Several say newer tools such as Photo Craft and Photopea now do their everyday editing better.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir utilisé GIMP pendant de nombreuses années, affirme qu'il reste son outil de prédilection pour les retouches photo simples. Il le décrit comme un outil ancien doté d'une base d'utilisateurs fidèles.",
+      "Un commentateur, qui dit avoir autrefois utilisé GIMP comme logiciel principal, affirme que Photoshop était bien plus facile à apprendre. Selon lui, les versions récentes de GIMP manquent encore de fonctions qu'il juge aujourd'hui élémentaires.",
+      "Un commentateur rappelle que le nom GIMP signifie GNU Image Manipulation Program. Il ajoute que la GIMP Toolkit, une bibliothèque servant à créer des applications, a donné naissance à l'environnement de bureau GNOME."
+     ],
+     "disagreement": "Quelques commentateurs défendent le bilan de GIMP. Selon eux, sa longue histoire et la fidélité de ses utilisateurs justifient de le maintenir. Un commentateur estime que le projet devrait s'inspirer de la démarche des outils plus récents plutôt que de s'éteindre.",
+     "links": [
+      {
+       "label": "FAQ du projet GIMP expliquant pourquoi le nom n'a pas changé",
+       "url": "https://www.gimp.org/docs/userfaq.html#i-dont-like-the-name-gimp-will-you-change-it"
+      },
+      {
+       "label": "Photopea, un logiciel gratuit de retouche d'images fonctionnant dans le navigateur, cité comme solution de remplacement",
+       "url": "https://www.photopea.com"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que GIMP, le logiciel libre de retouche d'images, est peu ergonomique et n'a guère progressé depuis des années. Plusieurs disent que des outils plus récents, comme Photo Craft et Photopea, font désormais mieux pour leurs retouches courantes.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5bc44db61320",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Les développeurs de GIMP créent WLBR, une association française pour financer le projet",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les développeurs de GIMP, un logiciel libre de retouche d'images, ont créé une association à but non lucratif baptisée WLBR pour financer son développement, selon une annonce publiée sur le site du projet.",
+      "WLBR, qui se prononce comme « Wilber », est enregistrée en France sous le statut d'« association loi 1901 ». Douze membres l'ont fondée à l'issue d'une réunion de l'équipe le 7 novembre 2026. Parmi eux figurent les deux mainteneurs, Michael Natterer et Jehan Pagès. Le Journal officiel l'a annoncée le 24 novembre.",
+      "L'association prévoit de financer des événements communautaires et des bourses pour les développeurs. Elle n'a pas de président. Huit administrateurs votent sur les affaires courantes. Selon l'équipe, l'objectif est que GIMP reste un projet communautaire plutôt qu'une entreprise.",
+      "La GNOME Foundation, une association américaine à but non lucratif qui développe un environnement de bureau libre, reste l'hôte fiscal de GIMP aux États-Unis. WLBR couvre désormais l'Union européenne, où vivent de nombreux contributeurs. L'équipe demande aux donateurs qui soutiennent déjà des contributeurs individuels par financement participatif de ne pas encore basculer vers le nouveau fonds."
+     ],
+     "problems": [],
+     "source": "ce83cfe1e6a5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51018319",
+   "id": 51018319,
+   "image": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive//gimp-end-year-support.png",
+   "score": 50,
+   "summary": {
+    "article_type": "release",
+    "headline": "GIMP developers found French non-profit WLBR to fund the project",
+    "links": [
+     {
+      "text": "GIMP",
+      "title": "GIMP",
+      "url": "https://en.wikipedia.org/wiki/GIMP"
+     },
+     {
+      "text": "GNOME Foundation",
+      "title": "GNOME Foundation",
+      "url": "https://en.wikipedia.org/wiki/GNOME_Foundation"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of GIMP, a free image-editing program, have founded a non-profit organization called WLBR to fund its development, according to an announcement on the project's website.",
+     "WLBR, pronounced like \"Wilber\", is incorporated in France as an \"association loi 1901\". Twelve members founded it after a team meeting on November 7, 2026, including the two maintainers, Michael Natterer and Jehan Pagès. France's Official Journal announced it on November 24.",
+     "The group plans to pay for community events and developer grants. It has no president. Eight administrators vote on daily matters. The team says it wants GIMP to stay a community project rather than a corporation.",
+     "The GNOME Foundation, a US non-profit behind a free desktop environment, remains GIMP's fiscal host in the United States. WLBR now serves the European Union, where many contributors live. The team asks donors who already fund individual contributors through crowdfunding not to switch to the new fund yet."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797999628,
+   "title": "WLBR is born: help us fund GIMP",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/"
+  },
+  "51018472": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "BOOSTERHIDROGEN",
+   "comments": 1,
+   "fr": {
+    "summary": {
+     "headline": "UTM 5 ajoute les instantanés et le graphisme DirectX pour les machines virtuelles Windows",
+     "links": [
+      {
+       "text": "machines virtuelles",
+       "title": "Machine virtuelle",
+       "url": "https://fr.wikipedia.org/wiki/Machine_virtuelle"
+      },
+      {
+       "text": "QEMU",
+       "title": "QEMU",
+       "url": "https://fr.wikipedia.org/wiki/QEMU"
+      },
+      {
+       "text": "DirectX",
+       "title": "DirectX",
+       "url": "https://fr.wikipedia.org/wiki/DirectX"
+      },
+      {
+       "text": "Vulkan 1.3",
+       "title": "Vulkan (API)",
+       "url": "https://fr.wikipedia.org/wiki/Vulkan_(API)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "UTM, une application qui fait tourner d'autres systèmes d'exploitation dans des machines virtuelles sur Mac et iPhone, a publié sa version 5.0.8. Elle ajoute les instantanés et une nouvelle prise en charge graphique, selon ses notes de version.",
+      "Les instantanés permettent d'enregistrer l'état d'une machine virtuelle à tout moment pour y revenir plus tard. Ils fonctionnent avec QEMU, l'émulateur libre qu'utilise UTM, sur macOS et iOS 26. Ils fonctionnent aussi avec les machines Apple Virtualization sous macOS 27.",
+      "Sous macOS 27, les machines Apple Virtualization peuvent désormais utiliser directement des périphériques USB et fonctionner sans enregistrer les modifications. Elles peuvent aussi activer le Secure Boot pour Linux et communiquer entre elles grâce à de nouveaux modes réseau.",
+      "Windows 11 bénéficie d'un graphisme DirectX accéléré, que les développeurs qualifient d'expérimental, avec une prise en charge limitée des jeux. Les systèmes Linux invités obtiennent Vulkan 1.3, une interface de programmation graphique. Sur l'iPhone Duo, plier le téléphone transforme sa moitié inférieure en clavier ou en pavé tactile. Les versions minimales prises en charge sont désormais macOS 12 et iOS 15."
+     ],
+     "problems": [],
+     "source": "fcf9fe896537",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51018472",
+   "id": 51018472,
+   "image": "https://opengraph.githubassets.com/5da274296833e24d5536c5e710aa199633464126a7eb7fa1459010a2328d2c49/utmapp/UTM/releases/tag/v5.0.8",
+   "score": 42,
+   "summary": {
+    "article_type": "release",
+    "headline": "UTM 5 adds snapshots and DirectX graphics for Windows virtual machines",
+    "links": [
+     {
+      "text": "virtual machines",
+      "title": "Virtual machine",
+      "url": "https://en.wikipedia.org/wiki/Virtual_machine"
+     },
+     {
+      "text": "QEMU",
+      "title": "QEMU",
+      "url": "https://en.wikipedia.org/wiki/QEMU"
+     },
+     {
+      "text": "DirectX",
+      "title": "DirectX",
+      "url": "https://en.wikipedia.org/wiki/DirectX"
+     },
+     {
+      "text": "Vulkan 1.3",
+      "title": "Vulkan",
+      "url": "https://en.wikipedia.org/wiki/Vulkan"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "UTM, an app that runs other operating systems inside virtual machines on Macs and iPhones, has released version 5.0.8. It adds snapshots and new graphics support, according to its release notes.",
+     "Snapshots let users save a virtual machine at any point and return to it later. They work with QEMU, the open-source emulator UTM uses, on macOS and iOS 26. They also work with Apple Virtualization machines on macOS 27.",
+     "On macOS 27, Apple Virtualization machines can now use USB devices directly and run without saving changes. They can also turn on Secure Boot for Linux and talk to each other over new network modes.",
+     "Windows 11 gets accelerated DirectX graphics, which the developers call experimental, with limited game support. Linux guests get Vulkan 1.3, a graphics programming interface. On iPhone Duo, folding the phone turns its bottom half into a keyboard or touchpad. The minimum supported versions are now macOS 12 and iOS 15."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798001061,
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+  },
+  "51018481": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "tzury",
+   "comments": 4,
+   "fr": {
+    "summary": {
+     "headline": "Des modèles d'IA d'OpenAI et d'Anthropic réfutent l'hypothèse du temps exponentiel",
+     "links": [
+      {
+       "text": "hypothèse du temps exponentiel",
+       "title": "Exponential time hypothesis",
+       "url": "https://en.wikipedia.org/wiki/Exponential_time_hypothesis"
+      },
+      {
+       "text": "3SAT",
+       "title": "Problème SAT",
+       "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_SAT"
+      },
+      {
+       "text": "factorisation des entiers",
+       "title": "Décomposition en produit de facteurs premiers",
+       "url": "https://fr.wikipedia.org/wiki/D%C3%A9composition_en_produit_de_facteurs_premiers"
+      },
+      {
+       "text": "question P = NP",
+       "title": "Problème P ≟ NP",
+       "url": "https://fr.wikipedia.org/wiki/Probl%C3%A8me_P_%E2%89%9F_NP"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "OpenAI et Anthropic ont chacune réfuté l'hypothèse du temps exponentiel, selon Quanta Magazine. Cette hypothèse, largement admise, porte sur la vitesse à laquelle les ordinateurs peuvent résoudre des problèmes difficiles. Les deux entreprises ont annoncé leurs résultats séparément le 26 octobre.",
+      "Selon cette hypothèse, aucune méthode de résolution de 3SAT, un casse-tête logique central en informatique, ne pouvait être beaucoup plus rapide que l'essai de toutes les réponses possibles. Les deux entreprises ont trouvé des algorithmes sous-exponentiels, qui croissent moins vite qu'une recherche exhaustive. Ces algorithmes comptent aussi les solutions. Les chercheurs avaient bâti des centaines de résultats sur cette hypothèse.",
+      "Selon l'article, des chercheurs ont déjà utilisé ces nouvelles techniques pour accélérer des algorithmes de factorisation des entiers et d'autres problèmes sur lesquels repose la cryptographie. Ces avancées ne posent pas encore de problème de sécurité immédiat.",
+      "Ces résultats ne tranchent pas la question P = NP, le grand problème ouvert du domaine. Daniel Lokshtanov, de l'université de Californie à Santa Barbara, dit accorder désormais « 1 % de chances » à l'égalité entre P et NP."
+     ],
+     "problems": [],
+     "source": "d3f9dd673258",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51018481",
+   "id": 51018481,
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+   "score": 22,
+   "summary": {
+    "article_type": "news",
+    "headline": "AI models from OpenAI and Anthropic disprove the exponential time hypothesis",
+    "links": [
+     {
+      "text": "exponential time hypothesis",
+      "title": "Exponential time hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Exponential_time_hypothesis"
+     },
+     {
+      "text": "3SAT",
+      "title": "Boolean satisfiability problem",
+      "url": "https://en.wikipedia.org/wiki/Boolean_satisfiability_problem"
+     },
+     {
+      "text": "integer factorization",
+      "title": "Integer factorization",
+      "url": "https://en.wikipedia.org/wiki/Integer_factorization"
+     },
+     {
+      "text": "P versus NP",
+      "title": "P versus NP problem",
+      "url": "https://en.wikipedia.org/wiki/P_versus_NP_problem"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "OpenAI and Anthropic have each disproved the exponential time hypothesis, a widely held assumption about how fast computers can solve hard problems, Quanta Magazine reports. The two companies announced their results separately on October 26.",
+     "The hypothesis said no method for solving 3SAT, a logic puzzle central to computer science, could be much faster than trying every possible answer. Both companies found subexponential algorithms, which grow more slowly than brute-force search, that also count solutions. Researchers had built hundreds of results on the assumption.",
+     "According to the article, researchers have already used the new techniques to speed up algorithms for integer factorization and other problems that cryptography relies on. These advances have not yet created immediate security concerns.",
+     "The results do not settle P versus NP, the field's central open question. Daniel Lokshtanov of UC Santa Barbara says he now gives a \"1% chance\" that P equals NP."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798001176,
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+  },
+  "51018766": {
+   "article_status": "unavailable",
+   "best_rank": 26,
+   "by": "petethomas",
+   "comments": 0,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=51018766",
+   "id": 51018766,
+   "no_summary_reason": "Article not accessible (paywall or access blocked)",
+   "score": 18,
+   "time": 1798004036,
+   "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+   "topics": [
+    "business"
+   ],
+   "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03"
+  }
+ }
+}
