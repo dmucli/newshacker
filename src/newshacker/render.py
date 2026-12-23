@@ -23,7 +23,7 @@ from urllib.parse import urlparse
 from markupsafe import Markup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import archive, config, feed, i18n, today, wikitop
+from . import archive, config, feed, i18n, sources, today, wikitop
 from .i18n import STRINGS, day_label
 from .wiki import Link, linkify
 
@@ -170,8 +170,8 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
         return english
 
     items = []
-    for name in today.SECTIONS:
-        s = sections.get(name)
+    for name in sources.ORDER:
+        s = sections.get(sources.stored_name(name, lang))
         if not s:
             continue
         note = s.get("note") or {}
@@ -239,11 +239,108 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
             item["board_label"] = t["board_label"].format(side=side)
             item["meta"] = [t["rating"].format(n=s["rating"])] if s.get("rating") else []
             item["source"] = t["source"]["chess"]
+        elif name in sources.SHARED or name in sources.PER_EDITION:
+            new_item(item, name, s, note, t, tr, lang)
         items.append(item)
     for item in items:
         item["meta"] = [Markup.escape(m) if not isinstance(m, Markup) else m for m in item["meta"]]
         item["untranslated"] = item["kind"] in pending
     return items
+
+
+def number(n: int | float, lang: str) -> str:
+    text = f"{round(n):,}"
+    return text.replace(",", "\u202f") if lang == "fr" else text
+
+
+def vote_view(s: dict, t: dict, lang: str) -> dict:
+    total = s["for"] + s["against"] + s["abstain"] or 1
+    return {"adopted": s["result"].startswith("adopt"),
+            "result": t["adopted"] if s["result"].startswith("adopt") else t["rejected"],
+            "counts": [(key, t[key], number(s[key], lang), round(100 * s[key] / total, 1))
+                       for key in ("for", "against", "abstain")],
+            "groups": [{"short": g["short"], "name": g.get("name", ""),
+                        "position": t["position"].get(g.get("position", ""), g.get("position", "")),
+                        "class": {"pour": "for", "contre": "against"}.get(g.get("position", ""), "abstain")}
+                       for g in s["groups"] if g["for"] + g["against"] + g["abstain"]]}
+
+
+def new_item(item: dict, name: str, s: dict, note: dict, t: dict, tr, lang: str) -> None:
+    """Fills a card for one of the sections in sources.py."""
+    item["source"] = t["source"].get(name, "")
+    noted = [tr(f"{name}.text", note["text"])] if note.get("text") else []
+    if name == "xkcd":
+        item["title"] = tr("xkcd.title", s["title"])
+        item["alt"] = s["title"]
+        if s.get("alt"):
+            item["caption"] = f"{t['alt_text']}: {tr('xkcd.alt', s['alt'])}"
+        item["meta"] = [day_label(s["date"], lang)] if s.get("date") else []
+    elif name == "atlas":
+        item["title"] = tr("atlas.headline", note.get("headline")) or s["title"]
+        item["meta"] = [x for x in (s["title"] if note.get("headline") else "", tr("atlas.place", s.get("place", ""))) if x]
+        item["paragraphs"] = noted or [first_words(s["text"])]
+        item["alt"] = s["title"]
+    elif name in ("songs", "podcasts"):
+        item["title"] = s["items"][0]["name"] + (f" · {s['items'][0]['artist']}" if name == "songs" else "")
+        item["chart"] = [{**e, "move_label": t["chart_new"] if e.get("move") == "new"
+                          else t["chart_up"].format(n=e["move"]) if isinstance(e.get("move"), int) and e["move"] > 0
+                          else t["chart_down"].format(n=-e["move"]) if isinstance(e.get("move"), int) and e["move"] < 0
+                          else "",
+                          "move_class": "new" if e.get("move") == "new" else
+                          "up" if isinstance(e.get("move"), int) and e["move"] > 0 else "down"}
+                         for e in s["items"]]
+        item["apple_label"] = t["open_apple_music" if name == "songs" else "open_apple_podcasts"]
+        item["spotify_label"] = t["open_spotify"]
+        item["image"] = None
+    elif name == "books":
+        item["title"] = tr("books.headline", note.get("headline")) or s["title"]
+        byline = s["title"] + (f", {t['by'].format(author=s['author'])}" if s.get("author") else "")
+        item["meta"] = [byline] + ([t["first_published"].format(year=s["year"])] if s.get("year") else [])
+        item["paragraphs"] = noted or ([first_words(s["description"], 60)] if s.get("description") else [])
+        item["alt"] = s["title"]
+        item["also"] = s.get("also", [])
+        item["also_label"] = t["also_trending"]
+    elif name in ("vote_an", "vote_eu"):
+        item["title"] = tr(f"{name}.headline", note.get("headline")) or s["title"]
+        item["meta"] = [day_label(s["date"], lang)] + ([s["title"]] if note.get("headline") and lang == "fr"
+                                                      and name == "vote_an" else [])
+        item["paragraphs"] = noted or ([s["dossier"]] if s.get("dossier") else s.get("points", [])[:3])
+        item["vote"] = vote_view(s, t, lang)
+        if s.get("needed"):
+            item["vote"]["needed"] = t["votes_needed"].format(n=number(s["needed"], lang))
+        item["groups_label"] = t["groups_voted"]
+        item["image"] = None
+    elif name == "polymarket":
+        item["title"] = tr("polymarket.title", s["title"])
+        item["meta"] = [t["poly_volume"].format(n=number(s["volume24h"], lang))] + \
+            ([t["poly_ends"].format(day=day_label(s["ends"], lang))] if s.get("ends") else [])
+        item["odds"] = [{"label": t["yes"] if o["label"] == "Yes" else t["no"] if o["label"] == "No"
+                         else tr(f"polymarket.outcome.{i}", o["label"]),
+                         "percent": round(100 * o["chance"]),
+                         "change": round(100 * (o.get("change") or 0))} for i, o in enumerate(s["outcomes"])]
+        item["note"] = t["poly_note"]
+        item["image"] = None
+    elif name == "trends":
+        item["title"] = s["items"][0]["query"]
+        item["searches"] = [{**q, "traffic_label": f"{q['traffic_label']} {t['searches']}" if q.get("traffic_label") else ""}
+                            for q in s["items"]]
+        item["image"] = None
+    elif name == "conversation":
+        item["title"] = s["title"]
+        item["meta"] = [s["author"]] if s.get("author") else []
+        item["paragraphs"] = [s["summary"]] + [first_words(p, 60) for p in s.get("excerpt", [])[:1]]
+        item["alt"] = s["title"]
+    elif name == "guardian":
+        item["title"] = tr("guardian.headline", note.get("headline")) or s["title"]
+        item["meta"] = [s["title"]] if note.get("headline") else []
+        item["paragraphs"] = noted or ([s["standfirst"]] if s.get("standfirst") else [])
+        item["note"] = t["editorial_note"]
+        item["alt"] = s["title"]
+    elif name == "factcheck":
+        item["title"] = s["title"]
+        item["paragraphs"] = [s["text"]] if s.get("text") else []
+        item["source"] = s["source"]
+        item["alt"] = s["title"]
 
 
 def mix(*streams: tuple[str, list, float]) -> list[dict]:

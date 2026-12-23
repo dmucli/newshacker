@@ -80,6 +80,7 @@ WIKI_SUMMARY_MAX_WORDS = 160
 
 # Today tab (see SPEC.md section 12): seven daily features from free public sources.
 TODAY_NOTE_WORDS = {"other": (35, 100), "history": (35, 120)}   # a little looser than the prompt asks
+AN_LEGISLATURE = 17             # Assemblée nationale term whose votes the feed reads
 TODAY_NOTE_TRIES = 2            # calls per day for a section's note before giving up on it
 
 # French edition (site/fr/). Hacker News summaries are translated from the English;

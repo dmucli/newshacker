@@ -344,6 +344,32 @@ Mixing. `mix()` in `render.py` keeps each source's own order and spreads it even
 
 Past days. `archive/YYYY-MM-DD.html` is the same feed for that day: every story seen on the front page that day, the Wikipedia list published that day (the one for the day before) and that day's finds. `archive/index.html` lists the days. The old `wikipedia/index.html` and `today/index.html` addresses forward to the feed. The RSS feed still carries the Hacker News summaries only.
 
+## 17. More daily finds (v0.12)
+
+Decided on 23 December 2026: eleven more daily finds, all from free public sources with no key. They live in `sources.py`; the first seven stay in `today.py`.
+
+| Card | Source | How often |
+|---|---|---|
+| xkcd | `xkcd.com/info.0.json` | when a new comic is out (three a week) |
+| Odd place | Atlas Obscura's feed, newest place, picture from the page | daily |
+| Songs, podcasts | Apple's charts feed (`rss.marketingtools.apple.com`), France or US | daily, with moves since the day before |
+| Book | Open Library's trending list | daily, not the same book twice in 7 days |
+| Assemblée nationale vote | open data (`data.assemblee-nationale.fr`), the main vote of the latest sitting day: a censure motion, then a solemn vote, then a whole text | when there is a new sitting day |
+| European Parliament vote | HowTheyVote.eu, a main vote of the past 7 days, preferring one with a press release, then the most divided | once a week |
+| Polymarket | Gamma API, the question on politics or the economy (no sport, no crypto) whose odds moved most among the 20 most traded | daily, not the same question twice in 7 days |
+| Google searches | Google Trends RSS, top 5 by traffic, France or US | daily |
+| The Conversation | French or global edition's Atom feed, newest article in the edition's language (CC BY-ND) | daily |
+| Guardian editorial | `theguardian.com/profile/editorial/rss`, text read from the article page | when a new one is out |
+| Fact-check | Le Monde's Les Décodeurs (French); AFP Fact Check, then PolitiFact (English) | when a new one is out |
+
+Charts, searches, The Conversation and the fact-check are stored once per edition (`songs_fr`, `songs_en`...) and never translated. Cards for music and podcasts link to Apple Music or Apple Podcasts, which open the app on Apple devices, and to a Spotify search for the title, which opens the Spotify app on phones (there is no free Spotify chart feed).
+
+A fetcher that has nothing new raises `NothingNew`: the run logs "nothing new today" and looks again next time. Each fetcher sees the ids it already showed in the 7 days kept, so a recurring item appears once.
+
+Claude writes notes, in the same single call as before, for the place, the book, both votes and the editorial, from the source's text only. The editorial note is attributed to the paper. The French edition translates the notes, the xkcd title and hover text, and the Polymarket question.
+
+The Guardian, Le Monde, AFP Fact Check and PolitiFact couldn't be reached from the development container, so their fetchers are written from the feeds' documented format and checked on the first GitHub run. If one fails, the card is simply missing and the log says why.
+
 ## Appendix: sample output
 
 Written by hand to show the target style, using a real 2014 event.

@@ -122,7 +122,8 @@ TODAY_NOTES_SCHEMA = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "section": {"type": "string", "enum": ["space", "nature", "art", "history"]},
+                    "section": {"type": "string", "enum": ["space", "nature", "art", "history", "atlas", "books",
+                                                               "vote_an", "vote_eu", "guardian"]},
                     "found": {"type": "boolean"},
                     "headline": {"type": "string"},
                     "text": {"type": "string"},

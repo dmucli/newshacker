@@ -1,4 +1,7 @@
-"""The Today tab: seven small daily features, each from a free public source.
+"""Daily finds for the feed: seven small features, each from a free public source.
+
+sources.py has eleven more (xkcd, Atlas Obscura, charts, votes...). The notes and
+the French texts for all of them are built here.
 
     chart    Our World in Data, latest "Data Insight" (CC BY)
     nature   iNaturalist, Observation of the Day project
@@ -38,6 +41,12 @@ def strip_html(text: str) -> str:
     text = re.sub(r"<br\s*/?>|</p>", "\n", text, flags=re.I)
     text = re.sub(r"<[^>]+>", "", text)
     return re.sub(r"[ \t]+", " ", html.unescape(text)).strip()
+
+
+def first_paragraphs(markup: str, n: int) -> list[str]:
+    """The first n real paragraphs of an HTML text (short lines such as captions are skipped)."""
+    paragraphs = [strip_html(p) for p in re.findall(r"<p\b[^>]*>(.*?)</p>", markup or "", flags=re.S)]
+    return [p for p in paragraphs if len(p.split()) > 8][:n]
 
 
 SLOW_TIMEOUT = 60.0   # the Library of Congress can take a long time to answer
@@ -384,7 +393,8 @@ FETCHERS = {"chart": chart, "art": art, "history": history, "word": word, "chess
 
 # --- What Claude writes, and what the French edition translates -----------------
 
-NOTED = ("space", "nature", "art", "history")   # sections that get a short plain-English note
+NOTED = ("space", "nature", "art", "history",   # sections that get a short plain-English note
+         "atlas", "books", "vote_an", "vote_eu", "guardian")
 
 
 def note_source(name: str, section: dict) -> dict:
@@ -400,6 +410,29 @@ def note_source(name: str, section: dict) -> dict:
     if name == "history":
         return {"newspaper": section["paper"], "date": section["date"],
                 "front_page_ocr": section["text"] or "(no text could be read from this page)"}
+    if name == "atlas":
+        return {"place": section["title"], "location": section["place"], "atlas_obscura_text": section["text"]}
+    if name == "books":
+        return {"title": section["title"], "author": section["author"], "first_published": section.get("year"),
+                "open_library_description": section.get("description") or "(no description)",
+                "subjects": section.get("subjects", [])}
+    if name == "vote_an":
+        return {"chamber": "Assemblée nationale (France)", "date": section["date"], "vote_type": section["kind"],
+                "what_was_voted": section["title"], "bill": section.get("dossier", ""), "result": section["result"],
+                "for": section["for"], "against": section["against"], "abstentions": section["abstain"],
+                "groups": [{"group": g["name"] or g["short"], "majority_position": g["position"],
+                            "for": g["for"], "against": g["against"], "abstentions": g["abstain"]}
+                           for g in section["groups"]]}
+    if name == "vote_eu":
+        return {"chamber": "European Parliament", "date": section["date"], "title": section["title"],
+                "procedure": section.get("procedure", ""), "document_type": section.get("description", ""),
+                "press_release_points": section.get("points", []), "result": section["result"],
+                "for": section["for"], "against": section["against"], "abstentions": section["abstain"],
+                "groups": [{"group": g["name"] or g["short"], "for": g["for"], "against": g["against"],
+                            "abstentions": g["abstain"]} for g in section["groups"]]}
+    if name == "guardian":
+        return {"editorial_title": section["title"], "standfirst": section.get("standfirst", ""),
+                "editorial_text": section["text"]}
     raise KeyError(name)
 
 
@@ -425,4 +458,15 @@ def english_texts(record: dict) -> dict[str, str]:
         for i, sense in enumerate(s["word"]["senses"]):
             for j, definition in enumerate(sense["definitions"]):
                 texts[f"word.{i}.{j}"] = definition
+    if "xkcd" in s:
+        texts["xkcd.title"] = s["xkcd"]["title"]
+        if s["xkcd"].get("alt"):
+            texts["xkcd.alt"] = s["xkcd"]["alt"]
+    if "atlas" in s and s["atlas"].get("place"):
+        texts["atlas.place"] = s["atlas"]["place"]
+    if "polymarket" in s:
+        texts["polymarket.title"] = s["polymarket"]["title"]
+        for i, outcome in enumerate(s["polymarket"]["outcomes"]):
+            if outcome["label"] not in ("Yes", "No"):
+                texts[f"polymarket.outcome.{i}"] = outcome["label"]
     return texts
