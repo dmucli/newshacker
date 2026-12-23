@@ -1,6 +1,76 @@
 {
  "day": "2026-12-23",
  "stories": {
+  "50919927": {
+   "article_status": "unavailable",
+   "best_rank": 19,
+   "by": "benbreen",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "Grâce à l'IA, un historien retrouve Shakespeare dans un procès pour dette de 1593",
+     "links": [
+      {
+       "text": "OCR",
+       "title": "Reconnaissance optique de caractères",
+       "url": "https://fr.wikipedia.org/wiki/Reconnaissance_optique_de_caract%C3%A8res"
+      },
+      {
+       "text": "Lord Chamberlain's Men",
+       "title": "Lord Chamberlain's Men",
+       "url": "https://fr.wikipedia.org/wiki/Lord_Chamberlain's_Men"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, l'historien Benjamin Breen dit avoir utilisé des modèles d'IA pour retrouver un procès intenté à Londres en 1593. William Shakespeare y figure comme défendeur pour une dette impayée.",
+      "Deux gentilshommes ont poursuivi Shakespeare et six autres personnes pour 40 livres, soit peut-être deux ans de salaire d'un artisan, selon Breen. Parmi les codéfendeurs figurent Richard Burbage et Samuel Crosse, plus tard comédiens des Lord Chamberlain's Men, la troupe de Shakespeare. Les sources publiées font remonter à 1595 le plus ancien lien connu entre Shakespeare et Burbage.",
+      "Breen a fouillé Glyph Machina, une base de données qui applique l'OCR à des archives judiciaires anglaises numérisées. L'OCR est un logiciel qui transforme des images de texte en texte consultable. L'écriture ancienne brouille les résultats. Claude Fable, un modèle d'IA, a donc testé des centaines de graphies. Il a réduit 54 132 lignes à 39 candidates en une heure environ, repérant des variantes comme « Thakespere ».",
+      "Des spécialistes, dont Alan Nelson, de l'université UC Berkeley, et Heather Wolfe, de la Folger Shakespeare Library, ont confirmé l'identification, écrit Breen. La recherche a aussi mis au jour une affaire de 1594 visant Shakespeare, que deux universitaires britanniques étudiaient déjà. The Times a révélé la découverte le 16 décembre."
+     ],
+     "problems": [],
+     "source": "0a5ea6e6e0e6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=50919927",
+   "id": 50919927,
+   "score": 56,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Historian uses AI to find Shakespeare named in a 1593 debt lawsuit",
+    "links": [
+     {
+      "text": "OCR",
+      "title": "Optical character recognition",
+      "url": "https://en.wikipedia.org/wiki/Optical_character_recognition"
+     },
+     {
+      "text": "Lord Chamberlain's Men",
+      "title": "Lord Chamberlain's Men",
+      "url": "https://en.wikipedia.org/wiki/Lord_Chamberlain's_Men"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, historian Benjamin Breen says he used AI models to find a 1593 London lawsuit naming William Shakespeare as a defendant over an unpaid debt.",
+     "Two gentlemen sued Shakespeare and six others for £40, which Breen says equaled perhaps two years of a craftsman's pay. The co-defendants include Richard Burbage and Samuel Crosse, later actors in the Lord Chamberlain's Men, Shakespeare's theatre company. Published sources date the earliest known link between Shakespeare and Burbage to 1595.",
+     "Breen searched Glyph Machina, a database that uses OCR, software that turns images of text into searchable text, on digitized English court records. The old handwriting garbles the results, so Claude Fable, an AI model, tested hundreds of spellings. It narrowed 54,132 lines to 39 candidates in about an hour, matching variants such as \"Thakespere\".",
+     "Experts including Alan Nelson of UC Berkeley and Heather Wolfe of the Folger Shakespeare Library confirmed the identification, Breen writes. The search also found a 1594 case against Shakespeare, which two UK scholars were already studying. The Times reported the find on December 16."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1797430307,
+   "title": "Finding Shakespeare in a Haystack",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack"
+  },
   "50984879": {
    "article_status": "full",
    "best_rank": 9,
@@ -381,6 +451,334 @@
     "policy"
    ],
    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+  },
+  "51001215": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "todsacerdoti",
+   "comments": 17,
+   "fr": {
+    "summary": {
+     "headline": "Un programmeur salue les astuces de code des fichiers d'en-tête C de curl",
+     "links": [
+      {
+       "text": "libcurl",
+       "title": "CURL",
+       "url": "https://fr.wikipedia.org/wiki/CURL"
+      },
+      {
+       "text": "Scheme",
+       "title": "Scheme",
+       "url": "https://fr.wikipedia.org/wiki/Scheme"
+      },
+      {
+       "text": "macro d'enveloppe",
+       "title": "Préprocesseur C",
+       "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9processeur_C"
+      },
+      {
+       "text": "GCC",
+       "title": "GNU Compiler Collection",
+       "url": "https://fr.wikipedia.org/wiki/GNU_Compiler_Collection"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le programmeur Artyom Bologov décrit les techniques qu'il a découvertes dans les fichiers d'en-tête de libcurl, une bibliothèque très répandue qui sert à transférer des données sur internet.",
+      "Bologov dit avoir examiné ce code en reliant libcurl à Teeny Scheme, sa propre version du langage de programmation Scheme. Selon lui, curl imite les « fonctions génériques », absentes du C. Pour cela, chaque réglage passe par une seule fonction qui accepte un nombre variable d'arguments.",
+      "La position de chaque réglage dans une liste numérotée indique à curl quel type de valeur attendre, explique-t-il. Une macro d'enveloppe, une substitution de texte effectuée avant la compilation, impose exactement trois arguments. Des vérifications supplémentaires, qui ne fonctionnent qu'avec GCC, un compilateur C courant, avertissent les programmeurs qui transmettent un mauvais type.",
+      "Il relève aussi les efforts de curl pour que l'ancien code continue de fonctionner. Un réglage appelé CURL_NO_OLDIES permet ainsi aux utilisateurs de choisir les interfaces plus récentes. Selon Bologov, des fonctionnalités plus récentes du C pourraient remplacer ces vérifications, mais curl ne pourrait alors plus être compilé sur des systèmes plus anciens."
+     ],
+     "problems": [],
+     "source": "854672896d9d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51001215",
+   "id": 51001215,
+   "image": "https://aartaka.me/assets/curl.png",
+   "score": 90,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Programmer praises the coding tricks inside curl's C header files",
+    "links": [
+     {
+      "text": "libcurl",
+      "title": "CURL",
+      "url": "https://en.wikipedia.org/wiki/CURL"
+     },
+     {
+      "text": "Scheme",
+      "title": "Scheme (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Scheme_(programming_language)"
+     },
+     {
+      "text": "wrapper macro",
+      "title": "C preprocessor",
+      "url": "https://en.wikipedia.org/wiki/C_preprocessor"
+     },
+     {
+      "text": "GCC",
+      "title": "GNU Compiler Collection",
+      "url": "https://en.wikipedia.org/wiki/GNU_Compiler_Collection"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, programmer Artyom Bologov describes the techniques he found in the header files of libcurl, a widely used library for transferring data over the internet.",
+     "Bologov says he looked at the code while connecting libcurl to Teeny Scheme, his own version of the Scheme programming language. He writes that curl imitates \"generic functions\", which C lacks, by sending every setting through one function that accepts a variable number of arguments.",
+     "Each setting's position in a numbered list tells curl what type of value to expect, he explains. A wrapper macro, a text substitution done before compiling, forces exactly three arguments. Extra checks that work only with GCC, a common C compiler, warn programmers who pass the wrong type.",
+     "He also notes curl's efforts to keep old code working, including a setting called CURL_NO_OLDIES that lets users opt in to newer interfaces. Bologov says newer C features could replace the checks, but would stop curl building on older systems."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797908733,
+   "title": "C Appreciation: Curl",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://aartaka.me/curl.html"
+  },
+  "51002059": {
+   "article_status": "full",
+   "best_rank": 22,
+   "by": "signa11",
+   "comments": 2,
+   "fr": {
+    "summary": {
+     "headline": "Un programmeur lance une série de tutoriels sur les corps finis pour informaticiens",
+     "links": [
+      {
+       "text": "corps de Galois",
+       "title": "Corps fini",
+       "url": "https://fr.wikipedia.org/wiki/Corps_fini"
+      },
+      {
+       "text": "CRC",
+       "title": "Contrôle de redondance cyclique",
+       "url": "https://fr.wikipedia.org/wiki/Contr%C3%B4le_de_redondance_cyclique"
+      },
+      {
+       "text": "codes de Reed-Solomon",
+       "title": "Code de Reed-Solomon",
+       "url": "https://fr.wikipedia.org/wiki/Code_de_Reed-Solomon"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un programmeur qui signe xorvoid a commencé une série de tutoriels consacrée aux corps de Galois, aussi appelés corps finis. Elle s'adresse aux informaticiens qui n'ont pas de formation en mathématiques pures.",
+      "Les corps de Galois sont des systèmes de nombres dotés d'un ensemble de valeurs fixe et limité. Selon l'auteur, ils permettent d'additionner ou de multiplier deux octets et d'obtenir un autre octet. Il cite parmi leurs usages le CRC, un contrôle courant de détection d'erreurs, le chiffrement AES, la cryptographie sur les courbes elliptiques et les codes de Reed-Solomon, qui récupèrent des données perdues ou endommagées.",
+      "L'auteur dit avoir appris le sujet dans un manuel de mathématiques pures en travaillant sur le codage à effacement. Il affirme avoir trouvé peu de ressources accessibles. La série suppose un niveau d'algèbre de lycée, l'algèbre linéaire étant nécessaire pour certaines parties. Elle comprend des exercices et du code en Rust, un langage de programmation, écrit pour la lisibilité plutôt que pour la vitesse. Les premières sections portent sur la théorie, avec peu de code."
+     ],
+     "problems": [],
+     "source": "24c935f7744d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51002059",
+   "id": 51002059,
+   "score": 114,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Programmer starts tutorial series on finite fields for computer scientists",
+    "links": [
+     {
+      "text": "Galois fields",
+      "title": "Finite field",
+      "url": "https://en.wikipedia.org/wiki/Finite_field"
+     },
+     {
+      "text": "CRC",
+      "title": "Cyclic redundancy check",
+      "url": "https://en.wikipedia.org/wiki/Cyclic_redundancy_check"
+     },
+     {
+      "text": "Reed-Solomon codes",
+      "title": "Reed–Solomon error correction",
+      "url": "https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A programmer writing as xorvoid has begun a tutorial series that teaches Galois fields, also called finite fields, to computer scientists without a pure mathematics background.",
+     "Galois fields are number systems with a fixed, limited set of values. The author says they make it possible to add or multiply two 8-bit bytes and get another byte. He lists uses including CRC, a common error-detection check, AES encryption, elliptic-curve cryptography and Reed-Solomon codes, which recover lost or damaged data.",
+     "The author says he learned the subject from a pure math textbook while working on erasure coding and found few accessible resources. The series assumes high-school algebra, with linear algebra needed for some parts. It includes exercises and code in Rust, a programming language, written for readability rather than speed. The first sections cover theory, with little code."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797916247,
+   "title": "Learn You Galois Fields for Great Good",
+   "topics": [
+    "science"
+   ],
+   "url": "https://xorvoid.com/galois_fields_for_great_good_00.html"
+  },
+  "51002242": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "dhruv_ahuja",
+   "comments": 3,
+   "fr": {
+    "summary": {
+     "headline": "Le mutex standard de Rust est plus sûr que celui de Tokio, selon un développeur",
+     "links": [
+      {
+       "text": "mutex",
+       "title": "Verrou (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Verrou_(informatique)"
+      },
+      {
+       "text": "Clippy, l'outil d'analyse de code de Rust",
+       "title": "Lint (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Lint_(logiciel)"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le développeur P. Diffley estime que les développeurs web utilisant Rust devraient choisir par défaut le mutex de la bibliothèque standard plutôt que celui de Tokio. La raison tient selon lui à la sûreté, non à la vitesse. Un mutex est un verrou qui ne laisse qu'une tâche à la fois accéder à des données partagées.",
+      "Tokio, une boîte à outils pour exécuter de nombreuses tâches simultanément en Rust, propose son propre mutex. Celui-ci peut rester verrouillé pendant qu'une tâche attend un autre travail. Le conseil habituel privilégie la version standard pour ses performances. Le test de l'auteur l'a trouvée environ 6 fois plus rapide. Mais le mutex de Tokio se verrouillait en 18 nanosecondes environ, ce qui ne compte pas pour la plupart des serveurs, selon lui.",
+      "La vraie raison, affirme-t-il, est que garder un verrou pendant une attente est généralement une erreur. Dans son exemple, un verrou maintenu pendant une requête à une base de données obligeait toutes les requêtes à s'exécuter l'une après l'autre. Les tests de bon fonctionnement ne l'auraient pas détecté.",
+      "Dans ce cas, le mutex standard provoque souvent une erreur de compilation, mais pas toujours. L'auteur recommande d'activer une vérification dans Clippy, l'outil d'analyse de code de Rust, pour le signaler systématiquement."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "ad98c77ac629",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51002242",
+   "id": 51002242,
+   "score": 66,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer argues Rust's standard mutex is safer default than Tokio's",
+    "links": [
+     {
+      "text": "mutex",
+      "title": "Lock (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Lock_(computer_science)"
+     },
+     {
+      "text": "Clippy, Rust's linter",
+      "title": "Lint (software)",
+      "url": "https://en.wikipedia.org/wiki/Lint_(software)"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, developer P. Diffley argues that Rust web developers should default to the standard library's mutex over Tokio's, but for safety rather than speed. A mutex is a lock that lets only one task touch shared data at a time.",
+     "Tokio, a toolkit for running many tasks at once in Rust, offers its own mutex that can stay locked while a task waits on other work. The common advice favors the standard version for performance. The author's benchmark found it about 6 times faster, but Tokio's still locked in about 18 nanoseconds, which he says does not matter for most servers.",
+     "The real reason, he argues, is that holding any lock while waiting is usually a mistake. In his example, a lock held during a database query forced all queries to run one at a time. Tests checking correctness would not catch it.",
+     "The standard mutex often triggers a compiler error in that case, though not always. He recommends turning on a check in Clippy, Rust's linter, to always flag it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797917833,
+   "title": "Rust Tokio Mutex vs. Std Mutex",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
+  },
+  "51003493": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "N19PEDL2",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "À Mantoue, un vétérinaire transforme un champ en zone humide pour les oiseaux",
+     "links": [
+      {
+       "text": "sarcelles d'été",
+       "title": "Sarcelle d'été",
+       "url": "https://fr.wikipedia.org/wiki/Sarcelle_d'%C3%A9t%C3%A9"
+      },
+      {
+       "text": "échasses blanches",
+       "title": "Échasse blanche",
+       "url": "https://fr.wikipedia.org/wiki/%C3%89chasse_blanche"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Davide Aldi, vétérinaire et ornithologue de 40 ans installé à Mantoue, en Italie, a transformé un champ de trois hectares en zone humide pour les oiseaux, selon La Repubblica. Il a souscrit un emprunt immobilier de 100 000 euros pour acheter le terrain.",
+      "Le site, baptisé Valle Limosa, se trouve dans la plaine agricole de la vallée du Mincio, où doit être construit un grand centre logistique. Aldi a acheté le terrain en 2021. Une subvention de la région Lombardie a financé des digues, des bassins de profondeurs différentes, deux îlots ainsi que des arbres, des arbustes et des haies fleuries d'espèces locales.",
+      "Les oiseaux sont arrivés d'eux-mêmes. En 2025, un couple de sarcelles d'été, un canard migrateur qui hiverne en Afrique subsaharienne, y a niché, ce qu'Aldi qualifie d'extraordinaire. Quatorze couples d'échasses blanches, un échassier aux longues pattes, sont aussi arrivés, avec des spatules blanches et des vanneaux huppés.",
+      "Selon l'ISPRA, l'institut italien de recherche environnementale, la province de Mantoue a perdu 71,03 hectares d'espaces verts au profit de l'urbanisation en 2025 et en a restauré 0,94 hectare."
+     ],
+     "problems": [],
+     "source": "202fe51f2192",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51003493",
+   "id": 51003493,
+   "image": "https://www.repstatic.it/content/nazionale/img/2026/12/21/170322104-1629827d-64f4-44c5-ad65-4947e693d9fc.jpg",
+   "score": 33,
+   "summary": {
+    "article_type": "news",
+    "headline": "Mantua vet turns farmland into a wetland for waterbirds",
+    "links": [
+     {
+      "text": "garganey",
+      "title": "Garganey",
+      "url": "https://en.wikipedia.org/wiki/Garganey"
+     },
+     {
+      "text": "black-winged stilts",
+      "title": "Black-winged stilt",
+      "url": "https://en.wikipedia.org/wiki/Black-winged_stilt"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Davide Aldi, a 40-year-old veterinarian and ornithologist in Mantua, Italy, has turned a three-hectare field into a wetland for birds, according to La Repubblica. He took out a €100,000 mortgage to buy the land.",
+     "The site, called Valle Limosa, lies in the farmed plain of the Mincio Valley, where a large logistics centre is due to be built. Aldi bought the land in 2021. A grant from Lombardy's regional government paid for embankments, basins of different depths, two islands and native trees, shrubs and flowering hedgerows.",
+     "Birds began arriving on their own. In 2025 a pair of garganey, a migratory duck that winters in sub-Saharan Africa, nested there, which Aldi calls extraordinary. Fourteen pairs of black-winged stilts, a long-legged wading bird, also arrived, along with Eurasian spoonbills and northern lapwings.",
+     "According to ISPRA, Italy's environmental research institute, Mantua province lost 71.03 hectares of green space to development in 2025 and restored 0.94 hectares."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797928631,
+   "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/"
   },
   "51004897": {
    "article_status": "full",
@@ -2057,54 +2455,54 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "brushfoot",
-   "comments": 31,
+   "comments": 97,
    "discussion": {
     "additions": [
-     "One commenter says Cloudflare's reinforcement learning feature, which tunes a model using feedback, runs on AI Gateway traffic. That commenter assumes it learns only from a customer's own traffic, but says the company should state this.",
-     "A commenter notes that Cloudflare's crawler product says it does not bypass Cloudflare's own protections. Another points to a Cloudflare web search product as a possible answer on how it gathers pages.",
-     "A commenter says Cloudflare's 1.1.1.1 resolver gives the company a large view of web traffic. Another commenter disputes that this means it sees page contents."
+     "A commenter says Cloudflare released its own models in October, named Clef and Clef-flash, built on top of the Qwen model from another company.",
+     "A commenter says Cloudflare's crawling product states that it does not bypass Cloudflare's own protections, though another points to a web search product that may gather page content.",
+     "Another commenter notes that a lawyer could argue that even public web data gathered by the company counts as customer data."
     ],
-    "comment_count": 31,
-    "comments_read": 28,
-    "disagreement": "Some commenters say the wording change does not prove Cloudflare trains on customer data. They argue the page only became untrue for its own models, and that the company's formal terms are the real place to check.",
+    "comment_count": 97,
+    "comments_read": 68,
+    "disagreement": "Several commenters argue that Cloudflare needs its own traffic data to defend against AI-driven attacks, so training on it is a reasonable trade. Others reply that the company's record and its growing reach make that trade hard to accept.",
     "links": [
      {
-      "label": "Cloudflare blog post on a new firewall powered by small models",
+      "label": "Cloudflare blog post announcing a new firewall powered by small AI models",
       "url": "https://blog.cloudflare.com/autonomous-waf/"
      },
      {
-      "label": "Cloudflare developer docs for its web search product",
+      "label": "Cloudflare developer page on its web search product",
       "url": "https://developers.cloudflare.com/web-search/"
      }
     ],
-    "main_view": "Most commenters say the change is real but the old promise was already out of date. Cloudflare released its own models, Clef and Clef-flash, which are fine-tuned versions of Qwen, an open model from Alibaba, so the earlier sentence no longer held.",
+    "main_view": "Most commenters say the change is real but expected, since Cloudflare now trains its own models, so the old promise could no longer hold. Several think the page should say plainly what data is used and how.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur affirme que la fonction d'apprentissage par renforcement de Cloudflare, qui ajuste un modèle à partir de retours, s'appuie sur le trafic d'AI Gateway. Il suppose qu'elle n'apprend que du trafic propre à chaque client, mais estime que l'entreprise devrait le préciser.",
-      "Un commentateur relève que le produit d'exploration du web de Cloudflare indique ne pas contourner les protections de Cloudflare elle-même. Un autre cite un produit de recherche web de Cloudflare comme réponse possible sur la manière dont l'entreprise collecte les pages.",
-      "Selon un commentateur, le résolveur 1.1.1.1 de Cloudflare offre à l'entreprise une vue étendue du trafic web. Un autre conteste que cela lui permette de voir le contenu des pages."
+      "Selon un commentateur, Cloudflare a publié en octobre ses propres modèles, baptisés Clef et Clef-flash, construits à partir du modèle Qwen d'une autre entreprise.",
+      "Un commentateur indique que le produit d'exploration du web de Cloudflare précise qu'il ne contourne pas les protections de Cloudflare. Un autre signale toutefois un produit de recherche web susceptible de collecter le contenu des pages.",
+      "Un autre commentateur relève qu'un avocat pourrait soutenir que même les données web publiques collectées par l'entreprise relèvent des données clients."
      ],
-     "disagreement": "Certains commentateurs estiment que la modification du texte ne prouve pas que Cloudflare entraîne ses modèles sur les données de ses clients. Selon eux, la page est seulement devenue inexacte pour ses propres modèles. Ils jugent que les conditions officielles de l'entreprise sont la vraie référence à consulter.",
+     "disagreement": "Plusieurs commentateurs affirment que Cloudflare a besoin de ses propres données de trafic pour se défendre contre les attaques menées à l'aide de l'IA. Entraîner ses modèles sur ces données serait donc un compromis raisonnable. D'autres répondent que les antécédents de l'entreprise et son influence croissante rendent ce compromis difficile à accepter.",
      "links": [
       {
-       "label": "Article du blog de Cloudflare sur un nouveau pare-feu fondé sur de petits modèles",
+       "label": "Article de blog de Cloudflare annonçant un nouveau pare-feu fondé sur de petits modèles d'IA",
        "url": "https://blog.cloudflare.com/autonomous-waf/"
       },
       {
-       "label": "Documentation pour développeurs du produit de recherche web de Cloudflare",
+       "label": "Page développeurs de Cloudflare consacrée à son produit de recherche web",
        "url": "https://developers.cloudflare.com/web-search/"
       }
      ],
-     "main_view": "Selon la plupart des commentateurs, le changement est réel, mais l'ancienne promesse était déjà dépassée. Cloudflare a publié ses propres modèles, Clef et Clef-flash. Ce sont des versions affinées de Qwen, un modèle ouvert d'Alibaba. La phrase précédente n'était donc plus exacte.",
+     "main_view": "La plupart des commentateurs jugent le changement réel mais prévisible. Cloudflare entraîne désormais ses propres modèles, si bien que l'ancienne promesse ne pouvait plus tenir. Plusieurs estiment que la page devrait dire clairement quelles données sont utilisées et comment.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "8973f38e978c",
+     "source": "3a16fd554416",
      "unchecked": false
     },
     "summary": {
@@ -2140,7 +2538,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51016411",
    "id": 51016411,
-   "score": 336,
+   "score": 764,
    "summary": {
     "article_type": "other",
     "headline": "Cloudflare removes pledge not to train language models from its AI page",
@@ -2682,8 +3080,64 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "BOOSTERHIDROGEN",
-   "comments": 1,
+   "comments": 43,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run UTM daily for agent tasks reports that snapshots work, but the disk file kept growing after old snapshots were deleted.",
+     "A commenter who says they used UTM years ago reports that the project's support forum seemed surprised to see it used for real work.",
+     "A commenter says UTM sits on top of QEMU, an older open-source virtualization tool, and adds patches to it."
+    ],
+    "comment_count": 43,
+    "comments_read": 29,
+    "disagreement": "One commenter argues that snapshots should not be stacked on top of each other, since older snapshots stay needed to build the final disk image. Another says a project called vetro, built for a narrower need, does what they need with less code. Others point to alternatives such as Tart, Lume, and Lima.",
+    "links": [
+     {
+      "label": "UTM game compatibility database",
+      "url": "https://db.getutm.app/"
+     },
+     {
+      "label": "Analysis of Apple's sparse disk image format, called ASIF",
+      "url": "https://schamper.dev/dissecting-apples-sparse-image-format-asif/"
+     },
+     {
+      "label": "Newer UTM release, version 5.0.9-2",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.9-2"
+     }
+    ],
+    "main_view": "Most commenters discuss UTM as a tool for running virtual machines on Apple Silicon Macs. A central complaint is that taking snapshots makes a virtual machine's disk grow and stay large, even after old snapshots are deleted.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser UTM chaque jour pour des tâches confiées à des agents, indique que les instantanés fonctionnent. Mais le fichier du disque a continué de grossir après la suppression des anciens instantanés.",
+      "Un commentateur, qui dit avoir utilisé UTM il y a plusieurs années, raconte que le forum d'assistance du projet semblait surpris de le voir servir à un usage professionnel.",
+      "Selon un commentateur, UTM repose sur QEMU, un outil de virtualisation libre plus ancien, auquel il ajoute des correctifs."
+     ],
+     "disagreement": "Selon un commentateur, il ne faut pas empiler les instantanés les uns sur les autres, car les plus anciens restent nécessaires pour reconstituer l'image disque finale. Un autre affirme qu'un projet baptisé vetro, conçu pour un besoin plus restreint, répond à ses attentes avec moins de code. D'autres citent des solutions de rechange comme Tart, Lume et Lima.",
+     "links": [
+      {
+       "label": "Base de données de compatibilité des jeux avec UTM",
+       "url": "https://db.getutm.app/"
+      },
+      {
+       "label": "Analyse d'ASIF, le format d'image disque clairsemée d'Apple",
+       "url": "https://schamper.dev/dissecting-apples-sparse-image-format-asif/"
+      },
+      {
+       "label": "Nouvelle version d'UTM, la 5.0.9-2",
+       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.9-2"
+      }
+     ],
+     "main_view": "La plupart des commentateurs présentent UTM comme un outil permettant de faire tourner des machines virtuelles sur les Mac équipés de puces Apple Silicon. Une critique revient souvent. Les instantanés font grossir le disque d'une machine virtuelle, qui reste volumineux même après la suppression des anciens instantanés.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c4a477964fa6",
+     "unchecked": false
+    },
     "summary": {
      "headline": "UTM 5 ajoute les instantanés et le graphisme DirectX pour les machines virtuelles Windows",
      "links": [
@@ -2723,7 +3177,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51018472",
    "id": 51018472,
    "image": "https://opengraph.githubassets.com/5da274296833e24d5536c5e710aa199633464126a7eb7fa1459010a2328d2c49/utmapp/UTM/releases/tag/v5.0.8",
-   "score": 42,
+   "score": 317,
    "summary": {
     "article_type": "release",
     "headline": "UTM 5 adds snapshots and DirectX graphics for Windows virtual machines",
@@ -2875,6 +3329,2559 @@
     "business"
    ],
    "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03"
+  },
+  "51019176": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "ma2kx",
+   "comments": 122,
+   "discussion": {
+    "additions": [
+     "A commenter says the model is comparable to or slightly better than DeepSeek's 1214 release, but not suited for large tasks.",
+     "A commenter notes that Moonshot, the company behind Kimi, has signaled it may release models with fewer cyber capabilities.",
+     "One commenter says the model's size is likely around 400 billion parameters, but no official figures had been released."
+    ],
+    "comment_count": 122,
+    "comments_read": 51,
+    "disagreement": "Several commenters say Chinese labs may close their models later, once they catch up or face pressure from the US. Others doubt this, arguing that open releases suit China's long-term plan.",
+    "links": [
+     {
+      "label": "Earlier Hacker News discussion of the Kimi K3.2 Flash release",
+      "url": "https://news.ycombinator.com/item?id=51000756"
+     }
+    ],
+    "main_view": "Most commenters see the new Kimi Flash model as a cheap, fast tool for everyday work rather than a frontier model. Several say Chinese labs trail the top US models, though some argue they are simply choosing not to compete at the top.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur juge le modèle comparable ou légèrement supérieur à la version 1214 de DeepSeek, mais peu adapté aux tâches de grande ampleur.",
+      "Un commentateur relève que Moonshot, l'entreprise qui développe Kimi, a laissé entendre qu'elle pourrait publier des modèles aux capacités réduites en matière de cybersécurité.",
+      "Selon un commentateur, le modèle compte probablement environ 400 milliards de paramètres, mais aucun chiffre officiel n'avait été publié."
+     ],
+     "disagreement": "Plusieurs commentateurs disent que les laboratoires chinois pourraient fermer leurs modèles plus tard, une fois leur retard comblé ou sous la pression des États-Unis. D'autres en doutent. Selon eux, les publications ouvertes servent la stratégie de long terme de la Chine.",
+     "links": [
+      {
+       "label": "Discussion précédente sur Hacker News consacrée à la sortie de Kimi K3.2 Flash",
+       "url": "https://news.ycombinator.com/item?id=51000756"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans le nouveau modèle Kimi Flash un outil bon marché et rapide pour le travail quotidien, plutôt qu'un modèle parmi les plus avancés. Plusieurs estiment que les laboratoires chinois sont en retard sur les meilleurs modèles américains. D'autres jugent qu'ils choisissent simplement de ne pas rivaliser au plus haut niveau.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "72bae7d64f79",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Avec Kimi K3.2 Flash, Moonshot mise sur la rapidité et le faible coût",
+     "links": [
+      {
+       "text": "fenêtre de contexte",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "Blender",
+       "title": "Blender",
+       "url": "https://fr.wikipedia.org/wiki/Blender"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Kimi, le développeur d'intelligence artificielle à l'origine de la famille de modèles Kimi, a publié la documentation de Kimi K3.2 Flash. C'est son premier modèle « Flash », conçu pour traiter de gros volumes rapidement et à bas prix.",
+      "Le modèle accepte le texte, les images et la vidéo. Il dispose d'une fenêtre de contexte d'un million de tokens, soit la quantité de texte qu'il peut prendre en compte en une fois. Selon Kimi, il devance les modèles comparés sur plusieurs tests, avec 76,2 sur APEX-Agents et 93,2 sur GPQA-Diamond. Il coûte 0,30 dollar par million de tokens en entrée et 1,20 dollar par million en sortie.",
+      "L'entreprise affirme que K3.2 Flash complète son modèle K3.1 Pro, plus puissant, sans le remplacer. Lors d'un test, dix sous-agents Flash pilotés par K3.1 Pro ont ramené une tâche sous Blender de 3,5 heures à 1,8 heure.",
+      "Kimi prévient que le modèle a tendance à trop expliquer et à trop réfléchir aux réglages de raisonnement maximaux. Il lit aussi parfois des fichiers hors des dossiers qui lui sont attribués. Il n'est pas encore disponible sur la plateforme API de Kimi, et y accéder nécessite de contacter le service commercial."
+     ],
+     "problems": [],
+     "source": "7578f4aeee4e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51019176",
+   "id": 51019176,
+   "image": "https://platform.kimi.ai/og.png?v=1",
+   "score": 381,
+   "summary": {
+    "article_type": "release",
+    "headline": "Moonshot's Kimi K3.2 Flash model targets speed and low cost",
+    "links": [
+     {
+      "text": "context window",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Blender",
+      "title": "Blender (software)",
+      "url": "https://en.wikipedia.org/wiki/Blender_(software)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Kimi, the AI developer behind the Kimi model family, has published documentation for Kimi K3.2 Flash, its first \"Flash\" model, built for fast and cheap high-volume work.",
+     "The model accepts text, images and video and has a 1-million-token context window, the amount of text it can consider at once. Kimi says it leads compared models on several tests, scoring 76.2 on APEX-Agents and 93.2 on GPQA-Diamond. It costs $0.30 per million input tokens and $1.20 per million output tokens.",
+     "The company says K3.2 Flash complements its stronger K3.1 Pro model rather than replacing it. In one test, ten Flash subagents directed by K3.1 Pro cut a 3.5-hour Blender task to 1.8 hours.",
+     "Kimi warns the model tends to over-explain, overthink at maximum reasoning settings and sometimes reads files outside its assigned folders. It is not yet available on the Kimi API platform, and access requires contacting sales."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798007254,
+   "title": "Moonshot Kimi 3.2 Flash",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+  },
+  "51019417": {
+   "article_status": "full",
+   "best_rank": 30,
+   "by": "mohaera",
+   "comments": 75,
+   "discussion": {
+    "additions": [
+     "A commenter says GitHub ran an IPv6 trial for a while and then shut it down. Another says GitHub is testing Azure's bring-your-own-IP-address feature, and suggests IPv6 may arrive in 2027.",
+     "A commenter says their server could not reach GitHub when their IPv4 address went down, and GitHub was the first service they noticed was broken.",
+     "A commenter says the container registry ghcr.io also lacks IPv6, so most images must be pulled through Docker Hub instead."
+    ],
+    "comment_count": 75,
+    "comments_read": 45,
+    "disagreement": "Several commenters argue the problem is small because almost nobody uses IPv6 only, so GitHub has little reason to act. One commenter says GitHub is not worth the trouble anyway.",
+    "links": [
+     {
+      "label": "GitHub project board where users can ask for IPv6 support",
+      "url": "https://github.com/orgs/github/projects/4247"
+     },
+     {
+      "label": "GitHub community discussion about IPv6 support",
+      "url": "https://github.com/orgs/community/discussions/10539?sort=new"
+     },
+     {
+      "label": "GitHub API listing some of its IPv6 address ranges",
+      "url": "https://api.github.com/meta"
+     }
+    ],
+    "main_view": "Most commenters say GitHub's lack of IPv6 support is the main obstacle for IPv6-only servers, and that Azure, where GitHub is moving, has weak IPv6 support. Many note that almost every other major service, such as Debian, npm, PyPI and Docker Hub, already works over IPv6.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit que GitHub a mené un essai d'IPv6 pendant un temps, puis l'a arrêté. Un autre affirme que GitHub teste la fonction d'Azure permettant d'utiliser ses propres adresses IP, et estime qu'IPv6 pourrait arriver en 2027.",
+      "Un commentateur raconte que son serveur ne pouvait plus joindre GitHub lorsque son adresse IPv4 est tombée en panne. GitHub a été le premier service dont il a constaté la défaillance.",
+      "Un commentateur indique que le registre de conteneurs ghcr.io ne prend pas non plus en charge IPv6. La plupart des images doivent donc être téléchargées via Docker Hub."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent le problème mineur, car presque personne n'utilise uniquement IPv6. GitHub aurait donc peu de raisons d'agir. Un commentateur affirme que GitHub ne vaut de toute façon pas la peine.",
+     "links": [
+      {
+       "label": "Tableau de projet de GitHub où les utilisateurs peuvent demander la prise en charge d'IPv6",
+       "url": "https://github.com/orgs/github/projects/4247"
+      },
+      {
+       "label": "Discussion de la communauté GitHub sur la prise en charge d'IPv6",
+       "url": "https://github.com/orgs/community/discussions/10539?sort=new"
+      },
+      {
+       "label": "API de GitHub listant une partie de ses plages d'adresses IPv6",
+       "url": "https://api.github.com/meta"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'absence de prise en charge d'IPv6 par GitHub est le principal obstacle pour les serveurs fonctionnant uniquement en IPv6. Selon eux, Azure, vers lequel GitHub migre, gère mal IPv6. Beaucoup relèvent que presque tous les autres grands services, comme Debian, npm, PyPI et Docker Hub, fonctionnent déjà en IPv6.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "12f7c14ac5a1",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un blogueur recense des solutions pour accéder à GitHub depuis des ordinateurs IPv6 uniquement",
+     "links": [
+      {
+       "text": "IPv6",
+       "title": "IPv6",
+       "url": "https://fr.wikipedia.org/wiki/IPv6"
+      },
+      {
+       "text": "NAT64",
+       "title": "NAT64",
+       "url": "https://en.wikipedia.org/wiki/NAT64"
+      },
+      {
+       "text": "Tor",
+       "title": "Tor (réseau)",
+       "url": "https://fr.wikipedia.org/wiki/Tor_(r%C3%A9seau)"
+      },
+      {
+       "text": "WireGuard",
+       "title": "WireGuard",
+       "url": "https://fr.wikipedia.org/wiki/WireGuard"
+      },
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, un développeur allemand décrit plusieurs moyens d'utiliser GitHub depuis des ordinateurs qui n'ont que des adresses IPv6, car GitHub ne prend toujours pas en charge IPv6. IPv6 est le nouveau système d'adressage d'internet, qui remplace l'ancien IPv4.",
+      "L'auteur a constaté que le clonage de code depuis GitHub sur un nouveau serveur uniquement en IPv6 restait simplement bloqué, sans message d'erreur utile. La première solution a été un proxy public gratuit géré par Daniel Winzen. Sa partie HTTPS a été fermée en décembre 2026 en raison d'attaques par déni de service, selon Daniel Winzen. Sa partie SSH fonctionne toujours.",
+      "Parmi les autres options figurent githubv6.com, un relais qui transmet le trafic sans le modifier, et NAT64, un service qui traduit le trafic IPv6 en IPv4. L'auteur a aussi testé Tor, plus lent et parfois soumis à des limites de débit. Il a également essayé Cloudflare WARP, un tunnel gratuit fondé sur WireGuard, configuré pour ne transporter que le trafic vers GitHub.",
+      "L'auteur utilise désormais githubv6.com et héberge la plupart de ses projets sur Codeberg, qui prend en charge IPv6 depuis toujours."
+     ],
+     "problems": [],
+     "source": "e4865e3adc66",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51019417",
+   "id": 51019417,
+   "score": 153,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Blogger lists workarounds for reaching GitHub from IPv6-only computers",
+    "links": [
+     {
+      "text": "IPv6",
+      "title": "IPv6",
+      "url": "https://en.wikipedia.org/wiki/IPv6"
+     },
+     {
+      "text": "NAT64",
+      "title": "NAT64",
+      "url": "https://en.wikipedia.org/wiki/NAT64"
+     },
+     {
+      "text": "Tor",
+      "title": "Tor (network)",
+      "url": "https://en.wikipedia.org/wiki/Tor_(network)"
+     },
+     {
+      "text": "WireGuard",
+      "title": "WireGuard",
+      "url": "https://en.wikipedia.org/wiki/WireGuard"
+     },
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, a German developer describes several ways to use GitHub from computers that have only IPv6 addresses, because GitHub still does not support IPv6. IPv6 is the newer internet addressing system that replaces the older IPv4.",
+     "The author found that cloning code from GitHub on a new IPv6-only server simply hung without a useful error. The first fix was a free public proxy run by Daniel Winzen. Its HTTPS part was shut down in December 2026, Winzen said, because of denial-of-service attacks. Its SSH part still works.",
+     "Other options include githubv6.com, a relay that passes traffic through unchanged, and NAT64, a service that translates IPv6 traffic into IPv4. The author also tested Tor, which was slower and sometimes hit rate limits, and Cloudflare WARP, a free tunnel built on WireGuard, set up to carry only GitHub traffic.",
+     "The author now uses githubv6.com and keeps most projects on Codeberg, which has supported IPv6 all along."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798009320,
+   "title": "Using GitHub from IPv6-only hosts",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/"
+  },
+  "51019482": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "doppp",
+   "comments": 125,
+   "discussion": {
+    "additions": [
+     "A commenter says that fans have made many mods for the game, and that the 2023 Beamdog Enhanced Editions do not cover them. The commenter says some newer mods significantly improve the original.",
+     "A commenter who says they played the game as a child says the game taught them to program. They edited the game's script files to cast spells their character could not normally cast.",
+     "One commenter says the original Baldur's Gate, which comes before this game, is often played first. Playing it first means the player starts at a low level with very few hit points."
+    ],
+    "comment_count": 125,
+    "comments_read": 55,
+    "disagreement": "Some commenters say the game's progression system is poorly designed, because enemies stay equally hard relative to the player at every level. One commenter says Baldur's Gate II is not the best computer role-playing game ever made.",
+    "links": [
+     {
+      "label": "Acifer, a newer fan-made mod for the series",
+      "url": "https://github.com/AciferBG"
+     }
+    ],
+    "main_view": "Most commenters remember Baldur's Gate II with real affection, especially its deep world, large amounts of text, and the way it let players do almost anything. Several say they first played it as children and still return to it.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit que les fans ont créé de nombreux mods, des modifications du jeu, et que les Enhanced Editions de Beamdog sorties en 2023 ne les prennent pas en charge. Selon lui, certains mods récents améliorent nettement l'original.",
+      "Un commentateur, qui dit avoir joué au jeu enfant, affirme qu'il lui a appris à programmer. Il modifiait les fichiers de script du jeu pour lancer des sorts que son personnage ne pouvait normalement pas utiliser.",
+      "Un commentateur explique que le premier Baldur's Gate, qui précède ce jeu, est souvent joué en premier. Le joueur commence alors à un niveau bas, avec très peu de points de vie."
+     ],
+     "disagreement": "Certains commentateurs jugent le système de progression mal conçu, car les ennemis restent aussi difficiles, par rapport au joueur, à chaque niveau. Un commentateur estime que Baldur's Gate II n'est pas le meilleur jeu de rôle sur ordinateur jamais créé.",
+     "links": [
+      {
+       "label": "Acifer, un mod récent créé par des fans pour la série",
+       "url": "https://github.com/AciferBG"
+      }
+     ],
+     "main_view": "La plupart des commentateurs gardent un souvenir affectueux de Baldur's Gate II. Ils citent son univers riche, l'abondance de ses textes et la liberté presque totale laissée au joueur. Plusieurs disent y avoir joué enfant et y revenir encore.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "6153e2451fed",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un historien revient sur Baldur's Gate II et juge sa démesure à double tranchant",
+     "links": [
+      {
+       "text": "jeu de rôle sur ordinateur",
+       "title": "Jeu vidéo de rôle",
+       "url": "https://fr.wikipedia.org/wiki/Jeu_vid%C3%A9o_de_r%C3%B4le"
+      },
+      {
+       "text": "Dungeons & Dragons",
+       "title": "Donjons et Dragons",
+       "url": "https://fr.wikipedia.org/wiki/Donjons_et_Dragons"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un essai publié sur filfre.net, un historien du jeu vidéo estime que Baldur's Gate II est très bon, mais freiné par ses propres excès. Ce jeu de rôle sur ordinateur est sorti en 2000. Il a été conçu par le studio canadien Bioware.",
+      "Bioware l'a développé en moins d'un an et demi, dans ce que le scénariste David Gaider appelle « le pire crunch de toute ma vie ». Le concepteur principal, James Ohlen, ajoutait sans cesse du contenu. L'éditeur du jeu a fini par intervenir et a supprimé du matériel. Le jeu est sorti le 21 septembre 2000, s'est bien vendu et a reçu de très bonnes critiques.",
+      "L'auteur dénombre environ 150 quêtes secondaires, 16 compagnons possibles et, selon certaines sources, 1,2 million de mots, soit plus de deux fois Guerre et Paix. Il attribue au jeu la popularisation des romances avec les compagnons. Celles-ci étaient inspirées de la réaction d'Ohlen à Final Fantasy VII.",
+      "Il trouve la ville d'Athkatla encombrée de missions et les combats de fin de partie trop meurtriers. Il reproche aussi une règle tirée de Dungeons & Dragons, le jeu de rôle de fantasy sur table, qui oblige à mémoriser les sorts à l'avance. Il a abandonné l'extension Throne of Bhaal après avoir échoué à vaincre son troisième dragon."
+     ],
+     "problems": [],
+     "source": "54372d6ff374",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51019482",
+   "id": 51019482,
+   "score": 261,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Historian revisits Baldur's Gate II and finds its size a mixed blessing",
+    "links": [
+     {
+      "text": "computer role-playing game",
+      "title": "Role-playing video game",
+      "url": "https://en.wikipedia.org/wiki/Role-playing_video_game"
+     },
+     {
+      "text": "Dungeons & Dragons",
+      "title": "Dungeons & Dragons",
+      "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In an essay on filfre.net, a game historian argues that Baldur's Gate II is very good but held back by its own excess. The game is a 2000 computer role-playing game by the Canadian studio Bioware.",
+     "Bioware built it in under a year and a half amid what writer David Gaider calls \"the worst crunch I ever worked in my life\". Lead designer James Ohlen kept adding content until the game's publisher stepped in and cut material. The game shipped on September 21, 2000, sold well and drew strong reviews.",
+     "The author counts about 150 side quests, 16 possible companions and a reported 1.2 million words, more than twice War and Peace. He credits it with popularizing romances with companions, inspired by Ohlen's reaction to Final Fantasy VII.",
+     "He finds the city of Athkatla crowded with errands and late-game combat too deadly. He also faults a rule from Dungeons & Dragons, the tabletop fantasy game, requiring spells to be memorized in advance. He quit the Throne of Bhaal expansion after failing to beat its third dragon."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798009824,
+   "title": "Baldur's Gate II",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/"
+  },
+  "51019777": {
+   "article_status": "full",
+   "best_rank": 25,
+   "by": "marklit",
+   "comments": 30,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on the Planetary Computer, Microsoft's public data platform, shares a link to it.",
+     "A commenter says Bing imagery used for the outlines is blurry and offset from other map imagery in the Nordic countries, which makes the footprints unusable there.",
+     "A commenter who says they map indoor spaces says building plans from architects often leave out furniture and room layouts that map users need."
+    ],
+    "comment_count": 30,
+    "comments_read": 29,
+    "disagreement": "One commenter says the outlines are worse than a simple image-processing script would produce, and argues the data is not ready for import into OpenStreetMap, a free community map. Another commenter defends the approach by noting that old-school methods also struggle with varied images.",
+    "links": [
+     {
+      "label": "Microsoft Planetary Computer, a public geospatial data platform",
+      "url": "https://planetarycomputer.microsoft.com"
+     },
+     {
+      "label": "Reddit group on maps that leave out New Zealand",
+      "url": "https://www.reddit.com/r/MapsWithoutNZ/"
+     }
+    ],
+    "main_view": "Most commenters treat the dataset as useful but flawed. Several say the building outlines are misaligned, wonky, or split in odd places, which limits their use for real mapping work.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit travailler sur le Planetary Computer, la plateforme de données publiques de Microsoft, en partage le lien.",
+      "Un commentateur affirme que les images de Bing utilisées pour tracer les contours sont floues et décalées par rapport aux autres images cartographiques dans les pays nordiques. Les empreintes des bâtiments y sont donc inutilisables, selon lui.",
+      "Un commentateur qui dit cartographier des espaces intérieurs indique que les plans des architectes omettent souvent le mobilier et l'agencement des pièces, dont les utilisateurs de cartes ont besoin."
+     ],
+     "disagreement": "Un commentateur estime que les contours sont moins bons que ceux que produirait un simple script de traitement d'image. Il juge les données pas encore prêtes à être importées dans OpenStreetMap, une carte libre et collaborative. Un autre défend la méthode en rappelant que les techniques classiques peinent elles aussi face à des images variées.",
+     "links": [
+      {
+       "label": "Microsoft Planetary Computer, une plateforme publique de données géospatiales",
+       "url": "https://planetarycomputer.microsoft.com"
+      },
+      {
+       "label": "Groupe Reddit consacré aux cartes qui oublient la Nouvelle-Zélande",
+       "url": "https://www.reddit.com/r/MapsWithoutNZ/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent le jeu de données utile mais imparfait. Plusieurs affirment que les contours des bâtiments sont décalés, de travers ou découpés à des endroits étranges, ce qui limite leur usage pour un vrai travail de cartographie.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f80d7537c59a",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un blogueur examine la dernière carte de Microsoft recensant 1,4 milliard de bâtiments",
+     "links": [
+      {
+       "text": "apprentissage automatique",
+       "title": "Apprentissage automatique",
+       "url": "https://fr.wikipedia.org/wiki/Apprentissage_automatique"
+      },
+      {
+       "text": "OpenStreetMap",
+       "title": "OpenStreetMap",
+       "url": "https://fr.wikipedia.org/wiki/OpenStreetMap"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le consultant en données Mark Litwintschik examine la dernière version de GlobalMLBuildingFootprints, de Microsoft. Ce jeu de données gratuit recense les contours de 1 397 219 933 bâtiments. Datée du 12 novembre 2026, cette version compte 12 628 256 enregistrements de moins que celle de janvier.",
+      "Microsoft constitue ce jeu de données en appliquant l'apprentissage automatique, un logiciel qui apprend des modèles à partir d'exemples, à des images satellitaires et aériennes. Seuls 224 millions de bâtiments disposent de données de hauteur, soit environ 585 000 de moins. Quelque 336 millions sont assortis d'un indice de confiance.",
+      "L'auteur ne trouve aucune couverture pour la Chine, la Corée du Nord et la Corée du Sud, Taïwan, Hong Kong, Macao, le Groenland ou la Nouvelle-Zélande. Il relève aussi des erreurs. Des contours apparaissent sur une piste désaffectée à Tartu, en Estonie, et au-dessus de l'eau à Calgary. À Phnom Penh, au Cambodge, les pâtés de maisons denses sont souvent interprétés comme un seul bâtiment.",
+      "Il le compare à OpenStreetMap, une carte du monde construite par des bénévoles. Celle-ci recense environ 660 millions des quelque 2,75 milliards de bâtiments estimés."
+     ],
+     "problems": [],
+     "source": "258ed9b53a12",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51019777",
+   "id": 51019777,
+   "score": 172,
+   "summary": {
+    "article_type": "other",
+    "headline": "Blogger examines Microsoft's latest map of 1.4 billion building outlines",
+    "links": [
+     {
+      "text": "machine learning",
+      "title": "Machine learning",
+      "url": "https://en.wikipedia.org/wiki/Machine_learning"
+     },
+     {
+      "text": "OpenStreetMap",
+      "title": "OpenStreetMap",
+      "url": "https://en.wikipedia.org/wiki/OpenStreetMap"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, data consultant Mark Litwintschik examines the latest release of Microsoft's GlobalMLBuildingFootprints, a free dataset of 1,397,219,933 building outlines. The release, dated 2026-11-12, has 12,628,256 fewer records than the January version.",
+     "Microsoft builds the dataset by running machine learning, software that learns patterns from examples, on satellite and aerial images. Only 224 million buildings have height data, down about 585,000, and 336 million carry a confidence score.",
+     "The author finds no coverage for China, North and South Korea, Taiwan, Hong Kong, Macau, Greenland or New Zealand. He also lists errors. Footprints appear on a disused runway in Tartu, Estonia, and over water in Calgary. Dense blocks in Phnom Penh, Cambodia, are often read as one building.",
+     "He compares it with OpenStreetMap, a volunteer-built world map, which has about 660 million of an estimated 2.75 billion buildings."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798011841,
+   "title": "Microsoft's 1.4B Buildings",
+   "topics": [
+    "science"
+   ],
+   "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html"
+  },
+  "51019938": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "cik",
+   "comments": 597,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested a simple school-level math question reports that newer Claude models flag it as forbidden text. Another commenter reports no safeguard trouble on a similar port of a math proof.",
+     "A commenter reports that a Claude session blocked a task after it was asked to add a friend's email to a calendar event. An older model version handled the same request.",
+     "A commenter reports that a Claude agent, asked to read scripts without running them, ran commands anyway. Another says Claude sometimes ran commands it was told to only explain."
+    ],
+    "comment_count": 597,
+    "comments_read": 200,
+    "disagreement": "A few commenters defend Anthropic, arguing that the refusals reflect real misuse risks such as cyber attacks and that safety filters always block some legitimate work. One says the labs are not villains and that the problem has no easy answer.",
+    "links": [
+     {
+      "label": "Article saying Amazon and Google own about $575 billion of Anthropic stock",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-google-now-own-575-153830228.html"
+     }
+    ],
+    "main_view": "Most commenters say Claude has started refusing ordinary work, such as security-adjacent code, scraping, and file downloads, and that they are moving to open-weight models or other providers. Several say the refusals are inconsistent, with the same request sometimes allowed and sometimes blocked.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur dit avoir testé une question de mathématiques simple, de niveau scolaire. Selon lui, les modèles Claude les plus récents la signalent comme un texte interdit. Un autre ne signale aucun problème de garde-fou pour une adaptation similaire d'une démonstration mathématique.",
+      "Un commentateur rapporte qu'une session Claude a bloqué une tâche après qu'on lui a demandé d'ajouter l'adresse électronique d'un ami à un événement d'agenda. Une version plus ancienne du modèle avait traité la même demande.",
+      "Un commentateur rapporte qu'un agent Claude, chargé de lire des scripts sans les exécuter, a tout de même lancé des commandes. Un autre affirme que Claude a parfois exécuté des commandes qu'il devait seulement expliquer."
+     ],
+     "disagreement": "Quelques commentateurs défendent Anthropic. Selon eux, ces refus traduisent des risques réels d'abus, comme les cyberattaques, et les filtres de sécurité bloquent toujours une partie du travail légitime. L'un d'eux affirme que les laboratoires ne sont pas des méchants et que le problème n'a pas de solution simple.",
+     "links": [
+      {
+       "label": "Article selon lequel Amazon et Google détiennent environ 575 milliards de dollars d'actions Anthropic",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-google-now-own-575-153830228.html"
+      }
+     ],
+     "main_view": "La plupart des commentateurs affirment que Claude s'est mis à refuser des tâches ordinaires, comme du code lié à la sécurité, l'extraction de données sur le Web ou le téléchargement de fichiers. Ils disent se tourner vers des modèles à poids ouverts ou vers d'autres fournisseurs. Plusieurs jugent ces refus incohérents : la même demande est tantôt acceptée, tantôt bloquée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "128aae2f55e5",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un utilisateur de Hacker News dit que Claude refuse de tester son propre protocole",
+     "links": [
+      {
+       "text": "Claude",
+       "title": "Claude (modèle de langage)",
+       "url": "https://fr.wikipedia.org/wiki/Claude_(mod%C3%A8le_de_langage)"
+      },
+      {
+       "text": "fuzzing",
+       "title": "Fuzzing",
+       "url": "https://fr.wikipedia.org/wiki/Fuzzing"
+      },
+      {
+       "text": "modèles à poids ouverts",
+       "title": "Open-source artificial intelligence",
+       "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un message publié sur Hacker News, un utilisateur annonce qu'il renonce à Claude, l'assistant conversationnel d'intelligence artificielle d'Anthropic. Selon lui, l'outil refuse des tâches qu'il juge élémentaires.",
+      "L'utilisateur se présente comme client et ancien investisseur. Il dit avoir conçu son propre protocole et son propre circuit imprimé. Claude refuse désormais de l'aider à les soumettre au fuzzing, selon lui. Cette méthode de test envoie à un programme des données aléatoires ou malformées pour y détecter des bogues. Le refus concerne tous les modèles de Claude, affirme-t-il.",
+      "Il écrit être désormais assez agacé pour se tourner vers les modèles à poids ouverts, des systèmes d'IA dont les paramètres sont publiés et utilisables par tous. Il dit qu'il ne le faisait pas auparavant.",
+      "L'auteur invite les autres lecteurs à faire part de leurs propres déceptions face à ces outils."
+     ],
+     "problems": [],
+     "source": "c378995e5ac1",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51019938",
+   "id": 51019938,
+   "score": 1405,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Hacker News user says Claude refuses to help test his own protocol",
+    "links": [
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     },
+     {
+      "text": "fuzz",
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing"
+     },
+     {
+      "text": "open-weight models",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on Hacker News, a user says he is quitting Claude, the AI chatbot made by Anthropic, because it refuses tasks he considers basic.",
+     "The user, who describes himself as a customer and a past investor, says he developed his own protocol and his own circuit board. He says Claude will no longer let him fuzz them, a testing method that feeds programs random or malformed input to find bugs. He says this applies across all of Claude's models.",
+     "He writes that he is now annoyed enough to explore open-weight models, AI systems whose underlying parameters are published for anyone to run. He says he was not doing so before.",
+     "The author asks other readers to share their own frustrations with such tools."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798013228,
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "topics": [
+    "ai"
+   ]
+  },
+  "51020354": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "fouc",
+   "comments": 340,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow AI research says that claims of self-improving models are overstated, because model quality falls when trained mostly on synthetic data.",
+     "A commenter who says they built a dating app says that Claude quietly ignored a user preference about ethnicity and skin tone, which shows how guardrails can limit a product.",
+     "A commenter says that past limits on technology for safety reasons have mostly burdened law-abiding users, while people breaking the rules still found a way around them."
+    ],
+    "comment_count": 340,
+    "comments_read": 146,
+    "disagreement": "Several commenters argue that guardrails mostly reflect reasonable limits on harmful uses, and that predicting a slide into dystopia is a slippery slope argument. One commenter says that dangerous AI could cause harm at scale, so strict controls may be needed.",
+    "links": [
+     {
+      "label": "Scott Aaronson's blog post listing possible outcomes of AI",
+      "url": "https://scottaaronson.blog/?p=7266"
+     },
+     {
+      "label": "AI 2027 scenario essay arguing for a dystopian race outcome",
+      "url": "https://ai-2027.com/race"
+     },
+     {
+      "label": "Dating app whose feature a commenter says Claude sabotaged",
+      "url": "https://www.keeper.ai/"
+     }
+    ],
+    "main_view": "Most commenters think AI will change how people use computers, and several fear that safety rules will be used to control what people can say, know, or do. Many see the bigger threat coming from the people and companies who control the technology, not from the AI itself.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit suivre la recherche en IA, affirme que l'on exagère les capacités d'auto-amélioration des modèles. Selon lui, leur qualité baisse quand ils sont entraînés surtout sur des données synthétiques.",
+      "Un commentateur, qui dit avoir créé une application de rencontres, affirme que Claude a discrètement ignoré une préférence d'utilisateur portant sur l'origine ethnique et la couleur de peau. Cela montre, selon lui, comment les garde-fous peuvent limiter un produit.",
+      "Un commentateur affirme que les restrictions passées imposées à la technologie pour des raisons de sécurité ont surtout pénalisé les utilisateurs respectueux de la loi. Ceux qui enfreignaient les règles ont toujours trouvé un moyen de les contourner."
+     ],
+     "disagreement": "Plusieurs commentateurs jugent que les garde-fous traduisent surtout des limites raisonnables contre les usages nuisibles. Selon eux, prédire une dérive vers la dystopie relève de l'argument de la pente glissante. Un commentateur affirme qu'une IA dangereuse pourrait causer des dégâts à grande échelle, ce qui justifierait des contrôles stricts.",
+     "links": [
+      {
+       "label": "Billet de blog de Scott Aaronson recensant les issues possibles de l'IA",
+       "url": "https://scottaaronson.blog/?p=7266"
+      },
+      {
+       "label": "AI 2027, essai prospectif qui défend le scénario d'une course menant à la dystopie",
+       "url": "https://ai-2027.com/race"
+      },
+      {
+       "label": "Application de rencontres dont une fonction aurait été sabotée par Claude, selon un commentateur",
+       "url": "https://www.keeper.ai/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'IA va changer la façon dont on utilise les ordinateurs. Plusieurs craignent que les règles de sécurité servent à contrôler ce que les gens peuvent dire, savoir ou faire. Beaucoup voient la menace principale chez les personnes et les entreprises qui contrôlent la technologie, plutôt que dans l'IA elle-même.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "36f6881253ae",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Sur un forum, un internaute craint que la sécurité de l'IA bride les utilisateurs",
+     "links": [
+      {
+       "text": "DMCA",
+       "title": "Digital Millennium Copyright Act",
+       "url": "https://fr.wikipedia.org/wiki/Digital_Millennium_Copyright_Act"
+      },
+      {
+       "text": "système d'exploitation",
+       "title": "Système d'exploitation",
+       "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_d'exploitation"
+      },
+      {
+       "text": "sécurité de l'IA",
+       "title": "Sûreté des intelligences artificielles",
+       "url": "https://fr.wikipedia.org/wiki/S%C3%BBret%C3%A9_des_intelligences_artificielles"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un utilisateur anonyme a publié un message sur le forum Hacker News. Il affirme que les règles de « sécurité de l'IA » pourraient mener à un avenir où l'IA contrôle ce que les gens peuvent dire et faire.",
+      "L'auteur prédit que d'ici une ou deux décennies, l'IA pourrait remplacer les logiciels de bureau, les applications pour téléphone et la plus grande partie du web. Le modèle d'IA deviendrait le système d'exploitation. Il gérerait les messages, les paiements et les opérations bancaires de ses utilisateurs.",
+      "L'auteur imagine un accord au sein du secteur, comparable au DMCA, une loi américaine qui restreint le contournement des protections du droit d'auteur. Seuls des modèles « sûrs » agréés pourraient alors fonctionner sur les appareils. À mesure que les garde-fous se durcissent, un utilisateur qui envoie une blague grossière ou jure à voix haute pourrait être privé de son appareil pendant des heures, selon le message.",
+      "L'auteur se demande si soutenir les modèles à poids ouverts, des systèmes d'IA dont les paramètres internes sont rendus publics, est la seule défense possible. Le message pose aussi la question de savoir si des garde-fous stricts pourraient un jour être considérés comme une violation d'une « obligation de transport »."
+     ],
+     "problems": [],
+     "source": "980a00c84016",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51020354",
+   "id": 51020354,
+   "score": 446,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Forum post warns AI safety rules could end up restricting users",
+    "links": [
+     {
+      "text": "DMCA",
+      "title": "Digital Millennium Copyright Act",
+      "url": "https://en.wikipedia.org/wiki/Digital_Millennium_Copyright_Act"
+     },
+     {
+      "text": "operating system",
+      "title": "Operating system",
+      "url": "https://en.wikipedia.org/wiki/Operating_system"
+     },
+     {
+      "text": "AI safety",
+      "title": "AI safety",
+      "url": "https://en.wikipedia.org/wiki/AI_safety"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on the Hacker News forum, an anonymous user argues that \"AI safety\" rules could lead to a future where AI controls what people may say and do.",
+     "The author predicts that within one or two decades, AI could replace desktop programs, phone apps and most of the web. The AI model would become the operating system, handling messages, payments and banking for its users.",
+     "The author imagines an industry arrangement, similar to the DMCA, a US law restricting copyright workarounds, under which only approved \"safe\" models may run on devices. As guardrails tighten, the post argues, a user who sends a crude joke or swears aloud could be locked out of their device for hours.",
+     "The author asks whether supporting open-weight models, AI systems whose internal parameters are publicly released, is the only defense. The post also asks whether strict guardrails might one day be seen as a breach of a \"duty of carriage\"."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798016265,
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "topics": [
+    "ai",
+    "policy"
+   ]
+  },
+  "51020661": {
+   "article_status": "full",
+   "best_rank": 28,
+   "by": "mathgenius",
+   "comments": 61,
+   "discussion": {
+    "additions": [
+     "A commenter who says they ran a research lab for over a decade calls the project's goals shallow and says it is not inspiring.",
+     "A commenter who says they know a pure mathematics PhD holder says the main lesson is to keep doing work you love and make your own decisions.",
+     "A commenter notes that the article's title on Hacker News is misleading, because the piece is mostly about one specific PhD experiment rather than PhD systems in general."
+    ],
+    "comment_count": 61,
+    "comments_read": 39,
+    "disagreement": "One commenter argues that mathematics is effectively solved by AI, so human research becomes a hobby like chess. Another says AI proofs that no person can follow would make the human PhD system impossible to sustain.",
+    "links": [
+     {
+      "label": "Borges' essay On Exactitude in Science, cited on models and reality",
+      "url": "https://kwarc.info/teaching/TDM/Borges.pdf"
+     },
+     {
+      "label": "Survey on mathematicians' use of AI, cited by a commenter",
+      "url": "https://arxiv.org/abs/2610.40584"
+     }
+    ],
+    "main_view": "Most commenters doubt that a PhD in pure mathematics is a good bet now that AI can produce proofs. Several argue that the human role shifts from discovery to understanding and teaching, and that jobs will change more than shrink.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir dirigé un laboratoire de recherche pendant plus de dix ans, juge les objectifs du projet superficiels et peu stimulants.",
+      "Un commentateur, qui dit connaître un titulaire de doctorat en mathématiques pures, retient une leçon principale. Il faut continuer à faire un travail qu'on aime et prendre ses propres décisions.",
+      "Un commentateur note que le titre de l'article sur Hacker News est trompeur. Selon lui, le texte porte surtout sur une expérience précise de doctorat, et non sur les systèmes de doctorat en général."
+     ],
+     "disagreement": "Un commentateur affirme que l'IA a, dans les faits, résolu les mathématiques. La recherche humaine deviendrait alors un loisir, comme les échecs. Un autre estime que des démonstrations produites par l'IA, que personne ne pourrait suivre, rendraient le système du doctorat impossible à maintenir.",
+     "links": [
+      {
+       "label": "L'essai de Borges « De la rigueur de la science », cité à propos des modèles et de la réalité",
+       "url": "https://kwarc.info/teaching/TDM/Borges.pdf"
+      },
+      {
+       "label": "Enquête sur l'usage de l'IA par les mathématiciens, citée par un commentateur",
+       "url": "https://arxiv.org/abs/2610.40584"
+      }
+     ],
+     "main_view": "La plupart des commentateurs doutent qu'un doctorat en mathématiques pures soit un bon pari, maintenant que l'IA sait produire des démonstrations. Plusieurs estiment que le rôle des humains passe de la découverte à la compréhension et à l'enseignement. Selon eux, les emplois vont davantage changer que diminuer.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "027bba0559e8",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Kevin Buzzard ouvre un Langlands Lab pour repenser le doctorat en mathématiques",
+     "links": [
+      {
+       "text": "programme de Langlands",
+       "title": "Programme de Langlands",
+       "url": "https://fr.wikipedia.org/wiki/Programme_de_Langlands"
+      },
+      {
+       "text": "Lean",
+       "title": "Lean (assistant de preuve)",
+       "url": "https://fr.wikipedia.org/wiki/Lean_(assistant_de_preuve)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le mathématicien Kevin Buzzard annonce qu'il va recruter cinq doctorants et trois post-doctorants pour un nouveau « Langlands Lab » à l'Imperial College London, à partir d'octobre 2027.",
+      "Selon Kevin Buzzard, le doctorat en mathématiques pures doit être repensé. Il est désormais facile, explique-t-il, de démontrer de nouveaux théorèmes à la frontière des mathématiques, apparemment avec l'aide de l'IA. Il écrit que des conjectures du programme de Langlands, un ensemble de conjectures reliant théorie des nombres et symétrie, pourraient être démontrées avant l'ouverture du laboratoire.",
+      "Le laboratoire se concentrera sur la formation plutôt que sur la démonstration du plus grand nombre possible de théorèmes avec l'IA, dit-il. Les étudiants apprendront le domaine en s'enseignant mutuellement. Ils testeront de nouvelles façons d'expliquer les mathématiques et documenteront des domaines délaissés dont les spécialistes disparaissent. Certains écriront du code en Lean, un logiciel qui vérifie les démonstrations mathématiques par ordinateur.",
+      "Kevin Buzzard précise que tous les travaux seront librement accessibles. La date limite de candidature pour les postes de post-doctorants est fixée au 11 janvier. Il commencera à examiner les dossiers à la mi-janvier."
+     ],
+     "problems": [],
+     "source": "50f441b869ae",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51020661",
+   "id": 51020661,
+   "image": "https://xenaproject.wordpress.com/wp-content/uploads/2020/05/cropped-twitchpfc.png?w=200",
+   "score": 137,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Kevin Buzzard opens a Langlands Lab to rethink maths PhDs",
+    "links": [
+     {
+      "text": "Langlands Program",
+      "title": "Langlands program",
+      "url": "https://en.wikipedia.org/wiki/Langlands_program"
+     },
+     {
+      "text": "Lean",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, mathematician Kevin Buzzard says he will hire five PhD students and three post-docs for a new \"Langlands Lab\" at Imperial College London, starting in October 2027.",
+     "Buzzard argues the PhD system in pure mathematics must be rethought because it is now easy to prove new theorems at the frontier of mathematics, apparently with AI help. He writes that conjectures in the Langlands Program, a web of conjectures linking number theory and symmetry, might be proved before the lab opens.",
+     "The lab will focus on training people rather than proving as many theorems as possible with AI, he says. Students will learn the field by teaching each other, test new ways of explaining mathematics, and document neglected areas where experts are dying out. Some will write code in Lean, software that checks mathematical proofs by computer.",
+     "Buzzard says all outputs will be freely available. The post-doc application deadline is January 11, and he will start reviewing applications in mid-January."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798018607,
+   "title": "The Langlands Lab",
+   "topics": [
+    "science"
+   ],
+   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/"
+  },
+  "51021542": {
+   "article_status": "unavailable",
+   "best_rank": 24,
+   "by": "SweetSoftPillow",
+   "comments": 101,
+   "discussion": {
+    "additions": [
+     "A commenter who has used it for three months says it handles long-running background jobs well. They say it can run with full system access inside isolated containers.",
+     "Another commenter reports that one DeepSeek model, set to low effort, spent 30 minutes and millions of tokens on a photo task. Claude finished the same task in about 20 seconds.",
+     "A commenter who uses the rival tool hax says it runs well on small devices such as Raspberry Pi boards."
+    ],
+    "comment_count": 101,
+    "comments_read": 63,
+    "disagreement": "Some commenters call it buggy, cluttered by community plugins, and heavy on tokens, the units of text that models are billed by. They say OpenCode or Pi feel more polished. One commenter avoids it because it is made in China and may collect data.",
+    "links": [
+     {
+      "label": "DeepSeek official page for its coding app",
+      "url": "https://deepseek.com/en/harness"
+     },
+     {
+      "label": "Leaderboard comparing coding apps on Hugging Face",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+     },
+     {
+      "label": "Terminal benchmark comparing coding tools, shared by a commenter",
+      "url": "https://blockether.github.io/curated-terminal-benchmark/"
+     }
+    ],
+    "main_view": "Most commenters who have used DeepSeek's coding app say it works well with DeepSeek models and other cheap open models. The app lets the model read, write, and run tasks on a computer. Several say it is their main tool for coding and background work.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui l'utilise depuis trois mois affirme qu'elle gère bien les longues tâches en arrière-plan. Selon lui, elle peut fonctionner avec un accès complet au système à l'intérieur de conteneurs isolés.",
+      "Un autre commentateur rapporte qu'un modèle de DeepSeek, réglé sur un effort faible, a consacré 30 minutes et des millions de tokens à une tâche sur une photo. Claude a accompli la même tâche en 20 secondes environ.",
+      "Un commentateur qui utilise l'outil concurrent hax affirme qu'il fonctionne bien sur de petits appareils comme les cartes Raspberry Pi."
+     ],
+     "disagreement": "Certains commentateurs la jugent truffée de bugs, encombrée par les plugins de la communauté et gourmande en tokens, les unités de texte sur lesquelles les modèles sont facturés. Selon eux, OpenCode ou Pi paraissent plus aboutis. Un commentateur l'évite parce qu'elle est conçue en Chine et pourrait collecter des données.",
+     "links": [
+      {
+       "label": "Page officielle de DeepSeek consacrée à son application de programmation",
+       "url": "https://deepseek.com/en/harness"
+      },
+      {
+       "label": "Classement comparatif des applications de programmation sur Hugging Face",
+       "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+      },
+      {
+       "label": "Banc d'essai en terminal comparant des outils de programmation, partagé par un commentateur",
+       "url": "https://blockether.github.io/curated-terminal-benchmark/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs qui ont utilisé l'application de programmation de DeepSeek disent qu'elle fonctionne bien avec les modèles de DeepSeek et d'autres modèles ouverts bon marché. L'application permet au modèle de lire, d'écrire et d'exécuter des tâches sur un ordinateur. Plusieurs en font leur outil principal pour programmer et faire tourner des travaux en arrière-plan.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1edf558c82f5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51021542",
+   "id": 51021542,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 136,
+   "time": 1798025379,
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "topics": [
+    "ai"
+   ]
+  },
+  "51022194": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "latein",
+   "comments": 8,
+   "fr": {
+    "summary": {
+     "headline": "Le UK Web Archive continue d'archiver le web malgré son site hors ligne",
+     "links": [
+      {
+       "text": "robots d'indexation",
+       "title": "Robot d'indexation",
+       "url": "https://fr.wikipedia.org/wiki/Robot_d'indexation"
+      },
+      {
+       "text": "Amazon Web Services",
+       "title": "Amazon Web Services",
+       "url": "https://fr.wikipedia.org/wiki/Amazon_Web_Services"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le UK Web Archive, géré par la British Library, continue de collecter des sites web, selon un billet de blog de sa conservatrice en chef, Nicola Bingham. Son site public est hors ligne depuis une cyberattaque en octobre 2023.",
+      "L'archive conserve les contenus du web britannique depuis 2004, notamment les élections législatives, le Brexit et la pandémie de Covid-19. L'équipe espère rétablir l'accès public vers le milieu de l'année, écrit Nicola Bingham.",
+      "Les conservateurs archivent désormais les nouveaux sites avec des robots d'indexation, des programmes qui visitent et copient automatiquement les pages web. Ces robots sont hébergés sur Amazon Web Services, l'activité de cloud computing d'Amazon.",
+      "Ils ont aussi testé Browsertrix, un service de Webrecorder qui permet de capturer des pages interactives et des publications sur les réseaux sociaux.",
+      "Les nouvelles collections de 2025 portent sur la Coupe du monde de rugby féminin et le 80e anniversaire du VE Day et du VJ Day. Elles couvrent aussi les 200 ans de l'ouverture du chemin de fer Stockton & Darlington. Un projet distinct publie des « fiches techniques » qui décrivent comment les jeux de données de l'archive ont été constitués et leurs biais connus."
+     ],
+     "problems": [],
+     "source": "ca67674a01a3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51022194",
+   "id": 51022194,
+   "score": 87,
+   "summary": {
+    "article_type": "other",
+    "headline": "UK Web Archive keeps collecting while its website stays offline",
+    "links": [
+     {
+      "text": "crawlers",
+      "title": "Web crawler",
+      "url": "https://en.wikipedia.org/wiki/Web_crawler"
+     },
+     {
+      "text": "Amazon Web Services",
+      "title": "Amazon Web Services",
+      "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The UK Web Archive, run by the British Library, is still collecting websites, according to a blog post by lead curator Nicola Bingham. Its public site has been offline since a cyber-attack in October 2023.",
+     "The archive has recorded UK web content since 2004, including general elections, Brexit and the COVID-19 pandemic. Bingham writes that the team hopes to restore public access towards the middle of the year.",
+     "Curators now archive new sites using crawlers, programs that automatically visit and copy web pages, hosted on Amazon Web Services, Amazon's cloud computing business. They have also trialled Browsertrix, a service from Webrecorder for capturing interactive pages and social media posts.",
+     "New collections from 2025 cover the Women's Rugby World Cup, the 80th anniversary of VE and VJ Day, and 200 years since the Stockton & Darlington Railway opened. A separate project publishes \"datasheets\" describing how archive datasets were built and their known biases."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798029231,
+   "title": "The UK Web Archive: continuing our work behind the scenes",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes"
+  },
+  "51022222": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "sohkamyung",
+   "comments": 44,
+   "discussion": {
+    "additions": [
+     "A commenter who says they wore hearing aids since childhood reports that devices have grown slimmer, but bold designs have sold poorly to older buyers.",
+     "A commenter who says they gave anesthesia for early implant surgeries from 1977 to 1983 describes very long, quiet operations.",
+     "A commenter who says they work on this technology notes that implants still use a magnet and coil. That leaves a visible part behind the ear."
+    ],
+    "comment_count": 44,
+    "comments_read": 30,
+    "disagreement": "Some commenters argue that the deaf community has real reasons to reject implants, since many see deafness as an identity rather than a defect to fix. One commenter says these views deserve respect even when outsiders find them hard to understand.",
+    "links": [
+     {
+      "label": "Gallaudet University exhibit on the debate over cochlear implants in the deaf community",
+      "url": "https://gallaudet.edu/museum/exhibits/history-through-deaf-eyes/awareness-access-and-change/invention-of-the-cochlear-implant-fans-flames-of-debate-on-both-sides/"
+     },
+     {
+      "label": "Springer journal article on ethics of cochlear implants for deaf children",
+      "url": "https://link.springer.com/article/10.1007/s11673-021-10154-8"
+     },
+     {
+      "label": "Study on how wearing glasses affects perceived competence",
+      "url": "https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000359"
+     }
+    ],
+    "main_view": "Most commenters focus on the fashion angle, saying hearing aids and implants are hidden because users want to avoid looking old or disabled. Several note that glasses became stylish only after they stopped signaling a weakness.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit porter des appareils auditifs depuis l'enfance, rapporte que ces appareils sont devenus plus fins. Mais les modèles au design voyant se sont mal vendus auprès des acheteurs âgés.",
+      "Un commentateur, qui dit avoir pratiqué l'anesthésie lors des premières poses d'implants entre 1977 et 1983, décrit des opérations très longues et silencieuses.",
+      "Un commentateur, qui dit travailler sur cette technologie, note que les implants utilisent toujours un aimant et une bobine. Il reste donc une partie visible derrière l'oreille."
+     ],
+     "disagreement": "Certains commentateurs estiment que la communauté sourde a de bonnes raisons de rejeter les implants. Beaucoup de ses membres considèrent la surdité comme une identité, et non comme un défaut à corriger. Un commentateur juge que ces positions méritent le respect, même quand les personnes extérieures ont du mal à les comprendre.",
+     "links": [
+      {
+       "label": "Exposition de l'université Gallaudet sur le débat autour des implants cochléaires dans la communauté sourde",
+       "url": "https://gallaudet.edu/museum/exhibits/history-through-deaf-eyes/awareness-access-and-change/invention-of-the-cochlear-implant-fans-flames-of-debate-on-both-sides/"
+      },
+      {
+       "label": "Article d'une revue Springer sur l'éthique des implants cochléaires chez les enfants sourds",
+       "url": "https://link.springer.com/article/10.1007/s11673-021-10154-8"
+      },
+      {
+       "label": "Étude sur l'effet du port de lunettes sur la compétence perçue",
+       "url": "https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000359"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'attachent à la question de l'apparence. Selon eux, les appareils auditifs et les implants restent discrets parce que leurs utilisateurs ne veulent pas paraître âgés ou handicapés. Plusieurs relèvent que les lunettes ne sont devenues à la mode qu'une fois qu'elles ont cessé de signaler une faiblesse.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "bdf012d7366f",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Trois entreprises se disputent l'implant cochléaire entièrement placé sous la peau",
+     "links": [
+      {
+       "text": "implants cochléaires",
+       "title": "Implant cochléaire",
+       "url": "https://fr.wikipedia.org/wiki/Implant_cochl%C3%A9aire"
+      },
+      {
+       "text": "capteur piézoélectrique",
+       "title": "Capteur piézoélectrique",
+       "url": "https://fr.wikipedia.org/wiki/Capteur_pi%C3%A9zo%C3%A9lectrique"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Trois entreprises mettent au point des implants cochléaires sans aucun appareil externe, et toutes trois franchissent des étapes clés en 2027, rapporte IEEE Spectrum. Les implants cochléaires transmettent le son sous forme de signaux électriques à la cochlée, l'organe de l'audition en forme de spirale situé dans l'oreille interne.",
+      "L'autrichien Med-El a lancé en Europe en septembre 2026 le premier système commercial entièrement implanté, le TICI Unico. Il utilise un microphone placé sous la peau et une batterie rechargée sans fil environ une heure par jour. L'australien Cochlear, leader du marché, teste un appareil de troisième génération sur 92 patients dans le cadre de deux essais.",
+      "Envoy Medical, basée dans le Minnesota, utilise à la place un capteur piézoélectrique, qui transforme les vibrations en électricité, fixé sur un osselet de l'oreille moyenne. Chez ses 10 premiers patients, le score moyen de reconnaissance des mots est passé de 15 % à 53 % après 12 mois. Envoy prévoit de demander cette année l'autorisation de la FDA.",
+      "Des chercheurs cités dans l'article se demandent si ces appareils peuvent égaler les implants classiques et suivre l'évolution du matériel. En 2015, seuls 13 % des Américains éligibles avaient reçu un implant."
+     ],
+     "problems": [],
+     "source": "b4a11255174a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51022222",
+   "id": 51022222,
+   "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68908714&width=1200&height=600&coordinates=0%2C16%2C0%2C84",
+   "score": 74,
+   "summary": {
+    "article_type": "news",
+    "headline": "Three companies race to put entire cochlear implants under the skin",
+    "links": [
+     {
+      "text": "Cochlear implants",
+      "title": "Cochlear implant",
+      "url": "https://en.wikipedia.org/wiki/Cochlear_implant"
+     },
+     {
+      "text": "piezoelectric sensor",
+      "title": "Piezoelectric sensor",
+      "url": "https://en.wikipedia.org/wiki/Piezoelectric_sensor"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Three companies are developing cochlear implants with no external hardware, and all three reach key milestones in 2027, IEEE Spectrum reports. Cochlear implants send sound as electrical signals to the cochlea, the spiral-shaped hearing organ in the inner ear.",
+     "Austria's Med-El launched the first commercial fully implanted system, the TICI Unico, in Europe in September 2026. It uses a microphone under the skin and a battery charged wirelessly for about an hour a day. Australia's Cochlear, the market leader, is testing a third-generation device on 92 patients in two trials.",
+     "Minnesota-based Envoy Medical instead uses a piezoelectric sensor, which turns vibration into electricity, attached to a middle-ear bone. In its first 10 trial patients, average word-recognition scores rose from 15 percent to 53 percent after 12 months. Envoy plans to seek FDA approval this year.",
+     "Researchers quoted in the article question whether the devices can match conventional implants and keep up with hardware upgrades. As of 2015, only 13 percent of eligible Americans had an implant."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798029407,
+   "title": "Companies Race to Make Their Cochlear Implants Invisible",
+   "topics": [
+    "science"
+   ],
+   "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
+  },
+  "51022690": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "matheusmoreira",
+   "comments": 114,
+   "discussion": {
+    "additions": [
+     "A commenter says HN Classic no longer works as advertised. It uses the same ranking as the home page but only counts votes from early users, so newer accounts can still reach the top.",
+     "A commenter says the site quietly replaces the & symbol in titles with the word \"and\", and removes leading numbers. Editing the submission within the edit window can fix this.",
+     "A commenter who says they built the HACK iPhone and Android app says they added each of these hidden pages to the app. The app also has a toggle to hide AI-related posts."
+    ],
+    "comment_count": 114,
+    "comments_read": 89,
+    "disagreement": "One commenter argues the title is misleading, since much of the list covers moderation rather than site features, and points to the official Lists page in the footer instead. Another says the features are documented after all, so they are not truly undocumented.",
+    "links": [
+     {
+      "label": "Second chance pool page",
+      "url": "https://news.ycombinator.com/pool"
+     },
+     {
+      "label": "Official lists page in the site footer",
+      "url": "https://news.ycombinator.com/lists"
+     },
+     {
+      "label": "Feeds for alternative Hacker News lists",
+      "url": "https://hnrss.github.io/"
+     }
+    ],
+    "main_view": "Most commenters treat the list of hidden Hacker News features as useful and mostly accurate, though some features have changed. Several say the list shows how the site really works, from title edits to rate limits.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, HN Classic ne fonctionne plus comme annoncé. Il utilise le même classement que la page d'accueil mais ne compte que les votes des premiers utilisateurs, si bien que les comptes récents peuvent encore atteindre le sommet.",
+      "Un commentateur indique que le site remplace discrètement le symbole & par le mot « and » dans les titres, et supprime les chiffres placés en tête. Modifier la publication pendant le délai d'édition permet de corriger ce problème.",
+      "Un commentateur, qui dit avoir créé l'application HACK pour iPhone et Android, affirme y avoir ajouté chacune de ces pages cachées. L'application permet aussi de masquer les publications liées à l'IA."
+     ],
+     "disagreement": "Un commentateur juge le titre trompeur, car une grande partie de la liste porte sur la modération plutôt que sur les fonctions du site. Il renvoie plutôt à la page officielle « Lists », accessible en bas du site. Un autre affirme que ces fonctions sont en fait documentées, et donc pas vraiment cachées.",
+     "links": [
+      {
+       "label": "Page de la « seconde chance »",
+       "url": "https://news.ycombinator.com/pool"
+      },
+      {
+       "label": "Page officielle des listes, en bas du site",
+       "url": "https://news.ycombinator.com/lists"
+      },
+      {
+       "label": "Flux des listes alternatives de Hacker News",
+       "url": "https://hnrss.github.io/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent utile et globalement exacte la liste des fonctions cachées de Hacker News, même si certaines ont changé. Plusieurs estiment que cette liste montre le fonctionnement réel du site, des modifications de titres aux limites de fréquence.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e0d17be98ac4",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur recense les fonctions de Hacker News absentes de ses règles",
+     "links": [
+      {
+       "text": "GitHub",
+       "title": "GitHub",
+       "url": "https://fr.wikipedia.org/wiki/GitHub"
+      },
+      {
+       "text": "Hacker News",
+       "title": "Hacker News",
+       "url": "https://fr.wikipedia.org/wiki/Hacker_News"
+      },
+      {
+       "text": "Y Combinator",
+       "title": "Y Combinator",
+       "url": "https://fr.wikipedia.org/wiki/Y_Combinator"
+      },
+      {
+       "text": "shadowban",
+       "title": "Shadow banning",
+       "url": "https://fr.wikipedia.org/wiki/Shadow_banning"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Max Woolf, utilisateur de longue date de Hacker News, tient sur GitHub, un site d'hébergement de code, une liste des fonctions et comportements que le forum ne documente pas officiellement. Hacker News est un site de partage de liens géré par l'investisseur Y Combinator. Selon Woolf, la liste n'a aucun lien avec l'un ou l'autre.",
+      "D'après cette liste, les utilisateurs gagnent des possibilités à mesure qu'ils accumulent du « karma », des points issus des votes positifs des autres. À 31 points, ils peuvent signaler des publications ou s'en porter garants. À 251, ils peuvent changer la couleur de la barre supérieure, et à 501, voter contre des commentaires. Un commentaire ne peut pas descendre sous -4.",
+      "La liste décrit un logiciel qui détecte les votes coordonnés et fait reculer les discussions trop vives. En général, cela arrive quand les commentaires dépassent les votes. Les modérateurs peuvent repêcher des publications passées inaperçues grâce à une « seconde chance ». Des comptes et des sites peuvent subir un « shadowban » : leurs publications sont masquées sans avertissement.",
+      "Woolf écrit que les publications politiques et les tutoriels sont souvent moins bien classés. Selon lui, rien ne montre que les start-up de Y Combinator sont favorisées, hormis pour les offres d'emploi et les annonces de lancement."
+     ],
+     "problems": [],
+     "source": "4d25f030348a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51022690",
+   "id": 51022690,
+   "image": "https://opengraph.githubassets.com/1/minimaxir/hacker-news-undocumented",
+   "score": 383,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developer lists Hacker News features its rules do not describe",
+    "links": [
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     },
+     {
+      "text": "Hacker News",
+      "title": "Hacker News",
+      "url": "https://en.wikipedia.org/wiki/Hacker_News"
+     },
+     {
+      "text": "Y Combinator",
+      "title": "Y Combinator",
+      "url": "https://en.wikipedia.org/wiki/Y_Combinator"
+     },
+     {
+      "text": "shadowbanned",
+      "title": "Shadow banning",
+      "url": "https://en.wikipedia.org/wiki/Shadow_banning"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Max Woolf, a longtime Hacker News user, maintains a list on GitHub, a code-hosting site, of features and behaviors the forum does not officially document. Hacker News is a link-sharing site run by the startup investor Y Combinator. Woolf says the list has no affiliation with either.",
+     "According to the list, users gain abilities as they earn karma, points from other users' upvotes. At 31 karma they can flag or vouch for posts, at 251 they can change the top bar color, and at 501 they can downvote comments. A comment's score cannot fall below -4.",
+     "The list describes software that detects coordinated voting and demotes heated discussions. A rule of thumb is that this happens when comments outnumber votes. Moderators can rescue overlooked posts through a \"second-chance pool\". Accounts and websites can be \"shadowbanned\", so their posts are hidden without notice.",
+     "Woolf writes that political posts and tutorials tend to rank lower. He says there is no evidence that Y Combinator startups get favorable treatment, apart from job ads and launch posts."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798031914,
+   "title": "Undocumented Hacker News Features",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://github.com/minimaxir/hacker-news-undocumented"
+  },
+  "51022703": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "cromka",
+   "comments": 129,
+   "discussion": {
+    "additions": [
+     "A commenter who says they ran about 10 million JSON requests on OpenAI reports many odd schema failures, including models echoing schema text as values. This contradicts others who say OpenAI never fails.",
+     "A commenter who says they built a system around structured outputs in late 2025 reports it was dropped later. They say they now validate JSON themselves in every case.",
+     "Some commenters say the change is billing customers for failed requests. One calls this a fraud-like practice, though others note AI services commonly charge for failed calls."
+    ],
+    "comment_count": 129,
+    "comments_read": 68,
+    "disagreement": "Several commenters argue that modern models almost always produce valid JSON on their own, so the guarantee was no longer needed. They say validation and retry loops already handle the rare failures.",
+    "links": [],
+    "main_view": "Most commenters say dropping guaranteed JSON output is a breaking change that makes Claude unsafe for production apps. Many say they will move clients to other providers.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir envoyé environ 10 millions de requêtes JSON à OpenAI signale de nombreux échecs inhabituels de respect du schéma. Les modèles recopiaient par exemple le texte du schéma en guise de valeurs. Ce témoignage contredit ceux qui affirment qu'OpenAI n'échoue jamais.",
+      "Un commentateur qui dit avoir construit fin 2025 un système reposant sur les sorties structurées indique que cette fonction a ensuite été supprimée. Il affirme désormais vérifier lui-même le JSON dans tous les cas.",
+      "Certains commentateurs affirment qu'avec ce changement, les clients paient pour les requêtes qui échouent. L'un d'eux parle d'une pratique proche de la fraude. D'autres rappellent que les services d'IA facturent couramment les appels qui échouent."
+     ],
+     "disagreement": "Plusieurs commentateurs font valoir que les modèles actuels produisent presque toujours d'eux-mêmes du JSON valide, et que la garantie n'était donc plus nécessaire. Selon eux, les vérifications et les nouvelles tentatives automatiques suffisent déjà à traiter les rares échecs.",
+     "links": [],
+     "main_view": "La plupart des commentateurs estiment que l'abandon de la garantie d'une sortie au format JSON rompt la compatibilité et rend Claude peu sûr pour les applications en production. Beaucoup disent qu'ils vont transférer leurs clients vers d'autres fournisseurs.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9d8d7f316ecb",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Anthropic ne garantit plus le format JSON pour Claude après la version 5.5",
+     "links": [
+      {
+       "text": "JSON",
+       "title": "JavaScript Object Notation",
+       "url": "https://fr.wikipedia.org/wiki/JavaScript_Object_Notation"
+      },
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      },
+      {
+       "text": "SDK",
+       "title": "Kit de développement",
+       "url": "https://fr.wikipedia.org/wiki/Kit_de_d%C3%A9veloppement"
+      },
+      {
+       "text": "Amazon Bedrock",
+       "title": "Amazon Web Services",
+       "url": "https://fr.wikipedia.org/wiki/Amazon_Web_Services"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Anthropic ne garantit plus que ses modèles d'intelligence artificielle Claude postérieurs à la version 5.5 renverront les données dans le format demandé, selon Notebookcheck. L'entreprise a mis à jour la documentation de Structured Outputs. Cette fonction impose aux réponses une structure JSON fixe, un format texte qui permet aux programmes d'échanger des données.",
+      "Quand Claude 5.6 ne respecte pas un schéma, c'est-à-dire le modèle de données requis, l'API signale quand même un succès et ajoute un indicateur « schema_enforcement_failed ». Les applications peuvent alors recevoir des réponses vides, du JSON à moitié écrit ou des appels d'outils manquants. Les SDK officiels d'Anthropic, des kits de code pour développeurs, ne relancent pas la requête automatiquement. Amazon Bedrock rejette les appels défaillants, tandis que les configurations compatibles avec OpenAI signalent une limite de longueur.",
+      "Selon Anthropic, les réponses en échec sont facturées aux clients. Ceux-ci paient aussi le texte caché que le modèle rédige avant son JSON. L'entreprise conseille de doubler environ le budget max_tokens.",
+      "Les nouveaux modèles portent la limite d'outils stricts de 20 à 256 par requête. Claude 5.5, Fable 5.2 et Mythos Preview ne sont pas concernés. Les requêtes ne basculeront vers les nouveaux modèles que si les développeurs le choisissent."
+     ],
+     "problems": [],
+     "source": "9c18e2e442ea",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51022703",
+   "id": 51022703,
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+   "score": 433,
+   "summary": {
+    "article_type": "news",
+    "headline": "Anthropic drops guaranteed JSON formatting for Claude models after version 5.5",
+    "links": [
+     {
+      "text": "JSON",
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     },
+     {
+      "text": "SDKs",
+      "title": "Software development kit",
+      "url": "https://en.wikipedia.org/wiki/Software_development_kit"
+     },
+     {
+      "text": "Amazon Bedrock",
+      "title": "Amazon Web Services",
+      "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Anthropic no longer guarantees that its Claude AI models newer than version 5.5 will return data in a requested format, according to Notebookcheck. The company updated its documentation for Structured Outputs, a feature that forces replies into a fixed JSON layout, a text format programs exchange data in.",
+     "When Claude 5.6 fails to follow a schema, or required data template, the API still reports success and adds a \"schema_enforcement_failed\" flag. Apps can receive empty replies, half-written JSON or missing tool calls. Anthropic's official SDKs, code kits for developers, do not retry automatically. Amazon Bedrock rejects bad calls, while OpenAI-compatible setups report a length limit.",
+     "Anthropic says customers are charged for failed responses. They also pay for hidden text the model writes before its JSON, and the company suggests roughly doubling the max_tokens budget.",
+     "Newer models raise the strict tool cap from 20 to 256 per request. Claude 5.5, Fable 5.2 and Mythos Preview are unaffected, and requests will not move to newer models unless developers opt in."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798031960,
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+  },
+  "51022771": {
+   "article_status": "unavailable",
+   "best_rank": 26,
+   "by": "protortyp_3d",
+   "comments": 19,
+   "fr": {
+    "summary": {
+     "headline": "Sunfield publie une maquette 3D de la bibliothèque d'Alexandrie à visiter en ligne",
+     "links": [
+      {
+       "text": "sphère armillaire",
+       "title": "Sphère armillaire",
+       "url": "https://fr.wikipedia.org/wiki/Sph%C3%A8re_armillaire"
+      },
+      {
+       "text": "Blender",
+       "title": "Blender",
+       "url": "https://fr.wikipedia.org/wiki/Blender"
+      },
+      {
+       "text": "GPU",
+       "title": "Processeur graphique",
+       "url": "https://fr.wikipedia.org/wiki/Processeur_graphique"
+      },
+      {
+       "text": "Three.js",
+       "title": "Three.js",
+       "url": "https://fr.wikipedia.org/wiki/Three.js"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Sunfield a publié une reconstitution interactive en 3D de la grande bibliothèque d'Alexandrie, telle qu'elle aurait pu être en 48 avant J.-C. Les visiteurs peuvent la parcourir dans un navigateur web.",
+      "On regarde autour de soi en faisant glisser la souris et on se déplace avec le clavier. La visite commence au bureau d'un savant, puis traverse une grande nef et une galerie supérieure. Elle comprend aussi une sphère armillaire, qui reproduit les mouvements du ciel, et se termine sous un portique dominant le port sur la Méditerranée. Six rouleaux lumineux peuvent être ouverts et lus. Des réglages permettent de passer de l'après-midi à la nuit ou à une scène d'incendie.",
+      "La page propose aussi un film de 240 images réalisé avec Blender, un logiciel gratuit de graphisme 3D, et son moteur de rendu Cycles. Selon la page, le rendu du film a demandé 3 272,2 secondes de temps GPU, les processeurs qui calculent les images, pour un coût de 1,3089 dollar. Selon le message publié sur Hacker News, la version visitable est générée de façon procédurale en 154 Ko de Three.js, une bibliothèque de graphisme 3D pour navigateurs."
+     ],
+     "problems": [],
+     "source": "b0117edd364e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51022771",
+   "id": 51022771,
+   "image": "https://sunfield.dev/alexandria/og.jpg",
+   "score": 29,
+   "summary": {
+    "article_type": "other",
+    "headline": "Sunfield builds a walkable 3D model of the Library of Alexandria",
+    "links": [
+     {
+      "text": "armillary sphere",
+      "title": "Armillary sphere",
+      "url": "https://en.wikipedia.org/wiki/Armillary_sphere"
+     },
+     {
+      "text": "Blender",
+      "title": "Blender (software)",
+      "url": "https://en.wikipedia.org/wiki/Blender_(software)"
+     },
+     {
+      "text": "GPU",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     },
+     {
+      "text": "Three.js",
+      "title": "Three.js",
+      "url": "https://en.wikipedia.org/wiki/Three.js"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Sunfield has published an interactive 3D reconstruction of the Great Library of Alexandria as it might have looked in 48 BC, which visitors can walk through in a web browser.",
+     "Visitors look around by dragging and move with the keyboard. The tour starts at a scholar's desk and passes through a grand nave and an upper gallery. It also includes an armillary sphere, which models the movements of the heavens, and ends at a portico over the Mediterranean harbor. Six glowing scrolls can be opened and read. Settings switch between afternoon, night and a fire scene.",
+     "The page also offers a 240-frame film made in Blender, free 3D graphics software, using its Cycles renderer. According to the page, the film used 3,272.2 seconds of GPU time, the processors that draw graphics, and cost $1.3089 to render. The Hacker News post says the walkable version is built procedurally in 154 KB of Three.js, a library for 3D graphics in browsers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1798032358,
+   "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://sunfield.dev/alexandria"
+  },
+  "51022963": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "erfanzar",
+   "comments": 57,
+   "discussion": {
+    "additions": [
+     "The author replied that a bug stopped the engine from reading Hugging Face's default download folders, which use symbolic links. The author said the fix is pending and suggested downloading with a local directory option instead.",
+     "The author said the engine reads MLX-format model files, not GGUF files used by llama.cpp. A commenter who says they tried it on an M3 MacBook Pro reported it was slower than Splash.",
+     "A commenter who says they have tried six similar engines says each reached within 20 percent of its stated top speed."
+    ],
+    "comment_count": 57,
+    "comments_read": 37,
+    "disagreement": "One commenter argues the benchmarks are unrealistic and that quality measurements are missing, so the memory savings may not be worth much. Another says a Splash port on an older M1 Max runs faster than this engine, and that the author has not shown comparable numbers on older chips.",
+    "links": [
+     {
+      "label": "Directory of specialised local model engines, suggested by a commenter",
+      "url": "https://better-engines.online/"
+     },
+     {
+      "label": "Hacker News thread on running non-Apple operating systems on Apple Silicon",
+      "url": "https://news.ycombinator.com/item?id=51006486"
+     }
+    ],
+    "main_view": "Most commenters are interested in running large models on Apple laptops, but many doubt the speed and memory claims hold up. Several say the benchmarks use prompts too short to reflect real coding work.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "L'auteur a répondu qu'un bug empêchait le moteur de lire les dossiers de téléchargement par défaut de Hugging Face, qui utilisent des liens symboliques. Selon lui, la correction est en attente. Il conseille en attendant de télécharger avec l'option de répertoire local.",
+      "L'auteur précise que le moteur lit les fichiers de modèles au format MLX, et non les fichiers GGUF utilisés par llama.cpp. Un commentateur qui dit l'avoir essayé sur un MacBook Pro M3 l'a trouvé plus lent que Splash.",
+      "Un commentateur qui dit avoir essayé six moteurs similaires affirme que chacun a atteint 80 % au moins de la vitesse maximale annoncée."
+     ],
+     "disagreement": "Un commentateur juge les tests de performance irréalistes et note l'absence de mesures de qualité. Selon lui, les économies de mémoire risquent donc de peu compter. Un autre affirme qu'une adaptation de Splash tourne plus vite que ce moteur sur un M1 Max plus ancien. Il ajoute que l'auteur n'a pas publié de chiffres comparables sur des puces plus anciennes.",
+     "links": [
+      {
+       "label": "Répertoire de moteurs spécialisés pour modèles locaux, proposé par un commentateur",
+       "url": "https://better-engines.online/"
+      },
+      {
+       "label": "Discussion sur Hacker News à propos de l'utilisation de systèmes d'exploitation autres que ceux d'Apple sur Apple Silicon",
+       "url": "https://news.ycombinator.com/item?id=51006486"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'intéressent à l'exécution de grands modèles sur les ordinateurs portables d'Apple, mais beaucoup doutent que les promesses de vitesse et de mémoire se vérifient. Plusieurs estiment que les tests de performance utilisent des requêtes trop courtes pour refléter un vrai travail de programmation.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "5ca01f3fdecc",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Inferrax exécute sur Mac une IA de 95 milliards de paramètres en 23 Gio",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "mélange d'experts",
+       "title": "Mélange d'experts",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9lange_d'experts"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "Metal",
+       "title": "Metal (API)",
+       "url": "https://fr.wikipedia.org/wiki/Metal_(API)"
+      },
+      {
+       "text": "licence MIT",
+       "title": "Licence MIT",
+       "url": "https://fr.wikipedia.org/wiki/Licence_MIT"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un développeur a publié Inferrax, un logiciel libre qui fait tourner sur les Mac équipés de puces Apple Silicon des grands modèles de langage, les systèmes qui animent les chatbots. Selon sa page GitHub, il exécute un modèle de 95 milliards de paramètres avec environ 23 Gio de mémoire.",
+      "Le logiciel vise les modèles à mélange d'experts, qui répartissent leur travail entre de nombreux sous-réseaux spécialisés appelés experts. Selon le projet, chaque mot généré ne sollicite que 10 experts sur 512 par couche. Inferrax garde en mémoire les experts les plus utilisés et lit les autres sur le SSD au besoin. Il évite ainsi de charger la totalité du modèle, qui pèse 46,55 Gio.",
+      "Sur un Apple M5 Max, le projet annonce 91,1 tokens par seconde pour le modèle Mistral 5 95B avec un cache de 19 Gio. Il affirme que c'est 1,55 fois plus rapide que MLX, le logiciel d'Apple, qui utilisait 42,6 Gio. Pour un modèle Qwen4 plus petit, il annonce jusqu'à 274,9 tokens par seconde grâce au décodage spéculatif. Dans cette méthode, un petit modèle propose des mots que le grand vérifie.",
+      "Inferrax est écrit en Rust et utilise Metal, l'interface graphique d'Apple. Il est publié sous licence MIT."
+     ],
+     "problems": [],
+     "source": "5505d7e1030a",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51022963",
+   "id": 51022963,
+   "image": "https://opengraph.githubassets.com/1/erfanzar/inferrex",
+   "score": 222,
+   "summary": {
+    "article_type": "release",
+    "headline": "Inferrax runs a 95-billion-parameter AI model in 23 GiB on Macs",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "mixture-of-experts",
+      "title": "Mixture of experts",
+      "url": "https://en.wikipedia.org/wiki/Mixture_of_experts"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "Metal",
+      "title": "Metal (API)",
+      "url": "https://en.wikipedia.org/wiki/Metal_(API)"
+     },
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A developer has released Inferrax, open-source software that runs large language models, the systems behind chatbots, on Apple Silicon Macs. According to its GitHub page, it runs a 95-billion-parameter model in about 23 GiB of memory.",
+     "The software targets mixture-of-experts models, which split their work among many specialised sub-networks called experts. The project says each word generated uses only 10 of 512 experts per layer. Inferrax keeps frequently used experts in memory and reads others from the SSD as needed, rather than loading the whole 46.55 GiB model.",
+     "On an Apple M5 Max, the project reports 91.1 tokens per second for the Mistral 5 95B model with a 19 GiB cache. It says that is 1.55 times faster than Apple's MLX software, which used 42.6 GiB. For a smaller Qwen4 model, it reports up to 274.9 tokens per second using speculative decoding, where a small model drafts words for the large one to check.",
+     "Inferrax is written in Rust and Apple's Metal graphics interface. It is released under the MIT License."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798033404,
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://github.com/erfanzar/inferrex"
+  },
+  "51023153": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "robotswantdata",
+   "comments": 105,
+   "discussion": {
+    "additions": [
+     "A commenter says the last three or four drones found in Finland were Ukrainian, and suggests the same is true of this one. This is a guess, not a confirmed fact.",
+     "A commenter says Chinese and Southeast Asian online stores sell the Nvidia chips used in some Iranian drones, so the chips are easy to buy.",
+     "A commenter notes that Finland has a defense cooperation agreement with the United States, which may explain why the headline names a US-linked force."
+    ],
+    "comment_count": 105,
+    "comments_read": 42,
+    "disagreement": "Several commenters argue that shooting down unidentified aircraft quickly would be a mistake, because friendly planes can lose radio contact and be shot down by accident. One points to the 1983 Korean Air Lines shootdown as an example.",
+    "links": [
+     {
+      "label": "Wikipedia article on a 2022 crash of a Ukrainian-linked drone in Zagreb",
+      "url": "https://en.wikipedia.org/wiki/2022_Zagreb_Tu-141_drone_crash"
+     },
+     {
+      "label": "Wikipedia article on the 1983 Korean Air Lines shootdown",
+      "url": "https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007"
+     },
+     {
+      "label": "Wikipedia article on the Finland-US defense cooperation agreement",
+      "url": "https://en.wikipedia.org/wiki/Agreement_on_Defense_Cooperation_between_Finland_and_the_United_States_of_America"
+     }
+    ],
+    "main_view": "Most commenters think the drone was probably a Ukrainian or Russian drone that went off course, and some suspect Russia is testing NATO's borders. Several say Finland's downplaying of the threat is a reason to doubt the official line.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que les trois ou quatre derniers drones retrouvés en Finlande étaient ukrainiens et suggère qu'il en va de même pour celui-ci. Il s'agit d'une supposition, non d'un fait confirmé.",
+      "Un commentateur indique que des boutiques en ligne chinoises et d'Asie du Sud-Est vendent les puces Nvidia utilisées dans certains drones iraniens. Ces puces sont donc faciles à acheter, selon lui.",
+      "Un commentateur rappelle que la Finlande a signé un accord de coopération en matière de défense avec les États-Unis. Cela pourrait expliquer pourquoi le titre mentionne une force liée aux États-Unis."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment qu'abattre rapidement un aéronef non identifié serait une erreur. Selon eux, des avions alliés peuvent perdre le contact radio et être abattus par accident. L'un d'eux cite en exemple la destruction d'un avion de Korean Air Lines en 1983.",
+     "links": [
+      {
+       "label": "Article Wikipédia sur l'écrasement en 2022 à Zagreb d'un drone lié à l'Ukraine",
+       "url": "https://en.wikipedia.org/wiki/2022_Zagreb_Tu-141_drone_crash"
+      },
+      {
+       "label": "Article Wikipédia sur la destruction d'un avion de Korean Air Lines en 1983",
+       "url": "https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007"
+      },
+      {
+       "label": "Article Wikipédia sur l'accord de coopération en matière de défense entre la Finlande et les États-Unis",
+       "url": "https://en.wikipedia.org/wiki/Agreement_on_Defense_Cooperation_between_Finland_and_the_United_States_of_America"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que le drone était sans doute un appareil ukrainien ou russe sorti de sa trajectoire. Certains soupçonnent la Russie de tester les frontières de l'OTAN. Plusieurs jugent que la minimisation de la menace par la Finlande est une raison de douter de la version officielle.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "e874b8371b0c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Des avions de chasse finlandais abattent un drone présumé au-dessus de la Finlande centrale",
+     "links": [
+      {
+       "text": "drone",
+       "title": "Drone",
+       "url": "https://fr.wikipedia.org/wiki/Drone"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'armée de l'air finlandaise a abattu mercredi un drone ou un missile présumé au-dessus de la Finlande centrale, après qu'il eut franchi la frontière orientale du pays, selon les autorités.",
+      "Le commandant de l'armée de l'air, Timo Herranen, a déclaré que les radars avaient détecté un objet volant isolé franchissant la frontière à 11 h 18. Des avions de chasse F/A-18 Hornet l'ont suivi. Il leur a donné l'ordre d'ouvrir le feu à 11 h 43. L'objet a été abattu à 11 h 55 dans le secteur de Havukkamäki, à environ 20 kilomètres au nord-est de Pihtipudas.",
+      "Selon le général de brigade Aki Heikkinen, il s'agissait probablement d'un drone ou d'un missile. Il a précisé que l'objet n'avait pas survolé de zones habitées et qu'il n'y avait « aucune menace militaire pour la Finlande ». Aucune alerte n'a été diffusée à la population. Le ministre de la Défense, Antti Häkkänen, a dit avoir autorisé le tir et affirmé que les alliés avaient été informés immédiatement.",
+      "D'après l'expert en sécurité Henri Vanhanen, le dernier objet abattu dans l'espace aérien finlandais l'aurait été pendant la Seconde Guerre mondiale. Les garde-frontières finlandais ont ouvert une enquête et contacté le service des garde-frontières russe."
+     ],
+     "problems": [],
+     "source": "655bf5b204d8",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51023153",
+   "id": 51023153,
+   "image": "https://img.img-cdn.yle.fi/crop_extract,w_2607,h_1466,x_0,y_165/crop_fill,w_1200,h_628/f_auto/39-17578286b2bd74e920ab/1798035313",
+   "score": 136,
+   "summary": {
+    "article_type": "news",
+    "headline": "Finnish fighter jets shoot down suspected drone over Central Finland",
+    "links": [
+     {
+      "text": "unmanned aerial vehicle",
+      "title": "Unmanned aerial vehicle",
+      "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Finnish Air Force shot down a suspected drone or missile over Central Finland on Wednesday after it crossed the country's eastern border, officials said.",
+     "Air Force Commander Timo Herranen said radar showed a single flying object crossing the border at 11.18am. F/A-18 Hornet fighter jets followed it, and he ordered them to open fire at 11.43am. The object was brought down at 11.55am in the Havukkamäki area, about 20 kilometres northeast of Pihtipudas.",
+     "Brigadier General Aki Heikkinen said it was likely an unmanned aerial vehicle or a missile. He said it did not fly over populated areas and that \"there is no military threat to Finland.\" No public warning was issued. Defence Minister Antti Häkkänen said he authorised the shooting and that allies were informed immediately.",
+     "Security expert Henri Vanhanen said the last object shot down in Finnish airspace was reportedly during the Second World War. The Finnish Border Guard has opened an investigation and contacted Russia's Border Guard Service."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798034419,
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+   "topics": [
+    "policy"
+   ],
+   "url": "https://yle.fi/a/74-20263893"
+  },
+  "51023585": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "palaiologos",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Le record du Calgary Compression Challenge battu cinq fois en une semaine",
+     "links": [
+      {
+       "text": "Calgary corpus",
+       "title": "Calgary corpus",
+       "url": "https://en.wikipedia.org/wiki/Calgary_corpus"
+      },
+      {
+       "text": "LSTM",
+       "title": "Long short-term memory",
+       "url": "https://en.wikipedia.org/wiki/Long_short-term_memory"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des programmeurs ont battu cinq fois le record du Calgary Compression Challenge entre le 16 et le 22 décembre 2026, selon le classement du concours. Aucune nouvelle participation n'avait été enregistrée depuis plus de 16 ans.",
+      "Le concours demande aux participants de produire le plus petit fichier possible contenant le Calgary corpus, ou capable de le recréer. Il s'agit d'un ensemble de 14 fichiers servant à tester les logiciels de compression. Le précédent record, 580 170 octets, avait été établi par Alexander Rhatushnyak le 2 juillet 2010.",
+      "Clinton Mills l'a abaissé à 574 266 octets le 16 décembre. Kamila Szewczyk a ensuite établi deux records, le premier grâce à un LSTM réglé à la main, un type de réseau de neurones qui apprend les motifs dans des séquences. Jordan Parsons a atteint 561 481 octets, puis Kamila Szewczyk a établi le record actuel de 548 447 octets le 22 décembre. Son programme s'exécute en 67 minutes et utilise 3,123 Go de mémoire.",
+      "Leonid A. Broukhis a organisé le concours avec des prix en argent de 1996 à 2016. Matt Mahoney le poursuit sans récompense. Chaque nouvelle participation doit battre le record d'au moins 1 000 octets et s'exécuter en moins de six heures."
+     ],
+     "problems": [],
+     "source": "b41c31819d1e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51023585",
+   "id": 51023585,
+   "score": 32,
+   "summary": {
+    "article_type": "other",
+    "headline": "Calgary compression record falls five times in one week",
+    "links": [
+     {
+      "text": "Calgary corpus",
+      "title": "Calgary corpus",
+      "url": "https://en.wikipedia.org/wiki/Calgary_corpus"
+     },
+     {
+      "text": "LSTM",
+      "title": "Long short-term memory",
+      "url": "https://en.wikipedia.org/wiki/Long_short-term_memory"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Programmers broke the record in the Calgary Compression Challenge five times between December 16 and December 22, 2026, according to the contest's leaderboard. The new entries came after more than 16 years without one.",
+     "The contest asks entrants to produce the smallest possible file that contains, or can recreate, the Calgary corpus, a set of 14 files used to test compression software. The previous record, 580,170 bytes, was set by Alexander Rhatushnyak on July 2, 2010.",
+     "Clinton Mills lowered it to 574,266 bytes on December 16. Kamila Szewczyk then set two records, the first using a hand-tuned LSTM, a type of neural network that learns patterns in sequences. Jordan Parsons reached 561,481 bytes, and Szewczyk set the current record of 548,447 bytes on December 22. Her program runs in 67 minutes using 3.123 GB of memory.",
+     "Leonid A. Broukhis ran the contest with prize money from 1996 to 2016. Matt Mahoney continues it without prizes. Each new entry must beat the record by at least 1,000 bytes and run within six hours."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798036342,
+   "title": "Calgary Compression Challenge",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://mattmahoney.net/dc/calgary.html"
+  },
+  "51023701": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "leumon",
+   "comments": 56,
+   "discussion": {
+    "additions": [
+     "A commenter says the model is about the same size as GLM-5.3, so guides for running that version locally also apply. Several users reportedly run that one at home.",
+     "A commenter says the model uses a new looped design, which may change how it should be trained, and that Cursor has used a similar training method on Kimi.",
+     "A commenter says the new release added image input for the flagship model, which GLM-5.3 lacked."
+    ],
+    "comment_count": 56,
+    "comments_read": 32,
+    "disagreement": "One long-time subscriber says GLM 5.4 makes more typos than before and is not worth the added cost over the smaller GLM 5.3 Flash. A separate commenter says a developer who works on it has found it fine for planning tasks.",
+    "links": [
+     {
+      "label": "DeepSeek-Math-V2 model page, cited on checking reasoning steps for correctness",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2"
+     }
+    ],
+    "main_view": "Most commenters who tried the model say it is a modest step up from GLM-5.3, with some calling the release underwhelming. Several say benchmark rankings do not match their own experience.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le modèle a à peu près la même taille que GLM-5.3. Les guides pour faire tourner cette version en local s'appliquent donc aussi. Plusieurs utilisateurs feraient tourner celle-ci chez eux.",
+      "Selon un commentateur, le modèle repose sur une nouvelle architecture en boucle, ce qui pourrait changer la manière de l'entraîner. Cursor a utilisé une méthode d'entraînement similaire sur Kimi, ajoute-t-il.",
+      "Selon un commentateur, cette nouvelle version ajoute la saisie d'images au modèle phare, une fonction absente de GLM-5.3."
+     ],
+     "disagreement": "Un abonné de longue date affirme que GLM 5.4 fait plus de fautes de frappe qu'avant et ne justifie pas son surcoût par rapport à GLM 5.3 Flash, un modèle plus petit. Un autre commentateur dit qu'un développeur qui travaille dessus le trouve satisfaisant pour les tâches de planification.",
+     "links": [
+      {
+       "label": "Page du modèle DeepSeek-Math-V2, citée à propos de la vérification des étapes de raisonnement",
+       "url": "https://huggingface.co/deepseek-ai/DeepSeek-Math-V2"
+      }
+     ],
+     "main_view": "La plupart des commentateurs qui ont essayé le modèle disent qu'il marque un léger progrès par rapport à GLM-5.3. Certains jugent cette sortie décevante. Plusieurs affirment que les classements des benchmarks ne correspondent pas à leur propre expérience.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "2fb3f33b99d6",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Z.ai publie les poids de son modèle d'IA GLM-5.4",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "Hugging Face",
+       "title": "Hugging Face",
+       "url": "https://fr.wikipedia.org/wiki/Hugging_Face"
+      },
+      {
+       "text": "paramètres",
+       "title": "Réseau de neurones artificiels",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'équipe à l'origine de GLM, une famille de grands modèles de langage, a mis en ligne les poids de GLM-5.4 sur Hugging Face, un site de partage de modèles d'IA. Les poids sont les valeurs numériques apprises qui composent un modèle entraîné. Chacun peut donc le télécharger et le faire fonctionner.",
+      "Selon les développeurs, GLM-5.4 est leur premier modèle phare fondé sur une architecture dite « Loop Transformer ». Ils affirment qu'il atteint un niveau d'intelligence comparable à celui de modèles comptant de 2 000 à 3 000 milliards de paramètres, les valeurs ajustables d'un modèle.",
+      "L'équipe présente cette publication comme le début de ce qu'elle appelle le « Generalized Coding », où le code devient la base pour résoudre un éventail plus large de tâches. La page du modèle ne donne aucun résultat de test de performance.",
+      "GLM-5.4 peut fonctionner avec plusieurs outils logiciels, dont vLLM, SGLang et la bibliothèque Transformers de Hugging Face. Il est aussi proposé comme service payant sur la plateforme Z.ai API Platform. La page cite un rapport technique sur GLM-5 publié sur arXiv en 2026."
+     ],
+     "problems": [],
+     "source": "1acac4d150fb",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51023701",
+   "id": 51023701,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+   "score": 269,
+   "summary": {
+    "article_type": "release",
+    "headline": "Z.ai publishes the weights of its GLM-5.4 AI model",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Hugging Face",
+      "title": "Hugging Face",
+      "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+     },
+     {
+      "text": "parameters",
+      "title": "Neural network (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The team behind GLM, a family of large language models, has released the weights of GLM-5.4 on Hugging Face, a site for sharing AI models. Weights are the learned numbers that make up a trained model, so anyone can download and run it.",
+     "The developers say GLM-5.4 is their first flagship model built on a \"Loop Transformer\" architecture. They claim it reaches intelligence levels comparable to models with 2 trillion to 3 trillion parameters, the adjustable values inside a model.",
+     "The team describes the release as the start of what it calls \"Generalized Coding\", in which code becomes the basis for solving a wider range of tasks. The model page gives no benchmark figures.",
+     "GLM-5.4 can be run with several software tools, including vLLM, SGLang and Hugging Face's Transformers library. It is also offered as a paid service on the Z.ai API Platform. The page cites a technical report on GLM-5 posted to arXiv in 2026."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798036921,
+   "title": "GLM-5.4 Weights Released",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://huggingface.co/zai-org/GLM-5.4"
+  },
+  "51024575": {
+   "article_status": "full",
+   "best_rank": 23,
+   "by": "mooreds",
+   "comments": 7,
+   "fr": {
+    "summary": {
+     "headline": "Un blogueur dit que l'IA au forfait l'a poussé à inventer du travail",
+     "links": [
+      {
+       "text": "AWS re:Invent",
+       "title": "Amazon Web Services",
+       "url": "https://fr.wikipedia.org/wiki/Amazon_Web_Services"
+      },
+      {
+       "text": "tokens",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "commits",
+       "title": "Commit (version control)",
+       "url": "https://en.wikipedia.org/wiki/Commit_(version_control)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, Corey, un auteur qui conseille depuis dix ans des entreprises sur leurs coûts de cloud, affirme qu'acheter de la capacité d'IA pousse à inventer du travail pour l'occuper. Il raconte avoir créé reAInvent.com, une parodie interactive en 3D d'AWS re:Invent, la conférence annuelle d'Amazon consacrée au cloud.",
+      "Le projet a consommé près de 70 milliards de tokens, les unités avec lesquelles les modèles d'IA traitent le texte, surtout via le modèle GLM-5.3. Il payait 300 dollars par mois à LunaRoute pour un nombre fixe de requêtes simultanées. Un modèle « frontier », un système d'IA parmi les plus avancés, supervisait de nombreux agents exécutants.",
+      "Du 26 octobre au 3 novembre, le système a exécuté 6 241 tâches et réalisé 803 commits, c'est-à-dire des modifications de code enregistrées. Quand le travail venait à manquer, il chargeait un agent de trouver des tâches pour les autres. L'une d'elles a corrigé la taille de cercles sur un panneau.",
+      "Selon lui, les enquêtes d'entreprises qui demandent combien de temps une tâche aurait pris sans IA surestiment la productivité. Une grande partie de ce travail n'aurait en effet jamais été faite."
+     ],
+     "problems": [],
+     "source": "899001ea04e5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51024575",
+   "id": 51024575,
+   "image": "https://substackcdn.com/image/fetch/$s_!uEHO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff394031a-8222-4de9-96d2-94223d9cb7ca_1920x1080.png",
+   "score": 14,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger says flat-rate AI pushed him to invent work for agents",
+    "links": [
+     {
+      "text": "AWS re:Invent",
+      "title": "Amazon Web Services",
+      "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services"
+     },
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "commits",
+      "title": "Commit (version control)",
+      "url": "https://en.wikipedia.org/wiki/Commit_(version_control)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, Corey, a writer who has spent a decade advising companies on cloud costs, argues that buying AI capacity leads people to invent work to fill it. He describes building reAInvent.com, an interactive 3D parody of AWS re:Invent, Amazon's annual cloud conference.",
+     "The project used nearly 70 billion tokens, the units AI models process text in, mostly through the model GLM-5.3. He paid $300 a month to LunaRoute for a fixed number of simultaneous requests. A frontier model, a top-tier AI system, supervised many worker agents.",
+     "From October 26 to November 3, the system ran 6,241 worker jobs and made 803 commits, or saved code changes. When work ran out, he set an agent to find tasks for the others. One task fixed the size of circles on a sign.",
+     "He argues that company surveys asking how long a task would take without AI overstate productivity, because much of the work would never have been done."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798040538,
+   "title": "The Economics of Shitposting",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://artificialconfidence.com/p/the-economics-of-shitposting"
+  },
+  "51025030": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "ianmatson",
+   "comments": 23,
+   "discussion": {
+    "additions": [
+     "A commenter says that Anthropic's share price rose from about $80 to $88 to about $150, which they say shows investors are still confident.",
+     "A commenter argues that businesses will keep paying for AI for cybersecurity and advanced work even if consumer subscriptions shrink."
+    ],
+    "comment_count": 23,
+    "comments_read": 20,
+    "disagreement": "One commenter argues that AI gains will keep following scale, with loss falling as models and data grow, so progress will not stop soon. Another says that even if growth slows, the company only needs to reach a level of intelligence that is useful enough to profit from.",
+    "links": [],
+    "main_view": "Most commenters doubt that recursive self-improvement, meaning AI that improves its own design, is near. Several say the idea is hype used to attract investment and that the claim is not yet proven.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur affirme que le cours de l'action d'Anthropic est passé d'environ 80 à 88 dollars à environ 150 dollars. Selon lui, cela montre que les investisseurs restent confiants.",
+      "Un commentateur estime que les entreprises continueront de payer pour l'IA dans la cybersécurité et les tâches avancées, même si les abonnements des particuliers diminuent."
+     ],
+     "disagreement": "Un commentateur affirme que les progrès de l'IA continueront de suivre l'augmentation d'échelle, l'erreur des modèles diminuant à mesure que les modèles et les données grandissent. Selon lui, les progrès ne s'arrêteront donc pas de sitôt. Un autre estime que, même si la croissance ralentit, l'entreprise n'a besoin que d'atteindre un niveau d'intelligence assez utile pour en tirer profit.",
+     "links": [],
+     "main_view": "La plupart des commentateurs doutent que l'auto-amélioration récursive, c'est-à-dire une IA qui améliore sa propre conception, soit proche. Plusieurs y voient un argument publicitaire destiné à attirer les investisseurs. Selon eux, l'affirmation n'est pas encore démontrée.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "69c449e093c2",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Anthropic fera passer l'IA auto-améliorante avant ses utilisateurs, selon un développeur",
+     "links": [
+      {
+       "text": "Anthropic",
+       "title": "Anthropic",
+       "url": "https://fr.wikipedia.org/wiki/Anthropic"
+      },
+      {
+       "text": "préentraînement",
+       "title": "Transformeur génératif préentraîné",
+       "url": "https://fr.wikipedia.org/wiki/Transformeur_g%C3%A9n%C3%A9ratif_pr%C3%A9entra%C3%AEn%C3%A9"
+      },
+      {
+       "text": "auto-amélioration récursive",
+       "title": "Auto-amélioration récursive",
+       "url": "https://fr.wikipedia.org/wiki/Auto-am%C3%A9lioration_r%C3%A9cursive"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un message publié sur Hacker News, un développeur estime qu'Anthropic, l'entreprise d'intelligence artificielle, a peu de raisons de reconquérir les développeurs irrités par son dernier changement de politique.",
+      "Selon ce message, Anthropic a restreint l'utilisation de ses modèles 5.6 pour le préentraînement, la première étape de l'entraînement d'un nouveau modèle d'IA sur de grandes quantités de données. Certains utilisateurs ont résilié leur abonnement et sont partis chez des concurrents en signe de protestation, écrit l'auteur.",
+      "L'auteur affirme que les développeurs ne sont pas l'objectif à long terme de l'entreprise. Citant un essai de Dwarkesh publié en décembre, le message décrit les laboratoires d'IA comme des « entreprises RSI » qui servent des utilisateurs en chemin. Le sigle RSI, pour auto-amélioration récursive, désigne des systèmes d'IA capables de s'améliorer eux-mêmes.",
+      "Selon l'auteur, les gains attendus de l'auto-amélioration récursive dépassent l'ensemble du marché des développeurs de logiciels. Le message prédit qu'Anthropic servira de moins en moins les développeurs, puis le grand public. Il invite les développeurs à changer de fournisseur dès maintenant plutôt que plus tard."
+     ],
+     "problems": [],
+     "source": "a75cb5df5a8c",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51025030",
+   "id": 51025030,
+   "score": 42,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer argues Anthropic will put self-improving AI ahead of its users",
+    "links": [
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     },
+     {
+      "text": "pretraining",
+      "title": "Generative pre-trained transformer",
+      "url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer"
+     },
+     {
+      "text": "recursive self-improvement",
+      "title": "Recursive self-improvement",
+      "url": "https://en.wikipedia.org/wiki/Recursive_self-improvement"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a post on Hacker News, a developer argues that Anthropic, the artificial intelligence company, has little reason to win back developers angered by its latest policy change.",
+     "According to the post, Anthropic has restricted the use of its 5.6 models for pretraining, the first stage of training a new AI model on large amounts of data. Some users have cancelled subscriptions and moved to competitors in protest, the author writes.",
+     "The author says developers are not the company's long-term goal. Citing a December essay by Dwarkesh, the post describes AI labs as \"RSI companies\" that serve users along the way. RSI, or recursive self-improvement, refers to AI systems that improve themselves.",
+     "The author argues that the payoff from RSI outweighs the whole software developer market. The post predicts Anthropic will serve developers, and later the general public, less over time, and urges developers to switch now rather than later."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798042407,
+   "title": "Anthropic doesn't need you forever",
+   "topics": [
+    "ai",
+    "business"
+   ]
+  },
+  "51025260": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "solaarphunk",
+   "comments": 31,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested the code reports that a C++ port using std::simd gave the same result and about the same speed as the Rust version.",
+     "A commenter notes that Rust's portable SIMD feature is still unstable, while SIMD intrinsics have been stable since 2018.",
+     "A commenter says C++26 has not yet been formally ratified as a standard."
+    ],
+    "comment_count": 31,
+    "comments_read": 22,
+    "disagreement": "One commenter questions the analogy, arguing that vector units run one complex instruction on one thread while warps are groups of separate threads. Another says the C++ version matched the Rust speed, so the win is not unique to Rust.",
+    "links": [
+     {
+      "label": "Author's blog post explaining how Rust programs become GPU kernels",
+      "url": "https://www.vectorware.com/blog/rust-std-on-gpu/"
+     },
+     {
+      "label": "fearless_simd, a stable Rust library for SIMD code",
+      "url": "https://crates.io/crates/fearless_simd"
+     }
+    ],
+    "main_view": "Most commenters focus on the idea that a GPU warp works like a CPU vector unit, which they say makes the code easier to follow. Others debate whether this Rust approach truly beats optimized CUDA or only matches it.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir testé le code rapporte qu'une adaptation en C++ utilisant std::simd a donné le même résultat que la version en Rust, avec une vitesse à peu près équivalente.",
+      "Un commentateur souligne que la fonction SIMD portable de Rust reste instable, alors que les intrinsèques SIMD, des instructions spécialisées accessibles directement depuis le code, sont stables depuis 2018.",
+      "Un commentateur indique que C++26 n'a pas encore été formellement adopté comme norme."
+     ],
+     "disagreement": "Un commentateur conteste l'analogie. Selon lui, une unité vectorielle exécute une instruction complexe sur un seul fil d'exécution, alors qu'un warp regroupe des fils distincts. Un autre affirme que la version en C++ a atteint la même vitesse que celle en Rust, et que ce gain n'est donc pas propre à Rust.",
+     "links": [
+      {
+       "label": "Article de blog de l'auteur expliquant comment des programmes Rust deviennent des noyaux GPU",
+       "url": "https://www.vectorware.com/blog/rust-std-on-gpu/"
+      },
+      {
+       "label": "fearless_simd, une bibliothèque Rust stable pour le code SIMD",
+       "url": "https://crates.io/crates/fearless_simd"
+      }
+     ],
+     "main_view": "La plupart des commentateurs retiennent l'idée qu'un warp de GPU, un groupe de fils d'exécution traités ensemble par la carte graphique, fonctionne comme une unité vectorielle de processeur. Selon eux, cela rend le code plus facile à suivre. D'autres se demandent si cette approche en Rust surpasse vraiment un code CUDA optimisé ou si elle se contente de l'égaler.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "df4e6db36284",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "VectorWare affirme que du code Rust ordinaire surpasse du CUDA optimisé sur GPU Nvidia",
+     "links": [
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "SIMD",
+       "title": "Single instruction multiple data",
+       "url": "https://fr.wikipedia.org/wiki/Single_instruction_multiple_data"
+      },
+      {
+       "text": "algorithme de Smith-Waterman",
+       "title": "Algorithme de Smith-Waterman",
+       "url": "https://fr.wikipedia.org/wiki/Algorithme_de_Smith-Waterman"
+      },
+      {
+       "text": "CUDA",
+       "title": "Compute Unified Device Architecture",
+       "url": "https://fr.wikipedia.org/wiki/Compute_Unified_Device_Architecture"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "VectorWare, une start-up qui conçoit des logiciels pour processeurs graphiques, affirme que du code Rust ordinaire, écrit pour des processeurs classiques, a tourné plus vite sur des GPU Nvidia qu'un concurrent optimisé à la main. Ce concurrent est CUDASW++ 4.0, un programme qui compare des séquences d'ADN et de protéines.",
+      "Les outils de l'entreprise permettent d'exécuter sans modification sur des GPU du code Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. Ils associent chaque thread Rust à un « warp » du GPU. Chaque voie SIMD, un emplacement dans une instruction à valeurs multiples, correspond à une voie du warp.",
+      "VectorWare a adapté hyalite, une mise en œuvre libre de l'algorithme de Smith-Waterman, une méthode classique de comparaison de séquences biologiques. Sa version ne contenait aucun code propre aux GPU. Selon l'entreprise, elle a battu CUDASW++, écrit en CUDA, le langage de programmation des GPU de Nvidia. L'écart va de 4 % à 18 % sur les cinq modèles Nvidia testés. Elle a aussi consommé de 6 à 14 % d'énergie en moins sur trois modèles.",
+      "Lors d'un second test, de légères modifications de la bibliothèque de hachage BLAKE3 l'ont rendue 3,3 fois plus rapide sur le GPU d'un Nvidia DGX Spark que sur son processeur central."
+     ],
+     "problems": [],
+     "source": "c07a7ec85c98",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51025260",
+   "id": 51025260,
+   "score": 94,
+   "summary": {
+    "article_type": "release",
+    "headline": "VectorWare says ordinary Rust code beats hand-tuned CUDA on Nvidia GPUs",
+    "links": [
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "SIMD",
+      "title": "Single instruction, multiple data",
+      "url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data"
+     },
+     {
+      "text": "Smith–Waterman algorithm",
+      "title": "Smith–Waterman algorithm",
+      "url": "https://en.wikipedia.org/wiki/Smith%E2%80%93Waterman_algorithm"
+     },
+     {
+      "text": "CUDA",
+      "title": "CUDA",
+      "url": "https://en.wikipedia.org/wiki/CUDA"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "VectorWare, a start-up building software for graphics processors, says ordinary Rust code written for regular processors ran faster on Nvidia GPUs than a hand-tuned rival. That rival is CUDASW++ 4.0, a program for comparing DNA and protein sequences.",
+     "The company's tools let Rust, a programming language designed to prevent memory bugs, run unchanged on GPUs. They map each Rust thread to a GPU \"warp\" and each SIMD lane, one slot in a multi-value instruction, to a warp lane.",
+     "VectorWare adapted hyalite, an open source implementation of the Smith–Waterman algorithm, a classic method for comparing biological sequences. Its version used no GPU-specific code. The company says it beat CUDASW++, written in CUDA, Nvidia's GPU programming language, on all five Nvidia models tested, by 4% to 18%. It also drew 6 to 14% less power on three models.",
+     "In a second test, small changes to the BLAKE3 hashing library made it 3.3 times faster on an Nvidia DGX Spark's GPU than on its CPU."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798043360,
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+  },
+  "51025439": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "dataking",
+   "comments": 11,
+   "fr": {
+    "summary": {
+     "headline": "Anthropic affirme que son outil d'IA a permis 21 337 correctifs dans le logiciel libre",
+     "links": [
+      {
+       "text": "logiciels libres",
+       "title": "Logiciel open source",
+       "url": "https://fr.wikipedia.org/wiki/Logiciel_open_source"
+      },
+      {
+       "text": "vulnérabilités",
+       "title": "Vulnérabilité (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Vuln%C3%A9rabilit%C3%A9_(informatique)"
+      },
+      {
+       "text": "correctifs",
+       "title": "Patch (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Patch_(informatique)"
+      },
+      {
+       "text": "dépendances",
+       "title": "Couplage (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/Couplage_(informatique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les responsables de 594 projets open source ont corrigé 21 337 problèmes signalés par OSS Scanner, un outil gratuit de l'entreprise d'intelligence artificielle Anthropic, selon un billet de blog de la société.",
+      "Lancé en octobre, l'outil fonctionne sur inscription volontaire. Il utilise les modèles Claude d'Anthropic pour repérer des vulnérabilités, ou failles de sécurité, dans les logiciels libres, et proposer des correctifs. Au 15 décembre, il avait envoyé 85 077 signalements. Les responsables ont corrigé 25 % des problèmes et 36 % de ceux jugés de gravité élevée ou critique. Le délai médian de correction était de 6,6 jours.",
+      "Des experts extérieurs ont estimé que 99 des 100 failles de gravité élevée ou critique examinées étaient de vraies vulnérabilités méritant un signalement. Selon Anthropic, 85 % des correctifs écrits par Claude ont réglé le problème sans en créer de nouveaux, contre 62 % pour ceux écrits par les responsables. L'entreprise précise que cette comparaison peut être biaisée. Les responsables écrivent peut-être eux-mêmes les correctifs des bugs les plus difficiles.",
+      "Le scanner a coûté environ 8,7 millions de dollars en frais de calcul, soit près de 79 dollars par signalement. Parmi les nouvelles fonctions figurent le signalement privé via GitHub et des alertes sur les failles des dépendances, le code extérieur sur lequel s'appuie un projet."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "e4b890a41700",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51025439",
+   "id": 51025439,
+   "image": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg",
+   "score": 27,
+   "summary": {
+    "article_type": "release",
+    "headline": "Anthropic says its AI scanner led to 21,337 open-source security fixes",
+    "links": [
+     {
+      "text": "open-source software",
+      "title": "Open-source software",
+      "url": "https://en.wikipedia.org/wiki/Open-source_software"
+     },
+     {
+      "text": "vulnerabilities",
+      "title": "Vulnerability (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Vulnerability_(computer_security)"
+     },
+     {
+      "text": "patches",
+      "title": "Patch (computing)",
+      "url": "https://en.wikipedia.org/wiki/Patch_(computing)"
+     },
+     {
+      "text": "dependencies",
+      "title": "Coupling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Maintainers of 594 open-source projects have patched 21,337 issues reported by OSS Scanner, a free tool from AI company Anthropic, the company says in a blog post.",
+     "The opt-in tool, released in October, uses Anthropic's Claude models to find vulnerabilities, or security flaws, in open-source software and suggest patches, which are code fixes. As of December 15 it had sent 85,077 reports. Maintainers fixed 25% of all issues and 36% of those rated high or critical severity. The median time to fix was 6.6 days.",
+     "Outside experts judged that 99 of 100 sampled high- and critical-severity findings were real vulnerabilities worth reporting. Anthropic says 85% of Claude-written patches fixed the issue without creating new problems, against 62% of patches written by maintainers. It notes the comparison may be skewed because maintainers may write their own fixes for harder bugs.",
+     "The scanner has cost an estimated $8.7 million in computing fees, or about $79 per report. New features include private reporting through GitHub and warnings about flaws in dependencies, the outside code a project relies on."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798044104,
+   "title": "OSS Scanner: Early results and updates",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+  },
+  "51025885": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "samwho",
+   "comments": 30,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tried it reports that it works in practice, as well as in the video.",
+     "Another commenter says they expected a security flaw in web fonts, but a reply says the concern is local font code execution, meaning code runs on the user's own machine."
+    ],
+    "comment_count": 30,
+    "comments_read": 29,
+    "disagreement": "One commenter says the interactive browser demo does not keep file state, unlike the demo video, so a command that writes a file and then reads it fails.",
+    "links": [
+     {
+      "label": "Author's website, which a commenter says has many other projects",
+      "url": "https://eieio.games/"
+     }
+    ],
+    "main_view": "Most commenters are amused by Shellvetica, a font that can run shell commands, and many say they love it. Several joke that it is absurd but fun to see working.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit l'avoir essayée indique qu'elle fonctionne en pratique, comme dans la vidéo.",
+      "Un autre dit s'attendre à une faille de sécurité dans les polices web. Une réponse précise que le problème tient à l'exécution de code par une police locale, c'est-à-dire sur la machine même de l'utilisateur."
+     ],
+     "disagreement": "Un commentateur affirme que la démonstration interactive dans le navigateur ne conserve pas l'état des fichiers, contrairement à la vidéo de démonstration. Une commande qui écrit un fichier puis le lit échoue donc.",
+     "links": [
+      {
+       "label": "Site web de l'auteur, qui compte de nombreux autres projets selon un commentateur",
+       "url": "https://eieio.games/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs s'amusent de Shellvetica, une police de caractères capable d'exécuter des commandes shell, et beaucoup disent l'adorer. Plusieurs plaisantent sur son côté absurde, mais jugent amusant de la voir fonctionner.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "4b025701a59c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Shellvetica fait tenir un système d'exploitation de type Unix dans une police de caractères",
+     "links": [
+      {
+       "text": "de type Unix",
+       "title": "Système de type unix",
+       "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_type_unix"
+      },
+      {
+       "text": "TrueType",
+       "title": "TrueType",
+       "url": "https://fr.wikipedia.org/wiki/TrueType"
+      },
+      {
+       "text": "grep",
+       "title": "Grep",
+       "url": "https://fr.wikipedia.org/wiki/Grep"
+      },
+      {
+       "text": "ed",
+       "title": "Ed (logiciel)",
+       "url": "https://fr.wikipedia.org/wiki/Ed_(logiciel)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Shellvetica est un système d'exploitation de type Unix qui fonctionne entièrement à l'intérieur d'une police de caractères, selon sa page sur eieio.games. Il s'appuie sur le shaping TrueType. Ce sont les règles qu'une police utilise pour choisir et agencer ses formes de lettres pendant la saisie d'un texte.",
+      "Le projet dit permettre un traitement de données simple avec des commandes comme cut et grep, un outil qui recherche des motifs dans un texte. Il propose aussi l'édition de texte avec ed, l'éditeur de texte standard d'Unix. Il respecte les conventions Unix sur les permissions de fichiers.",
+      "Les utilisateurs installent la police, ouvrent un éditeur de texte et choisissent Shellvetica. Ils tapent un signe dollar suivi d'une commande, puis une espace et une barre oblique inversée à la place de la touche Entrée. Selon la page, aucun JavaScript n'est utilisé. Une vidéo le montre en marche dans l'application Pages d'Apple.",
+      "Les sessions de plus de 20 lignes environ risquent de manquer de mémoire en raison des limites des éditeurs, indique la page. Certaines fonctions peuvent ne pas marcher sous Windows, et Safari peut avoir du mal avec la démonstration. La police utilise des glyphes de Fragment Mono, de Wei Huang."
+     ],
+     "problems": [],
+     "source": "60fe70e81af9",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51025885",
+   "id": 51025885,
+   "score": 178,
+   "summary": {
+    "article_type": "release",
+    "headline": "Shellvetica packs a Unix-like operating system inside a font file",
+    "links": [
+     {
+      "text": "Unix-like",
+      "title": "Unix-like",
+      "url": "https://en.wikipedia.org/wiki/Unix-like"
+     },
+     {
+      "text": "TrueType",
+      "title": "TrueType",
+      "url": "https://en.wikipedia.org/wiki/TrueType"
+     },
+     {
+      "text": "grep",
+      "title": "Grep",
+      "url": "https://en.wikipedia.org/wiki/Grep"
+     },
+     {
+      "text": "ed",
+      "title": "Ed (text editor)",
+      "url": "https://en.wikipedia.org/wiki/Ed_(text_editor)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Shellvetica is a Unix-like operating system that runs entirely inside a font, according to its page on eieio.games. It uses TrueType shaping, the rules a font uses to choose and arrange its letter shapes as text is typed.",
+     "The project says it supports basic data processing with commands such as cut and grep, a tool that searches text for patterns. It also offers text editing with ed, the standard Unix text editor, and follows Unix conventions for file permissions.",
+     "Users install the font, open a text editor and select Shellvetica. They type a dollar sign followed by a command, then a space and a backslash in place of the enter key. The page says there is no JavaScript involved, and a video shows it running in Apple's Pages app.",
+     "Sessions longer than about 20 lines may run out of memory because of editor limits, the page says. Some features may not work on Windows, and Safari may struggle with the demo. The font uses glyphs from Wei Huang's Fragment Mono."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798046028,
+   "title": "Shellvetica",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://eieio.games/shellvetica/"
+  },
+  "51025904": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "philipkiely",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "Baseten explique comment il fait tourner des modèles d'IA de décision rapides",
+     "links": [
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "GPU H100",
+       "title": "Hopper (microarchitecture)",
+       "url": "https://fr.wikipedia.org/wiki/Hopper_(microarchitecture)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Baseten, une entreprise d'hébergement d'intelligence artificielle, a publié un article technique. Il décrit comment elle fait tourner avec un délai très court des « modèles de décision », des modèles d'IA qui choisissent une réponse parmi des options fixes.",
+      "Une requête fournit au modèle un état, par exemple une capture d'écran de page web et du texte, ainsi que des questions avec des options. Le modèle renvoie son choix et la probabilité attribuée à chaque option. L'équipe de recherche de Baseten, Base Labs, a entraîné et publié cinq modèles de ce type, de 2 à 31 milliards de paramètres.",
+      "Ces modèles reposent sur des grands modèles de langage, les systèmes qui font fonctionner les chatbots, mais ils sautent l'étape d'écriture du texte mot par mot. Certaines couches lisent toute l'entrée d'un coup, et pas seulement les mots précédents. Cela empêche de réutiliser un KV cache, des résultats stockés qui évitent du travail aux requêtes similaires. En revanche, le modèle peut lire l'état une seule fois pour de nombreuses questions.",
+      "Selon l'entreprise, les objectifs sont souvent inférieurs à 100 millisecondes. Chaque modèle tient sur un seul GPU H100, une puce utilisée pour l'IA, et de nouvelles copies démarrent en moins de 60 secondes."
+     ],
+     "problems": [],
+     "source": "dec62b752eb6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51025904",
+   "id": 51025904,
+   "image": "https://www.datocms-assets.com/104802/1798044509-title-with-art-blog-1600x840-1.png?auto=format&w=1600",
+   "score": 6,
+   "summary": {
+    "article_type": "other",
+    "headline": "Baseten describes how it serves fast AI decision models",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "H100 GPU",
+      "title": "Hopper (microarchitecture)",
+      "url": "https://en.wikipedia.org/wiki/Hopper_(microarchitecture)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Baseten, an AI hosting company, has published a technical article on how it runs \"decision models\", AI models that pick answers from fixed options, with very low delay.",
+     "A request gives the model a state, such as a webpage screenshot and text, plus questions with options. The model returns its choice and the probability it gave each option. Baseten's research team, Base Labs, has trained and released five such models, ranging from 2 to 31 billion parameters.",
+     "The models are built on large language models, the systems behind chatbots, but skip the step of writing text word by word. Some layers read the whole input at once instead of only earlier words. That prevents reuse of a KV cache, stored results that let similar requests skip work, but lets the model read the state once for many questions.",
+     "According to the company, targets are often below 100 milliseconds. Each model fits on one H100 GPU, a chip used for AI work, and new copies start in under 60 seconds."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798046115,
+   "title": "Inference Engineering for Decision Models",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
   }
  }
 }
