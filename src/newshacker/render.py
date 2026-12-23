@@ -331,8 +331,9 @@ def new_item(item: dict, name: str, s: dict, note: dict, t: dict, tr, lang: str)
         item["paragraphs"] = [s["summary"]] + [first_words(p, 60) for p in s.get("excerpt", [])[:1]]
         item["alt"] = s["title"]
     elif name == "guardian":
-        item["title"] = tr("guardian.headline", note.get("headline")) or s["title"]
-        item["meta"] = [s["title"]] if note.get("headline") else []
+        title = sources.guardian_title(s["title"])
+        item["title"] = tr("guardian.headline", note.get("headline")) or title
+        item["meta"] = [title] if note.get("headline") else []
         item["paragraphs"] = noted or ([s["standfirst"]] if s.get("standfirst") else [])
         item["note"] = t["editorial_note"]
         item["alt"] = s["title"]

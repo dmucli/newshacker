@@ -130,7 +130,7 @@ def conversation_feed(title, summary):
 
 
 GUARDIAN = """<?xml version="1.0"?><rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
-<item><title>The Guardian view on rivers: clean them up</title>
+<item><title>The Guardian view on rivers: clean them up | Editorial</title>
 <link>https://www.theguardian.com/commentisfree/2026/dec/22/rivers</link>
 <guid>https://www.theguardian.com/commentisfree/2026/dec/22/rivers</guid>
 <description>&lt;p&gt;Editorial: water firms must pay.&lt;/p&gt;</description>
@@ -274,12 +274,16 @@ def test_guardian_reads_the_editorial_page():
     editorial = sources.guardian(web(), DAY, ctx())
     assert editorial["image"] == "https://i.guim.co.uk/big.jpg"
     assert editorial["topic"] == "Rivers: clean them up" and "Paragraph 11" in editorial["text"]
+    assert editorial["title"] == "The Guardian view on rivers: clean them up"   # without the feed's " | Editorial"
+    stored = {"day": "x", "sections": {"guardian": {**editorial, "title": editorial["title"] + " | Editorial",
+                                                    "note": {"headline": "The Guardian says rivers need cleaning"}}}}
+    assert render.today_view(stored, "en")[0]["meta"] == ["The Guardian view on rivers: clean them up"]
 
 
 def test_factcheck_tries_the_next_feed_and_says_why_none_worked():
     check = sources.factcheck(web(), DAY, ctx(), "fr")
     assert check["source"] == "Les Décodeurs (Le Monde)" and check["title"].startswith("Non, cette photo")
-    with pytest.raises(ValueError, match="AFP Fact Check: 404"):
+    with pytest.raises(ValueError, match="FactCheck.org: 404"):
         sources.factcheck(web(), DAY, ctx(), "en")
     with pytest.raises(sources.NothingNew):
         sources.factcheck(web(), DAY, ctx(seen={"https://www.lemonde.fr/x"}), "fr")
@@ -310,7 +314,7 @@ def test_run_fetches_new_sections_writes_notes_and_renders_cards():
                 "art": {"title": "a"}, "history": {}, "word": {"senses": []}, "chess": {}}           # seven, done
     data["today"] = {DAY: {"day": DAY, "sections": {**sections}, "note_tries": {n: 9 for n in today.NOTED[:4]}}}
     claude = FakeClaude([notes_for(["atlas", "books", "vote_an", "vote_eu", "guardian"]), {"items": []}])
-    http = web(broken={"factcheck.afp.com", "politifact"})
+    http = web(broken={"factcheck.org", "politifact"})
     assert app.run_today(http, Summarizer(claude, Budget(data["spend_usd"])), data, now=NOW) is False
     record = data["today"][DAY]["sections"]
     for name in ("xkcd", "atlas", "books", "vote_an", "vote_eu", "polymarket", "guardian", "songs_fr", "songs_en",
@@ -326,7 +330,7 @@ def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     # The next run asks again only for the source that failed.
     calls_before = len(http.calls)
     app.run_today(http, Summarizer(FakeClaude([{"items": []}]), Budget(data["spend_usd"])), data, now=NOW)
-    assert all("factcheck.afp.com" in c or "politifact" in c for c in http.calls[calls_before:])
+    assert all("factcheck.org" in c or "politifact" in c for c in http.calls[calls_before:])
 
     # Each edition shows its own charts, searches and articles.
     record_only_new = {"day": DAY, "sections": {k: v for k, v in record.items() if k not in today.SECTIONS}}
