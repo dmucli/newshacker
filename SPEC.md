@@ -217,7 +217,7 @@ None of this costs API money: pictures and preview checks come from the article 
 
 ## 8b. Topics
 
-Each front-page story gets one or two topics (AI, Programming, Security, Science, Hardware, Business, Policy & law, Culture). One Haiku call per run tags every front-page story that has none yet, from its headline, site and first paragraph, so it costs about a cent a run. Chips above the list filter the page; the choice is kept in the address (`?topic=ai`) so a filtered page can be shared. The prompt is `prompts/topics.md`, the list `TOPICS` in `summarize.py`.
+Each front-page story gets one or two topics (AI, Programming, Security, Science, Hardware, Business, Policy & law, Culture). One Haiku call per run tags every front-page story that has none yet, from its headline, site and first paragraph, so it costs about a cent a run. The topics show in each story's grey line. (A row of filter buttons above the list was removed on 23 December 2026.) The prompt is `prompts/topics.md`, the list `TOPICS` in `summarize.py`.
 
 ## 8c. Reading it: app, feed, keyboard, language
 
@@ -340,7 +340,7 @@ Moving the whole site to Railway was considered and set aside. It would need a p
 
 Decided on 22 December 2026: no more tabs. The site is one feed that mixes the Hacker News front page, the latest Wikipedia most-read list (English or French, by edition) and the seven daily finds.
 
-Mixing. `mix()` in `render.py` keeps each source's own order and spreads it evenly over the feed: item i of a list of n sits at (i + offset) / n, with offsets 0 for Hacker News, 0.5 for Wikipedia and 0.8 for the daily finds. With 30 stories, 10 articles and 7 finds the feed opens with two stories, then a Wikipedia article, two stories, a daily find, and so on to the end. While stories remain, two items that aren't stories never follow each other. Each card has a coloured line saying where it comes from ("Hacker News · No. 3", "Most read on Wikipedia · No. 2", "Artwork of the day"). The topic buttons still filter the stories; choosing one hides the other cards.
+Mixing. `mix()` in `render.py` keeps each source's own order and spreads it evenly over the feed: item i of a list of n sits at (i + offset) / n, with offsets 0 for Hacker News, 0.5 for Wikipedia and 0.8 for the daily finds. With 30 stories, 10 articles and 7 finds the feed opens with two stories, then a Wikipedia article, two stories, a daily find, and so on to the end. While stories remain, two items that aren't stories never follow each other. Each card has a coloured line saying where it comes from ("Hacker News · No. 3", "Most read on Wikipedia · No. 2", "Artwork of the day"). There is no subtitle under the site's name and no topic filter row (removed on 23 December 2026).
 
 Past days. `archive/YYYY-MM-DD.html` is the same feed for that day: every story seen on the front page that day, the Wikipedia list published that day (the one for the day before) and that day's finds. `archive/index.html` lists the days. The old `wikipedia/index.html` and `today/index.html` addresses forward to the feed. The RSS feed still carries the Hacker News summaries only.
 

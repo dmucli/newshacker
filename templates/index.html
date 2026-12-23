@@ -8,14 +8,6 @@
 {% endblock %}
 
 {% block content %}
-{% if chips | length > 1 %}
-<div class="chips" role="group" aria-label="{{ t.filter_label }}">
-  <button type="button" class="chip" data-topic="" aria-pressed="true">{{ t.all_topics }}</button>
-  {%- for c in chips %}
-  <button type="button" class="chip" data-topic="{{ c.key }}" aria-pressed="false">{{ c.label }} <span class="n">{{ c.count }}</span></button>
-  {%- endfor %}
-</div>
-{% endif %}
 {% if not entries %}<p class="note">{{ t.feed_empty }}</p>{% endif %}
 {% for entry in entries %}
 {% if entry.kind == "hn" %}{% with s = entry.view, rank = entry.rank %}{% include "_hn.html" %}{% endwith %}

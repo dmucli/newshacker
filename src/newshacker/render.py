@@ -97,16 +97,6 @@ def story_view(story: dict, now: float, lang: str = "en") -> dict:
     return view
 
 
-def topic_chips(views: list[dict], lang: str = "en") -> list[dict]:
-    """The filter buttons: topics present on the page, in a fixed order, with counts."""
-    labels = STRINGS[lang]["topics"]
-    counts: dict[str, int] = {}
-    for view in views:
-        for topic in view["topics"]:
-            counts[topic["key"]] = counts.get(topic["key"], 0) + 1
-    return [{"key": key, "label": label, "count": counts[key]} for key, label in labels.items() if key in counts]
-
-
 def read_note(summary: dict, story: dict, lang: str = "en") -> Markup | None:
     """Say where the text came from when the site itself refused us."""
     t = STRINGS[lang]
@@ -347,7 +337,7 @@ class Site:
         title = self.t["day_title"].format(day=self.label(day)) if day else self.t["feed_title"]
         return self.page("index.html", path, page_title=title, description=self.t["feed_description"],
                          is_day_page=bool(day), date=self.label(day), entries=entries,
-                         wiki_day=(wiki or {}).get("day", ""), chips=topic_chips(stories, self.lang),
+                         wiki_day=(wiki or {}).get("day", ""),
                          folded=folded, fold_summary=self.t["fold_summary"].format(label=fold_label, n=len(folded)),
                          previous_day=older, previous_day_label=self.label(older),
                          next_day=newer, next_day_label=self.label(newer))

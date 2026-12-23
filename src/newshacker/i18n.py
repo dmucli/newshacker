@@ -15,7 +15,6 @@ MONTHS_FR_SHORT = ("janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "a
 STRINGS = {
     "en": {
         "lang": "en",
-        "tagline": "Tech and world news, explained in plain English.",
         "feed_title": "newshacker: tech and world news, explained in plain English",
         "feed_description": "The Hacker News front page, Wikipedia's most-read articles and a few daily finds, "
                             "summarized in plain English.",
@@ -39,7 +38,6 @@ STRINGS = {
         "hn_description": "The Hacker News front page, summarized in plain English, with technical terms explained.",
         "topics": {"ai": "AI", "programming": "Programming", "security": "Security", "science": "Science",
                    "hardware": "Hardware", "business": "Business", "policy": "Policy & law", "culture": "Culture"},
-        "all_topics": "All", "filter_label": "Filter by topic",
         "all_days": "All days", "past_days": "Past 7 days", "front_now": "Back to the latest",
         "stories": "items", "item": "item", "no_days": "No past days yet.", "other_days": "Other days",
         "new": "New", "points": "points", "comments_on_hn": "{n} comments on HN",
@@ -86,7 +84,6 @@ STRINGS = {
     },
     "fr": {
         "lang": "fr",
-        "tagline": "L'actualité tech et du monde, expliquée simplement.",
         "feed_title": "newshacker : l'actualité tech et du monde, expliquée simplement",
         "feed_description": "La une de Hacker News, les articles les plus lus de Wikipédia et quelques "
                             "trouvailles du jour, résumés en français.",
@@ -110,7 +107,6 @@ STRINGS = {
         "hn_description": "La une de Hacker News résumée en français, avec les termes techniques expliqués.",
         "topics": {"ai": "IA", "programming": "Programmation", "security": "Sécurité", "science": "Sciences",
                    "hardware": "Matériel", "business": "Économie", "policy": "Droit et politique", "culture": "Culture"},
-        "all_topics": "Tout", "filter_label": "Filtrer par sujet",
         "all_days": "Tous les jours", "past_days": "7 derniers jours", "front_now": "Retour au fil",
         "stories": "éléments", "item": "élément", "no_days": "Pas encore de jours précédents.", "other_days": "Autres jours",
         "new": "Nouveau", "points": "points", "comments_on_hn": "{n} commentaires sur HN",
