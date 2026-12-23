@@ -11,7 +11,7 @@
     trends_*      Google Trends, the day's top searches (France / US)
     conversation_*  The Conversation, the newest article (French / global edition, Creative Commons)
     guardian      The Guardian's editorial ("The Guardian view on...")
-    factcheck_*   the newest fact-check (Le Monde's Les Décodeurs / AFP Fact Check or PolitiFact)
+    factcheck_*   the newest fact-check (Le Monde's Les Décodeurs / FactCheck.org or PolitiFact)
 
 Names ending in _* exist once per edition: songs_fr and songs_en, and so on. They are
 shown as they come, in their own language, and are never translated.
@@ -368,6 +368,11 @@ def conversation(http: httpx.Client, day: str, ctx: dict, lang: str) -> dict:
 
 # --- The Guardian -------------------------------------------------------------------
 
+def guardian_title(title: str) -> str:
+    """The feed adds " | Editorial" to every title."""
+    return re.sub(r"\s*\|\s*Editorial\s*$", "", title)
+
+
 def guardian(http: httpx.Client, day: str, ctx: dict) -> dict:
     items = feed_items(_get(http, "https://www.theguardian.com/profile/editorial/rss").content)
     for item in items:
@@ -379,9 +384,10 @@ def guardian(http: httpx.Client, day: str, ctx: dict) -> dict:
         text = "\n\n".join(p for p in paragraphs if len(p.split()) > 8)
         if len(text.split()) < 150:
             continue
-        title = re.sub(r"^The Guardian view on ", "", item["title"])
+        full = guardian_title(item["title"])
+        title = re.sub(r"^The Guardian view on ", "", full)
         title = title[:1].upper() + title[1:]
-        return {"id": item["id"], "url": item["url"], "title": item["title"], "topic": title,
+        return {"id": item["id"], "url": item["url"], "title": full, "topic": title,
                 "standfirst": strip_html(item["description"])[:600], "text": text[:6000], "image": item["image"]}
     raise NothingNew("no new editorial")
 
@@ -390,8 +396,8 @@ def guardian(http: httpx.Client, day: str, ctx: dict) -> dict:
 
 FACTCHECK_FEEDS = {
     "fr": [("Les Décodeurs (Le Monde)", "https://www.lemonde.fr/les-decodeurs/rss_full.xml")],
-    "en": [("AFP Fact Check", "https://factcheck.afp.com/rss.xml"),
-           ("PolitiFact", "https://www.politifact.com/rss/all/")],
+    "en": [("FactCheck.org", "https://www.factcheck.org/feed/"),   # AFP Fact Check refuses automated requests
+           ("PolitiFact", "https://www.politifact.com/rss/factchecks/")],
 }
 
 

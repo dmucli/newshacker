@@ -360,7 +360,7 @@ Decided on 23 December 2026: eleven more daily finds, all from free public sourc
 | Google searches | Google Trends RSS, top 5 by traffic, France or US | daily |
 | The Conversation | French or global edition's Atom feed, newest article in the edition's language (CC BY-ND) | daily |
 | Guardian editorial | `theguardian.com/profile/editorial/rss`, text read from the article page | when a new one is out |
-| Fact-check | Le Monde's Les Décodeurs (French); AFP Fact Check, then PolitiFact (English) | when a new one is out |
+| Fact-check | Le Monde's Les Décodeurs (French); FactCheck.org, then PolitiFact (English) | when a new one is out |
 
 Charts, searches, The Conversation and the fact-check are stored once per edition (`songs_fr`, `songs_en`...) and never translated. Cards for music and podcasts link to Apple Music or Apple Podcasts, which open the app on Apple devices, and to a Spotify search for the title, which opens the Spotify app on phones (there is no free Spotify chart feed).
 
@@ -368,7 +368,7 @@ A fetcher that has nothing new raises `NothingNew`: the run logs "nothing new to
 
 Claude writes notes, in the same single call as before, for the place, the book, both votes and the editorial, from the source's text only. The editorial note is attributed to the paper. The French edition translates the notes, the xkcd title and hover text, and the Polymarket question.
 
-The Guardian, Le Monde, AFP Fact Check and PolitiFact couldn't be reached from the development container, so their fetchers are written from the feeds' documented format and checked on the first GitHub run. If one fails, the card is simply missing and the log says why.
+The Guardian, Le Monde, AFP Fact Check and PolitiFact couldn't be reached from the development container, so their fetchers are written from the feeds' documented format and checked on the first GitHub run. If one fails, the card is simply missing and the log says why. That first run (23 December, 19:00) showed AFP Fact Check refusing automated requests (403) and the PolitiFact address being wrong (404), so the English fact-check now reads FactCheck.org, then PolitiFact's fact-check feed. The Guardian and Le Monde worked.
 
 ## Appendix: sample output
 

@@ -15,7 +15,7 @@ from conftest import FakeClaude
 
 NEW_SOURCE_HOSTS = {"xkcd.com", "www.atlasobscura.com", "rss.marketingtools.apple.com", "openlibrary.org",
                     "data.assemblee-nationale.fr", "howtheyvote.eu", "gamma-api.polymarket.com", "trends.google.com",
-                    "theconversation.com", "www.theguardian.com", "www.lemonde.fr", "factcheck.afp.com",
+                    "theconversation.com", "www.theguardian.com", "www.lemonde.fr", "www.factcheck.org",
                     "www.politifact.com"}
 DAY = "2026-12-09"
 NOW = datetime(2026, 12, 9, 8, 0, tzinfo=timezone.utc).timestamp()
