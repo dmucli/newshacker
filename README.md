@@ -4,7 +4,7 @@ Tech and world news, explained in plain English, in one feed that mixes three so
 
 - Hacker News: the front page, with a short news-agency-style summary of each linked article. Technical terms are explained at first mention and linked to Wikipedia. Threads with more than 20 comments also get a summary of the discussion.
 - Wikipedia: the 10 most-read English Wikipedia articles of the previous day, and why people looked them up.
-- Daily finds: a space picture, a chart, a nature photo, an artwork, a front page from 100 years ago, a word and a chess puzzle.
+- Daily finds: a space picture, a chart, a nature photo, an artwork, a front page from 100 years ago, a word, a chess puzzle, the new xkcd comic, an odd place from Atlas Obscura, the most played songs and top podcasts (with Apple Music, Apple Podcasts and Spotify links), the book most looked up on Open Library, the vote of the day in the French Assemblée nationale, the vote of the week in the European Parliament, a Polymarket question, the top Google searches, a new article from The Conversation, The Guardian's editorial and a fact-check. Charts, searches, The Conversation and the fact-check follow the edition: France for the French one, the US or the English-language edition for the English one.
 
 The Wikipedia articles and daily finds are spread between the stories, never two in a row. Each card says where it comes from. "Past 7 days" has the same feed for each earlier day.
 
@@ -125,7 +125,7 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Interface text in both languages | `src/newshacker/i18n.py` |
 | Turn the French edition off for a run | `python run.py --no-french` |
 | What Claude does when a site blocks our reader | `prompts/article_web.md`, and `WEB_FALLBACK_PER_RUN` in `src/newshacker/config.py` (set to 0 to turn it off) |
-| The daily finds: their sources, notes and French | `src/newshacker/today.py`, `prompts/today.md`, `prompts/today_fr.md`, `templates/_today.html` |
+| The daily finds: their sources, notes and French | `src/newshacker/today.py`, `src/newshacker/sources.py` (the newer eleven), `prompts/today.md`, `prompts/today_fr.md`, `templates/_today.html` |
 | Turn the daily finds off for a run | `python run.py --no-today` |
 | Words that are never allowed | `prompts/banned.txt` |
 | Icons, fonts and the offline script | `static/` (copied into the site as is) |

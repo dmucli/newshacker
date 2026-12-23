@@ -19,7 +19,7 @@ from datetime import date, timedelta
 import anthropic
 import httpx
 
-from . import archive, config, extract, hn, render, state as state_store, today, wiki, wikitop
+from . import archive, config, extract, hn, render, sources, state as state_store, today, wiki, wikitop
 from .budget import Budget
 from .summarize import NoSummary, OverBudget, Summarizer
 
@@ -359,7 +359,7 @@ def replace_artwork(http: httpx.Client, record: dict, path) -> None:
 
 
 def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = None, site_dir=None) -> bool:
-    """The Today tab: fetch the day's seven features, write the notes, translate. Returns True if over budget.
+    """Daily finds: fetch the day's features, write the notes, translate. Returns True if over budget.
 
     Each section is fetched on its own. One that fails is tried again on the next run.
     """
@@ -370,8 +370,7 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
     sections = record["sections"]
     seen = {d["sections"]["nature"]["id"] for d in days.values() if "nature" in d.get("sections", {})}
     missing = [name for name in today.SECTIONS if name not in sections]
-    if missing:
-        log(f"\nToday, {day}: fetching {', '.join(missing)}")
+    log(f"\nDaily finds, {day}" + (f": fetching {', '.join(missing)}" if missing else ""))
     for name in missing:
         try:
             if name == "nature":
@@ -388,6 +387,22 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
         if section.get("fallback_reason"):
             log(f"  {name}: first choice failed ({section['fallback_reason']}), used the fallback")
         log(f"  {name}: {section.get('title') or section.get('common') or section.get('word') or section.get('paper') or 'ok'}")
+    for name, lang in sources.fetch_list():
+        if name in sections:
+            continue
+        try:
+            section = sources.fetch(http, name, lang, day, sources.context(days, day, name))
+        except sources.NothingNew as reason:
+            log(f"  {name}: nothing new today ({reason})")
+            continue
+        except Exception as error:  # one bad source never stops the others
+            detail = (f"{error.response.status_code} from {error.request.url.host}"
+                      if isinstance(error, httpx.HTTPStatusError) else f"{type(error).__name__}: {error}")
+            log(f"  {name}: not available ({detail}), will retry next run")
+            continue
+        sections[name] = section
+        first = (section.get("items") or [{}])[0]
+        log(f"  {name}: {section.get('title') or first.get('name') or first.get('query') or 'ok'}")
 
     # Pictures served from this site (the site is rebuilt from scratch on each run).
     for record_day, stored in sorted(days.items()):

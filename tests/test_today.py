@@ -1,4 +1,4 @@
-"""The Today tab: seven sources, each allowed to fail alone, the notes, French, and the page."""
+"""The first seven daily finds: seven sources, each allowed to fail alone, the notes, French, and the page."""
 
 import json
 from datetime import datetime, timezone
@@ -13,6 +13,10 @@ from newshacker.summarize import Summarizer
 
 from conftest import FakeClaude
 
+NEW_SOURCE_HOSTS = {"xkcd.com", "www.atlasobscura.com", "rss.marketingtools.apple.com", "openlibrary.org",
+                    "data.assemblee-nationale.fr", "howtheyvote.eu", "gamma-api.polymarket.com", "trends.google.com",
+                    "theconversation.com", "www.theguardian.com", "www.lemonde.fr", "factcheck.afp.com",
+                    "www.politifact.com"}
 DAY = "2026-12-09"
 NOW = datetime(2026, 12, 9, 8, 0, tzinfo=timezone.utc).timestamp()
 
@@ -262,11 +266,13 @@ def test_run_today_fetches_writes_and_translates():
     assert record["fr"]["space.headline"]["fr"].startswith("Un nuage")
     assert "invented" not in record["fr"]
 
-    # The next run fetches nothing again and only asks for the missing French.
+    # The next run fetches none of these seven again (the newer sources aren't served here, so they retry)
+    # and only asks for the missing French.
     again = FakeClaude([{"items": []}])
     calls_before = len(http.calls)
     app.run_today(http, Summarizer(again, Budget(data["spend_usd"])), data, now=NOW)
-    assert len(http.calls) == calls_before
+    old_hosts = {httpx.URL(c).host for c in http.calls[:calls_before]} - NEW_SOURCE_HOSTS
+    assert not {httpx.URL(c).host for c in http.calls[calls_before:]} & old_hosts
     assert len(again.requests) == 1 and "space.headline" not in again.requests[0]["messages"][0]["content"]
 
 
