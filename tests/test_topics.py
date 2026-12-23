@@ -1,4 +1,4 @@
-"""Topic tags: one cheap call per run, and the filter chips on the page."""
+"""Topic tags: one cheap call per run, shown on each story card."""
 
 from newshacker import __main__ as app
 from newshacker import config, render
@@ -44,16 +44,10 @@ def test_refused_call_leaves_stories_untagged():
     assert "topics" not in data["stories"]["1"]
 
 
-def test_chips_and_card_topics_on_the_page():
+def test_topics_show_on_cards_without_a_filter_row():
     data = front(story(1, "A", topics=["ai", "security"]), story(2, "B", topics=["ai"]), story(3, "C"))
     page = render.render(data, now=1_796_800_000)
-    assert 'data-topic="ai" aria-pressed="false">AI <span class="n">2</span>' in page
-    assert 'data-topic="security"' in page and 'data-topic="science"' not in page
-    assert 'data-topics="ai security"' in page and 'data-topics=""' in page
+    assert '<span class="topic">AI</span>' in page and '<span class="topic">Security</span>' in page
+    assert 'class="chips"' not in page and "data-topic" not in page
     french = render.render(data, now=1_796_800_000, lang="fr")
-    assert ">IA <span" in french and ">Sécurité <span" in french and ">Tout</button>" in french
-
-
-def test_no_chips_without_topics():
-    page = render.render(front(story(1, "A")), now=1_796_800_000)
-    assert 'class="chips"' not in page
+    assert '<span class="topic">IA</span>' in french and '<span class="topic">Sécurité</span>' in french

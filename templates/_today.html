@@ -1,5 +1,5 @@
 {# One daily feature (space picture, chart, artwork...). Variable: item (today_view). #}
-<article class="card today-item {{ item.kind }}" id="{{ item.kind }}" data-track="{{ item.track }}" data-topics="">
+<article class="card today-item {{ item.kind }}" id="{{ item.kind }}" data-track="{{ item.track }}">
   <p class="kicker today">{{ item.kicker }}</p>
   <h2><span class="badge new-badge">{{ t.new }}</span>{% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h2>
   {% if item.meta %}<p class="meta">{% for m in item.meta %}{{ m }}{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}

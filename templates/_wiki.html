@@ -1,5 +1,5 @@
 {# One Wikipedia article. Variables: a (wiki_view), rank, wiki_day. #}
-<article class="card wiki" id="w{{ rank }}" data-track="wp-{{ t.lang }}-{{ wiki_day }}-{{ a.key }}" data-topics="">
+<article class="card wiki" id="w{{ rank }}" data-track="wp-{{ t.lang }}-{{ wiki_day }}-{{ a.key }}">
   {% if a.image %}<a href="{{ a.url }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ a.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>{% endif %}
   <p class="kicker wiki">{{ t.wiki_kicker.format(n=rank) }}</p>
   <h2><span class="badge new-badge">{{ t.new }}</span><a href="{{ a.url }}">{{ a.title }}</a></h2>
