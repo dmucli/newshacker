@@ -5,7 +5,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "carnevalem",
-   "comments": 848,
+   "comments": 1229,
    "discussion": {
     "additions": [
      "A commenter who says they have worked in software for 20 years says projects rarely pass through clean design, build, and maintenance stages. In their view, design, development, and upkeep overlap for most of a product's life.",
@@ -72,7 +72,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=50999769",
    "id": 50999769,
-   "score": 573,
+   "score": 853,
    "summary": {
     "article_type": "opinion",
     "headline": "Boris Cherny says AI builds software faster than people can plan it",
@@ -279,58 +279,136 @@
    ],
    "url": "https://github.com/dj-haley/nocklayer"
   },
+  "51010047": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "giuliomagnifico",
+   "comments": 5,
+   "fr": {
+    "summary": {
+     "headline": "Le cerf de Virginie brille sous la lumière ultraviolette, selon une étude",
+     "links": [
+      {
+       "text": "photoluminescence",
+       "title": "Photoluminescence",
+       "url": "https://fr.wikipedia.org/wiki/Photoluminescence"
+      },
+      {
+       "text": "cerf de Virginie",
+       "title": "Cerf de Virginie",
+       "url": "https://fr.wikipedia.org/wiki/Cerf_de_Virginie"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le cerf de Virginie brille sous la lumière ultraviolette, selon une étude de chercheurs de la Warnell School of Forestry and Natural Resources de l'université de Géorgie, publiée dans Scientific Reports.",
+      "L'équipe a examiné 48 cerfs de Géorgie. La queue et les glandes situées entre les doigts et sur les pattes arrière présentaient une photoluminescence, une lumière émise après l'absorption d'une autre lumière, plus forte que le pelage brun. Les zones claires près des yeux brillaient moins, ce qui montre que le pelage blanc ne suffit pas à l'expliquer. Selon les chercheurs, c'est la première étude à mesurer comment une telle lueur varie selon la partie du corps, la saison, l'âge et le sexe chez un mammifère.",
+      "Les cerfs prélevés à l'automne brillaient le plus, ceux de l'hiver le moins. Mâles et femelles brillaient de la même façon, mais les cerfs plus âgés brillaient davantage.",
+      "Les auteurs pensent que cette lueur aide les cerfs à signaler qu'ils sont prêts à se reproduire à l'automne. Ils avancent aussi qu'une queue levée et lumineuse pourrait aider les autres cerfs à suivre une voie de fuite à l'aube et au crépuscule, quand les cerfs sont le plus actifs."
+     ],
+     "problems": [],
+     "source": "9300150035c8",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51010047",
+   "id": 51010047,
+   "image": "https://news.uga.edu/wp-content/uploads/2026/12/12102026_GlowingDeer_Static-1024x683.png",
+   "score": 25,
+   "summary": {
+    "article_type": "news",
+    "headline": "White-tailed deer glow under ultraviolet light, study finds",
+    "links": [
+     {
+      "text": "photoluminescence",
+      "title": "Photoluminescence",
+      "url": "https://en.wikipedia.org/wiki/Photoluminescence"
+     },
+     {
+      "text": "White-tailed deer",
+      "title": "White-tailed deer",
+      "url": "https://en.wikipedia.org/wiki/White-tailed_deer"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "White-tailed deer glow under ultraviolet light, according to a study by researchers at the University of Georgia's Warnell School of Forestry and Natural Resources, published in Scientific Reports.",
+     "The team examined 48 Georgia deer. The tail and glands between the toes and on the hind legs showed photoluminescence, light given off after absorbing other light, more strongly than the brown fur. Pale patches near the eyes did not glow as much, so white fur alone does not explain it. The researchers say it is the first study to measure how such a glow varies by body part, season, age and sex in any mammal.",
+     "Deer sampled in fall glowed brightest and winter deer the dimmest. Males and females glowed alike, but older deer glowed more brightly.",
+     "The authors suspect the glow helps deer signal readiness to breed in fall. They also suggest a raised, glowing tail may help other deer follow an escape route at dawn and dusk, when deer are most active."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797960452,
+   "title": "White-tailed deer glow under UV light, generating photoluminescence",
+   "topics": [
+    "science"
+   ],
+   "url": "https://news.uga.edu/glowing-deer/"
+  },
   "51010247": {
    "article_status": "unavailable",
    "best_rank": 4,
    "by": "rbanffy",
-   "comments": 45,
+   "comments": 179,
    "discussion": {
     "additions": [
-     "A commenter who says they used Palm devices in the 1990s says Windows users then rarely updated software. So the lack of an app store mattered less than it does today.",
-     "A commenter says the first known Palm virus appeared about four years after the platform launched, and its author said releasing it was a mistake and helped build removal tools.",
-     "A commenter says a Palm keyboard accessory called the Stowaway might be adapted with a small controller chip."
+     "A commenter who says they wrote software for Palm OS says the system ran programs directly from read-only memory, which made startup fast. Developers were told to keep most actions within a few seconds.",
+     "A commenter who says they sold a checkers game for the device says Palm apps had a real but small market in the late 1990s. Piracy was common.",
+     "A commenter says the first known Palm virus appeared about four years after the platform launched, and its author said releasing it was a mistake."
     ],
-    "comment_count": 45,
-    "comments_read": 24,
-    "disagreement": "One commenter says the platform failed because it lacked an app store and was slow to reach the internet era, and that the Verizon deal was badly handled. Another says early Palm malware was rare, so the platform was not a nest of viruses.",
+    "comment_count": 179,
+    "comments_read": 104,
+    "disagreement": "Several commenters argue the Palm lacked security and internet access, so an app store would have been risky. Others say the Palm's limits meant it was never a real rival to today's phones.",
     "links": [
      {
-      "label": "Seattle Times article on the first Palm Pilot virus, from 2000",
+      "label": "Seattle Times report on the first Palm virus, 2000",
       "url": "https://archive.seattletimes.com/archive/20000830/4039744/first-palm-pilot-virus-is-identified"
      },
      {
-      "label": "Wikipedia list of known Palm OS viruses",
-      "url": "https://en.wikipedia.org/wiki/List_of_Palm_OS_viruses"
+      "label": "Accurate Palm OS emulator that runs in a browser",
+      "url": "https://cloudpilot-emu.github.io/"
+     },
+     {
+      "label": "PumpkinOS, an open-source Palm-like system",
+      "url": "https://github.com/migueletto/PumpkinOS"
      }
     ],
-    "main_view": "Most commenters remember the Palm as a fond, simple device that ran apps without internet access. Many praise the way users shared software by infrared beam and read offline news through AvantGo.",
+    "main_view": "Most commenters remember Palm devices fondly for speed and simplicity. Many say apps opened instantly because they ran straight from storage rather than loading into memory.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "fr": {
     "discussion": {
      "additions": [
-      "Un commentateur, qui dit avoir utilisé des appareils Palm dans les années 1990, affirme que les utilisateurs de Windows mettaient alors rarement leurs logiciels à jour. L'absence de boutique d'applications comptait donc moins qu'aujourd'hui.",
-      "Selon un commentateur, le premier virus connu sur Palm est apparu environ quatre ans après le lancement de la plateforme. Son auteur a reconnu que le diffuser était une erreur et a aidé à concevoir des outils pour le supprimer.",
-      "Un commentateur estime qu'un clavier d'appoint pour Palm, le Stowaway, pourrait être adapté à l'aide d'une petite puce de contrôle."
+      "Un commentateur, qui dit avoir écrit des logiciels pour Palm OS, explique que le système exécutait les programmes directement depuis la mémoire morte, ce qui accélérait le démarrage. Les développeurs avaient pour consigne de limiter la plupart des actions à quelques secondes.",
+      "Un commentateur, qui dit avoir vendu un jeu de dames pour l'appareil, affirme que les applications Palm avaient un marché réel mais restreint à la fin des années 1990. Le piratage était courant.",
+      "Un commentateur indique que le premier virus connu sur Palm est apparu environ quatre ans après le lancement de la plateforme. Selon lui, son auteur a reconnu que le diffuser était une erreur."
      ],
-     "disagreement": "Selon un commentateur, la plateforme a échoué faute de boutique d'applications et parce qu'elle a tardé à entrer dans l'ère d'internet. Il juge aussi que l'accord avec Verizon a été mal géré. Un autre affirme que les logiciels malveillants visant les premiers Palm étaient rares, et que la plateforme n'était donc pas un nid à virus.",
+     "disagreement": "Plusieurs commentateurs estiment que le Palm manquait de sécurité et d'accès à Internet, ce qui aurait rendu une boutique d'applications risquée. D'autres jugent que ses limites l'ont empêché d'être un vrai rival des téléphones actuels.",
      "links": [
       {
-       "label": "Article du Seattle Times sur le premier virus du Palm Pilot, publié en 2000",
+       "label": "Article du Seattle Times sur le premier virus Palm, 2000",
        "url": "https://archive.seattletimes.com/archive/20000830/4039744/first-palm-pilot-virus-is-identified"
       },
       {
-       "label": "Liste Wikipédia des virus connus sur Palm OS",
-       "url": "https://en.wikipedia.org/wiki/List_of_Palm_OS_viruses"
+       "label": "Émulateur fidèle de Palm OS fonctionnant dans un navigateur",
+       "url": "https://cloudpilot-emu.github.io/"
+      },
+      {
+       "label": "PumpkinOS, un système libre inspiré de Palm",
+       "url": "https://github.com/migueletto/PumpkinOS"
       }
      ],
-     "main_view": "La plupart des commentateurs gardent un souvenir attendri du Palm, un appareil simple qui faisait tourner des applications sans accès à internet. Beaucoup saluent le partage de logiciels par infrarouge et la lecture d'actualités hors ligne grâce à AvantGo.",
+     "main_view": "La plupart des commentateurs gardent un bon souvenir des appareils Palm, pour leur rapidité et leur simplicité. Beaucoup disent que les applications s'ouvraient instantanément, car elles tournaient directement depuis le stockage au lieu d'être chargées en mémoire.",
      "model": "claude-opus-5-5",
      "problems": [],
-     "source": "9e9f3efca76a",
+     "source": "c9ed07ec7f04",
      "unchecked": false
     },
     "summary": {
@@ -356,7 +434,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51010247",
    "id": 51010247,
-   "score": 80,
+   "score": 272,
    "summary": {
     "article_type": "other",
     "headline": "PalmPilot thrived for 12 years without an official app store",
@@ -456,17 +534,362 @@
    ],
    "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html"
   },
+  "51011477": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "maxall4",
+   "comments": 33,
+   "discussion": {
+    "additions": [
+     "A commenter points out the post says the API will open to everyone in the coming months, which suggests no open weights are available now.",
+     "One commenter says the model appears to be mostly based on an existing product called gpt-live, which would make it closed."
+    ],
+    "comment_count": 33,
+    "comments_read": 21,
+    "disagreement": "One commenter questions how the company makes money and how open models help that business. Another replies that it has raised $7 billion, so money is not a concern yet.",
+    "links": [
+     {
+      "label": "AmphionLive, an open project for full-duplex voice interaction, which lets a voice model talk and listen at the same time",
+      "url": "https://github.com/AmphionTeam/AmphionLive"
+     },
+     {
+      "label": "Research paper describing AmphionLive",
+      "url": "https://arxiv.org/html/2612.13684"
+     },
+     {
+      "label": "Project a commenter links as a step toward running a similar system locally",
+      "url": "https://github.com/Pranjal2041/flashcua"
+     }
+    ],
+    "main_view": "Most commenters say the announcement is only a first step, with no open model released yet. Several note the interaction demo needs an account and is limited to the United States.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur souligne que, selon le billet, l'API sera ouverte à tous dans les prochains mois, ce qui laisse penser qu'aucun poids ouvert n'est disponible pour l'instant.",
+      "Un commentateur affirme que le modèle semble surtout reposer sur un produit existant, gpt-live, ce qui en ferait un modèle fermé."
+     ],
+     "disagreement": "Un commentateur s'interroge sur la manière dont l'entreprise gagne de l'argent et sur l'intérêt des modèles ouverts pour son activité. Un autre lui répond qu'elle a levé 7 milliards de dollars et que l'argent n'est donc pas encore un souci.",
+     "links": [
+      {
+       "label": "AmphionLive, projet ouvert d'interaction vocale en duplex intégral, qui permet à un modèle vocal de parler et d'écouter en même temps",
+       "url": "https://github.com/AmphionTeam/AmphionLive"
+      },
+      {
+       "label": "Article de recherche présentant AmphionLive",
+       "url": "https://arxiv.org/html/2612.13684"
+      },
+      {
+       "label": "Projet cité par un commentateur comme une étape vers l'exécution locale d'un système similaire",
+       "url": "https://github.com/Pranjal2041/flashcua"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que l'annonce n'est qu'une première étape, aucun modèle ouvert n'ayant encore été publié. Plusieurs notent que la démonstration d'interaction exige un compte et reste limitée aux États-Unis.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "2b87924dc4c5",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Thinking Machines ouvre un test public de son modèle en temps réel Inkling Interaction",
+     "links": [
+      {
+       "text": "paramètres",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "MCP",
+       "title": "Model Context Protocol",
+       "url": "https://fr.wikipedia.org/wiki/Model_Context_Protocol"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Thinking Machines a publié Inkling Interaction, un modèle d'intelligence artificielle qui écoute, regarde et parle en temps réel, sous la forme d'un espace d'essai gratuit pour les adultes aux États-Unis. Les développeurs peuvent s'inscrire sur une liste d'attente pour une API, aujourd'hui réservée à un petit groupe de partenaires.",
+      "Selon l'entreprise, le modèle suit ce que les utilisateurs disent, montrent et font, et décide quand parler ou se taire. Il peut lancer des tâches séparées, comme une recherche ou la création d'une page web, pendant que la conversation se poursuit. Il peut aussi piloter des appareils grâce à MCP, une norme qui relie les modèles d'IA à des outils extérieurs.",
+      "Le modèle compte environ 410 milliards de paramètres, les valeurs qu'un modèle apprend pendant son entraînement, dont environ 11,6 milliards actifs en même temps. L'entreprise affirme qu'il devance des modèles de Google, d'OpenAI et de xAI sur plusieurs tests de référence en parole et en vidéo. Il commence à répondre en une demi-seconde environ, selon elle.",
+      "L'entreprise reconnaît des limites, dont des erreurs sur de longues suites de tâches et des textes mal lus. Les utilisateurs de l'espace d'essai ont droit à 15 sessions par jour au maximum, de six minutes chacune."
+     ],
+     "problems": [],
+     "source": "11436715056f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51011477",
+   "id": 51011477,
+   "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+   "score": 179,
+   "summary": {
+    "article_type": "release",
+    "headline": "Thinking Machines opens public test of its real-time Inkling Interaction model",
+    "links": [
+     {
+      "text": "parameters",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "MCP",
+      "title": "Model Context Protocol",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Thinking Machines has released Inkling Interaction, an AI model that listens, watches and speaks in real time, as a free playground for adults in the United States. Developers can join a waitlist for an API, now limited to a small group of partners.",
+     "The company says the model follows what users say, show and do, and decides when to speak or stay quiet. It can split off separate tasks, such as searching or building a web page, while the conversation continues. It can also control devices through MCP, a standard for connecting AI models to outside tools.",
+     "The model has about 410 billion parameters, the numbers a model learns during training, with about 11.6 billion active at once. The company says it leads several speech and video benchmarks against Google, OpenAI and xAI models and starts answering in about half a second.",
+     "The company lists limitations, including errors on long chains of tasks and misread text. Playground users get up to 15 sessions a day of six minutes each."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797966236,
+   "title": "New Inkling Interaction Model",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+  },
+  "51014394": {
+   "article_status": "full",
+   "best_rank": 24,
+   "by": "goshtasb",
+   "comments": 32,
+   "discussion": {
+    "additions": [
+     "A commenter says Rust's algebraic_add and algebraic_mul operations let the compiler reorder math and produce similar fast code without the hand-written trick, though those results can be less accurate.",
+     "A commenter warns that accumulating in single precision (f32) can lose accuracy, and suggests using double precision (f64) for the running sum.",
+     "A commenter who says they have used the trick to speed up several other array reductions, such as sum and max, shares their code."
+    ],
+    "comment_count": 32,
+    "comments_read": 23,
+    "disagreement": "One commenter says the article's claim that dot products are a good starting point for matrix multiplication is wrong. They argue that dot products are slow for matrix work and that other operations should be used instead.",
+    "links": [
+     {
+      "label": "2000-era blog post on faster vector math using C++ templates",
+      "url": "https://www.flipcode.com/archives/Faster_Vector_Math_Using_Templates.shtml"
+     },
+     {
+      "label": "Commenter's C code applying the trick to several reduction operations",
+      "url": "https://codeberg.org/veqq/varray/src/commit/a23c4fa2c155ac86864bd8b6e1f27a0a2d8aef60/varray.c#L1207"
+     },
+     {
+      "label": "Commenter's project using the trick in a query-like syntax for Janet",
+      "url": "https://codeberg.org/veqq/declarative-dsls"
+     }
+    ],
+    "main_view": "Most commenters agree the article's trick of splitting a dot product into several parallel partial sums speeds up the work. Several point out that compilers will not do this on their own because strict floating-point rules forbid reordering the additions.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur indique que les opérations algebraic_add et algebraic_mul de Rust permettent au compilateur de réordonner les calculs. Elles produisent un code rapide comparable sans l'astuce écrite à la main, mais les résultats peuvent être moins précis.",
+      "Un commentateur prévient qu'accumuler en simple précision (f32) peut faire perdre de la précision. Il conseille d'utiliser la double précision (f64) pour la somme courante.",
+      "Un commentateur, qui dit avoir utilisé l'astuce pour accélérer plusieurs autres réductions de tableaux, comme la somme et le maximum, partage son code."
+     ],
+     "disagreement": "Un commentateur juge erronée l'affirmation de l'article selon laquelle le produit scalaire est un bon point de départ pour la multiplication de matrices. Selon lui, le produit scalaire est lent pour le calcul matriciel et il faut lui préférer d'autres opérations.",
+     "links": [
+      {
+       "label": "Billet de blog des années 2000 sur l'accélération du calcul vectoriel avec les templates C++",
+       "url": "https://www.flipcode.com/archives/Faster_Vector_Math_Using_Templates.shtml"
+      },
+      {
+       "label": "Code C d'un commentateur appliquant l'astuce à plusieurs opérations de réduction",
+       "url": "https://codeberg.org/veqq/varray/src/commit/a23c4fa2c155ac86864bd8b6e1f27a0a2d8aef60/varray.c#L1207"
+      },
+      {
+       "label": "Projet d'un commentateur utilisant l'astuce dans une syntaxe proche des requêtes pour Janet",
+       "url": "https://codeberg.org/veqq/declarative-dsls"
+      }
+     ],
+     "main_view": "La plupart des commentateurs reconnaissent que l'astuce décrite dans l'article accélère le calcul. Elle consiste à découper un produit scalaire en plusieurs sommes partielles menées en parallèle. Plusieurs soulignent que les compilateurs ne le font pas d'eux-mêmes, car les règles strictes du calcul en virgule flottante interdisent de réordonner les additions.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "818411f09b1c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Réécrire un produit scalaire en Rust le rend près de 12 fois plus rapide",
+     "links": [
+      {
+       "text": "Rust, un langage de programmation conçu pour éviter les erreurs de mémoire",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "arithmétique à virgule flottante",
+       "title": "Virgule flottante",
+       "url": "https://fr.wikipedia.org/wiki/Virgule_flottante"
+      },
+      {
+       "text": "LLVM",
+       "title": "LLVM",
+       "url": "https://fr.wikipedia.org/wiki/LLVM"
+      },
+      {
+       "text": "instructions SIMD",
+       "title": "Single instruction multiple data",
+       "url": "https://fr.wikipedia.org/wiki/Single_instruction_multiple_data"
+      },
+      {
+       "text": "produit scalaire",
+       "title": "Produit scalaire",
+       "url": "https://fr.wikipedia.org/wiki/Produit_scalaire"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le programmeur Federico Magnani montre qu'une version volontairement « laide » d'un produit scalaire tourne 11,7 fois plus vite que la version simple. Il a écrit les deux en Rust, un langage de programmation conçu pour éviter les erreurs de mémoire.",
+      "Un produit scalaire multiplie deux listes de nombres paire par paire, puis additionne les résultats. Il est à la base de la multiplication de matrices, moteur de la plupart des systèmes d'apprentissage automatique. Sur un Apple M4 Pro, avec des listes de 5 120 nombres, le code simple atteignait 4,2 milliards d'opérations par seconde. Le code réécrit est monté à 49,7 milliards.",
+      "La version simple ajoute chaque produit à un seul total cumulé, dans un ordre strict. L'arithmétique à virgule flottante, la façon dont les ordinateurs stockent les nombres décimaux, arrondit après chaque étape. LLVM, la partie du compilateur qui produit le code machine, ne peut donc pas réordonner ces additions. Chacune attend la précédente.",
+      "La réécriture tient 16 totaux cumulés distincts. Le compilateur peut ainsi utiliser des instructions SIMD, qui traitent plusieurs nombres à la fois, et le processeur peut exécuter en parallèle des additions indépendantes. Au-delà de 16 à 32 totaux, les gains cessent car la vitesse de la mémoire devient la limite, selon les mesures de l'auteur."
+     ],
+     "problems": [
+      "Summary has 217 words (max 215). Cut background first."
+     ],
+     "source": "6431ff6c97d6",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51014394",
+   "id": 51014394,
+   "image": "https://fedemagnani.github.io/assets/images/ugly-but-fast-dot-product-roofline.png",
+   "score": 109,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Rewriting a dot product in Rust makes it nearly 12 times faster",
+    "links": [
+     {
+      "text": "Rust, a programming language designed to prevent memory bugs",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "floating-point arithmetic",
+      "title": "Floating-point arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Floating-point_arithmetic"
+     },
+     {
+      "text": "LLVM",
+      "title": "LLVM",
+      "url": "https://en.wikipedia.org/wiki/LLVM"
+     },
+     {
+      "text": "SIMD instructions",
+      "title": "Single instruction, multiple data",
+      "url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data"
+     },
+     {
+      "text": "dot product",
+      "title": "Dot product",
+      "url": "https://en.wikipedia.org/wiki/Dot_product"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, programmer Federico Magnani shows that a deliberately \"ugly\" version of a dot product runs 11.7 times faster than the simple version. He wrote both in Rust, a programming language designed to prevent memory bugs.",
+     "A dot product multiplies two lists of numbers pair by pair and adds up the results. It underlies matrix multiplication, which drives most machine learning. On an Apple M4 Pro with lists of 5,120 numbers, the simple code ran at 4.2 billion operations per second. The rewritten code reached 49.7 billion.",
+     "The simple version adds every product to one running total, in strict order. Because floating-point arithmetic, the way computers store decimal numbers, rounds after each step, LLVM, the compiler backend, may not reorder those additions. Each addition must wait for the one before.",
+     "The rewrite keeps 16 separate running totals. This lets the compiler use SIMD instructions, which process several numbers at once, and lets the processor run independent additions in parallel. Gains stop beyond 16 to 32 totals, the author's measurements show, as memory speed becomes the limit."
+    ],
+    "problems": [
+     "Summary has 182 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1797976663,
+   "title": "Ugly (but fast) dot product",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html"
+  },
+  "51015581": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "benbreen",
+   "comments": 6,
+   "fr": {
+    "summary": {
+     "headline": "Une transcription automatique mène un historien à un procès de 1593 citant Shakespeare",
+     "links": [
+      {
+       "text": "Lord Chamberlain's Men",
+       "title": "Lord Chamberlain's Men",
+       "url": "https://fr.wikipedia.org/wiki/Lord_Chamberlain's_Men"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un procès pour dette datant de 1593 et citant William Shakespeare et son collègue comédien Richard Burbage a été mis au jour, selon la Folger Shakespeare Library. Il a été retrouvé grâce à Glyph Machina, un outil gratuit qui transcrit automatiquement d'anciens registres judiciaires anglais.",
+      "Benjamin Breen, professeur d'histoire à l'université de Californie à Santa Cruz, a trouvé le document en cherchant des centaines de graphies du nom de Shakespeare. La transcription de l'outil était truffée d'erreurs. Elle lisait le nom « Thakespere » et « Sakespere », mais elle l'a conduit au bon document. Des experts, dont Alan H. Nelson, de l'université de Californie à Berkeley, ont confirmé la découverte.",
+      "Ce procès est antérieur de plus d'un an au plus ancien lien connu entre Shakespeare et Burbage. Il cite cinq autres personnes liées aux Lord Chamberlain's Men, la troupe de théâtre fondée en 1594. Chacune devait 40 livres, alors que la peste avait fermé les théâtres de Londres.",
+      "Glyph Machina couvre près de 11 millions d'images de rouleaux judiciaires rédigés en latin juridique abrégé. La Folger a ajouté le document à son site Shakespeare Documented."
+     ],
+     "problems": [],
+     "source": "4af272be2442",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51015581",
+   "id": 51015581,
+   "image": "https://images.folger.edu/uploads/2026/12/PagePortrait1593Lawsuit_sm.jpg?fit=1024%2C1024",
+   "score": 15,
+   "summary": {
+    "article_type": "other",
+    "headline": "Machine transcription leads historian to 1593 lawsuit naming Shakespeare",
+    "links": [
+     {
+      "text": "Lord Chamberlain's Men",
+      "title": "Lord Chamberlain's Men",
+      "url": "https://en.wikipedia.org/wiki/Lord_Chamberlain's_Men"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A 1593 debt lawsuit naming William Shakespeare and fellow actor Richard Burbage has come to light, according to the Folger Shakespeare Library. It was found using Glyph Machina, a free tool that machine-transcribes old English court records.",
+     "Benjamin Breen, a history professor at the University of California, Santa Cruz, found the record by searching hundreds of spellings of Shakespeare's name. The tool's transcription was full of errors, reading the name as \"Thakespere\" and \"Sakespere\", but it pointed him to the right document. Experts including Alan H. Nelson of UC Berkeley confirmed the find.",
+     "The suit predates the earliest known link between Shakespeare and Burbage by more than a year. It names five others tied to the Lord Chamberlain's Men, the acting company formed in 1594. Each owed £40, while plague had closed London's theaters.",
+     "Glyph Machina covers nearly 11 million images of court rolls written in abbreviated legal Latin. The Folger has added the record to its Shakespeare Documented website."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1797981561,
+   "title": "Anatomy of a Shakespeare Discovery",
+   "topics": [
+    "culture",
+    "programming"
+   ],
+   "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/"
+  },
   "51016384": {
    "article_status": "full",
    "best_rank": 9,
    "by": "paulirish",
-   "comments": 2,
+   "comments": 11,
    "fr": {},
    "hn_url": "https://news.ycombinator.com/item?id=51016384",
    "id": 51016384,
    "image": "https://paulirish.github.io/chromatype/og-image.png?v=2",
    "no_summary_reason": "No summary (Page had no usable article text)",
-   "score": 16,
+   "score": 108,
    "time": 1797985544,
    "title": "ChromaType: Syntax Highlighting Baked into the Font",
    "topics": [
@@ -553,6 +976,24 @@
     "hardware"
    ],
    "url": "https://www.oled-info.com/oled-inkjet-printing"
+  },
+  "51016958": {
+   "article_status": "unavailable",
+   "best_rank": 11,
+   "by": "LorenDB",
+   "comments": 11,
+   "fr": {},
+   "hn_url": "https://news.ycombinator.com/item?id=51016958",
+   "id": 51016958,
+   "image": "https://clementrog.com/og/font-home.jpg",
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 73,
+   "time": 1797989121,
+   "title": "Community Sans: an average of crowdsourced handwriting",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://communitysans.com/"
   },
   "51019176": {
    "article_status": "full",
@@ -668,7 +1109,7 @@
    "article_status": "full",
    "best_rank": 13,
    "by": "solaarphunk",
-   "comments": 128,
+   "comments": 148,
    "discussion": {
     "additions": [
      "A commenter says they used an AI coding tool to tune the original CUDA code and gained about 30 percent speed on the same benchmark, closing the gap.",
@@ -764,7 +1205,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51025260",
    "id": 51025260,
-   "score": 330,
+   "score": 410,
    "summary": {
     "article_type": "release",
     "headline": "VectorWare says ordinary Rust code beats hand-tuned CUDA on Nvidia GPUs",
@@ -813,7 +1254,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "samwho",
-   "comments": 140,
+   "comments": 162,
    "discussion": {
     "additions": [
      "A commenter explains that the tool does not run real commands. It fakes newlines with a space and backslash, and everything happens in a made-up in-memory file system.",
@@ -909,7 +1350,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51025885",
    "id": 51025885,
-   "score": 1007,
+   "score": 1265,
    "summary": {
     "article_type": "release",
     "headline": "Shellvetica packs a Unix-like operating system inside a font file",
@@ -958,7 +1399,7 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "hubraumhugo",
-   "comments": 184,
+   "comments": 229,
    "discussion": {
     "additions": [
      "A commenter who says they have run open models locally since 2023 says they match cloud models for most real work, though cloud models are still ahead.",
@@ -1035,7 +1476,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51026332",
    "id": 51026332,
    "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
-   "score": 394,
+   "score": 481,
    "summary": {
     "article_type": "other",
     "headline": "Developer tracks Hacker News sentiment toward AI companies and their models",
@@ -2018,7 +2459,7 @@
    "article_status": "unavailable",
    "best_rank": 8,
    "by": "pavel_lishin",
-   "comments": 97,
+   "comments": 146,
    "discussion": {
     "additions": [
      "One commenter says the rule actually tightens the law in some ways, because prescribers were not required to see patients in person at all after COVID. Another says the rule does not change the 30-day limit on prescriptions without refills.",
@@ -2094,7 +2535,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51029028",
    "id": 51029028,
-   "score": 171,
+   "score": 259,
    "summary": {
     "article_type": "news",
     "headline": "DEA makes telehealth prescribing of controlled drugs permanent",
@@ -2606,7 +3047,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "gmays",
-   "comments": 76,
+   "comments": 171,
    "discussion": {
     "additions": [
      "A commenter who says they use Claude daily reports that Opus once added thousands of lines of fallback code for an S3 storage outage. They say the code did not reduce memory use. They now tell models to simply fail in such cases.",
@@ -2683,7 +3124,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51030851",
    "id": 51030851,
    "image": "https://devin.ai/images/blog/neon-vs-opus/cover.jpg",
-   "score": 222,
+   "score": 480,
    "summary": {
     "article_type": "other",
     "headline": "Devin's makers say Gemini 4 Neon frustrates users less than Opus",
@@ -2723,7 +3164,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "seizethecheese",
-   "comments": 196,
+   "comments": 279,
    "discussion": {
     "additions": [
      "The article's author reports that a rubric scoring single responses found almost no condescension, while a head-to-head comparison showed a gap. Commenters say these two measures differ.",
@@ -2809,7 +3250,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51030873",
    "id": 51030873,
-   "score": 358,
+   "score": 613,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger's ranking finds Opus 5.6 the most condescending AI model",
@@ -3196,6 +3637,1792 @@
     "programming"
    ],
    "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+  },
+  "51033885": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "thrtythreeforty",
+   "comments": 295,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested it on an M5 MacBook Pro reports about 50 tokens per second without the speed-up feature, and up to about 100 with it.",
+     "The base model, Inkling 2 Mini, is a mixture-of-experts design, meaning only part of its parameters work on each token. One commenter corrects another's description of it as a dense model.",
+     "Several commenters say the license allows free use for research and small companies, but larger companies must pay. Commenters disagree on whether that counts as open source."
+    ],
+    "comment_count": 295,
+    "comments_read": 112,
+    "disagreement": "Several commenters argue the model looped, lost quality on coding tasks, and compares poorly with newer models like Qwen 3.5 and Mistral 5. One commenter says the benchmarks were chosen to flatter it.",
+    "links": [
+     {
+      "label": "Model card for Inkling 2 Mini, the base model",
+      "url": "https://thinkingmachines.ai/model-card/inkling-2-mini/"
+     },
+     {
+      "label": "Taalas product page on chips built for language models",
+      "url": "https://taalas.com/products/"
+     },
+     {
+      "label": "Unsloth blog on quantized model files for Mac",
+      "url": "https://unsloth.ai/blog"
+     }
+    ],
+    "main_view": "Most commenters doubt the headline claims. They say the model is a heavily compressed version of Inkling 2 Mini, that its \"frontier\" label is misleading, and that it is only fast on certain hardware.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit l'avoir testé sur un MacBook Pro M5 fait état d'environ 50 tokens par seconde sans la fonction d'accélération, et jusqu'à environ 100 avec.",
+      "Le modèle de base, Inkling 2 Mini, repose sur une architecture « mixture of experts », dans laquelle seule une partie des paramètres traite chaque token. Un commentateur corrige un autre qui le décrivait comme un modèle dense.",
+      "Selon plusieurs commentateurs, la licence autorise un usage gratuit pour la recherche et les petites entreprises, mais les grandes entreprises doivent payer. Les commentateurs ne s'accordent pas sur la question de savoir si cela relève du logiciel libre."
+     ],
+     "disagreement": "Plusieurs commentateurs affirment que le modèle tournait en boucle, perdait en qualité sur les tâches de programmation et soutenait mal la comparaison avec des modèles plus récents comme Qwen 3.5 et Mistral 5. Un commentateur estime que les tests de performance ont été choisis pour le flatter.",
+     "links": [
+      {
+       "label": "Fiche technique d'Inkling 2 Mini, le modèle de base",
+       "url": "https://thinkingmachines.ai/model-card/inkling-2-mini/"
+      },
+      {
+       "label": "Page produit de Taalas sur des puces conçues pour les modèles de langage",
+       "url": "https://taalas.com/products/"
+      },
+      {
+       "label": "Blog d'Unsloth sur les fichiers de modèles quantifiés pour Mac",
+       "url": "https://unsloth.ai/blog"
+      }
+     ],
+     "main_view": "La plupart des commentateurs mettent en doute les annonces principales. Selon eux, le modèle est une version fortement compressée d'Inkling 2 Mini. Ils jugent trompeuse l'étiquette « frontier », qui le présente comme un modèle parmi les plus avancés, et disent qu'il n'est rapide que sur certains matériels.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "9f99f6f76b3f",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Fermion Research publie un modèle de raisonnement de 26 milliards de paramètres",
+     "links": [
+      {
+       "text": "quantification",
+       "title": "Quantification (signal)",
+       "url": "https://fr.wikipedia.org/wiki/Quantification_(signal)"
+      },
+      {
+       "text": "décodage spéculatif",
+       "title": "Speculative decoding",
+       "url": "https://en.wikipedia.org/wiki/Speculative_decoding"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Fermion Research a publié Neutrino-2, un modèle d'IA de raisonnement doté de 26,4 milliards de paramètres qui tient dans un fichier de 4,8 Go, selon l'entreprise. C'est environ 11 fois moins que les poids d'origine, codés sur 16 bits.",
+      "Neutrino-2 est une version compressée d'Inkling-2-Mini, de Thinking Machines Lab. Il recourt à la quantification, qui stocke chaque nombre sur moins de bits, avec moins de 2 bits par poids. Selon l'entreprise, il conserve 98,8 % de la précision moyenne du modèle d'origine sur neuf tests de référence. Ceux-ci portent sur les mathématiques, la programmation, l'usage d'outils et plusieurs langues. Il a traité 11 689 requêtes de test sans boucles de répétition, affirme l'entreprise.",
+      "Sur un MacBook Air Apple M5 de 16 Go, sans ventilateur, Fermion annonce jusqu'à 102,1 tokens par seconde. Le modèle utilise le décodage spéculatif : un petit modèle auxiliaire devine les mots suivants, ensuite vérifiés. Une nouvelle méthode de compression de la mémoire, Fermion-KV, fait tenir un contexte de 131 072 tokens dans 6,3 Go de RAM.",
+      "Les poids sont gratuits pour la recherche, l'usage personnel et les petites entreprises. Les grandes entreprises doivent acheter une licence commerciale. Un outil d'agent, Collider, est un logiciel libre sous licence Apache-2.0."
+     ],
+     "problems": [],
+     "source": "7611cb98e0a0",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51033885",
+   "id": 51033885,
+   "image": "https://www.fermionresearch.com/images/og/neutrino-2-1200x630.jpg",
+   "score": 630,
+   "summary": {
+    "article_type": "release",
+    "headline": "Fermion Research releases a 26-billion-parameter reasoning model in 4.8 GB",
+    "links": [
+     {
+      "text": "quantization",
+      "title": "Quantization (signal processing)",
+      "url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"
+     },
+     {
+      "text": "speculative decoding",
+      "title": "Speculative decoding",
+      "url": "https://en.wikipedia.org/wiki/Speculative_decoding"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Fermion Research has released Neutrino-2, an AI reasoning model with 26.4 billion parameters that fits in a 4.8 GB file, the company says. That is about 11 times smaller than the model's original 16-bit weights.",
+     "Neutrino-2 is a compressed version of Inkling-2-Mini by Thinking Machines Lab. It uses quantization, storing each number in fewer bits, at under 2 bits per weight. According to the company, it keeps 98.8% of the original model's average accuracy across nine benchmarks covering math, coding, tool use and several languages. It ran 11,689 test prompts without getting stuck in repetition loops, the company says.",
+     "On a fanless 16 GB Apple M5 MacBook Air, Fermion reports speeds of up to 102.1 tokens per second. It uses speculative decoding, where a small helper model guesses upcoming words for checking. A new memory-compression method, Fermion-KV, fits a 131,072-token context in 6.3 GB of RAM.",
+     "The weights are free for research, personal use and small companies. Larger firms need a commercial license. An agent tool, Collider, is open source under Apache-2.0."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798092118,
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.fermionresearch.com/research/neutrino-2/"
+  },
+  "51034426": {
+   "article_status": "unavailable",
+   "best_rank": 25,
+   "by": "400thecat",
+   "comments": 41,
+   "discussion": {
+    "additions": [
+     "A commenter who says they analyzed trial data describes receiving files in mixed formats and units, with frequent typos in dose and biomarker units.",
+     "A commenter says the 2006 TGN1412 trial in the UK left volunteers severely harmed, and that Derek Lowe covered that incident too.",
+     "A commenter who says they worked in fraud detection says Florida and New Jersey were among the worst states for fraud."
+    ],
+    "comment_count": 41,
+    "comments_read": 33,
+    "disagreement": "One commenter says the lawsuit's criminal complaint is only one side's account, and that the placebo group's improvement raises doubts about the research organization. Another notes a dismissal with prejudice may just mean a settlement was reached.",
+    "links": [
+     {
+      "label": "Derek Lowe blog post on the TGN1412 trial",
+      "url": "https://www.science.org/content/blog-post/no-immunity-immunity"
+     },
+     {
+      "label": "Derek Lowe blog post on TGN1412 warnings",
+      "url": "https://www.science.org/content/blog-post/tng1412-there-warning"
+     },
+     {
+      "label": "Search results on the Poison Squad, early US food safety tests",
+      "url": "https://www.google.com/search?q=the+poison+squad"
+     }
+    ],
+    "main_view": "Most commenters say the story shows that clinical trials can be wrecked by fraud and sloppy data, and that bad drugs are only part of the problem. Several point to South Florida clinics that enrolled people in multiple trials at once.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit avoir analysé des données d'essais raconte avoir reçu des fichiers aux formats et aux unités disparates, avec de fréquentes fautes de frappe dans les unités de dose et de biomarqueurs.",
+      "Selon un commentateur, l'essai TGN1412 mené en 2006 au Royaume-Uni a gravement blessé des volontaires. Derek Lowe avait aussi écrit sur cet incident, ajoute-t-il.",
+      "Un commentateur qui dit avoir travaillé dans la détection des fraudes affirme que la Floride et le New Jersey figuraient parmi les États les plus touchés par la fraude."
+     ],
+     "disagreement": "Un commentateur estime que la plainte au pénal citée dans la procédure ne donne que la version d'une des parties. Selon lui, l'amélioration observée dans le groupe placebo jette le doute sur l'organisme de recherche. Un autre fait remarquer qu'un classement définitif de l'affaire peut simplement signifier qu'un accord a été conclu.",
+     "links": [
+      {
+       "label": "Article du blog de Derek Lowe sur l'essai TGN1412",
+       "url": "https://www.science.org/content/blog-post/no-immunity-immunity"
+      },
+      {
+       "label": "Article du blog de Derek Lowe sur les mises en garde concernant TGN1412",
+       "url": "https://www.science.org/content/blog-post/tng1412-there-warning"
+      },
+      {
+       "label": "Résultats de recherche sur la Poison Squad, premiers tests de sécurité alimentaire aux États-Unis",
+       "url": "https://www.google.com/search?q=the+poison+squad"
+      }
+     ],
+     "main_view": "Selon la plupart des commentateurs, cette affaire montre que la fraude et des données mal tenues peuvent ruiner un essai clinique. Les mauvais médicaments ne seraient qu'une partie du problème. Plusieurs citent des cliniques du sud de la Floride qui inscrivaient des patients à plusieurs essais à la fois.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "21dd68dc2f53",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Derek Lowe met en doute un essai sur Alzheimer dans des cliniques de Miami",
+     "links": [
+      {
+       "text": "PPAR gamma",
+       "title": "Récepteur gamma activé par les proliférateurs de peroxysomes",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9cepteur_gamma_activ%C3%A9_par_les_prolif%C3%A9rateurs_de_peroxysomes"
+      },
+      {
+       "text": "CRO",
+       "title": "Société de recherche contractuelle",
+       "url": "https://fr.wikipedia.org/wiki/Soci%C3%A9t%C3%A9_de_recherche_contractuelle"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog publié par Science, le chimiste Derek Lowe revient sur un essai clinique du T3D-959. Ce candidat médicament contre la maladie d'Alzheimer, développé par l'entreprise T3D, avait donné des premiers résultats encourageants.",
+      "T3D part de l'idée qu'Alzheimer est en partie un trouble de la gestion du glucose par le cerveau, parfois appelé « diabète de type III ». Son médicament se lie aux récepteurs PPAR gamma et delta, des protéines qui contrôlent l'usage du sucre et des graisses par les cellules. Il avait d'abord été conçu pour un autre usage.",
+      "Derek Lowe cite une enquête de la rédaction de Science. Selon celle-ci, plusieurs cliniques de l'essai avaient déjà mal géré des données d'essais pour d'autres entreprises et d'autres médicaments. Une CRO sérieuse, société chargée de conduire les essais, aurait dû les écarter, écrit-il.",
+      "Selon Derek Lowe, nombre de ces centres de la région de Miami semblent recruter des « patients professionnels ». Ces personnes participent au plus grand nombre d'essais possible pour toucher des indemnités, et peuvent tout simplement jeter les comprimés, dit-il."
+     ],
+     "problems": [],
+     "source": "c8a8a9872db5",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51034426",
+   "id": 51034426,
+   "score": 105,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Derek Lowe questions Alzheimer's trial run at troubled Miami clinics",
+    "links": [
+     {
+      "text": "PPAR gamma",
+      "title": "Peroxisome proliferator-activated receptor gamma",
+      "url": "https://en.wikipedia.org/wiki/Peroxisome_proliferator-activated_receptor_gamma"
+     },
+     {
+      "text": "CRO",
+      "title": "Contract research organization",
+      "url": "https://en.wikipedia.org/wiki/Contract_research_organization"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post for Science, the chemist Derek Lowe writes about a clinical trial of T3D-959, an Alzheimer's drug candidate from the company T3D, whose early results looked encouraging.",
+     "T3D follows the idea that Alzheimer's is partly a disorder of how the brain handles glucose, sometimes called \"type III diabetes\". Its drug binds PPAR gamma and delta, proteins that control how cells use sugar and fat. It was originally developed for another use.",
+     "Lowe points to reporting by Science's news team, which found that several of the trial's clinics had previously mishandled trial data for other companies and drugs. He writes that a responsible CRO, a firm hired to run trials, should have avoided them.",
+     "According to Lowe, many of these Miami-area centers appear to enroll \"professional patients\". He says these people join as many trials as they can to collect payments, and may simply throw away the pills."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Derek Lowe, In the Pipeline (Science)",
+      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1798096680,
+   "title": "Derek Lowe: A Clinical Trial Nightmare",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare"
+  },
+  "51034783": {
+   "article_status": "full",
+   "best_rank": 21,
+   "by": "mnkypete",
+   "comments": 87,
+   "discussion": {
+    "additions": [
+     "A commenter who says they own Samsung air conditioners says the units have a local control port. They used an AI coding tool to build a bridge that lets Apple Home control them without internet access.",
+     "One commenter says some Samsung refrigerators have a built-in SmartThings hub. They say blocking internet access can stop a firmware update that would close the local control port.",
+     "A commenter who says they ran a Vera home automation system in the early 2010s says SmartThings pitched itself as cloud-only. Samsung bought SmartThings in 2014, according to that commenter."
+    ],
+    "comment_count": 87,
+    "comments_read": 59,
+    "disagreement": "A few commenters say Samsung appliances work well overall and that their problems are no worse than those of other brands. One says Samsung's Android update record is better than many rivals.",
+    "links": [
+     {
+      "label": "LocalThings, a community tool for local control of Samsung devices",
+      "url": "https://github.com/mbillow/localthings"
+     },
+     {
+      "label": "Original SmartThings Kickstarter campaign",
+      "url": "https://www.kickstarter.com/projects/smartthings/smartthings-make-your-world-smarter"
+     }
+    ],
+    "main_view": "Most commenters say the change is a reason to leave Samsung's SmartThings. Many urge users to switch to Home Assistant, a free home automation program that runs locally, or to a community tool called LocalThings.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit posséder des climatiseurs Samsung, affirme que ces appareils disposent d'un port de contrôle local. Il a utilisé un outil de programmation fondé sur l'IA pour créer une passerelle. Celle-ci permet de les piloter avec Apple Home sans accès à internet.",
+      "Un commentateur indique que certains réfrigérateurs Samsung intègrent un concentrateur SmartThings. Selon lui, bloquer leur accès à internet peut empêcher une mise à jour du firmware qui fermerait le port de contrôle local.",
+      "Un commentateur, qui dit avoir utilisé un système domotique Vera au début des années 2010, affirme que SmartThings se présentait comme un service fonctionnant uniquement via le cloud. Samsung a racheté SmartThings en 2014, selon ce commentateur."
+     ],
+     "disagreement": "Quelques commentateurs jugent que les appareils Samsung fonctionnent bien dans l'ensemble et que leurs défauts ne sont pas pires que ceux des autres marques. L'un d'eux estime que Samsung assure mieux les mises à jour Android que beaucoup de ses concurrents.",
+     "links": [
+      {
+       "label": "LocalThings, un outil communautaire pour contrôler les appareils Samsung en local",
+       "url": "https://github.com/mbillow/localthings"
+      },
+      {
+       "label": "La campagne Kickstarter d'origine de SmartThings",
+       "url": "https://www.kickstarter.com/projects/smartthings/smartthings-make-your-world-smarter"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ce changement une raison de quitter SmartThings, de Samsung. Beaucoup invitent les utilisateurs à passer à Home Assistant, un logiciel domotique gratuit qui fonctionne en local, ou à LocalThings, un outil communautaire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "c089c95e858e",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Samsung SmartThings va faire payer l'accès à son API aux utilisateurs de Home Assistant",
+     "links": [
+      {
+       "text": "SmartThings",
+       "title": "SmartThings",
+       "url": "https://fr.wikipedia.org/wiki/SmartThings"
+      },
+      {
+       "text": "Home Assistant",
+       "title": "Home Assistant",
+       "url": "https://fr.wikipedia.org/wiki/Home_Assistant"
+      },
+      {
+       "text": "API",
+       "title": "Interface de programmation",
+       "url": "https://fr.wikipedia.org/wiki/Interface_de_programmation"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "SmartThings, de Samsung, imposera aux utilisateurs de Home Assistant l'achat d'une formule d'API payante pour garder leurs appareils connectés après le 15 décembre 2026. Le changement a été annoncé dans un message publié sur le forum de la communauté SmartThings.",
+      "SmartThings est la plateforme de maison connectée de Samsung. Home Assistant est un logiciel libre qui pilote les appareils domestiques depuis un seul endroit. Le lien actuel entre les deux cessera de fonctionner à la date butoir. Une nouvelle intégration arrive dans la version de Home Assistant du 2 décembre. Elle ne fonctionne qu'avec la formule payante SmartThings API Developer Plan destinée aux particuliers.",
+      "Le message laisse deux semaines aux utilisateurs pour effectuer la transition. Ils doivent mettre à jour Home Assistant, supprimer puis ajouter de nouveau SmartThings, et fournir un jeton d'accès personnel valable 24 heures. Selon SmartThings, les automatisations existantes sont conservées. Le message n'indique pas de prix et précise que les conditions de la formule peuvent évoluer.",
+      "Le Developer Plan autorise 100 000 appels d'API, c'est-à-dire de requêtes adressées à SmartThings, par mois et par compte. Il ne sera lancé que dans certains pays. La date butoir du 15 décembre s'applique pourtant à tous les utilisateurs, y compris là où la formule n'est pas disponible."
+     ],
+     "problems": [],
+     "source": "c503d678dc25",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51034783",
+   "id": 51034783,
+   "image": "https://global.discourse-cdn.com/smartthings/original/3X/d/d/ddf65f5ce096bc68f7afd8443a8ab6e491f00268.png",
+   "score": 240,
+   "summary": {
+    "article_type": "news",
+    "headline": "Samsung SmartThings to charge Home Assistant users for API access",
+    "links": [
+     {
+      "text": "SmartThings",
+      "title": "SmartThings",
+      "url": "https://en.wikipedia.org/wiki/SmartThings"
+     },
+     {
+      "text": "Home Assistant",
+      "title": "Home Assistant",
+      "url": "https://en.wikipedia.org/wiki/Home_Assistant"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Samsung's SmartThings will require Home Assistant users to buy a paid API plan to keep their devices connected after December 15, 2026. The change was announced in a post on the SmartThings community forum.",
+     "SmartThings is Samsung's smart-home platform. Home Assistant is free software that controls home devices from one place. The current link between them will stop working on the cutoff date. A replacement integration arrives in Home Assistant's December 2 release and works only with the paid SmartThings API Developer Plan for individuals.",
+     "The post gives users two weeks to switch. They must update Home Assistant, remove and re-add SmartThings, and supply a 24-hour personal access token. SmartThings says existing automations carry over. The post does not state a price and says plan details may change.",
+     "The Developer Plan allows 100,000 API calls, or requests to SmartThings, per month per account. It will launch only in certain countries, but the December 15 cutoff applies to all users, including those where the plan is unavailable."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798099945,
+   "title": "Samsung moves SmartThings API access behind paywall",
+   "topics": [
+    "business",
+    "programming"
+   ],
+   "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
+  },
+  "51035653": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "giuliomagnifico",
+   "comments": 72,
+   "discussion": {
+    "additions": [
+     "A commenter who says they understand the chemistry explains the test uses tiny two-sided beads. One side is coated with metal and the other glows, and the beads slow down when they bind to a target.",
+     "A commenter says the study's detection limit means about 1,000 signals must be found in 10 microliters of blood, so the approach relies on searching through many beads.",
+     "A commenter says a different blood test for cancer, from Galeri, was recently approved by the U.S. Food and Drug Administration, though it uses another method and takes longer."
+    ],
+    "comment_count": 72,
+    "comments_read": 51,
+    "disagreement": "Several commenters say that a rare disease makes most positive results false, so a test with 90 to 99 percent accuracy could still mislead for screening. One commenter says the hard part is specificity in a population with many look-alike conditions.",
+    "links": [
+     {
+      "label": "Original study describing the blood test",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13595086/"
+     }
+    ],
+    "main_view": "Most commenters treat the test as a real chemistry technique rather than a scam, but they doubt it will work well for early screening. Many note that the study used patients who already had known cancers.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit comprendre la chimie en jeu, explique que le test utilise de minuscules billes à deux faces. Une face est recouverte de métal, l'autre est luminescente, et les billes ralentissent lorsqu'elles se fixent à une cible.",
+      "Selon un commentateur, le seuil de détection de l'étude impose de repérer environ 1 000 signaux dans 10 microlitres de sang. La méthode repose donc sur l'examen d'un grand nombre de billes.",
+      "Un commentateur indique qu'un autre test sanguin de détection du cancer, conçu par Galeri, a récemment été approuvé par la Food and Drug Administration, l'agence américaine du médicament. Il repose toutefois sur une autre méthode et demande plus de temps."
+     ],
+     "disagreement": "Plusieurs commentateurs expliquent que, pour une maladie rare, la plupart des résultats positifs sont faux. Un test fiable à 90 ou 99 % pourrait donc induire en erreur lors d'un dépistage. Selon un commentateur, la difficulté tient à la spécificité dans une population où de nombreuses affections se ressemblent.",
+     "links": [
+      {
+       "label": "Étude originale décrivant le test sanguin",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13595086/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs considèrent ce test comme une technique de chimie sérieuse et non comme une escroquerie. Ils doutent toutefois de son efficacité pour le dépistage précoce. Beaucoup relèvent que l'étude portait sur des patients déjà atteints de cancers connus.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "d813f23f1d9c",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "À Notre Dame, un test sanguin détecte quatre maladies en une heure",
+     "links": [
+      {
+       "text": "glioblastome",
+       "title": "Glioblastome multiforme",
+       "url": "https://fr.wikipedia.org/wiki/Glioblastome_multiforme"
+      },
+      {
+       "text": "exosomes",
+       "title": "Exosome (vésicule)",
+       "url": "https://fr.wikipedia.org/wiki/Exosome_(v%C3%A9sicule)"
+      },
+      {
+       "text": "mouvement brownien",
+       "title": "Mouvement brownien",
+       "url": "https://fr.wikipedia.org/wiki/Mouvement_brownien"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Des chercheurs de l'université Notre Dame, dirigés par Hsueh-Chia Chang, ont mis au point un test sanguin qui dépiste quatre maladies en une heure environ, à partir d'un petit échantillon.",
+      "Le test recherche le cancer colorectal, le glioblastome, un cancer du cerveau mortel, le cancer du pancréas et la maladie d'Alzheimer. Il a été évalué en aveugle sur 87 échantillons de plasma de personnes en bonne santé et de patients. Sa précision atteint 90 à 99 % pour chaque maladie, selon l'étude publiée dans Nature Biomedical Engineering.",
+      "La méthode détecte les exosomes, de minuscules vésicules libérées par les cellules dans le sang. Ils transportent des protéines qui peuvent signaler une maladie. L'équipe a conçu des particules « immunojanus », de petites sphères dont une moitié porte des anticorps et l'autre est fluorescente. Les anticorps se fixent aux protéines associées à la maladie présentes sur les exosomes.",
+      "Un échantillon de sang de 10 microlitres est dilué et mélangé aux particules pendant 10 à 60 minutes, puis observé au microscope. Un logiciel analyse le mouvement brownien des particules, leur agitation aléatoire dans un liquide, pour déterminer si un marqueur est présent. La technologie fait l'objet d'une demande de brevet, et l'étude a été financée par les National Institutes of Health."
+     ],
+     "problems": [],
+     "source": "2129db40f3f6",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51035653",
+   "id": 51035653,
+   "image": "https://conductorshare.nd.edu/assets/688182/1600x900/chia_chang_1200.jpg",
+   "score": 151,
+   "summary": {
+    "article_type": "news",
+    "headline": "Notre Dame blood test screens for four diseases in an hour",
+    "links": [
+     {
+      "text": "glioblastoma",
+      "title": "Glioblastoma",
+      "url": "https://en.wikipedia.org/wiki/Glioblastoma"
+     },
+     {
+      "text": "exosomes",
+      "title": "Exosome (vesicle)",
+      "url": "https://en.wikipedia.org/wiki/Exosome_(vesicle)"
+     },
+     {
+      "text": "Brownian motion",
+      "title": "Brownian motion",
+      "url": "https://en.wikipedia.org/wiki/Brownian_motion"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Researchers at the University of Notre Dame, led by Hsueh-Chia Chang, have developed a blood test that screens for four diseases in about an hour using a small sample.",
+     "The test looks for colorectal cancer, glioblastoma, a deadly brain cancer, pancreatic cancer and Alzheimer's disease. It was tested blind on 87 plasma samples from healthy people and patients. It was 90 to 99 percent accurate for each disease, according to the study in Nature Biomedical Engineering.",
+     "The method detects exosomes, tiny sacs released by cells into the blood, which carry proteins that can signal disease. The team built \"immunojanus\" particles, tiny spheres with one half carrying antibodies and the other half fluorescent. The antibodies attach to disease-linked proteins on exosomes.",
+     "A 10-microliter blood sample is diluted and mixed with the particles for 10 to 60 minutes, then viewed under a microscope. Software analyzes the particles' Brownian motion, the random jiggling of particles in fluid, to tell whether a marker is present. The technology is patent-pending, and the study was funded by the National Institutes of Health."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798107646,
+   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+   "topics": [
+    "science"
+   ],
+   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
+  },
+  "51035998": {
+   "article_status": "unavailable",
+   "best_rank": 8,
+   "by": "mektrik",
+   "comments": 66,
+   "discussion": {
+    "additions": [
+     "The author says they first used the original photographs but dropped them over fears about image rights. A commenter says the Federal Archives allows free non-commercial use of its images if the source and photographer are credited.",
+     "A commenter who says they walked Berlin in 1990 or 1991 describes the contrast between East and West. Another says they still keep a small piece of the wall.",
+     "Several commenters say the site has bugs. They report jittery scrolling around corners, a flickering paving stone, and a browser back button that stops working."
+    ],
+    "comment_count": 66,
+    "comments_read": 51,
+    "disagreement": "Several commenters defend the project. They say it helps younger people picture the wall, and that the build method matters less than whether the idea is new and useful.",
+    "links": [
+     {
+      "label": "Federal Archives help page on terms for using its images",
+      "url": "https://www.bild.bundesarchiv.de/dba/de/content/hilfe#antwort7"
+     },
+     {
+      "label": "Original photographs shown beside the wall in a projection",
+      "url": "https://mackgrenfell.com/berlin-wall#13016"
+     },
+     {
+      "label": "Federal Archives images on Wikimedia Commons",
+      "url": "http://commons.wikimedia.org/wiki/Commons:Bundesarchiv/de"
+     }
+    ],
+    "main_view": "Most commenters say the reconstruction loses the feel of the original 1984 graffiti. Many say the art was redrawn or simplified, and they would rather see the real photographs projected on the wall.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "embed_url": "https://mackgrenfell.com/berlin-wall",
+   "fr": {
+    "discussion": {
+     "additions": [
+      "L'auteur dit avoir d'abord utilisé les photographies originales, puis y avoir renoncé par crainte de problèmes de droits à l'image. Un commentateur affirme que les Archives fédérales autorisent l'usage gratuit et non commercial de leurs images si la source et le photographe sont cités.",
+      "Un commentateur, qui dit avoir parcouru Berlin à pied en 1990 ou 1991, décrit le contraste entre l'Est et l'Ouest. Un autre dit conserver encore un petit morceau du mur.",
+      "Plusieurs commentateurs signalent des bugs sur le site. Ils évoquent un défilement saccadé dans les virages, un pavé qui clignote et un bouton « retour » du navigateur qui cesse de fonctionner."
+     ],
+     "disagreement": "Plusieurs commentateurs défendent le projet. Selon eux, il aide les plus jeunes à se représenter le mur. La méthode de construction compte moins, disent-ils, que la nouveauté et l'utilité de l'idée.",
+     "links": [
+      {
+       "label": "Page d'aide des Archives fédérales sur les conditions d'utilisation de leurs images",
+       "url": "https://www.bild.bundesarchiv.de/dba/de/content/hilfe#antwort7"
+      },
+      {
+       "label": "Photographies originales présentées à côté du mur dans une projection",
+       "url": "https://mackgrenfell.com/berlin-wall#13016"
+      },
+      {
+       "label": "Images des Archives fédérales sur Wikimedia Commons",
+       "url": "http://commons.wikimedia.org/wiki/Commons:Bundesarchiv/de"
+      }
+     ],
+     "main_view": "La plupart des commentateurs estiment que la reconstitution perd l'esprit des graffitis originaux de 1984. Beaucoup disent que les dessins ont été redessinés ou simplifiés. Ils préféreraient voir les vraies photographies projetées sur le mur.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "0036e4a83034",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un développeur reconstitue 5,3 km du mur de Berlin grâce à des photos de 1984",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Mack Grenfell a publié une carte interactive qui montre 5,3 km du mur de Berlin tel qu'il était en juin 1984, avec ses graffitis. Il l'a construite à partir de 906 photographies.",
+      "Les clichés ont été pris par Philipp J. Bösel et Burkhard Maus, qui ont longé le Mur côté Berlin-Ouest en juin 1984. Ils s'arrêtaient tous les quelques mètres pour le photographier, y compris les portions vierges. Grenfell dit avoir trouvé 1 165 de leurs photos aux Archives fédérales allemandes.",
+      "Il a utilisé un modèle d'intelligence artificielle, GPT-6.3 Astra, pour repérer les chevauchements entre 906 de ces photos. Il a ensuite vérifié les raccords en suivant les traits de peinture d'une image à l'autre et en faisant correspondre les joints du béton. Le résultat compte 131 panoramas. La carte présente les inscriptions en anglais et en allemand.",
+      "Dans un billet expliquant sa méthode, Grenfell retrace aussi le parcours de panneaux qui se dressaient autrefois sur la Waldemarstraße, à Berlin. Il en a retrouvé cinq dans une cour au 520 Madison Avenue, à New York, et deux autres sur des sites berlinois."
+     ],
+     "problems": [
+      "Headline has 16 words (max 14)."
+     ],
+     "source": "a96445e859d3",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51035998",
+   "id": 51035998,
+   "image": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
+   "score": 135,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developer rebuilds 5.3 km of the Berlin Wall from 1984 photos",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Mack Grenfell has published an interactive map that shows 5.3 km of the Berlin Wall as it looked in June 1984, with its graffiti in place. He built it from 906 photographs.",
+     "The pictures were taken by Philipp J. Bösel and Burkhard Maus, who walked along the West Berlin side of the Wall in June 1984. They stopped every few metres to photograph it, including the blank stretches. Grenfell says he found 1,165 of their photos in the German Federal Archives.",
+     "He used an AI model, GPT-6.3 Astra, to find where 906 of the photos overlapped. He then checked the joins by following lines of paint from one picture to the next and matching seams in the concrete. The result is 131 panoramas. The map shows the writing in English and German.",
+     "In a post on how it was done, Grenfell also traces panels that once stood on Waldemarstraße in Berlin. He found five in a courtyard at 520 Madison Avenue in New York and two more at sites in Berlin."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1798110424,
+   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://mackgrenfell.com/berlin-wall"
+  },
+  "51036098": {
+   "article_status": "unavailable",
+   "best_rank": 3,
+   "by": "jacquesm",
+   "comments": 832,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work in customer service says staff worry about being secretly filmed and posted online. They also note that store security footage is controlled by the company.",
+     "Commenters note the ruling bars Meta from using recorded images of people in the Netherlands to train AI models, effective immediately. The sales ban starts 18 January.",
+     "Several commenters point out that the ruling's daily fine of 100,000 euros, capped at 10 million euros, may be a small cost for Meta. One commenter says the cap can be raised if Meta does not comply."
+    ],
+    "comment_count": 832,
+    "comments_read": 218,
+    "disagreement": "Several commenters argue that phones, dash cams, shop cameras and drones already record people without notice, so banning only Meta's glasses is inconsistent and easy to get around. Others say the ruling is a court overreaching into a job for lawmakers.",
+    "links": [
+     {
+      "label": "The Firewall, one of the plaintiffs, on the ruling",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+     },
+     {
+      "label": "Dutch court press release on the verdict",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+     },
+     {
+      "label": "404 Media report on glasses used to film massage parlor workers",
+      "url": "https://www.404media.co/metas-ray-ban-glasses-users-film-and-harass-massage-parlor-workers/"
+     }
+    ],
+    "main_view": "Most commenters back the Dutch court's order, saying camera glasses take away the bystander's sense of being unobserved. Many say the LED recording light is too easy to miss or disable.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit travailler au service client, affirme que le personnel craint d'être filmé à son insu puis mis en ligne. Il souligne aussi que les images de vidéosurveillance des magasins sont contrôlées par l'entreprise.",
+      "Des commentateurs relèvent que la décision interdit à Meta, avec effet immédiat, d'utiliser les images de personnes enregistrées aux Pays-Bas pour entraîner des modèles d'IA. L'interdiction de vente entre en vigueur le 18 janvier.",
+      "Plusieurs commentateurs font remarquer que l'astreinte de 100 000 euros par jour, plafonnée à 10 millions d'euros, pourrait représenter un coût modeste pour Meta. L'un d'eux précise que ce plafond peut être relevé si Meta ne se conforme pas à la décision."
+     ],
+     "disagreement": "Plusieurs commentateurs font valoir que les téléphones, les caméras embarquées, les caméras de magasin et les drones filment déjà les gens sans les prévenir. Interdire les seules lunettes de Meta serait donc incohérent et facile à contourner. D'autres jugent que le tribunal outrepasse son rôle sur une question qui relève du législateur.",
+     "links": [
+      {
+       "label": "La position de The Firewall, l'un des plaignants, sur la décision",
+       "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+      },
+      {
+       "label": "Le communiqué de presse du tribunal néerlandais sur le jugement",
+       "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+      },
+      {
+       "label": "L'enquête de 404 Media sur des lunettes utilisées pour filmer des employées de salons de massage",
+       "url": "https://www.404media.co/metas-ray-ban-glasses-users-film-and-harass-massage-parlor-workers/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs soutiennent la décision du tribunal néerlandais. Selon eux, les lunettes équipées d'une caméra privent les passants du sentiment de ne pas être observés. Beaucoup estiment que le voyant LED signalant l'enregistrement passe trop facilement inaperçu ou se désactive trop aisément.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "ed39385d7f14",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un tribunal néerlandais ordonne à Meta de cesser de vendre ses lunettes connectées",
+     "links": [],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un tribunal néerlandais a ordonné jeudi à Meta de cesser immédiatement de vendre ses lunettes connectées aux Pays-Bas, selon Reuters. Le tribunal a jugé que ces lunettes représentaient une menace inacceptable pour la vie privée, car elles permettent de filmer à grande échelle à l'insu des gens.",
+      "Le tribunal de district d'Amsterdam a estimé que Meta était responsable de la mise en vente de ces lunettes sans garanties suffisamment efficaces. Celles-ci auraient dû protéger la vie privée d'autrui, selon un article relayé par Yahoo News. La décision interdit aussi à Meta d'utiliser des vidéos de personnes vivant aux Pays-Bas pour entraîner l'intelligence artificielle. Selon Seeking Alpha, l'injonction vise les modèles Meta Ray-Ban et Oakley répertoriés.",
+      "L'affaire avait été portée devant la justice par l'association néerlandaise de consommateurs Consumentenbond et par les organisations de défense des droits Offlimits et The Firewall.",
+      "En novembre, l'autorité néerlandaise de protection de la vie privée avait déconseillé l'achat de lunettes connectées, sans nommer Meta ni réclamer d'interdiction. Meta vend environ 18 % de ses lunettes connectées en Europe de l'Ouest, selon le cabinet d'études de marché Omdia, cité par Reuters."
+     ],
+     "problems": [],
+     "source": "f5ccf73776f3",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51036098",
+   "id": 51036098,
+   "score": 332,
+   "summary": {
+    "article_type": "news",
+    "headline": "Dutch court orders Meta to stop selling smart glasses",
+    "links": [],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A Dutch court on Thursday ordered Meta to immediately stop selling its smart glasses in the Netherlands, Reuters reported. The court ruled that the glasses posed an unacceptable threat to privacy by enabling widespread covert filming.",
+     "The Amsterdam District Court said Meta was responsible for offering the glasses without effective enough safeguards to protect other people's privacy, according to a report carried by Yahoo News. The ruling also bars Meta from using videos of people living in the Netherlands to train AI. Seeking Alpha reported that the order covers listed Meta Ray-Ban and Oakley models.",
+     "The case was brought by the Dutch consumer association Consumentenbond and the rights groups Offlimits and The Firewall.",
+     "In November, the Dutch privacy watchdog advised people not to buy smart glasses, but did not name Meta or call for a ban. Meta sells around 18% of its smart glasses in Western Europe, according to the market research firm Omdia, Reuters reported."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "Reuters (via U.S. News)",
+      "url": "https://money.usnews.com/investing/news/articles/2026-12-24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands"
+     },
+     {
+      "label": "Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/sale-meta-smart-glasses-banned-123205791.html"
+     },
+     {
+      "label": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686602-dutch-court-orders-meta-to-halt-smart-glasses-in-netherlands-over-privacy-concerns"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1798111402,
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "topics": [
+    "security",
+    "policy"
+   ],
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+  },
+  "51036170": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "theanonymousone",
+   "comments": 486,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow the chip trade notes that Nvidia has booked much of the limited chip-making capacity at TSMC, the main contract chip maker. That could slow rivals.",
+     "A commenter points out that Mistral's newest model is reportedly under a commercial license for large companies. That would affect the companies Huang named as possible users.",
+     "Another commenter notes that Nvidia's stated aim is to be close to the frontier. It would then post-train, or further tune, models for specific businesses. It does not aim to build general-purpose models that beat OpenAI or Anthropic."
+    ],
+    "comment_count": 486,
+    "comments_read": 245,
+    "disagreement": "Several commenters say the plan will backfire, because customers who feel squeezed by a chip supplier turned rival will move to other chips. Others doubt Nvidia's models can reach the frontier, the most advanced tier of AI systems.",
+    "links": [
+     {
+      "label": "Anthropic announcement of its chip partnership with Google and Broadcom",
+      "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute"
+     },
+     {
+      "label": "Nvidia's Nemotron model family page",
+      "url": "https://developer.nvidia.com/topics/ai/nemotron"
+     },
+     {
+      "label": "Artificial Analysis leaderboard comparing open and proprietary models",
+      "url": "https://artificialanalysis.ai/?intelligence-category=open-weights-vs-proprietary"
+     }
+    ],
+    "main_view": "Most commenters read the plan as Nvidia moving up the chain to compete with its own chip customers, using rentals and its own models to protect its position. Many see it as a defensive move against OpenAI, Anthropic, Google and Amazon building their own chips.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur qui dit suivre le secteur des puces note que Nvidia a réservé une grande partie des capacités de fabrication limitées de TSMC, principal fabricant de puces sous contrat. Cela pourrait ralentir ses concurrents.",
+      "Un commentateur relève que le dernier modèle de Mistral serait proposé sous une licence commerciale destinée aux grandes entreprises. Cela concernerait les entreprises citées par M. Huang comme utilisatrices potentielles.",
+      "Un autre commentateur note que Nvidia dit vouloir se tenir près de la frontière. L'entreprise procéderait ensuite au post-entraînement, c'est-à-dire à un réglage complémentaire, de modèles adaptés à des entreprises précises. Elle ne cherche pas à créer des modèles généralistes supérieurs à ceux d'OpenAI ou d'Anthropic."
+     ],
+     "disagreement": "Plusieurs commentateurs estiment que ce projet se retournera contre Nvidia. Selon eux, les clients qui se sentent pressurés par un fournisseur de puces devenu concurrent se tourneront vers d'autres puces. D'autres doutent que les modèles de Nvidia puissent atteindre la « frontière », le niveau le plus avancé des systèmes d'IA.",
+     "links": [
+      {
+       "label": "Annonce d'Anthropic sur son partenariat avec Google et Broadcom dans les puces",
+       "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute"
+      },
+      {
+       "label": "Page de la famille de modèles Nemotron de Nvidia",
+       "url": "https://developer.nvidia.com/topics/ai/nemotron"
+      },
+      {
+       "label": "Classement d'Artificial Analysis comparant modèles ouverts et propriétaires",
+       "url": "https://artificialanalysis.ai/?intelligence-category=open-weights-vs-proprietary"
+      }
+     ],
+     "main_view": "La plupart des commentateurs voient dans ce projet une remontée de Nvidia dans la chaîne de valeur pour concurrencer ses propres clients acheteurs de puces. L'entreprise s'appuierait sur la location de capacités et sur ses propres modèles pour protéger sa position. Beaucoup y voient une réponse défensive face à OpenAI, Anthropic, Google et Amazon, qui conçoivent leurs propres puces.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "f9fc94907e78",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Jensen Huang veut faire de Nvidia un concepteur des modèles d'IA les plus avancés",
+     "links": [
+      {
+       "text": "modèles ouverts",
+       "title": "Open-source artificial intelligence",
+       "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Nvidia sera une « entreprise de modèles d'IA de premier plan », a déclaré son PDG, Jensen Huang, dans un entretien au podcast No Priors diffusé mardi. C'est son premier entretien depuis sa réintégration par le conseil d'administration.",
+      "Jensen Huang a cité cinq gammes de modèles ouverts, que chacun peut télécharger et adapter : Nemotron pour le langage, Cosmos pour l'IA physique, Groot pour les robots humanoïdes, Alpamayo pour la conduite et BioNeMo pour la biologie. Selon lui, Nvidia est en tête partout sauf dans le langage. Là, des partenaires comme Perplexity, Mistral et Cognition spécialisent davantage ses modèles par post-entraînement. Mistral a publié le 17 décembre des préversions de Mistral 5, conçu avec l'équipe de Nemotron.",
+      "Jensen Huang a aussi présenté une refonte de la sécurité. Nvidia aura un directeur de la conformité rattaché au conseil d'administration. L'entreprise a recruté d'anciens responsables du renseignement pour échanger des informations avec le gouvernement américain. En cas de doute, a-t-il dit, Nvidia louera ses puces au lieu de les vendre et les surveillera pendant toute leur durée de vie.",
+      "Jensen Huang a ouvert l'entretien en reconnaissant avoir été infidèle à son épouse. Selon lui, le conseil d'administration a mis en place une équipe de direction intérimaire au cas où il ne pourrait pas diriger l'entreprise."
+     ],
+     "problems": [
+      "Banned phrase \"de premier plan\". Rewrite the sentence in plain words.",
+      "Sentence of 37 words (max 35): \"Jensen Huang a cité cinq gammes de modèles ouverts, que chacun peut télécharger ...\". Split it."
+     ],
+     "source": "19262861b8b0",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51036170",
+   "id": 51036170,
+   "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+   "score": 816,
+   "summary": {
+    "article_type": "news",
+    "headline": "Jensen Huang says Nvidia will become a frontier AI model company",
+    "links": [
+     {
+      "text": "open models",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Nvidia will be a \"frontier AI model company,\" chief executive Jensen Huang said in an interview on the No Priors podcast released Tuesday, his first since the board reinstated him.",
+     "Huang named five lines of open models, which anyone can download and adapt. They are Nemotron for language, Cosmos for physical AI, Groot for humanoid robots, Alpamayo for driving and BioNeMo for biology. He claimed Nvidia leads in all but language. There, partners such as Perplexity, Mistral and Cognition post-train, or further specialize, its models. Mistral released previews of Mistral 5 on Dec. 17, built jointly with the Nemotron team.",
+     "Huang also described a security overhaul. Nvidia will have a chief compliance officer reporting to the board and has hired former intelligence officials to share information with the US government. Where questions arise, he said, Nvidia will rent chips rather than sell them, monitoring them for life.",
+     "Huang opened the interview by admitting he was unfaithful to his wife. He said the board has set up an interim operating team in case he cannot lead."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798111989,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+  },
+  "51037202": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "vkaku",
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run test suites uses block devices held entirely in memory for short-lived tests.",
+     "The author says the tool started as a way to test how file systems and databases handle data loss, bit-rot, and sudden disconnects, without writing kernel modules."
+    ],
+    "comment_count": 22,
+    "comments_read": 21,
+    "disagreement": "One commenter notes that block devices have hard problems: they do not shrink when files are deleted, and they fragment. Another says two hosts cannot safely share one device, which they hit with a shared iSCSI disk.",
+    "links": [
+     {
+      "label": "Project repository for buse, the userspace block device tool",
+      "url": "https://github.com/guilt/buse"
+     }
+    ],
+    "main_view": "Most commenters find block devices underrated, especially for ephemeral agents and testing, since existing filesystems run on top of them easily. Several ask for concrete use cases, and the author lists many, including fault and corruption testing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit faire tourner des suites de tests, utilise pour les tests de courte durée des périphériques en mode bloc entièrement logés en mémoire.",
+      "Selon l'auteur, l'outil devait au départ servir à tester les systèmes de fichiers et les bases de données. Il s'agissait de voir leur réaction aux pertes de données, à la dégradation des données et aux déconnexions soudaines, sans écrire de modules du noyau."
+     ],
+     "disagreement": "Un commentateur souligne que les périphériques en mode bloc posent des problèmes difficiles. Ils ne diminuent pas de taille quand on supprime des fichiers, et ils se fragmentent. Un autre affirme que deux machines ne peuvent pas partager un même périphérique sans risque. Il dit s'y être heurté avec un disque iSCSI partagé.",
+     "links": [
+      {
+       "label": "Dépôt du projet buse, l'outil de périphérique en mode bloc en espace utilisateur",
+       "url": "https://github.com/guilt/buse"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent les périphériques en mode bloc sous-estimés, en particulier pour les agents éphémères et les tests. Les systèmes de fichiers existants fonctionnent en effet facilement par-dessus. Plusieurs demandent des cas d'usage concrets. L'auteur en cite de nombreux, dont les tests de pannes et de corruption de données.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "254e12423cfd",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "BUSE transforme fichiers et images disque en lecteurs virtuels sur de nombreux systèmes",
+     "links": [
+      {
+       "text": "FUSE",
+       "title": "Filesystem in Userspace",
+       "url": "https://fr.wikipedia.org/wiki/Filesystem_in_Userspace"
+      },
+      {
+       "text": "périphériques de type bloc",
+       "title": "Fichier spécial",
+       "url": "https://fr.wikipedia.org/wiki/Fichier_sp%C3%A9cial"
+      },
+      {
+       "text": "NBD",
+       "title": "Network block device",
+       "url": "https://en.wikipedia.org/wiki/Network_block_device"
+      },
+      {
+       "text": "RAID logiciel",
+       "title": "RAID (informatique)",
+       "url": "https://fr.wikipedia.org/wiki/RAID_(informatique)"
+      },
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Le développeur Karthik Kumar Viswanathan a publié buse, un logiciel libre qui fait apparaître des fichiers, de la mémoire, des images disque et des volumes chiffrés comme de vrais disques aux yeux d'un système d'exploitation.",
+      "Le projet se présente comme « FUSE pour les périphériques de type bloc ». FUSE est un outil qui permet à des programmes ordinaires de créer des systèmes de fichiers. Un périphérique de type bloc est un support de stockage, comme un disque dur, qu'un ordinateur lit par morceaux de taille fixe. Buse fonctionne sous Linux, macOS, Windows, plusieurs systèmes BSD, illumos et Solaris. Il peut aussi partager n'importe quel disque via NBD, un protocole qui permet d'utiliser des disques à travers un réseau.",
+      "Les utilisateurs peuvent empiler des couches. Ils peuvent combiner des formats d'images disque utilisés par les machines virtuelles, du RAID logiciel, qui répartit les données sur plusieurs disques, et du chiffrement. Buse peut ouvrir des volumes chiffrés existants BitLocker, FileVault, LUKS et VeraCrypt si on lui fournit la clé.",
+      "Il est écrit en Rust, un langage de programmation, et peut être utilisé comme bibliothèque. Son cœur ne dépend d'aucun composant extérieur. Il est publié sous licence MIT."
+     ],
+     "problems": [],
+     "source": "7b18b210f24e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51037202",
+   "id": 51037202,
+   "image": "https://opengraph.githubassets.com/1/guilt/buse",
+   "score": 48,
+   "summary": {
+    "article_type": "release",
+    "headline": "BUSE turns files and disk images into virtual drives across many systems",
+    "links": [
+     {
+      "text": "FUSE",
+      "title": "Filesystem in Userspace",
+      "url": "https://en.wikipedia.org/wiki/Filesystem_in_Userspace"
+     },
+     {
+      "text": "block device",
+      "title": "Device file",
+      "url": "https://en.wikipedia.org/wiki/Device_file"
+     },
+     {
+      "text": "NBD",
+      "title": "Network block device",
+      "url": "https://en.wikipedia.org/wiki/Network_block_device"
+     },
+     {
+      "text": "software RAID",
+      "title": "RAID",
+      "url": "https://en.wikipedia.org/wiki/RAID"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Developer Karthik Kumar Viswanathan has released buse, free software that makes files, memory, disk images and encrypted volumes appear to an operating system as real disk drives.",
+     "The project describes itself as \"FUSE for block devices\". FUSE is a tool that lets ordinary programs create file systems. A block device is storage, such as a hard drive, that a computer reads in fixed-size chunks. Buse works on Linux, macOS, Windows, several BSD systems, illumos and Solaris. It can also share any drive over NBD, a protocol for using disks across a network.",
+     "Users can stack layers, combining disk image formats used by virtual machines, software RAID, which spreads data across several disks, and encryption. Buse can open existing BitLocker, FileVault, LUKS and VeraCrypt encrypted volumes when given the key.",
+     "It is written in Rust, a programming language, and can be used as a library. Its core has no outside dependencies. It is released under the MIT License."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798117965,
+   "title": "Show HN: BUSE – Block Devices in Userspace",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://github.com/guilt/buse"
+  },
+  "51037432": {
+   "article_status": "full",
+   "best_rank": 26,
+   "by": "tosh",
+   "comments": 36,
+   "discussion": {
+    "additions": [
+     "A commenter says the headline 99.7 percent retention figure averages only three benchmarks, and the setup still needs about 2.7 GB of system memory beyond the graphics card.",
+     "A commenter who says they run the related Glimmer model on a 128 GB Nvidia DGX Spark computer reports good results when running it alongside another model.",
+     "Puli is the Tamil word for tiger, a commenter notes. The weights carry a license that bars Anthropic, the maker of Claude, from using the model."
+    ],
+    "comment_count": 36,
+    "comments_read": 28,
+    "disagreement": "A few commenters dismiss the model as low quality, or say the quantized version, a smaller compressed copy, is poorly tested. One says a benchmark shows it doing badly in independent testing.",
+    "links": [
+     {
+      "label": "Compressed Glimmer model file shared by one commenter",
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
+     },
+     {
+      "label": "Alternative Glimmer model files from Unsloth",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+     },
+     {
+      "label": "Article on memory chips that compute inside the memory",
+      "url": "https://chipsandcheese.com/p/hot-chips-2026-samsungs-processing"
+     }
+    ],
+    "main_view": "Most commenters focus on missing details. Many say the landing page should state what hardware is needed, such as whether the model runs on a 16 GB Mac and how much video memory it uses. Others say the download size is less useful than memory needs.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Selon un commentateur, le chiffre de 99,7 % de rétention mis en avant ne fait la moyenne que de trois bancs d'essai. L'installation exige aussi environ 2,7 Go de mémoire système en plus de la carte graphique.",
+      "Un commentateur, qui dit faire tourner le modèle apparenté Glimmer sur un ordinateur Nvidia DGX Spark de 128 Go, fait état de bons résultats lorsqu'il l'utilise avec un autre modèle.",
+      "Puli signifie tigre en tamoul, note un commentateur. Les poids du modèle sont publiés sous une licence qui interdit à Anthropic, l'entreprise qui conçoit Claude, de l'utiliser."
+     ],
+     "disagreement": "Quelques commentateurs jugent le modèle de mauvaise qualité, ou disent que la version quantifiée, une copie compressée plus légère, est mal testée. L'un d'eux affirme qu'un banc d'essai montre de mauvais résultats lors de tests indépendants.",
+     "links": [
+      {
+       "label": "Fichier compressé du modèle Glimmer partagé par un commentateur",
+       "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF"
+      },
+      {
+       "label": "Autres fichiers du modèle Glimmer proposés par Unsloth",
+       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+      },
+      {
+       "label": "Article sur les puces mémoire qui calculent à l'intérieur de la mémoire",
+       "url": "https://chipsandcheese.com/p/hot-chips-2026-samsungs-processing"
+      }
+     ],
+     "main_view": "La plupart des commentateurs relèvent des informations manquantes. Beaucoup estiment que la page d'accueil devrait préciser le matériel nécessaire, par exemple si le modèle tourne sur un Mac de 16 Go et quelle quantité de mémoire vidéo il utilise. D'autres jugent la taille du téléchargement moins utile que les besoins en mémoire.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "1f5f04e48d75",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Loyal publie Puli 1.5, un modèle d'IA de 30 milliards de poids",
+     "links": [
+      {
+       "text": "Hugging Face",
+       "title": "Hugging Face",
+       "url": "https://fr.wikipedia.org/wiki/Hugging_Face"
+      },
+      {
+       "text": "fenêtre de contexte",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "Claude",
+       "title": "Claude (modèle de langage)",
+       "url": "https://fr.wikipedia.org/wiki/Claude_(mod%C3%A8le_de_langage)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Loyal a publié Puli 1.5, un modèle de langage d'intelligence artificielle de 30 milliards de poids. Il tient dans un téléchargement de 6,9 Go et fonctionne sur un ordinateur personnel.",
+      "Presque chaque poids, c'est-à-dire chaque nombre interne, est stocké sous l'une de trois valeurs : moins un, zéro ou plus un. Loyal parle de modèle ternaire. Une version classique à 16 bits par poids occupe 55,71 Go. Selon l'entreprise, l'exécution en local permet aux utilisateurs de garder leurs questions sur leur propre machine.",
+      "Puli 1.5 repose sur Muse Glimmer 1.5 30B, de Meta, et conserve sa fenêtre de contexte de 131 000 tokens, soit la quantité de texte qu'il peut prendre en compte à la fois. Selon Loyal, il obtient 91,0 contre 92,0 pour le modèle complet à un test d'appel d'outils. Il obtient 82,9 contre 93,9 à HumanEval+, un test de programmation en Python.",
+      "Le modèle est disponible sur Hugging Face, un site de partage de modèles d'IA. Les modifications de Loyal sont publiées sous une licence qui interdit à Anthropic d'utiliser le modèle ou ses résultats, notamment pour améliorer Claude."
+     ],
+     "problems": [],
+     "source": "f3181c578a9d",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51037432",
+   "id": 51037432,
+   "image": "https://loyal.ai/puli1.5/preview-og-v2.png",
+   "score": 129,
+   "summary": {
+    "article_type": "release",
+    "headline": "Loyal releases Puli 1.5, a 30B AI model in 6.9 GB",
+    "links": [
+     {
+      "text": "Hugging Face",
+      "title": "Hugging Face",
+      "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+     },
+     {
+      "text": "context window",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "Loyal has released Puli 1.5, an AI language model with 30 billion weights that fits in a 6.9 GB download and runs on a personal computer.",
+     "Almost every weight, or internal number, is stored as one of three values: minus one, zero or plus one. Loyal calls this a ternary model. A normal version at 16 bits per weight takes 55.71 GB. The company says running locally keeps users' questions on their own machine.",
+     "Puli 1.5 is built on Meta's Muse Glimmer 1.5 30B and keeps its 131K-token context window, the amount of text it can consider at once. According to Loyal, it scores 91.0 against the full model's 92.0 on a tool-calling test, and 82.9 against 93.9 on HumanEval+, a Python coding test.",
+     "The model is on Hugging Face, a site for sharing AI models. Loyal's changes are licensed under terms that bar Anthropic from using the model or its outputs, including to improve Claude."
+    ],
+    "problems": [
+     "Headline has 13 words (max 12)."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": null
+   },
+   "time": 1798119204,
+   "title": "Loyal Puli 1.5",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://loyal.ai/puli1.5"
+  },
+  "51037898": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "torutofu",
+   "comments": 17,
+   "fr": {
+    "summary": {
+     "headline": "Rust 1.101.0 permet de régler l'optimisation fonction par fonction",
+     "links": [
+      {
+       "text": "Rust",
+       "title": "Rust (langage)",
+       "url": "https://fr.wikipedia.org/wiki/Rust_(langage)"
+      },
+      {
+       "text": "compilateur",
+       "title": "Compilateur",
+       "url": "https://fr.wikipedia.org/wiki/Compilateur"
+      },
+      {
+       "text": "compilations reproductibles",
+       "title": "Reproducible builds",
+       "url": "https://en.wikipedia.org/wiki/Reproducible_builds"
+      },
+      {
+       "text": "git",
+       "title": "Git",
+       "url": "https://fr.wikipedia.org/wiki/Git"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "L'équipe de Rust a publié la version 1.101.0 de Rust, un langage de programmation conçu pour éviter les erreurs de mémoire. La mise à jour permet aux programmeurs d'indiquer au compilateur comment optimiser chaque fonction. Le compilateur est le programme qui transforme le code en instructions machine.",
+      "Les fonctions peuvent désormais être marquées pour privilégier une petite taille, une grande vitesse ou aucune optimisation. Selon l'équipe, il s'agit d'indications et les résultats ne sont pas garantis.",
+      "Cargo, l'outil de Rust qui sert à compiler le code et à gérer les bibliothèques complémentaires, peut désormais retirer les chemins complets des fichiers dans les programmes compilés. Ces chemins peuvent révéler le nom d'un utilisateur ou son dossier personnel. Ils gênent aussi les compilations reproductibles, qui permettent à chacun de recréer un résultat identique. Selon l'équipe, cette fonction avait été demandée pour la première fois il y a près de dix ans.",
+      "Cargo utilise désormais par défaut le programme git, installé séparément, pour récupérer du code. La nouvelle version ajoute aussi SyncView, qui permet à des threads de partager certaines données en toute sécurité sans perte de vitesse."
+     ],
+     "problems": [],
+     "source": "e055a7b5a23e",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51037898",
+   "id": 51037898,
+   "image": "https://www.rust-lang.org/static/images/rust-social-wide.jpg",
+   "score": 136,
+   "summary": {
+    "article_type": "release",
+    "headline": "Rust 1.101.0 adds per-function optimization controls and path trimming",
+    "links": [
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     },
+     {
+      "text": "compiler",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     },
+     {
+      "text": "reproducible builds",
+      "title": "Reproducible builds",
+      "url": "https://en.wikipedia.org/wiki/Reproducible_builds"
+     },
+     {
+      "text": "git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The Rust team has released version 1.101.0 of Rust, a programming language designed to prevent memory bugs. The update lets programmers tell the compiler, the program that turns code into machine instructions, how to optimize individual functions.",
+     "Functions can now be marked to favor small size, high speed, or no optimization at all. The team says these are hints and results are not guaranteed.",
+     "Cargo, Rust's tool for building code and managing add-on libraries, can now remove full file paths from compiled programs. Such paths can reveal a user's name or home folder and get in the way of reproducible builds, which let anyone recreate identical output. The team says the feature was first requested nearly a decade ago.",
+     "Cargo now uses the separately installed git program to fetch code by default. The release also adds SyncView, which lets threads share some data safely without a speed cost."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798121434,
+   "title": "Rust 1.101.0",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
+  },
+  "51039008": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "trollied",
+   "comments": 89,
+   "discussion": {
+    "additions": [
+     "A commenter who says they ran a Hackintosh around 2015 says it was hard to debug and as troublesome as Linux.",
+     "A commenter who says they built a video app in SwiftUI says the result was small, fast, and easy to extend.",
+     "A commenter notes that the project's networking card is not yet tested, and that running patched macOS makes updates harder for build servers."
+    ],
+    "comment_count": 89,
+    "comments_read": 48,
+    "disagreement": "One commenter argues that macOS is still very good for building native apps, and that its built-in frameworks let small apps stay tiny and polished. Another says Apple's hardware and software work together in ways a custom machine cannot match.",
+    "links": [
+     {
+      "label": "Hackaday article on an earlier Apple Pi macOS port",
+      "url": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/"
+     }
+    ],
+    "main_view": "Most commenters say the project is a fun technical feat, but many argue macOS itself is the weak part of Apple computers. Several say Apple's chips are impressive while the operating system is frustrating.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit avoir utilisé un Hackintosh vers 2015, affirme qu'il était difficile à déboguer et aussi contraignant que Linux.",
+      "Un commentateur, qui dit avoir développé une application vidéo avec SwiftUI, affirme que le résultat était léger, rapide et facile à enrichir.",
+      "Un commentateur relève que la carte réseau du projet n'a pas encore été testée. Il ajoute que faire tourner une version modifiée de macOS complique les mises à jour pour les serveurs de compilation."
+     ],
+     "disagreement": "Un commentateur affirme que macOS reste très bon pour créer des applications natives. Selon lui, ses frameworks intégrés permettent à de petites applications de rester légères et soignées. Un autre estime que le matériel et les logiciels d'Apple fonctionnent ensemble d'une manière qu'une machine assemblée sur mesure ne peut égaler.",
+     "links": [
+      {
+       "label": "Article de Hackaday sur un précédent portage de macOS sur Apple Pi",
+       "url": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent le projet amusant sur le plan technique. Beaucoup estiment toutefois que macOS est lui-même le point faible des ordinateurs Apple. Plusieurs jugent les puces d'Apple performantes, mais le système d'exploitation frustrant.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "3af159797da5",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Jeff Geerling fait tourner macOS sur des ordinateurs Arm non Apple dotés de cartes AMD",
+     "links": [
+      {
+       "text": "Metal",
+       "title": "Metal (API)",
+       "url": "https://fr.wikipedia.org/wiki/Metal_(API)"
+      },
+      {
+       "text": "grands modèles de langage",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "XNU",
+       "title": "XNU",
+       "url": "https://fr.wikipedia.org/wiki/XNU"
+      },
+      {
+       "text": "SIP",
+       "title": "System Integrity Protection",
+       "url": "https://en.wikipedia.org/wiki/System_Integrity_Protection"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Dans un billet de blog, le youtubeur spécialisé Jeff Geerling dit avoir démarré macOS 27 de façon native sur des ordinateurs Arm qui ne sont pas fabriqués par Apple. Il s'agit d'une station de travail System76 Thelio Astra et d'un Raspberry Pi 5.",
+      "Il a utilisé deux projets communautaires, Pectin et Project Malum. Il a aussi écrit son propre pilote, Windfall, qui permet aux cartes graphiques AMD d'utiliser Metal, le système d'Apple pour le graphisme et le calcul sur GPU. Il dit l'avoir « vibecodé », c'est-à-dire conçu en grande partie avec l'aide de l'IA. Le pilote prend en charge les cartes Polaris, RDNA2 et certaines RDNA3.",
+      "Selon Jeff Geerling, une AMD RX 580 branchée sur le Pi a battu un Mac mini M4 d'entrée de gamme pour générer du texte. Le test portait sur de petits grands modèles de langage, des systèmes d'IA qui produisent du texte. Pour exploiter 126 des 128 cœurs de processeur de l'Astra, il a fallu modifier XNU, le cœur de macOS, afin de lever une limite de 64 cœurs. Les cœurs ont atteint 1,6 téraflops dans son test de performance.",
+      "Apple ne prend pas en charge cette configuration. Les utilisateurs doivent désactiver SIP, une protection de sécurité de macOS, et des applications comme Messages et Apple Music ne fonctionnent pas."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "e6878a177091",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51039008",
+   "id": 51039008,
+   "score": 193,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Jeff Geerling runs macOS on non-Apple Arm computers with AMD graphics",
+    "links": [
+     {
+      "text": "Metal",
+      "title": "Metal (API)",
+      "url": "https://en.wikipedia.org/wiki/Metal_(API)"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "XNU",
+      "title": "XNU",
+      "url": "https://en.wikipedia.org/wiki/XNU"
+     },
+     {
+      "text": "SIP",
+      "title": "System Integrity Protection",
+      "url": "https://en.wikipedia.org/wiki/System_Integrity_Protection"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "In a blog post, tech YouTuber Jeff Geerling says he has booted macOS 27 natively on Arm computers not made by Apple. They are a System76 Thelio Astra workstation and a Raspberry Pi 5.",
+     "He used two community projects, Pectin and Project Malum, and wrote his own driver, Windfall, which lets AMD graphics cards use Metal, Apple's system for graphics and GPU computing. He says he \"vibecoded\" it, meaning he built it largely with AI help. It supports Polaris, RDNA2 and some RDNA3 cards.",
+     "According to Geerling, an AMD RX 580 on the Pi beat a base M4 Mac mini at generating text with small large language models, AI systems that produce text. Reaching 126 of the Astra's 128 processor cores required changing XNU, the core of macOS, to lift a 64-core limit. The cores reached 1.6 teraflops in his benchmark.",
+     "Apple does not support the setup. Users must disable SIP, a macOS security protection, and apps such as Messages and Apple Music do not work."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798126971,
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+  },
+  "51039187": {
+   "article_status": "full",
+   "best_rank": 29,
+   "by": "todsacerdoti",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "L'émulateur mGBA publie sa version 0.11.0 après plus de quatre ans",
+     "links": [
+      {
+       "text": "Game Boy Advance",
+       "title": "Game Boy Advance",
+       "url": "https://fr.wikipedia.org/wiki/Game_Boy_Advance"
+      },
+      {
+       "text": "scripts Lua",
+       "title": "Lua",
+       "url": "https://fr.wikipedia.org/wiki/Lua"
+      },
+      {
+       "text": "IA générative",
+       "title": "Intelligence artificielle générative",
+       "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle_g%C3%A9n%C3%A9rative"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Les développeurs de mGBA, un programme qui émule la Game Boy Advance de Nintendo sur d'autres appareils, ont publié la version 0.11.0. Elle comprend environ 1 500 modifications. Elle arrive plus de quatre ans après la version 0.10.0.",
+      "Cette version étend les scripts Lua, qui permettent aux utilisateurs d'écrire de petits programmes complémentaires. Les scripts peuvent désormais dessiner des images, les afficher par-dessus le jeu ou à côté, et lire les commandes du clavier, de la souris et des manettes. La version ajoute aussi des bordures personnalisées, un journal des accès mémoire destiné aux développeurs et un système réécrit pour relier deux consoles émulées.",
+      "Sur la Nintendo 3DS et la PlayStation Vita, les utilisateurs peuvent désormais créer des forwarders, des raccourcis sur l'écran d'accueil qui lancent directement un seul jeu. La version prend aussi en charge davantage de cartouches pirates sans licence.",
+      "Le seul développeur principal du projet indique que la prochaine version sera plus modeste. Il écrit que mGBA applique une règle stricte « pas d'IA générative ». Selon lui, les outils de programmation par IA écrivent du mauvais code et ne règlent pas l'épuisement des mainteneurs. La version abandonne la prise en charge des versions de macOS antérieures à 10.13."
+     ],
+     "problems": [],
+     "source": "f8b73a49d50f",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51039187",
+   "id": 51039187,
+   "image": "https://mgba.io/mgba-256.png",
+   "score": 6,
+   "summary": {
+    "article_type": "release",
+    "headline": "mGBA emulator releases version 0.11.0 after more than four years",
+    "links": [
+     {
+      "text": "Game Boy Advance",
+      "title": "Game Boy Advance",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+     },
+     {
+      "text": "Lua scripting",
+      "title": "Lua",
+      "url": "https://en.wikipedia.org/wiki/Lua"
+     },
+     {
+      "text": "generative AI",
+      "title": "Generative AI",
+      "url": "https://en.wikipedia.org/wiki/Generative_AI"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The developers of mGBA, a program that emulates Nintendo's Game Boy Advance on other devices, have released version 0.11.0. It contains roughly 1,500 changes and comes more than four years after version 0.10.0.",
+     "The release extends Lua scripting, a way for users to write small add-on programs. Scripts can now draw images, display them over or beside the game, and read input from keyboard, mouse and controllers. The release also adds custom borders, a memory access logger for developers and a rewritten system for linking two emulated consoles.",
+     "On the Nintendo 3DS and PlayStation Vita, users can now create forwarders, home-screen shortcuts that launch a single game directly. The release also supports more unlicensed bootleg cartridges.",
+     "The project's sole core developer says the next version will be smaller. He writes that mGBA has a firm \"no generative AI\" policy, arguing that AI coding tools write bad code and do not solve maintainer burnout. The release drops support for macOS versions before 10.13."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798127848,
+   "title": "MGBA 0.11.0",
+   "topics": [
+    "culture",
+    "programming"
+   ],
+   "url": "https://mgba.io/2026/12/23/mgba-0.11.0/"
+  },
+  "51039205": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "Bluestein",
+   "comments": 85,
+   "discussion": {
+    "additions": [
+     "A commenter shares a playable version of a 4-bit melody chip, the UM66T, that plays Christmas tunes such as Jingle Bells and We Wish You a Merry Christmas. Another says the melody sounds wrong in places.",
+     "A commenter notes that the Christmas theme on the site turns on automatically at midnight UTC, which is afternoon in California on December 24.",
+     "A commenter recalls that people once sent ASCII art between monochrome Nokia phones, and that their father brought telex machines home from work to do the same."
+    ],
+    "comment_count": 85,
+    "comments_read": 72,
+    "disagreement": "One commenter argues that Christian morality harmed computing pioneer Alan Turing, which drew a sharp reply calling the view a mental illness. Another asked the thread to keep negativity out.",
+    "links": [
+     {
+      "label": "Luke 2:11 in a modern translation, NRSVue",
+      "url": "https://www.biblegateway.com/passage/?search=Luke%202%3A11&version=NRSVUE"
+     },
+     {
+      "label": "Wikipedia on the timing of pagan Yule celebrations",
+      "url": "https://en.wikipedia.org/wiki/Yule#Timing_of_heathen_Yule_celebrations"
+     },
+     {
+      "label": "Holiday-themed site shared in the thread",
+      "url": "https://xmasxp.com/2026"
+     }
+    ],
+    "main_view": "Most commenters just post holiday greetings, many with ASCII art of trees and Santas. The thread is a casual Christmas Day gathering rather than a discussion of a single topic.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur partage une version jouable de l'UM66T, une puce mélodique 4 bits qui joue des airs de Noël comme Jingle Bells et We Wish You a Merry Christmas. Un autre estime que la mélodie sonne faux par endroits.",
+      "Un commentateur signale que le thème de Noël du site s'active automatiquement à minuit UTC, soit l'après-midi du 24 décembre en Californie.",
+      "Un commentateur rappelle qu'on s'envoyait autrefois de l'art ASCII entre téléphones Nokia à écran monochrome. Il raconte que son père rapportait du travail des téléscripteurs pour faire la même chose."
+     ],
+     "disagreement": "Un commentateur affirme que la morale chrétienne a nui à Alan Turing, pionnier de l'informatique. Un autre lui a répondu sèchement en qualifiant cette opinion de maladie mentale. Un troisième a demandé que le fil reste à l'écart de toute négativité.",
+     "links": [
+      {
+       "label": "Luc 2,11 dans une traduction moderne, la NRSVue",
+       "url": "https://www.biblegateway.com/passage/?search=Luke%202%3A11&version=NRSVUE"
+      },
+      {
+       "label": "Wikipédia sur la date des célébrations païennes de Yule",
+       "url": "https://en.wikipedia.org/wiki/Yule#Timing_of_heathen_Yule_celebrations"
+      },
+      {
+       "label": "Site sur le thème des fêtes partagé dans le fil",
+       "url": "https://xmasxp.com/2026"
+      }
+     ],
+     "main_view": "La plupart des commentateurs se contentent de publier des vœux de fêtes. Beaucoup les accompagnent de dessins en art ASCII représentant des sapins et des pères Noël. Le fil ressemble à une réunion informelle le jour de Noël plutôt qu'à un débat sur un seul sujet.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "414bdd9a02eb",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un utilisateur de Hacker News publie ses vœux de Noël en données de puce musicale",
+     "links": [
+      {
+       "text": "ROM",
+       "title": "Mémoire morte",
+       "url": "https://fr.wikipedia.org/wiki/M%C3%A9moire_morte"
+      },
+      {
+       "text": "LFSR",
+       "title": "Registre à décalage à rétroaction linéaire",
+       "url": "https://fr.wikipedia.org/wiki/Registre_%C3%A0_d%C3%A9calage_%C3%A0_r%C3%A9troaction_lin%C3%A9aire"
+      },
+      {
+       "text": "cents",
+       "title": "Cent (musique)",
+       "url": "https://fr.wikipedia.org/wiki/Cent_(musique)"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un utilisateur de Hacker News a célébré Noël avec un message contenant une reconstitution du contenu de la mémoire mélodique de l'UM66T, une minuscule puce des années 1980 qui joue des airs de Noël.",
+      "Le message cite l'article de Ken Shirriff sur la rétro-ingénierie de cette puce. Il énumère 64 mots de six bits stockés dans la ROM de la puce, ou mémoire morte. Chaque mot associe un code de hauteur sur 4 bits à une durée de note sur 2 bits : croche, noire ou blanche.",
+      "Les données codent trois chansons : « Jingle Bells », « Santa Claus Is Coming to Town » et « We Wish You a Merry Christmas ». Un code de départ placé au début et à la fin fait jouer les airs en boucle.",
+      "Un second tableau montre comment la puce produit chaque note, du sol 4 au do 6. Elle divise une horloge de 32 768 Hz à l'aide d'un LFSR, un circuit simple qui parcourt une suite fixe de valeurs. Les hauteurs obtenues s'écartent des notes justes de 3,1 à 17,3 cents, une unité de mesure de l'accord musical."
+     ],
+     "problems": [
+      "Headline has 15 words (max 14)."
+     ],
+     "source": "66e9cdd01d8a",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51039205",
+   "id": 51039205,
+   "score": 317,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News user posts Christmas greeting as reconstructed chip melody data",
+    "links": [
+     {
+      "text": "ROM",
+      "title": "Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory"
+     },
+     {
+      "text": "LFSR",
+      "title": "Linear-feedback shift register",
+      "url": "https://en.wikipedia.org/wiki/Linear-feedback_shift_register"
+     },
+     {
+      "text": "cents",
+      "title": "Cent (music)",
+      "url": "https://en.wikipedia.org/wiki/Cent_(music)"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A Hacker News user marked Christmas with a post containing a reconstructed dump of the melody memory from the UM66T, a tiny 1980s chip that plays Christmas tunes.",
+     "The post cites Ken Shirriff's article on reverse-engineering the chip. It lists 64 six-bit words stored in the chip's ROM, or read-only memory. Each word combines a 4-bit pitch code with a 2-bit note length of eighth, quarter or half.",
+     "The data encodes three songs: \"Jingle Bells\", \"Santa Claus Is Coming to Town\" and \"We Wish You a Merry Christmas\". A start code at the beginning and end makes the tunes loop.",
+     "A second table shows how the chip produces each note from G4 to C6. It divides a 32,768 Hz clock using an LFSR, a simple circuit that steps through a fixed sequence of values. The resulting pitches miss true notes by between 3.1 and 17.3 cents, a unit of musical tuning."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798127906,
+   "title": "Tell HN: Merry Christmas",
+   "topics": [
+    "hardware",
+    "culture"
+   ]
+  },
+  "51039208": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "tabs_and_coffee",
+   "comments": 95,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a home setup with local models reports about 10 billion output tokens so far and says the hardware has paid for itself. They say most of their usage is for automated photo captioning and selling items.",
+     "Several commenters say the Mac's slow prefill, the stage where a model reads a long prompt before replying, makes long-context work very slow. One commenter gave a figure of several minutes.",
+     "Commenters note that the lease ends with a buyout or return. Returning early means paying the remaining payments in a lump sum, and the machine must be in good condition."
+    ],
+    "comment_count": 95,
+    "comments_read": 83,
+    "disagreement": "A minority argues local hardware pays off over time. One commenter says they have spent about $7,000 on a home setup and already recouped the cost, and others say private, offline use is worth the trade-off.",
+    "links": [
+     {
+      "label": "Artificial Analysis article comparing the Muse Glimmer model's performance",
+      "url": "https://artificialanalysis.ai/articles/muse-glimmer"
+     },
+     {
+      "label": "Synthetic, a low-cost subscription for open-source model tokens",
+      "url": "https://synthetic.new/pricing"
+     },
+     {
+      "label": "OpenCode Go, a low-cost subscription for open-source model tokens",
+      "url": "https://opencode.ai/console/go"
+     }
+    ],
+    "main_view": "Most commenters say the leased Mac Studio is a poor substitute for paid frontier AI subscriptions. They argue the local open models are weaker and slower, and that the monthly cost buys far more cloud usage.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fr": {
+    "discussion": {
+     "additions": [
+      "Un commentateur, qui dit utiliser des modèles locaux sur une installation à domicile, fait état d'environ 10 milliards de tokens générés à ce jour. Il affirme que le matériel s'est remboursé. Il l'utilise surtout pour légender automatiquement des photos et vendre des objets.",
+      "Plusieurs commentateurs disent que le Mac est lent au « prefill », l'étape où un modèle lit une longue requête avant de répondre. Cela rend le travail sur de longs contextes très lent. Un commentateur avance une durée de plusieurs minutes.",
+      "Des commentateurs rappellent qu'en fin de location, il faut racheter la machine ou la rendre. Une restitution anticipée oblige à régler d'un coup les mensualités restantes, et la machine doit être en bon état."
+     ],
+     "disagreement": "Une minorité estime que le matériel local finit par être rentable. Un commentateur dit avoir dépensé environ 7 000 dollars pour une installation à domicile et l'avoir déjà amortie. D'autres affirment qu'un usage privé et hors ligne justifie ce compromis.",
+     "links": [
+      {
+       "label": "Article d'Artificial Analysis comparant les performances du modèle Muse Glimmer",
+       "url": "https://artificialanalysis.ai/articles/muse-glimmer"
+      },
+      {
+       "label": "Synthetic, un abonnement bon marché donnant accès à des tokens de modèles open source",
+       "url": "https://synthetic.new/pricing"
+      },
+      {
+       "label": "OpenCode Go, un abonnement bon marché donnant accès à des tokens de modèles open source",
+       "url": "https://opencode.ai/console/go"
+      }
+     ],
+     "main_view": "La plupart des commentateurs jugent que le Mac Studio en location remplace mal les abonnements payants aux modèles d'IA les plus avancés. Selon eux, les modèles ouverts exécutés en local sont moins performants et plus lents, et le coût mensuel permet d'acheter bien plus d'usage dans le cloud.",
+     "model": "claude-opus-5-5",
+     "problems": [],
+     "source": "273a50450600",
+     "unchecked": false
+    },
+    "summary": {
+     "headline": "Un internaute hésite entre louer un Mac à 10 799 dollars et payer l'IA",
+     "links": [
+      {
+       "text": "fenêtre de contexte",
+       "title": "Grand modèle de langage",
+       "url": "https://fr.wikipedia.org/wiki/Grand_mod%C3%A8le_de_langage"
+      },
+      {
+       "text": "affinage",
+       "title": "Réglage fin",
+       "url": "https://fr.wikipedia.org/wiki/R%C3%A9glage_fin"
+      },
+      {
+       "text": "Apple Silicon",
+       "title": "Apple silicon",
+       "url": "https://fr.wikipedia.org/wiki/Apple_silicon"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "Un utilisateur de Hacker News se demande si la location d'un Apple Studio M5 Ultra doté de 256 Go de mémoire est plus avantageuse qu'un abonnement à un service d'intelligence artificielle. La question figure dans un message publié sur le forum.",
+      "La machine coûte 10 799 dollars ou peut être louée pour 224,16 dollars par mois sur 36 mois, écrit l'auteur. À l'issue du contrat, l'acheteur peut en devenir propriétaire en payant le prix restant plus la taxe sur les ventes, soit environ 3 000 dollars. L'auteur y voit un financement sans intérêts.",
+      "Selon l'auteur, l'ordinateur peut faire tourner simultanément quatre à sept modèles Muse Spark Glimmer. Chacun peut traiter une fenêtre de contexte d'un million de tokens, soit la quantité de texte qu'un modèle peut prendre en compte. La machine permettrait aussi l'affinage, c'est-à-dire l'entraînement complémentaire, de modèles plus petits à poids ouverts, dont les paramètres internes sont publiés.",
+      "L'auteur estime que les entreprises qui développent des services cloud fondés sur Apple Silicon, ainsi que les pénuries de puces, ralentiront la perte de valeur de la machine. Il conclut en demandant aux lecteurs de le dissuader de signer la location."
+     ],
+     "problems": [],
+     "source": "5a6ad0b86968",
+     "unchecked": false
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51039208",
+   "id": 51039208,
+   "score": 89,
+   "summary": {
+    "article_type": "other",
+    "headline": "Forum user asks whether leasing a $10,799 Mac beats AI subscriptions",
+    "links": [
+     {
+      "text": "context window",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "fine-tuning",
+      "title": "Fine-tuning (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)"
+     },
+     {
+      "text": "Apple Silicon",
+      "title": "Apple silicon",
+      "url": "https://en.wikipedia.org/wiki/Apple_silicon"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "A Hacker News user asks whether leasing an Apple Studio M5 Ultra with 256GB of memory beats paying for an AI subscription. The question appears in a forum post.",
+     "The machine costs $10,799.00 or can be leased for $224.16 a month over 36 months, the author writes. At the end, the buyer can pay the remaining price plus sales tax, about $3,000, to own it. The author describes this as interest-free financing.",
+     "The author says the computer can run four to seven Muse Spark Glimmer models at once. Each can handle a context window of 1 million tokens, the amount of text a model can consider. It could also support fine-tuning, or further training of smaller open-weight models, whose internal settings are publicly released.",
+     "The author argues that companies building Apple Silicon cloud services, and chip shortages, will slow the machine's loss of value. The post ends by asking readers to talk the author out of the lease."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798127919,
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "topics": [
+    "hardware",
+    "ai"
+   ]
+  },
+  "51040075": {
+   "article_status": "unavailable",
+   "best_rank": 2,
+   "by": "Jimmc414",
+   "comments": 0,
+   "fr": {
+    "summary": {
+     "headline": "La CIA garde encore secrètes des parties de l'histoire de sa station de Mexico",
+     "links": [
+      {
+       "text": "National Security Archive",
+       "title": "National Security Archive",
+       "url": "https://fr.wikipedia.org/wiki/National_Security_Archive"
+      },
+      {
+       "text": "massacre de Tlatelolco",
+       "title": "Massacre de Tlatelolco",
+       "url": "https://fr.wikipedia.org/wiki/Massacre_de_Tlatelolco"
+      },
+      {
+       "text": "PRI",
+       "title": "Parti révolutionnaire institutionnel",
+       "url": "https://fr.wikipedia.org/wiki/Parti_r%C3%A9volutionnaire_institutionnel"
+      }
+     ],
+     "model": "claude-opus-5-5",
+     "paragraphs": [
+      "La CIA garde encore secrètes de larges parties de son histoire interne des opérations au Mexique. C'est ce qu'a indiqué le 1er octobre 2026 le National Security Archive, un centre de recherche de l'université George Washington.",
+      "Les passages retenus comprennent près de dix pages noircies sur des opérations de la CIA contre des groupes étudiants de gauche. Elles ont précédé le massacre de Tlatelolco, où les forces mexicaines ont tué des manifestants étudiants le 2 octobre 1968. D'autres passages concernent Miguel Nazar Haro, selon l'Archive une source de la CIA et un architecte de l'État de surveillance mexicain. Ils visent aussi des opérations contre des syndicats et des paysans, et des contacts avec des dirigeants du PRI, le parti au pouvoir.",
+      "Selon l'Archive, d'autres dossiers montrent que la station de Mexico a financé pendant des années des étudiants d'extrême droite. En 1967, un responsable de la CIA avait averti que soutenir le groupe MURO faisait plus de mal que de bien à long terme.",
+      "Cette histoire de 539 pages couvre les années 1947 à 1969. Les enquêteurs du Congrès sur l'assassinat de John F. Kennedy en ont reçu 227 pages en 1978. Une version publiée en 2025 reste caviardée. Le conseiller juridique de la Maison Blanche a dit que la CIA pouvait retenir les parties sans lien avec l'assassinat."
+     ],
+     "problems": [
+      "Summary has 219 words (max 215). Cut background first."
+     ],
+     "source": "7a2d574acc15",
+     "unchecked": true
+    }
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51040075",
+   "id": 51040075,
+   "image": "https://nsarchive.gwu.edu/sites/default/files/2026-09/cover.png",
+   "score": 19,
+   "summary": {
+    "article_type": "news",
+    "headline": "CIA still withholds parts of its Mexico City station history",
+    "links": [
+     {
+      "text": "National Security Archive",
+      "title": "National Security Archive",
+      "url": "https://en.wikipedia.org/wiki/National_Security_Archive"
+     },
+     {
+      "text": "Tlatelolco massacre",
+      "title": "Tlatelolco massacre",
+      "url": "https://en.wikipedia.org/wiki/Tlatelolco_massacre"
+     },
+     {
+      "text": "PRI",
+      "title": "Institutional Revolutionary Party",
+      "url": "https://en.wikipedia.org/wiki/Institutional_Revolutionary_Party"
+     }
+    ],
+    "model": "claude-opus-5-5",
+    "paragraphs": [
+     "The CIA is still keeping secret large parts of its internal history of operations in Mexico. The National Security Archive, a research group at George Washington University, said so on October 1, 2026.",
+     "The withheld material includes nearly ten fully blacked-out pages on CIA operations against left-wing student groups. These preceded the Tlatelolco massacre, when Mexican security forces killed student protesters, on October 2, 1968. Other redactions cover Miguel Nazar Haro, whom the Archive calls a CIA asset and an architect of Mexico's surveillance state. They also cover operations against labor and farmworker groups, and contacts with senior members of Mexico's ruling party, the PRI.",
+     "According to the Archive, other CIA files show the Mexico City station funded far-right student extremists for years. In 1967 a CIA official warned that backing the group MURO did more long-term harm than good.",
+     "The 539-page history covers 1947 to 1969. Congressional investigators of John F. Kennedy's assassination received 227 pages of it in 1978. A 2025 release still has redactions. The White House counsel has said the CIA may withhold parts unrelated to the assassination."
+    ],
+    "problems": [
+     "Summary has 182 words (max 180). Cut background first."
+    ],
+    "sources": [],
+    "unchecked": true,
+    "via": "web"
+   },
+   "time": 1798131901,
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "topics": [
+    "policy",
+    "culture"
+   ],
+   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
   }
  }
 }
