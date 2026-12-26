@@ -1,5 +1,7 @@
 """Site files: icons and fonts, the installable-app manifest, the RSS feed, shortcuts and language offer."""
 
+import pytest
+
 import json
 import xml.etree.ElementTree as ET
 
@@ -32,6 +34,7 @@ def test_static_files_are_copied(tmp_path, monkeypatch):
         assert (site / name).exists(), name
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_manifest_per_language(tmp_path, monkeypatch):
     site = build(tmp_path, monkeypatch)
     en = json.loads((site / "manifest.webmanifest").read_text())
@@ -41,6 +44,7 @@ def test_manifest_per_language(tmp_path, monkeypatch):
     assert fr["lang"] == "fr" and fr["scope"] == "../" and fr["icons"][0]["src"] == "../icon-192.png"
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_rss_feed(tmp_path, monkeypatch):
     site = build(tmp_path, monkeypatch)
     channel = ET.parse(site / "feed.xml").getroot().find("channel")
@@ -57,6 +61,7 @@ def test_rss_feed(tmp_path, monkeypatch):
     assert fr.findtext("language") == "fr" and fr.findtext("link") == "https://someone.github.io/newshacker/fr/"
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_feed_without_site_address_has_no_self_link(tmp_path, monkeypatch):
     site = build(tmp_path, monkeypatch, site_url="")
     text = (site / "fr" / "feed.xml").read_text()
@@ -64,6 +69,7 @@ def test_feed_without_site_address_has_no_self_link(tmp_path, monkeypatch):
     assert "atom:link" not in text
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_head_links_and_paths(tmp_path, monkeypatch):
     site = build(tmp_path, monkeypatch)
     en = (site / "index.html").read_text()
@@ -74,6 +80,7 @@ def test_head_links_and_paths(tmp_path, monkeypatch):
     assert 'data-static="../../"' in day and 'href="../feed.xml"' in day
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_shortcuts_and_language_offer(tmp_path, monkeypatch):
     site = build(tmp_path, monkeypatch)
     en, fr = (site / "index.html").read_text(), (site / "fr" / "index.html").read_text()
@@ -98,3 +105,13 @@ def test_no_description_lines_and_short_footer(tmp_path):
     assert '<a href="about.html">How this works</a>' in front
     assert 'class="tabs"' not in front   # one feed, no tabs
     assert not (site / "hn").exists()
+
+
+def test_english_only_site(tmp_path, monkeypatch):
+    """With the French edition off: no FR button, no French offer, and /fr/ forwards to the feed."""
+    site = build(tmp_path, monkeypatch)
+    en = (site / "index.html").read_text()
+    assert "lang-switch" not in en.split("<script>")[0] and 'class="lang-offer"' not in en
+    assert 'hreflang="fr"' not in en and "<kbd>l</kbd>" not in en and "<kbd>j / k</kbd>" in en
+    assert 'url=../index.html' in (site / "fr" / "index.html").read_text()
+    assert not (site / "fr" / "archive").exists()

@@ -308,6 +308,7 @@ def notes_for(names):
                       for n in names]}
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     data = {"spend_usd": {}}
     sections = {"space": {"title": "s"}, "chart": {"title": "c", "text": []}, "nature": {"id": 0},   # the old
@@ -346,6 +347,7 @@ def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     assert list(fr)[:3] == ["xkcd", "vote_an", "songs"]
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_cards_render_in_the_feed(tmp_path):
     http = web()
     record = {"day": DAY, "sections": {}}
@@ -375,3 +377,9 @@ def test_note_lint_covers_the_new_sections():
     result = notes_for(["guardian"])
     assert lint.check_today_notes(result, ["guardian"]) == []
     assert lint.check_today_notes({"notes": []}, ["vote_eu"]) == ["No note for the vote_eu section."]
+
+
+def test_only_english_sources_when_the_french_edition_is_off():
+    names = [name for name, _ in sources.fetch_list()]
+    assert "factcheck_en" in names and "xkcd" in names
+    assert not [name for name, lang in sources.fetch_list() if lang == "fr"]

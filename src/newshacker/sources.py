@@ -428,7 +428,6 @@ def factcheck(http: httpx.Client, day: str, ctx: dict, lang: str) -> dict:
 # The order daily finds take in the feed, old and new mixed so that pictures, lists and votes alternate.
 ORDER = ("space", "xkcd", "vote_an", "chart", "songs", "atlas", "polymarket", "nature", "trends", "books",
          "guardian", "art", "conversation", "vote_eu", "history", "podcasts", "factcheck", "word", "chess")
-LANGS = ("en", "fr")
 
 
 def stored_name(name: str, lang: str) -> str:
@@ -438,7 +437,7 @@ def stored_name(name: str, lang: str) -> str:
 
 def fetch_list() -> list[tuple[str, str | None]]:
     """(stored name, lang) for every new section the run fetches. lang is None for a shared section."""
-    return [(name, None) for name in SHARED] + [(f"{name}_{lang}", lang) for name in EDITION for lang in LANGS]
+    return [(name, None) for name in SHARED] + [(f"{name}_{lang}", lang) for name in EDITION for lang in config.EDITIONS]
 
 
 def fetch(http: httpx.Client, stored: str, lang: str | None, day: str, ctx: dict) -> dict:

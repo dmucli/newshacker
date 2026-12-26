@@ -8,7 +8,7 @@ Tech and world news, explained in plain English, in one feed that mixes three so
 
 The Wikipedia articles and daily finds are spread between the stories, never two in a row. Each card says where it comes from. "Past 7 days" has the same feed for each earlier day.
 
-There is also a French edition at `/fr/`: the Hacker News summaries translated, and French Wikipedia's own most-read list written in French. The FR/EN button in the header switches between them.
+The site summarizes the top 20 stories and the 5 most-read Wikipedia articles. A French edition (`/fr/`, with translated summaries and French Wikipedia's own list) exists in the code but has been switched off since 26 December 2026 to save API spend. To bring it back, set `EDITIONS = ("en", "fr")` in `src/newshacker/config.py`.
 
 The page rebuilds itself twice a day on GitHub, at 7:00 and 19:00 Paris time. Expect about €4 to €5 a day in Claude API fees with both languages, with a hard stop at €10. See [SPEC.md](SPEC.md) for the full design and cost breakdown.
 
@@ -123,7 +123,7 @@ Open `site/index.html` in your browser to see the result. A real run also writes
 | Which Wikipedia pages are hidden under the list (Indian film and TV) | `WIKI_FOLD` and `WIKI_FOLD_LABEL` in `src/newshacker/config.py` |
 | French translations, French Wikipedia entries | `prompts/translate.md`, `prompts/wikipedia_fr.md`, `prompts/banned_fr.txt` |
 | Interface text in both languages | `src/newshacker/i18n.py` |
-| Turn the French edition off for a run | `python run.py --no-french` |
+| Turn the French edition back on | `EDITIONS` in `src/newshacker/config.py` (off since 26 December 2026) |
 | What Claude does when a site blocks our reader | `prompts/article_web.md`, and `WEB_FALLBACK_PER_RUN` in `src/newshacker/config.py` (set to 0 to turn it off) |
 | The daily finds: their sources, notes and French | `src/newshacker/today.py`, `src/newshacker/sources.py` (the newer eleven), `prompts/today.md`, `prompts/today_fr.md`, `templates/_today.html` |
 | Turn the daily finds off for a run | `python run.py --no-today` |

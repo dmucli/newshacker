@@ -446,7 +446,7 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
     # French: translate whatever English text is new or changed since the last run.
     french = record.setdefault("fr", {})
     texts = today.english_texts(record)
-    todo_fr = {k: v for k, v in texts.items() if french.get(k, {}).get("en") != v}
+    todo_fr = {k: v for k, v in texts.items() if french.get(k, {}).get("en") != v} if "fr" in config.EDITIONS else {}
     mark = fingerprint(todo_fr)
     if todo_fr and record.get("fr_failed") != mark:
         try:
@@ -538,11 +538,12 @@ def main(argv: list[str] | None = None) -> int:
             over_budget = run(http, summarizer, data, limit=args.limit, discussions=not args.no_discussions)
             if not over_budget:
                 over_budget = run_topics(summarizer, data)
-            if not over_budget and not args.no_french:
+            french = "fr" in config.EDITIONS and not args.no_french
+            if not over_budget and french:
                 over_budget = run_french(http, summarizer, data)
             if not over_budget and not args.no_wikipedia:
                 over_budget = run_wikipedia(http, summarizer, data)
-            if not over_budget and not args.no_wikipedia and not args.no_french:
+            if not over_budget and not args.no_wikipedia and french:
                 over_budget = run_wikipedia(http, summarizer, data, lang="fr")
             if not args.no_today:
                 # Fetching is free, so it runs even when the budget is spent; the notes wait.

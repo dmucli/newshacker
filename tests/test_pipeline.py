@@ -3,7 +3,7 @@
 import copy
 
 from newshacker import __main__ as app
-from newshacker import render
+from newshacker import config, render
 from newshacker.budget import Budget
 from newshacker.summarize import Summarizer
 from conftest import GOOD_ARTICLE, GOOD_DISCUSSION, FakeClaude
@@ -32,7 +32,7 @@ def test_full_run(http):
     assert "video" in data["stories"]["3"]["no_summary_reason"]
 
     # Article went to Opus with a refusal fallback, discussion to Haiku.
-    assert claude.requests[0]["model"] == "claude-opus-5-5" and claude.requests[0]["fallbacks"] == "default"
+    assert claude.requests[0]["model"] == config.ARTICLE_MODEL and claude.requests[0]["fallbacks"] == "default"
     assert claude.requests[1]["model"] == "claude-haiku-5-5" and "fallbacks" not in claude.requests[1]
     assert data["spend_usd"]  # spend was recorded
 
@@ -59,6 +59,8 @@ def test_lint_failure_triggers_one_rewrite(http):
     assert len(claude.requests) == 3
     retry_prompt = claude.requests[1]["messages"][0]["content"]
     assert "groundbreaking" in retry_prompt and "Em dash" in retry_prompt
+    # The rewrite sends the draft and the problems, not the whole article again.
+    assert "<article>" not in retry_prompt and "Paragraph 7" not in retry_prompt
     assert data["stories"]["1"]["summary"]["unchecked"] is False
 
 
