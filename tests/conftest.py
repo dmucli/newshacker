@@ -143,3 +143,10 @@ def site_in_tmp(tmp_path, monkeypatch):
     """Nothing a test runs writes into the real site/ folder."""
     from newshacker import config
     monkeypatch.setattr(config, "SITE_DIR", tmp_path / "site")
+
+
+@pytest.fixture
+def both_editions(monkeypatch):
+    """The French edition is off on the live site; tests that cover it switch it back on."""
+    from newshacker import config
+    monkeypatch.setattr(config, "EDITIONS", ("en", "fr"))

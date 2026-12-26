@@ -161,8 +161,8 @@ def test_sloppy_result_is_rewritten_without_searching_again():
 
 def test_web_search_cost():
     usage = response([], searches=3).usage
-    expected = 20_000 * 4 / 1e6 + 1_000 * 20 / 1e6 + 0.03
-    assert abs(call_cost_usd(config.ARTICLE_MODEL, usage) - expected) < 1e-9
+    expected = 20_000 * 2 / 1e6 + 1_000 * 10 / 1e6 + 0.03   # Sonnet: $2 in, $10 out, $10 per 1,000 searches
+    assert abs(call_cost_usd("claude-sonnet-5-6", usage) - expected) < 1e-9
 
 
 def test_run_step_once_per_day_and_page(tmp_path, monkeypatch):

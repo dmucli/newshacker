@@ -393,6 +393,7 @@ class Site:
             "article_model": config.ARTICLE_MODEL,
             "discussion_model": config.DISCUSSION_MODEL,
             "wiki_top_n": config.WIKI_TOP_N,
+            "top_n": config.TOP_N,
             "over_budget": over_budget,
         }
 
@@ -403,7 +404,8 @@ class Site:
         """path: where the page sits inside its language's folder, e.g. "archive/2026-12-08.html"."""
         root = "../" * path.count("/")
         other = switch_path or path
-        switch_url = root + ("fr/" if self.lang == "en" else "../") + other
+        # The FR/EN button, only when both editions are built.
+        switch_url = root + ("fr/" if self.lang == "en" else "../") + other if len(config.EDITIONS) > 1 else None
         static = root + ("" if self.lang == "en" else "../")   # icons, fonts, sw.js sit at the site's top
         return self.env.get_template(template).render(**self.common, root=root, static=static,
                                                       switch_url=switch_url, **values)
@@ -489,7 +491,11 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
     site_dir.mkdir(parents=True, exist_ok=True)
     if config.STATIC_DIR.exists():
         shutil.copytree(config.STATIC_DIR, site_dir, dirs_exist_ok=True)
-    for lang in i18n.LANGS:
+    if "fr" not in config.EDITIONS:
+        # The French edition is off: its old address forwards to the English feed.
+        (site_dir / "fr").mkdir(parents=True, exist_ok=True)
+        (site_dir / "fr" / "index.html").write_text(REDIRECT.format(url="../index.html"))
+    for lang in config.EDITIONS:
         site = Site(now, over_budget, lang)
         out = site_dir if lang == "en" else site_dir / lang
         wiki = state.get("wikipedia" if lang == "en" else f"wikipedia_{lang}", {})

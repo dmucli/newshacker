@@ -247,6 +247,7 @@ NOTES = {"notes": [
 ]}
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_run_today_fetches_writes_and_translates():
     data = {"spend_usd": {}}
     french = {"items": [{"key": "space.headline", "text": "Un nuage de poussière en forme de tête de cheval"},
@@ -308,6 +309,7 @@ def test_unreadable_front_page_and_failed_notes():
     assert "note" not in record["sections"]["space"]
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_artwork_picture_is_saved_on_the_site(tmp_path):
     data = {"spend_usd": {}, "stories": {}, "front_page": []}
     site = tmp_path / "site"
@@ -329,6 +331,7 @@ def test_artwork_falls_back_to_the_museum_address(tmp_path):
     assert 'src="https://openaccess-cdn.clevelandart.org/1958.31/1958.31_web.jpg"' in (site / "index.html").read_text()
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_todays_old_chicago_artwork_is_replaced_when_its_picture_is_refused(tmp_path):
     data = {"spend_usd": {}, "stories": {}, "front_page": []}
     site = tmp_path / "site"
@@ -375,6 +378,7 @@ def built(tmp_path, monkeypatch):
     return site
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_today_pages_in_both_languages(tmp_path, monkeypatch):
     site = built(tmp_path, monkeypatch)
     page = (site / "index.html").read_text()
@@ -405,9 +409,17 @@ def test_empty_today_page(tmp_path):
     assert "Nothing here yet" in (site / "index.html").read_text()
 
 
+@pytest.mark.usefixtures("both_editions")
 def test_dry_run_today():
     data = {}
     app.run_today(internet(), app.DryRunSummarizer(), data, now=NOW)
     record = data["today"][DAY]
     assert record["sections"]["space"]["note"]["headline"] == "[Dry run] space"
     assert record["fr"]["art.title"]["fr"].startswith("[FR]")
+
+
+def test_no_translation_when_the_french_edition_is_off():
+    data = {"spend_usd": {}}
+    claude = FakeClaude([NOTES])
+    app.run_today(internet(), Summarizer(claude, Budget(data["spend_usd"])), data, now=NOW)
+    assert len(claude.requests) == 1 and not data["today"][DAY].get("fr")

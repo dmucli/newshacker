@@ -4,11 +4,14 @@ import copy
 from datetime import datetime, timezone
 
 import httpx
+import pytest
 
 from newshacker import __main__ as app
 from newshacker import i18n, lint, render, wikitop
 from newshacker.budget import Budget
 from newshacker.summarize import Summarizer
+
+pytestmark = pytest.mark.usefixtures("both_editions")
 
 from conftest import GOOD_ARTICLE, GOOD_DISCUSSION, FakeClaude
 

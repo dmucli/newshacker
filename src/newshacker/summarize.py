@@ -209,6 +209,19 @@ def prompt(name: str) -> str:
     return (config.PROMPTS_DIR / f"{name}.md").read_text()
 
 
+def fix_request(draft: dict, problems: list[str]) -> str:
+    """The rewrite request: the draft and what's wrong with it, without the source text.
+
+    Resending the whole article doubled the cost of every rewrite; the fixes are about
+    length and style, so the draft alone is enough.
+    """
+    return ("Below is a draft you wrote earlier. The source text is not repeated here.\n\n"
+            f"<draft>\n{json.dumps(draft, ensure_ascii=False, indent=1)}\n</draft>\n\n"
+            "The draft breaks these rules:\n- " + "\n- ".join(problems) +
+            "\n\nWrite a corrected version. Keep every fact, name, number, link and source exactly "
+            "as they are, add nothing new, and fix only the problems listed.")
+
+
 class Summarizer:
     def __init__(self, client: anthropic.Anthropic, budget: Budget):
         self.client = client
@@ -226,7 +239,7 @@ class Summarizer:
             messages=[{"role": "user", "content": user}],
             output_config={"effort": config.EFFORT, "format": {"type": "json_schema", "schema": schema}},
         )
-        if model.startswith("claude-opus"):
+        if model.startswith(("claude-opus", "claude-sonnet")):
             # If a safety filter declines (it happens with security articles), the API
             # retries on another model by itself instead of returning nothing.
             response = self.client.beta.messages.create(
@@ -252,9 +265,7 @@ class Summarizer:
         result = self._call(model, system, user, schema)
         problems = check(result)
         if problems:
-            retry = (f"{user}\n\n<draft>\n{json.dumps(result, ensure_ascii=False, indent=1)}\n</draft>\n\n"
-                     "The draft above breaks these rules:\n- " + "\n- ".join(problems) +
-                     "\n\nWrite a corrected version. Keep the facts, fix only the problems.")
+            retry = fix_request(result, problems)
             try:
                 second = self._call(model, system, retry, schema)
                 second_problems = check(second)
@@ -425,9 +436,7 @@ class Summarizer:
         if not problems:
             return result, problems
         draft = {key: result[key] for key in schema["properties"] if key in result}
-        retry = (f"{user}\n\n<draft>\n{json.dumps(draft, ensure_ascii=False, indent=1)}\n</draft>\n\n"
-                 "The draft above breaks these rules:\n- " + "\n- ".join(problems) +
-                 "\n\nWrite a corrected version. Keep the facts and sources, fix only the problems.")
+        retry = fix_request(draft, problems)
         try:
             second = self._call(config.ARTICLE_MODEL, system, retry, schema)
         except NoSummary:

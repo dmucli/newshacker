@@ -280,6 +280,8 @@ Cost. Routes 1 to 4 are free. Route 5 costs about $0.20 per article (the fetched
 
 ## 11. French edition (v0.6)
 
+Switched off on 26 December 2026 to save API spend (section 18). The code stays; `EDITIONS` in `config.py` brings it back.
+
 The whole site exists in French under `/fr/`, with a FR/EN button in the header. Decided on 8 December 2026: Opus 5.5 translates, and the French Wikipedia tab uses French Wikipedia's own list.
 
 Hacker News. The English summaries stay the source. After each run, every summary or discussion summary on the front page that has no French version, or whose English changed since, is translated by Opus 5.5 (`prompts/translate.md`). One call per text. The French goes through the same style check with a French banned-word list (`prompts/banned_fr.txt`) and slightly looser limits (French runs about 15% longer: 35-word sentences, 14-word headlines). Wikipedia links point to the French article when one exists, found through Wikipedia's own language links, otherwise to the English one. Until a story is translated, the French page shows the English with a short note.
@@ -369,6 +371,21 @@ A fetcher that has nothing new raises `NothingNew`: the run logs "nothing new to
 Claude writes notes, in the same single call as before, for the place, the book, both votes and the editorial, from the source's text only. The editorial note is attributed to the paper. The French edition translates the notes, the xkcd title and hover text, and the Polymarket question.
 
 The Guardian, Le Monde, AFP Fact Check and PolitiFact couldn't be reached from the development container, so their fetchers are written from the feeds' documented format and checked on the first GitHub run. If one fails, the card is simply missing and the log says why. That first run (23 December, 19:00) showed AFP Fact Check refusing automated requests (403) and the PolitiFact address being wrong (404), so the English fact-check now reads FactCheck.org, then PolitiFact's fact-check feed. The Guardian and Le Monde worked.
+
+## 18. Halving the API bill (v0.13)
+
+Decided on 26 December 2026, with the Railway service and the GitHub workflow paused. From 14 to 24 December spend averaged about $5 a day (about €4.65). The morning run, with Wikipedia, cost about $3.20; the evening run about $1.90. Estimated split: Hacker News summaries on Opus 33%, French translations 25%, English and French Wikipedia 25%, web fallbacks 17%, Haiku discussions and the rest 3%.
+
+Changes:
+
+1. French edition off (`EDITIONS = ("en",)`). No translations, no French Wikipedia, no `/fr/` pages; `/fr/index.html` forwards to the English feed. The FR button, the French offer and the `l` shortcut only appear when both editions are built.
+2. Sonnet 5.6 instead of Opus 5.5 for articles, Wikipedia, web fallbacks and daily-find notes. It costs half ($2 / $10 per million tokens) and keeps the server-side fallback when a safety filter declines. Discussions stay on Haiku.
+3. Web fallbacks: 1 per run instead of 5.
+4. Top 20 stories instead of 30.
+5. Rewrites send the draft and the list of problems, not the whole article again. A rewrite used to cost as much as the first call.
+6. Wikipedia: 5 articles a day instead of 10.
+
+Expected spend: about $1.20 a day (about €1.10), down from about $5, so roughly 75% less. The cap stays at €10.
 
 ## Appendix: sample output
 
