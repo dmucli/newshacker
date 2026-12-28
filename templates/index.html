@@ -12,6 +12,7 @@
 {% for entry in entries %}
 {% if entry.kind == "hn" %}{% with s = entry.view, rank = entry.rank %}{% include "_hn.html" %}{% endwith %}
 {% elif entry.kind == "wiki" %}{% with a = entry.view, rank = entry.rank %}{% include "_wiki.html" %}{% endwith %}
+{% elif entry.kind == "trend" %}{% with g = entry.view, rank = entry.rank %}{% include "_trend.html" %}{% endwith %}
 {% else %}{% with item = entry.view %}{% include "_today.html" %}{% endwith %}
 {% endif %}
 {% endfor %}

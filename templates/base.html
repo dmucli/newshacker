@@ -145,12 +145,15 @@
   .kicker { font: 700 .68rem/1.4 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 0 0 .3rem; }
   .kicker.wiki { color: var(--link); }
   .kicker.today { color: var(--flag); }
+  .kicker.trend { color: #1a73e8; }
+  .card.trend .query { font-weight: 600; }
+  .card.trend .source { font: .78rem/1.5 var(--sans); color: var(--muted); margin: .4rem 0 0; }
+  .card.trend .source a { color: var(--muted); }
 
   /* Daily features */
   .today-item .pic { display: block; margin: .2rem 0 .8rem; }
   .today-item .pic img { display: block; width: 100%; height: auto; max-height: 34rem; object-fit: contain;
                          border-radius: 6px; background: var(--panel); }
-  .today-item.history .pic img { max-height: 30rem; object-fit: cover; object-position: top; }
   .today-item .source { font: .78rem/1.5 var(--sans); color: var(--muted); }
   .today-item .source a { color: var(--muted); }
   .today-item.word h2 { font-size: 1.7rem; font-style: italic; font-weight: 600; }
@@ -165,7 +168,7 @@
   .today-item .move { font: 600 .7rem var(--sans); border-radius: 3px; padding: 0 .3rem; margin-left: .3rem; white-space: nowrap; }
   .today-item .move.up, .today-item .move.new { color: #1d7a3a; background: rgba(29, 122, 58, .1); }
   .today-item .move.down { color: #b3261e; background: rgba(179, 38, 30, .1); }
-  ol.chart-list, ol.searches { margin: .4rem 0 .8rem; padding-left: 1.6rem; }
+  ol.chart-list { margin: .4rem 0 .8rem; padding-left: 1.6rem; }
   ol.chart-list li { padding: .3rem 0; border-top: 1px solid var(--line); }
   ol.chart-list li::marker { font: 600 .85rem var(--sans); color: var(--muted); }
   ol.chart-list img { float: left; width: 44px; height: 44px; border-radius: 4px; margin-right: .6rem; object-fit: cover; }
@@ -173,7 +176,6 @@
   ol.chart-list .open { display: block; font: .75rem var(--sans); }
   ol.chart-list .open a { color: var(--link); }
   ol.chart-list li::after { content: ""; display: block; clear: both; }
-  ol.searches li { margin: .45rem 0; }
   .today-item .result { display: inline-block; font: 700 .75rem var(--sans); text-transform: uppercase; letter-spacing: .06em;
     padding: .1rem .45rem; border-radius: 3px; margin: 0 0 .5rem; }
   .today-item .result.adopted { color: #1d7a3a; background: rgba(29, 122, 58, .12); }

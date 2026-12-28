@@ -342,3 +342,30 @@ def test_trend_and_sparkline(tmp_path, monkeypatch):
     page = (tmp_path / "site" / "index.html").read_text()
     assert '<svg class="spark"' in page and "Views per day over 14 days: 1k on the first day, 49k on the last" in page
     assert render.sparkline([0, 0, 0]) is None and render.sparkline([5]) is None
+
+
+def test_pick_skips_pages_explained_recently():
+    picked = wikitop.pick(wiki_http(), DAY, n=10, skip={"Jane_Doe_(actress)"})
+    assert [a["title"] for a in picked] == ["Comet X"]
+
+
+def test_pages_explained_in_the_past_30_days_give_way():
+    data = {"wikipedia": {"2026-12-01": {"day": "2026-12-01", "articles": [
+                {"key": "Jane_Doe_(actress)"}, {"key": "Folded_Film", "folded": True}]}},
+            "wikipedia_shown": {"Comet_X": "2026-11-20", "Old_Page": "2026-10-01", "Same_Day": DAY}}
+    assert app.recently_explained(data, "en", DAY) == {"Jane_Doe_(actress)", "Comet_X"}
+    app.remember_explained(data, "en", {"day": DAY, "articles": [{"key": "Mercury"}, {"key": "Eetha", "folded": True}]})
+    shown = data["wikipedia_shown"]
+    assert shown["Mercury"] == DAY and "Eetha" not in shown and "Old_Page" not in shown and "Comet_X" in shown
+
+
+def test_run_step_skips_yesterdays_pages(monkeypatch):
+    monkeypatch.setattr(wikitop, "latest_day", lambda now=None: DAY)
+    data = {"stories": {}, "front_page": [], "spend_usd": {},
+            "wikipedia": {"2026-12-06": {"day": "2026-12-06", "articles": [
+                {"key": "Jane_Doe_(actress)", "title": "Jane Doe (actress)", "summary": {}}]}}}
+    claude = FakeResearcher([response([publish_block(dict(GOOD, headline="Comet passes closest to Earth",
+                                                          confidence="likely", sources=[]))], searches=0)])
+    app.run_wikipedia(wiki_http(), Summarizer(claude, Budget(data["spend_usd"])), data)
+    assert [a["key"] for a in data["wikipedia"][DAY]["articles"]] == ["Comet_X"]
+    assert data["wikipedia_shown"] == {"Comet_X": DAY}

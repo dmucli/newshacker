@@ -14,7 +14,7 @@ def test_mix_spreads_every_source_and_keeps_each_order():
         assert [e["rank"] for e in entries if e["kind"] == kind] == sorted(e["rank"] for e in entries if e["kind"] == kind)
     order = kinds(entries)
     assert order.startswith("HH") and "W" in order[:4] and "T" in order[:7]
-    assert "WW" not in order and "TT" not in order and "WT" not in order and "TW" not in order
+    assert "WW" not in order and "TT" not in order and "HHH" not in order
     # Wikipedia and the features reach the end of the feed, not only the top.
     assert "W" in order[-8:] and "T" in order[-8:]
 
@@ -36,3 +36,31 @@ def test_day_pages_show_the_wikipedia_list_published_that_day(tmp_path):
     listing = (site / "archive" / "index.html").read_text()
     assert 'href="2026-12-08.html"' in listing and "1 item<" in listing
     assert "url=../index.html" in (site / "wikipedia" / "index.html").read_text()
+
+
+def test_mix_spreads_four_sources_without_two_of_a_kind_in_a_row():
+    entries = render.mix(("hn", list(range(20)), 0), ("today", list(range(15)), 0.15),
+                         ("trend", list(range(5)), 0.35), ("wiki", list(range(5)), 0.6))
+    assert len(entries) == 45
+    order = "".join({"hn": "H", "wiki": "W", "today": "T", "trend": "G"}[e["kind"]] for e in entries)
+    assert "HHH" not in order and "TT" not in order and "WW" not in order and "GG" not in order
+    for kind in ("hn", "wiki", "today", "trend"):
+        assert [e["rank"] for e in entries if e["kind"] == kind] == sorted(e["rank"] for e in entries if e["kind"] == kind)
+    # Every source reaches the bottom third, and the daily finds aren't piled up at the end.
+    tail = order[-15:]
+    assert all(k in tail for k in "HTW") and tail.count("T") <= 8
+
+
+def test_mix_varies_from_day_to_day_but_keeps_each_order():
+    streams = (("hn", list(range(20)), 0), ("today", list(range(15)), 0.15),
+               ("trend", list(range(5)), 0.35), ("wiki", list(range(5)), 0.6))
+    orders = set()
+    for day in ("2026-12-27", "2026-12-28", "2026-12-29"):
+        entries = render.mix(*streams, seed=day)
+        assert entries == render.mix(*streams, seed=day)
+        for kind in ("hn", "today", "trend", "wiki"):
+            assert [e["view"] for e in entries if e["kind"] == kind] == list(range(len(dict((k, v) for k, v, _ in streams)[kind])))
+        order = "".join({"hn": "H", "wiki": "W", "today": "T", "trend": "G"}[e["kind"]] for e in entries)
+        assert "HHH" not in order and "TT" not in order and "WW" not in order and "GG" not in order
+        orders.add(order)
+    assert len(orders) == 3

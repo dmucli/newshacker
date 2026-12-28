@@ -14,11 +14,12 @@ The old tab addresses (wikipedia/index.html, today/index.html) send readers to t
 from __future__ import annotations
 
 import json
+import random
 import shutil
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 from markupsafe import Markup
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -211,17 +212,6 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
             item["alt"] = item["alt"] or s["title"]
             museum = "art_cleveland" if s.get("museum") == "cleveland" else "art"
             item["source"] = f"{t['source'][museum]}, {t['public_domain']}"
-        elif name == "history":
-            caption = t["front_page_of"].format(paper=s["paper"], day=day_label(s["date"], lang))
-            if note.get("found"):
-                item["title"] = tr("history.headline", note["headline"])
-                item["paragraphs"] = [tr("history.text", note["text"])]
-                item["meta"] = [caption]
-            else:
-                item["title"] = caption
-                item["note"] = t["story_unread"]
-            item["alt"] = caption
-            item["source"] = f"{t['source']['history']}, {t['public_domain']}"
         elif name == "word":
             item["title"] = s["word"]
             item["senses"] = [{"pos": t["pos"].get(sense["pos"], sense["pos"]),
@@ -246,6 +236,34 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
         item["meta"] = [Markup.escape(m) if not isinstance(m, Markup) else m for m in item["meta"]]
         item["untranslated"] = item["kind"] in pending
     return items
+
+
+def trend_views(record: dict, lang: str = "en") -> list[dict]:
+    """One card per top Google search of the day, in traffic order."""
+    t = STRINGS[lang]
+    section = (record or {}).get("sections", {}).get(sources.stored_name("trends", lang))
+    if not section:
+        return []
+    views = []
+    for rank, s in enumerate(section.get("items", []), start=1):
+        summary = s.get("summary")
+        read = s.get("read") or (s.get("news") or [{}])[0] or {}
+        link = read.get("url") or s.get("news_url") or f"https://www.google.com/search?q={quote(s['query'])}"
+        views.append({
+            "query": s["query"],
+            "kicker": t["trend_kicker"].get(section.get("geo"), t["trend_kicker"]["US"]).format(n=rank),
+            "headline": summary["headline"] if summary else (s.get("headline") or s["query"]),
+            "link": link,
+            "source": read.get("source") or s.get("news_source", ""),
+            "traffic_label": f"{s['traffic_label']} {t['searches']}" if s.get("traffic_label") else "",
+            "summary_html": linkify(summary["paragraphs"], [Link(**l) for l in summary.get("links", [])]) if summary else None,
+            "unchecked": bool(summary and summary.get("unchecked")),
+            "no_summary": t["trend_no_summary"] if s.get("no_summary_reason") else t["no_summary_yet"],
+            "image": s.get("image") if str(s.get("image", "")).startswith("https://") else None,
+            "trends_url": section.get("url", "https://trends.google.com/trending"),
+            "track": f"gs-{record.get('day', '')}-{s['query']}",
+        })
+    return views
 
 
 def number(n: int | float, lang: str) -> str:
@@ -288,7 +306,7 @@ def new_item(item: dict, name: str, s: dict, note: dict, t: dict, tr, lang: str)
                           else "",
                           "move_class": "new" if e.get("move") == "new" else
                           "up" if isinstance(e.get("move"), int) and e["move"] > 0 else "down"}
-                         for e in s["items"]]
+                         for e in s["items"][:config.SONGS_SHOWN if name == "songs" else None]]
         item["apple_label"] = t["open_apple_music" if name == "songs" else "open_apple_podcasts"]
         item["spotify_label"] = t["open_spotify"]
         item["image"] = None
@@ -320,11 +338,6 @@ def new_item(item: dict, name: str, s: dict, note: dict, t: dict, tr, lang: str)
                          "change": round(100 * (o.get("change") or 0))} for i, o in enumerate(s["outcomes"])]
         item["note"] = t["poly_note"]
         item["image"] = None
-    elif name == "trends":
-        item["title"] = s["items"][0]["query"]
-        item["searches"] = [{**q, "traffic_label": f"{q['traffic_label']} {t['searches']}" if q.get("traffic_label") else ""}
-                            for q in s["items"]]
-        item["image"] = None
     elif name == "conversation":
         item["title"] = s["title"]
         item["meta"] = [s["author"]] if s.get("author") else []
@@ -344,25 +357,40 @@ def new_item(item: dict, name: str, s: dict, note: dict, t: dict, tr, lang: str)
         item["alt"] = s["title"]
 
 
-def mix(*streams: tuple[str, list, float]) -> list[dict]:
+def mix(*streams: tuple[str, list, float], seed: str | None = None) -> list[dict]:
     """Weave several lists into one feed, keeping each list's own order.
 
     streams: (kind, items, offset). Each list is spread evenly over the feed: item i of a
-    list of n sits at (i + offset) / n. The offsets make the first Wikipedia and daily items
-    land among the first few stories instead of all at the very top. After that, two items
-    that aren't Hacker News stories never follow each other while stories remain.
+    list of n sits at (i + offset) / n, so every source reaches from the top to the end.
+    Then, going down the feed, an item never follows one of the same kind, except Hacker
+    News stories, at most two in a row. Until 28 December 2026 only stories could sit
+    between the other items, which piled the daily finds up at the bottom.
+
+    seed: with one (the day), each item moves a little up or down its slot, the same way
+    all day, so the feed doesn't fall into the same rhythm every day.
     """
+    rng = random.Random(seed) if seed is not None else None
     keyed = []
     for order, (kind, items, offset) in enumerate(streams):
         for i, item in enumerate(items):
-            keyed.append(((i + offset) / len(items), order, kind, i + 1, item))
+            jitter = rng.uniform(-0.45, 0.45) if rng else 0.0
+            keyed.append(((i + offset + jitter) / len(items), order, kind, i + 1, item))
     keyed.sort(key=lambda k: (k[0], k[1]))
-    pending = [{"kind": kind, "rank": rank, "view": item} for _, _, kind, rank, item in keyed]
+    # The sort decides which kind goes in each slot; each kind's items then fill its slots
+    # in their own order, so a shift never puts story 5 above story 4.
+    queues: dict[str, list] = {}
+    for _, _, kind, rank, item in sorted(keyed, key=lambda k: (k[1], k[3])):
+        queues.setdefault(kind, []).append({"kind": kind, "rank": rank, "view": item})
+    pending = [queues[kind].pop(0) for _, _, kind, _, _ in keyed]
     woven: list[dict] = []
+
+    def fits(entry: dict) -> bool:
+        if not woven or woven[-1]["kind"] != entry["kind"]:
+            return True
+        return entry["kind"] == "hn" and not (len(woven) > 1 and woven[-2]["kind"] == "hn")
+
     while pending:
-        pick = 0
-        if woven and woven[-1]["kind"] != "hn" and pending[0]["kind"] != "hn":
-            pick = next((i for i, entry in enumerate(pending) if entry["kind"] == "hn"), 0)
+        pick = next((i for i, entry in enumerate(pending) if fits(entry)), 0)
         woven.append(pending.pop(pick))
     return woven
 
@@ -394,6 +422,7 @@ class Site:
             "discussion_model": config.DISCUSSION_MODEL,
             "wiki_top_n": config.WIKI_TOP_N,
             "top_n": config.TOP_N,
+            "trends_top_n": config.TRENDS_TOP_N,
             "over_budget": over_budget,
         }
 
@@ -432,7 +461,11 @@ class Site:
         """The feed page. day is set for a past day's page and left out for the front page."""
         articles, folded = self.wiki_views(wiki)
         items = today_view(features or {}, self.lang, local)
-        entries = mix(("hn", stories, 0), ("wiki", articles, 0.5), ("today", items, 0.8))
+        # The daily finds come in a different order each day (the same all day long).
+        random.Random((features or {}).get("day", "")).shuffle(items)
+        searches = trend_views(features or {}, self.lang)
+        entries = mix(("hn", stories, 0), ("today", items, 0.15), ("trend", searches, 0.35), ("wiki", articles, 0.6),
+                      seed=(features or {}).get("day") or day or "")
         fold_label = config.WIKI_FOLD_LABEL.get(self.lang, "")
         title = self.t["day_title"].format(day=self.label(day)) if day else self.t["feed_title"]
         return self.page("index.html", path, page_title=title, description=self.t["feed_description"],
@@ -520,7 +553,8 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
             record = wiki.get(previous_day(day))
             (out / "archive" / f"{day}.html").write_text(site.feed(
                 f"archive/{day}.html", stories, record, features.get(day), local, day, older, newer))
-            count = len(stories) + len(site.wiki_views(record)[0]) + len(today_view(features.get(day) or {}, lang))
+            count = (len(stories) + len(site.wiki_views(record)[0]) + len(today_view(features.get(day) or {}, lang))
+                     + len(trend_views(features.get(day) or {}, lang)))
             listing.append({"day": day, "label": day_label(day, lang), "count": count})
         (out / "archive" / "index.html").write_text(site.days(listing))
 

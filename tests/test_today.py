@@ -186,14 +186,6 @@ def test_art_falls_back_to_chicago():
     assert "404" in work["fallback_reason"] or "HTTPStatusError" in work["fallback_reason"]
 
 
-def test_history_prefers_a_known_paper_front_page():
-    page = today.history(internet(), DAY)
-    assert page["date"] == "1926-12-09"
-    assert page["paper"] == "Evening star (Washington, D.C.)"
-    assert page["url"] == "https://www.loc.gov/resource/sn83045462/1926-12-09/ed-1/?sp=1"
-    assert "/full/pct:25/" in page["image"]
-    assert "SENATE PASSES TAX BILL" in page["text"]
-
 
 def test_word_of_the_day():
     word = today.word(internet(), DAY)
@@ -240,10 +232,6 @@ NOTES = {"notes": [
      "text": "Georges Seurat painted people resting by the Seine on the island of La Grande Jatte. He built the "
              "picture from small dots of pure colour that mix in the eye, a method later called pointillism. "
              "He spent two years on it, the museum says."},
-    {"section": "history", "found": True, "headline": "Senate passed the tax bill",
-     "text": "The Senate passed the revenue bill on December 9, 1926, the Evening Star reported on its front "
-             "page. The paper said the vote followed weeks of debate over rates. It gave no final count in the "
-             "lines that could be read from the scan."},
 ]}
 
 
@@ -262,7 +250,7 @@ def test_run_today_fetches_writes_and_translates():
     assert record["sections"]["art"]["note"]["headline"] == "A Paris park scene built from small dots"
     assert len(claude.requests) == 2
     material = claude.requests[0]["messages"][0]["content"]
-    assert "Kruger" in material and "SENATE PASSES" in material and "petrichor" not in material
+    assert "Kruger" in material and "SENATE PASSES" not in material and "petrichor" not in material
     assert "<source>" in claude.requests[1]["messages"][0]["content"]
     assert record["fr"]["space.headline"]["fr"].startswith("Un nuage")
     assert "invented" not in record["fr"]
@@ -290,16 +278,7 @@ def test_a_broken_source_does_not_stop_the_others():
     assert all(r["model"] == config.TRANSLATE_MODEL for r in later.requests)
 
 
-def test_unreadable_front_page_and_failed_notes():
-    data = {"spend_usd": {}}
-    notes = {"notes": [dict(n, found=False, headline="", text="") if n["section"] == "history" else n
-                       for n in NOTES["notes"]]}
-    app.run_today(internet(), Summarizer(FakeClaude([notes, {"items": []}]), Budget({})), data, now=NOW)
-    history = data["today"][DAY]["sections"]["history"]
-    assert history["note"]["found"] is False
-    page = render.Site(NOW).feed("index.html", [], None, data["today"][DAY])
-    assert "be read automatically from the scan" in page
-
+def test_refused_notes_are_tried_again_then_left():
     # A refused call is tried once more on a later run, then left alone.
     data = {"spend_usd": {}}
     for _ in range(3):
@@ -354,7 +333,7 @@ def test_old_days_are_dropped():
 
 
 def test_notes_lint():
-    sections = ["space", "nature", "art", "history"]
+    sections = ["space", "nature", "art"]
     assert lint.check_today_notes(NOTES, sections) == []
     bad = json.loads(json.dumps(NOTES))
     bad["notes"][0]["text"] = "Too short."
@@ -363,7 +342,7 @@ def test_notes_lint():
     problems = lint.check_today_notes(bad, sections)
     assert any("space: text has 2 words" in p for p in problems)
     assert any("nature: headline uses a colon" in p for p in problems)
-    assert "No note for the history section." in problems
+    assert "No note for the art section." in problems
 
 
 # --- Page ------------------------------------------------------------------------
@@ -384,11 +363,10 @@ def test_today_pages_in_both_languages(tmp_path, monkeypatch):
     page = (site / "index.html").read_text()
     assert (site / "archive" / f"{DAY}.html").exists()
     for kicker in ("Space picture of the day", "Chart of the day", "Nature photo of the day", "Artwork of the day",
-                   "100 years ago today", "Word of the day", "Chess puzzle of the day"):
+                   "Word of the day", "Chess puzzle of the day"):
         assert kicker in page
-    assert page.index("Space picture") < page.index("Chart of the day") < page.index("Chess puzzle")
+    assert "100 years ago" not in page
     assert "<i>Pantera pardus</i>" in page and "Photographed in Kruger" in page
-    assert "Senate passed the tax bill" in page and "Front page of Evening star" in page
     assert 'class="board"' in page and "Qf3xf7" in page and "White to move" in page
     assert "petrichor" in page and "The distinctive scent of rain" in page
     assert 'referrerpolicy="no-referrer"' in page
@@ -423,3 +401,14 @@ def test_no_translation_when_the_french_edition_is_off():
     claude = FakeClaude([NOTES])
     app.run_today(internet(), Summarizer(claude, Budget(data["spend_usd"])), data, now=NOW)
     assert len(claude.requests) == 1 and not data["today"][DAY].get("fr")
+
+
+def test_chart_skips_one_shown_in_the_past_week():
+    shown = {"https://ourworldindata.org/data-insights/child-mortality"}
+    assert today.chart(internet(), DAY, shown)["title"] == "Older insight"
+    with pytest.raises(ValueError):
+        today.chart(internet(), DAY, shown | {"https://ourworldindata.org/data-insights/old"})
+    # The run step passes the charts of the earlier days.
+    data = {"today": {"2026-12-08": {"day": "2026-12-08", "sections": {"chart": {"url": next(iter(shown))}}}}}
+    app.run_today(internet(), app.DryRunSummarizer(), data, now=NOW)
+    assert data["today"][DAY]["sections"]["chart"]["title"] == "Older insight"

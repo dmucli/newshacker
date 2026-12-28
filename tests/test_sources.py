@@ -13,7 +13,7 @@ from newshacker import lint, render, sources, today
 from newshacker.budget import Budget
 from newshacker.summarize import Summarizer
 
-from conftest import FakeClaude
+from conftest import ARTICLE_HTML, GOOD_ARTICLE, FakeClaude
 
 DAY = "2026-12-23"
 NOW = datetime(2026, 12, 23, 6, 0, tzinfo=timezone.utc).timestamp()
@@ -261,6 +261,9 @@ def test_trends_sorted_by_traffic_per_edition():
     searches = sources.trends(web(), DAY, ctx(), "fr")
     assert searches["geo"] == "FR" and [s["query"] for s in searches["items"]] == ["big search", "small search"]
     assert searches["items"][0]["headline"] == "Big news & more"
+    assert searches["items"][0]["news"] == [{"title": "Big news & more", "url": "https://news.example/big",
+                                              "source": "Example"}]
+    assert searches["items"][1]["news"] == []
 
 
 def test_conversation_keeps_to_the_edition_language():
@@ -312,8 +315,8 @@ def notes_for(names):
 def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     data = {"spend_usd": {}}
     sections = {"space": {"title": "s"}, "chart": {"title": "c", "text": []}, "nature": {"id": 0},   # the old
-                "art": {"title": "a"}, "history": {}, "word": {"senses": []}, "chess": {}}           # seven, done
-    data["today"] = {DAY: {"day": DAY, "sections": {**sections}, "note_tries": {n: 9 for n in today.NOTED[:4]}}}
+                "art": {"title": "a"}, "word": {"senses": []}, "chess": {}}                          # six, done
+    data["today"] = {DAY: {"day": DAY, "sections": {**sections}, "note_tries": {n: 9 for n in ("space", "nature", "art")}}}
     claude = FakeClaude([notes_for(["atlas", "books", "vote_an", "vote_eu", "guardian"]), {"items": []}])
     http = web(broken={"factcheck.org", "politifact"})
     assert app.run_today(http, Summarizer(claude, Budget(data["spend_usd"])), data, now=NOW) is False
@@ -360,7 +363,9 @@ def test_cards_render_in_the_feed(tmp_path):
                                              "text": NOTE_TEXT, "unchecked": False}
     items = render.today_view(record, "en")
     assert {i["kind"] for i in items} >= {"xkcd", "atlas", "songs", "podcasts", "books", "vote_an", "vote_eu",
-                                          "polymarket", "trends", "conversation", "guardian"}
+                                          "polymarket", "conversation", "guardian"}
+    assert "trends" not in {i["kind"] for i in items}   # each search is a card of its own (render.trend_views)
+    assert [g["query"] for g in render.trend_views(record, "en")][:1] == ["big search"]
     site = tmp_path / "site"
     render.write_site({"stories": {}, "front_page": [], "today": {DAY: record}}, now=NOW, site_dir=site,
                       archive_dir=tmp_path / "archive")
@@ -383,3 +388,70 @@ def test_only_english_sources_when_the_french_edition_is_off():
     names = [name for name, _ in sources.fetch_list()]
     assert "factcheck_en" in names and "xkcd" in names
     assert not [name for name, lang in sources.fetch_list() if lang == "fr"]
+
+
+def test_songs_card_lists_the_top_three():
+    songs = sources.songs(web(), DAY, ctx(), "en")
+    songs["items"] = [dict(e, rank=i + 1) for i, e in enumerate(songs["items"] * 4)]   # ten or so, as on Apple
+    card = render.today_view({"day": DAY, "sections": {"songs_en": songs}}, "en")[0]
+    assert len(card["chart"]) == 3 and len(songs["items"]) > 3
+
+
+def search_record():
+    trends = {"geo": "US", "url": "https://trends.google.com/trending?geo=US", "items": [
+        {"query": "big search", "traffic": 2000, "traffic_label": "2,000+", "headline": "Big news",
+         "news_url": "https://refused.example/a", "news_source": "Refused",
+         "news": [{"title": "Big news", "url": "https://refused.example/a", "source": "Refused"},
+                  {"title": "Rust 2.0 released", "url": "https://blog.example.com/rust", "source": "Example Blog"}]},
+        {"query": "no news", "traffic": 100, "traffic_label": "100+", "headline": "", "news_url": "",
+         "news_source": "", "news": []}]}
+    return {"spend_usd": {}, "stories": {}, "front_page": [],
+            "today": {DAY: {"day": DAY, "sections": {"trends_en": trends}}}}
+
+
+def test_each_google_search_becomes_a_summarized_card(tmp_path):
+    def handler(request):
+        if request.url.host == "blog.example.com":
+            return httpx.Response(200, text=ARTICLE_HTML, headers={"content-type": "text/html"})
+        return httpx.Response(404, request=request)
+
+    http = httpx.Client(transport=httpx.MockTransport(handler))
+    data = search_record()
+    claude = FakeClaude([GOOD_ARTICLE])
+    assert app.run_trends(http, Summarizer(claude, Budget(data["spend_usd"])), data, now=NOW) is False
+    big, none = data["today"][DAY]["sections"]["trends_en"]["items"]
+    assert big["summary"]["headline"] == GOOD_ARTICLE["headline"] and big["read"]["source"] == "Example Blog"
+    assert "no_summary_reason" in none and "summary" not in none
+    prompt = claude.requests[0]["messages"][0]["content"]
+    assert '"big search"' in prompt and "the US" in prompt and "Paragraph 3" in prompt
+    # Nothing is paid for twice.
+    again = FakeClaude([])
+    app.run_trends(http, Summarizer(again, Budget(data["spend_usd"])), data, now=NOW)
+    assert again.requests == []
+
+    site = tmp_path / "site"
+    render.write_site(data, now=NOW, site_dir=site, archive_dir=tmp_path / "archive")
+    page = (site / "index.html").read_text()
+    assert "Google searches in the US · No. 1" in page and GOOD_ARTICLE["headline"] in page
+    assert 'href="https://blog.example.com/rust"' in page and "2,000+ searches" in page
+    assert "Google searches in the US · No. 2" in page and "No news article about this search could be read" in page
+
+
+def test_daily_finds_order_changes_from_day_to_day():
+    sections = {
+        "xkcd": {"title": "x", "image": "https://imgs.xkcd.com/x.png", "url": "https://xkcd.com/1/"},
+        "atlas": {"title": "a", "text": "Some words here.", "place": "Ohio", "url": "https://www.atlasobscura.com/a"},
+        "books": {"title": "b", "url": "https://openlibrary.org/b", "author": "A"},
+        "conversation_en": {"title": "c", "summary": "Words.", "url": "https://theconversation.com/c"},
+        "factcheck_en": {"title": "f", "text": "Words.", "source": "FactCheck.org", "url": "https://factcheck.org/f"},
+    }
+    kinds = ("xkcd", "atlas", "books", "conversation", "factcheck")
+    site = render.Site(NOW)
+
+    def order(day):
+        page = site.feed("index.html", [], None, {"day": day, "sections": sections})
+        assert all(f'id="{k}"' in page for k in kinds)
+        return sorted(kinds, key=lambda k: page.index(f'id="{k}"'))
+
+    assert order("2026-12-23") == order("2026-12-23")
+    assert len({tuple(order(f"2026-12-{d:02d}")) for d in range(1, 11)}) > 1
