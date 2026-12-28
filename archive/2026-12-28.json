@@ -1,0 +1,1230 @@
+{
+ "day": "2026-12-28",
+ "stories": {
+  "51027024": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "jethronethro",
+   "comments": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51027024",
+   "id": 51027024,
+   "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d69d9bf0437a800a950c15c967156823",
+   "score": 29,
+   "summary": {
+    "article_type": "news",
+    "headline": "Scientists find ancient African continental core can crack apart",
+    "links": [
+     {
+      "text": "craton",
+      "title": "Craton",
+      "url": "https://en.wikipedia.org/wiki/Craton"
+     },
+     {
+      "text": "electrical resistivity",
+      "title": "Electrical resistivity and conductivity",
+      "url": "https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity"
+     },
+     {
+      "text": "fault",
+      "title": "Fault (geology)",
+      "url": "https://en.wikipedia.org/wiki/Fault_(geology)"
+     },
+     {
+      "text": "Continental rifts",
+      "title": "Rift",
+      "url": "https://en.wikipedia.org/wiki/Rift"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "An ancient fault has reawakened inside the Kalahari craton, a 3.7-billion-year-old continental core, according to researchers. Their findings show that such cores, long considered too rigid to tear apart, sometimes have weak spots.",
+     "A magnitude 6.5 earthquake shook the craton in eastern Botswana in April 2017. Scientists from Columbia University and the Botswana International University of Science and Technology then gathered rock samples near the site. They also used electrical resistivity measurements, which track how strongly rock resists electric current, to image the ground below. They found that a fault, or fracture in the rock, last active 180 million years ago was moving again.",
+     "Continental rifts, where land pulls apart, usually follow weaker rock around the edges of cratons. Only a handful are known to have broken across one, including the rift that opened the Labrador Sea between Canada and Greenland.",
+     "The research was published in the journal Tectonics. Any breakup of the Kalahari craton would take many millions of years."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798051111,
+   "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
+  },
+  "51038736": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "FabianCarbonara",
+   "comments": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51038736",
+   "id": 51038736,
+   "image": "https://fabian-kuebler.com/posts/polished-christmas-present/social-card.jpg",
+   "score": 5,
+   "summary": {
+    "article_type": "other",
+    "headline": "Blogger turns old Kindle into picture frame as Christmas gift",
+    "links": [
+     {
+      "text": "jailbroken",
+      "title": "Privilege escalation",
+      "url": "https://en.wikipedia.org/wiki/Privilege_escalation"
+     },
+     {
+      "text": "Telegram",
+      "title": "Telegram (software)",
+      "url": "https://en.wikipedia.org/wiki/Telegram_(software)"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     },
+     {
+      "text": "OpenSCAD",
+      "title": "OpenSCAD",
+      "url": "https://en.wikipedia.org/wiki/OpenSCAD"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on fabian-kuebler.com, the author describes turning an old Kindle Paperwhite 2 into a picture frame for a close friend. The Christmas present shows Calvin and Hobbes comic strips, with a 3D-printed frame and its own gift box.",
+     "The Kindle is jailbroken, meaning altered to get around the maker's restrictions, and Amazon's interface is stopped at startup. Photos and messages from chosen chats on Telegram, a messaging app, appear over the comic until dismissed. If something breaks, the friend can switch on remote access so the author can fix it from home.",
+     "The author used Claude, an AI system made by Anthropic, to help design the frame. Claude wrote the design as a file for OpenSCAD, software that builds 3D models from written instructions. Claude Code, the company's programming tool, could also tap through the frame's screens and check the results.",
+     "The Kindle's battery is poor, so the frame stays plugged in for now. Amazon's tree picture still appears for a few seconds during startup. The author has published the code and 3D files on GitHub."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798125707,
+   "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/"
+  },
+  "51072633": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "quantumauditlab",
+   "comments": 179,
+   "discussion": {
+    "additions": [
+     "A commenter who says they read the paper reports it is rigorous, and the authors say AI agents mainly helped with code, not the core ideas.",
+     "Commenters note that SHA-512 has 80 steps, and that the attack gets much harder at step 39, where the cost jumps by a very large factor.",
+     "A commenter says Git has supported SHA-256 for several years, and GitHub now lets users pick SHA-256 for new repositories."
+    ],
+    "comment_count": 179,
+    "comments_read": 86,
+    "disagreement": "Some commenters argue that attacks on hash functions keep improving over time, so users should move to larger security margins now. One commenter says AI is speeding up this progress, while others say claims that AI can break sound math are overstated.",
+    "links": [
+     {
+      "label": "arXiv paper describing the new collision attacks",
+      "url": "https://arxiv.org/abs/2612.11613"
+     },
+     {
+      "label": "Site where commenters say the result was checked",
+      "url": "https://collisions.zksecurity.xyz/"
+     },
+     {
+      "label": "Essay on how long hash functions stay in use",
+      "url": "https://valerieaurora.org/hash.html"
+     }
+    ],
+    "main_view": "Most commenters say the paper breaks only a weakened form of SHA-512, with 38 of 80 steps, so standard SHA-512 remains safe. Many see the result as real progress in attacks that is still far from a practical threat.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51072633",
+   "id": 51072633,
+   "image": "https://eprint.iacr.org/img/iacrlogo.png",
+   "score": 604,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers report first practical collisions for 37-step and 38-step SHA-512",
+    "links": [
+     {
+      "text": "SHA-512",
+      "title": "SHA-2",
+      "url": "https://en.wikipedia.org/wiki/SHA-2"
+     },
+     {
+      "text": "collision",
+      "title": "Hash collision",
+      "url": "https://en.wikipedia.org/wiki/Hash_collision"
+     },
+     {
+      "text": "compressions",
+      "title": "One-way compression function",
+      "url": "https://en.wikipedia.org/wiki/One-way_compression_function"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Sitong Yuan and Hongbo Yu have produced the first practical collisions for 37-step and 38-step versions of SHA-512, according to their paper. SHA-512 is a standard function that computes a digital fingerprint of data. A collision means two different messages with the same fingerprint. The results apply to shortened versions of the function, which run only some of its steps.",
+     "The authors measure effort in compressions, or runs of the function's core scrambling operation. The 37-step attack takes about 2^52.39 compressions and 99.29 MiB of memory. The 38-step attack takes 2^53.58 compressions and 7.06 GiB. The researchers confirmed both with actual pairs of colliding messages. The previous practical record, under the standard starting settings, was 36 steps.",
+     "The paper also lowers the estimated cost of attacking 39 steps from about 2^101 to 2^93.01 compressions. That attack remains theoretical. To check their method, the authors produced a related collision that starts from a chosen internal state instead of the standard one. The paper is a preprint."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798369856,
+   "title": "New Collision Attacks on SHA-512",
+   "topics": [
+    "security"
+   ],
+   "url": "https://eprint.iacr.org/2026/3595"
+  },
+  "51073734": {
+   "article_status": "unavailable",
+   "best_rank": 20,
+   "by": "_mpn_",
+   "comments": 79,
+   "discussion": {
+    "additions": [
+     "A commenter who says they ran a Windows 95 shareware newsletter in 1996 and 1997 says most apps then were under 2MB because of slow modems.",
+     "A commenter says the 1.44MB figure is slightly off. A high-density floppy holds about 1.47 million bytes, which is about 1.41 MiB, and FAT12 formatting leaves about 1.39 MiB free.",
+     "A commenter says that 3.5-inch disks could be formatted to hold about 1.8MB with special tools, though this needed good-quality disks."
+    ],
+    "comment_count": 79,
+    "comments_read": 63,
+    "disagreement": "One commenter argues that the catalog lists old versions, and many programs have grown far larger since. Another says the site's size limit excludes most modern GUI frameworks, so few current apps could qualify.",
+    "links": [
+     {
+      "label": "Online version of about 200 catalog apps running in a Windows emulator",
+      "url": "https://tiny.greg.technology/"
+     },
+     {
+      "label": "Portable freeware site that lists the size of each app",
+      "url": "https://portablefreeware.com"
+     },
+     {
+      "label": "Related site on floppy-disk-sized software",
+      "url": "https://floppynet.org"
+     }
+    ],
+    "main_view": "Most commenters enjoy the catalog as a nostalgic look at the floppy-disk era. Many say they used these small programs years ago, and several say the site shows how bloated modern software has become.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51073734",
+   "id": 51073734,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 375,
+   "time": 1798379112,
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://tinyapps.org/"
+  },
+  "51074546": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "joshstrange",
+   "comments": 609,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work with these systems says that training large models needs very fast links between many machines. So crowd-sourced training over the internet is far too slow. Other commenters say sharing already-trained open models across many machines is practical.",
+     "A commenter notes that a major AI lab was accused of hiding a block from its own model, and says this fits a pattern of secrecy at that company.",
+     "One commenter points out that the open-source tools behind early AI research were freely available, so the labs did not pull up a ladder they themselves built on."
+    ],
+    "comment_count": 609,
+    "comments_read": 160,
+    "disagreement": "Several commenters argue that safety concerns are real and that labs should not be dismissed. They ask who else could decide what is acceptable if not the labs or the government, and some say open access to powerful models carries serious risks.",
+    "links": [
+     {
+      "label": "TechCrunch report on Anthropic delaying a model and calling for laws to slow frontier AI",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+     },
+     {
+      "label": "Dwarkesh Patel essay proposing to close the gap between internal and external AI models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+     },
+     {
+      "label": "Wikipedia article on the Australia Card, a rejected national ID proposal",
+      "url": "https://en.wikipedia.org/wiki/Australia_Card"
+     }
+    ],
+    "main_view": "Most commenters think the article overstates the risk of frontier AI labs locking out open models. Many doubt that lawmakers or other countries would let a few companies control the technology, and several note that open models are already close to the frontier.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51074546",
+   "id": 51074546,
+   "image": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg",
+   "score": 1415,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger warns AI companies are limiting what users can build",
+    "links": [
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     },
+     {
+      "text": "OpenAI",
+      "title": "OpenAI",
+      "url": "https://en.wikipedia.org/wiki/OpenAI"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "open-weight",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay on joshstrange.com, the author argues that AI companies Anthropic and OpenAI are \"pulling up the ladder\" against would-be competitors. The author says new announcements show the firms will not let people use their models to create rival ones.",
+     "The author objects to private companies or governments deciding what people may do with large language models, AI systems that process and write text. The essay calls the restriction on model training anti-competitive. It also says safeguards can stop users from finding or fixing bugs in their own code.",
+     "The author fears that only leading AI labs, their wealthy partners or the military will get the strongest models. The essay warns that governments could use such control to hide uncomfortable truths or detect dissidents.",
+     "If the labs continue, the author writes, the only way out is open models, including open-weight ones, whose inner numerical settings are published. The author says these are also under threat."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798383758,
+   "title": "Pulling up the ladder, locking down the future",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+  },
+  "51075712": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "matthewmatthew",
+   "comments": 100,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a database project reports GPU JSON parsing backends for several chips, with throughput far above a single CPU core on their own benchmark.",
+     "Commenters point to earlier work: a 2018 article by Raph Levien on GPU JSON parsing, and a cuJSON paper and code from AutomataLab that appear to cover similar ground.",
+     "A commenter says a GTA Online loading-time problem came from a slow JSON parser, and that repeated string-length calls were the cause, not the GPU."
+    ],
+    "comment_count": 100,
+    "comments_read": 83,
+    "disagreement": "One commenter argues the GPU could still win for large files or when data already sits in GPU memory, and that shared-memory chips reduce the transfer cost. Others reply that the threshold is rarely reached in real use.",
+    "links": [
+     {
+      "label": "2018 article by Raph Levien on GPU JSON parsing",
+      "url": "https://raphlinus.github.io/personal/2018/05/10/toward-gpu-json-parsing.html"
+     },
+     {
+      "label": "cuJSON code from AutomataLab",
+      "url": "https://github.com/AutomataLab/cuJSON"
+     }
+    ],
+    "main_view": "Most commenters like the pun name but doubt a GPU is worth it for typical JSON. Moving data to and from the graphics card costs more time than the parsing saves. Several say the method is an old idea, previously published by others.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51075712",
+   "id": 51075712,
+   "score": 557,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Blog post shows how graphics chips can start reading JSON files",
+    "links": [
+     {
+      "text": "parsing",
+      "title": "Parsing",
+      "url": "https://en.wikipedia.org/wiki/Parsing"
+     },
+     {
+      "text": "JSON",
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON"
+     },
+     {
+      "text": "GPUs",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     },
+     {
+      "text": "finite state machine",
+      "title": "Finite-state machine",
+      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on chunkofcoal.com, the author outlines a method for parsing JSON, or working out its structure, entirely on GPUs. JSON is a common text format for data, and GPUs are chips that run thousands of tasks simultaneously.",
+     "The difficulty is that reading text seems to require going in order. For example, a comma may separate two values or simply be part of a quoted phrase. Knowing which depends on what came before.",
+     "The author's solution uses a finite state machine, a model that switches between set conditions as it reads. Here there are three: outside quoted text, inside it, or just after a backslash, which changes how the next character is read. The chip works out the result of all three possibilities for each character at once, then combines those results in parallel.",
+     "This first installment covers only finding quoted text, the first of six steps. It uses pleasant, a library the author is building for Rust, a programming language."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798390260,
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "http://chunkofcoal.com/posts/gpu-json/"
+  },
+  "51079804": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "andsoitis",
+   "comments": 66,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have a background in computing notes that editing specific parts of a model has only been done on very small networks, not large AI systems.",
+     "A commenter says the Great Depression was different because the US was far less urban then, so more people could grow their own food and housing was cheaper.",
+     "A commenter points out that the article's tax idea resembles a value added tax, which many European countries already use at rates of 20 to 25 percent."
+    ],
+    "comment_count": 66,
+    "comments_read": 51,
+    "disagreement": "Several commenters argue that the article's proposals, such as taxing AI agents, would not offset job losses, since AI companies earn far less than the wages they displace. One commenter says a far more likely outcome is a violent conflict driven by economic upheaval.",
+    "links": [
+     {
+      "label": "Wikipedia article on the Copernican principle, which one commenter cites against human-centered views of the future",
+      "url": "https://en.wikipedia.org/wiki/Copernican_principle"
+     },
+     {
+      "label": "US Bureau of Labor Statistics page on software developer jobs and pay",
+      "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+     },
+     {
+      "label": "Wikipedia article on the Gartner hype cycle, a model of how new technologies gain and lose attention",
+      "url": "https://en.wikipedia.org/wiki/Gartner_hype_cycle"
+     }
+    ],
+    "main_view": "Most commenters doubt the article's upbeat future, where AI brings abundance and stays under human control. Many expect economic power to concentrate among a few owners, and several say the article glosses over the hard parts.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51079804",
+   "id": 51079804,
+   "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
+   "score": 121,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay imagines AI made safer through passports, insurance and energy taxes",
+    "links": [
+     {
+      "text": "Royal Society",
+      "title": "Royal Society",
+      "url": "https://en.wikipedia.org/wiki/Royal_Society"
+     },
+     {
+      "text": "AI agent",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a fictional essay on the website of the Royal Society, Britain's science academy, a narrator in 2050 describes AI benefiting society. The narrator, an 82-year-old scientist who helped build AI, argues that taking the worries of the 2020s seriously helped things turn out well.",
+     "In this account, every AI agent, software that pursues goals by itself, carries a revocable digital passport. Companies using agents must insure them, and verified safer agents cost less to cover. Unsafe agents that cause accidents or cross red lines lose their passports.",
+     "Governments also tax agents according to the energy they use. The money helps narrow the gap between rich and poor and supports countries through unemployment. The tax also slows events enough to give people more time to react, and pushes the industry to save energy.",
+     "The narrator writes that AI changed lives deeply, especially childhood. It also came to grasp cause and effect, letting doctors tell which treatment will help a particular patient."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798417176,
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "topics": [
+    "ai",
+    "policy"
+   ],
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+  },
+  "51079811": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "maplet",
+   "comments": 22,
+   "discussion": {
+    "additions": [
+     "One commenter says they are building a benchmark that uses code-execution glitches in games to test AI models on exploit writing. They say this framing gets past safety filters more easily than other tasks.",
+     "A commenter who says they work on game-playing AI reports training a neural network to play a soccer game using a common learning method. They say the work is ongoing.",
+     "A commenter notes that Super Mario Bros. has been studied by fans for over 40 years, and that they expect humans would have found this technique eventually without AI."
+    ],
+    "comment_count": 22,
+    "comments_read": 12,
+    "disagreement": "One commenter argues the hobby can still be fun, pointing to chess, sudoku and speed cubing, where machines already beat people but humans keep playing. Another says tool-assisted speedruns were always faster than humans, so AI changes little there.",
+    "links": [
+     {
+      "label": "GitHub repositories for the benchmark suite described by a commenter",
+      "url": "https://github.com/orgs/BaseOfACEBench/repositories"
+     },
+     {
+      "label": "YouTube channel posting videos of the benchmark's game exploit results",
+      "url": "https://www.youtube.com/@BaseOfACEBench"
+     }
+    ],
+    "main_view": "Most commenters treat the Super Mario Bros. code-execution result as a notable feat that AI helped make possible. Many say the speedrunning community is upset because a fun human hobby now has machine competition.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51079811",
+   "id": 51079811,
+   "score": 80,
+   "summary": {
+    "article_type": "other",
+    "headline": "Neural network runs inside Super Mario Bros. using only controller inputs",
+    "links": [
+     {
+      "text": "neural network",
+      "title": "Neural network (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+     },
+     {
+      "text": "arbitrary code execution",
+      "title": "Arbitrary code execution",
+      "url": "https://en.wikipedia.org/wiki/Arbitrary_code_execution"
+     },
+     {
+      "text": "tool-assisted speedrun",
+      "title": "Tool-assisted speedrun",
+      "url": "https://en.wikipedia.org/wiki/Tool-assisted_speedrun"
+     },
+     {
+      "text": "emulator",
+      "title": "Emulator",
+      "url": "https://en.wikipedia.org/wiki/Emulator"
+     },
+     {
+      "text": "Transformer",
+      "title": "Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on echo.ls, the author reports running a neural network, software that learns patterns, inside 1985's Super Mario Bros. Controller inputs inserted it into the game's memory, and it then beat World 1-1 on its own. The author used Gemini 4 Neon to construct the inputs.",
+     "The work builds on a memory bug in World 1-2 that Mikola Lysenko exploited. It allows arbitrary code execution, meaning players can make the game run their own instructions. On Christmas Day, Lysenko posted a record tool-assisted speedrun, a software-aided playthrough, lasting 0:56.839.",
+     "Lysenko found the bug with ratnes, an emulator, or program imitating the Nintendo console, while studying the fastest possible completion time.",
+     "Neon also built a small version of a Transformer, the design behind GPT-style chatbots, inside the game. The upload uses 1,797 of the console's 2,048 bytes of main memory. According to the post, others have used the bug to run Pong, Minesweeper and a calculator."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798417273,
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://echo.ls/smb1-ace/"
+  },
+  "51079983": {
+   "article_status": "unavailable",
+   "best_rank": 6,
+   "by": "geerlingguy",
+   "comments": 53,
+   "discussion": {
+    "additions": [
+     "A commenter who says they led the Galaxy team at Red Hat until 2024 says holiday outages were normally covered by an on-call engineer, though they cannot confirm current policy.",
+     "A commenter who says they consult for infrastructure companies reports a sharp rise in attacks over recent months, leaving teams less time to respond.",
+     "Commenters point out that Ansible Automation Hub can mirror collections internally, so teams can keep working during an outage of the public site."
+    ],
+    "comment_count": 53,
+    "comments_read": 41,
+    "disagreement": "One commenter argues that taking a widely used automation platform offline is the right call when problems are suspected. That commenter also says the lack of updates may reflect staff not being allowed to speak publicly.",
+    "links": [
+     {
+      "label": "alai, a tool one commenter suggests for downloading dependencies during the outage",
+      "url": "https://docs.alai.sh"
+     },
+     {
+      "label": "Ansible forum thread on the Galaxy outage",
+      "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+     },
+     {
+      "label": "Zig project post on handling traffic from CI systems",
+      "url": "https://ziglang.org/news/migrate-to-self-hosting/"
+     }
+    ],
+    "main_view": "Most commenters say the Ansible Galaxy outage is unusual in its length and in IBM's silence, with no updates or estimated recovery time. Several link it to a wider wave of security attacks on Linux systems.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51079983",
+   "id": 51079983,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 144,
+   "time": 1798418803,
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://status.ansible.community"
+  },
+  "51080048": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "cwaffles",
+   "comments": 245,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested on a Linux laptop reports longer battery life than on macOS, though they had not run formal tests yet.",
+     "One commenter explains that a window manager blur bug made scrolling redraw each frame nine times, and fixing it saved about 1 watt.",
+     "Another commenter who says they reported real-use figures on an M5 Air during train travel found about 3 watts median draw, and a 15-hour charge on one battery."
+    ],
+    "comment_count": 245,
+    "comments_read": 101,
+    "disagreement": "Several commenters argue the power savings are real but smaller at normal screen brightness. One calculation suggests the video gain drops to about 1.7× once a typical backlight draw is included, and the idle gain to about 1.15×.",
+    "links": [
+     {
+      "label": "Aurora device page for the M1 Max 14-inch",
+      "url": "https://aurorasilicon.org/devices/?device=j314c"
+     },
+     {
+      "label": "Linux phone project on seL4 by a commenter",
+      "url": "https://github.com/kvuj/Librem5-seL4"
+     },
+     {
+      "label": "A commenter's own power draw measurements",
+      "url": "https://tg.st/u/m1vsm5powerdraw.html"
+     }
+    ],
+    "main_view": "Most commenters doubt the headline battery figures. Many say the 2.8× gain is measured against an older Linux setup, and that the idle tests ran only 12 seconds and were extrapolated to hours.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51080048",
+   "id": 51080048,
+   "score": 456,
+   "summary": {
+    "article_type": "other",
+    "headline": "Linux display changes cut power use on Apple's M4 Max",
+    "links": [
+     {
+      "text": "Linux",
+      "title": "Linux",
+      "url": "https://en.wikipedia.org/wiki/Linux"
+     },
+     {
+      "text": "GPU",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     },
+     {
+      "text": "HDMI",
+      "title": "HDMI",
+      "url": "https://en.wikipedia.org/wiki/HDMI"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Changes to how Linux, the free operating system, drives the M4 Max chip's display cut power use, according to a technical write-up. The display hardware now handles still pictures and video itself, letting the GPU, the chip's graphics processor, stay asleep.",
+     "For video playing in a window, GPU wake-ups fell from 242 a second to 0.6, the write-up says. Extra power drawn by the GPU and the chip's larger processor cores dropped from 1.93 watts to 0.07 watts. Previously, the GPU redrew every video frame.",
+     "When nothing on screen moves, the display now repeats the last picture on its own, 24 times a second. Small screen updates no longer trigger a full round of adjustments to the mini-LEDs, the tiny lights behind the screen.",
+     "An optional setting also switches off power to an empty HDMI port, saving 150.5 milliwatts. The port still detects when something is plugged in."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798419404,
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://axxzywastaken.github.io/aurora-feed/"
+  },
+  "51080118": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "Curiositry",
+   "comments": 60,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have used RSS for about 30 years reads news and blogs daily, then deletes unread items after a week.",
+     "A commenter who says they worked on a feed reader describes using a local AI model to rank feed items by the user's interests.",
+     "A commenter says Reddit ended its RSS feeds, and that this cut off a source of deal alerts and news for many long-time users."
+    ],
+    "comment_count": 60,
+    "comments_read": 59,
+    "disagreement": "A few commenters argue that algorithmic feeds are a good thing, since nobody can read the whole internet and curated picks save time. One says an open, transparent algorithm would be better than none at all.",
+    "links": [
+     {
+      "label": "Hacker News RSS feeds, including front-page-only versions",
+      "url": "https://hnrss.github.io/"
+     },
+     {
+      "label": "Lighthouse Feed Finder, a tool for finding hidden RSS feeds on websites",
+      "url": "https://lighthouseapp.io/tools/feed-finder"
+     },
+     {
+      "label": "JSON Feed, a JSON-based alternative to RSS",
+      "url": "https://www.jsonfeed.org/"
+     }
+    ],
+    "main_view": "Most commenters say RSS readers pile up too many unread posts, so people give up or never start. Several say the real barrier is that most people do not know RSS exists or do not want to curate feeds themselves.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51080118",
+   "id": 51080118,
+   "image": "https://dynomight.net/img/feed-readers/morgen-p%C3%A5-promenade.jpg",
+   "score": 145,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger argues feed readers are unpopular because using them feels bad",
+    "links": [
+     {
+      "text": "feed reader",
+      "title": "News aggregator",
+      "url": "https://en.wikipedia.org/wiki/News_aggregator"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay, the writer of the blog Dynomight argues that most people avoid feed readers because the experience is not good enough. A feed reader, a program that gathers new posts from subscribed blogs, lets people choose what they follow. The author likes them but says most people who try one give up.",
+     "One problem, the author writes, is unread counts, which make reading feel like a growing list of chores. Another is a single list of all new posts, where frequent publishers crowd out others. The author says readers should show what is new and interesting while keeping everything easy to find. Meeting all those goals at once appears impossible, so designers must make trade-offs.",
+     "Suggested designs include grouping blogs by how often the user reads them, or showing a few recent posts under each blog. The author also proposes simple filtering rules or algorithms that learn from ratings or reading habits, with the user in control. Podcast apps, which dropped unread counts, offer some ideas."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798420081,
+   "title": "Why people don't use RSS readers",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://dynomight.net/feed-readers/"
+  },
+  "51080177": {
+   "article_status": "unavailable",
+   "best_rank": 9,
+   "by": "cookiengineer",
+   "comments": 270,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have worked on a Wikipedia-based game app reports that one player collected 32 cards while visiting Tokyo.",
+     "A commenter who says they run a large email service says their delivery rates come from lessons learned running a customer support platform's mail system for several years.",
+     "A commenter who says they tried an AI model on a systems programming language project says the model lost track of how many specification layers interacted. When challenged, it gave up its suggestions."
+    ],
+    "comment_count": 270,
+    "comments_read": 134,
+    "disagreement": "One commenter argues that a flood of quickly built software is itself a problem, calling much of it junk that nobody needs. Another replies that personal software has value even when others would not use it.",
+    "links": [
+     {
+      "label": "Mathri, a fast mathematical library",
+      "url": "https://github.com/lifthrasiir/mathri"
+     },
+     {
+      "label": "M-Lab speed test, cited as a more reliable alternative to Ookla",
+      "url": "https://speed.measurementlab.net/"
+     },
+     {
+      "label": "bb, an IDE that builds itself, mentioned in a reply",
+      "url": "https://getbb.app/"
+     }
+    ],
+    "main_view": "Most commenters describe personal tools they built for their own use, such as budgeting systems, games, and utilities. Many say AI coding assistants made these projects possible in spare time.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51080177",
+   "id": 51080177,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 107,
+   "time": 1798420496,
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "topics": [
+    "programming"
+   ]
+  },
+  "51080492": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "kakedadaba",
+   "comments": 44,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used to work in the Lean and math field says the benchmark scores are impressive, but the formal proofs are still messy.",
+     "A commenter who says they are rebuilding the proof in their own logic language reports that the work is taking days, not weeks, using a Claude model.",
+     "Another commenter notes the authors are university researchers, not a company, and says the team broke the proof into smaller problems with checkable answers before running reinforcement learning."
+    ],
+    "comment_count": 44,
+    "comments_read": 30,
+    "disagreement": "One commenter doubts the result says much about the new math itself. They argue that fine-tuning on any research-level proofs would give similar gains, and that the Riemann Hypothesis proof is no different.",
+    "links": [
+     {
+      "label": "arXiv paper cited as an example of human-written mathematics",
+      "url": "https://arxiv.org/html/1811.12230v3"
+     }
+    ],
+    "main_view": "Most commenters focus on the training method, not the math. Many argue that checking synthetic data with Lean, a proof-checking program, keeps quality high and avoids model collapse. Several also debate whether the release helps China's image or the rest of the field.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51080492",
+   "id": 51080492,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "score": 99,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Researchers use Riemann hypothesis proof to train AI in mathematics",
+    "links": [
+     {
+      "text": "Riemann hypothesis",
+      "title": "Riemann hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+     },
+     {
+      "text": "Lean",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     },
+     {
+      "text": "open-weight models",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Researchers have turned a computer-checked proof of the Riemann hypothesis into training material that improved AI models' mathematical proving, their paper says. The Riemann hypothesis is a long-standing conjecture about how prime numbers are distributed.",
+     "According to the paper, Levent Alpöge released the proof in November 2026, developed with the AI model Claude. Its library has more than 17 million lines of Lean, a language for writing proofs that computers can check.",
+     "The researchers made practice problems from intermediate steps and unfinished proofs. Four \"teacher\" AI models proposed solutions, which were checked in Lean. The resulting dataset, Riemann-8K, has 8,058 worked examples drawn from 4,139 theorems.",
+     "The team used it to further train three open-weight models, which are AI systems that are publicly downloadable. In all 12 test comparisons, one attempt after training succeeded more often than four attempts before. For one model, Qwen3.8-27B, success within four attempts rose from 39.34% to 70.49% on miniF2F, a public test. On another, ProofNet, it rose from 8.60% to 22.04%."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798422556,
+   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://arxiv.org/abs/2612.32252"
+  },
+  "51080837": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "stefan_",
+   "comments": 337,
+   "discussion": {
+    "additions": [
+     "A commenter who says they analyzed the file reports that it was a 255 KB encrypted binary with no local key. The key arrived only when Anthropic enabled the test server-side, and the code then sent an encrypted report back.",
+     "Anthropic said in a post that the test was aimed at finding account farms and people reselling access to Claude, and that it did not read users' chats. The company said it had turned the test off.",
+     "A commenter notes that Claude Code's auto-update has long downloaded code that users cannot read, so the trust issue is not new."
+    ],
+    "comment_count": 337,
+    "comments_read": 138,
+    "disagreement": "Several commenters argue the collected signals look like ordinary device fingerprinting used to catch account resellers, and that calling it a trojan is hyperbole. One says the data resembles what standard online shops collect.",
+    "links": [
+     {
+      "label": "English write-up of the analysis of the encrypted binary",
+      "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"
+     },
+     {
+      "label": "Repository with the raw binaries for inspection",
+      "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
+     }
+    ],
+    "main_view": "Most commenters say Anthropic shipped an encrypted program inside Claude Desktop that collects data from users' computers, and that users could not inspect it. Many call this a trojan, while some compare it to standard anti-fraud or anti-cheat tools.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51080837",
+   "id": 51080837,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "score": 1201,
+   "summary": {
+    "article_type": "other",
+    "headline": "Addy Osmani says Claude Desktop test targeted account resellers",
+    "links": [
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     },
+     {
+      "text": "trojan",
+      "title": "Trojan horse (computing)",
+      "url": "https://en.wikipedia.org/wiki/Trojan_horse_(computing)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A test run on some Claude Desktop accounts aimed to catch account farms and access resellers, Addy Osmani said on December 27, 2026. Account farms are operations that control large numbers of accounts.",
+     "In a post on X, Osmani wrote that reselling access to Claude, an AI system, is against \"our policy\". He said the test did not read users' chats and has been turned off.",
+     "Osmani said more would be shared about how it works under a condition that is cut off in the available text. The excerpt does not describe what the test did on users' computers. It also does not use the word \"trojan\", which appears in the Hacker News title and refers to software with hidden functions."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798425135,
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+  },
+  "51080911": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "jacobobryant",
+   "comments": 30,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a similar stack on one home machine reports it works well. Another says they use one-node Kubernetes at home for running containers.",
+     "One commenter says that for personal apps, they find coding agents unnecessary and enjoy writing code themselves.",
+     "A commenter who says they built a similar system for the last two months says it struggles with frontend work. They say they now test designs with simulated users who return screenshots."
+    ],
+    "comment_count": 30,
+    "comments_read": 24,
+    "disagreement": "Several commenters argue that the setup described is just a local development environment, with no parts for unattended work running in parallel. They say the term software factory is being misused.",
+    "links": [
+     {
+      "label": "Infrastructure setup published by a commenter as an example of a mature GitOps setup",
+      "url": "https://git.shivering-isles.com/shivering-isles/infrastructure-gitops/"
+     }
+    ],
+    "main_view": "Most commenters treat the post as a personal home-server setup rather than a true software factory. Many say the self-hosted tools, such as K3s and ArgoCD, are useful for their own sake.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51080911",
+   "id": 51080911,
+   "image": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
+   "score": 67,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Developer describes home setup where AI agents build web apps",
+    "links": [
+     {
+      "text": "vibe coding",
+      "title": "Vibe coding",
+      "url": "https://en.wikipedia.org/wiki/Vibe_coding"
+     },
+     {
+      "text": "Kubernetes",
+      "title": "Kubernetes",
+      "url": "https://en.wikipedia.org/wiki/Kubernetes"
+     },
+     {
+      "text": "Forgejo",
+      "title": "Forgejo",
+      "url": "https://en.wikipedia.org/wiki/Forgejo"
+     },
+     {
+      "text": "Tailscale",
+      "title": "Tailscale",
+      "url": "https://en.wikipedia.org/wiki/Tailscale"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a developer describes a home server setup for vibe coding, or building software by prompting AI. AI agents can propose code changes, but they cannot merge them and so cannot put them live. Creating a new app still only requires prompting an agent and approving some of its proposals, the author writes.",
+     "The server runs k3s, a version of Kubernetes, software that manages and runs applications. It also hosts Forgejo, a tool that stores code and handles proposed changes. The author keeps it all off the public internet using Tailscale, a service that links devices in a private network. The agents are mostly directed from an Android tablet.",
+     "The author has moved all their apps to the system and finds it very convenient. For 2027, they plan to return to Yakread, one of those apps. Other projects, including this setup, will get blog posts instead of published code, because meeting other people's needs is still hard."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798425720,
+   "title": "My Little Software Factory",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://obryant.dev/p/little-software-factory/"
+  },
+  "51081074": {
+   "article_status": "unavailable",
+   "best_rank": 1,
+   "by": "pavel_lishin",
+   "comments": 80,
+   "discussion": {
+    "additions": [
+     "A commenter who says they teach and write for a living says that preparing to explain something makes scattered ideas fall into place.",
+     "A commenter who says they have ADHD says AI tools help them start big tasks by suggesting one small first step.",
+     "A commenter quotes physicist Richard Feynman saying his notebooks were not a record of his thinking but the thinking itself."
+    ],
+    "comment_count": 80,
+    "comments_read": 64,
+    "disagreement": "Several commenters say they think by talking, or by reviewing their own words, and that writing is not needed for that. One says the same process can also reinforce existing biases and create a false sense of understanding.",
+    "links": [
+     {
+      "label": "A commenter's blog post arguing against outsourcing writing to AI",
+      "url": "https://lambdaland.org/posts/2026-08-07-ai-writing-stupid/"
+     },
+     {
+      "label": "Essay by Paul Graham on writing and thinking",
+      "url": "https://paulgraham.com/writes.html"
+     },
+     {
+      "label": "Wikipedia article on animal language, shared as a related point",
+      "url": "https://en.wikipedia.org/wiki/Animal_language"
+     }
+    ],
+    "main_view": "Most commenters agree that writing helps people think. Several say the act of putting ideas on paper exposes gaps and errors that stay hidden in the head.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51081074",
+   "id": 51081074,
+   "score": 313,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Historian Lynn Hunt argues that writing produces new thoughts",
+    "links": [
+     {
+      "text": "American Historical Association",
+      "title": "American Historical Association",
+      "url": "https://en.wikipedia.org/wiki/American_Historical_Association"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay published in February 2010, historian Lynn Hunt argues that writing creates thoughts rather than simply recording ones already in the writer's mind. The piece appeared in Perspectives, a publication of the American Historical Association.",
+     "Hunt, of the University of California, Los Angeles, says putting words down gives shape to half-formed ideas and leads to new ones. She guesses that the physical act of writing stirs up the brain.",
+     "Her first rule for facing a blank page is not to look at notes, because rereading and reorganizing them produces no pages. Her second is to build momentum, adding pages steadily while revising earlier ones.",
+     "Hunt calls revision the most important part of writing. She argues that anxiety about being judged leads authors to hide behind jargon and unclear prose. She also says graduate history programs should pay more attention to teaching writing."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1798426746,
+   "title": "Writing Leads to Thinking",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
+  },
+  "51081476": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "ircompute",
+   "comments": 7,
+   "hn_url": "https://news.ycombinator.com/item?id=51081476",
+   "id": 51081476,
+   "score": 87,
+   "summary": {
+    "article_type": "release",
+    "headline": "University of Arizona systems remain down after cybersecurity incident",
+    "links": [
+     {
+      "text": "Brightspace",
+      "title": "D2L",
+      "url": "https://en.wikipedia.org/wiki/D2L"
+     },
+     {
+      "text": "Duo",
+      "title": "Cisco",
+      "url": "https://en.wikipedia.org/wiki/Cisco"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The University of Arizona's systems remain unavailable following a cybersecurity incident on December 24, the university said in a December 27 update. Its campus wireless network, email and Zoom are among the services affected.",
+     "Systems requiring a NetID, the university's login account, are down. These include Brightspace, an online platform for coursework, and Microsoft 365 applications such as Outlook and Teams. The university said it had removed access to such systems as a precaution.",
+     "Winter session classes will be briefly delayed. The university said its teams are working with outside vendors and cyber experts to restore access, but it could not give a definitive timeline. An investigation is in its early stages.",
+     "The university asked people to report suspicious email activity or unexpected prompts from Duo, a tool that confirms logins with a second step."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798429535,
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "topics": [
+    "security"
+   ],
+   "url": "https://it.arizona.edu/incident"
+  },
+  "51081568": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "kevinburke",
+   "comments": 18,
+   "hn_url": "https://news.ycombinator.com/item?id=51081568",
+   "id": 51081568,
+   "score": 40,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger urges Anthropic to build a large housing complex in San Francisco",
+    "links": [
+     {
+      "text": "IPO",
+      "title": "Initial public offering",
+      "url": "https://en.wikipedia.org/wiki/Initial_public_offering"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay, Kevin Burke argues that Anthropic, an artificial intelligence company, should build a massive apartment or condo complex in San Francisco. He says it should build on its IPO, or first sale of shares to the public, and its product success.",
+     "Burke argues that employees with valuable company stock could outbid others for existing homes, so new housing would avoid pushing residents out. The city completed only 530 homes this year and faces a $300 million budget deficit, he writes. He suggests it should add at least 4,400 homes a year.",
+     "The project would also teach Anthropic about obstacles to building, including costly building codes and slow gains in construction productivity, Burke argues. He also points to a California rule making condo builders liable for damage for 10 years.",
+     "Burke urges the company to directly fund as much housing work as it can. He argues that many California nonprofits spend money poorly or work against more housing."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798430264,
+   "title": "Time for Anthropic to Build the Tower",
+   "topics": [
+    "business"
+   ],
+   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/"
+  },
+  "51081936": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "mindracer",
+   "comments": 3,
+   "hn_url": "https://news.ycombinator.com/item?id=51081936",
+   "id": 51081936,
+   "score": 79,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developer builds FM radio cartridge for the Game Boy",
+    "links": [
+     {
+      "text": "Game Boy",
+      "title": "Game Boy",
+      "url": "https://en.wikipedia.org/wiki/Game_Boy"
+     },
+     {
+      "text": "microcontroller",
+      "title": "Microcontroller",
+      "url": "https://en.wikipedia.org/wiki/Microcontroller"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A developer has built Orange FM, a cartridge that turns Nintendo's Game Boy handheld console into an FM radio. The Game Boy fully controls it and can play the sound through its own speaker. The developer says this sets it apart from existing FM tuner accessories and relies on a rarely used cartridge feature.",
+     "The circuit board holds a microcontroller, a small computer on a single chip, along with memory, logic chips and a radio chip. It can receive signals through a built-in antenna or an external one, including attached headphones. Headphones plugged into the cartridge can play stereo sound.",
+     "The developer spent nearly two years on the project and went through seven versions of the circuit board. They describe it as their most complicated project so far, citing the crowded board and the demands of good FM reception.",
+     "InsideGadgets, a small Australian company that makes Game Boy cartridges and modifications, sells the device worldwide."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798432766,
+   "title": "FM Radio Cartridge for Game Boy",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
+  },
+  "51083345": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "eayurt",
+   "comments": 12,
+   "hn_url": "https://news.ycombinator.com/item?id=51083345",
+   "id": 51083345,
+   "score": 37,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Software worker says the rush around AI has left them exhausted",
+    "links": [
+     {
+      "text": "dopamine",
+      "title": "Dopamine",
+      "url": "https://en.wikipedia.org/wiki/Dopamine"
+     },
+     {
+      "text": "Goodreads",
+      "title": "Goodreads",
+      "url": "https://en.wikipedia.org/wiki/Goodreads"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a personal essay posted on Hacker News, a 15-year software worker describes being exhausted as AI rapidly changes work and daily life. The author says the change is happening blindly, without rules or order.",
+     "People now ask AI about a baby's night fever, recipes and problems with friends, the author writes. At work, problems once puzzled over for hours with a coworker are now solved in seconds. The author calls this perfect but unnatural, and believes it ends relationships, adding to the loneliness of remote work.",
+     "The author also argues that the speed releases dopamine, a brain chemical tied to reward, leading people to work more. Ideas for new apps now intrude during films, meals and workouts. One idea is a competitor to Goodreads, a website where readers rate books.",
+     "Although they first point to AI, the author concludes that people are the cause. The author blames human hunger and a herd-like rush to accept everything new."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798443527,
+   "title": "I'm Exhausted",
+   "topics": [
+    "ai",
+    "business"
+   ]
+  }
+ }
+}
