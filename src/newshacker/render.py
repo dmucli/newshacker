@@ -275,7 +275,10 @@ def vote_view(s: dict, t: dict, lang: str) -> dict:
 def new_item(item: dict, name: str, s: dict, note: dict, t: dict, tr, lang: str) -> None:
     """Fills a card for one of the sections in sources.py."""
     item["source"] = t["source"].get(name, "")
-    noted = [tr(f"{name}.text", note["text"])] if note.get("text") else []
+    if name.startswith("grimper"):
+        noted = [note["text"]] if note.get("text") else []   # English only; French shows Grimper's words
+    else:
+        noted = [tr(f"{name}.text", note["text"])] if note.get("text") else []
     if name == "xkcd":
         item["title"] = tr("xkcd.title", s["title"])
         item["alt"] = s["title"]
@@ -338,6 +341,14 @@ def new_item(item: dict, name: str, s: dict, note: dict, t: dict, tr, lang: str)
         item["meta"] = [title] if note.get("headline") else []
         item["paragraphs"] = noted or ([s["standfirst"]] if s.get("standfirst") else [])
         item["note"] = t["editorial_note"]
+        item["alt"] = s["title"]
+    elif name in ("grimper", "grimper_video"):
+        # English headline and note by Claude; the French title stays under it. The French
+        # edition shows Grimper's own words.
+        english = lang == "en" and note.get("headline")
+        item["title"] = note["headline"] if english else s["title"]
+        item["meta"] = [s["title"]] if english else []
+        item["paragraphs"] = (noted if english and noted else [s["lead"]] if s.get("lead") else [])
         item["alt"] = s["title"]
     elif name == "factcheck":
         item["title"] = s["title"]
