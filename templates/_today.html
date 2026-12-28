@@ -48,12 +48,6 @@
       <span class="open"><a href="{{ e.url }}">{{ item.apple_label }}</a> · <a href="{{ e.spotify }}">{{ item.spotify_label }}</a></span></li>
   {% endfor %}</ol>
   {% endif %}
-  {% if item.searches %}
-  <ol class="searches">{% for q in item.searches %}
-    <li><strong>{{ q.query }}</strong>{% if q.traffic_label %} <span class="who">{{ q.traffic_label }}</span>{% endif %}
-      {% if q.headline %}<br><a href="{{ q.news_url }}">{{ q.headline }}</a>{% if q.news_source %} <span class="who">({{ q.news_source }})</span>{% endif %}{% endif %}</li>
-  {% endfor %}</ol>
-  {% endif %}
   {% if item.odds %}
   <ul class="odds">{% for o in item.odds %}
     <li><span class="bar" style="width: {{ o.percent }}%"></span><span class="label">{{ o.label }}</span>

@@ -328,13 +328,18 @@ def trends(http: httpx.Client, day: str, ctx: dict, lang: str) -> dict:
     root = ET.fromstring(_get(http, "https://trends.google.com/trending/rss", geo=geo).content)
     searches = []
     for item in root.iter("item"):
-        news = item.find(f"{HT}news_item")
+        news = [{"title": strip_html(n.findtext(f"{HT}news_item_title") or ""),
+                 "url": (n.findtext(f"{HT}news_item_url") or "").strip(),
+                 "source": (n.findtext(f"{HT}news_item_source") or "").strip()}
+                for n in item.findall(f"{HT}news_item")]
+        news = [n for n in news if n["url"].startswith("https://")][:3]
+        first = news[0] if news else {}
         searches.append({"query": item.findtext("title") or "", "traffic": _traffic(item.findtext(f"{HT}approx_traffic")),
                          "traffic_label": (item.findtext(f"{HT}approx_traffic") or "").strip(),
-                         "headline": strip_html(news.findtext(f"{HT}news_item_title") or "") if news is not None else "",
-                         "news_url": (news.findtext(f"{HT}news_item_url") or "") if news is not None else "",
-                         "news_source": (news.findtext(f"{HT}news_item_source") or "") if news is not None else ""})
-    searches = sorted((s for s in searches if s["query"]), key=lambda s: -s["traffic"])[:5]
+                         "headline": first.get("title", ""), "news_url": first.get("url", ""),
+                         "news_source": first.get("source", ""), "news": news})
+    # Each search becomes its own card with a summary of a news article about it (see run_trends).
+    searches = sorted((s for s in searches if s["query"]), key=lambda s: -s["traffic"])[:config.TRENDS_TOP_N]
     if not searches:
         raise ValueError("no searches in the feed")
     return {"geo": geo, "items": searches,
@@ -426,8 +431,8 @@ def factcheck(http: httpx.Client, day: str, ctx: dict, lang: str) -> dict:
 
 
 # The order daily finds take in the feed, old and new mixed so that pictures, lists and votes alternate.
-ORDER = ("space", "xkcd", "vote_an", "chart", "songs", "atlas", "polymarket", "nature", "trends", "books",
-         "guardian", "art", "conversation", "vote_eu", "history", "podcasts", "factcheck", "word", "chess")
+ORDER = ("space", "xkcd", "vote_an", "chart", "songs", "atlas", "polymarket", "nature", "books",
+         "guardian", "art", "conversation", "vote_eu", "podcasts", "factcheck", "word", "chess")
 
 
 def stored_name(name: str, lang: str) -> str:

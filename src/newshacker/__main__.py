@@ -281,6 +281,28 @@ def fill_trends(http: httpx.Client, days: dict, lang: str = "en") -> None:
                 pass  # tried again next run
 
 
+def recently_explained(data: dict, lang: str, day: str) -> set[str]:
+    """Wikipedia pages given a place in the list in the WIKI_REPEAT_DAYS before day."""
+    since = (date.fromisoformat(day) - timedelta(days=config.WIKI_REPEAT_DAYS)).isoformat()
+    shown = data.get("wikipedia_shown" if lang == "en" else f"wikipedia_shown_{lang}", {})
+    keys = {key for key, when in shown.items() if since <= when < day}
+    for other, record in data.get("wikipedia" if lang == "en" else f"wikipedia_{lang}", {}).items():
+        if since <= other < day:
+            keys.update(a["key"] for a in record.get("articles", []) if not a.get("folded"))
+    return keys
+
+
+def remember_explained(data: dict, lang: str, record: dict) -> None:
+    """Note the day's listed pages, kept WIKI_REPEAT_DAYS (the lists themselves keep 7 days)."""
+    shown = data.setdefault("wikipedia_shown" if lang == "en" else f"wikipedia_shown_{lang}", {})
+    for article in record["articles"]:
+        if not article.get("folded"):
+            shown[article["key"]] = record["day"]
+    since = (date.fromisoformat(record["day"]) - timedelta(days=config.WIKI_REPEAT_DAYS)).isoformat()
+    for key in [k for k, when in shown.items() if when < since]:
+        del shown[key]
+
+
 def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: str = "en") -> bool:
     """Explain yesterday's most-read Wikipedia articles, once. Returns True if the budget ran out."""
     days = data.setdefault("wikipedia" if lang == "en" else f"wikipedia_{lang}", {})
@@ -295,7 +317,7 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
         if record is not None:
             break
         try:
-            picked = wikitop.pick(http, day, lang=lang)
+            picked = wikitop.pick(http, day, lang=lang, skip=recently_explained(data, lang, day))
         except httpx.HTTPError as error:
             detail = (f"{error.response.status_code} from {error.request.url}"
                       if isinstance(error, httpx.HTTPStatusError) else type(error).__name__)
@@ -303,6 +325,7 @@ def run_wikipedia(http: httpx.Client, summarizer, data: dict, now=None, lang: st
             return False
         if picked is not None:
             record = days[day] = {"day": day, "articles": picked}
+            remember_explained(data, lang, record)
             break
         log(f"{name}: the list for {day} is not published yet")
     if record is None:
@@ -358,6 +381,74 @@ def replace_artwork(http: httpx.Client, record: dict, path) -> None:
         log(f"  art picture: could not download this one either ({type(error).__name__})")
 
 
+def run_trends(http: httpx.Client, summarizer, data: dict, now: float | None = None) -> bool:
+    """Summarize a news article for each of the day's top Google searches. Returns True if over budget.
+
+    The searches come from the daily finds (trends_en). Each news link Google gives is tried
+    in turn until one can be read; no Claude web fallback here, to keep the cost down.
+    """
+    day = today.today(now)
+    sections = data.get("today", {}).get(day, {}).get("sections", {})
+    for lang in config.EDITIONS:
+        section = sections.get(sources.stored_name("trends", lang))
+        if not section or lang != "en":   # the summaries are written in English
+            continue
+        todo = [s for s in section["items"] if "summary" not in s and s.get("attempts", 0) < MAX_FETCH_ATTEMPTS]
+        if todo:
+            log(f"\nGoogle searches ({section['geo']}): {len(todo)} to summarize")
+        for search in todo:
+            if not summarizer.budget.can_afford_call():
+                log("  daily budget reached, no more search summaries today")
+                return True
+            search["attempts"] = search.get("attempts", 0) + 1
+            article, news = None, None
+            # Searches stored before 28 December 2026 kept only their first news link.
+            links = search.get("news") or ([{"title": search.get("headline", ""), "url": search["news_url"],
+                                             "source": search.get("news_source", "")}] if search.get("news_url") else [])
+            for candidate in links:
+                story = hn.Story(id=0, title=candidate["title"], url=candidate["url"], text=None, by="",
+                                 score=0, comments=0, time=0)
+                try:
+                    found = extract.fetch_article(http, story)
+                except httpx.HTTPError:
+                    continue
+                if found.status != "unavailable":
+                    article, news = found, candidate
+                    break
+            if article is None:
+                if not links:
+                    search["attempts"] = MAX_FETCH_ATTEMPTS   # Google gave no link: nothing to try later
+                search["no_summary_reason"] = "No news article could be read"
+                log(f"  {search['query']}: no readable news article")
+                continue
+            try:
+                result = summarizer.search_trend(search["query"], "the US" if lang == "en" else "France", news, article)
+            except OverBudget:
+                log("  daily budget reached, no more search summaries today")
+                return True
+            except NoSummary as error:
+                search["no_summary_reason"] = f"No summary ({error})"
+                search["attempts"] = MAX_FETCH_ATTEMPTS
+                log(f"  {search['query']}: no summary, {error}")
+                continue
+            except anthropic.APIError as error:
+                log(f"  Google searches stopped for this run, Claude API error: {error}")
+                return False
+            try:
+                links = wiki.verify(http, result.get("terms", []))
+            except httpx.HTTPError:
+                links = []
+            search["summary"] = {"headline": result["headline"], "paragraphs": result["paragraphs"],
+                                 "links": [asdict(link) for link in links], "unchecked": result["unchecked"],
+                                 "problems": result["problems"], "model": result["model"]}
+            search["read"] = news
+            if article.image:
+                search["image"] = article.image
+            search.pop("no_summary_reason", None)
+            log(f"  {search['query']}: {result['headline']}")
+    return False
+
+
 def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = None, site_dir=None) -> bool:
     """Daily finds: fetch the day's features, write the notes, translate. Returns True if over budget.
 
@@ -369,6 +460,8 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
     record = days.setdefault(day, {"day": day, "sections": {}})
     sections = record["sections"]
     seen = {d["sections"]["nature"]["id"] for d in days.values() if "nature" in d.get("sections", {})}
+    charts_shown = {d["sections"]["chart"].get("url") for k, d in days.items()
+                    if k != day and "chart" in d.get("sections", {})}
     missing = [name for name in today.SECTIONS if name not in sections]
     log(f"\nDaily finds, {day}" + (f": fetching {', '.join(missing)}" if missing else ""))
     for name in missing:
@@ -376,6 +469,8 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
             if name == "nature":
                 section = today.nature(http, day, seen)
                 section["wiki_extract"] = today.wikipedia_extract(http, section["wikipedia"])
+            elif name == "chart":
+                section = today.chart(http, day, charts_shown)
             else:
                 section = today.FETCHERS[name](http, day)
         except Exception as error:  # one bad source never stops the others
@@ -386,7 +481,7 @@ def run_today(http: httpx.Client, summarizer, data: dict, now: float | None = No
         sections[name] = section
         if section.get("fallback_reason"):
             log(f"  {name}: first choice failed ({section['fallback_reason']}), used the fallback")
-        log(f"  {name}: {section.get('title') or section.get('common') or section.get('word') or section.get('paper') or 'ok'}")
+        log(f"  {name}: {section.get('title') or section.get('common') or section.get('word') or 'ok'}")
     for name, lang in sources.fetch_list():
         if name in sections:
             continue
@@ -482,6 +577,11 @@ class DryRunSummarizer:
     def article_from_web(self, story):
         raise NoSummary("dry run: no web fetch")
 
+    def search_trend(self, query, country, news, article):
+        first = article.text[:400].rsplit(" ", 1)[0]
+        return {"headline": news["title"] or query, "paragraphs": [f"[Dry run, no API call] {first}..."],
+                "article_type": "other", "terms": [], "unchecked": False, "problems": [], "model": "dry-run"}
+
     def translate_article(self, summary):
         return {"headline": f"[FR] {summary['headline']}", "paragraphs": summary["paragraphs"], "terms": [],
                 "unchecked": False, "problems": [], "model": "dry-run"}
@@ -548,6 +648,8 @@ def main(argv: list[str] | None = None) -> int:
             if not args.no_today:
                 # Fetching is free, so it runs even when the budget is spent; the notes wait.
                 over_budget = run_today(http, summarizer, data) or over_budget
+            if not over_budget and not args.no_today:
+                over_budget = run_trends(http, summarizer, data)
         except httpx.HTTPError as error:
             log(f"Could not reach Hacker News ({error}). Nothing was changed.")
             return 1

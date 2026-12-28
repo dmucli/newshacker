@@ -387,6 +387,17 @@ Changes:
 
 Expected spend: about $1.20 a day (about €1.10), down from about $5, so roughly 75% less. The cap stays at €10.
 
+## 19. Fresher feed (v0.14)
+
+Decided on 28 December 2026.
+
+1. Chart of the day. Our World in Data published nothing from 19 December, so the newest Data Insight stayed the same for over a week. The chart is now the newest one not shown in the past 7 days.
+2. Wikipedia. Some pages sat in the top list day after day (.xxx, Avengers: Doomsday, Dune: Part Three, the JonBenét Ramsey case). A page given a place in the list is skipped for 30 days (`WIKI_REPEAT_DAYS`) and the next one takes its place. `state.json` keeps the pages and the day they were listed in `wikipedia_shown`, for 30 days; the lists themselves still keep 7.
+3. "100 years ago today" (Library of Congress front pages) is removed.
+4. Most played songs: the card lists the top 3. All 10 are still stored so a song's move up or down is right.
+5. Google searches. The single card with five searches is replaced by one card per search (`TRENDS_TOP_N = 5`). Google's feed gives up to three news links per search; `run_trends` reads the first one it can and summarizes it with the article prompt and model, plus a line saying why people search for it. No Claude web fallback here. About $0.01 to $0.02 a search, so about $0.10 a day.
+6. Mixing. Every source is spread over the whole feed and no two items of the same kind follow each other, except Hacker News stories, at most two in a row. Each item moves a little within its slot, and the daily finds are shuffled, both seeded by the day, so the order changes from day to day but not between two runs of the same day.
+
 ## Appendix: sample output
 
 Written by hand to show the target style, using a real 2014 event.

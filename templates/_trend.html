@@ -1,0 +1,20 @@
+{# One of the day's top Google searches, summarized like a story. Variables: g (trend_view), rank. #}
+<article class="card trend" id="g{{ rank }}" data-track="{{ g.track }}">
+  {% if g.image %}<a href="{{ g.link }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ g.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>{% endif %}
+  <p class="kicker trend">{{ g.kicker }}</p>
+  <h2><span class="badge new-badge">{{ t.new }}</span><a href="{{ g.link }}">{{ g.headline }}</a></h2>
+  <p class="meta"><span class="query">“{{ g.query }}”</span>{% if g.traffic_label %} · {{ g.traffic_label }}{% endif %}{% if g.source %} · {{ g.source }}{% endif %}</p>
+  {% if g.summary_html %}
+    <p>{{ g.summary_html[0] | safe }}</p>
+    {% if g.summary_html | length > 1 %}
+    <details class="more">
+      <summary>{{ t.read_more }}</summary>
+      {% for p in g.summary_html[1:] %}<p>{{ p | safe }}</p>{% endfor %}
+    </details>
+    {% endif %}
+    {% if g.unchecked %}<p class="note flag">{{ t.unchecked }}</p>{% endif %}
+  {% else %}
+    <p class="note">{{ g.no_summary }}</p>
+  {% endif %}
+  <p class="source"><a href="{{ g.trends_url }}">Google Trends</a></p>
+</article>

@@ -1,4 +1,4 @@
-"""Daily finds for the feed: seven small features, each from a free public source.
+"""Daily finds for the feed: six small features, each from a free public source.
 
 sources.py has eleven more (xkcd, Atlas Obscura, charts, votes...). The notes and
 the French texts for all of them are built here.
@@ -6,7 +6,6 @@ the French texts for all of them are built here.
     chart    Our World in Data, latest "Data Insight" (CC BY)
     nature   iNaturalist, Observation of the Day project
     art      Art Institute of Chicago, a highlighted public-domain work, a different one each day
-    history  Library of Congress, a US front page from this date 100 years ago
     word     Wiktionary, English word of the day
     chess    Lichess, daily puzzle
     space    NASA, Astronomy Picture of the Day, or NASA's Image of the Day when APOD is down
@@ -27,7 +26,7 @@ import httpx
 
 from . import config
 
-SECTIONS = ("space", "chart", "nature", "art", "history", "word", "chess")
+SECTIONS = ("space", "chart", "nature", "art", "word", "chess")
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 
@@ -49,7 +48,7 @@ def first_paragraphs(markup: str, n: int) -> list[str]:
     return [p for p in paragraphs if len(p.split()) > 8][:n]
 
 
-SLOW_TIMEOUT = 60.0   # the Library of Congress can take a long time to answer
+SLOW_TIMEOUT = 60.0   # some museum and picture servers take a long time to answer
 
 
 def _get(http: httpx.Client, url: str, timeout: float = config.HTTP_TIMEOUT, **params) -> httpx.Response:
@@ -60,12 +59,26 @@ def _get(http: httpx.Client, url: str, timeout: float = config.HTTP_TIMEOUT, **p
 
 # --- Chart of the day ----------------------------------------------------------
 
-def chart(http: httpx.Client, day: str) -> dict:
+def chart(http: httpx.Client, day: str, seen: set | frozenset = frozenset()) -> dict:
+    """The newest Data Insight not shown in the past week.
+
+    Our World in Data publishes a few a week and sometimes none for weeks (it published
+    nothing from 19 December 2026 into January), so taking the newest one alone showed
+    the same chart day after day. seen holds the addresses shown on earlier days.
+    """
     root = ET.fromstring(_get(http, "https://ourworldindata.org/atom-data-insights.xml").content)
     entries = root.findall(f"{ATOM}entry")
     if not entries:
         raise ValueError("no entries in the Data Insights feed")
-    entry = max(entries, key=lambda e: e.findtext(f"{ATOM}published") or "")
+
+    def address(e):
+        link = e.find(f"{ATOM}link")
+        return link.get("href") if link is not None else ""
+
+    fresh = [e for e in entries if address(e) not in seen]
+    if not fresh:
+        raise ValueError("every chart in the feed was shown in the past week")
+    entry = max(fresh, key=lambda e: e.findtext(f"{ATOM}published") or "")
     content = entry.findtext(f"{ATOM}content") or ""
     tag = re.search(r"<img\b[^>]*>", content)
     attrs = dict(re.findall(r'(\w+)="([^"]*)"', tag.group(0))) if tag else {}
@@ -213,53 +226,6 @@ def download_image(http: httpx.Client, url: str, path) -> int:
 
 # --- 100 years ago today --------------------------------------------------------
 
-PREFERRED_PAPERS = ("Evening star (Washington", "The Washington times", "New-York tribune", "The Washington daily news")
-
-
-def history(http: httpx.Client, day: str) -> dict:
-    then = date.fromisoformat(day)
-    then = then.replace(year=then.year - 100)
-    stamp = then.isoformat()
-    results = _get(http, "https://www.loc.gov/collections/chronicling-america/", timeout=SLOW_TIMEOUT,
-                   dates=f"{stamp}/{stamp}", dl="page", fo="json", c=40, at="results").json()["results"]
-    fronts = [r for r in results if r.get("date") == stamp and str(r.get("title", "")).startswith("Image 1 of")]
-    if not fronts:
-        raise ValueError(f"no front page for {stamp}")
-    fronts.sort(key=lambda r: next((i for i, p in enumerate(PREFERRED_PAPERS) if p.lower() in r["title"].lower()),
-                                   len(PREFERRED_PAPERS)))
-    page_url = fronts[0]["id"]
-    resource = _get(http, page_url.replace("http://", "https://"), timeout=SLOW_TIMEOUT, fo="json").json()
-    image = (resource.get("resource") or {}).get("image") or ""
-    image = re.sub(r"/full/pct:[\d.]+/", "/full/pct:25/", image)
-    text = ""
-    fulltext = (resource.get("resource") or {}).get("fulltext_file")
-    if fulltext:
-        try:
-            response = http.get(fulltext, timeout=SLOW_TIMEOUT)
-            body = response.text
-            if body.lstrip().startswith("{"):
-                body = " ".join(v for v in _strings(response.json()) if len(v) > 20)
-            text = re.sub(r"\s+", " ", body)[:8000]
-        except (httpx.HTTPError, ValueError):
-            text = ""
-    paper = re.sub(r"^Image 1 of ", "", fronts[0]["title"])
-    return {"paper": re.sub(r",\s*\w+ \d+, \d{4}.*$", "", paper), "date": stamp, "image": image,
-            "url": page_url.replace("http://", "https://"), "text": text}
-
-
-def _strings(value):
-    if isinstance(value, str):
-        yield value
-    elif isinstance(value, dict):
-        for item in value.values():
-            yield from _strings(item)
-    elif isinstance(value, list):
-        for item in value:
-            yield from _strings(item)
-
-
-# --- Word of the day ------------------------------------------------------------
-
 def word(http: httpx.Client, day: str) -> dict:
     root = ET.fromstring(_get(http, "https://en.wiktionary.org/w/api.php", action="featuredfeed",
                               feed="wotd", feedformat="atom").content)
@@ -388,12 +354,12 @@ def space(http: httpx.Client, day: str) -> dict:
             "credit": "NASA", "url": item.findtext("link") or "https://www.nasa.gov/image-of-the-day/"}
 
 
-FETCHERS = {"chart": chart, "art": art, "history": history, "word": word, "chess": chess, "space": space}
+FETCHERS = {"chart": chart, "art": art, "word": word, "chess": chess, "space": space}
 
 
 # --- What Claude writes, and what the French edition translates -----------------
 
-NOTED = ("space", "nature", "art", "history",   # sections that get a short plain-English note
+NOTED = ("space", "nature", "art",   # sections that get a short plain-English note
          "atlas", "books", "vote_an", "vote_eu", "guardian")
 
 
@@ -407,9 +373,6 @@ def note_source(name: str, section: dict) -> dict:
     if name == "art":
         return {"title": section["title"], "artist": section["artist"], "date": section["date"],
                 "medium": section["medium"], "place": section["place"], "museum_text": section["about"]}
-    if name == "history":
-        return {"newspaper": section["paper"], "date": section["date"],
-                "front_page_ocr": section["text"] or "(no text could be read from this page)"}
     if name == "atlas":
         return {"place": section["title"], "location": section["place"], "atlas_obscura_text": section["text"]}
     if name == "books":

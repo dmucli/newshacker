@@ -135,13 +135,21 @@ def folded(article: dict, lang: str = "en") -> bool:
     return any(re.search(pattern, text) for pattern in patterns)
 
 
-def pick(http: httpx.Client, day: str, n: int = config.WIKI_TOP_N, lang: str = "en") -> list[dict] | None:
-    """The day's n most-read articles that look like real human interest. None if not published yet."""
+def pick(http: httpx.Client, day: str, n: int = config.WIKI_TOP_N, lang: str = "en",
+         skip: set | frozenset = frozenset()) -> list[dict] | None:
+    """The day's n most-read articles that look like real human interest. None if not published yet.
+
+    skip: page keys explained recently. Some pages stay near the top for weeks (a film
+    trailer, a long-running case, pages that draw automated traffic), so they give way
+    to the next ones instead of being explained again.
+    """
     candidates = top_candidates(http, day, lang)
     if candidates is None:
         return None
     chosen, errors = [], []
     for candidate in candidates:
+        if candidate.title in skip:
+            continue
         try:
             share = desktop_share(http, candidate.title, day, lang)
             if share is not None and share > config.WIKI_DESKTOP_MAX_SHARE:

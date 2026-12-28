@@ -122,7 +122,7 @@ TODAY_NOTES_SCHEMA = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "section": {"type": "string", "enum": ["space", "nature", "art", "history", "atlas", "books",
+                    "section": {"type": "string", "enum": ["space", "nature", "art", "atlas", "books",
                                                                "vote_an", "vote_eu", "guardian"]},
                     "found": {"type": "boolean"},
                     "headline": {"type": "string"},
@@ -285,6 +285,27 @@ class Summarizer:
         user = (
             f"Hacker News title: {story.title}\n"
             f"Source: {urlparse(story.url).hostname if story.url else 'Hacker News text post'}\n"
+            f"Today's date: {datetime.now(timezone.utc):%B %d, %Y}\n"
+            + ("Note: the article was too long and is cut short. Summarize what is here.\n"
+               if article.status == "partial" else "")
+            + f"\n<article>\n{article.text}\n</article>"
+        )
+        result = self._call_checked(
+            config.ARTICLE_MODEL, prompt("article"), user, ARTICLE_SCHEMA,
+            lambda r: [] if r.get("insufficient_source") else lint.check_article(r, min_words))
+        if result.get("insufficient_source"):
+            raise NoSummary("Page had no usable article text")
+        return result
+
+    def search_trend(self, query: str, country: str, news: dict, article: Article) -> dict:
+        """A summary of a news article about one of the day's top Google searches."""
+        min_words = config.SUMMARY_MIN_WORDS if len(article.text) > 1500 else 20
+        user = (
+            f"This article is not from Hacker News. It is about one of today's most searched terms on Google "
+            f"in {country}: \"{query}\". Write the summary so a reader understands what happened and why "
+            f"people are searching for it. Use the same rules.\n"
+            f"News headline: {news.get('title', '')}\n"
+            f"Source: {news.get('source') or urlparse(news.get('url', '')).hostname}\n"
             f"Today's date: {datetime.now(timezone.utc):%B %d, %Y}\n"
             + ("Note: the article was too long and is cut short. Summarize what is here.\n"
                if article.status == "partial" else "")
