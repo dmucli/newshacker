@@ -112,6 +112,52 @@
    ],
    "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
   },
+  "51036649": {
+   "article_status": "unavailable",
+   "best_rank": 6,
+   "by": "droidjj",
+   "comments": 44,
+   "discussion": {
+    "additions": [
+     "A commenter points to a 2020s-era government report saying Japan recorded the shock wave from this same blast at seven monitoring stations, with arrival times published.",
+     "A commenter notes that the Vela incident, a 1979 suspected nuclear test flash picked up by a US satellite, is a related case worth reading about.",
+     "A commenter who says they once worked in journalism describes readers demanding coverage of stories the paper had already run."
+    ],
+    "comment_count": 44,
+    "comments_read": 40,
+    "disagreement": "One commenter argues that the flash was visible to the naked eye and asks why no NASA staff noticed it at the time. Others reply that 1968 image analysis was far slower and that nobody was searching the photos for this.",
+    "links": [
+     {
+      "label": "Wikipedia article on the Vela incident, a similar suspected nuclear flash",
+      "url": "https://en.wikipedia.org/wiki/Vela_incident"
+     },
+     {
+      "label": "NASA photo archive page for the Apollo 8 image",
+      "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=2650&mission=AS08&roll=16"
+     },
+     {
+      "label": "Wikipedia section on Hasselblad cameras used in the Apollo program",
+      "url": "https://en.wikipedia.org/wiki/Hasselblad#Apollo_program"
+     }
+    ],
+    "main_view": "Most commenters treat the story as a real find but doubt it was truly unknown. Several say the flash was likely already known to governments and only now made public.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51036649",
+   "id": 51036649,
+   "no_summary_reason": "Article not accessible (paywall or access blocked)",
+   "score": 100,
+   "time": 1798115031,
+   "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+  },
   "51038736": {
    "article_status": "full",
    "best_rank": 9,
@@ -183,6 +229,188 @@
     "security"
    ],
    "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/"
+  },
+  "51054311": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "rickcarlino",
+   "comments": 37,
+   "discussion": {
+    "additions": [
+     "A commenter says the project's own comparison page lists differences from croc and magic-wormhole. The main stated advantage is faster sending.",
+     "A commenter says the short codes are a weakness, because the server that issues them could in principle alter the connection. Another replies that the transfer goes directly between machines and can add a passphrase.",
+     "Several commenters say the project's code history suggests much of it was written by an AI coding assistant, and one calls it slop."
+    ],
+    "comment_count": 37,
+    "comments_read": 29,
+    "disagreement": "One commenter says the tool's post-quantum encryption, which protects against future quantum computers, is a real difference from magic-wormhole. Another says direct transfers without a relay are useful when sending to a phone on another network.",
+    "links": [
+     {
+      "label": "LocalSend, a similar file-sharing app",
+      "url": "https://localsend.org/"
+     },
+     {
+      "label": "croc, an existing file transfer tool",
+      "url": "https://github.com/schollz/croc"
+     },
+     {
+      "label": "Project's comparison with other tools",
+      "url": "https://github.com/polius/fsend/blob/main/docs/comparison.md"
+     }
+    ],
+    "main_view": "Most commenters say the tool is not new, since many similar programs already exist, such as croc, magic-wormhole and LocalSend. Several question whether it adds enough to justify another one.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51054311",
+   "id": 51054311,
+   "image": "https://opengraph.githubassets.com/1/polius/fsend",
+   "score": 63,
+   "summary": {
+    "article_type": "release",
+    "headline": "Fsend tool sends encrypted files directly between two computers",
+    "links": [
+     {
+      "text": "end-to-end encrypted",
+      "title": "End-to-end encryption",
+      "url": "https://en.wikipedia.org/wiki/End-to-end_encryption"
+     },
+     {
+      "text": "post-quantum",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     },
+     {
+      "text": "MIT license",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Fsend, a free tool for sending files between two computers, transfers data directly from sender to receiver, according to its GitHub page. It needs no account. The sender runs one command and gets a short code, which the recipient enters on the other computer.",
+     "The developers say transfers are end-to-end encrypted, meaning only the two computers can read the contents. They say it also uses post-quantum methods, designed to resist attacks by future quantum computers. If no direct path exists, a server relays the encrypted data without being able to read it.",
+     "Interrupted transfers resume where they stopped. The tool runs on Linux, macOS, FreeBSD and Windows, and is released under the MIT license.",
+     "In the developers' test on a simulated internet connection, fsend moved 10,939 small files in 5.3 seconds. Croc, a rival tool, took 15.1 seconds through its own relay server. A single 256 MiB file took about the same time with both, at 24.4 and 24.7 seconds."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798235220,
+   "title": "Fsend – Computer-to-computer file transfer",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://github.com/polius/fsend"
+  },
+  "51055323": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "Kerrick",
+   "comments": 2,
+   "embed_url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+   "hn_url": "https://news.ycombinator.com/item?id=51055323",
+   "id": 51055323,
+   "image": "https://dotnet.social/system/accounts/avatars/114/034/543/859/976/340/original/92621d6fe6fa3006.jpeg",
+   "score": 21,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer releases Outfit to ship Ruby apps to any user",
+    "links": [
+     {
+      "text": "Ruby",
+      "title": "Ruby (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)"
+     },
+     {
+      "text": "gems",
+      "title": "RubyGems",
+      "url": "https://en.wikipedia.org/wiki/RubyGems"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A developer writing on the blog kerrick.blog has announced Outfit, which lets programmers package Ruby, a programming language, with their apps. Users then don't have to install Ruby themselves, on computers or smartphones.",
+     "The author says Outfit offers the full language, unlike some other projects with similar aims. It also supports gems, which are add-on code packages, that work with Ruby 4.1.0.",
+     "Version 1.0.0 covers GNU/Linux and Windows on ARM64 and x86_64 chips, and macOS on Apple Silicon. It also works on iPhone, iPad and Android devices. There are two builds, one of which carries extra licence obligations in exchange for benefits such as faster large-number math.",
+     "The developer added a few AI-assisted patches and says releases must first pass ruby/spec, a set of tests for Ruby's behaviour. According to the author, an AI agent built Outfit's code with little or no human review by the author. Outfit is the first of 12 projects the author plans to announce through January 5."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798242899,
+   "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/"
+  },
+  "51063422": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "msephton",
+   "comments": 5,
+   "hn_url": "https://news.ycombinator.com/item?id=51063422",
+   "id": 51063422,
+   "image": "https://share.pc98-adventures.pages.dev/img/city-card.png",
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+   "score": 36,
+   "summary": {
+    "article_type": "release",
+    "headline": "Demo makes Sega's Mega Drive console show five-minute audiovisual piece",
+    "links": [
+     {
+      "text": "demo",
+      "title": "Demoscene",
+      "url": "https://en.wikipedia.org/wiki/Demoscene"
+     },
+     {
+      "text": "Mega Drive",
+      "title": "Sega Genesis",
+      "url": "https://en.wikipedia.org/wiki/Sega_Genesis"
+     },
+     {
+      "text": "ROM",
+      "title": "ROM image",
+      "url": "https://en.wikipedia.org/wiki/ROM_image"
+     },
+     {
+      "text": "68000",
+      "title": "Motorola 68000",
+      "url": "https://en.wikipedia.org/wiki/Motorola_68000"
+     },
+     {
+      "text": "Z80",
+      "title": "Zilog Z80",
+      "url": "https://en.wikipedia.org/wiki/Zilog_Z80"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A post on X by the user gandamu links to Night City, a five-minute demo for Sega's Mega Drive, the video game console also called Genesis. A demo is a program made to show off graphics and sound. The linked page offers it as a 512 KB ROM, a file copy of a game cartridge.",
+     "The piece depicts one night in 1980s Hong Kong, including neon signs in rain, a wood by moonlight, a disco and rooftops before sunrise. According to the page, the graphics are drawn by the console's 68000, its main processor, running at 7.67 MHz. Effects include falling raindrops on water, a burning curtain and a mirror ball with 720 mirrors.",
+     "All the music comes from a software synthesizer on the Z80, a second, smaller processor, the page says. It produces three voices in the style of the sound chip in the Commodore 64 computer. The console's usual music-making channels play no notes."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798304075,
+   "title": "Neural nets, fluids and splats on a 1988 console [video]",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://twitter.com/gandamu_ml/status/2136341459129565560"
   },
   "51072633": {
    "article_status": "full",
@@ -676,7 +904,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "cwaffles",
-   "comments": 284,
+   "comments": 343,
    "discussion": {
     "additions": [
      "A commenter who says they tested on a Linux laptop reports longer battery life than on macOS, though they had not run formal tests yet.",
@@ -708,7 +936,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51080048",
    "id": 51080048,
-   "score": 537,
+   "score": 709,
    "summary": {
     "article_type": "other",
     "headline": "Linux display changes cut power use on Apple's M4 Max",
@@ -1076,7 +1304,7 @@
    "article_status": "unavailable",
    "best_rank": 1,
    "by": "pavel_lishin",
-   "comments": 104,
+   "comments": 171,
    "discussion": {
     "additions": [
      "A commenter who says they teach and write for a living says that preparing to explain something makes scattered ideas fall into place.",
@@ -1108,7 +1336,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51081074",
    "id": 51081074,
-   "score": 440,
+   "score": 712,
    "summary": {
     "article_type": "opinion",
     "headline": "Historian Lynn Hunt argues that writing produces new thoughts",
@@ -1426,10 +1654,35 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "gwgundersen",
-   "comments": 12,
+   "comments": 56,
+   "discussion": {
+    "additions": [
+     "A commenter says the US government, not the labs alone, is pressing closed-model providers to limit cyber capabilities, based on press reports.",
+     "A commenter says the name Thinking Machines was already used by a 1980s and 1990s supercomputer maker, so the new company's name is confusing.",
+     "A commenter says the company has already released a small open-weights model, which other commenters had not mentioned."
+    ],
+    "comment_count": 56,
+    "comments_read": 49,
+    "disagreement": "One commenter argues that the big labs' cyber limits were pushed by the US government, not chosen freely, and that the same pressure would hit any US lab. Another argues that open models give bad actors an advantage over defenders, so limits are needed.",
+    "links": [
+     {
+      "label": "Wikipedia article on the Connection Machine supercomputer line",
+      "url": "https://en.wikipedia.org/wiki/Connection_Machine"
+     },
+     {
+      "label": "Wikipedia article on the original Thinking Machines Corporation",
+      "url": "https://en.wikipedia.org/wiki/Thinking_Machines_Corporation"
+     }
+    ],
+    "main_view": "Most commenters are skeptical of the company's pitch for AI that serves users rather than model makers. Many doubt that open models can be kept from being misused, and several say the company will eventually follow the profit path of its rivals.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "hn_url": "https://news.ycombinator.com/item?id=51084032",
    "id": 51084032,
-   "score": 46,
+   "score": 159,
    "summary": {
     "article_type": "opinion",
     "headline": "New Thinking Machines hire argues AI should strengthen people, not replace them",
@@ -1479,39 +1732,38 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "illidan1000",
-   "comments": 130,
+   "comments": 867,
    "discussion": {
     "additions": [
-     "A commenter says photos of the alleged Cuban drones released by the Pentagon look like poorly made images, with odd shapes and old-looking furniture in the background. The claim is not confirmed.",
-     "A commenter says American companies sold weapons to Cuba and other countries in the region, and that some of that equipment later appeared in other countries. This is a general claim with no source given.",
-     "Commenters note that the Iran strikes and the Venezuela operation also fell near key dates in the Epstein files release. The same commenter says the Iran strikes did not match any Epstein date."
+     "A commenter who says they are Cuban describes long repression and says most Cubans who could leave have done so. Other commenters say this account is from someone living in the U.S., not Cuba.",
+     "A commenter who says they have a colleague with family in Cuba says the island faced severe power outages after oil supplies from Venezuela stopped."
     ],
-    "comment_count": 130,
-    "comments_read": 62,
-    "disagreement": "A few commenters argue that a dictatorship stockpiling drones and missiles that could reach US targets would justify military action. Others reply that Cuba is a sovereign nation and that the claimed threat looks exaggerated.",
+    "comment_count": 867,
+    "comments_read": 227,
+    "disagreement": "Some commenters argue that a hostile Cuban weapons program would justify strikes on dictatorships. One commenter says democratic nations should destroy weapons that could be used against them, whatever the government type.",
     "links": [
      {
-      "label": "Guardian live coverage of the Cuba strike, no paywall",
+      "label": "New York Times live coverage of the Cuba strikes",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+     },
+     {
+      "label": "Guardian live updates on the strike",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
      },
      {
-      "label": "Archived copy of the story",
-      "url": "https://archive.is/CXMEh"
-     },
-     {
-      "label": "Hacker News guidelines on politics and off-topic posts",
-      "url": "https://news.ycombinator.com/newsguidelines.html"
+      "label": "2026 U.S. National Defense Strategy document, which one commenter says does not mention Cuba",
+      "url": "https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-national-defense-strategy.pdf"
      }
     ],
-    "main_view": "Most commenters are critical of the US attack on Cuba and of the Trump administration. Many link the strikes to the Epstein files, saying the timing looks like a distraction.",
+    "main_view": "Most commenters condemn the U.S. strike on Cuba as illegal and a distraction from the Epstein files. Many link it to the Iran war and to a long U.S. embargo that they say has hurt ordinary Cubans.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
    "hn_url": "https://news.ycombinator.com/item?id=51084326",
    "id": 51084326,
-   "score": 229,
+   "score": 816,
    "summary": {
     "article_type": "news",
     "headline": "US strikes military drone sites in Havana",
@@ -1558,11 +1810,57 @@
     "via": "coverage"
    },
    "time": 1798448945,
-   "title": "US Has Attacked Cuba",
+   "title": "U.S. has launched military strike on Cuba",
    "topics": [
     "policy"
    ],
    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
+  },
+  "51084462": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "paraiuspau",
+   "comments": 53,
+   "discussion": {
+    "additions": [
+     "A commenter says the game had no official releases between version 3.4.3 and 3.6.0, though some point releases appeared in the gap, according to other commenters.",
+     "A commenter who says they have played for decades notes that the fastest human win on record takes about 49 minutes, according to a commenter's figure.",
+     "A commenter who says they built a bot for the 5.0 version says it outperforms an older bot called AutoAscend on average depth and experience level."
+    ],
+    "comment_count": 53,
+    "comments_read": 47,
+    "disagreement": "One commenter says the game changed too much in later versions and still plays the 2004 version, 3.4.3. Another says the addition of Orcish Town, a ruined version of the Minetown level, made the game worse.",
+    "links": [
+     {
+      "label": "Changelog for version 5.0.1",
+      "url": "https://github.com/NetHack/NetHack/blob/NetHack-5.0/doc/fixes5-0-1.txt"
+     },
+     {
+      "label": "NetHack Learning Environment, a research tool for training game-playing AI",
+      "url": "https://github.com/facebookresearch/nle"
+     },
+     {
+      "label": "November NetHack Tournament, a community competition",
+      "url": "https://tnnt.org/"
+     }
+    ],
+    "main_view": "Most commenters are fans of NetHack and say it remains a favorite after decades. Several talk about the old version history, the long gap between releases, and the fixes listed in the 5.0.1 changelog.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51084462",
+   "id": 51084462,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 169,
+   "time": 1798449691,
+   "title": "NetHack 5.0.1",
+   "topics": [
+    "culture",
+    "programming"
+   ],
+   "url": "https://www.nethack.org/common/index.html"
   },
   "51085372": {
    "article_status": "full",
@@ -1601,6 +1899,675 @@
     "culture"
    ],
    "url": "https://ivysly.com/blog/i-give-up-on-games"
+  },
+  "51085572": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "agos",
+   "comments": 88,
+   "discussion": {
+    "additions": [
+     "Sterols are fat-like compounds that bees cannot make themselves and need from pollen. A commenter says the research identified which ones matter.",
+     "A commenter who says they follow patent work says the patent covers broad ideas as well as the specific yeast method, and that this could block competitors.",
+     "A commenter notes that the honeybee is a livestock animal in North America and is not native there. Another says invasive European bees dominate their yard and native bees are scarce."
+    ],
+    "comment_count": 88,
+    "comments_read": 38,
+    "disagreement": "One commenter says wild bees probably cannot be fed effectively, and that restoring native habitat and cutting pesticide use is the better route. Another says the chemicals could be supplied by planting specific flowers instead of adding them to feed.",
+    "links": [
+     {
+      "label": "Article about the bee feed research",
+      "url": "https://www.grilled.media/feed-a-bee/"
+     },
+     {
+      "label": "Video on an alternative beekeeping method",
+      "url": "https://youtu.be/QZOmXbiV9RY?is=yER6j22Ra-U0gQuR"
+     }
+    ],
+    "main_view": "Most commenters treat the finding as useful for honeybee keepers, since bees on managed farms are fed artificial diets that lack some nutrients. Several say it does not address the bigger problem of lost habitat and pesticide harm.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51085572",
+   "id": 51085572,
+   "image": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+   "score": 298,
+   "summary": {
+    "article_type": "news",
+    "headline": "Nutrient supplement helped honeybee colonies raise up to 15 times more young",
+    "links": [
+     {
+      "text": "pupal stage",
+      "title": "Pupa",
+      "url": "https://en.wikipedia.org/wiki/Pupa"
+     },
+     {
+      "text": "sterols",
+      "title": "Sterol",
+      "url": "https://en.wikipedia.org/wiki/Sterol"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Researchers led by the University of Oxford found that adding nutrients missing from artificial bee feed sharply increased the rearing of young. Colonies raised up to 15 times as many larvae to the pupal stage, when they transform into adults. The study appeared in the journal Nature in August 2025.",
+     "The nutrients are sterols, fatty compounds bees need for development and normally get from pollen. The team altered a yeast to produce six of them, then fed it to colonies in enclosed greenhouses for three months.",
+     "A separate study of a related feed, led by Washington State University, appeared in February 2026. It found that 85% of colonies given the feed survived winter, against about 71% on conventional feeds. Two of its co-authors are directors and shareholders of APIX Biosciences, a Belgian company involved in the research.",
+     "APIX announced plans to sell that feed in the United States from June 2026, and US suppliers now list it. It is not publicly confirmed whether it contains the Oxford team's yeast."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798456177,
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+  },
+  "51086611": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "helsinkiandrew",
+   "comments": 331,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work with bio research labs says AI tools have become close to necessary for grant competitiveness, so cutting them off is hard for scientists.",
+     "A commenter notes that Anthropic's Claude Conjectures grant terms include a clause that lets the company keep similar ideas, which some say explains the emails.",
+     "A commenter says Anthropic has said it reads some chats to find unintended use, which they say was discussed on Hacker News earlier."
+    ],
+    "comment_count": 331,
+    "comments_read": 176,
+    "disagreement": "Several commenters argue the researcher's account is weak. Independent researchers often reach the same ideas, and the researcher may have been contacted for a legitimate collaboration. A tweet is not solid evidence.",
+    "links": [
+     {
+      "label": "Original news report, likely the source of the emailed-ideas claim",
+      "url": "https://www.yna.co.kr/view/AKR20261224165100017"
+     },
+     {
+      "label": "Site where users can upload AI reasoning traces for open model training",
+      "url": "https://commontraces.org/"
+     }
+    ],
+    "main_view": "Most commenters treat the story as credible enough to act on, and many say they are cancelling Anthropic subscriptions and moving to open-weight models or other providers. Several others say the claims rest on one unverified social media post and need proof.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51086611",
+   "id": 51086611,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "score": 1075,
+   "time": 1798461377,
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+  },
+  "51086663": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "djbonka",
+   "comments": 152,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked for ChaCha, a paid text-message search service, in college says the job was answering searches by SMS.",
+     "The site's developer replied in the thread that answering time limits and a 30-second extension button exist, and that new features were being built in response to feedback.",
+     "Commenters note the site gives credits for answering and charges credits for asking, which they say may have shaped the lack of questions."
+    ],
+    "comment_count": 152,
+    "comments_read": 126,
+    "disagreement": "Several commenters say the answers are not useful. One says most questions got idiotic replies, and another says they would want longer, five to ten minute answers rather than sixty seconds. A few doubt the site can tell human answers from AI-written ones.",
+    "links": [
+     {
+      "label": "Wikipedia page on ChaCha, a text-message search service",
+      "url": "https://en.wikipedia.org/wiki/ChaCha_%28search_engine%29"
+     },
+     {
+      "label": "Satirical site where people answer AI-style questions with human replies",
+      "url": "https://youraislopbores.me/"
+     },
+     {
+      "label": "Amazon Mechanical Turk, a paid human task marketplace",
+      "url": "https://www.mturk.com/how-it-works"
+     }
+    ],
+    "main_view": "Most commenters enjoy the idea of asking questions and getting answers from real people instead of AI. Many compare it to older sites such as Yahoo Answers, Aardvark and ChaCha, and to the satirical site youraislopbores.me.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51086663",
+   "id": 51086663,
+   "image": "https://somebodygpt.com/og.png?v=2",
+   "score": 319,
+   "summary": {
+    "article_type": "release",
+    "headline": "Somebody website lets strangers answer questions in place of AI",
+    "links": [
+     {
+      "text": "ChatGPT",
+      "title": "ChatGPT",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A website called Somebody lets users put questions to a stranger who answers in the role of an artificial intelligence. The site invites people to ask as they would ask ChatGPT, a chatbot that writes answers to users' prompts.",
+     "The person on shift receives the question and has 120 seconds to reply with text or a drawing. Users can also take shifts themselves. Asking costs credits, answering earns them, and each user starts with 25.",
+     "The site calls itself a fake AI and jokes that it is \"slower, moodier and wrong more often.\" It is free and requires no sign-up or email address. Users get a random name and a code for moving to another device.",
+     "The rules bar names, contact details, arranging to meet, and hateful or sexual content."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798461581,
+   "title": "SomebodyGPT – Humans Replace AI",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://somebodygpt.com/"
+  },
+  "51086720": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "tiangolo",
+   "comments": 32,
+   "discussion": {
+    "additions": [
+     "A commenter says they tested this and an HTTP endpoint returned fewer fields than the same function exposed as an MCP tool.",
+     "A commenter who says they build agent tools at their company describes routing MCP calls through the normal API server so existing auth rules still apply.",
+     "Another commenter says the new integration only bundles the existing FastMCP library, so users who already install it see no change."
+    ],
+    "comment_count": 32,
+    "comments_read": 22,
+    "disagreement": "Some commenters argue MCP adds real value beyond a plain REST API, such as standard ways to handle auth, tool discovery, and forms. Others say it is just a thin wrapper that a REST endpoint or OpenAPI document could already provide.",
+    "links": [],
+    "main_view": "Most commenters focus on security. They say FastAPI's route-level login checks do not carry over to MCP tools, so an agent may reach data a normal endpoint would hide.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51086720",
+   "id": 51086720,
+   "score": 117,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "FastAPI adds a built-in way to offer tools to AI assistants",
+    "links": [
+     {
+      "text": "FastAPI",
+      "title": "FastAPI",
+      "url": "https://en.wikipedia.org/wiki/FastAPI"
+     },
+     {
+      "text": "Model Context Protocol",
+      "title": "Model Context Protocol",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
+     },
+     {
+      "text": "Python",
+      "title": "Python (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+     },
+     {
+      "text": "authentication",
+      "title": "Authentication",
+      "url": "https://en.wikipedia.org/wiki/Authentication"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "FastAPI, a tool for building web services, now lets developers add an MCP server to their applications, according to its documentation. The Model Context Protocol (MCP), a standard connecting AI applications to outside tools, lets assistants such as Claude or ChatGPT use them.",
+     "The feature relies on FastMCP, an add-on software package. Developers can mark a function in Python, a widely used programming language, as a tool. In the documentation's example, an assistant can check whether an online store has an item in stock. Simple functions can serve both as AI tools and as ordinary web addresses in the same application.",
+     "The documentation warns that, by default, anyone who can reach the MCP server can use its tools. Login checks set up through FastAPI's usual system do not apply to them. To protect the server, developers must set up authentication, or identity checks, through FastMCP."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798461806,
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+  },
+  "51086990": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "ersinesen",
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter says the talk at about the 34-minute mark reports that SpaceX fixed the file-transfer daemon, a small network service, on the same calendar day the report was filed.",
+     "Another commenter says the vendors they have dealt with usually answer within a month, extend the timeline after six months, and patch after about a year.",
+     "One commenter finds it odd that SpaceX spent so much on security yet did not update the Linux kernel, the core of the operating system."
+    ],
+    "comment_count": 21,
+    "comments_read": 9,
+    "disagreement": "One commenter says it is wrong for safety-critical systems to be updated on the fly, and notes that some regulators treat such over-the-air changes as safety-relevant modifications.",
+    "links": [
+     {
+      "label": "Video recording of the 40C3 conference talk on the Starlink terminal hack",
+      "url": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal"
+     }
+    ],
+    "main_view": "Most commenters praise SpaceX for patching the flaw the same day the researchers reported it. Several say that speed is rare among hardware and router makers, who often take months to reply.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51086990",
+   "id": 51086990,
+   "image": "https://usercontent.events.ccc.de/congress/2026/hub/usercontent/e/fd1d61b9a6b3/e/fd1d61b9a6b3/41cbd86aae841975.webp",
+   "score": 159,
+   "summary": {
+    "article_type": "other",
+    "headline": "Researchers say they hacked Starlink's user terminal over local networks",
+    "links": [
+     {
+      "text": "firmware",
+      "title": "Firmware",
+      "url": "https://en.wikipedia.org/wiki/Firmware"
+     },
+     {
+      "text": "remote code execution",
+      "title": "Arbitrary code execution",
+      "url": "https://en.wikipedia.org/wiki/Arbitrary_code_execution"
+     },
+     {
+      "text": "sandbox",
+      "title": "Sandbox (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)"
+     },
+     {
+      "text": "kernel",
+      "title": "Kernel (operating system)",
+      "url": "https://en.wikipedia.org/wiki/Kernel_(operating_system)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Security researchers say they took full control of the Starlink User Terminal, or Dish, with access only to its local network. The terminal connects users to SpaceX's satellite internet service.",
+     "In a description of their conference talk, they call it, to their knowledge, the first such remote attack covering every step. Earlier research at the Belgian university KU Leuven required physically tampering with the device.",
+     "The team first took a terminal apart and copied its firmware, the built-in software that runs the device. They then found a flaw allowing remote code execution, meaning they could run their own programs on it. Finally, they escaped its sandbox, a barrier limiting what a program can reach. They did this by adapting an existing flaw in the kernel, the core of the operating system.",
+     "The researchers say they disclosed their findings to SpaceX, which has deployed fixes. According to the description, Starlink's growing use in military conflicts has made it an attractive target for sophisticated attackers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798463220,
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "topics": [
+    "security",
+    "hardware"
+   ],
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+  },
+  "51087429": {
+   "article_status": "partial",
+   "best_rank": 2,
+   "by": "hellcow",
+   "comments": 82,
+   "discussion": {
+    "additions": [
+     "OpenSSH developer Damien Miller has said the project needs more public information about the reasons for moving away from 256-bit elliptic curve cryptography before adding more options based on it.",
+     "A commenter who says they tracked the release notes notes that most of the listed bugs are logic errors rather than memory safety problems. The commenter says the fixes are routine rather than urgent.",
+     "One commenter says OpenSSH on Linux relies on OpenSSL, which uses hedged nonces for signatures, so private keys are safe if the client has a sound random number source."
+    ],
+    "comment_count": 82,
+    "comments_read": 56,
+    "disagreement": "Several commenters ask for public evidence before ECC is dropped, arguing that the 256-bit curve still looks strong and that the reason for the change has not been explained. One commenter says the stated threat to 256-bit curves is only a rumor.",
+    "links": [
+     {
+      "label": "Damien Miller's mailing list message on the move away from 256-bit ECC",
+      "url": "https://lists.mindrot.org/pipermail/openssh-unix-dev/2026-December/042959.html"
+     },
+     {
+      "label": "Ubuntu post-quantum cryptography package preview",
+      "url": "https://discourse.ubuntu.com/t/early-preview-post-quantum-cryptography-ppa-for-ubuntu-24-04-lts-noble/93084"
+     },
+     {
+      "label": "Package archive with a post-quantum OpenSSH build",
+      "url": "https://launchpad.net/%7Enovid/+archive/ubuntu/openssh-pq"
+     }
+    ],
+    "main_view": "Most commenters focus on the new post-quantum and ECDSA changes, with many treating the move away from Ed25519 as a debated shift. Others praise the large number of bug fixes but note most are minor.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51087429",
+   "id": 51087429,
+   "score": 348,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenSSH 10.7 fixes many bugs and shifts toward quantum-resistant encryption",
+    "links": [
+     {
+      "text": "OpenSSH",
+      "title": "OpenSSH",
+      "url": "https://en.wikipedia.org/wiki/OpenSSH"
+     },
+     {
+      "text": "open-source software",
+      "title": "Open-source software",
+      "url": "https://en.wikipedia.org/wiki/Open-source_software"
+     },
+     {
+      "text": "post-quantum cryptography",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     },
+     {
+      "text": "quantum computers",
+      "title": "Quantum computing",
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing"
+     },
+     {
+      "text": "ECDSA",
+      "title": "Elliptic Curve Digital Signature Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The OpenSSH project released version 10.7 of its software for secure remote logins and file transfers on December 28, 2026. It fixes an unusually large number of bugs, including some security flaws.",
+     "The team says it made more changes in the 2.5 months since version 10.6 than in all of 2025. It credits reports from many community members and from Anthropic's scanner for open-source software, whose code is public. The team says most of the listed security bugs have limited impact or are hard to exploit. The exceptions are the first three, including one that lets a hostile server attack a user's computer under a non-default setting.",
+     "The release also begins the project's response to growing uncertainty about some current encryption methods. It aims to move quickly to post-quantum cryptography, meaning methods designed to resist attacks by quantum computers. New user keys will now use a stronger type by default, called ECDSA P-384."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798465303,
+   "title": "OpenSSH 10.7",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://www.openssh.org/releasenotes.html"
+  },
+  "51089265": {
+   "article_status": "unavailable",
+   "best_rank": 8,
+   "by": "mysterydip",
+   "comments": 26,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a QBasic emulator reports that this version lacks some features, including PRINT USING and certain DIM declarations. They say it also adds virtual hardware such as a modem.",
+     "One commenter reports that opening the SNAKE.BAS sample file gave an internal error.",
+     "A commenter who says they learned on a 1980s-era computer says the text-based early versions of QBasic were a strong start, and that reading the built-in help was key."
+    ],
+    "comment_count": 26,
+    "comments_read": 25,
+    "disagreement": "Several commenters question whether the site was vibe-coded, meaning mostly generated by AI, and one says the answer does not matter if the tool works well. One commenter who built a similar emulator says this one has bugs, such as a music playback pitch that is an octave too low.",
+    "links": [
+     {
+      "label": "QBasically emulator project mentioned by a commenter who built a similar tool",
+      "url": "https://qbasic-core.specr.net"
+     },
+     {
+      "label": "Blue, a browser-based code editor inspired by Turbo C and Turbo Pascal",
+      "url": "https://codazoda.github.io/blue/"
+     },
+     {
+      "label": "Related browser project shared as a further read",
+      "url": "https://danbri.github.io/isle_of_glitch/magpie/zlash/"
+     }
+    ],
+    "main_view": "Most commenters enjoy the nostalgia for QBasic, the blue-screen programming tool from 1991, and many say it was their first step into coding. Several note the browser version, QBasically, is a fun way to revisit it.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51089265",
+   "id": 51089265,
+   "image": "https://www.qbasically.com/og.png",
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 76,
+   "time": 1798472459,
+   "title": "QBasically",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.qbasically.com/"
+  },
+  "51089303": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "hackthemack",
+   "comments": 66,
+   "discussion": {
+    "additions": [
+     "A commenter says Magic Online is no longer run by Wizards, having been handed to Daybreak Games in 2021. Most players use the Arena app instead.",
+     "A commenter says the company later sent private investigators to harass a YouTuber after a card mix-up, citing a Polygon report.",
+     "A commenter who says they know labor research describes quitting as a tool for change mainly when jobs are plentiful."
+    ],
+    "comment_count": 66,
+    "comments_read": 29,
+    "disagreement": "Several commenters argue that unions can slow a company's ability to change and can contribute to decline over time. One commenter says unionized firms often go bankrupt, though others dispute that unions cause this.",
+    "links": [
+     {
+      "label": "Daybreak Games status page for Magic Online",
+      "url": "https://www.daybreakgames.com/status"
+     },
+     {
+      "label": "Polygon report on the Pinkerton raid over leaked cards",
+      "url": "https://www.polygon.com/23695923/mtg-aftermath-pinkerton-raid-leaked-cards/"
+     }
+    ],
+    "main_view": "Most commenters welcome the union and hope it will push Wizards of the Coast to treat creative staff better. Several say the company has made poor product choices for years.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51089303",
+   "id": 51089303,
+   "image": "https://www.wargamer.com/wp-content/sites/wargamer/2026/06/mtg-union-workers-union-vote.jpg",
+   "score": 182,
+   "summary": {
+    "article_type": "news",
+    "headline": "Magic and D&D makers vote to unionize by wide margins",
+    "links": [
+     {
+      "text": "Magic: The Gathering",
+      "title": "Magic: The Gathering",
+      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering"
+     },
+     {
+      "text": "Dungeons & Dragons",
+      "title": "Dungeons & Dragons",
+      "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons"
+     },
+     {
+      "text": "Wizards of the Coast",
+      "title": "Wizards of the Coast",
+      "url": "https://en.wikipedia.org/wiki/Wizards_of_the_Coast"
+     },
+     {
+      "text": "National Labor Relations Board",
+      "title": "National Labor Relations Board",
+      "url": "https://en.wikipedia.org/wiki/National_Labor_Relations_Board"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Staff who make the card game Magic: The Gathering and the role-playing game Dungeons & Dragons have voted to unionize. They work at Wizards of the Coast, the company behind both games, and announced the win on December 4.",
+     "Results published by the National Labor Relations Board, the US agency that oversees union elections, show wide margins. In Studio X, the team behind Magic and Cardfight Vanguard, 131 of 158 votes, or 83%, backed the union. The Dungeons & Dragons team voted 50 to 4 in favor, or 93%. The yes votes amounted to 58% and 68% of eligible staff, respectively.",
+     "The company had refused in October to recognize the union voluntarily and asked for a secret-ballot election. It said it could best build games and a good workplace by dealing directly with employees, but would respect the result. Before the results were known, it began recruiting a director of labor relations."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798472605,
+   "title": "Magic the Gathering and D&D staff have unionized",
+   "topics": [
+    "business",
+    "culture"
+   ],
+   "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
+  },
+  "51090336": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "_doctor_love",
+   "comments": 27,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a similar stop-motion project in Three.js, a web graphics library, says theirs was simpler.",
+     "A commenter notes that Disney's recent clay-style film was made with computer graphics, not physical clay, so the look was already digital in big studio work.",
+     "A commenter says that pointing a chat AI tool at the project's code repository was enough for it to build an animation, which they suggest the documentation should mention."
+    ],
+    "comment_count": 27,
+    "comments_read": 27,
+    "disagreement": "One commenter argues that most people using this tool could never have made real claymation, so the tool adds access rather than replacing human work. Another says the effect of mass-produced images lowers their emotional value anyway.",
+    "links": [
+     {
+      "label": "Article on Disney's computer-generated clay-style film",
+      "url": "https://piratesandprincesses.net/disneys-clay-will-look-like-claymation-but-be-cg-says-jared-bush/"
+     }
+    ],
+    "main_view": "Most commenters praise the tool's look and the clay drawing interface, but many say the result feels like AI-made work that lacks the craft and emotion of real claymation. Several say the animation looks too smooth and perfect to be hand made.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51090336",
+   "id": 51090336,
+   "image": "https://opengraph.githubassets.com/1/fournarin/claymation",
+   "score": 139,
+   "summary": {
+    "article_type": "release",
+    "headline": "Claymation tool lets AI coding agents make clay-style animated films",
+    "links": [
+     {
+      "text": "three.js",
+      "title": "Three.js",
+      "url": "https://en.wikipedia.org/wiki/Three.js"
+     },
+     {
+      "text": "coding agent",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Claymation, a free kit published on GitHub, lets users have an AI coding agent create animations that look like clay. It is built on three.js, a tool for drawing 3D graphics in web browsers. A coding agent is an AI program that writes and runs code.",
+     "Users describe a scene, and the agent shapes, lights and animates it, then produces a video, according to the project. Every shape is made with code, without downloaded models or AI video generators. In the project's test runs, a scene took an agent between 3 and 21 minutes.",
+     "A browser version also lets people draw a creature that comes to life, with nothing to install. The project says the kit suits short looping videos, web page graphics, greetings, title lettering and small games.",
+     "The authors say AI video models remain better for crowds, real faces or camera flights through cities. They also say hands and human faces are hard to do well with the kit."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798476769,
+   "title": "Claymation with Three.js",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/fournarin/claymation"
+  },
+  "51090466": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "geerlingguy",
+   "comments": 4,
+   "hn_url": "https://news.ycombinator.com/item?id=51090466",
+   "id": 51090466,
+   "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
+   "score": 24,
+   "summary": {
+    "article_type": "news",
+    "headline": "Attacker breached Ansible Galaxy code registry, researchers at Lava say",
+    "links": [
+     {
+      "text": "Ansible",
+      "title": "Ansible (software)",
+      "url": "https://en.wikipedia.org/wiki/Ansible_(software)"
+     },
+     {
+      "text": "zero-day",
+      "title": "Zero-day vulnerability",
+      "url": "https://en.wikipedia.org/wiki/Zero-day_vulnerability"
+     },
+     {
+      "text": "Red Hat",
+      "title": "Red Hat",
+      "url": "https://en.wikipedia.org/wiki/Red_Hat"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "An attacker broke into the live systems of Ansible Galaxy, a public library of automation code, security researchers at Lava said. Teams use Ansible, a free tool, to set up and manage servers and networks automatically.",
+     "Lava said the attacker used a zero-day, a software flaw unknown to its maker, in an attack on December 7, 2026. The company discovered it on December 26 and told Red Hat that day. On December 28, the Ansible Community team confirmed a security incident and said Galaxy, offline since the report, will stay down during the investigation.",
+     "The breach raises the risk of malicious updates spreading through trusted code packages, according to Lava. Such code often runs with far-reaching control over an organization's computers.",
+     "Lava advised organizations to check any packages downloaded from Galaxy since December 7, including copies obtained through other sites. If unexplained changes appear, it said, users should treat affected systems as potentially compromised and replace exposed passwords and access keys. It is withholding technical details while it coordinates disclosure with Red Hat."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798477254,
+   "title": "Major Breach of Ansible's Official Registry",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://lava.security/blog/ansible-galaxy-compromise"
+  },
+  "51090817": {
+   "article_status": "unavailable",
+   "best_rank": 16,
+   "by": "ck2",
+   "comments": 10,
+   "hn_url": "https://news.ycombinator.com/item?id=51090817",
+   "id": 51090817,
+   "no_summary_reason": "Article not accessible (paywall or access blocked)",
+   "score": 30,
+   "time": 1798478638,
+   "title": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
+   "topics": [
+    "security",
+    "policy"
+   ],
+   "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w"
   }
  }
 }
