@@ -391,3 +391,9 @@ def test_chart_skips_one_shown_in_the_past_week():
     data = {"today": {"2026-12-08": {"day": "2026-12-08", "sections": {"chart": {"url": next(iter(shown))}}}}}
     app.run_today(internet(), app.DryRunSummarizer(), data, now=NOW)
     assert data["today"][DAY]["sections"]["chart"]["title"] == "Older insight"
+
+
+def test_notes_schema_accepts_every_noted_section():
+    from newshacker import summarize
+    enum = summarize.TODAY_NOTES_SCHEMA["properties"]["notes"]["items"]["properties"]["section"]["enum"]
+    assert enum == list(today.NOTED) and "grimper" in enum and "grimper_video" in enum
