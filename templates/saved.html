@@ -10,5 +10,20 @@
 {% block content %}
 <p class="note saved-empty" hidden>{{ t.saved_empty }}</p>
 <div class="saved-list"></div>
+
+<section class="sync">
+  <h2>{{ t.sync_title }}</h2>
+  <p class="sync-status" role="status"></p>
+  <form class="sync-connect" hidden>
+    <input type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="{{ t.sync_token }}">
+    <button type="submit">{{ t.sync_connect }}</button>
+  </form>
+  <button type="button" class="sync-disconnect" hidden>{{ t.sync_disconnect }}</button>
+  <details>
+    <summary>{{ t.sync_how }}</summary>
+    <ol>{% for step in t.sync_steps %}<li>{{ step | safe }}</li>{% endfor %}</ol>
+    <p>{{ t.sync_privacy }}</p>
+  </details>
+</section>
 <p class="note">{{ t.saved_note }}</p>
 {% endblock %}

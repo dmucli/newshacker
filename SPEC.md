@@ -404,7 +404,8 @@ Decided on 28 December 2026.
 Decided on 28 December 2026.
 
 1. Past days. The site has one past page, yesterday's (`PAST_DAYS_SHOWN = 1`). The front page links to it ("Yesterday"); `archive/index.html` forwards to it. The data behind it (archive/*.json, the Wikipedia lists, the daily finds) is still kept 7 days (`HISTORY_DAYS`), so that a comic, a book or a Wikipedia page isn't shown again the next day.
-2. Saving. Every card gets a Save button (and the `s` key). The browser keeps a copy of the card's HTML, with absolute links, in localStorage (`newshacker-saved`), so a saved story stays readable after it leaves the site. `saved.html` lists them, newest first; Save again removes one. Nothing leaves the browser.
+2. Saving. Every card gets a Save button (and the `s` key). The browser keeps a copy of the card's HTML, with absolute links, in localStorage (`newshacker-saved`), so a saved story stays readable after it leaves the site. `saved.html` lists them, newest first; Save again removes one.
+5. Sync across devices. The site has no server, so saved stories sync through a secret GitHub gist in the reader's own account ("newshacker saved stories", file `newshacker-saved.json`). On the Saved page the reader pastes a fine-grained GitHub token with only the Gists permission (read and write), once per device; the first device creates the gist, the others find it. The token stays in localStorage and goes only to api.github.com. Each page load, each save or removal and each return to the tab pulls the gist, merges, and writes back only if something changed. Merging is by time: the newest save or removal of a story wins, and removals are remembered 60 days, so two devices never undo each other.
 3. Story cards. The title as posted on Hacker News comes first, in bold, and our plain-English headline follows in a smaller grey line. When the two are the same, only one is shown.
 4. The points count is gone from story cards.
 

@@ -129,7 +129,7 @@ def test_story_card_puts_the_hacker_news_title_first_without_points(tmp_path, mo
 def test_saved_page_and_save_script(tmp_path, monkeypatch):
     site = build(tmp_path, monkeypatch)
     saved = (site / "saved.html").read_text()
-    assert 'class="saved-list"' in saved and "kept in this browser only" in saved
+    assert 'class="saved-list"' in saved and 'class="sync-connect"' in saved and "Read and write" in saved
     front = (site / "index.html").read_text()
     assert 'href="saved.html">Saved<span class="saved-count">' in front
     assert '"newshacker-saved"' in front and "<kbd>s</kbd>" in front
