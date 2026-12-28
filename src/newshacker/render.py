@@ -218,17 +218,6 @@ def today_view(record: dict, lang: str = "en", local: set[str] = frozenset()) ->
                                "definitions": [tr(f"word.{i}.{j}", d) for j, d in enumerate(sense["definitions"])]}
                               for i, sense in enumerate(s["senses"])]
             item["source"] = t["source"]["word"]
-        elif name == "chess":
-            try:
-                item["board"] = today.board(s["fen"], s.get("last_move", ""))
-                item["solution"] = ", ".join(today.solution_text(s["fen"], s.get("solution", [])))
-            except (ValueError, IndexError, KeyError):
-                continue
-            side = t["white_to_move"] if item["board"]["to_move"] == "white" else t["black_to_move"]
-            item["title"] = side
-            item["board_label"] = t["board_label"].format(side=side)
-            item["meta"] = [t["rating"].format(n=s["rating"])] if s.get("rating") else []
-            item["source"] = t["source"]["chess"]
         elif name in sources.SHARED or name in sources.PER_EDITION:
             new_item(item, name, s, note, t, tr, lang)
         items.append(item)

@@ -304,7 +304,6 @@ A fourth tab, decided on 9 December 2026: seven small things to look at each day
 | Artwork | Cleveland Museum of Art open access (CC0 highlights); the Art Institute of Chicago if Cleveland is down. The day number picks one | Picture (saved on the site), artist, date, a note from the museum's text |
 | 100 years ago | Library of Congress, Chronicling America: a front page from the same date 100 years ago, the Washington Evening Star when there is one | Scan, and the main story read from the OCR text. If Claude can't tell what it is, the page says so |
 | Word | Wiktionary word of the day (English) | Word, part of speech, two definitions per sense. In French: "Le mot anglais du jour", definitions translated |
-| Chess | Lichess daily puzzle | Board drawn on the page (SVG, from the FEN), side to move, rating, solution hidden behind a click |
 
 Each source is fetched on its own. One that fails is logged and tried again on the next run; the others are kept. Fetching is free, so it runs even when the budget is spent.
 
@@ -397,6 +396,7 @@ Decided on 28 December 2026.
 4. Most played songs: the card lists the top 3. All 10 are still stored so a song's move up or down is right.
 5. Google searches. The single card with five searches is replaced by one card per search (`TRENDS_TOP_N = 5`). Google's feed gives up to three news links per search; `run_trends` reads the first one it can and summarizes it with the article prompt and model, plus a line saying why people search for it. No Claude web fallback here. About $0.01 to $0.02 a search, so about $0.10 a day.
 6. Mixing. Every source is spread over the whole feed and no two items of the same kind follow each other, except Hacker News stories, at most two in a row. Each item moves a little within its slot, and the daily finds are shuffled, both seeded by the day, so the order changes from day to day but not between two runs of the same day.
+7. Chess puzzle of the day (Lichess) removed, on 28 December 2026.
 
 ## Appendix: sample output
 

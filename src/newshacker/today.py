@@ -1,4 +1,4 @@
-"""Daily finds for the feed: six small features, each from a free public source.
+"""Daily finds for the feed: five small features, each from a free public source.
 
 sources.py has eleven more (xkcd, Atlas Obscura, charts, votes...). The notes and
 the French texts for all of them are built here.
@@ -7,7 +7,6 @@ the French texts for all of them are built here.
     nature   iNaturalist, Observation of the Day project
     art      Art Institute of Chicago, a highlighted public-domain work, a different one each day
     word     Wiktionary, English word of the day
-    chess    Lichess, daily puzzle
     space    NASA, Astronomy Picture of the Day, or NASA's Image of the Day when APOD is down
 
 Each fetcher returns a plain dict, or raises. A section that fails is tried again
@@ -26,7 +25,7 @@ import httpx
 
 from . import config
 
-SECTIONS = ("space", "chart", "nature", "art", "word", "chess")
+SECTIONS = ("space", "chart", "nature", "art", "word")
 ATOM = "{http://www.w3.org/2005/Atom}"
 
 
@@ -252,86 +251,6 @@ def word(http: httpx.Client, day: str) -> dict:
     return {"word": term, "senses": senses, "url": f"https://en.wiktionary.org/wiki/{title}#English"}
 
 
-# --- Chess puzzle of the day ----------------------------------------------------
-
-def chess(http: httpx.Client, day: str) -> dict:
-    data = _get(http, "https://lichess.org/api/puzzle/daily").json()
-    puzzle = data["puzzle"]
-    fen = puzzle.get("fen")
-    if not fen:
-        raise ValueError("puzzle without a position")
-    return {"id": puzzle["id"], "fen": fen, "rating": puzzle.get("rating"), "themes": puzzle.get("themes", []),
-            "solution": puzzle.get("solution", []), "last_move": puzzle.get("lastMove", ""),
-            "url": f"https://lichess.org/training/{puzzle['id']}"}
-
-
-# The solid glyphs for both sides: white pieces get a white fill and a dark outline.
-# U+FE0E asks for the text form, so phones don't swap in a pawn emoji.
-GLYPHS = {"k": "\u265a", "q": "\u265b", "r": "\u265c", "b": "\u265d", "n": "\u265e", "p": "\u265f"}
-
-
-def _rows(fen: str) -> list[list[str]]:
-    rows = []
-    for rank in fen.split()[0].split("/"):
-        row = []
-        for ch in rank:
-            row.extend([""] * int(ch) if ch.isdigit() else [ch])
-        rows.append(row)
-    if len(rows) != 8 or any(len(r) != 8 for r in rows):
-        raise ValueError(f"bad position {fen!r}")
-    return rows
-
-
-def board(fen: str, last_move: str = "") -> dict:
-    """Squares for an SVG board, seen from the side to move."""
-    rows = _rows(fen)
-    flip = fen.split()[1] == "b"
-    marked = {last_move[:2], last_move[2:4]} if len(last_move) >= 4 else set()
-    squares = []
-    for r in range(8):
-        for f in range(8):
-            rank_i, file_i = (7 - r, 7 - f) if flip else (r, f)
-            piece = rows[rank_i][file_i]
-            squares.append({"x": f * 40, "y": r * 40, "dark": (rank_i + file_i) % 2 == 1,
-                            "mark": "abcdefgh"[file_i] + str(8 - rank_i) in marked,
-                            "piece": GLYPHS[piece.lower()] + "\ufe0e" if piece else "",
-                            "white": piece.isupper()})
-    return {"squares": squares, "files": "hgfedcba" if flip else "abcdefgh",
-            "ranks": "12345678" if flip else "87654321", "to_move": "black" if flip else "white"}
-
-
-def solution_text(fen: str, moves: list[str]) -> list[str]:
-    """UCI moves ("d1h5") in long algebraic notation ("Qd1–h5", "e4xd5"), played out on the board."""
-    rows = _rows(fen)
-
-    def at(square):
-        return "abcdefgh".index(square[0]), 8 - int(square[1])
-
-    out = []
-    for move in moves:
-        (f1, r1), (f2, r2) = at(move[:2]), at(move[2:4])
-        piece, target = rows[r1][f1], rows[r2][f2]
-        if not piece:
-            raise ValueError(f"no piece on {move[:2]}")
-        if piece.lower() == "k" and abs(f2 - f1) == 2:
-            rook_from, rook_to = (7, 5) if f2 > f1 else (0, 3)
-            rows[r1][rook_to], rows[r1][rook_from] = rows[r1][rook_from], ""
-            text = "O-O" if f2 > f1 else "O-O-O"
-        else:
-            if piece.lower() == "p" and f1 != f2 and not target:
-                rows[r1][f2] = ""   # en passant
-                target = "p"
-            letter = "" if piece.lower() == "p" else piece.upper()
-            sep = "x" if target else "\u2013"
-            text = f"{letter}{move[:2]}{sep}{move[2:4]}"
-            if len(move) > 4:
-                text += "=" + move[4].upper()
-                piece = move[4].upper() if piece.isupper() else move[4].lower()
-        rows[r2][f2], rows[r1][f1] = piece, ""
-        out.append(text)
-    return out
-
-
 # --- Space picture of the day ---------------------------------------------------
 
 def space(http: httpx.Client, day: str) -> dict:
@@ -354,7 +273,7 @@ def space(http: httpx.Client, day: str) -> dict:
             "credit": "NASA", "url": item.findtext("link") or "https://www.nasa.gov/image-of-the-day/"}
 
 
-FETCHERS = {"chart": chart, "art": art, "word": word, "chess": chess, "space": space}
+FETCHERS = {"chart": chart, "art": art, "word": word, "space": space}
 
 
 # --- What Claude writes, and what the French edition translates -----------------
