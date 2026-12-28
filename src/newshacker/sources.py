@@ -432,7 +432,7 @@ def factcheck(http: httpx.Client, day: str, ctx: dict, lang: str) -> dict:
 
 # The order daily finds take in the feed, old and new mixed so that pictures, lists and votes alternate.
 ORDER = ("space", "xkcd", "vote_an", "chart", "songs", "atlas", "polymarket", "nature", "books",
-         "guardian", "art", "conversation", "vote_eu", "podcasts", "factcheck", "word", "chess")
+         "guardian", "art", "conversation", "vote_eu", "podcasts", "factcheck", "word")
 
 
 def stored_name(name: str, lang: str) -> str:

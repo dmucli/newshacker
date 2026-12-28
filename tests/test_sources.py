@@ -315,7 +315,7 @@ def notes_for(names):
 def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     data = {"spend_usd": {}}
     sections = {"space": {"title": "s"}, "chart": {"title": "c", "text": []}, "nature": {"id": 0},   # the old
-                "art": {"title": "a"}, "word": {"senses": []}, "chess": {}}                          # six, done
+                "art": {"title": "a"}, "word": {"senses": []}}                          # six, done
     data["today"] = {DAY: {"day": DAY, "sections": {**sections}, "note_tries": {n: 9 for n in ("space", "nature", "art")}}}
     claude = FakeClaude([notes_for(["atlas", "books", "vote_an", "vote_eu", "guardian"]), {"items": []}])
     http = web(broken={"factcheck.org", "politifact"})

@@ -81,10 +81,6 @@ WOTD = """<?xml version="1.0" encoding="utf-8"?>
 DEFINITION = {"en": [{"partOfSpeech": "Noun", "definitions": [
     {"definition": "The distinctive scent of rain on <a href='/wiki/dry'>dry</a> earth."}, {"definition": ""}]}]}
 
-PUZZLE = {"game": {"id": "g1"}, "puzzle": {
-    "id": "Ab12C", "rating": 1850, "themes": ["mateIn1"], "solution": ["f3f7"], "lastMove": "a7a6",
-    "fen": "r1bqkbnr/1ppp1ppp/p1n5/4p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR w KQkq - 0 4"}}
-
 APOD = {"date": "2026-12-09", "media_type": "image", "title": "The Horsehead Nebula",
         "explanation": "A dark cloud of dust shaped like a horse's head sits in front of glowing gas. " * 20,
         "url": "https://apod.nasa.gov/apod/image/2612/horsehead.jpg", "copyright": "\nJane Astro\n"}
@@ -131,8 +127,6 @@ def internet(broken: set[str] = frozenset(), apod_down: bool = False, cleveland:
             return httpx.Response(200, text=WOTD, request=request)
         if host == "en.wiktionary.org":
             return httpx.Response(200, json=DEFINITION, request=request)
-        if host == "lichess.org":
-            return httpx.Response(200, json=PUZZLE, request=request)
         if host == "api.nasa.gov":
             return httpx.Response(503 if apod_down else 200, json=APOD, request=request)
         if host == "www.nasa.gov":
@@ -202,21 +196,6 @@ def test_space_falls_back_to_image_of_the_day():
     assert iotd["image"].endswith("earthrise.jpg") and iotd["text"] == "Earth rises over the Moon."
 
 
-def test_chess_board_and_solution():
-    puzzle = today.chess(internet(), DAY)
-    assert puzzle["url"] == "https://lichess.org/training/Ab12C"
-    board = today.board(puzzle["fen"], puzzle["last_move"])
-    assert board["to_move"] == "white" and board["files"] == "abcdefgh"
-    assert board["squares"][0]["piece"].startswith("\u265c") and not board["squares"][0]["white"]
-    assert sum(sq["mark"] for sq in board["squares"]) == 2
-    assert today.solution_text(puzzle["fen"], puzzle["solution"]) == ["Qf3xf7"]
-    black = today.board(puzzle["fen"].replace(" w ", " b "))
-    assert black["files"] == "hgfedcba" and black["ranks"] == "12345678"
-    # Castling moves the rook too; pawn moves have no letter; promotion is shown.
-    assert today.solution_text("4k3/P7/8/8/8/8/8/R3K2R w KQ - 0 1", ["e1g1", "e8d7", "a7a8q", "d7c7", "a8b8"]) == \
-        ["O-O", "Ke8\u2013d7", "a7\u2013a8=Q", "Kd7\u2013c7", "Qa8\u2013b8"]
-
-
 # --- Run step --------------------------------------------------------------------
 
 NOTES = {"notes": [
@@ -255,7 +234,7 @@ def test_run_today_fetches_writes_and_translates():
     assert record["fr"]["space.headline"]["fr"].startswith("Un nuage")
     assert "invented" not in record["fr"]
 
-    # The next run fetches none of these seven again (the newer sources aren't served here, so they retry)
+    # The next run fetches none of these five again (the newer sources aren't served here, so they retry)
     # and only asks for the missing French.
     again = FakeClaude([{"items": []}])
     calls_before = len(http.calls)
@@ -268,13 +247,13 @@ def test_run_today_fetches_writes_and_translates():
 def test_a_broken_source_does_not_stop_the_others():
     data = {"spend_usd": {}}
     claude = FakeClaude([NOTES, {"items": []}])
-    app.run_today(internet(broken={"lichess.org", "ourworldindata.org"}), Summarizer(claude, Budget({})), data, now=NOW)
+    app.run_today(internet(broken={"en.wiktionary.org", "ourworldindata.org"}), Summarizer(claude, Budget({})), data, now=NOW)
     sections = data["today"][DAY]["sections"]
-    assert "chess" not in sections and "chart" not in sections and "word" in sections
+    assert "word" not in sections and "chart" not in sections and "space" in sections
     # Fixed on the next run, without paying for notes again.
     later = FakeClaude([{"items": []}])
     app.run_today(internet(), Summarizer(later, Budget({})), data, now=NOW)
-    assert "chess" in sections and "chart" in sections
+    assert "word" in sections and "chart" in sections
     assert all(r["model"] == config.TRANSLATE_MODEL for r in later.requests)
 
 
@@ -363,17 +342,17 @@ def test_today_pages_in_both_languages(tmp_path, monkeypatch):
     page = (site / "index.html").read_text()
     assert (site / "archive" / f"{DAY}.html").exists()
     for kicker in ("Space picture of the day", "Chart of the day", "Nature photo of the day", "Artwork of the day",
-                   "Word of the day", "Chess puzzle of the day"):
+                   "Word of the day"):
         assert kicker in page
     assert "100 years ago" not in page
     assert "<i>Pantera pardus</i>" in page and "Photographed in Kruger" in page
-    assert 'class="board"' in page and "Qf3xf7" in page and "White to move" in page
+    assert "Chess puzzle" not in page and 'class="board"' not in page
     assert "petrichor" in page and "The distinctive scent of rain" in page
     assert 'referrerpolicy="no-referrer"' in page
 
     fr = (site / "fr" / "index.html").read_text()
     assert "Un dimanche à la Grande Jatte" in fr and ">Léopard<" in fr
-    assert "Le mot anglais du jour" in fr and "Les Blancs jouent" in fr and ">nom<" in fr
+    assert "Le mot anglais du jour" in fr and ">nom<" in fr
     assert "Pas encore traduit" in fr   # most texts had no French in this test
     assert 'data-track="td-' + DAY + '-art"' in page
 

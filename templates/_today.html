@@ -4,19 +4,7 @@
   <h2><span class="badge new-badge">{{ t.new }}</span>{% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h2>
   {% if item.meta %}<p class="meta">{% for m in item.meta %}{{ m }}{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
 
-  {% if item.kind == "chess" %}
-  {% set b = item.board %}
-  <svg class="board" viewBox="-16 0 336 336" role="img" aria-label="{{ item.board_label }}">
-    {% for sq in b.squares %}<rect x="{{ sq.x }}" y="{{ sq.y }}" width="40" height="40" class="{{ 'd' if sq.dark else 'l' }}{{ ' m' if sq.mark }}"/>{% endfor %}
-    {% for sq in b.squares if sq.piece %}<text x="{{ sq.x + 20 }}" y="{{ sq.y + 33 }}" class="{{ 'pw' if sq.white else 'pb' }}">{{ sq.piece }}</text>{% endfor %}
-    {% for r in b.ranks %}<text x="-8" y="{{ loop.index0 * 40 + 25 }}" class="co">{{ r }}</text>{% endfor %}
-    {% for f in b.files %}<text x="{{ loop.index0 * 40 + 20 }}" y="333" class="co">{{ f }}</text>{% endfor %}
-  </svg>
-  <p>{{ t.find_best }}{% if b.squares | selectattr("mark") | list %} {{ t.last_move }}{% endif %}</p>
-  <details class="solution"><summary>{{ t.solution }}</summary><p>{{ item.solution }}</p></details>
-  <p class="source"><a href="{{ item.url }}">{{ t.solve_on }}</a></p>
-
-  {% elif item.kind == "word" %}
+  {% if item.kind == "word" %}
   {% for sense in item.senses %}
   <p class="pos">{{ sense.pos }}</p>
   <ol class="defs">{% for d in sense.definitions %}<li>{{ d }}</li>{% endfor %}</ol>
