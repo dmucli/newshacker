@@ -1,6 +1,64 @@
 {
  "day": "2026-12-28",
  "stories": {
+  "51024641": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "phaser",
+   "comments": 0,
+   "embed_url": "https://bureau.tubatuba.net/",
+   "hn_url": "https://news.ycombinator.com/item?id=51024641",
+   "id": 51024641,
+   "image": "https://bureau.tubatuba.net/pictures/hero.png",
+   "score": 5,
+   "summary": {
+    "article_type": "release",
+    "headline": "Bureau lets developers build C++ game interfaces with React",
+    "links": [
+     {
+      "text": "C++",
+      "title": "C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+     },
+     {
+      "text": "React",
+      "title": "React (software)",
+      "url": "https://en.wikipedia.org/wiki/React_(software)"
+     },
+     {
+      "text": "renderer",
+      "title": "Rendering (computer graphics)",
+      "url": "https://en.wikipedia.org/wiki/Rendering_(computer_graphics)"
+     },
+     {
+      "text": "HTML or CSS",
+      "title": "HTML",
+      "url": "https://en.wikipedia.org/wiki/HTML"
+     },
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Bureau, a new tool, lets developers of games written in C++, a widely used programming language, build interfaces with React. React is a popular library for building user interfaces, mostly on websites. According to Bureau's website, it needs no web browser and lets changes appear while the game is running.",
+     "The game's own renderer, the part that draws graphics, also draws the interface. Ready-made support covers the Metal, Vulkan, Direct3D and OpenGL graphics systems. The tool includes 104 components, such as windows, buttons and charts, that work with keyboard, mouse, touch and game controllers. Developers can change their look.",
+     "The website says Bureau is not a browser, so it does not support HTML or CSS, the standard web page languages. It also requires adding software that runs JavaScript, another programming language, to the game. The site says this is only worthwhile for interfaces that players will spend time using."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798040821,
+   "title": "Show HN: Bureau – Write your C++ game UI with React",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://bureau.tubatuba.net/"
+  },
   "51027024": {
    "article_status": "full",
    "best_rank": 8,
@@ -9,7 +67,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51027024",
    "id": 51027024,
    "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d69d9bf0437a800a950c15c967156823",
-   "score": 31,
+   "score": 37,
    "summary": {
     "article_type": "news",
     "headline": "Scientists find ancient African continental core can crack apart",
@@ -56,13 +114,13 @@
   },
   "51038736": {
    "article_status": "full",
-   "best_rank": 15,
+   "best_rank": 9,
    "by": "FabianCarbonara",
-   "comments": 2,
+   "comments": 6,
    "hn_url": "https://news.ycombinator.com/item?id=51038736",
    "id": 51038736,
    "image": "https://fabian-kuebler.com/posts/polished-christmas-present/social-card.jpg",
-   "score": 14,
+   "score": 21,
    "summary": {
     "article_type": "other",
     "headline": "Blogger turns old Kindle into picture frame as Christmas gift",
@@ -145,7 +203,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51072633",
    "id": 51072633,
    "image": "https://eprint.iacr.org/img/iacrlogo.png",
-   "score": 608,
+   "score": 618,
    "summary": {
     "article_type": "paper",
     "headline": "Researchers report first practical collisions for 37-step and 38-step SHA-512",
@@ -233,7 +291,7 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "joshstrange",
-   "comments": 619,
+   "comments": 623,
    "discussion": {
     "additions": [
      "A commenter who says they work with these systems says that training large models needs very fast links between many machines. So crowd-sourced training over the internet is far too slow. Other commenters say sharing already-trained open models across many machines is practical.",
@@ -266,7 +324,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51074546",
    "id": 51074546,
    "image": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg",
-   "score": 1445,
+   "score": 1472,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger warns AI companies are limiting what users can build",
@@ -344,7 +402,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51075712",
    "id": 51075712,
-   "score": 568,
+   "score": 573,
    "summary": {
     "article_type": "tutorial",
     "headline": "Blog post shows how graphics chips can start reading JSON files",
@@ -399,7 +457,7 @@
    "article_status": "full",
    "best_rank": 10,
    "by": "andsoitis",
-   "comments": 71,
+   "comments": 82,
    "discussion": {
     "additions": [
      "A commenter who says they have a background in computing notes that editing specific parts of a model has only been done on very small networks, not large AI systems.",
@@ -432,7 +490,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51079804",
    "id": 51079804,
    "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
-   "score": 127,
+   "score": 135,
    "summary": {
     "article_type": "opinion",
     "headline": "Essay imagines AI made safer through passports, insurance and energy taxes",
@@ -555,7 +613,7 @@
    "article_status": "unavailable",
    "best_rank": 6,
    "by": "geerlingguy",
-   "comments": 58,
+   "comments": 63,
    "discussion": {
     "additions": [
      "A commenter who says they led the Galaxy team at Red Hat until 2024 says holiday outages were normally covered by an on-call engineer, though they cannot confirm current policy.",
@@ -588,7 +646,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51079983",
    "id": 51079983,
    "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 151,
+   "score": 154,
    "time": 1798418803,
    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
    "topics": [
@@ -600,7 +658,7 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "cwaffles",
-   "comments": 255,
+   "comments": 264,
    "discussion": {
     "additions": [
      "A commenter who says they tested on a Linux laptop reports longer battery life than on macOS, though they had not run formal tests yet.",
@@ -632,7 +690,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51080048",
    "id": 51080048,
-   "score": 489,
+   "score": 509,
    "summary": {
     "article_type": "other",
     "headline": "Linux display changes cut power use on Apple's M4 Max",
@@ -743,7 +801,7 @@
    "article_status": "unavailable",
    "best_rank": 9,
    "by": "cookiengineer",
-   "comments": 312,
+   "comments": 329,
    "discussion": {
     "additions": [
      "A commenter who says they have worked on a Wikipedia-based game app reports that one player collected 32 cards while visiting Tokyo.",
@@ -776,7 +834,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51080177",
    "id": 51080177,
    "no_summary_reason": "Article not accessible (too little text on the page)",
-   "score": 116,
+   "score": 125,
    "time": 1798420496,
    "title": "Ask HN: What are you building in your Christmas holidays?",
    "topics": [
@@ -787,7 +845,7 @@
    "article_status": "full",
    "best_rank": 14,
    "by": "kakedadaba",
-   "comments": 47,
+   "comments": 48,
    "discussion": {
     "additions": [
      "A commenter who says they used to work in the Lean and math field says the benchmark scores are impressive, but the formal proofs are still messy.",
@@ -812,7 +870,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51080492",
    "id": 51080492,
    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "score": 108,
+   "score": 116,
    "summary": {
     "article_type": "paper",
     "headline": "Researchers use Riemann hypothesis proof to train AI in mathematics",
@@ -857,7 +915,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "stefan_",
-   "comments": 378,
+   "comments": 410,
    "discussion": {
     "additions": [
      "A commenter who says they analyzed the file reports that it was a 255 KB encrypted binary with no local key. The key arrived only when Anthropic enabled the test server-side, and the code then sent an encrypted report back.",
@@ -887,7 +945,7 @@
    "id": 51080837,
    "read_via": "x",
    "read_via_url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "score": 1339,
+   "score": 1447,
    "summary": {
     "article_type": "other",
     "headline": "Addy Osmani says Claude Desktop test targeted account resellers",
@@ -951,7 +1009,7 @@
    "hn_url": "https://news.ycombinator.com/item?id=51080911",
    "id": 51080911,
    "image": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
-   "score": 76,
+   "score": 84,
    "summary": {
     "article_type": "opinion",
     "headline": "Developer describes home setup where AI agents build web apps",
@@ -1000,7 +1058,7 @@
    "article_status": "unavailable",
    "best_rank": 1,
    "by": "pavel_lishin",
-   "comments": 87,
+   "comments": 98,
    "discussion": {
     "additions": [
      "A commenter who says they teach and write for a living says that preparing to explain something makes scattered ideas fall into place.",
@@ -1032,7 +1090,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51081074",
    "id": 51081074,
-   "score": 360,
+   "score": 404,
    "summary": {
     "article_type": "opinion",
     "headline": "Historian Lynn Hunt argues that writing produces new thoughts",
@@ -1069,7 +1127,7 @@
    "comments": 8,
    "hn_url": "https://news.ycombinator.com/item?id=51081476",
    "id": 51081476,
-   "score": 95,
+   "score": 99,
    "summary": {
     "article_type": "release",
     "headline": "University of Arizona systems remain down after cybersecurity incident",
@@ -1165,10 +1223,10 @@
    "article_status": "full",
    "best_rank": 12,
    "by": "mindracer",
-   "comments": 3,
+   "comments": 4,
    "hn_url": "https://news.ycombinator.com/item?id=51081936",
    "id": 51081936,
-   "score": 87,
+   "score": 91,
    "summary": {
     "article_type": "other",
     "headline": "Developer builds FM radio cartridge for the Game Boy",
@@ -1206,9 +1264,9 @@
   },
   "51083345": {
    "article_status": "full",
-   "best_rank": 2,
+   "best_rank": 1,
    "by": "eayurt",
-   "comments": 71,
+   "comments": 151,
    "discussion": {
     "additions": [
      "A commenter who says they once had the same urge to build app ideas says it was unhealthy and tied to a fear of falling behind. A commenter also notes that the poster may rely on work for income, which limits the options.",
@@ -1236,7 +1294,7 @@
    },
    "hn_url": "https://news.ycombinator.com/item?id=51083345",
    "id": 51083345,
-   "score": 166,
+   "score": 373,
    "summary": {
     "article_type": "opinion",
     "headline": "Software worker says the rush around AI has left them exhausted",
@@ -1273,12 +1331,12 @@
   },
   "51083908": {
    "article_status": "full",
-   "best_rank": 8,
+   "best_rank": 6,
    "by": "NigelTufnel",
-   "comments": 1,
+   "comments": 14,
    "hn_url": "https://news.ycombinator.com/item?id=51083908",
    "id": 51083908,
-   "score": 19,
+   "score": 39,
    "summary": {
     "article_type": "opinion",
     "headline": "Software engineer beats two AI models at chess in ten games",
@@ -1315,12 +1373,12 @@
   },
   "51084032": {
    "article_status": "full",
-   "best_rank": 4,
+   "best_rank": 3,
    "by": "gwgundersen",
-   "comments": 3,
+   "comments": 6,
    "hn_url": "https://news.ycombinator.com/item?id=51084032",
    "id": 51084032,
-   "score": 15,
+   "score": 30,
    "summary": {
     "article_type": "opinion",
     "headline": "New Thinking Machines hire argues AI should strengthen people, not replace them",
@@ -1365,6 +1423,66 @@
     "business"
    ],
    "url": "https://www.andyrdt.com/posts/joining-thinking-machines"
+  },
+  "51084326": {
+   "article_status": "unavailable",
+   "best_rank": 15,
+   "by": "illidan1000",
+   "comments": 9,
+   "hn_url": "https://news.ycombinator.com/item?id=51084326",
+   "id": 51084326,
+   "score": 37,
+   "summary": {
+    "article_type": "news",
+    "headline": "US strikes military drone sites in Havana",
+    "links": [
+     {
+      "text": "Truth Social",
+      "title": "Truth Social",
+      "url": "https://en.wikipedia.org/wiki/Truth_Social"
+     },
+     {
+      "text": "F-35s",
+      "title": "Lockheed Martin F-35 Lightning II",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+     },
+     {
+      "text": "Bay of Pigs invasion",
+      "title": "Bay of Pigs Invasion",
+      "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The United States attacked military targets in Havana early Monday, saying it aimed to destroy Cuba's attack drones, US media reported.",
+     "President Donald Trump said on Truth Social, his social media platform, that a military facility and naval shipyard at Havana's port were destroyed. He said Cuba had been building and testing drones there that could threaten the United States. He warned of a much more severe attack if Cuba made any offensive moves.",
+     "Defense Secretary Pete Hegseth said F-35s, stealth fighter jets, led the strikes. According to CBS News, the operation began at 2 am Eastern time and hit four warehouses. Officials told the network no further strikes were planned.",
+     "Cuba's government condemned the attack as a violation of international law, NBC News reported. The network called it the most direct military confrontation between the two countries since the 1961 Bay of Pigs invasion, a failed US-backed landing."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "CBS News",
+      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+     },
+     {
+      "label": "NBC News",
+      "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+     },
+     {
+      "label": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1798448945,
+   "title": "US Has Attacked Cuba",
+   "topics": [
+    "policy"
+   ],
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
   }
  }
 }
