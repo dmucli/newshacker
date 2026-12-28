@@ -112,7 +112,18 @@
   .meta { font: .8rem/1.5 var(--sans); color: var(--muted); margin: 0 0 .7rem; font-variant-numeric: tabular-nums; }
   .meta a { color: var(--muted); }
   .meta a:hover { color: var(--text); }
-  .original { font: italic .8rem/1.4 var(--sans); color: var(--muted); margin: -.45rem 0 .7rem; }
+  /* The title as posted on Hacker News, above our plain-English headline. */
+  .hn-title { font: 650 1.08rem/1.35 var(--sans); margin: 0 0 .25rem; letter-spacing: -.005em; }
+  .hn-title a { color: inherit; text-decoration: none; }
+  .hn-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .hn-title + h2 { font-size: 1.12rem; font-weight: 500; color: var(--muted); }
+  /* Save button under each card, and the saved page. */
+  button.save { font: 600 .75rem/1 var(--sans); color: var(--muted); background: transparent; border: 1px solid var(--line);
+                border-radius: 1rem; padding: .4rem .75rem; margin-top: .3rem; cursor: pointer; }
+  button.save:hover { color: var(--text); border-color: var(--muted); }
+  button.save[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+  button.save::before { content: "\2606\00a0"; }
+  button.save[aria-pressed="true"]::before { content: "\2605\00a0"; }
   .card p { margin: 0 0 .7rem; }
   a.wiki { color: inherit; text-decoration: underline dotted var(--link); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
   a.wiki:hover { color: var(--link); }
@@ -268,6 +279,62 @@
 </dialog>
 <script>
   var T = {{ t.js | tojson }};
+
+  // Save stories for later. Kept in this browser only: a copy of the card as it was when saved,
+  // so it stays readable after the story leaves the front page. Runs first, so that the saved
+  // page's cards get the previews and shortcuts below like any other card.
+  (function () {
+    var key = "newshacker-saved", saved = [], list = document.querySelector(".saved-list");
+    try { saved = JSON.parse(localStorage.getItem(key)) || []; } catch (e) {}
+    function find(id) { for (var i = 0; i < saved.length; i++) if (saved[i].id === id) return i; return -1; }
+    function count() {
+      document.querySelectorAll(".saved-count").forEach(function (el) { el.textContent = saved.length ? " (" + saved.length + ")" : ""; });
+      var empty = document.querySelector(".saved-empty");
+      if (empty) empty.hidden = saved.length > 0;
+    }
+    function store() {
+      try { localStorage.setItem(key, JSON.stringify(saved)); return true; }
+      catch (e) { alert(T.storage_full); return false; }
+    }
+    function snapshot(card) {
+      var copy = card.cloneNode(true);
+      copy.querySelectorAll("button.save").forEach(function (b) { b.remove(); });
+      copy.classList.remove("is-new", "kb");
+      // Absolute addresses, so links and pictures work from the saved page too.
+      copy.querySelectorAll("[href]").forEach(function (el) { el.setAttribute("href", el.href); });
+      copy.querySelectorAll("img[src]").forEach(function (el) { el.setAttribute("src", el.src); });
+      return copy.outerHTML;
+    }
+    function addButton(card) {
+      var id = card.getAttribute("data-track"), button = document.createElement("button");
+      button.type = "button";
+      button.className = "save";
+      function show() {
+        var on = find(id) >= 0;
+        button.textContent = on ? T.saved : T.save;
+        button.setAttribute("aria-pressed", on ? "true" : "false");
+        button.title = on ? T.unsave : T.save;
+      }
+      button.addEventListener("click", function () {
+        var i = find(id);
+        if (i >= 0) {
+          saved.splice(i, 1);
+          store();
+          if (list) card.remove();
+        } else {
+          saved.unshift({ id: id, html: snapshot(card), at: Date.now() });
+          if (!store()) saved.shift();
+        }
+        show();
+        count();
+      });
+      show();
+      card.appendChild(button);
+    }
+    if (list) saved.forEach(function (s) { list.insertAdjacentHTML("beforeend", s.html); });
+    document.querySelectorAll("article.card[data-track]").forEach(addButton);
+    count();
+  })();
   // "Updated 25 min ago" instead of a fixed time.
   (function () {
     var t = document.querySelector("time[datetime]");
@@ -341,6 +408,7 @@
         case "c": if (c && (link = c.querySelector('.meta a[href*="news.ycombinator.com"]'))) window.open(link.href, "_blank", "noopener"); break;
         case "m": if (c) toggle(c.querySelector("details.more")); break;
         case "d": if (c) toggle(c.querySelector("details:not(.more):not(.preview)")); break;
+        case "s": if (c && (link = c.querySelector("button.save"))) link.click(); break;
         case "t": document.querySelector(".theme-toggle").click(); break;
         case "l": if (document.querySelector(".lang-switch")) document.querySelector(".lang-switch").click(); break;
         case "?": dialog.showModal(); break;

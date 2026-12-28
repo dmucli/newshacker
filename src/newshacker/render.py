@@ -2,7 +2,8 @@
 
     site/index.html                 one feed: Hacker News, Wikipedia's most read and the daily
                                     features (space picture, chart, artwork...), mixed together
-    site/archive/index.html         list of past days
+    site/archive/index.html         forwards to yesterday's page
+    site/saved.html                 the stories the reader saved, kept in their browser
     site/archive/2026-12-08.html    the same feed for that day: every story seen on the front
                                     page, the Wikipedia list shown that day, that day's features
     site/about.html                 how it works
@@ -451,7 +452,7 @@ class Site:
 
     def feed(self, path: str, stories: list[dict], wiki: dict | None, features: dict | None,
              local: set[str] = frozenset(), day: str | None = None,
-             older: str | None = None, newer: str | None = None) -> str:
+             older: str | None = None, newer: str | None = None, yesterday: str | None = None) -> str:
         """The feed page. day is set for a past day's page and left out for the front page."""
         articles, folded = self.wiki_views(wiki)
         items = today_view(features or {}, self.lang, local)
@@ -467,11 +468,11 @@ class Site:
                          wiki_day=(wiki or {}).get("day", ""),
                          folded=folded, fold_summary=self.t["fold_summary"].format(label=fold_label, n=len(folded)),
                          previous_day=older, previous_day_label=self.label(older),
-                         next_day=newer, next_day_label=self.label(newer))
+                         next_day=newer, next_day_label=self.label(newer), yesterday=yesterday)
 
-    def days(self, listing: list[dict]) -> str:
-        return self.page("archive.html", "archive/index.html", page_title=self.t["days_title"],
-                         description=self.t["feed_description"], days=listing)
+    def saved(self) -> str:
+        return self.page("saved.html", "saved.html", page_title=self.t["saved_title"],
+                         description=self.t["feed_description"])
 
     def about(self) -> str:
         template = "about.html" if self.lang == "en" else f"about_{self.lang}.html"
@@ -529,28 +530,28 @@ def write_site(state: dict, over_budget: bool = False, now: float | None = None,
         for sub in ("archive", "wikipedia", "today"):
             (out / sub).mkdir(parents=True, exist_ok=True)
 
+        # Past days with a page: yesterday only (config.PAST_DAYS_SHOWN). Older days stay in
+        # archive/ and state.json for a week so that nothing is shown twice, but get no page.
+        past = [d for d in days if days and d < days[0]][:config.PAST_DAYS_SHOWN]
+
         # The front page: the stories on Hacker News now, the latest Wikipedia list, today's features.
         front = site.front_views(state)
         (out / "index.html").write_text(site.feed(
             "index.html", front, wiki[max(wiki)] if wiki else None,
-            features[max(features)] if features else None, local))
+            features[max(features)] if features else None, local, yesterday=past[0] if past else None))
         (out / "feed.xml").write_text(feed.build(front, now, lang))
         (out / "manifest.webmanifest").write_text(manifest(lang))
         (out / "about.html").write_text(site.about())
+        (out / "saved.html").write_text(site.saved())
 
-        # Past days. Wikipedia publishes a day's list the next day, so day D shows the list for D - 1.
-        listing = []
-        for i, day in enumerate(days):
-            newer = days[i - 1] if i > 0 else None
-            older = days[i + 1] if i + 1 < len(days) else None
+        # Yesterday. Wikipedia publishes a day's list the next day, so day D shows the list for D - 1.
+        for day in past:
             stories = [story_view(s, now, lang) for s in archive.ordered(records[day])] if day in records else []
             record = wiki.get(previous_day(day))
             (out / "archive" / f"{day}.html").write_text(site.feed(
-                f"archive/{day}.html", stories, record, features.get(day), local, day, older, newer))
-            count = (len(stories) + len(site.wiki_views(record)[0]) + len(today_view(features.get(day) or {}, lang))
-                     + len(trend_views(features.get(day) or {}, lang)))
-            listing.append({"day": day, "label": day_label(day, lang), "count": count})
-        (out / "archive" / "index.html").write_text(site.days(listing))
+                f"archive/{day}.html", stories, record, features.get(day), local, day))
+        (out / "archive" / "index.html").write_text(
+            REDIRECT.format(url=f"{past[0]}.html" if past else "../index.html"))
 
         # The old tabs' addresses, kept so bookmarks and installed apps still land on the feed.
         for sub in ("wikipedia", "today"):

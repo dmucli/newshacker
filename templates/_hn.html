@@ -2,12 +2,12 @@
 <article class="card hn" id="s{{ s.id }}" data-track="hn-{{ s.id }}">
   {% if s.image %}<a href="{{ s.link }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ s.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>{% endif %}
   <p class="kicker hn">{{ t.hn_kicker.format(n=rank) }}</p>
+  {% if s.show_hn_title %}<p class="hn-title"><a href="{{ s.link }}">{{ s.title }}</a></p>{% endif %}
   <h2><span class="badge new-badge">{{ t.new }}</span><a href="{{ s.link }}">{{ s.headline }}</a></h2>
   <p class="meta">
-    {% if s.domain %}{{ s.domain }} · {% endif %}{{ s.score }} {{ t.points }} ·
+    {% if s.domain %}{{ s.domain }} · {% endif %}
     <a href="{{ s.hn_url }}">{{ t.comments_on_hn.format(n=s.comments) }}</a> · {{ s.age }}{% for tp in s.topics %} · <span class="topic">{{ tp.label }}</span>{% endfor %}
   </p>
-  {% if s.show_hn_title %}<p class="original">{{ t.original_title.format(title=s.title) }}</p>{% endif %}
 
   {% if s.summary_html %}
     <p>{{ s.summary_html[0] | safe }}</p>

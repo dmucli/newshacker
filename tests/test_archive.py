@@ -35,14 +35,25 @@ def test_site_has_day_pages_and_links(tmp_path):
     state = {"front_page": [1], "stories": {"1": story(1, DAY + 86400)}}
     render.write_site(state, now=DAY + 86400, site_dir=site, archive_dir=archive_dir)
 
-    listing = (site / "archive" / "index.html").read_text()
-    assert 'href="2025-12-09.html"' in listing and 'href="2025-12-08.html"' in listing
-    older = (site / "archive" / "2025-12-08.html").read_text()
-    assert 'href="2025-12-09.html"' in older and "Monday 8 December 2025" in older
-    assert 'href="../index.html"' in listing   # back to the front page now
-    assert "Monday 8 December 2025" in older and "Every story on the front page" not in older
+    # Only yesterday gets a page; today is the front page.
+    assert not (site / "archive" / "2025-12-09.html").exists()
+    yesterday = (site / "archive" / "2025-12-08.html").read_text()
+    assert "Monday 8 December 2025" in yesterday and 'href="../index.html"' in yesterday   # back to the latest
+    assert 'href="../../icon.svg"' not in yesterday and 'href="../icon.svg"' in yesterday
+    assert "url=2025-12-08.html" in (site / "archive" / "index.html").read_text()   # old links land on yesterday
     front = (site / "index.html").read_text()
-    assert 'href="archive/index.html"' in front and "The Hacker News front page right now" not in front
+    assert 'href="archive/2025-12-08.html">Yesterday<' in front and 'href="saved.html"' in front
+
+
+def test_only_yesterday_gets_a_page(tmp_path):
+    archive_dir, site = tmp_path / "archive", tmp_path / "site"
+    for offset in range(4):
+        when = DAY + offset * 86400
+        archive.update({"front_page": [1], "stories": {"1": story(1, when)}}, when, archive_dir)
+    render.write_site({"front_page": [1], "stories": {"1": story(1, DAY + 3 * 86400)}}, now=DAY + 3 * 86400,
+                      site_dir=site, archive_dir=archive_dir)
+    assert sorted(p.name for p in (site / "archive").iterdir()) == ["2025-12-10.html", "index.html"]
+    assert len(archive.days(archive_dir)) == 4   # the data stays a week, so nothing is shown twice
 
 
 def test_only_last_seven_days_are_kept(tmp_path):
