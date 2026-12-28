@@ -347,8 +347,7 @@ def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     sections = {"space": {"title": "s"}, "chart": {"title": "c", "text": []}, "nature": {"id": 0},   # the old
                 "art": {"title": "a"}, "word": {"senses": []}}                          # six, done
     data["today"] = {DAY: {"day": DAY, "sections": {**sections}, "note_tries": {n: 9 for n in ("space", "nature", "art")}}}
-    claude = FakeClaude([notes_for(["atlas", "books", "vote_an", "vote_eu", "guardian", "grimper", "grimper_video"]),
-                         {"items": []}])
+    claude = FakeClaude([notes_for(["atlas", "books", "vote_an", "vote_eu", "guardian"]), {"items": []}])
     http = web(broken={"factcheck.org", "politifact"})
     assert app.run_today(http, Summarizer(claude, Budget(data["spend_usd"])), data, now=NOW) is False
     record = data["today"][DAY]["sections"]
@@ -501,24 +500,13 @@ def test_grimper_gives_the_newest_article_and_video():
 
 
 @pytest.mark.usefixtures("both_editions")
-def test_grimper_cards_in_english_and_french():
+def test_grimper_cards_show_grimpers_own_words():
     article = sources.grimper(web(), DAY, ctx())
-    article["note"] = {"found": True, "headline": "Seb Bouin frees Kairos, the first 9b+ in Asia",
-                       "text": "French climber Seb Bouin freed Kairos, his big project in China, after three trips.",
-                       "unchecked": False}
     video = sources.grimper_video(web(), DAY, ctx())
     record = {"day": DAY, "sections": {"grimper": article, "grimper_video": video}}
-    en = {i["kind"]: i for i in render.today_view(record, "en")}
-    assert en["grimper"]["title"] == "Seb Bouin frees Kairos, the first 9b+ in Asia"
-    assert "libère Kairos" in str(en["grimper"]["meta"][0]) and en["grimper"]["paragraphs"][0].startswith("French climber")
-    assert en["grimper"]["kicker"] == "Climbing news from Grimper" and en["grimper"]["source"] == "Grimper (in French)"
-    assert en["grimper_video"]["title"] == video["title"]   # no note yet: Grimper's words
-    fr = {i["kind"]: i for i in render.today_view(record, "fr")}
-    assert fr["grimper"]["title"] == article["title"] and fr["grimper"]["paragraphs"] == [article["lead"]]
-    assert not fr["grimper"].get("untranslated")
-    assert not any(k.startswith("grimper") for k in today.english_texts(record))
-    # The notes are short: the lead is all there is.
-    assert today.note_source("grimper", article)["french_lead"] == article["lead"]
-    assert lint.check_today_notes({"notes": [{"section": "grimper", "found": True,
-                                              **{k: article["note"][k] for k in ("headline", "text")}}]},
-                                  ["grimper"]) == []
+    for lang in ("en", "fr"):
+        cards = {i["kind"]: i for i in render.today_view(record, lang)}
+        assert cards["grimper"]["title"] == article["title"] and cards["grimper"]["paragraphs"] == [article["lead"]]
+        assert cards["grimper_video"]["title"] == video["title"] and not cards["grimper"].get("untranslated")
+    assert cards["grimper"]["kicker"] == "L'actu escalade de Grimper"
+    assert "grimper" not in today.NOTED and not any(k.startswith("grimper") for k in today.english_texts(record))

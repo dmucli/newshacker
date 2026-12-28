@@ -396,4 +396,4 @@ def test_chart_skips_one_shown_in_the_past_week():
 def test_notes_schema_accepts_every_noted_section():
     from newshacker import summarize
     enum = summarize.TODAY_NOTES_SCHEMA["properties"]["notes"]["items"]["properties"]["section"]["enum"]
-    assert enum == list(today.NOTED) and "grimper" in enum and "grimper_video" in enum
+    assert enum == list(today.NOTED)

@@ -279,7 +279,7 @@ FETCHERS = {"chart": chart, "art": art, "word": word, "space": space}
 # --- What Claude writes, and what the French edition translates -----------------
 
 NOTED = ("space", "nature", "art",   # sections that get a short plain-English note
-         "atlas", "books", "vote_an", "vote_eu", "guardian", "grimper", "grimper_video")
+         "atlas", "books", "vote_an", "vote_eu", "guardian")
 
 
 def note_source(name: str, section: dict) -> dict:
@@ -315,9 +315,6 @@ def note_source(name: str, section: dict) -> dict:
     if name == "guardian":
         return {"editorial_title": section["title"], "standfirst": section.get("standfirst", ""),
                 "editorial_text": section["text"]}
-    if name in ("grimper", "grimper_video"):
-        return {"magazine": "Grimper (French climbing magazine)", "kind": "video" if name == "grimper_video" else "article",
-                "french_title": section["title"], "french_lead": section["lead"]}
     raise KeyError(name)
 
 
@@ -329,8 +326,6 @@ def english_texts(record: dict) -> dict[str, str]:
         texts["chart.title"] = s["chart"]["title"]
         texts.update({f"chart.text.{i}": p for i, p in enumerate(s["chart"]["text"])})
     for name in NOTED:
-        if name.startswith("grimper"):
-            continue   # the French edition shows Grimper's own French title and lead
         note = (s.get(name) or {}).get("note")
         if note:
             if note.get("headline"):
