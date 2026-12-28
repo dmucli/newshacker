@@ -82,7 +82,7 @@ WIKI_SUMMARY_MIN_WORDS = 50
 WIKI_SUMMARY_MAX_WORDS = 160
 
 # Today tab (see SPEC.md section 12): seven daily features from free public sources.
-TODAY_NOTE_WORDS = {"other": (35, 100)}   # a little looser than the prompt asks
+TODAY_NOTE_WORDS = {"other": (35, 100), "grimper": (12, 60), "grimper_video": (12, 60)}   # a little looser than the prompt asks
 AN_LEGISLATURE = 17             # Assemblée nationale term whose votes the feed reads
 TODAY_NOTE_TRIES = 2            # calls per day for a section's note before giving up on it
 

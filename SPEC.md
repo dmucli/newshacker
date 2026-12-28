@@ -397,6 +397,7 @@ Decided on 28 December 2026.
 5. Google searches. The single card with five searches is replaced by one card per search (`TRENDS_TOP_N = 5`). Google's feed gives up to three news links per search; `run_trends` reads the first one it can and summarizes it with the article prompt and model, plus a line saying why people search for it. No Claude web fallback here. About $0.01 to $0.02 a search, so about $0.10 a day.
 6. Mixing. Every source is spread over the whole feed and no two items of the same kind follow each other, except Hacker News stories, at most two in a row. Each item moves a little within its slot, and the daily finds are shuffled, both seeded by the day, so the order changes from day to day but not between two runs of the same day.
 7. Chess puzzle of the day (Lichess) removed, on 28 December 2026.
+8. Grimper, the French climbing magazine: two cards, its newest article (news and how-to) and its newest video, from the RSS feed at grimper.com/feed/all. Only items from the past 7 days, since `seen` only covers the days kept. The article pages and 8a.nu sit behind a Cloudflare bot check, so 8a.nu is left out and the note is written from Grimper's French title and lead only (12 to 60 words, in the same notes call). The French edition shows Grimper's own words.
 
 ## Appendix: sample output
 

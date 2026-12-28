@@ -146,6 +146,35 @@ DECODEURS = """<?xml version="1.0"?><rss version="2.0"><channel>
 </channel></rss>"""
 
 
+GRIMPER = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>Grimper</title>
+<item><title>Grimper #258</title><link>https://www.grimper.com/mag-grimper-258</link>
+<guid isPermaLink="true">https://www.grimper.com/mag-grimper-258</guid>
+<description><![CDATA[In vivo // Ce qu’il fallait retenir...]]></description><category>Magazine</category></item>
+<item><title>Seb Bouin libère Kairos, le premier 9b+ d'Asie</title>
+<link>https://www.grimper.com/news-seb-bouin-libere-kairos-premier-9b-asie</link>
+<guid isPermaLink="true">https://www.grimper.com/news-seb-bouin-libere-kairos-premier-9b-asie</guid>
+<description><![CDATA[Seb Bouin s’est offert un cadeau de Noël. Après trois séjours, le grimpeur français a libéré Kairos, son grand projet en Chine. Il...]]></description>
+<pubDate>Sat, 26 Dec 2026 19:23:23 +0100</pubDate><category>Actualités</category>
+<enclosure url="https://www.grimper.com/media/2026/12/bouin-kairo-2.jpg?v=1" length="34341699" type="image/jpeg"/>
+<media:thumbnail url="https://www.grimper.com/media/2026/12/bouin-kairo-2.jpg?v=1"/></item>
+<item><title>Cochamó, éden granitique de Patagonie</title>
+<link>https://www.grimper.com/news-cochamo-eden-granitique-patagonie</link>
+<guid isPermaLink="true">https://www.grimper.com/news-cochamo-eden-granitique-patagonie</guid>
+<description><![CDATA[On présente souvent Cochamó comme le Yosemite d’Amérique du Sud...]]></description>
+<category>Actualités</category></item>
+<item><title>Bibliographie (9b+) : le premier projet de Janja Garnbret en vidéo</title>
+<link>https://www.grimper.com/video-bibliographie-9b-premier-projet-janja-garnbret-video</link>
+<guid isPermaLink="true">https://www.grimper.com/video-bibliographie-9b-premier-projet-janja-garnbret-video</guid>
+<description><![CDATA[Le 6 juin dernier, Janja Garnbret réalisait la première ascension féminine de Bibliographie...]]></description>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Vidéos</category>
+<enclosure url="https://www.grimper.com/media/2026/12/janja-biblio.jpg?v=1" length="401079" type="image/jpeg"/></item>
+<item><title>Charlatan (9A) en vidéo</title><link>https://www.grimper.com/video-charlatan</link>
+<guid isPermaLink="true">https://www.grimper.com/video-charlatan</guid><description>Old video.</description>
+<pubDate>Sun, 29 Nov 2026 10:10:14 +0100</pubDate><category>Vidéos</category></item>
+</channel></rss>"""
+
+
 def web(broken: set[str] = frozenset()):
     calls = []
 
@@ -161,6 +190,7 @@ def web(broken: set[str] = frozenset()):
             "gamma-api.polymarket.com": lambda: httpx.Response(200, json=POLY),
             "trends.google.com": lambda: httpx.Response(200, text=TRENDS),
             "www.lemonde.fr": lambda: httpx.Response(200, text=DECODEURS),
+            "www.grimper.com": lambda: httpx.Response(200, text=GRIMPER),
         }
         if host in routes:
             return routes[host]()
@@ -317,7 +347,8 @@ def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     sections = {"space": {"title": "s"}, "chart": {"title": "c", "text": []}, "nature": {"id": 0},   # the old
                 "art": {"title": "a"}, "word": {"senses": []}}                          # six, done
     data["today"] = {DAY: {"day": DAY, "sections": {**sections}, "note_tries": {n: 9 for n in ("space", "nature", "art")}}}
-    claude = FakeClaude([notes_for(["atlas", "books", "vote_an", "vote_eu", "guardian"]), {"items": []}])
+    claude = FakeClaude([notes_for(["atlas", "books", "vote_an", "vote_eu", "guardian", "grimper", "grimper_video"]),
+                         {"items": []}])
     http = web(broken={"factcheck.org", "politifact"})
     assert app.run_today(http, Summarizer(claude, Budget(data["spend_usd"])), data, now=NOW) is False
     record = data["today"][DAY]["sections"]
@@ -455,3 +486,39 @@ def test_daily_finds_order_changes_from_day_to_day():
 
     assert order("2026-12-23") == order("2026-12-23")
     assert len({tuple(order(f"2026-12-{d:02d}")) for d in range(1, 11)}) > 1
+
+
+def test_grimper_gives_the_newest_article_and_video():
+    article = sources.grimper(web(), DAY, ctx())
+    assert article["title"].startswith("Seb Bouin") and article["category"] == "Actualités"   # the issue is skipped
+    assert article["lead"].startswith("Seb Bouin s’est offert") and article["image"].endswith("kairo-2.jpg?v=1")
+    nxt = sources.grimper(web(), DAY, ctx(seen={article["id"]}))
+    assert nxt["title"].startswith("Cochamó")
+    video = sources.grimper_video(web(), DAY, ctx())
+    assert video["url"].endswith("janja-garnbret-video") and video["image"].endswith("janja-biblio.jpg?v=1")
+    with pytest.raises(sources.NothingNew):   # the next video is from November: too old to show
+        sources.grimper_video(web(), DAY, ctx(seen={video["id"]}))
+
+
+@pytest.mark.usefixtures("both_editions")
+def test_grimper_cards_in_english_and_french():
+    article = sources.grimper(web(), DAY, ctx())
+    article["note"] = {"found": True, "headline": "Seb Bouin frees Kairos, the first 9b+ in Asia",
+                       "text": "French climber Seb Bouin freed Kairos, his big project in China, after three trips.",
+                       "unchecked": False}
+    video = sources.grimper_video(web(), DAY, ctx())
+    record = {"day": DAY, "sections": {"grimper": article, "grimper_video": video}}
+    en = {i["kind"]: i for i in render.today_view(record, "en")}
+    assert en["grimper"]["title"] == "Seb Bouin frees Kairos, the first 9b+ in Asia"
+    assert "libère Kairos" in str(en["grimper"]["meta"][0]) and en["grimper"]["paragraphs"][0].startswith("French climber")
+    assert en["grimper"]["kicker"] == "Climbing news from Grimper" and en["grimper"]["source"] == "Grimper (in French)"
+    assert en["grimper_video"]["title"] == video["title"]   # no note yet: Grimper's words
+    fr = {i["kind"]: i for i in render.today_view(record, "fr")}
+    assert fr["grimper"]["title"] == article["title"] and fr["grimper"]["paragraphs"] == [article["lead"]]
+    assert not fr["grimper"].get("untranslated")
+    assert not any(k.startswith("grimper") for k in today.english_texts(record))
+    # The notes are short: the lead is all there is.
+    assert today.note_source("grimper", article)["french_lead"] == article["lead"]
+    assert lint.check_today_notes({"notes": [{"section": "grimper", "found": True,
+                                              **{k: article["note"][k] for k in ("headline", "text")}}]},
+                                  ["grimper"]) == []

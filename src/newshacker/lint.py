@@ -144,7 +144,7 @@ def check_today_notes(result: dict, sections: list[str], lang: str = "en") -> li
             problems.append(f"{name}: headline has {len(words(headline))} words (max {limits['headline']}).")
         if ":" in headline or "?" in headline:
             problems.append(f"{name}: headline uses a colon or a question. Write one plain statement.")
-        low, high = config.TODAY_NOTE_WORDS["other"]
+        low, high = config.TODAY_NOTE_WORDS.get(name, config.TODAY_NOTE_WORDS["other"])
         count = len(words(text))
         if count > high:
             problems.append(f"{name}: text has {count} words (max {high}).")

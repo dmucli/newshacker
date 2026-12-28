@@ -12,6 +12,8 @@
     conversation_*  The Conversation, the newest article (French / global edition, Creative Commons)
     guardian      The Guardian's editorial ("The Guardian view on...")
     factcheck_*   the newest fact-check (Le Monde's Les Décodeurs / FactCheck.org or PolitiFact)
+    grimper       Grimper, the French climbing magazine: its newest article (RSS feed)
+    grimper_video Grimper: its newest video
 
 Names ending in _* exist once per edition: songs_fr and songs_en, and so on. They are
 shown as they come, in their own language, and are never translated.
@@ -30,7 +32,8 @@ import json
 import re
 import xml.etree.ElementTree as ET
 import zipfile
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from urllib.parse import quote
 
 import httpx
@@ -65,7 +68,8 @@ def feed_items(xml: bytes) -> list[dict]:
                       "id": (item.findtext("guid") or item.findtext("link") or "").strip(),
                       "description": description, "published": item.findtext("pubDate") or "",
                       "image": widest.get("url") if widest is not None else _img_src(description),
-                      "author": item.findtext("{http://purl.org/dc/elements/1.1/}creator") or ""})
+                      "author": item.findtext("{http://purl.org/dc/elements/1.1/}creator") or "",
+                      "category": (item.findtext("category") or "").strip()})
     for entry in root.iter(f"{ATOM}entry"):
         link = next((l.get("href") for l in entry.findall(f"{ATOM}link") if l.get("rel", "alternate") == "alternate"), "")
         content = entry.findtext(f"{ATOM}content") or ""
@@ -430,9 +434,47 @@ def factcheck(http: httpx.Client, day: str, ctx: dict, lang: str) -> dict:
     raise ValueError("; ".join(problems))
 
 
+# --- Grimper -----------------------------------------------------------------------
+
+GRIMPER_FEED = "https://www.grimper.com/feed/all"
+GRIMPER_ARTICLES = ("Actualités", "Pédagogie")   # "Magazine" items only announce the print issue
+GRIMPER_VIDEOS = ("Vidéos", "Vidéo")
+
+
+def _grimper(http: httpx.Client, day: str, ctx: dict, categories: tuple[str, ...], what: str) -> dict:
+    """The newest item of these categories not shown yet, from the past week.
+
+    The article pages sit behind a bot check, but the feed is open. It gives the title,
+    the first 190 characters or so of the text, a picture and the category. "seen" only
+    covers the days kept, so an older item could come back: Grimper posts about two
+    videos a month.
+    """
+    oldest = date.fromisoformat(day) - timedelta(days=config.HISTORY_DAYS)
+    for item in feed_items(_get(http, GRIMPER_FEED).content):
+        if item["category"] not in categories or item["id"] in ctx["seen"] or not item["title"]:
+            continue
+        try:
+            if parsedate_to_datetime(item["published"]).date() < oldest:
+                continue
+        except (TypeError, ValueError):
+            pass   # no date: trust the order of the feed
+        lead = " ".join(strip_html(item["description"]).split())
+        return {"id": item["id"], "title": item["title"], "url": item["url"], "lead": lead,
+                "category": item["category"], "image": item["image"], "published": item["published"]}
+    raise NothingNew(f"no new {what}")
+
+
+def grimper(http: httpx.Client, day: str, ctx: dict) -> dict:
+    return _grimper(http, day, ctx, GRIMPER_ARTICLES, "article")
+
+
+def grimper_video(http: httpx.Client, day: str, ctx: dict) -> dict:
+    return _grimper(http, day, ctx, GRIMPER_VIDEOS, "video")
+
+
 # The order daily finds take in the feed, old and new mixed so that pictures, lists and votes alternate.
 ORDER = ("space", "xkcd", "vote_an", "chart", "songs", "atlas", "polymarket", "nature", "books",
-         "guardian", "art", "conversation", "vote_eu", "podcasts", "factcheck", "word")
+         "guardian", "art", "conversation", "vote_eu", "podcasts", "factcheck", "grimper_video", "word", "grimper")
 
 
 def stored_name(name: str, lang: str) -> str:
@@ -461,6 +503,6 @@ def context(days: dict, day: str, stored: str) -> dict:
 
 
 SHARED = {"xkcd": xkcd, "atlas": atlas, "books": books, "vote_an": vote_an, "vote_eu": vote_eu,
-          "polymarket": polymarket, "guardian": guardian}
+          "polymarket": polymarket, "guardian": guardian, "grimper": grimper, "grimper_video": grimper_video}
 EDITION = {"songs": songs, "podcasts": podcasts, "trends": trends, "conversation": conversation,
            "factcheck": factcheck}
