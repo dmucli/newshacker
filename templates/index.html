@@ -3,7 +3,8 @@
 {% block subnav %}
 <div class="subnav">
   <p>{{ date or "" }}</p>
-  <p>{% if is_day_page %}<a href="index.html">{{ t.all_days }}</a>{% else %}<a href="{{ root }}archive/index.html">{{ t.past_days }}</a>{% endif %}</p>
+  <p>{% if is_day_page %}<a href="{{ root }}index.html">{{ t.front_now }}</a>{% elif yesterday %}<a href="{{ root }}archive/{{ yesterday }}.html">{{ t.yesterday }}</a>{% endif %}
+     {%- if is_day_page or yesterday %} · {% endif %}<a href="{{ root }}saved.html">{{ t.saved_link }}<span class="saved-count"></span></a></p>
 </div>
 {% endblock %}
 

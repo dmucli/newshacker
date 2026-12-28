@@ -399,6 +399,15 @@ Decided on 28 December 2026.
 7. Chess puzzle of the day (Lichess) removed, on 28 December 2026.
 8. Grimper, the French climbing magazine: two cards, its newest article (news and how-to) and its newest video, from the RSS feed at grimper.com/feed/all. Only items from the past 7 days, since `seen` only covers the days kept. The cards show Grimper's own French title and lead, untranslated, with no Claude note: no API cost. 8a.nu is left out: its pages sit behind a Cloudflare bot check.
 
+## 20. Yesterday only, saved stories, original titles (v0.15)
+
+Decided on 28 December 2026.
+
+1. Past days. The site has one past page, yesterday's (`PAST_DAYS_SHOWN = 1`). The front page links to it ("Yesterday"); `archive/index.html` forwards to it. The data behind it (archive/*.json, the Wikipedia lists, the daily finds) is still kept 7 days (`HISTORY_DAYS`), so that a comic, a book or a Wikipedia page isn't shown again the next day.
+2. Saving. Every card gets a Save button (and the `s` key). The browser keeps a copy of the card's HTML, with absolute links, in localStorage (`newshacker-saved`), so a saved story stays readable after it leaves the site. `saved.html` lists them, newest first; Save again removes one. Nothing leaves the browser.
+3. Story cards. The title as posted on Hacker News comes first, in bold, and our plain-English headline follows in a smaller grey line. When the two are the same, only one is shown.
+4. The points count is gone from story cards.
+
 ## Appendix: sample output
 
 Written by hand to show the target style, using a real 2014 event.

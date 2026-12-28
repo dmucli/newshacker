@@ -26,15 +26,16 @@ def test_mix_with_missing_sources():
 
 
 def test_day_pages_show_the_wikipedia_list_published_that_day(tmp_path):
-    data = {"stories": {}, "front_page": [], "today": {"2026-12-08": {"day": "2026-12-08", "sections": {}}},
+    data = {"stories": {}, "front_page": [], "today": {"2026-12-08": {"day": "2026-12-08", "sections": {}},
+                                                       "2026-12-09": {"day": "2026-12-09", "sections": {}}},
             "wikipedia": {"2026-12-07": {"day": "2026-12-07", "articles": [
                 {"title": "Jane Doe", "key": "Jane_Doe", "views": 5, "url": "https://en.wikipedia.org/wiki/Jane_Doe"}]}}}
     site = tmp_path / "site"
     render.write_site(data, now=1_796_800_000, site_dir=site, archive_dir=tmp_path / "archive")
     day = (site / "archive" / "2026-12-08.html").read_text()
     assert "Jane Doe" in day and "Tuesday 8 December 2026" in day
-    listing = (site / "archive" / "index.html").read_text()
-    assert 'href="2026-12-08.html"' in listing and "1 item<" in listing
+    assert "url=2026-12-08.html" in (site / "archive" / "index.html").read_text()   # yesterday
+    assert not (site / "archive" / "2026-12-09.html").exists()
     assert "url=../index.html" in (site / "wikipedia" / "index.html").read_text()
 
 

@@ -22,7 +22,8 @@
 <ul>
   <li><strong>On your phone:</strong> open the site, then choose "Add to Home Screen" (Safari's share menu, or Chrome's ⋮ menu). It opens like an app and keeps the last pages you read for when you're offline.</li>
   <li><strong>In a feed reader:</strong> subscribe to the <a href="feed.xml">RSS feed</a>. Each summary arrives once, with its Wikipedia links.</li>
-  <li><strong>With the keyboard:</strong> <kbd>j</kbd> and <kbd>k</kbd> move between stories, <kbd>o</kbd> opens one, <kbd>?</kbd> lists the rest.</li>
+  <li><strong>Later:</strong> press Save under any card to keep it on the <a href="saved.html">Saved</a> page. Saved cards stay in your browser only, as they were when you saved them, even after the story leaves the site.</li>
+  <li><strong>With the keyboard:</strong> <kbd>j</kbd> and <kbd>k</kbd> move between stories, <kbd>o</kbd> opens one, <kbd>s</kbd> saves it, <kbd>?</kbd> lists the rest.</li>
   <li><strong>By topic:</strong> the buttons above the list (AI, Security, Science…) filter it. The address keeps the filter, so you can share it.</li>
 </ul>
 
@@ -40,6 +41,6 @@
 <p>No person reviews the summaries before they go up. They can contain mistakes, so check the original before relying on a detail.</p>
 
 <h2>Under the hood</h2>
-<p>Summaries are written by Anthropic's Claude models ({{ article_model }} for articles and Wikipedia, {{ discussion_model }} for discussions). The site is rebuilt at 7:00 and 19:00 Paris time by a scheduled job and keeps 7 days of history. "New" badges come from your own browser, which remembers what you've already seen; nothing is sent anywhere.</p>
+<p>Summaries are written by Anthropic's Claude models ({{ article_model }} for articles and Wikipedia, {{ discussion_model }} for discussions). The site is rebuilt at 7:00 and 19:00 Paris time by a scheduled job. Besides today's feed, you can read yesterday's. "New" badges come from your own browser, which remembers what you've already seen; nothing is sent anywhere.</p>
 </div>
 {% endblock %}

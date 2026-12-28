@@ -277,7 +277,7 @@ def test_artwork_picture_is_saved_on_the_site(tmp_path):
     render.write_site(data, now=NOW, site_dir=site, archive_dir=tmp_path / "archive")
     assert f'src="today/media/{DAY}-art.jpg"' in (site / "index.html").read_text()
     assert f'src="../today/media/{DAY}-art.jpg"' in (site / "fr" / "index.html").read_text()
-    assert f'src="../today/media/{DAY}-art.jpg"' in (site / "archive" / f"{DAY}.html").read_text()
+    assert not (site / "archive" / f"{DAY}.html").exists()   # today is the front page; only yesterday has a page
 
 
 def test_artwork_falls_back_to_the_museum_address(tmp_path):
@@ -340,7 +340,7 @@ def built(tmp_path, monkeypatch):
 def test_today_pages_in_both_languages(tmp_path, monkeypatch):
     site = built(tmp_path, monkeypatch)
     page = (site / "index.html").read_text()
-    assert (site / "archive" / f"{DAY}.html").exists()
+    assert "url=../index.html" in (site / "archive" / "index.html").read_text()   # no yesterday yet
     for kicker in ("Space picture of the day", "Chart of the day", "Nature photo of the day", "Artwork of the day",
                    "Word of the day"):
         assert kicker in page

@@ -75,9 +75,9 @@ def test_head_links_and_paths(tmp_path, monkeypatch):
     en = (site / "index.html").read_text()
     assert 'href="icon.svg"' in en and 'href="manifest.webmanifest"' in en and 'href="feed.xml"' in en
     assert 'url("fonts/source-serif-4-latin-opsz-normal.woff2")' in en
-    day = (site / "fr" / "archive" / "index.html").read_text()
-    assert 'href="../../icon.svg"' in day and 'href="../manifest.webmanifest"' in day
-    assert 'data-static="../../"' in day and 'href="../feed.xml"' in day
+    saved = (site / "fr" / "saved.html").read_text()
+    assert 'href="../icon.svg"' in saved and 'href="manifest.webmanifest"' in saved
+    assert 'data-static="../"' in saved and 'href="feed.xml"' in saved
 
 
 @pytest.mark.usefixtures("both_editions")
@@ -115,3 +115,21 @@ def test_english_only_site(tmp_path, monkeypatch):
     assert 'hreflang="fr"' not in en and "<kbd>l</kbd>" not in en and "<kbd>j / k</kbd>" in en
     assert 'url=../index.html' in (site / "fr" / "index.html").read_text()
     assert not (site / "fr" / "archive").exists()
+
+
+def test_story_card_puts_the_hacker_news_title_first_without_points(tmp_path, monkeypatch):
+    page = (build(tmp_path, monkeypatch) / "index.html").read_text()
+    card = page[page.index('id="s7"'):page.index('id="s8"')]
+    assert card.index('class="hn-title"') < card.index("Rust 2.0 is out &amp; faster")
+    assert ">Rust 2.0</a></p>" in card and "points" not in card and "Original title" not in card
+    bare = page[page.index('id="s8"'):]
+    assert 'class="hn-title"' not in bare[:bare.index("</article>")]   # no rewrite: one title only
+
+
+def test_saved_page_and_save_script(tmp_path, monkeypatch):
+    site = build(tmp_path, monkeypatch)
+    saved = (site / "saved.html").read_text()
+    assert 'class="saved-list"' in saved and "kept in this browser only" in saved
+    front = (site / "index.html").read_text()
+    assert 'href="saved.html">Saved<span class="saved-count">' in front
+    assert '"newshacker-saved"' in front and "<kbd>s</kbd>" in front

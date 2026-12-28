@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block subnav %}
+<div class="subnav">
+  <p>{{ t.saved_heading }}</p>
+  <p><a href="{{ root }}index.html">{{ t.front_now }}</a></p>
+</div>
+{% endblock %}
+
+{% block content %}
+<p class="note saved-empty" hidden>{{ t.saved_empty }}</p>
+<div class="saved-list"></div>
+<p class="note">{{ t.saved_note }}</p>
+{% endblock %}
