@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 
 import anthropic
 
-from . import config, lint
+from . import config, lint, today
 from .budget import Budget
 from .extract import Article
 from .hn import Story
@@ -122,8 +122,7 @@ TODAY_NOTES_SCHEMA = {
             "items": {
                 "type": "object",
                 "properties": {
-                    "section": {"type": "string", "enum": ["space", "nature", "art", "atlas", "books",
-                                                               "vote_an", "vote_eu", "guardian"]},
+                    "section": {"type": "string", "enum": list(today.NOTED)},   # one list for both
                     "found": {"type": "boolean"},
                     "headline": {"type": "string"},
                     "text": {"type": "string"},
