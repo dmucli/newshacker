@@ -124,6 +124,18 @@
   button.save[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
   button.save::before { content: "\2606\00a0"; }
   button.save[aria-pressed="true"]::before { content: "\2605\00a0"; }
+  .sync { margin: 2rem 0 1rem; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: 8px; font: .9rem/1.5 var(--sans); }
+  .sync h2 { font: 650 1rem var(--sans); margin: 0 0 .4rem; }
+  .sync p, .sync ol { margin: 0 0 .6rem; }
+  .sync form { display: flex; gap: .5rem; flex-wrap: wrap; margin: 0 0 .6rem; }
+  .sync input { flex: 1 1 14rem; font: .85rem var(--sans); padding: .45rem .6rem; border: 1px solid var(--line);
+                border-radius: 6px; background: var(--bg); color: var(--text); }
+  .sync button { font: 600 .8rem var(--sans); padding: .45rem .9rem; border-radius: 6px; cursor: pointer;
+                 border: 1px solid var(--text); background: var(--text); color: var(--bg); }
+  .sync button.sync-disconnect { background: transparent; color: var(--muted); border-color: var(--line); }
+  .sync [hidden] { display: none; }
+  .sync-status { color: var(--muted); }
+  .sync-status.flag { color: var(--flag); }
   .card p { margin: 0 0 .7rem; }
   a.wiki { color: inherit; text-decoration: underline dotted var(--link); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
   a.wiki:hover { color: var(--link); }
@@ -280,21 +292,37 @@
 <script>
   var T = {{ t.js | tojson }};
 
-  // Save stories for later. Kept in this browser only: a copy of the card as it was when saved,
-  // so it stays readable after the story leaves the front page. Runs first, so that the saved
-  // page's cards get the previews and shortcuts below like any other card.
+  // Save stories for later. Each saved story is a copy of its card as it was when saved, so it
+  // stays readable after the story leaves the site. Kept in this browser, and, once the reader
+  // connects a GitHub token on the saved page, in a private gist that all their devices share.
+  // Runs first, so that the saved page's cards get the shortcuts below like any other card.
   (function () {
-    var key = "newshacker-saved", saved = [], list = document.querySelector(".saved-list");
-    try { saved = JSON.parse(localStorage.getItem(key)) || []; } catch (e) {}
+    var KEY = "newshacker-saved", REMOVED = "newshacker-removed", SYNC = "newshacker-sync";
+    var FILE = "newshacker-saved.json", GIST = "newshacker saved stories";
+    var list = document.querySelector(".saved-list"), buttons = [];
+    function load(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch (e) { return fallback; } }
+    var saved = load(KEY, []), removed = load(REMOVED, {}), sync = load(SYNC, null);
     function find(id) { for (var i = 0; i < saved.length; i++) if (saved[i].id === id) return i; return -1; }
-    function count() {
+    function store() {
+      try {
+        localStorage.setItem(KEY, JSON.stringify(saved));
+        localStorage.setItem(REMOVED, JSON.stringify(removed));
+        return true;
+      } catch (e) { alert(T.storage_full); return false; }
+    }
+    function refresh() {
       document.querySelectorAll(".saved-count").forEach(function (el) { el.textContent = saved.length ? " (" + saved.length + ")" : ""; });
       var empty = document.querySelector(".saved-empty");
       if (empty) empty.hidden = saved.length > 0;
-    }
-    function store() {
-      try { localStorage.setItem(key, JSON.stringify(saved)); return true; }
-      catch (e) { alert(T.storage_full); return false; }
+      buttons.forEach(function (show) { show(); });
+      if (list) {
+        var shown = Array.prototype.map.call(list.children, function (c) { return c.getAttribute("data-track"); });
+        if (shown.join() !== saved.map(function (s) { return s.id; }).join()) {
+          list.innerHTML = "";
+          saved.forEach(function (s) { list.insertAdjacentHTML("beforeend", s.html); });
+          list.querySelectorAll("article.card[data-track]").forEach(addButton);
+        }
+      }
     }
     function snapshot(card) {
       var copy = card.cloneNode(true);
@@ -305,6 +333,90 @@
       copy.querySelectorAll("img[src]").forEach(function (el) { el.setAttribute("src", el.src); });
       return copy.outerHTML;
     }
+
+    // --- Sync with a private gist. Saves and removals are merged by time, so two devices
+    // never undo each other; a removal is remembered for 60 days.
+    function status(text, bad) {
+      var el = document.querySelector(".sync-status");
+      if (el) { el.textContent = text; el.classList.toggle("flag", !!bad); }
+    }
+    function api(path, options) {
+      options = options || {};
+      options.cache = "no-store";
+      options.headers = { "Authorization": "Bearer " + sync.token, "Accept": "application/vnd.github+json" };
+      return fetch("https://api.github.com" + path, options).then(function (r) {
+        if (!r.ok) throw new Error(r.status === 401 || r.status === 403 ? T.sync_bad_token : "GitHub " + r.status);
+        return r.json();
+      });
+    }
+    function merge(remote) {
+      var them = remote.removed || {}, byId = {};
+      Object.keys(them).forEach(function (id) { if (!(removed[id] >= them[id])) removed[id] = them[id]; });
+      saved.concat(remote.saved || []).forEach(function (s) { if (!byId[s.id] || byId[s.id].at < s.at) byId[s.id] = s; });
+      saved = Object.keys(byId).map(function (id) { return byId[id]; })
+        .filter(function (s) { return !(removed[s.id] >= s.at); })
+        .sort(function (a, b) { return b.at - a.at; });
+      var old = Date.now() - 60 * 864e5;
+      Object.keys(removed).forEach(function (id) { if (removed[id] < old) delete removed[id]; });
+    }
+    function pull() {
+      return api("/gists/" + sync.gist).then(function (gist) {
+        var file = gist.files[FILE];
+        if (!file) return {};
+        if (file.truncated) return fetch(file.raw_url, { cache: "no-store" }).then(function (r) { return r.json(); });
+        return JSON.parse(file.content || "{}");
+      });
+    }
+    function content() { return JSON.stringify({ saved: saved, removed: removed }); }
+    var running = null;
+    function syncNow() {
+      if (!sync) return Promise.resolve();
+      if (running) return running.then(syncNow);
+      status(T.sync_working);
+      running = pull().then(function (remote) {
+        var before = JSON.stringify({ saved: remote.saved || [], removed: remote.removed || {} });
+        merge(remote);
+        store();
+        refresh();
+        if (content() === before) return;
+        var files = {};
+        files[FILE] = { content: content() };
+        return api("/gists/" + sync.gist, { method: "PATCH", body: JSON.stringify({ files: files }) });
+      }).then(function () {
+        status(T.sync_done.replace("{n}", saved.length));
+      }, function (error) {
+        status(T.sync_failed.replace("{error}", error.message), true);
+      }).then(function () { running = null; });
+      return running;
+    }
+    function connect(token) {
+      sync = { token: token };
+      status(T.sync_working);
+      // The gist from another device, if there is one, else a new private one.
+      return api("/gists?per_page=100").then(function (gists) {
+        var mine = gists.filter(function (g) { return g.description === GIST && g.files[FILE]; })[0];
+        if (mine) return mine;
+        var files = {};
+        files[FILE] = { content: content() };
+        return api("/gists", { method: "POST", body: JSON.stringify({ description: GIST, "public": false, files: files }) });
+      }).then(function (gist) {
+        sync.gist = gist.id;
+        localStorage.setItem(SYNC, JSON.stringify(sync));
+        showSync();
+        return syncNow();
+      }, function (error) {
+        sync = null;
+        status(T.sync_connect_failed.replace("{error}", error.message), true);
+      });
+    }
+    function showSync() {
+      var box = document.querySelector(".sync");
+      if (!box) return;
+      box.querySelector(".sync-connect").hidden = !!sync;
+      box.querySelector(".sync-disconnect").hidden = !sync;
+      if (!sync) status(T.sync_off);
+    }
+
     function addButton(card) {
       var id = card.getAttribute("data-track"), button = document.createElement("button");
       button.type = "button";
@@ -316,25 +428,45 @@
         button.title = on ? T.unsave : T.save;
       }
       button.addEventListener("click", function () {
-        var i = find(id);
+        var i = find(id), now = Date.now();
         if (i >= 0) {
           saved.splice(i, 1);
+          removed[id] = now;
           store();
-          if (list) card.remove();
         } else {
-          saved.unshift({ id: id, html: snapshot(card), at: Date.now() });
-          if (!store()) saved.shift();
+          saved.unshift({ id: id, html: snapshot(card), at: now });
+          delete removed[id];
+          if (!store()) { saved.shift(); return; }
         }
-        show();
-        count();
+        refresh();
+        syncNow();
       });
+      buttons.push(show);
       show();
       card.appendChild(button);
     }
-    if (list) saved.forEach(function (s) { list.insertAdjacentHTML("beforeend", s.html); });
+
     document.querySelectorAll("article.card[data-track]").forEach(addButton);
-    count();
+    refresh();
+    var box = document.querySelector(".sync");
+    if (box) {
+      box.querySelector(".sync-connect").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var input = box.querySelector("input"), token = input.value.trim();
+        if (token) connect(token).then(function () { input.value = ""; });
+      });
+      box.querySelector(".sync-disconnect").addEventListener("click", function () {
+        localStorage.removeItem(SYNC);
+        sync = null;
+        showSync();
+      });
+      showSync();
+    }
+    syncNow();
+    // Coming back to the tab: fetch what the other devices saved meanwhile.
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) syncNow(); });
   })();
+
   // "Updated 25 min ago" instead of a fixed time.
   (function () {
     var t = document.querySelector("time[datetime]");
@@ -374,12 +506,13 @@
   })();
 
   // Previews load only when opened.
-  document.querySelectorAll("details.preview").forEach(function (d) {
-    d.addEventListener("toggle", function () {
-      var frame = d.querySelector("iframe");
-      if (d.open && !frame.src) frame.src = frame.dataset.src;
-    });
-  });
+  // Listened to on the whole page, so cards added later (the saved page after a sync) work too.
+  document.addEventListener("toggle", function (e) {
+    var d = e.target;
+    if (!d.matches || !d.matches("details.preview")) return;
+    var frame = d.querySelector("iframe");
+    if (d.open && !frame.src) frame.src = frame.dataset.src;
+  }, true);
 
   // Keyboard shortcuts (press ? for the list). Off while typing or with Ctrl, Cmd or Alt held.
   (function () {
