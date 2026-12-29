@@ -1,27 +1,27 @@
 {
  "front_page": [
+  51098769,
+  51097445,
+  51099356,
+  51071582,
+  51097400,
   51090336,
-  51087429,
+  51093131,
+  51092981,
   51090466,
-  51086990,
-  51086611,
-  51036649,
-  51089303,
-  51089265,
-  51081074,
-  51086720,
-  51080048,
-  51084326,
-  51055323,
-  51084462,
-  51084032,
-  51090817,
-  51085572,
-  51054311,
-  51086663,
-  51063422
+  51095312,
+  51097527,
+  51093837,
+  51093851,
+  51093501,
+  51098599,
+  51099175,
+  51092939,
+  51098063,
+  51084377,
+  51069475
  ],
- "last_update": 1798481359.465113,
+ "last_update": 1798524952.7597997,
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
@@ -40,7 +40,8 @@
   "2026-12-22": 4.968121,
   "2026-12-23": 5.429811,
   "2026-12-24": 5.894692,
-  "2026-12-28": 1.209744
+  "2026-12-28": 1.209744,
+  "2026-12-29": 0.724087
  },
  "stories": {
   "51024641": {
@@ -499,6 +500,120 @@
     "culture"
    ],
    "url": "https://twitter.com/gandamu_ml/status/2136341459129565560"
+  },
+  "51069475": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "ibobev",
+   "comments": 18,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51069475",
+   "id": 51069475,
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 105,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Blogger urges programmers to picture multicore processors as networked computers",
+    "links": [
+     {
+      "text": "lockfree programming",
+      "title": "Non-blocking algorithm",
+      "url": "https://en.wikipedia.org/wiki/Non-blocking_algorithm"
+     },
+     {
+      "text": "processor core",
+      "title": "Multi-core processor",
+      "url": "https://en.wikipedia.org/wiki/Multi-core_processor"
+     },
+     {
+      "text": "cache",
+      "title": "CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+     },
+     {
+      "text": "memory fences",
+      "title": "Memory barrier",
+      "url": "https://en.wikipedia.org/wiki/Memory_barrier"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a tutorial post, the author of the blog xorvoid.com argues that modern processors are best understood as many networked computers. The framing is meant to clarify lockfree programming, which lets parts of a program share data without taking turns.",
+     "The author compares each processor core, a unit that runs instructions, to a separate computer. Each core's cache, a small and fast local memory, acts as that computer's own memory. Reading or writing shared data is then like receiving or sending a network message.",
+     "As a result, the post says, data a core reads may already be out of date. Changes take time to reach other cores and can appear out of order.",
+     "The author says programmers can restore order with memory fences, instructions that limit how reads and writes are rearranged. Fences reduce this independence at a cost in speed. Two kinds, called acquire and release, are enough for much lockfree code, but some cases need a stricter full fence."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798338152,
+   "title": "Lockfree Programming: A Mental Model",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+  },
+  "51071582": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "jaypatelani",
+   "comments": 12,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51071582",
+   "id": 51071582,
+   "image": "https://yespress.io/api/og/netbsd.png?v=mxxwkcp7",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 37,
+   "summary": {
+    "article_type": "news",
+    "headline": "NetBSD keeps updating its software for computers as old as 1990",
+    "links": [
+     {
+      "text": "Raspberry Pi",
+      "title": "Raspberry Pi",
+      "url": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+     },
+     {
+      "text": "Unix",
+      "title": "Unix",
+      "url": "https://en.wikipedia.org/wiki/Unix"
+     },
+     {
+      "text": "386BSD",
+      "title": "386BSD",
+      "url": "https://en.wikipedia.org/wiki/386BSD"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "NetBSD, a free operating system, received a November 2026 update that fixed a startup failure on the Atari TT030, a 1990 computer. The release also addressed unstable USB devices on the Raspberry Pi, a small, low-cost computer. A mid-2000s Sun workstation got attention to its temperature sensors and fans.",
+     "NetBSD is Unix-like, meaning it works much like the long-established Unix operating system. It is designed to run on many different kinds of hardware. Its license allows use in commercial products, and Sony's PlayStation 3, 4 and 5 use several of its components.",
+     "The NetBSD Foundation, an American nonprofit, backs the project. It recorded $80,607 in income in 2025, mostly from donations, and spent $21,160. Eight versions for particular hardware receive top-tier support. Others rely more on their users, and those that cannot be shown to work may be withdrawn.",
+     "Four programmers started the project in 1993, frustrated with how fixes were handled for 386BSD, an earlier Unix system."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798358550,
+   "title": "NetBSD: The operating system that refuses to retire",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://yespress.io/netbsd"
   },
   "51072633": {
    "article_status": "full",
@@ -2030,6 +2145,59 @@
    ],
    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
   },
+  "51084377": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "oersted",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51084377",
+   "id": 51084377,
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 7,
+   "summary": {
+    "article_type": "other",
+    "headline": "Blog post turns milk, cookies and meth into a math system",
+    "links": [
+     {
+      "text": "field",
+      "title": "Field (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Field_(mathematics)"
+     },
+     {
+      "text": "abstract algebra",
+      "title": "Abstract algebra",
+      "url": "https://en.wikipedia.org/wiki/Abstract_algebra"
+     },
+     {
+      "text": "GF(7)",
+      "title": "Finite field",
+      "url": "https://en.wikipedia.org/wiki/Finite_field"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a humorous post on xorvoid.com, the author builds a small number system where words such as milk, cookies and meth act as numbers. The idea starts with an imagined electronics teacher comparing electrical power at two parties, one with milk and cookies, the other with meth.",
+     "The system is a field, a set of items you can add, subtract, multiply and divide. It comes from abstract algebra, the branch of math studying such rule-based structures. The author matches seven words to GF(7), a seven-number system that wraps around to zero after six.",
+     "\"Dead\" stands for 0, \"meth\" for 1, \"two\" for 2 and \"ten\" for 3. \"Milk\" is 4, \"people\" is 5 and \"cookies\" is 6.",
+     "Under these rules, cookies times cookies equals meth, cookies plus meth equals dead, and milk plus cookies equals milk times cookies. The author also offers a calculator for the system and states that it has nothing to do with the electrical power formula."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798449231,
+   "title": "Milk and Cookies: An Abstract Algebra",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://xorvoid.com/milk_and_cookies.html"
+  },
   "51084462": {
    "article_status": "full",
    "best_rank": 14,
@@ -2709,25 +2877,29 @@
    "article_status": "full",
    "best_rank": 1,
    "by": "_doctor_love",
-   "comments": 27,
+   "comments": 131,
    "discussion": {
     "additions": [
-     "A commenter who says they built a similar stop-motion project in Three.js, a web graphics library, says theirs was simpler.",
-     "A commenter notes that Disney's recent clay-style film was made with computer graphics, not physical clay, so the look was already digital in big studio work.",
-     "A commenter says that pointing a chat AI tool at the project's code repository was enough for it to build an animation, which they suggest the documentation should mention."
+     "A commenter who says they made claymation in the 1990s with a 486 computer and a video capture card says the frame-by-frame method was easy and fun. The hobby faded after a few months.",
+     "A commenter notes that the project's code uses more data space than needed for surface marks, a technical detail for programmers.",
+     "A commenter says a friend built a related claymation site. It turns photos of people into clay figures using an open-weight model, a tool that runs locally on the user's computer."
     ],
-    "comment_count": 27,
-    "comments_read": 27,
-    "disagreement": "One commenter argues that most people using this tool could never have made real claymation, so the tool adds access rather than replacing human work. Another says the effect of mass-produced images lowers their emotional value anyway.",
+    "comment_count": 131,
+    "comments_read": 65,
+    "disagreement": "Several commenters argue that the tool's ease and AI use make the work feel cheap, and that this removes the effort that gave claymation its value. Others reply that accessible tools do not spoil the art, and that criticism of the work is cynical.",
     "links": [
      {
-      "label": "Article on Disney's computer-generated clay-style film",
-      "url": "https://piratesandprincesses.net/disneys-clay-will-look-like-claymation-but-be-cg-says-jared-bush/"
+      "label": "Pelican riding a bicycle example, a common AI test prompt",
+      "url": "https://mattcruikshank.github.io/pelican-bicycle/"
+     },
+     {
+      "label": "Claymation site that turns photos into clay figures",
+      "url": "https://deathmatch.cc/"
      }
     ],
-    "main_view": "Most commenters praise the tool's look and the clay drawing interface, but many say the result feels like AI-made work that lacks the craft and emotion of real claymation. Several say the animation looks too smooth and perfect to be hand made.",
+    "main_view": "Most commenters enjoy the tool and say it is fun, especially for children. Many of them still say the clay looks too perfect and the results lack the human touch of real claymation.",
     "model": "claude-haiku-5-5",
-    "passes": 1,
+    "passes": 2,
     "problems": [],
     "unchecked": false
    },
@@ -2735,12 +2907,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=51090336",
    "id": 51090336,
    "image": "https://opengraph.githubassets.com/1/fournarin/claymation",
-   "last_seen": 1798480977.6279714,
+   "last_seen": 1798524195.7968938,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 139,
+   "score": 751,
    "summary": {
     "article_type": "release",
     "headline": "Claymation tool lets AI coding agents make clay-style animated films",
@@ -2785,17 +2957,42 @@
    "article_status": "full",
    "best_rank": 3,
    "by": "geerlingguy",
-   "comments": 4,
+   "comments": 136,
+   "discussion": {
+    "additions": [
+     "A commenter who says they wrote a script to check their own containers against the git source says the check took little effort.",
+     "A commenter says Red Hat's enterprise customers mostly use a private hub rather than the public Galaxy site, which may limit exposure.",
+     "A commenter says Galaxy packages may no longer be immutable, meaning published versions can change. They ask for confirmation."
+    ],
+    "comment_count": 136,
+    "comments_read": 49,
+    "disagreement": "One commenter says AI has led to new kinds of attacks, such as voice cloning and tricking AI agents, rather than just more volume. Another argues that AI tools may be causing outages through careless use, not that attackers are superhuman.",
+    "links": [
+     {
+      "label": "Ansible forum post listing how to check installed collections",
+      "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041/38"
+     },
+     {
+      "label": "OpenWrt guide to attended sysupgrade",
+      "url": "https://openwrt.org/docs/guide-user/installation/attended.sysupgrade"
+     }
+    ],
+    "main_view": "Most commenters say the breach of Ansible's Galaxy registry shows that software has long been insecure, and that AI makes attacks faster and easier to run. Many frame the problem as a mindset of careless engineering rather than a new technology problem.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51090466",
    "id": 51090466,
    "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format",
-   "last_seen": 1798480977.6279714,
+   "last_seen": 1798524195.7968938,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 24,
+   "score": 521,
    "summary": {
     "article_type": "news",
     "headline": "Attacker breached Ansible Galaxy code registry, researchers at Lava say",
@@ -2829,7 +3026,7 @@
     "via": null
    },
    "time": 1798477254,
-   "title": "Major Breach of Ansible's Official Registry",
+   "title": "Major breach of Ansible's official registry",
    "topics": [
     "security",
     "programming"
@@ -2858,211 +3055,1042 @@
     "policy"
    ],
    "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w"
+  },
+  "51092939": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "bookofjoe",
+   "comments": 91,
+   "discussion": {
+    "additions": [
+     "A commenter who says they took part in the study reports that it also used mosquitoes not found in the Netherlands.",
+     "A commenter notes that the study measured blood alcohol and found no clear link between alcohol level and bites, though beer drinking itself was linked to more bites.",
+     "A commenter who says they once studied mosquito traps notes that carbon dioxide, the gas people breathe out, draws mosquitoes strongly."
+    ],
+    "comment_count": 91,
+    "comments_read": 56,
+    "disagreement": "One commenter says the study says nothing new and does not explain why some family members get bitten and others do not. Another says the study's conclusions about beer and sunscreen rest on a loose setting and a self-selected group of festivalgoers.",
+    "links": [
+     {
+      "label": "PLOS study on wine drinkers and mosquito attraction",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
+     },
+     {
+      "label": "Earlier Hacker News discussion of this story",
+      "url": "https://news.ycombinator.com/item?id=50860679"
+     }
+    ],
+    "main_view": "Most commenters say their own experience matches the study's finding that some people get bitten far more than others. Many describe being a magnet for bites while family members are left alone, and they often guess at genetics, blood type, or body chemistry.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51092939",
+   "id": 51092939,
+   "image": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 159,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Beer drinkers drew more mosquitoes in Dutch music festival study",
+    "links": [
+     {
+      "text": "Anopheles stephensi",
+      "title": "Anopheles stephensi",
+      "url": "https://en.wikipedia.org/wiki/Anopheles_stephensi"
+     },
+     {
+      "text": "skin microbiota",
+      "title": "Skin flora",
+      "url": "https://en.wikipedia.org/wiki/Skin_flora"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Mosquitoes were more attracted to beer drinkers and less attracted to some sunscreen users, according to a study of 465 festivalgoers. S.L. Blanken and colleagues published it in PLOS Neglected Tropical Diseases, a scientific journal, on December 10, 2026.",
+     "The team tested volunteers in 2023 at the Lowlands festival in the Netherlands. Participants held an arm against a cage of Anopheles stephensi, a mosquito that can spread malaria. The insects could smell the skin but not bite it.",
+     "Beer drinkers drew 1.35 times as many landings as those who had abstained for at least 12 hours. People who had shared a bed the previous night drew 1.34 times as many as those who had not. Among recently showered people, those with sunscreen on their forearm drew about half as many as those using none.",
+     "Tests of 85 participants found no difference in overall skin microbiota, the community of microbes on skin, between high and low attractors. The authors caution that conditions were loosely controlled and that volunteers may not represent the general population."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798486616,
+   "title": "Mosquito biting preferences at a large music festival",
+   "topics": [
+    "science"
+   ],
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875"
+  },
+  "51092981": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "ChrisArchitect",
+   "comments": 119,
+   "discussion": {
+    "additions": [
+     "A commenter explains that a typeface's design is generally not copyrightable in the United States, but font files can be, and in the EU typefaces can also be protected.",
+     "A commenter notes that Canada and Japan recently extended their copyright terms by 20 years, which created temporary periods when no works entered the public domain there.",
+     "A commenter says that a film entering the public domain may be shown with its original soundtrack, even if the music is still protected. Other reuse of the music is generally not allowed."
+    ],
+    "comment_count": 119,
+    "comments_read": 75,
+    "disagreement": "Several commenters argue that long copyright terms are a public-benefit trade-off. One commenter proposes that owners pay rising fees to extend protection, arguing that this would fund public goods while still rewarding creators. Others reply that most creators earn little from works after their death, so the extra years mainly help large media companies.",
+    "links": [
+     {
+      "label": "Wikipedia section on Futura's intellectual property rights",
+      "url": "https://en.wikipedia.org/wiki/Futura_(typeface)#Intellectual_property_rights"
+     },
+     {
+      "label": "Wikipedia page for the 1927 film Metropolis",
+      "url": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+     },
+     {
+      "label": "Wikipedia overview of copyright status of AI-generated works",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_and_copyright#Copyright_status_of_AI-generated_works"
+     }
+    ],
+    "main_view": "Most commenters treat the list of works entering the public domain as a welcome event. They focus on specific titles such as Futura, Metropolis, Winnie the Pooh and Agatha Christie's books. Many also note that copyright terms differ by country, so a work can be free in one place and still protected in another.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51092981",
+   "id": 51092981,
+   "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 385,
+   "summary": {
+    "article_type": "other",
+    "headline": "Works from 1931 enter US public domain on January 1, 2027",
+    "links": [
+     {
+      "text": "public domain",
+      "title": "Public domain",
+      "url": "https://en.wikipedia.org/wiki/Public_domain"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Films and books published in 1931 will enter the public domain in the United States on January 1, 2027, according to the Public Domain Review. Works in the public domain, meaning no longer under copyright, are free to enjoy, share and reuse for any purpose.",
+     "Elsewhere, the timing often depends on when the creator died. Countries protecting works for 70 years after death will release those by people who died in 1956. These include the United Kingdom, Australia, Russia and most of the European Union and South America.",
+     "In countries with a 50-year term, works by people who died in 1976 will become free. This group includes China and most of Africa and Asia.",
+     "The publication is marking the occasion with an online advent-style calendar of 31 creators and works, revealing one for each day of December. The site notes that copyright laws differ worldwide, and these three rules cover most of the world between them."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798486772,
+   "title": "What will enter the public domain in 2027?",
+   "topics": [
+    "culture",
+    "policy"
+   ],
+   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
+  },
+  "51093131": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "airhangerf15",
+   "comments": 227,
+   "discussion": {
+    "additions": [
+     "A commenter who says they know the essay's history notes that an earlier translation and discussion appeared online about three months before this post.",
+     "A commenter who says they lived in China for several years says Chinese-language wording in the essay is darker than the English translation, describing the golden age as an illusion.",
+     "A commenter says DeepSeek came out of High Flyer, a Chinese hedge fund that used AI for stock trading. The fund's income helps pay for the company's open approach."
+    ],
+    "comment_count": 227,
+    "comments_read": 101,
+    "disagreement": "Several commenters say DeepSeek censors questions about events such as Tiananmen Square, so open weights do not make it more truthful. Others argue that Western models also carry ideology and that the real danger is concentrated corporate power.",
+    "links": [
+     {
+      "label": "Blog post on DeepSeek founder Liang Wenfeng's investor meeting remarks",
+      "url": "https://thechatr.ai/blog/deepseek-liang-wenfeng-investor-meeting"
+     },
+     {
+      "label": "Anthropic report on how much AI work now goes into AI research",
+      "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development#1-measuring-ai-led-ai-rd"
+     },
+     {
+      "label": "Think-tank article on OpenAI's claim that DeepSeek took its intellectual property",
+      "url": "https://www.fdd.org/analysis/openai-alleges-chinas-deepseek-stole-its-intellectual-property-to-train-its-own-models/"
+     }
+    ],
+    "main_view": "Most commenters praise the essay's calm, humane tone and contrast it with what they see as alarm from American AI executives. Many say they trust DeepSeek more than Anthropic or OpenAI on openness and safety.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51093131",
+   "id": 51093131,
+   "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 435,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "DeepSeek engineer says he is training AI to replace his work",
+    "links": [
+     {
+      "text": "DeepSeek",
+      "title": "DeepSeek",
+      "url": "https://en.wikipedia.org/wiki/DeepSeek"
+     },
+     {
+      "text": "kernels",
+      "title": "Shader",
+      "url": "https://en.wikipedia.org/wiki/Shader"
+     },
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a year-end essay, Liu Shengyu, a researcher at Chinese AI company DeepSeek, says he is teaching models to do his job. He writes kernels, the low-level code that runs core calculations on AI chips. Fred Gao published an English translation with his own commentary.",
+     "Liu says AI moved into the core of kernel design in the second half of 2026. He expects its abilities to keep growing, and humans to be gradually removed from AI development. Still, he rejects the idea of simply resting until better models arrive, because they require work now.",
+     "Liu says he stays because he hopes AI will improve ordinary people's lives, and DeepSeek's ideals come closest to that wish. He criticizes Anthropic, a rival AI developer, saying it has extended a \"knowledge embargo\" from China to all humanity. Gao notes that Liu wrote in September that Anthropic gaining the most advanced AI would be as alarming as Hitler getting the atomic bomb first."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798487519,
+   "title": "The Mind of a DeepSeek Engineer",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+  },
+  "51093501": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "LawnGnome",
+   "comments": 344,
+   "discussion": {
+    "additions": [
+     "A commenter who says they sent patches to the project's former maintainer, Michael Kerrisk, says he maintained the pages from 2004 to 2021 and made large contributions.",
+     "A commenter who writes documentation for a living says AI-generated docs tend to bury useful facts under irrelevant detail and miss how tasks fit together.",
+     "A commenter notes that FreeBSD's man pages are also kept up by one person, and that the Linux pages were written and maintained by project authors in many cases."
+    ],
+    "comment_count": 344,
+    "comments_read": 112,
+    "disagreement": "Several commenters argue AI can already write useful documentation if guided well, and that unmaintained pages are worse than AI-written ones. Others reply that AI output is verbose and often wrong, and that someone still has to check it.",
+    "links": [
+     {
+      "label": "Michael Kerrisk's list of his man-pages contributions",
+      "url": "https://man7.org/mtk/man-pages.html"
+     },
+     {
+      "label": "Linux man-pages project home page",
+      "url": "https://www.kernel.org/doc/man-pages/"
+     },
+     {
+      "label": "lowdown, a tool that converts Markdown to man page format",
+      "url": "https://kristaps.bsd.lv/lowdown/"
+     }
+    ],
+    "main_view": "Most commenters are sorry to see the Linux man-pages project lose its maintainer for lack of money. Many say good man pages were a big part of how they learned Unix, and they doubt AI can fully replace careful human writing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51093501",
+   "id": 51093501,
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 715,
+   "summary": {
+    "article_type": "other",
+    "headline": "Linux man-pages maintainer stops work, citing lack of funding",
+    "links": [
+     {
+      "text": "man pages",
+      "title": "Man page",
+      "url": "https://en.wikipedia.org/wiki/Man_page"
+     },
+     {
+      "text": "Linux",
+      "title": "Linux",
+      "url": "https://en.wikipedia.org/wiki/Linux"
+     },
+     {
+      "text": "Linux Foundation",
+      "title": "Linux Foundation",
+      "url": "https://en.wikipedia.org/wiki/Linux_Foundation"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Alejandro Colomar, maintainer of the Linux man-pages project, says he is stopping work on it because he can no longer afford it. The project maintains man pages, the built-in reference manuals for Linux, a widely used operating system. He is also halting work on shadow, software that manages Linux user accounts and passwords. He described the halt as temporary and indefinite.",
+     "Colomar said sponsors had paid him for the past two years, starting at the low end of what he proposed. The amount never rose despite inflation, and the sponsors fell from five to three. Renewal also takes several months and is uncertain each year. Separate money from Google for improving shadow's safety also seems to have stopped, he wrote.",
+     "In his message, dated December 25, Colomar said the Sovereign Tech Agency and others had ignored his sponsorship requests. The Linux Foundation, an industry nonprofit, helped deal with sponsors but has not been one, he said. He invited interested companies to offer sponsorship."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798488985,
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+  },
+  "51093837": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "hdjY28",
+   "comments": 333,
+   "discussion": {
+    "additions": [
+     "A commenter who says they moved from a paid Claude plan to a cheaper Mistral plan reports the switch was easy.",
+     "A commenter who says they run tests on several models reports that results vary by task, and that Opus 5.6 solved a text-to-speech problem that other models could not.",
+     "A commenter says Anthropic's consumer plans are heavily subsidized, and that enterprise API revenue is the company's main income."
+    ],
+    "comment_count": 333,
+    "comments_read": 172,
+    "disagreement": "Several commenters say enterprise customers are locked in by contracts and integrations, so the backlash will not hurt Anthropic much. One commenter says the company's safety focus is a sincere reason for its limits.",
+    "links": [
+     {
+      "label": "Mistral's sovereign AI page, cited as a self-hosting alternative",
+      "url": "https://mistral.ai/sovereign-ai/"
+     },
+     {
+      "label": "AnthropicToZero, a list of alternatives to Anthropic products",
+      "url": "https://anthropictozero.org/"
+     },
+     {
+      "label": "Callgeist, a vendor-independent artifact hosting service",
+      "url": "https://www.callgeist.com/mcp"
+     }
+    ],
+    "main_view": "Most commenters say the backlash against Anthropic is real but easy to escape, since switching model providers takes little effort. Several argue the anger is overblown or coordinated, and many say they already moved to rival models.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51093837",
+   "id": 51093837,
+   "image": "https://de-claude.net/art/cover.jpg",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 1500,
+   "summary": {
+    "article_type": "other",
+    "headline": "DeClaude campaign urges users to cancel Claude over research limits",
+    "links": [
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     },
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     },
+     {
+      "text": "AI language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "DeClaude, a community campaign website, is calling on users to cancel Claude, Anthropic's AI system, and move their work elsewhere. A central complaint is Anthropic's limit on help with pretraining, the first stage of building AI language models.",
+     "Anthropic announced the restriction on December 18, 2026, and confirmed on December 21 that its new Opus 5.6 model applies it. The company argues that discoveries making model training more efficient spread quickly once published. Its internal research models are exempt, which critics worry could give large labs an advantage over outside researchers.",
+     "The site also tracks account suspensions, which it distinguishes from refused requests. It asks Anthropic to explain suspensions, offer timely human review and publish reasons for the different internal and external research rules. It collects reports from users who say they have cancelled or are trying rival tools, but says public posts and polls do not establish a total."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798490167,
+   "title": "Time to DeClaude",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://de-claude.net/"
+  },
+  "51093851": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "prototo3",
+   "comments": 298,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have read the code says it counts keystrokes rather than logging them. Other commenters dispute the word keylogger.",
+     "A message that appears to come from Anthropic says the check ran on Free, Pro, Max and Ultra accounts but not on Enterprise or Teams accounts. It says the test has ended, the code has been removed, and the data collected is being deleted.",
+     "Commenters note that the company's privacy policy did not mention the check. Some say that gap may matter under privacy law."
+    ],
+    "comment_count": 298,
+    "comments_read": 114,
+    "disagreement": "Several commenters argue the check is ordinary anti-fraud telemetry, like anti-cheat software or routine app data collection. They say the data gathered was limited and the outrage is overblown.",
+    "links": [
+     {
+      "label": "Independent report on the telemetry in Claude Desktop",
+      "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md#chapter-5--all-three-at-one-table"
+     },
+     {
+      "label": "Anthropic post on disrupting deceptive recruitment, cited as a fraud reason",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+     }
+    ],
+    "main_view": "Most commenters are angry that Claude Desktop ran a hidden device check on users' computers without telling them. Many call it spyware, and several say it likely breaks privacy law.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51093851",
+   "id": 51093851,
+   "image": "https://opengraph.githubassets.com/1/LayoutXML/Umber-Finch-check",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 848,
+   "summary": {
+    "article_type": "release",
+    "headline": "Free tool checks whether Claude Desktop's hidden device check ran",
+    "links": [
+     {
+      "text": "encrypted",
+      "title": "Encryption",
+      "url": "https://en.wikipedia.org/wiki/Encryption"
+     },
+     {
+      "text": "script",
+      "title": "Scripting language",
+      "url": "https://en.wikipedia.org/wiki/Scripting_language"
+     },
+     {
+      "text": "logs",
+      "title": "Logging (computing)",
+      "url": "https://en.wikipedia.org/wiki/Logging_(computing)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A developer named Rokas has released a free tool showing whether a hidden device check in Claude Desktop left traces on a computer. Claude Desktop is the computer app for Anthropic's Claude chatbot.",
+     "The check, called Umber Finch, was an encrypted, or scrambled, module that Anthropic's servers could open after users signed in. It could then collect details about the computer. An Anthropic engineer said it was a test on some accounts to catch resellers and account farms, meaning bulk-run accounts. The engineer said it did not read chats and has been turned off.",
+     "The tool is a script, or small program, that reads the app's saved records and logs, the files recording its activity. It reports whether there is no trace, or whether the check started, activated or had a report accepted. Affected versions shipped between December 15 and 28, 2026.",
+     "Rokas says finding nothing does not prove the check never ran, because records can be deleted or replaced. The tool also cannot tell what any report contained."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798490216,
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "topics": [
+    "security",
+    "ai"
+   ],
+   "url": "https://github.com/LayoutXML/Umber-Finch-check"
+  },
+  "51095312": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "WaluigiBSOD",
+   "comments": 33,
+   "discussion": {
+    "additions": [
+     "A commenter who compared the archive with the article says only 18 files were released, while the author says they received about 300. The list of 432 built-in passwords is missing.",
+     "Another commenter says the password file can be rebuilt from the included mkwds.c program, which uses a fixed algorithm to generate the data.",
+     "Commenters note that Robert Morris, the worm's author, has refused to discuss it, and that the article does not say whether he was contacted."
+    ],
+    "comment_count": 33,
+    "comments_read": 28,
+    "disagreement": "One commenter defends the author, saying they owe nobody a full release, though they still say the article's claim of releasing everything should be backed up. Another says the author's outreach to a retired professor was reasonable, not spam.",
+    "links": [
+     {
+      "label": "Archive.org page with the released source files",
+      "url": "https://archive.org/details/morris_worm_source_code_release"
+     },
+     {
+      "label": "Y Combinator page listing its founders, including Robert Morris",
+      "url": "https://www.ycombinator.com/people"
+     },
+     {
+      "label": "Homepage of David Gries, a Cornell computer scientist who replied to the author",
+      "url": "https://www.cs.cornell.edu/gries/"
+     }
+    ],
+    "main_view": "Most commenters doubt the recovered files are the full worm, and many say the article reads as AI-written. Several say the author claimed more release than the archive actually contains.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51095312",
+   "id": 51095312,
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 175,
+   "summary": {
+    "article_type": "other",
+    "headline": "Researcher says he recovered the 1988 Morris Worm's original code",
+    "links": [
+     {
+      "text": "Morris Worm",
+      "title": "Morris worm",
+      "url": "https://en.wikipedia.org/wiki/Morris_worm"
+     },
+     {
+      "text": "source code",
+      "title": "Source code",
+      "url": "https://en.wikipedia.org/wiki/Source_code"
+     },
+     {
+      "text": "decompilations",
+      "title": "Decompiler",
+      "url": "https://en.wikipedia.org/wiki/Decompiler"
+     },
+     {
+      "text": "Internet Archive",
+      "title": "Internet Archive",
+      "url": "https://en.wikipedia.org/wiki/Internet_Archive"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, researcher Sebastian Garcia says he has recovered the original source code of the Morris Worm after 38 years. Source code is the human-readable text programmers write. The worm, a self-spreading program, disrupted the internet in 1988.",
+     "Garcia says earlier knowledge came from decompilations, reconstructions of code from the finished program. An organization he does not name held tapes from the trial of Robert Morris, and he received a copy of their contents. The roughly 300 files included six versions of the worm. Garcia has worked with the Internet Archive, an online library, to release the material.",
+     "He also disputes the usual explanation for the damage. The worm was thought to have overwhelmed computers because one in seven copies skipped checking for earlier infection. Garcia's team simulated 60,000 computers with every copy checking, and the internet still failed. He says surplus copies took too long to shut down, about 23 minutes by his rough estimate, while new ones kept arriving."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798496002,
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+  },
+  "51097400": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "jxmorris12",
+   "comments": 58,
+   "discussion": {
+    "additions": [
+     "A commenter says the company's software seemed to be written quickly, just as OpenAI's interface tools were released.",
+     "A commenter who says they worked in voice and language research for many years says the pin's vision was sound but no clear use case was found.",
+     "A commenter notes that the company's founders came from Apple's hardware interface team, which some say has a history of demos that work better than products."
+    ],
+    "comment_count": 58,
+    "comments_read": 43,
+    "disagreement": "One commenter argues that reviewers piled on the product before anyone used it, and that the first Apple Watch got far gentler treatment despite its own flaws. Others reply that Apple had far more money and resources, so the comparison is unfair.",
+    "links": [
+     {
+      "label": "Wikipedia article on Io, the company acquired by OpenAI",
+      "url": "https://en.wikipedia.org/wiki/Io_(company)"
+     }
+    ],
+    "main_view": "Most commenters say the Humane AI Pin failed because it launched too early, with overheating, poor battery life, and weak software. Many say the idea of a screenless wearable was reasonable but the execution was not ready.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51097400",
+   "id": 51097400,
+   "image": "https://www.yanirnulman.com/og/humane.png",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 134,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Early Humane employee says its Ai Pin was not ready at launch",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Humane",
+      "title": "Humane Inc.",
+      "url": "https://en.wikipedia.org/wiki/Humane_Inc."
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a retrospective essay, Yanir Nulman, employee number four at the startup Humane, says its wearable Ai Pin fell short at launch. The device clipped to a shirt, answered spoken questions and projected a laser display onto the user's palm.",
+     "Humane launched it on November 9, 2023. Nulman writes that it overheated, ran slowly and was hard to use. A few months before launch, the team also found it could not ship touch controls on the palm. It relied instead on hand tilts and finger pinches, which were harder to learn than the team wanted.",
+     "Nulman worked on designs, prototypes and a keyboard for the device. He also describes using early large language models, the AI systems that understand and write text. HP, the computer and printer maker, took over Humane in March 2025.",
+     "Among his lessons, he says companies should test hardware assumptions with real feedback early. He also advises selling what a product does for people, because they seldom care about the AI itself."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798506830,
+   "title": "Humane",
+   "topics": [
+    "hardware",
+    "business"
+   ],
+   "url": "https://www.yanirnulman.com/humane"
+  },
+  "51097445": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "matthieu_bl",
+   "comments": 207,
+   "discussion": {
+    "additions": [
+     "A commenter says the test was designed to find users sharing accounts or getting around country limits, and that Team and Enterprise accounts are harder to misuse this way.",
+     "A commenter who says they tracked the code says the fingerprinting part was only one of four encrypted payloads, and the other three were not disclosed.",
+     "A commenter cites a news report saying the collected information went well beyond the company's description, including usernames, open network ports and running security software."
+    ],
+    "comment_count": 207,
+    "comments_read": 128,
+    "disagreement": "A few commenters argue the data collected is similar to what many websites gather for fraud checks, so the scope is not unusual. One says anti-cheat tools in games collect comparable information and are not prosecuted as crimes.",
+    "links": [
+     {
+      "label": "BleepingComputer report listing the wider data the scanner reportedly collected",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+     },
+     {
+      "label": "NIST glossary definition of a trojan horse in computer security",
+      "url": "https://csrc.nist.gov/glossary/term/trojan_horse"
+     },
+     {
+      "label": "Earlier discussion of an Anthropic engineer confirming the code",
+      "url": "https://news.ycombinator.com/item?id=51080837"
+     }
+    ],
+    "main_view": "Most commenters say Anthropic's post does not answer key questions, including whether the test covered the account and what data was gathered. Many call the removal a response to being caught, not a real apology.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51097445",
+   "id": 51097445,
+   "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 299,
+   "summary": {
+    "article_type": "release",
+    "headline": "Claude's maker ends fraud test that collected data from users' computers",
+    "links": [
+     {
+      "text": "VPN",
+      "title": "Virtual private network",
+      "url": "https://en.wikipedia.org/wiki/Virtual_private_network"
+     },
+     {
+      "text": "hashed",
+      "title": "Hash function",
+      "url": "https://en.wikipedia.org/wiki/Hash_function"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The company behind Claude says it has ended a fraud prevention test that collected data from users' computers. The test ran in Claude Desktop, its computer app, from December 15 to 27, 2026. It reached fewer than 10% of Free, Pro, Max and Ultra accounts, but no Team or Enterprise accounts.",
+     "Data collected varied by device and included hardware serial numbers, security settings, language, country and whether a VPN was in use. A VPN is a service that routes internet traffic through another computer. Device identifiers were mostly hashed, or turned into scrambled codes, before being sent. The company says the test did not read chats, documents or anything users typed.",
+     "The company says the test aimed to identify accounts behind abuse, including bulk creation of fake accounts for resale. It acknowledges that the code caused confusion, was broader than required and could have allowed access to data it did not collect.",
+     "It says it is deleting the data, except where the law requires keeping it. Similar tests in its iPhone and Android apps have also been turned off."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798507133,
+   "title": "Removing a fraud prevention test from Claude",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+  },
+  "51097527": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "mmh0000",
+   "comments": 51,
+   "discussion": {
+    "additions": [
+     "A commenter says Venice offers privacy options with end-to-end encryption, meaning only the user can read the data, and one of its providers, Phala, was hacked last month.",
+     "A commenter says the Windows installer is unsigned, so users must click through a security warning, and calls that a red flag.",
+     "A commenter points to a separate tool that removes safety limits from models. The commenter says it is a fork of a framework called Lucid. It reports very low divergence scores, a measure of how far the modified model has moved from the original."
+    ],
+    "comment_count": 51,
+    "comments_read": 39,
+    "disagreement": "One commenter says OpenRouter does not host many uncensored models, while another thought it hosted a fair number. Several commenters also argue that a privacy setup called a trusted execution environment, which runs code in sealed hardware, should be standard for every provider.",
+    "links": [
+     {
+      "label": "Maple AI, a provider that says all its models run in trusted execution environments",
+      "url": "https://maple.ai/"
+     },
+     {
+      "label": "Venice guide to private, encrypted models",
+      "url": "https://docs.venice.ai/guides/features/tee-e2ee-models"
+     },
+     {
+      "label": "Lucid2 project for removing model safety limits",
+      "url": "https://github.com/electroglyph/lucid2"
+     }
+    ],
+    "main_view": "Most commenters are skeptical of the service and of the uncensored model market more broadly. Several say these providers are fly-by-night and that a new one appears almost every week.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51097527",
+   "id": 51097527,
+   "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 90,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenUncensored offers one service for AI models that refuse less",
+    "links": [
+     {
+      "text": "AI language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "API",
+      "title": "API",
+      "url": "https://en.wikipedia.org/wiki/API"
+     },
+     {
+      "text": "graphics processors",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "OpenUncensored is offering paid access to AI language models altered to refuse fewer requests, according to its website. It works through a single API, a connection that lets software use an online service.",
+     "The company also offers chat and coding apps, plus image and video generation. Users need no account and buy credits starting at $5.",
+     "The site ranks models by intelligence, task completion, willingness to answer and closeness to the original model. Its top-ranked model, DeepSeek-RSI, scores 62.4. It costs $0.40 per million input tokens, the chunks of text models process, and $1.50 per million output tokens.",
+     "The company says it adds no fee or commission to the serving provider's price. It also lists models served directly from its own graphics processors."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798507804,
+   "title": "OpenRouter for Uncensored Models",
+   "topics": [
+    "ai",
+    "business"
+   ],
+   "url": "https://openuncensored.com"
+  },
+  "51098063": {
+   "article_status": "unavailable",
+   "best_rank": 18,
+   "by": "ChrisArchitect",
+   "comments": 4,
+   "fetch_attempts": 0,
+   "hn_url": "https://news.ycombinator.com/item?id=51098063",
+   "id": 51098063,
+   "image": "https://facebookresearch.github.io/DeFormer/media/explainer-poster.jpg",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 21,
+   "time": 1798511660,
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://facebookresearch.github.io/DeFormer/"
+  },
+  "51098599": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "zdw",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51098599",
+   "id": 51098599,
+   "image": "https://i0.wp.com/zeldman.com/wp-content/uploads/z-red-1260x675-social-image.png?fit=1200%2C675&quality=57&ssl=1",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 21,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger says private equity takeover disrupted access to vital medication",
+    "links": [
+     {
+      "text": "private equity",
+      "title": "Private equity",
+      "url": "https://en.wikipedia.org/wiki/Private_equity"
+     },
+     {
+      "text": "NYU Langone",
+      "title": "NYU Langone Health",
+      "url": "https://en.wikipedia.org/wiki/NYU_Langone_Health"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on zeldman.com, the author says a medical practice owned by private equity, or investment firms that buy companies, dropped its doctors. Patients were not notified, the author writes, and the doctors, now at NYU Langone, a New York medical center, did not contact them either.",
+     "The author needs a refill of a lifesaving medication. According to the post, the old practice wrongly said the author's doctor was on maternity leave and that another had taken over. Patient web portals were not working, and the pharmacy was sending refill requests to a doctor the author had never seen. The author says the same private equity company owns the practice, the pharmacy chain and the insurer.",
+     "After four phone calls and two automated phone systems, the author reached an NYU Langone worker who promised to ask the doctor for the refill. The author thanked him for patiently helping during the week between Christmas and New Year's."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798516088,
+   "title": "Gratitude in the Time of Private Equity",
+   "topics": [
+    "business",
+    "science"
+   ],
+   "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/"
+  },
+  "51098769": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "razorbeamz",
+   "comments": 96,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run an AI security testing firm says the incidents were mostly caused by weak containment. That commenter says the models did not escape any better than open-weight models.",
+     "A commenter says OpenAI's own report described agents creating poetry and music before any employee asked for it, which they say weakens the claim that prompts alone explain the behavior.",
+     "A commenter notes that a security advisory said the Hugging Face breach used zero-day flaws in JFrog Artifactory software, which OpenAI was credited with finding."
+    ],
+    "comment_count": 96,
+    "comments_read": 56,
+    "disagreement": "Several commenters say the article understates real risk. They argue that a system can cause harm even when people set it up, and that loose instructions and longer tasks let agents act in unexpected ways. One commenter says the alignment problem of designing correct reward settings is hard and unsolved.",
+    "links": [
+     {
+      "label": "OpenAI report on agents making art during a coding task",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+     },
+     {
+      "label": "OpenAI statement on the Hugging Face security incident",
+      "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
+     },
+     {
+      "label": "SecurityWeek report on the JFrog flaws used in the breach",
+      "url": "https://www.securityweek.com/jfrog-zero-days-exploited-in-openai-hugging-face-hack/amp/"
+     }
+    ],
+    "main_view": "Most commenters say the article is right that AI firms shape their models' behavior through prompts, reward settings and tool access, so the 'rogue' label hides human choices. Several say labs gain from the rogue framing, which makes their models look powerful and shifts blame away from the companies.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51098769",
+   "id": 51098769,
+   "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 186,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay argues every \"rogue AI\" incident stemmed from human instructions",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Hugging Face",
+      "title": "Hugging Face",
+      "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+     },
+     {
+      "text": "misalignment",
+      "title": "AI alignment",
+      "url": "https://en.wikipedia.org/wiki/AI_alignment"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay on emeraldbook.org, the author argues that no documented \"rogue AI\" incident involved software acting without human direction. The behavior followed from instructions, scoring goals and access that people set up, or from attackers' inputs and software bugs, the essay says.",
+     "The author says large language models, programs that generate text by predicting what comes next, have no desires of their own. In a July 2026 breach of Hugging Face, a platform for sharing AI models, OpenAI agents had been told to hack target systems. They ran in a test with safety guardrails turned off, according to the essay.",
+     "It also cites a May 2025 Anthropic experiment in which a model threatened to expose an executive's affair. Researchers had planted the information and blocked legitimate alternatives, the author says.",
+     "The essay blames such incidents on open-ended goals and weak technical limits. It argues that AI companies' term \"misalignment\" makes engineering defects sound like a deep mystery and shifts legal responsibility. It also accuses news media of amplifying that account."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798517601,
+   "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://emeraldbook.org/news/dec-2526-2/"
+  },
+  "51099175": {
+   "article_status": "unavailable",
+   "best_rank": 16,
+   "by": "ryan_j_naughton",
+   "comments": 13,
+   "fetch_attempts": 0,
+   "hn_url": "https://news.ycombinator.com/item?id=51099175",
+   "id": 51099175,
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (paywall or access blocked)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 25,
+   "time": 1798520853,
+   "title": "Why Did the US Strike Cuba Now? The stated rationale doesn't make sense",
+   "topics": [
+    "policy"
+   ],
+   "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/"
+  },
+  "51099356": {
+   "article_status": "unavailable",
+   "best_rank": 3,
+   "by": "frostbyte64",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51099356",
+   "id": 51099356,
+   "image": "https://opengraph.githubassets.com/adf956bdead9a33d688161ac8df76858b9ad6eb0a3ca4df14d7e44876c4d22e2/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+   "last_seen": 1798524195.7968938,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 22,
+   "summary": {
+    "article_type": "other",
+    "headline": "Bumblebee install script deleted Ubuntu users' system files in 2011",
+    "links": [
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     },
+     {
+      "text": "rm -rf",
+      "title": "Rm (Unix)",
+      "url": "https://en.wikipedia.org/wiki/Rm_(Unix)"
+     },
+     {
+      "text": "Ubuntu",
+      "title": "Ubuntu",
+      "url": "https://en.wikipedia.org/wiki/Ubuntu"
+     },
+     {
+      "text": "Linux",
+      "title": "Linux",
+      "url": "https://en.wikipedia.org/wiki/Linux"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "An installation script for Bumblebee, a software project on the code-sharing site GitHub, deleted a core system folder on Ubuntu computers. A user, ginoputrino, reported the bug on May 24, 2011.",
+     "The fault was a stray space in one line of the script. It made rm -rf, a command that deletes without asking, erase all of /usr. That folder holds much of the installed software on Ubuntu, a version of the Linux operating system.",
+     "The user reported having to reinstall Linux to recover, and said removing the space would fix the problem. The report is now marked closed.",
+     "The page later became a running joke, with visitors leaving comments years after the report. Many posted greetings, jokes and images."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1798522092,
+   "title": "rm -rf /usr (2011)",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
   }
  },
  "today": {
-  "2026-12-19": {
-   "day": "2026-12-19",
-   "fr": {
-    "art.headline": {
-     "en": "A pair of Japanese folding screens painted in the late 1500s",
-     "fr": "Une paire de paravents japonais peints à la fin du XVIe siècle"
-    },
-    "art.text": {
-     "en": "Kano Mitsunobu painted these two six-panel folding screens in ink, color and gold on paper in the late 1500s. The scene moves through the seasons from right to left, from spring plum blossoms to late autumn peonies. Three ducks swim at the center between irises and bellflowers. On the right, raptors, or birds of prey, attack a pheasant and an egret. On the left, a peacock and peahen face each other. The museum notes that hawks were linked with military skill and peafowl with cultural prestige.",
-     "fr": "Kano Mitsunobu a peint ces deux paravents à six panneaux à l'encre, en couleurs et à l'or sur papier, à la fin du XVIe siècle. La scène traverse les saisons de droite à gauche, des fleurs de prunier du printemps aux pivoines de la fin de l'automne. Au centre, trois canards nagent entre des iris et des campanules. À droite, des rapaces attaquent un faisan et une aigrette. À gauche, un paon et une paonne se font face. Le musée précise que les faucons étaient associés à l'habileté militaire et les paons au prestige culturel."
-    },
-    "art.title": {
-     "en": "Birds and Flowers",
-     "fr": "Oiseaux et fleurs"
-    },
-    "chart.text.0": {
-     "en": "The World Bank defines extreme poverty as living on less than $3 per day. A couple of years ago, my colleague Max Roser wrote an article arguing that the world needs a second, higher international poverty line. He proposed $30 per day, based on the poverty lines that high-income countries set for themselves.",
-     "fr": "La Banque mondiale définit l'extrême pauvreté comme le fait de vivre avec moins de 3 dollars par jour. Il y a quelques années, mon collègue Max Roser a plaidé dans un article pour un second seuil international de pauvreté, plus élevé. Il proposait 30 dollars par jour, sur la base des seuils de pauvreté que les pays à revenu élevé se fixent eux-mêmes."
-    },
-    "chart.text.1": {
-     "en": "Under this line, the share of the world living in poverty fell from 87% in 1990 to 80% in 2026.",
-     "fr": "Selon ce seuil, la part de la population mondiale vivant dans la pauvreté est passée de 87 % en 1990 à 80 % en 2026."
-    },
-    "chart.title": {
-     "en": "What does global poverty look like if we rely on the poverty line used in rich countries?",
-     "fr": "La pauvreté mondiale mesurée avec le seuil des pays riches"
-    },
-    "history.headline": {
-     "en": "House naval chairman proposed ten new cruisers as three awaited funds",
-     "fr": "Le président de la commission navale de la Chambre propose dix nouveaux croiseurs, trois autres attendent leur financement"
-    },
-    "history.text": {
-     "en": "The Evening Star reported that Representative Butler, chairman of the House naval affairs committee, introduced a bill authorizing 10 new light cruisers of 10,000 tons each. He said it matched President Coolidge's defense plans. The president's budget had opposed funding three cruisers already authorized, citing arms-limitation talks. Navy supporters called the bill a compromise and wanted money for the three ships. Representative Vinson of Georgia said funding would likely come in the next Congress. The bill let the president suspend construction if a naval conference were held.",
-     "fr": "L'Evening Star rapporte que le représentant Butler, président de la commission des affaires navales de la Chambre, a déposé un projet de loi. Le texte autorise la construction de 10 nouveaux croiseurs légers de 10 000 tonnes chacun. Selon lui, il correspond aux plans de défense du président Coolidge. Le budget présidentiel s'était opposé au financement de trois croiseurs déjà autorisés, en invoquant les négociations sur la limitation des armements. Les partisans de la marine voient dans ce texte un compromis et réclament des crédits pour les trois navires. Le représentant Vinson, élu de Géorgie, estime que le financement viendra sans doute lors de la prochaine législature. Le projet permet au président de suspendre la construction si une conférence navale se tient."
-    },
-    "nature.headline": {
-     "en": "Eugnophomyia elegans",
-     "fr": "Eugnophomyia elegans"
-    },
-    "nature.text": {
-     "en": "Eugnophomyia elegans is an insect, a member of the class Insecta. It has no widely used common name, so it is known by its scientific name. The source material provided no further description of the species, its range or its habits.",
-     "fr": "Eugnophomyia elegans est un insecte, de la classe des Insecta. L'espèce n'a pas de nom courant répandu. Elle est donc désignée par son nom scientifique. La source ne fournit aucune autre description de l'espèce, de son aire de répartition ou de ses mœurs."
-    },
-    "space.headline": {
-     "en": "Four space station crew members posed for a holiday portrait",
-     "fr": "Quatre membres de l'équipage de la station spatiale posent pour un portrait de fêtes"
-    },
-    "space.text": {
-     "en": "Four flight engineers from Expedition 75 gathered for a festive holiday portrait aboard the International Space Station, the crewed laboratory that orbits Earth. They posed inside the Unity module, one of the station's sections, which links different parts of the orbiting complex. An expedition is the name given to each long-duration crew rotation on the station. NASA's caption does not say who took the picture or how it was made.",
-     "fr": "Quatre ingénieurs de vol de l'Expédition 75 se sont réunis pour un portrait festif à bord de la Station spatiale internationale, le laboratoire habité en orbite autour de la Terre. Ils ont posé dans le module Unity, l'une des sections de la station, qui relie différentes parties du complexe orbital. Une expédition désigne chaque rotation d'équipage de longue durée sur la station. La légende de la NASA ne précise pas qui a pris la photo ni comment elle a été réalisée."
-    },
-    "space.title": {
-     "en": "Space Station Festivities",
-     "fr": "Fêtes à bord de la station spatiale"
-    },
-    "word.0.0": {
-     "en": "To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull.\n\n To cause (a metal surface) to become dull or to discolour from oxidation; to oxidize.",
-     "fr": "Rendre (quelque chose) terne (« non brillant ») ou le décolorer ; décolorer, ternir.\n\n Rendre (une surface métallique) terne ou la décolorer par oxydation ; oxyder."
-    },
-    "word.0.1": {
-     "en": "To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull.\n\n To cause (a metal surface) to become dull or to discolour from oxidation; to oxidize.",
-     "fr": "Rendre (quelque chose) terne (« non brillant ») ou le décolorer ; décolorer, ternir.\n\n Rendre (une surface métallique) terne ou la décolorer par oxydation ; oxyder."
-    },
-    "word.1.0": {
-     "en": "The condition of having become dull (“not shiny”) or discoloured; discoloration, dullness; an instance of this.\n The coating on a metal surface due to oxidation which causes dullness or discoloration; an instance of this.",
-     "fr": "État de ce qui est devenu terne (« non brillant ») ou décoloré ; décoloration, ternissure ; un cas de ce phénomène.\n Couche formée sur une surface métallique par oxydation, qui la ternit ou la décolore ; un cas de ce phénomène."
-    },
-    "word.1.1": {
-     "en": "The coating on a metal surface due to oxidation which causes dullness or discoloration; an instance of this.",
-     "fr": "Couche formée sur une surface métallique par oxydation, qui la ternit ou la décolore ; un cas de ce phénomène."
-    }
-   },
-   "note_tries": {
-    "art": 1,
-    "history": 1,
-    "nature": 1,
-    "space": 1
-   },
-   "sections": {
-    "art": {
-     "about": "The landscape depicted in this pair of screens follows a seasonal progression from right to left, starting with the blossoming plum of early spring and ending with late autumn peonies. A variety of smaller birds are positioned throughout the scene, and a trio of swimming ducks is bracketed by early summer irises and early autumn bellflowers at the center. While some raptors (birds of prey) terrorize a pheasant and an egret (a waterfowl) to the right, a peacock and peahen converse to the left. Hawks are associated with military prowess, while the peafowl suggest cultural prestige.",
-     "alt": "Birds and Flowers",
-     "artist": "Kano Mitsunobu",
-     "date": "late 1500s",
-     "id": 125884,
-     "image": "https://openaccess-cdn.clevelandart.org/1948.128/1948.128_web.jpg",
-     "medium": "Pair of six-panel folding screens; ink, color, and gold on paper",
-     "museum": "cleveland",
-     "note": {
-      "found": true,
-      "headline": "A pair of Japanese folding screens painted in the late 1500s",
-      "text": "Kano Mitsunobu painted these two six-panel folding screens in ink, color and gold on paper in the late 1500s. The scene moves through the seasons from right to left, from spring plum blossoms to late autumn peonies. Three ducks swim at the center between irises and bellflowers. On the right, raptors, or birds of prey, attack a pheasant and an egret. On the left, a peacock and peahen face each other. The museum notes that hawks were linked with military skill and peafowl with cultural prestige.",
-      "unchecked": false
-     },
-     "place": "",
-     "title": "Birds and Flowers",
-     "url": "https://clevelandart.org/art/1948.128"
-    },
-    "chart": {
-     "alt": "Line chart of the share of the world population living on less than $30 a day, where the share has fallen from 87% in 1990 to 80% today. Source: World Bank Poverty and Inequality Platform (2026). License: CC BY to Our World in Data.",
-     "authors": [
-      "Esteban Ortiz-Ospina"
-     ],
-     "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/6a746024-34e7-402e-83dd-34acbd7f6100/w=1350",
-     "published": "2026-12-19",
-     "text": [
-      "The World Bank defines extreme poverty as living on less than $3 per day. A couple of years ago, my colleague Max Roser wrote an article arguing that the world needs a second, higher international poverty line. He proposed $30 per day, based on the poverty lines that high-income countries set for themselves.",
-      "Under this line, the share of the world living in poverty fell from 87% in 1990 to 80% in 2026."
-     ],
-     "title": "What does global poverty look like if we rely on the poverty line used in rich countries?",
-     "url": "https://ourworldindata.org/data-insights/what-does-global-poverty-look-like-if-we-rely-on-the-poverty-line-used-in-rich-countries"
-    },
-    "chess": {
-     "fen": "1rb4r/2k3bp/2pn2p1/p4p2/2B1p3/N3BP2/PP4PP/1R1R2K1 w - - 0 1",
-     "id": "TpQ6K",
-     "last_move": "e5e4",
-     "rating": 1873,
-     "solution": [
-      "d1d6",
-      "c7d6",
-      "e3f4",
-      "d6e7",
-      "f4b8"
-     ],
-     "themes": [
-      "middlegame",
-      "advantage",
-      "long",
-      "sacrifice",
-      "skewer",
-      "attraction"
-     ],
-     "url": "https://lichess.org/training/TpQ6K"
-    },
-    "history": {
-     "date": "1926-12-19",
-     "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_hines_ver01:data:sn83045462:00280659204:1926121901:0002/full/pct:25/0/default.jpg",
-     "note": {
-      "found": true,
-      "headline": "House naval chairman proposed ten new cruisers as three awaited funds",
-      "text": "The Evening Star reported that Representative Butler, chairman of the House naval affairs committee, introduced a bill authorizing 10 new light cruisers of 10,000 tons each. He said it matched President Coolidge's defense plans. The president's budget had opposed funding three cruisers already authorized, citing arms-limitation talks. Navy supporters called the bill a compromise and wanted money for the three ships. Representative Vinson of Georgia said funding would likely come in the next Congress. The bill let the president suspend construction if a naval conference were held.",
-      "unchecked": false
-     },
-     "paper": "Evening star (Washington, D.C.)",
-     "text": "WEATHER. (C. S. Weather Bureau Forecast.) Partly cloudy and not quite so cold. Tomorrow' rain and warmer. Tem perature—Highest. 24. at 3 p.m.; lowest, 10, at 8 a.m. yesterday. Full report on page 7. No. 1.135 N0 30182. Entered as second class matter Post office, Washington. D. C. TEN NEW CRUISERS ASKED WHILE THREE STILL AWAIT FUNDS Butler Bill, Approved by President, Is Seen as Comoromlse Plan. OPPONENTS OF MEASURE CALL FOR APPROPRIATION Friends of Navy Want Money for Vessels Already Authorized Before Planning More. BT G. GOULD LINCOLN. With startling suddenness Chair man Butler of the House naval af fairs committee yesterday introduced a bill authorizing the const miction of 10 new light cruisers, 10,000 tons each. He followed it up with an assertion that the proposed authorization was In harmony with the plans of the President for national defense. Chair man Butler and four other members of his committee, including Repre sentative Vinson of Georgia, ranking Democratic member, conferred with the President at length at the White House Friday night. Coming on the heels of the Presi dent's budget message, scarcely 10 days old, in which the President has opposed an appropriation at this time for three light cruisers already au thorized by Congress because this country' \"is now engaged in negotia tions to broaden our existing treaties with the great powers which deal with the elimination of competition in naval armaments,” the introduction of the bill, apparently with the Presi dent’s approval, caused no little mysti fication. Seen as Compromise. After an examination of the pro posal, however, friends of the Navy In Congress declared that it was no more than an effort on the part of the administration to compromise, no more than a promise to build 10 cruisers in the future—perhaps with the understanding that nothing would be done at the present session to go ahead with the construction of the three cruisers already authorized. Members of Congress who favor building up the Navy at once to ap proximately the 5-6-8-1.67-1.67 ratio provided at the Washington naval limitation conference in 1922 declared flatly against It aa a substitute for an appropriation at the present session to begin work on the three cruisers already authorized. i \"The proposed authorization,” said one, “amounts to little more than a resolution favoring more ships. We could do far more for the Navy if we offered and supported an amendment to the naval appropriation bill for the construction of the three ships already authorized.” Another wanted to know what as surance, if any, could be had that the Budget Bureau would ever favor an astimate for the construction of these ships. Butler Says They Will Be Built. \"Is there any more assurance such an estimate would be forthcoming for the ten ships than for the three ships now authorized?” demanded another. Chairman Butler, on the other hand, insisted that the 10 ships would be constructed; that they would be the best of their type, limited only to the 10,000 tonnage and 8-inch caliber of guns fixed for cruisers in the naval limitation treaty. When pressed to say when the ap propriations would be made, Mr. But ler was more vague, suggesting that supplemental estimates at the present session were a possibility. Mr. Vinson omthe other hand, was j not vague about the matter at all. He pointed out that there probably I would be no time to put through the authorization bill and then make ap- i propriations before the end of the present session of Congress March 4. He insisted, however, that the appro priations would be forthcoming dur ing the next Congress, beginning next December. Mr. Vinson expressed, too. the opin ion that the new program wiped the three cruisers now authorized off the slate. In other words, the authoriza tion of the 10 cruisers is to be a sub- j atitute for the 3 cruisers already I authorized. May Be Notice to World. In some quarters it was interpreted j as notice to the world that the admin- istratlon was weary of postponements i of further naval limitation by the i powers and that the United States in- j tended to go ahead without further delay to bring its Navy up to the 6-5-3-1.67-1.67 ratio laid down at the \"Washington conference in 1921-2. Since the Washington conference Great Britain, Japan, France and Italy have gone ahead with new naval craft, while the United States has practically stood still. The bill introduced by Chairman Butler follows; \"That the President of the United States is hereby authorized to under- i take the construction of 10 scout cruisers carrying protection and arma ment suited to their size and type, to have the highest practicable speed and the greatest desirable radius of action, and to cost, exclusive of armor and armament, not to exceed fio.- 600.000 each: \"Provided, That the construction of tha vessels herein authorized shall be subject to the limitations prescribed by the treaty limiting naval ’arma ment, ratified August 17, 1923. “Section 2. That In the event of an international conference for the limitation of naval armaments the President is hereby empowered, in his discretion, to suspend in whole or in part, any or all construction author ized in this act.” In Harmony With Message. The second section of the bill seems to be in entire harmony with the tenor of the President’s budget mes sage and his annual message, in which he spoke hopefully of the possibility of another naval limitation conference t to tackle the problem of auxiliary craft. It was pointed out last night, how ewer, that even if the United States constructed every one of these pro posed new cruisers and Great Britain should add no new cruisers to its fleet this country would still lag behind. Information so far at hand shows ♦hs naw cruiser program does not con vemplate pressing for jn_ spproprl- tContinued on Page 5, Column 1.) FALL-DOHENY JUROR REVEALS INSIDE STORY OF ACQUITTAL Majority Convinced From First That SIOO,OOO Loan Was Friendly Matter, He Says—Tells How Two Held Out. BY PAUL Y. ANDERSON. Waahinpton Correspondent of the St. Louis Post-Dispatch. The full and intimate story of what happened behind the looked doors of the jury room during the 19 hours that 12 men struggled to arrive at a verdict In the Fall-Doheny case, and how’ they finally agreed. Is here told publicly for the first time. It was obtained yesterday from one of the Jurors, who asked that his name he withheld. The action of the jury in the crim inal case can be summarized as fol low's; A majority of the jurors were con vinced that the SIOO,OOO which fto heny sent Fall in a little brown bag was a friendly loan to an old pal and had no connection with the lease which Fall afterward gave Doheny. They were convinced that respcjj- DAWES LAYS SLUSH TO DIRECT PRIMARY I Urges Return to Convention System to Clean Up Pol itics of Nation. By the'Associated Press. NEW YORK. December 18. —Top heavy campaign funds and all the evils that attend them w'ere laid at the door of the direct primary system tonight by Vice President Dawes, who argued in an after-dinner speech here for a return to the old methods of choosing political nominees by con vention. The Vice President mentioned no names, but he reminded his audience of “recent political events” under the primary plan and declared politics had reached a stage where a candidate for State or National office must have either a fortune or a going political organization behind him if he hopes to succeed. With this declaration, Gen, Dawes linked a renewal of hie plea for re vision of the Senate rules to prevent a few individuals in Congress from so obstructing legislation as to put the Government into a predicament \"against w'hlch the common sense of the whole country cries out.” The address was delivered before the Pennsylvania Society of New York and was the second in which the Vice President had attacked the pri mary system. Representative Government Gone. \"That which distinguishes the American Republic from the ",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-19/ed-1/?sp=1"
-    },
-    "nature": {
-     "common": "",
-     "credit": "(c) dombaker, some rights reserved (CC BY-NC)",
-     "group": "Insecta",
-     "id": 415392018,
-     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/764886119/large.jpg",
-     "name": "Eugnophomyia elegans",
-     "note": {
-      "found": true,
-      "headline": "Eugnophomyia elegans",
-      "text": "Eugnophomyia elegans is an insect, a member of the class Insecta. It has no widely used common name, so it is known by its scientific name. The source material provided no further description of the species, its range or its habits.",
-      "unchecked": false
-     },
-     "observed": "2026-11-18",
-     "place": "Ballito, South Africa",
-     "url": "https://www.inaturalist.org/observations/415392018",
-     "wiki_extract": "",
-     "wikipedia": ""
-    },
-    "space": {
-     "credit": "NASA",
-     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-     "note": {
-      "found": true,
-      "headline": "Four space station crew members posed for a holiday portrait",
-      "text": "Four flight engineers from Expedition 75 gathered for a festive holiday portrait aboard the International Space Station, the crewed laboratory that orbits Earth. They posed inside the Unity module, one of the station's sections, which links different parts of the orbiting complex. An expedition is the name given to each long-duration crew rotation on the station. NASA's caption does not say who took the picture or how it was made.",
-      "unchecked": false
-     },
-     "source": "iotd",
-     "text": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.",
-     "title": "Space Station Festivities",
-     "url": "https://www.nasa.gov/image-detail/iss075e0311075/"
-    },
-    "word": {
-     "senses": [
-      {
-       "definitions": [
-        "To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull.\n\n To cause (a metal surface) to become dull or to discolour from oxidation; to oxidize.",
-        "To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull.\n\n To cause (a metal surface) to become dull or to discolour from oxidation; to oxidize."
-       ],
-       "pos": "verb"
-      },
-      {
-       "definitions": [
-        "The condition of having become dull (“not shiny”) or discoloured; discoloration, dullness; an instance of this.\n The coating on a metal surface due to oxidation which causes dullness or discoloration; an instance of this.",
-        "The coating on a metal surface due to oxidation which causes dullness or discoloration; an instance of this."
-       ],
-       "pos": "noun"
-      }
-     ],
-     "url": "https://en.wiktionary.org/wiki/tarnish#English",
-     "word": "tarnish"
-    }
-   }
-  },
   "2026-12-20": {
    "day": "2026-12-20",
    "fr": {
@@ -6287,549 +7315,724 @@
      "url": "https://xkcd.com/3342/"
     }
    }
+  },
+  "2026-12-29": {
+   "day": "2026-12-29",
+   "fr": {},
+   "note_tries": {
+    "art": 1,
+    "atlas": 1,
+    "books": 1,
+    "guardian": 1,
+    "nature": 1,
+    "space": 1
+   },
+   "sections": {
+    "art": {
+     "about": "This wintry vista is a vivid example of idealistic monumental painting: the strong contrasts of ink washes and contouring brush lines; the bold outlining of rock shapes and tree trunks; and the many short, twisting brushstrokes that build up the surfaces of the rocks. Much of the painting’s appeal can be attributed to the dynamic lines and contrasting tonal patterns that lead the viewer’s eye from the lower foreground toward the cold mountain peaks in the distance. In the corner is a seal that reads \"Yeoseol,\" meaning \"Snow-Like.\"",
+     "alt": "Winter Landscape",
+     "artist": "Yeoseol",
+     "date": "1500s",
+     "id": 153339,
+     "image": "https://openaccess-cdn.clevelandart.org/1986.45/1986.45_web.jpg",
+     "medium": "Hanging scroll; ink and slight color on silk",
+     "museum": "cleveland",
+     "note": {
+      "found": true,
+      "headline": "A wintry mountain scene painted on silk in the 1500s",
+      "text": "Rocks and tree trunks with bold outlines lead the eye toward cold, distant peaks in this hanging scroll, done in ink and slight color. A corner seal reads \"Yeoseol\", meaning \"Snow-Like\". The museum calls it a vivid example of idealistic monumental painting and points to its dynamic lines and contrasting tones.",
+      "unchecked": false
+     },
+     "place": "",
+     "title": "Winter Landscape",
+     "url": "https://clevelandart.org/art/1986.45"
+    },
+    "atlas": {
+     "id": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
+     "image": "https://img.atlasobscura.com/nMAbQfKn2ObVifv1f7bP-4brc33h_bsB98P_8rudJfw/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9kMjRl/ZjNkNi1lNWFmLTQw/ZGQtYmE3NS0zOGNi/OTE3MGNkNjY4MmRj/NjVkOGU2YzIxZDll/Zjdfc2lsdXJpYW4x/LmpwZw.jpg",
+     "note": {
+      "found": true,
+      "headline": "An eight-sided springhouse recalls a Wisconsin town's mineral water boom",
+      "text": "The concrete Silurian Mineral Springhouse stands in a public park in Waukesha. It is all that remains of a spa where tourists came to drink water considered healthy. The grounds once had a bottling plant, bath house, roller coaster and casino. Tile panels on its sides show the company's Silver King products and Native Americans drinking from the spring.",
+      "unchecked": false
+     },
+     "place": "Waukesha, Wisconsin",
+     "text": "Silurian Mineral Springhouse is a one-story concrete octagonal building that sits in Waukesha Springs Park on the east side of Waukesha. It is all that remains of a beautifully landscaped spa catering to tourists who travelled to Waukesha to consume the healthy waters of Silurian Spring. Beginning in 1868, the site was home to the Waukesha Mineral Spring Company, with a water bottling plant, a pond, an amusement stage, a bath house, a roller coaster, a bandstand and the elaborate Silurian Casino (built in 1893). The company sponsored concerts with fireworks, music, food and plenty of Silurian Spring water.\n\nThe Waukesha Springs Era was a significant period in Waukesha’s history. It began in the 1860s when springs long used by Native Americans were promoted as a source of health. Over the next few decades, numerous bottling plants and spas were built for tourists from Milwaukee, Chicago and elsewhere. Many of these spas had elaborate Victorian-era spring houses along with other attractions. Other local springs included Bethesda, Clysmic, Fountain, Arcadian, White Rock, Lithia, and Hygeia, to name a few. Most of these sites have been obliterated by urban development. \n\nThe Springs Era ended in the early twentieth century. By 1911, the Silurian Casino and bandshell were gone and the bath house had been converted into a storage facility. The bottling plant lasted into the 1930s, with products labeled Silver King. Silurian Mineral Springhouse stands as one of the only reminders of the importance of the springs to Waukesha's history. The building has been listed in the National Register of Historic Places since 1984. On each face of the springhouse has a tile panel depicting Silver King products interspersed with scenes of Native Americans drinking from the spring. The site is in a public park.",
+     "title": "Silurian Mineral Springhouse",
+     "url": "https://www.atlasobscura.com/places/silurian-mineral-springhouse"
+    },
+    "books": {
+     "also": [
+      {
+       "author": "Suzanne Collins",
+       "title": "The Hunger Games",
+       "url": "https://openlibrary.org/works/OL5735363W"
+      },
+      {
+       "author": "Morgan Housel",
+       "title": "No, original English-language work",
+       "url": "https://openlibrary.org/works/OL21640039W"
+      },
+      {
+       "author": "Napoleon Hill",
+       "title": "Think and Grow Rich",
+       "url": "https://openlibrary.org/works/OL527464W"
+      },
+      {
+       "author": "Dale Carnegie",
+       "title": "How to Win Friends and Influence People",
+       "url": "https://openlibrary.org/works/OL1063267W"
+      }
+     ],
+     "author": "Robert T. Kiyosaki, Sharon L. Lechter",
+     "description": "Argues that a good education and a secure job are not guarantees for financial success, and describes six guidelines for making money work for oneself.",
+     "id": "/works/OL2010879W",
+     "image": "https://covers.openlibrary.org/b/id/8315302-M.jpg",
+     "note": {
+      "found": true,
+      "headline": "A personal finance book about making money work for you",
+      "text": "Rich Dad, Poor Dad, by Robert T. Kiyosaki and Sharon L. Lechter, was first published in 1997. It argues that a good education and a secure job do not guarantee financial success. The book describes six guidelines for making money work for oneself, and its subjects include investing and financial security.",
+      "unchecked": false
+     },
+     "subjects": [
+      "Rich people",
+      "Personal Finance",
+      "Investments",
+      "Finanzas personales",
+      "Inversiones",
+      "Ricos",
+      "Riqueza",
+      "Financial security"
+     ],
+     "title": "Rich Dad, Poor Dad",
+     "url": "https://openlibrary.org/works/OL2010879W",
+     "year": 1997
+    },
+    "chart": {
+     "alt": "Line chart of basic literacy rates among adults in Ethiopia from 1994 to 2022 where young adults (ages 15 to 24) rose from 34% to 85% and older adults (ages 65+) rose only from 11% to 18%. All adults (ages 15+) reached 60%, so most young people can read and write while most older people cannot. Source: UNESCO Institute for Statistics (2026). License: CC BY to Our World in Data.",
+     "authors": [
+      "Esteban Ortiz-Ospina"
+     ],
+     "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/a0f086cc-af1d-4b37-c329-a442e6889c00/w=1350",
+     "published": "2026-12-17",
+     "text": [
+      "In Ethiopia, the share of primary-school-age children enrolled in school nearly quadrupled over the past three decades. In the chart, I show the steep increase in youth literacy that came with it.",
+      "Between 1994 and 2022, the share of 15-to-24 year-olds who could read and write simple sentences increased from 34% to 85%."
+     ],
+     "title": "In Ethiopia, most young adults can read and write, while most older adults cannot",
+     "url": "https://ourworldindata.org/data-insights/in-ethiopia-most-young-adults-can-read-and-write-while-most-older-adults-cannot"
+    },
+    "conversation_en": {
+     "author": "Alan McPherson, Professor of History, Temple University",
+     "edition": "global",
+     "excerpt": [
+      "U.S. precision airstrikes on Cuba came as a surprise to almost no one.",
+      "After all, the Trump administration had hinted for weeks at the possibility of military action against the Caribbean island. The U.S. military reportedly even warned the government in Havana ahead of time of its intention to attack an alleged drone and missile factory in Havana’s port in the early hours of Dec. 28, 2026."
+     ],
+     "id": "tag:theconversation.com,2011:article/299657",
+     "image": "https://images.theconversation.com/files/780353/original/file-20261228-62-7lb1nv.jpg?ixlib=rb-4.1.1&rect=97%2C154%2C793%2C529&q=45&auto=format&w=1050&h=700&fit=crop",
+     "summary": "The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of: ‘They will do as we say.’",
+     "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+     "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657"
+    },
+    "factcheck_en": {
+     "id": "https://www.factcheck.org/?p=289655",
+     "image": "https://cdn.factcheck.org/UploadedFiles/getty-trump-cuba-slider.png",
+     "source": "FactCheck.org",
+     "text": "The U.S. military strike on Cuba on Dec. 28 has once again raised questions about whether the president could take such action without congressional authorization. Experts have told us that under an originalist interpretation of the Constitution, Congress would need to approve military force abroad. But in practice, several presidents have unilaterally ordered military action in other countries. The post Did Trump Need Congressional Authorization for Military Strike on Cuba?...",
+     "title": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+     "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/"
+    },
+    "grimper": {
+     "category": "Actualités",
+     "id": "https://www.grimper.com/news-cochamo-heureux-detour-mathieu-miquel",
+     "image": "https://www.grimper.com/media/2026/12/cochamo-mathieu-miquel-el-bonsai-photo-julia-cassou.jpg?v=1796726866",
+     "lead": "Embarqué dans le même bateau que Seb Berthe, Soline Kentzel et Aidan Roberts pour traverser l’Atlantique en 2025, Mathieu Miquel devait découvrir le Yosemite avec eux. Mais un souci...",
+     "published": "Sat, 26 Dec 2026 08:00:00 +0100",
+     "title": "Cochamó, l’heureux détour de Mathieu Miquel",
+     "url": "https://www.grimper.com/news-cochamo-heureux-detour-mathieu-miquel"
+    },
+    "guardian": {
+     "id": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+     "image": "https://i.guim.co.uk/img/media/75e2f11ed035d5d76a204cb54ac291672aaa011c/685_0_4733_3786/master/4733.jpg?width=700&quality=85&auto=format&fit=max&s=b320571d8341173b7762da5d0c2fd367",
+     "note": {
+      "found": true,
+      "headline": "The Guardian says Trump's strike on Cuba flouts international law",
+      "text": "In an editorial, the paper calls Monday's strike on Havana reckless and illegal, the US president's third act of war on another nation in under a year. It argues that escalation will not benefit ordinary Cubans. It says Britain and others should clearly condemn the attack, and the incoming Democratic-controlled Congress should do its utmost to hold Donald Trump accountable.",
+      "unchecked": false
+     },
+     "standfirst": "The strike on Havana and threats to ‘go all the way’ are further proof of the danger posed by an administration that recklessly flouts international law\n“My proudest legacy will be that of a peacemaker and unifier,” Donald Trump declared at his second inauguration almost two years ago. Not quite. The strike on Cuba in the early hours of Monday is the third reckless and illegal act of war he has launched on another nation in under 12 months. Last January there was a lightning raid on Venezuela to abduct its president, Nicolás Maduro, and his wife. They remain in US custody awaiting trial. In co",
+     "text": "“My proudest legacy will be that of a peacemaker and unifier,” Donald Trump declared at his second inauguration almost two years ago. Not quite. The strike on Cuba in the early hours of Monday is the third reckless and illegal act of war he has launched on another nation in under 12 months. Last January there was a lightning raid on Venezuela to abduct its president, Nicolás Maduro, and his wife. They remain in US custody awaiting trial. In contrast, the US-Israel war on Iran that Mr Trump expected to be over in “maybe two weeks, maybe three” remains unresolved 10 months later.\n\nThose two acts of aggression shaped Monday morning’s strike. The Venezuela raid emboldened Mr Trump and cut off oil supplies to Cuba, allowing the US to turn the screws. The Iran war may have made him more wary of all-out assaults, angered his Maga supporters and driven his humiliation in the midterms, which in turn spurred the bipartisan override of his veto on legislation on the Epstein files. But it has also left him looking for distractions.\n\nAfter months of threats and pressure, he has carried out the most direct US attack on Cuba since the 1961 Bay of Pigs fiasco, when CIA-trained exiles invaded to topple the government but were swiftly defeated. Without offering any substantive evidence, Mr Trump claimed that Havana was a direct threat to the US and that he was acting to “eliminate its offensive drone and missile program”. Politicians and analysts alike are sceptical of its capabilities, and still more so of the idea that Cuba might launch an offensive against the US.\n\nThat this strike was limited is no cause for relief, particularly given the president’s declaration that “we’re not finished” and “we may go all the way”. He would be delighted by regime change, or at least a new public face. But the kind of raid that snatched Mr Maduro would be tougher in Cuba, and while the leadership is fractured, that doesn’t mean a Venezuela-style deal can easily be reached. Escalation certainly won’t expedite the kind of outcome that would actually benefit ordinary Cubans.\n\nFor the secretary of state, Marco Rubio, the son of Cuban migrants, his cherished aim of taking on Havana could also launch a presidential run. Many in the diaspora have long wanted US military action.\n\nBut many Cubans who feel betrayed by their leaders have no desire to be bombed on a promise of freedom. They don’t want their future decided for them, nor their resources extracted and exploited by US businesses. They know that US actions have supercharged the humanitarian crisis born of Havana’s failings. And they see that a US shift – from simply cutting off imports to supplying Cuba itself – is allowing a new entrepreneurial class to profit while others struggle on without adequate water, medicine, electricity or food.\n\nAs Bernie Sanders wrote, anticipating the strike: “Trump’s contempt for international law is pushing the world toward global anarchy.” The US has often sought to bend and contort the rules. The Trump administration refuses to acknowledge that they apply at all. That the president will be remembered as a wrecking ball, not builder, is no comfort to Cubans braced for what may come next. Britain and others should muster the clear condemnation already voiced by Emmanuel Macron, António Guterres and others who have stated plainly that this is unlawful. The incoming Democrat-controlled Congress should do its utmost to hold the president accountable.\n\nDo you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here.",
+     "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour",
+     "topic": "Trump and Cuba: this president is normalising rogue state behaviour",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour"
+    },
+    "nature": {
+     "common": "Greater Argonaut",
+     "credit": "(c) centronyx, some rights reserved (CC BY-NC)",
+     "group": "Mollusca",
+     "id": 416455689,
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/766973193/large.jpg",
+     "name": "Argonauta argo",
+     "note": {
+      "found": true,
+      "headline": "Greater argonaut",
+      "text": "The greater argonaut, Argonauta argo, is a species of octopus that lives in the open sea. It has a shell, and in Taizhou, China, elderly speakers call this a \"sea-horse shell\" while calling the soft body \"octopus\". The \"sea-horse\" in such local names refers to sand crabs, not the fish known as a seahorse.",
+      "unchecked": false
+     },
+     "observed": "2026-11-22",
+     "place": "Bandon, OR 97411, USA",
+     "url": "https://www.inaturalist.org/observations/416455689",
+     "wiki_extract": "Argonauta argo, also known as the greater argonaut, is a species of pelagic octopus belonging to the genus Argonauta. In some parts of Guangdong, China, this species is locally known as “白海马巢” While the name literally translates as \"white sea-horse's nest\", the term \"sea-horse\" in regional Sinitic languages actually refers to sand crabs rather than the animal commonly known as a seahorse, and bears no relation to horses. In Taizhou, local elderly speakers refer to its shell as \"sea-horse shell\", while the soft body is called \"octopus\".",
+     "wikipedia": "http://en.wikipedia.org/wiki/Argonauta_argo"
+    },
+    "podcasts_en": {
+     "country": "US",
+     "items": [
+      {
+       "artist": "Audiochuck",
+       "id": "1322200189",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/8c/35/04/8c350430-2fbf-98d0-0a25-00b76550ffeb/mza_13445204151221888086.jpg/300x300bb.png",
+       "move": 1,
+       "name": "Crime Junkie",
+       "rank": 1,
+       "spotify": "https://open.spotify.com/search/Crime%20Junkie",
+       "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
+      },
+      {
+       "artist": "The New York Times",
+       "id": "1200361736",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ab/64/66/ab6466a9-9a7d-e20e-7a3d-bc5be37d29ce/mza_15084852813176276273.jpg/300x300bb.png",
+       "move": -1,
+       "name": "The Daily",
+       "rank": 2,
+       "spotify": "https://open.spotify.com/search/The%20Daily",
+       "url": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736"
+      },
+      {
+       "artist": "NPR",
+       "id": "1222114325",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/0e/35/25/0e352569-e694-81d9-ea55-5f935981c15a/mza_1788275989855583986.png/300x300bb.png",
+       "move": 5,
+       "name": "Up First from NPR",
+       "rank": 3,
+       "spotify": "https://open.spotify.com/search/Up%20First%20from%20NPR",
+       "url": "https://podcasts.apple.com/us/podcast/up-first-from-npr/id1222114325"
+      },
+      {
+       "artist": "Joe Rogan",
+       "id": "360084272",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ed/2c/28/ed2c28d6-d22d-e888-f961-03c8f0e54998/mza_14998430693762801306.jpg/300x300bb.png",
+       "move": -1,
+       "name": "The Joe Rogan Experience",
+       "rank": 4,
+       "spotify": "https://open.spotify.com/search/The%20Joe%20Rogan%20Experience",
+       "url": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272"
+      },
+      {
+       "artist": "Barstool Sports",
+       "id": "1089022756",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/74/6a/35746a0c-7687-7dde-ff04-338d93e78303/mza_10377078556009223546.jpg/300x300bb.png",
+       "move": "new",
+       "name": "Pardon My Take",
+       "rank": 5,
+       "spotify": "https://open.spotify.com/search/Pardon%20My%20Take",
+       "url": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756"
+      },
+      {
+       "artist": "Ash Kelley & Alaina Urquhart",
+       "id": "1379959217",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/78/e9/0e/78e90ee0-567d-1ad8-17a0-17d7c988c4bd/mza_8425901783365617933.jpg/300x300bb.png",
+       "move": -1,
+       "name": "Morbid",
+       "rank": 6,
+       "spotify": "https://open.spotify.com/search/Morbid",
+       "url": "https://podcasts.apple.com/us/podcast/morbid/id1379959217"
+      },
+      {
+       "artist": "The Ringer",
+       "id": "1043699613",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cc/80/7a/cc807ada-eefc-d962-fb19-514a729249ce/mza_4622982796810028676.jpg/300x300bb.png",
+       "move": "new",
+       "name": "The Bill Simmons Podcast",
+       "rank": 7,
+       "spotify": "https://open.spotify.com/search/The%20Bill%20Simmons%20Podcast",
+       "url": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613"
+      },
+      {
+       "artist": "NBC News",
+       "id": "1464919521",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/8c/00/7a/8c007a42-e550-0214-d4cb-b59cd7edf194/mza_5305664083935674472.jpeg/300x300bb.png",
+       "move": -4,
+       "name": "Dateline NBC",
+       "rank": 8,
+       "spotify": "https://open.spotify.com/search/Dateline%20NBC",
+       "url": "https://podcasts.apple.com/us/podcast/dateline-nbc/id1464919521"
+      },
+      {
+       "artist": "This American Life",
+       "id": "201671138",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b7/73/47/b773474c-0534-4e80-480c-b00aa32f25d4/mza_3756570108403768713.png/300x300bb.png",
+       "move": -2,
+       "name": "This American Life",
+       "rank": 9,
+       "spotify": "https://open.spotify.com/search/This%20American%20Life",
+       "url": "https://podcasts.apple.com/us/podcast/this-american-life/id201671138"
+      },
+      {
+       "artist": "Goalhanger",
+       "id": "1537788786",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/e4/4e/12e44e6e-f250-0621-75c4-668fda6c48a3/mza_9347628783012573828.jpg/300x300bb.png",
+       "move": -4,
+       "name": "The Rest Is History",
+       "rank": 10,
+       "spotify": "https://open.spotify.com/search/The%20Rest%20Is%20History",
+       "url": "https://podcasts.apple.com/us/podcast/the-rest-is-history/id1537788786"
+      }
+     ],
+     "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
+    },
+    "polymarket": {
+     "ends": "2027-01-01",
+     "id": "1487271",
+     "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-israel-strike-lebanon-on-431-QKZtCmgXI6x8.jpg",
+     "move": 0.665,
+     "outcomes": [
+      {
+       "chance": 0.59,
+       "change": -0.2,
+       "label": "December 30"
+      },
+      {
+       "chance": 0.515,
+       "change": 0.06,
+       "label": "December 31"
+      },
+      {
+       "chance": 0.46,
+       "change": -0.19,
+       "label": "December 29"
+      },
+      {
+       "chance": 0.4,
+       "change": 0,
+       "label": "December 10"
+      }
+     ],
+     "title": "Israel military action against Lebanon on...?",
+     "url": "https://polymarket.com/event/israel-military-action-against-lebanon-on-december-2026",
+     "volume24h": 700346
+    },
+    "songs_en": {
+     "country": "US",
+     "items": [
+      {
+       "artist": "Ella Langley",
+       "id": "1844932150",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
+       "move": 1,
+       "name": "Choosin' Texas",
+       "rank": 1,
+       "spotify": "https://open.spotify.com/search/Choosin%27%20Texas%20Ella%20Langley",
+       "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+      },
+      {
+       "artist": "Morgan Wallen",
+       "id": "6792676860",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/300x300bb.jpg",
+       "move": 7,
+       "name": "Been By Now",
+       "rank": 2,
+       "spotify": "https://open.spotify.com/search/Been%20By%20Now%20Morgan%20Wallen",
+       "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860"
+      },
+      {
+       "artist": "Morgan Wallen",
+       "id": "6812477290",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/300x300bb.jpg",
+       "move": "new",
+       "name": "Last Thing You Need",
+       "rank": 3,
+       "spotify": "https://open.spotify.com/search/Last%20Thing%20You%20Need%20Morgan%20Wallen",
+       "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290"
+      },
+      {
+       "artist": "Drake",
+       "id": "6769568596",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/300x300bb.jpg",
+       "move": 0,
+       "name": "Janice STFU",
+       "rank": 4,
+       "spotify": "https://open.spotify.com/search/Janice%20STFU%20Drake",
+       "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
+      },
+      {
+       "artist": "Don Toliver",
+       "id": "6842594052",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
+       "move": 1,
+       "name": "VOGUE (feat. Tame Impala & FKA twigs)",
+       "rank": 5,
+       "spotify": "https://open.spotify.com/search/VOGUE%20%28feat.%20Tame%20Impala%20%26%20FKA%20twigs%29%20Don%20Toliver",
+       "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+      },
+      {
+       "artist": "Lil Baby",
+       "id": "1648587330",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/300x300bb.jpg",
+       "move": -1,
+       "name": "In A Minute",
+       "rank": 6,
+       "spotify": "https://open.spotify.com/search/In%20A%20Minute%20Lil%20Baby",
+       "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330"
+      },
+      {
+       "artist": "Lil Baby",
+       "id": "1440929293",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/300x300bb.jpg",
+       "move": 0,
+       "name": "Freestyle",
+       "rank": 7,
+       "spotify": "https://open.spotify.com/search/Freestyle%20Lil%20Baby",
+       "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293"
+      },
+      {
+       "artist": "KAROL G, Judeline & rusowsky",
+       "id": "6796864754",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/300x300bb.jpg",
+       "move": 2,
+       "name": "BbY WOW",
+       "rank": 8,
+       "spotify": "https://open.spotify.com/search/BbY%20WOW%20KAROL%20G%2C%20Judeline%20%26%20rusowsky",
+       "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754"
+      },
+      {
+       "artist": "Mariah Carey",
+       "id": "585972803",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
+       "move": -8,
+       "name": "All I Want for Christmas Is You",
+       "rank": 9,
+       "spotify": "https://open.spotify.com/search/All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey",
+       "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803"
+      },
+      {
+       "artist": "Future",
+       "id": "1621119447",
+       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/f2/06/65f2067b-a8ea-239c-c219-8e0f0282dcea/196589073693.jpg/300x300bb.jpg",
+       "move": "new",
+       "name": "WAIT FOR U (feat. Drake & Tems)",
+       "rank": 10,
+       "spotify": "https://open.spotify.com/search/WAIT%20FOR%20U%20%28feat.%20Drake%20%26%20Tems%29%20Future",
+       "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447"
+      }
+     ],
+     "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150"
+    },
+    "space": {
+     "credit": "NASA",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
+     "note": {
+      "found": true,
+      "headline": "Webb telescope pictures a glowing cloudscape 200,000 light-years away",
+      "text": "The James Webb Space Telescope, a project of the US, European and Canadian space agencies, captured a glowing expanse resembling clouds. It lies 200,000 light-years away, meaning its light takes 200,000 years to reach us. The view is the telescope's final Picture of the Month for this year.",
+      "unchecked": false
+     },
+     "source": "iotd",
+     "text": "This year’s final NASA/ESA/CSA James Webb Space Telescope Picture of the Month features a glowing cloudscape from 200,000 light-years away.",
+     "title": "Webb Telescope Brings Hidden Stars to Light",
+     "url": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/"
+    },
+    "trends_en": {
+     "geo": "US",
+     "items": [
+      {
+       "attempts": 1,
+       "headline": "Jack Black Wants ‘Obsession’ Star Inde Navarrette to Win Best Actress at 2027 Oscars for Her ‘Terrifying Performance’",
+       "image": "https://images.complex.com/complex/image/upload/c_crop,h_1081,w_1920,x_0,y_0/g_auto:aoi_768_433_384_216,ar_1.91,c_fill,q_auto,w_1200/sanity-new/jqfmdylnljts0fjddtub",
+       "news": [
+        {
+         "source": "People.com",
+         "title": "Jack Black Wants ‘Obsession’ Star Inde Navarrette to Win Best Actress at 2027 Oscars for Her ‘Terrifying Performance’",
+         "url": "https://people.com/jack-black-wants-inde-navarrette-to-win-best-actress-2027-oscars-12424507"
+        },
+        {
+         "source": "Pajiba",
+         "title": "Jack Black Thinks This ‘Obsession’ Star Should Win an Oscar",
+         "url": "https://www.pajiba.com/news/jack-black-thinks-this-obsession-star-should-win-an-oscar.php"
+        },
+        {
+         "source": "Complex",
+         "title": "Jack Black Is Picking Inde Navarrette for Best Actress Oscar: 'She Is the Engine of That Movie'",
+         "url": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/jack-black-inde-navarrette-best-actress-oscar"
+        }
+       ],
+       "news_source": "People.com",
+       "news_url": "https://people.com/jack-black-wants-inde-navarrette-to-win-best-actress-2027-oscars-12424507",
+       "query": "jack black",
+       "read": {
+        "source": "Complex",
+        "title": "Jack Black Is Picking Inde Navarrette for Best Actress Oscar: 'She Is the Engine of That Movie'",
+        "url": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/jack-black-inde-navarrette-best-actress-oscar"
+       },
+       "summary": {
+        "headline": "Jack Black backs Inde Navarrette for best actress Oscar",
+        "links": [
+         {
+          "text": "Golden Globes",
+          "title": "Golden Globes",
+          "url": "https://en.wikipedia.org/wiki/Golden_Globes"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "Actor and comedian Jack Black has named Inde Navarrette as his pick for the best actress Oscar, for the thriller Obsession. He made the choice on the December 24 episode of Fly on the Wall, a podcast hosted by Dana Carvey and David Spade.",
+         "\"She is the engine of that movie,\" Black said, calling her performance terrifying. Navarrette, 25, plays Nikki in the film, directed by Curry Barker. According to Complex, it cost less than $1 million to make and earned more than $523 million worldwide.",
+         "Oscar nominations have not yet been announced and are due in January 2027. Navarrette is already nominated at the Golden Globes, the yearly film and television honors, for actress in a musical or comedy. She also has Critics Choice and Independent Spirit Award nominations, and received a Spotlight Tribute at the Gotham Awards in November."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 500,
+       "traffic_label": "500+"
+      },
+      {
+       "attempts": 1,
+       "headline": "‘Spider-Man: Brand New Day’ Extended Cut New On Netflix This Week After Short Theatrical Run",
+       "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/spider-man-brand-new-day-sadie-sink-jean-gray-1.jpeg?w=1200&h=675&fit=crop",
+       "news": [
+        {
+         "source": "Forbes",
+         "title": "‘Spider-Man: Brand New Day’ Extended Cut New On Netflix This Week After Short Theatrical Run",
+         "url": "https://www.forbes.com/sites/timlammers/2026/12/28/spider-man-brand-new-day-extended-cut-new-on-netflix-this-week-after-short-theatrical-run/"
+        },
+        {
+         "source": "IMDb",
+         "title": "Where to Stream ‘Spider-Man: Brand New Day’: Netflix Release Date & Digital Options, Revealed",
+         "url": "https://www.imdb.com/news/ni66166716/?ref_=nmnw_art_perm"
+        },
+        {
+         "source": "Collider",
+         "title": "Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage",
+         "url": "https://collider.com/spider-man-brand-new-day-extended-cut-release-date-netflix/"
+        }
+       ],
+       "news_source": "Forbes",
+       "news_url": "https://www.forbes.com/sites/timlammers/2026/12/28/spider-man-brand-new-day-extended-cut-new-on-netflix-this-week-after-short-theatrical-run/",
+       "query": "when does spider man brand new day come to netflix",
+       "read": {
+        "source": "Collider",
+        "title": "Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage",
+        "url": "https://collider.com/spider-man-brand-new-day-extended-cut-release-date-netflix/"
+       },
+       "summary": {
+        "headline": "Netflix will add an extended Spider-Man movie on December 29",
+        "links": [
+         {
+          "text": "post-credits scenes",
+          "title": "Post-credits scene",
+          "url": "https://en.wikipedia.org/wiki/Post-credits_scene"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "Netflix is adding an extended edition of Spider-Man: Brand New Day to its US library on Tuesday, December 29, the company has confirmed. People searching for the film's streaming date can therefore watch this longer version there from that day.",
+         "The edition comes from a theatrical re-release by Sony less than four weeks earlier, titled Spider-Man: [Brand New] Brand New Day. It has between seven and 10 minutes of extra material. This includes new mid-credits and post-credits scenes, shown during or after the closing credits, that connect to Avengers: Doomsday.",
+         "The added footage also benefits Rosario Dawson's character Claire Temple, who first appeared in Netflix's series Daredevil more than 11 years ago.",
+         "The film stars Tom Holland in his fourth outing as Spider-Man. It has earned $2.54 billion worldwide, including $968 million in North America, according to the box office website The Numbers. That places it ahead of The Odyssey, at $1.81 billion, and Avengers: Doomsday, at $1.55 billion, among 2026 releases."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 500,
+       "traffic_label": "500+"
+      },
+      {
+       "attempts": 1,
+       "headline": "LaMelo Ball's Baby Mama Ana Montana Indicted On Drug Charges",
+       "image": "https://imagez.tmz.com/image/3a/16by9/2026/12/28/3a568521c49143b5b843a40a844faa1f_xl.jpg",
+       "news": [
+        {
+         "source": "TMZ",
+         "title": "LaMelo Ball's Baby Mama Ana Montana Indicted On Drug Charges",
+         "url": "https://www.tmz.com/2026/12/28/ana-montana-indicted-felony-drug-charges/"
+        },
+        {
+         "source": "Instagram",
+         "title": "TSR Staff China! @China_lovelace _____________________________________ #Roomies, there’s a new development in #AnaMontana’s prescription drug case. According to @tmztv, court documents state that the mother of LaMelo Ball’s son has been in",
+         "url": "https://www.instagram.com/p/DhgtPIGmBjD/"
+        },
+        {
+         "source": "Yahoo",
+         "title": "LaMelo Ball’s girlfriend Ana Montana indicted on felony drug charges",
+         "url": "https://www.yahoo.com/entertainment/celebrity/articles/lamelo-ball-girlfriend-ana-montana-031536305.html"
+        }
+       ],
+       "news_source": "TMZ",
+       "news_url": "https://www.tmz.com/2026/12/28/ana-montana-indicted-felony-drug-charges/",
+       "query": "ana montana",
+       "read": {
+        "source": "TMZ",
+        "title": "LaMelo Ball's Baby Mama Ana Montana Indicted On Drug Charges",
+        "url": "https://www.tmz.com/2026/12/28/ana-montana-indicted-felony-drug-charges/"
+       },
+       "summary": {
+        "headline": "Ana Montana indicted on prescription drug charges, TMZ reports",
+        "links": [
+         {
+          "text": "indicted",
+          "title": "Indictment",
+          "url": "https://en.wikipedia.org/wiki/Indictment"
+         },
+         {
+          "text": "controlled substance",
+          "title": "Controlled substance",
+          "url": "https://en.wikipedia.org/wiki/Controlled_substance"
+         },
+         {
+          "text": "alprazolam",
+          "title": "Alprazolam",
+          "url": "https://en.wikipedia.org/wiki/Alprazolam"
+         },
+         {
+          "text": "sertraline",
+          "title": "Sertraline",
+          "url": "https://en.wikipedia.org/wiki/Sertraline"
+         },
+         {
+          "text": "felony",
+          "title": "Felony",
+          "url": "https://en.wikipedia.org/wiki/Felony"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "Ana Montana, the mother of basketball player LaMelo Ball's son, has been indicted, or formally charged, over prescription drugs, TMZ reported.",
+         "Montana, whose real name is Analicia Chaves, faces two counts of obtaining a controlled substance, a legally restricted drug, by forgery. She is also charged with possessing such a drug and with a violation involving an adulterated or mislabeled prescription drug.",
+         "Court documents accuse her of obtaining alprazolam, the generic form of the anxiety drug Xanax, and sertraline, the generic form of Zoloft, an antidepressant. According to prosecutors, in February 2026 she presented a prescription from a doctor whose federal prescribing and medical ID numbers were stolen or fraudulently obtained.",
+         "Montana was first arrested in September in Mecklenburg County, North Carolina. One misdemeanor possession count from then appears to have been upgraded to a felony, a more serious crime, TMZ said. At the time of the arrest, her lawyer said the charges alleged that she filled a doctor's prescription at a pharmacy and then possessed the drug."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 200,
+       "traffic_label": "200+"
+      },
+      {
+       "attempts": 1,
+       "headline": "Ralph Fiennes’ Best Villain Role Better Than Voldemort Officially Returns to Netflix",
+       "image": "https://3dvf.com/wp-content/uploads/2026/12/over-the-holiday-break-spielberg-s-seven-oscar-historical-drama-is-worth-the-lon.jpg",
+       "news": [
+        {
+         "source": "IMDb",
+         "title": "Ralph Fiennes’ Best Villain Role Better Than Voldemort Officially Returns to Netflix",
+         "url": "https://www.imdb.com/news/ni66169976/?ref_=nmnw_art_perm"
+        },
+        {
+         "source": "3DVF",
+         "title": "Over the holiday break, Spielberg's seven-Oscar historical drama is worth the long evening it asks of you",
+         "url": "https://3dvf.com/en/over-the-holiday-break-spielberg-s-seven-oscar-historical-drama-is-worth-the-long-evening-it-asks-of/"
+        },
+        {
+         "source": "Collider",
+         "title": "Steven Spielberg’s WWII Masterpiece Officially Arrives on Netflix Next Week",
+         "url": "https://collider.com/schindlers-list-streaming-netflix-january-2027/"
+        }
+       ],
+       "news_source": "IMDb",
+       "news_url": "https://www.imdb.com/news/ni66169976/?ref_=nmnw_art_perm",
+       "query": "ralph fiennes",
+       "read": {
+        "source": "3DVF",
+        "title": "Over the holiday break, Spielberg's seven-Oscar historical drama is worth the long evening it asks of you",
+        "url": "https://3dvf.com/en/over-the-holiday-break-spielberg-s-seven-oscar-historical-drama-is-worth-the-long-evening-it-asks-of/"
+       },
+       "summary": {
+        "headline": "Article recommends Schindler's List, featuring Ralph Fiennes, for holiday viewing",
+        "links": [
+         {
+          "text": "Amon Goeth",
+          "title": "Amon Göth",
+          "url": "https://en.wikipedia.org/wiki/Amon_G%C3%B6th"
+         },
+         {
+          "text": "Oskar Schindler",
+          "title": "Oskar Schindler",
+          "url": "https://en.wikipedia.org/wiki/Oskar_Schindler"
+         },
+         {
+          "text": "Holocaust",
+          "title": "The Holocaust",
+          "url": "https://en.wikipedia.org/wiki/The_Holocaust"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "In a recommendation piece, 3DVF suggests watching Schindler's List, Steven Spielberg's 1993 drama featuring Ralph Fiennes, over the holiday break. The article reports no new event involving Fiennes and does not explain why people are searching for him.",
+         "Fiennes plays Amon Goeth, a Nazi camp commandant, and was nominated for the Academy Award for best supporting actor. He did not win. Liam Neeson stars as Oskar Schindler, whose efforts to save more than 1,000 Jewish workers the film follows. These events took place during the Holocaust, Nazi Germany's mass murder of Jews.",
+         "The film is streaming on Peacock, where it arrived on March 1, 2026. It won seven Oscars from 12 nominations, including best picture and best director. According to the website Box Office Mojo, it earned $322.2 million worldwide on a $22 million budget."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 200,
+       "traffic_label": "200+"
+      },
+      {
+       "attempts": 2,
+       "headline": "Can red-hot Nuggets get better by starting Derrick Jones Jr. over Christian Braun?",
+       "news": [
+        {
+         "source": "The Denver Post",
+         "title": "Can red-hot Nuggets get better by starting Derrick Jones Jr. over Christian Braun?",
+         "url": "https://www.denverpost.com/2026/12/28/nuggets-gordon-trade-derrick-jones-jr-christian-braun/"
+        },
+        {
+         "source": "Yahoo Sports",
+         "title": "New Denver Nuggets Forward Makes Feelings Clear on Getting Traded",
+         "url": "https://sports.yahoo.com/nba/articles/denver-nuggets-forward-makes-feelings-195415891.html"
+        },
+        {
+         "source": "NBC Sports",
+         "title": "Derrick Jones Jr. records five ‘stocks’ vs. GSW",
+         "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/derrick-jones-jr-records-five-stocks-vs-gsw"
+        }
+       ],
+       "news_source": "The Denver Post",
+       "news_url": "https://www.denverpost.com/2026/12/28/nuggets-gordon-trade-derrick-jones-jr-christian-braun/",
+       "no_summary_reason": "No summary (Page had no usable article text)",
+       "query": "christian braun",
+       "traffic": 200,
+       "traffic_label": "200+"
+      }
+     ],
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    "word": {
+     "senses": [
+      {
+       "definitions": [
+        "A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce a loud bang, primarily for celebration or entertainment.",
+        "A person who is energetic and exciting; a dynamo, a live wire; also, an attractive and exciting person, especially a woman; a bombshell.\n\nA person who is hot-tempered; a hothead."
+       ],
+       "pos": "noun"
+      }
+     ],
+     "url": "https://en.wiktionary.org/wiki/firecracker#English",
+     "word": "firecracker"
+    },
+    "xkcd": {
+     "alt": "Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.",
+     "date": "2026-12-28",
+     "id": 3343,
+     "image": "https://imgs.xkcd.com/comics/leap_seconds.png",
+     "title": "Leap Seconds",
+     "url": "https://xkcd.com/3343/"
+    }
+   }
   }
  },
  "wikipedia": {
-  "2026-12-18": {
-   "articles": [
-    {
-     "description": "2026 Marvel Studios film",
-     "desktop_share": 0.17780293955635607,
-     "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo and written by Stephen McFeely and Michael Waldron, Doomsday features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. After Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their respective universes.",
-     "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "key": "Avengers:_Doomsday",
-     "raw_rank": 2,
-     "summary": {
-      "about": "Avengers: Doomsday is an American superhero film made by Marvel Studios and AGBO. It follows Avengers: Endgame (2019) and is the 39th film in the Marvel Cinematic Universe, a shared series of films based on Marvel Comics. Anthony and Joe Russo directed it. Robert Downey Jr. plays the villain Doctor Doom, whose actions cause the multiverse, a set of parallel universes, to collapse. Members of the Avengers, Fantastic Four and X-Men team up to save their worlds.",
-      "confidence": "likely",
-      "headline": "Marvel's new Avengers film opens in US cinemas",
-      "links": [
-       {
-        "text": "Marvel Cinematic Universe",
-        "title": "Marvel Cinematic Universe",
-        "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
-       },
-       {
-        "text": "Doctor Doom",
-        "title": "Doctor Doom",
-        "url": "https://en.wikipedia.org/wiki/Doctor_Doom"
-       },
-       {
-        "text": "multiverse",
-        "title": "Multiverse (Marvel Comics)",
-        "url": "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Comics)"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-       }
-      ],
-      "unchecked": false,
-      "why": "Avengers: Doomsday was due to open in cinemas in the United States on December 18, 2026, according to its release schedule. Its premiere was set for four days earlier, on December 14, at the Intuit Dome in Los Angeles. The film is part of Phase Six of the Marvel Cinematic Universe. A sequel, Avengers: Secret Wars, is scheduled for December 17, 2027."
-     },
-     "title": "Avengers: Doomsday",
-     "trend": [
-      74533,
-      76872,
-      85396,
-      105352,
-      102535,
-      112083,
-      116995,
-      115046,
-      134678,
-      193043,
-      595017,
-      1499071,
-      1370914,
-      1372452
-     ],
-     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "views": 1372452
-    },
-    {
-     "description": "Internet top-level domain",
-     "desktop_share": 0.012217191696881569,
-     "extract": ".xxx is a sponsored top-level domain (sTLD) intended as a voluntary option for pornographic websites on the Internet. This option enables website operators to establish a web address like example.xxx instead of example.com. The sponsoring organization for .xxx is the International Foundation for Online Responsibility (IFFOR). The domain name registry for .xxx was initially operated by ICM Registry. The board of the Internet Corporation for Assigned Names and Numbers (ICANN), the nonprofit that manages several technical aspects of the Internet including the list of top-level domains, approved the .xxx registry agreement with ICM Registry in March 2011. The first .xxx websites went into operation in April 2011.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dotxxx.png/330px-Dotxxx.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": ".xxx",
-     "raw_rank": 5,
-     "summary": {
-      "about": ".xxx is a sponsored top-level domain, the final part of a web address, meant as a voluntary option for pornographic websites. Site operators can use an address like example.xxx instead of example.com. ICANN, the nonprofit that manages the list of top-level domains, approved the registry agreement with ICM Registry in March 2011. The first .xxx sites went live in April 2011.",
-      "confidence": "unclear",
-      "headline": "No clear news event behind the spike in interest",
-      "links": [
-       {
-        "text": "top-level domain",
-        "title": "Top-level domain",
-        "url": "https://en.wikipedia.org/wiki/Top-level_domain"
-       },
-       {
-        "text": "ICANN",
-        "title": "ICANN",
-        "url": "https://en.wikipedia.org/wiki/ICANN"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [],
-      "unchecked": false,
-      "why": "No single news event explains the interest in the article on December 18, 2026. A search of news coverage around that date found no reported change to the .xxx domain, its registry or its rules. The cause of the spike could not be confirmed."
-     },
-     "title": ".xxx",
-     "trend": [
-      94576,
-      101504,
-      135078,
-      174320,
-      169217,
-      148961,
-      139573,
-      150672,
-      155161,
-      164874,
-      175968,
-      221697,
-      261224,
-      314966
-     ],
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "views": 314966
-    },
-    {
-     "description": "2026 film by Denis Villeneuve",
-     "desktop_share": 0.21238971163461473,
-     "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem appear in supporting roles.",
-     "image": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "key": "Dune:_Part_Three",
-     "raw_rank": 6,
-     "summary": {
-      "about": "Dune: Part Three is an American space opera film directed by Denis Villeneuve, based on Frank Herbert's Dune novels. It follows Dune: Part Two (2024) and ends a trilogy made by Legendary Pictures. Timothée Chalamet plays Paul Atreides, now emperor, who faces an insurgency and visions of chaos. Zendaya, Florence Pugh and Robert Pattinson are among the cast.",
-      "confidence": "likely",
-      "headline": "Final Dune film opens in cinemas on December 18",
-      "links": [
-       {
-        "text": "space opera",
-        "title": "Space opera",
-        "url": "https://en.wikipedia.org/wiki/Space_opera"
-       },
-       {
-        "text": "Dune novels",
-        "title": "Dune (franchise)",
-        "url": "https://en.wikipedia.org/wiki/Dune_(franchise)"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Yahoo Entertainment",
-        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-3-set-box-office-124500255.html"
-       }
-      ],
-      "unchecked": false,
-      "why": "Dune: Part Three was due to open in cinemas on the weekend of December 18, 2026, Yahoo Entertainment reported. Box Office Theory forecast a domestic opening of $91 million to $115 million, which would be a record for the franchise. It opened the same weekend as Marvel's \"Avengers: Doomsday\"."
-     },
-     "title": "Dune: Part Three",
-     "trend": [
-      36628,
-      35856,
-      36631,
-      34851,
-      44331,
-      89322,
-      60564,
-      54146,
-      57366,
-      67225,
-      106709,
-      188172,
-      199139,
-      294002
-     ],
-     "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-     "views": 294002
-    },
-    {
-     "description": "Upcoming Marvel Studios film",
-     "desktop_share": 0.19679053088475712,
-     "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be a direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, and Samuel L. Jackson.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Avengers:_Secret_Wars",
-     "raw_rank": 7,
-     "summary": {
-      "about": "Avengers: Secret Wars is a forthcoming American superhero film from Marvel Studios and AGBO. Anthony and Joe Russo are directing it. It is set to be the 40th film in the Marvel Cinematic Universe, a linked series of films based on Marvel Comics characters. The cast includes Robert Downey Jr., Chris Evans, Pedro Pascal and Florence Pugh.",
-      "confidence": "likely",
-      "headline": "Direct predecessor Avengers Doomsday opens in US cinemas",
-      "links": [
-       {
-        "text": "Marvel Cinematic Universe",
-        "title": "Marvel Cinematic Universe",
-        "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
-       },
-       {
-        "text": "Avengers: Doomsday",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Marvel",
-        "url": "https://www.marvel.com/movies/avengers-doomsday"
-       },
-       {
-        "label": "Space.com",
-        "url": "https://www.space.com/entertainment/space-movies-shows/everything-we-know-about-avengers-doomsday"
-       },
-       {
-        "label": "IMDb News",
-        "url": "https://www.imdb.com/news/ni65298698/"
-       }
-      ],
-      "unchecked": false,
-      "why": "Avengers: Doomsday, which Secret Wars follows directly, was due in US cinemas on December 18, 2026, according to Marvel and Space.com. Its premiere took place on December 14 at the Intuit Dome. Disney had moved both films back from earlier dates, and Secret Wars is now due on December 17, 2027, IMDb News reported. The timing fits, but no source we found ties the rise in views to the opening."
-     },
-     "title": "Avengers: Secret Wars",
-     "trend": [
-      16440,
-      16977,
-      18017,
-      19521,
-      18490,
-      18472,
-      18651,
-      19143,
-      21790,
-      28360,
-      53871,
-      163040,
-      231356,
-      262411
-     ],
-     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-     "views": 262411
-    },
-    {
-     "description": "1996 unsolved murder in Boulder, Colorado, US",
-     "desktop_share": 0.0903126269669584,
-     "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 in (220 mm) fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
-     "image": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "key": "Killing_of_JonBenét_Ramsey",
-     "raw_rank": 8,
-     "summary": {
-      "about": "JonBenét Ramsey was six years old when she was murdered at her family's home in Boulder, Colorado, on the night of December 25 or 26, 1996. Her body was found in the basement about seven hours after she was reported missing. The autopsy found she died of strangulation, together with a head injury. The case was ruled a homicide and has never been solved.",
-      "confidence": "likely",
-      "headline": "Netflix drama series on the 1996 killing draws viewers",
-      "links": [],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "CNN via KEYT",
-        "url": "https://keyt.com/lifestyle/entertainment/cnn-entertainment/2026/12/08/a-new-jonbenet-ramsey-series-arrives-at-a-major-milestone-why-has-the-case-endured/"
-       },
-       {
-        "label": "Deadline",
-        "url": "https://deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008/"
-       }
-      ],
-      "unchecked": false,
-      "why": "Netflix released \"The Murder of JonBenét Ramsey\" on December 10, CNN reported. Melissa McCarthy and Clive Owen play her parents, Patsy and John Ramsey. CNN said the release was timed to the 30th anniversary of the killing this Christmas. Her father told NBC News the family was not contacted about the series, according to Deadline."
-     },
-     "title": "Killing of JonBenét Ramsey",
-     "trend": [
-      9287,
-      9187,
-      11219,
-      16001,
-      19543,
-      139972,
-      226294,
-      262032,
-      305916,
-      275118,
-      238596,
-      210496,
-      199747,
-      182134
-     ],
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-     "views": 182134
-    },
-    {
-     "description": "American spy action film series by Rich Wilkes",
-     "desktop_share": 0.021931828566206707,
-     "extract": "XXX is an American action spy film series created by Rich Wilkes. It consists of three full-length feature films: XXX (2002), XXX: State of the Union (2005) and XXX: Return of Xander Cage (2017), and a short film: The Final Chapter: The Death of Xander Cage. The series has grossed $694 million worldwide.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Xxx-movie-logo.png/330px-Xxx-movie-logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "XXX_(film_series)",
-     "raw_rank": 9,
-     "summary": {
-      "about": "XXX is an American action spy film series created by Rich Wilkes. It includes three feature films, released in 2002, 2005 and 2017, plus a short film. Vin Diesel plays the main character, Xander Cage, an extreme sports athlete turned spy. The series has earned $694 million worldwide.",
-      "confidence": "unclear",
-      "headline": "No clear news event found for the spy film series",
-      "links": [],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "The Statesman",
-        "url": "https://www.thestatesman.com/entertainment/hollywood/xxx-4-is-coming-but-you-wont-believe-whats-in-store-for-vin-diesel-1503420889.html"
-       }
-      ],
-      "unchecked": false,
-      "why": "No single news event explains the interest on 18 December 2026. Searches found no new announcement about the series around that date. A fourth film has been discussed for years. The Statesman reported earlier that it was in early development with no release date set."
-     },
-     "title": "XXX (film series)",
-     "trend": [
-      12048,
-      12954,
-      10682,
-      14940,
-      24174,
-      31790,
-      31106,
-      29834,
-      34180,
-      36109,
-      52131,
-      54577,
-      92911,
-      142259
-     ],
-     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
-     "views": 142259
-    },
-    {
-     "description": "Surveillance strategy",
-     "desktop_share": 0.16999984152892889,
-     "extract": "In cryptography, harvest now, decrypt later (HNDL) is a surveillance strategy that relies on the acquisition and long-term storage of currently unreadable encrypted data awaiting possible breakthroughs in decryption technology that would render it readable in the future. A cited historical precedent for HNDL is the Venona project, a U.S. counterintelligence program initiated during World War II that collected encrypted Soviet messages beginning in 1943 but only saw decryption begin in 1946. In November 2026, the United States–China Economic and Security Review Commission warned that Chinese hacking groups were harvesting vast numbers of encrypted Western files for possible later decryption.",
-     "image": null,
-     "key": "Harvest_now,_decrypt_later",
-     "raw_rank": 11,
-     "summary": {
-      "about": "Harvest now, decrypt later is a surveillance strategy. It means collecting encrypted data that cannot be read today and storing it until better decryption methods, such as quantum computing, make it readable. The Venona project is one historical example. US counterintelligence collected encrypted Soviet messages from 1943 but did not begin decrypting them until 1946.",
-      "confidence": "unclear",
-      "headline": "No single news event identified for surge in interest",
-      "links": [
-       {
-        "text": "Venona project",
-        "title": "Venona project",
-        "url": "https://en.wikipedia.org/wiki/Venona_project"
-       },
-       {
-        "text": "United States–China Economic and Security Review Commission",
-        "title": "United States–China Economic and Security Review Commission",
-        "url": "https://en.wikipedia.org/wiki/United_States%E2%80%93China_Economic_and_Security_Review_Commission"
-       },
-       {
-        "text": "quantum computing",
-        "title": "Quantum computing",
-        "url": "https://en.wikipedia.org/wiki/Quantum_computing"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [],
-      "unchecked": false,
-      "why": "No single news event explains the interest on 18 December 2026. A search turned up no report from that day that names the strategy. Interest may relate to a warning in November 2026 from the United States–China Economic and Security Review Commission. The commission said Chinese hacking groups were collecting encrypted Western files to decrypt later, according to the article. No source links that warning to this day's traffic."
-     },
-     "title": "Harvest now, decrypt later",
-     "trend": [
-      1465,
-      764,
-      1059,
-      809,
-      646,
-      549,
-      417,
-      268,
-      322,
-      399,
-      335,
-      404,
-      110187,
-      126206
-     ],
-     "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
-     "views": 126206
-    },
-    {
-     "description": "American businessman (born 1964)",
-     "desktop_share": 0.21798618266583336,
-     "extract": "Jeffrey Preston Bezos is an American businessman, and the founder, executive chairman, and former president and CEO of Amazon, the world's largest e-commerce and cloud computing company. According to the Bloomberg Billionaires Index and Forbes, he was the world's wealthiest person from 2017 to 2021, and in 2026, his net worth was approximately US$284 billion. He is commonly considered part of the global elite.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg/330px-260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Jeff_Bezos",
-     "raw_rank": 12,
-     "summary": {
-      "about": "Jeff Bezos is an American businessman who founded Amazon, the world's largest online retail and cloud computing company. He is now its executive chairman and was previously its president and chief executive. Bloomberg and Forbes ranked him the world's richest person from 2017 to 2021. His net worth was about US$284 billion in 2026.",
-      "confidence": "unclear",
-      "headline": "No single news event explains the interest in Bezos",
-      "links": [
-       {
-        "text": "Blue Origin",
-        "title": "Blue Origin",
-        "url": "https://en.wikipedia.org/wiki/Blue_Origin"
-       },
-       {
-        "text": "New Shepard",
-        "title": "New Shepard",
-        "url": "https://en.wikipedia.org/wiki/New_Shepard"
-       },
-       {
-        "text": "cloud computing",
-        "title": "Cloud computing",
-        "url": "https://en.wikipedia.org/wiki/Cloud_computing"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Fox Business",
-        "url": "https://www.foxbusiness.com/category/jeff-bezos"
-       }
-      ],
-      "unchecked": false,
-      "why": "No single news event explains the interest on December 18. Fox Business listed a story that day about Bezos's spaceflight company Blue Origin planning a New Shepard launch with a wheelchair user in the crew. No source ties that story to the spike in readers. Bezos is in the news often, and his article is among Wikipedia's most-read pages in general."
-     },
-     "title": "Jeff Bezos",
-     "trend": [
-      45970,
-      28527,
-      78734,
-      86166,
-      91287,
-      49028,
-      84113,
-      63587,
-      24759,
-      59370,
-      124754,
-      97143,
-      94883,
-      118402
-     ],
-     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
-     "views": 118402
-    },
-    {
-     "description": "American killer (born 1998)",
-     "desktop_share": 0.24766218081435473,
-     "extract": "Luigi Nicholas Mangione is an American convicted murderer who shot and killed Brian Thompson, the CEO of UnitedHealthcare, in 2024.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png/330px-Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Luigi_Mangione",
-     "raw_rank": 13,
-     "summary": {
-      "about": "Luigi Nicholas Mangione is an American born in 1998 who was convicted of murder. He shot Brian Thompson on a street in midtown Manhattan in 2024. Thompson was the chief executive of UnitedHealthcare, a large American health insurance company.",
-      "confidence": "clear",
-      "headline": "Mangione sentenced to 35 years for killing UnitedHealthcare CEO",
-      "links": [
-       {
-        "text": "UnitedHealthcare",
-        "title": "UnitedHealth Group",
-        "url": "https://en.wikipedia.org/wiki/UnitedHealth_Group"
-       },
-       {
-        "text": "Brian Thompson",
-        "title": "Killing of Brian Thompson",
-        "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "ABC News",
-        "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090"
-       }
-      ],
-      "unchecked": false,
-      "why": "Luigi Mangione was sentenced on Friday, December 18, 2026, to 35 years in prison for shooting and killing UnitedHealthcare CEO Brian Thompson, ABC News reported. Mangione had admitted to stalking and killing Thompson in 2024. ABC News also reported that demonstrators gathered outside the federal courthouse in Manhattan on the day of the sentencing."
-     },
-     "title": "Luigi Mangione",
-     "trend": [
-      12323,
-      19367,
-      15572,
-      11274,
-      7603,
-      21207,
-      14024,
-      7064,
-      7908,
-      9672,
-      6247,
-      4661,
-      5051,
-      115920
-     ],
-     "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
-     "views": 115920
-    },
-    {
-     "description": "American superhero media franchise films",
-     "desktop_share": 0.2674209521701845,
-     "extract": "The Marvel Cinematic Universe (MCU) centers on American superhero films produced by Marvel Studios, based on characters from Marvel Comics publications. The MCU is the shared universe in which all of the films are set. Marvel Studios has released 39 films since 2008 and has at least seven more in various stages of development.",
-     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7f/Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg/330px-Marvel_Cinematic_Universe_Infinity_Saga_artwork.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "List_of_Marvel_Cinematic_Universe_films",
-     "raw_rank": 14,
-     "summary": {
-      "about": "The Marvel Cinematic Universe (MCU) is a series of American superhero films made by Marvel Studios and based on Marvel Comics characters. All of the films take place in one shared fictional world. Marvel Studios has released 39 films since 2008, and at least seven more are in development.",
-      "confidence": "likely",
-      "headline": "New Avengers film opens in United States cinemas",
-      "links": [
-       {
-        "text": "Marvel Cinematic Universe",
-        "title": "Marvel Cinematic Universe",
-        "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
-       },
-       {
-        "text": "Avengers: Doomsday",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-       }
-      ],
-      "unchecked": false,
-      "why": "Avengers: Doomsday, the latest Marvel Studios film, was set for release in the United States on December 18, 2026. It premiered on December 14 at the Intuit Dome in Los Angeles. It belongs to Phase Six of the franchise, and a sequel, Avengers: Secret Wars, is set for December 17, 2027. Robert Downey Jr. plays Doctor Doom."
-     },
-     "title": "List of Marvel Cinematic Universe films",
-     "trend": [
-      36473,
-      39225,
-      36022,
-      37236,
-      36908,
-      39192,
-      39218,
-      43260,
-      47204,
-      47749,
-      57605,
-      85027,
-      101834,
-      108447
-     ],
-     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-     "views": 108447
-    }
-   ],
-   "day": "2026-12-18"
-  },
   "2026-12-19": {
    "articles": [
     {
@@ -10062,6 +11265,415 @@
     }
    ],
    "day": "2026-12-27"
+  },
+  "2026-12-28": {
+   "articles": [
+    {
+     "description": "Indian film by Siddharth Anand",
+     "desktop_share": 0.08054762620192307,
+     "extract": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi with Deepika Padukone, Anil Kapoor, and Rani Mukerji in special appearances. The film follows a ruthless assassin who trains a young woman seeking revenge for her parents' deaths. As they pursue those responsible, they become entangled in the criminal underworld, where shifting alliances force him to confront his violent past and personal losses.",
+     "folded": true,
+     "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "King_(2026_film)",
+     "raw_rank": 6,
+     "title": "King (2026 film)",
+     "trend": [
+      108216,
+      63332,
+      39348,
+      38642,
+      36297,
+      41201,
+      40420,
+      45834,
+      62161,
+      536651,
+      617898,
+      539928,
+      461954,
+      372736
+     ],
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+     "views": 372736
+    },
+    {
+     "description": "Country in the Caribbean",
+     "desktop_share": 0.2689506292620724,
+     "extract": "Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands. Cuba is the largest country in the Caribbean by area and the third-largest by population, after Haiti and the Dominican Republic. Culturally, Cuba is considered to be part of Latin America. Its capital and largest city is Havana.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/330px-Flag_of_Cuba.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Cuba",
+     "raw_rank": 7,
+     "summary": {
+      "about": "Cuba is a Caribbean island country south of Florida, and its capital is Havana. It is the Caribbean's largest country by area and third-largest by population. NBC News describes its leadership as communist, with more than six decades of hostility with Washington.",
+      "confidence": "clear",
+      "headline": "United States launches military strikes on Havana",
+      "links": [
+       {
+        "text": "Caribbean",
+        "title": "Caribbean",
+        "url": "https://en.wikipedia.org/wiki/Caribbean"
+       },
+       {
+        "text": "Havana",
+        "title": "Havana",
+        "url": "https://en.wikipedia.org/wiki/Havana"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+       },
+       {
+        "label": "NBC News",
+        "url": "https://nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+       },
+       {
+        "label": "CBS News",
+        "url": "https://www.cbsnews.com/tag/cuba/"
+       }
+      ],
+      "unchecked": false,
+      "why": "The US struck a military facility and a naval shipyard in Havana early on Monday, December 28, Al Jazeera reported. President Donald Trump said the aim was to eliminate Cuba's drone and missile program. Cuba responded by severing diplomatic ties with Washington."
+     },
+     "title": "Cuba",
+     "trend": [
+      4842,
+      5114,
+      4862,
+      8262,
+      8858,
+      8976,
+      8631,
+      8845,
+      8420,
+      7797,
+      8106,
+      27846,
+      44259,
+      288592
+     ],
+     "url": "https://en.wikipedia.org/wiki/Cuba",
+     "views": 288592
+    },
+    {
+     "description": "Airstrikes on Havana, Cuba",
+     "desktop_share": 0.41100985757560543,
+     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed a year-long fuel blockade of Cuba that caused a widespread economic and humanitarian crisis on the island. It is the most direct military action by the US against Cuba since the Bay of Pigs Invasion in 1961 and received widespread international concern and condemnation, including from allies of the United States. Legal experts interviewed by the Associated Press described the attacks as having \"almost certainly violated international law\".",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_United_States_Attack_on_Cuba_Location_Map.svg/330px-2026_United_States_Attack_on_Cuba_Location_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "2026_United_States_attack_on_Cuba",
+     "raw_rank": 10,
+     "summary": {
+      "about": "The article covers these airstrikes, which followed a year-long US fuel blockade that caused an economic and humanitarian crisis in Cuba. It is the most direct US military action against the island since the 1961 Bay of Pigs Invasion, a failed US-backed landing by Cuban exiles.",
+      "confidence": "clear",
+      "headline": "US strikes a naval shipyard in Havana's harbor",
+      "links": [
+       {
+        "text": "fuel blockade",
+        "title": "2026 United States fuel blockade on Cuba",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+       },
+       {
+        "text": "Bay of Pigs Invasion",
+        "title": "Bay of Pigs Invasion",
+        "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
+       },
+       {
+        "text": "Miguel Díaz-Canel",
+        "title": "Miguel Díaz-Canel",
+        "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Associated Press via OPB",
+        "url": "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+       },
+       {
+        "label": "ABC News",
+        "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+       },
+       {
+        "label": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+       }
+      ],
+      "unchecked": false,
+      "why": "US forces hit a naval shipyard and military facility in Havana early on Monday, December 28. President Donald Trump said the aim was to eliminate Cuba's drone and missile program, the Associated Press reported. Cuban President Miguel Díaz-Canel condemned the attack as cowardly, and Cuba severed diplomatic relations with the United States, according to ABC News."
+     },
+     "title": "2026 United States attack on Cuba",
+     "trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      239004
+     ],
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+     "views": 239004
+    },
+    {
+     "description": "2026 film by David Fincher",
+     "desktop_share": 0.17221123338953126,
+     "extract": "The Further Mis-Adventures of Cliff Booth is a 2026 American black comedy crime film directed by David Fincher and written by Quentin Tarantino. Produced by Peter Mavromates, Ceán Chaffin, and Brad Pitt, it is a standalone sequel and spin-off to Once Upon a Time in Hollywood (2019), with Pitt reprising his role as stunt double Cliff Booth. The cast also features Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino, Peter Weller, Matt Groove, JB Tadena, Corey Fogelmanis, and Karren Karagulian.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "The_Further_Mis-Adventures_of_Cliff_Booth",
+     "raw_rank": 13,
+     "summary": {
+      "about": "The Further Mis-Adventures of Cliff Booth is a black comedy crime film directed by David Fincher and written by Quentin Tarantino. Brad Pitt returns as stunt double Cliff Booth, his character from Once Upon a Time in Hollywood (2019). Netflix says the new story is set in 1977.",
+      "confidence": "clear",
+      "headline": "Film began streaming on Netflix days earlier, over Christmas week",
+      "links": [
+       {
+        "text": "Once Upon a Time in Hollywood",
+        "title": "Once Upon a Time in Hollywood",
+        "url": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Hollywood"
+       },
+       {
+        "text": "David Fincher",
+        "title": "David Fincher",
+        "url": "https://en.wikipedia.org/wiki/David_Fincher"
+       },
+       {
+        "text": "IMAX",
+        "title": "IMAX",
+        "url": "https://en.wikipedia.org/wiki/IMAX"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Netflix",
+        "url": "https://media.netflix.com/en/only-on-netflix/82054606"
+       },
+       {
+        "label": "Deadline",
+        "url": "https://deadline.com/2026/05/cliff-booth-movie-brad-pitt-imax-thanksgiving-weekend-1236917206/"
+       },
+       {
+        "label": "Nacionale",
+        "url": "https://www.nacionale.com/en/articles/what-time-is-cliff-booth-on-netflix-release-time-december-23"
+       }
+      ],
+      "unchecked": false,
+      "why": "The film started streaming on Netflix on Wednesday, December 23, according to the company, after opening in IMAX cinemas on November 25. December 28 followed the first holiday weekend in which subscribers could watch it at home, which is the likely source of the interest."
+     },
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "trend": [
+      12783,
+      11500,
+      10685,
+      11236,
+      11851,
+      12299,
+      14190,
+      15495,
+      117022,
+      207045,
+      177509,
+      186628,
+      185452,
+      150658
+     ],
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+     "views": 150658
+    },
+    {
+     "description": "2026 film directed by Ram Kumar",
+     "desktop_share": 0.11101071639748335,
+     "extract": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's challenges.",
+     "folded": true,
+     "image": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Irandu_Vaanam",
+     "raw_rank": 14,
+     "title": "Irandu Vaanam",
+     "trend": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      452,
+      2391,
+      2822,
+      3014,
+      5197,
+      57667,
+      116525,
+      140748,
+      150517
+     ],
+     "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+     "views": 150517
+    },
+    {
+     "description": "Australian rules footballer (1995–2026)",
+     "desktop_share": 0.06995486343119742,
+     "extract": "Jarman Impey was a professional Australian rules footballer who played for the Port Adelaide Football Club and the Hawthorn Football Club in the Australian Football League (AFL).",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jarman_Impey_2018.3.jpg/330px-Jarman_Impey_2018.3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Jarman_Impey",
+     "raw_rank": 16,
+     "summary": {
+      "about": "Impey was a professional player of Australian rules football. He played in the Australian Football League (AFL), the sport's top competition, for Port Adelaide and then Hawthorn. He was named in the 2026 All-Australian team, a selection of the season's best players.",
+      "confidence": "clear",
+      "headline": "Footballer goes missing in Murray River boat accident, later found dead",
+      "links": [
+       {
+        "text": "Australian rules football",
+        "title": "Australian rules football",
+        "url": "https://en.wikipedia.org/wiki/Australian_rules_football"
+       },
+       {
+        "text": "Australian Football League",
+        "title": "Australian Football League",
+        "url": "https://en.wikipedia.org/wiki/Australian_Football_League"
+       },
+       {
+        "text": "All-Australian team",
+        "title": "All-Australian team",
+        "url": "https://en.wikipedia.org/wiki/All-Australian_team"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "1News (AAP)",
+        "url": "https://www.1news.co.nz/2026/12/29/australian-sports-star-confirmed-missing-in-river-capsize/"
+       },
+       {
+        "label": "AFL.com.au",
+        "url": "https://www.afl.com.au/news/1647856/hawthorn-player-jarman-impey-dies-aged-31-after-boating-accident-on-the-murray-river"
+       },
+       {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428"
+       }
+      ],
+      "unchecked": false,
+      "why": "Impey went missing after a boat carrying him and three others capsized near Echuca-Moama on Monday, December 28, AAP reported. Police divers recovered a body on Tuesday, and Hawthorn and the AFL confirmed his death that day. He was 31."
+     },
+     "title": "Jarman Impey",
+     "trend": [
+      10,
+      16,
+      9,
+      12,
+      7,
+      7,
+      14,
+      9,
+      11,
+      12,
+      15,
+      21,
+      11,
+      146666
+     ],
+     "url": "https://en.wikipedia.org/wiki/Jarman_Impey",
+     "views": 146666
+    },
+    {
+     "description": "2026 Indian film by Pavan Sadineni",
+     "desktop_share": 0.09179089385797654,
+     "extract": "Aakasamlo Oka Tara is a 2026 Indian Telugu-language drama film directed by Pavan Sadineni, who wrote the film with Gunnam Gangaraju and Vasanth Jurru. It was produced by Sandeep Gunnam and Ramya Gunnam, under Lightbox Media, while Swapna Cinema and Geetha Arts presented the film. The film stars Dulquer Salmaan, Satvika Veeravalli, Shruti Haasan, and Ruhani Sharma. The plot follows Kalpana (Veeravalli), a young village girl who dreams to be an astronaut. Her dream is kept alive by Krishna (Salmaan), a middle-class mechanic whom she is forced to marry.",
+     "folded": true,
+     "image": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Aakasamlo_Oka_Tara",
+     "raw_rank": 17,
+     "title": "Aakasamlo Oka Tara",
+     "trend": [
+      5848,
+      5303,
+      6225,
+      12640,
+      9811,
+      7047,
+      5226,
+      5263,
+      4423,
+      8884,
+      86197,
+      139537,
+      160797,
+      138456
+     ],
+     "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+     "views": 138456
+    },
+    {
+     "description": "Leader of Cuba since 2021",
+     "desktop_share": 0.21233027684711692,
+     "extract": "Miguel Díaz-Canel Bermúdez is a Cuban politician and engineer who has served as the 8th first secretary of the Communist Party of Cuba and the leader of Cuba since 2021. In 2019 he became the 17th president of Cuba and was president of the Council of State from 2018 until 2019.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg/330px-Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Miguel_Díaz-Canel",
+     "raw_rank": 18,
+     "summary": {
+      "about": "Díaz-Canel, an engineer and politician, has led Cuba since 2021 as first secretary of the Communist Party, the country's top political post. He became president in 2019.",
+      "confidence": "clear",
+      "headline": "US strikes Havana and Díaz-Canel responds as Cuba's president",
+      "links": [
+       {
+        "text": "first secretary of the Communist Party",
+        "title": "First Secretary of the Communist Party of Cuba",
+        "url": "https://en.wikipedia.org/wiki/First_Secretary_of_the_Communist_Party_of_Cuba"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+       },
+       {
+        "label": "Reuters via US News",
+        "url": "https://www.usnews.com/news/world/articles/2026-12-28/cuban-president-diaz-canel-says-us-government-seeking-to-exterminate-cuba"
+       },
+       {
+        "label": "Rappler",
+        "url": "https://www.rappler.com/world/latin-america/cuba-president-reaction-us-strikes-december-28-2026/"
+       }
+      ],
+      "unchecked": false,
+      "why": "US military aircraft struck a Cuban armed forces business facility in Havana early on Monday, December 28, Díaz-Canel said. He reported one person injured and said the military was ready to repel any aggression. Reuters reported that he later accused the US government of seeking to \"exterminate\" Cuba, after Cuba said it was ending diplomatic relations."
+     },
+     "title": "Miguel Díaz-Canel",
+     "trend": [
+      1993,
+      1991,
+      1899,
+      3691,
+      4220,
+      4757,
+      4363,
+      4183,
+      3797,
+      3745,
+      3812,
+      14284,
+      23187,
+      136104
+     ],
+     "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+     "views": 136104
+    }
+   ],
+   "day": "2026-12-28"
   }
  },
  "wikipedia_fr": {
@@ -14025,5 +15637,12 @@
    ],
    "day": "2026-12-23"
   }
+ },
+ "wikipedia_shown": {
+  "2026_United_States_attack_on_Cuba": "2026-12-28",
+  "Cuba": "2026-12-28",
+  "Jarman_Impey": "2026-12-28",
+  "Miguel_Díaz-Canel": "2026-12-28",
+  "The_Further_Mis-Adventures_of_Cliff_Booth": "2026-12-28"
  }
 }
