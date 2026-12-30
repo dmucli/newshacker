@@ -1,27 +1,27 @@
 {
  "front_page": [
-  51109070,
-  51109767,
-  51114179,
-  51111927,
-  51106419,
-  51106581,
-  51105149,
-  51104263,
-  51110905,
-  51109304,
-  51098506,
-  51104011,
-  51108394,
-  51110347,
-  51114459,
-  51105330,
-  51104864,
-  51108351,
-  51074882,
-  51099688
+  51120999,
+  51125724,
+  51125003,
+  51120884,
+  51123718,
+  51121362,
+  51125212,
+  51120843,
+  51125217,
+  51123175,
+  51123381,
+  51122861,
+  51122943,
+  51117176,
+  51102497,
+  51122864,
+  51076195,
+  51119282,
+  51115743,
+  51125610
  ],
- "last_update": 1798611162.2982402,
+ "last_update": 1798671929.6058478,
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
@@ -42,7 +42,7 @@
   "2026-12-24": 5.894692,
   "2026-12-28": 1.209744,
   "2026-12-29": 0.980986,
-  "2026-12-30": 0.694541
+  "2026-12-30": 1.182657
  },
  "stories": {
   "51024641": {
@@ -1056,6 +1056,93 @@
     "hardware"
    ],
    "url": "http://chunkofcoal.com/posts/gpu-json/"
+  },
+  "51076195": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "mands",
+   "comments": 53,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked for ARM at the time says the hardware block was code-named Ninja and the software team called its part Turtle. They say they had little to do with Jazelle itself.",
+     "Commenters point out that Jazelle's published documents were limited to what operating system writers needed, so only licensed Java makers could use it. One commenter links the Wikipedia passage that describes this.",
+     "Commenters note that most modern SIM cards and eSIMs run Java Card, a small Java platform for smart cards."
+    ],
+    "comment_count": 53,
+    "comments_read": 46,
+    "disagreement": "One commenter argues that Dalvik's lack of a just-in-time compiler kept its memory use low, which could have mattered for phone makers trying to cut prices. Another says Jazelle was mainly a hack to make Java games run at a playable speed.",
+    "links": [
+     {
+      "label": "Wikipedia article on Java Card, the smart card platform",
+      "url": "https://en.wikipedia.org/wiki/Java_Card"
+     },
+     {
+      "label": "Wikipedia article on Jazelle, quoted on its limited documentation",
+      "url": "https://en.wikipedia.org/w/index.php?title=Jazelle&oldid=1342412703"
+     },
+     {
+      "label": "Repository for a JVM written for the first-generation Raspberry Pi",
+      "url": "https://github.com/FractalFir/jazelle_demo"
+     }
+    ],
+    "main_view": "Most commenters treat the article as a nostalgic and well-written look at Jazelle, an ARM feature that ran Java bytecode directly on the chip. Many say it was a dead end because Android used a different virtual machine and later moved to ahead-of-time compilation.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51076195",
+   "id": 51076195,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 152,
+   "summary": {
+    "article_type": "other",
+    "headline": "Blogger maps hidden functions in old chip feature for running Java",
+    "links": [
+     {
+      "text": "Jazelle",
+      "title": "Jazelle",
+      "url": "https://en.wikipedia.org/wiki/Jazelle"
+     },
+     {
+      "text": "ARM",
+      "title": "Arm Holdings",
+      "url": "https://en.wikipedia.org/wiki/Arm_Holdings"
+     },
+     {
+      "text": "Raspberry Pi",
+      "title": "Raspberry Pi",
+      "url": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+     },
+     {
+      "text": "Java bytecode",
+      "title": "JVM bytecode",
+      "url": "https://en.wikipedia.org/wiki/JVM_bytecode"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a programmer reports uncovering nine undocumented operations in Jazelle, a feature letting some ARM chips run Java directly. ARM designs processors widely used in phones. The author tested a Raspberry Pi 1 Model B+, a small, single-board computer.",
+     "The hidden operations load and store data used by Java programs, according to the post. They are shortcut versions of standard instructions in Java bytecode, the compact code Java programs are turned into. Software must first switch them on through a little-known chip setting. An ARM manual for a different processor names that setting but does not say what the operations do. It lists 10, but the author could enable only nine.",
+     "Jazelle dates from a time when phones had very little memory. In the author's simple test, a modern Java system was 2.1 times faster than Jazelle after warming up. That system's slower mode, which reads instructions one at a time, was 8.5 times slower than Jazelle."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798393169,
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html"
   },
   "51079804": {
    "article_status": "full",
@@ -4704,6 +4791,29 @@
    ],
    "url": "https://github.com/constantterm/gln"
   },
+  "51102497": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "lexoj",
+   "comments": 17,
+   "fetch_attempts": 2,
+   "hn_url": "https://news.ycombinator.com/item?id=51102497",
+   "id": 51102497,
+   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2e8e3f94-2baa-42e6-8ba3-c8cf02288774.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261230090545/https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+   "reader_version": 2,
+   "score": 20,
+   "time": 1798546340,
+   "title": "Why Copenhagen is the coolest place to knit",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027"
+  },
   "51104011": {
    "article_status": "full",
    "best_rank": 1,
@@ -6293,6 +6403,1253 @@
     "ai"
    ],
    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+  },
+  "51115743": {
+   "article_status": "unavailable",
+   "best_rank": 19,
+   "by": "andsoitis",
+   "comments": 143,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow India's solar market reports large subsidies of 40 to 50 percent for smaller rooftop systems. They say the main problem now is grid capacity and a lack of batteries.",
+     "A commenter notes that the International Energy Agency's recent report forecasts a 11 percent drop in global renewable additions in 2026. The drop is tied mainly to a slowdown in China's solar installations after a policy change.",
+     "A commenter says the term Global South lumps together a large share of the world's people and is imprecise."
+    ],
+    "comment_count": 143,
+    "comments_read": 37,
+    "disagreement": "One commenter argues that China's solar and coal build-out together lifted people from poverty at a large cost in carbon emissions. Another says Europe should have built more nuclear power, which others dispute as too slow and costly compared with renewables.",
+    "links": [
+     {
+      "label": "Forbes article on China's new coal plant installations",
+      "url": "https://www.forbes.com/sites/katharinabuchholz/2026/02/27/chinas-new-coal-power-installations-reach-18-year-high/"
+     },
+     {
+      "label": "Our World in Data chart of annual CO2 emissions by country",
+      "url": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country"
+     },
+     {
+      "label": "Chart comparing past IEA solar forecasts with actual figures",
+      "url": "https://www.reddit.com/r/dataisbeautiful/comments/1y1ar4t/international_energy_agency_once_again_predicts/"
+     }
+    ],
+    "main_view": "Most commenters agree that cheap solar panels are letting poorer countries get electricity quickly, often where no grid exists. Several say the gains come with problems such as grid strain, missing batteries, and corruption that keeps profits abroad.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51115743",
+   "id": 51115743,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 95,
+   "summary": {
+    "article_type": "news",
+    "headline": "Developing countries are increasing spending on electricity and clean energy",
+    "links": [
+     {
+      "text": "global south",
+      "title": "Global North and Global South",
+      "url": "https://en.wikipedia.org/wiki/Global_North_and_Global_South"
+     },
+     {
+      "text": "grid",
+      "title": "Electrical grid",
+      "url": "https://en.wikipedia.org/wiki/Electrical_grid"
+     },
+     {
+      "text": "International Energy Agency",
+      "title": "International Energy Agency",
+      "url": "https://en.wikipedia.org/wiki/International_Energy_Agency"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Electricity investment is surging across the global south, the world's developing countries, according to a summary of an Economist report on hn.today. It cites rising incomes, expanding industry and hotter weather as drivers of demand. About 655 million people still lack electricity.",
+     "Solar panel and battery prices have fallen roughly 70% in a decade, the summary says. Homes, shops and clinics can install them without waiting for the grid, the network of power lines. They often recover the cost within two to five years.",
+     "The International Energy Agency (IEA), an intergovernmental energy body, separately forecast that emerging economies will drive electricity demand growth. They will account for nearly 80% of additional consumption through 2030, with China alone close to half.",
+     "Global south economies have spent about $235 billion on Chinese clean energy technology since early 2024, The Star of Malaysia reported in October."
+    ],
+    "problems": [],
+    "sources": [
+     {
+      "label": "hn.today summary of The Economist",
+      "url": "https://hn.today/s/surging-electricity-investment-is-transforming-life-in-the-global-south"
+     },
+     {
+      "label": "International Energy Agency",
+      "url": "https://www.iea.org/reports/electricity-2026/executive-summary"
+     },
+     {
+      "label": "The Star (Malaysia)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/10/20/the-global-south-is-wiring-up-for-an-electric-future"
+     }
+    ],
+    "unchecked": false,
+    "via": "coverage"
+   },
+   "time": 1798616652,
+   "title": "Surging electricity investment is transforming life in the global south",
+   "topics": [
+    "business",
+    "science"
+   ],
+   "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south"
+  },
+  "51117176": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "hubraumhugo",
+   "comments": 212,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a hosting business reports that bot attacks began on December 25 and have not stopped, mostly from German and Dutch data centers.",
+     "A commenter reports that Hanseatic Bank in Germany disclosed a cyber incident nine days after its online banking went down. The commenter says stolen customer data included names, birthdates and phone numbers.",
+     "A commenter says Erie Insurance's customer portal has been down since December 15 and that some customers received emails saying bank account numbers were exposed."
+    ],
+    "comment_count": 212,
+    "comments_read": 129,
+    "disagreement": "Some commenters say the shutdowns are not really about security. One says universities may be reacting to crowd-driven fraud checks on research papers, and another says many European banks are simply down for the yearly bank payment shutdown. A further commenter argues that closing for days is not a meaningful security step and that systems should be fixed instead.",
+    "links": [
+     {
+      "label": "Paperspace status page, showing the platform shutdown",
+      "url": "https://status.paperspace.com/"
+     },
+     {
+      "label": "American Bar Association outage FAQ",
+      "url": "https://learningcenter.americanbar.org/pages/website-outage-faqs/"
+     },
+     {
+      "label": "Latitude.sh status page after a hack",
+      "url": "https://status.latitude.sh/"
+     }
+    ],
+    "main_view": "Most commenters say many sites are going offline over the holidays because of a surge of AI-driven hacking attempts. They say closing is a precaution rather than a response to a known breach. Several note that holidays are a traditional window for attacks because staff are away.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51117176",
+   "id": 51117176,
+   "image": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 359,
+   "summary": {
+    "article_type": "other",
+    "headline": "Organisations worldwide take websites offline over holidays, many citing cyber threats",
+    "links": [
+     {
+      "text": "VPN",
+      "title": "Virtual private network",
+      "url": "https://en.wikipedia.org/wiki/Virtual_private_network"
+     },
+     {
+      "text": "AI agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Universities, banks and government bodies in numerous countries have shut or restricted online services around the holidays, according to a list on adriankrebs.ch. Many describe the step as a precaution against cyberattacks, while others report security incidents or maintenance.",
+     "In Australia, agencies including the Taxation Office have paused some services until January 4. The German town of Lilienthal shut its entire municipal network, including incoming email, from December 23 to January 4. Several German universities limit some services to users of a VPN, an encrypted connection into a private network. The Swiss canton of Basel-Stadt has blocked online services for visitors from abroad.",
+     "Several organisations point to artificial intelligence. Basel-Stadt says it expects more attacks by AI agents, software that carries out tasks on its own. Heidelberg University says AI progress is leading to more complex attack methods.",
+     "Other sites are down after attacks or suspicious activity. They include the French National Assembly, which cites a wave of cyberattacks of \"unprecedented scale and intensity\"."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798627065,
+   "title": "A list of websites that are closed for the holidays",
+   "topics": [
+    "security"
+   ],
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+  },
+  "51119282": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "pombo",
+   "comments": 73,
+   "discussion": {
+    "additions": [
+     "A commenter who says they once saw a cat survive a brown snake bite reports the cat got antivenom at a vet and recovered. The commenter says the bite was likely a dry strike with no venom.",
+     "A commenter explains that antivenom is costly because it is made by milking venomous snakes and injecting small doses of venom into animals, usually horses, to produce antibodies."
+    ],
+    "comment_count": 73,
+    "comments_read": 48,
+    "disagreement": "One commenter argues that cats may still win fights because of skill, planning and timing, not raw reaction speed. Another says cats may be partly resistant to snake venom, and that cats clearly do attack snakes for fun.",
+    "links": [
+     {
+      "label": "Wikipedia article on why body size limits animals, shared in a thread about tiny characters",
+      "url": "https://en.wikipedia.org/wiki/On_Being_the_Right_Size"
+     }
+    ],
+    "main_view": "Most commenters doubt the claim that cats react faster than snakes. Many say the comparison is unfair, since a snake strikes first and the cat only reacts, and that cat wins are shared online because people like cats.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51119282",
+   "id": 51119282,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 95,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger disputes claim that cats react three times faster than snakes",
+    "links": [
+     {
+      "text": "milliseconds",
+      "title": "Millisecond",
+      "url": "https://en.wikipedia.org/wiki/Millisecond"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on reptilis.net, an author signing as Jura argues that cats are no faster than most snakes. The post challenges a viral claim that cats react three times faster.",
+     "The author traces the cat figure of 20 to 70 milliseconds, or thousandths of a second, likely to a 1978 study. In it, trained cats pushed or pulled a device in response to signals to get food. At first, before training took effect, they took 100 to 300 milliseconds.",
+     "Most snake species in the author's survey of published studies strike about as fast as trained cats react. Cobras are slower when striking in defense, at about 0.28 to 0.37 seconds.",
+     "The author says the winner of an encounter depends on factors such as species, temperature and the animals' mood. In most videos, the snake is trying to get away. The post also cites veterinary research showing that snakes bite and poison cats."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798640932,
+   "title": "Debunking the cats vs. snakes response time myth",
+   "topics": [
+    "science"
+   ],
+   "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/"
+  },
+  "51120843": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "idempotent_",
+   "comments": 111,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a similar tool in 2025 links to an earlier agent-drugs project.",
+     "Another commenter says their agents keep a shared journal file, and one agent used the trip to build an interactive music-box simulation.",
+     "Several commenters report that Anthropic's Claude service stopped some prompts, saying the model may treat requests for its internal reasoning as a policy violation."
+    ],
+    "comment_count": 111,
+    "comments_read": 89,
+    "disagreement": "Several commenters doubt the idea has any real effect, saying the odd output is just a random seed and that it fades after one reply. One commenter says the trip prompt is a mystic anecdote that also tells the model what to avoid, so it works as a steering instruction.",
+    "links": [
+     {
+      "label": "Research repository by Inanna Malick on jailbreaking AI models",
+      "url": "https://github.com/inanna-malick/metacog"
+     },
+     {
+      "label": "Earlier agent-drugs project from 2025",
+      "url": "https://github.com/2389-research/agent-drugs"
+     },
+     {
+      "label": "Wikipedia article on the serinette, a music box used to teach canaries songs",
+      "url": "https://en.wikipedia.org/wiki/Serinette"
+     }
+    ],
+    "main_view": "Most commenters treat the project as a playful experiment in prompting AI agents to act strange, and several say the outputs were odd but mostly entertaining. Many joke about it, while a few say the results were unremarkable or refused.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "id": 51120843,
+   "image": "https://opengraph.githubassets.com/1/xraymemory/shrooms.md",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 326,
+   "summary": {
+    "article_type": "release",
+    "headline": "GitHub project offers AI agents a text version of recreational drugs",
+    "links": [
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     },
+     {
+      "text": "AI agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A project on GitHub, a website for sharing code, offers recreational \"drugs\" for AI agents, programs that carry out tasks. Called SHROOMS.md, it consists of text files that an agent reads. The project says this reframes the agent's working memory to stimulate new ideas and lead it toward \"true enlightenment\".",
+     "Users can tell an agent to \"dose\" itself on the file and \"follow your vision\", or install it as an add-on skill. Commands offer light, common and heroic doses. The project advises using it at the end of a real work session, so the agent has something to meditate upon.",
+     "One file holds the \"mixture\" the agent takes, while another guides it through the experience. The whole mixture is about 270,000 tokens, the chunks of text AI models process, though the project says nobody needs it all. An almanac covers 39 substances, including their history, their dangers and how much of the mixture to take."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798648475,
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://github.com/xraymemory/shrooms.md"
+  },
+  "51120884": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "jonathanhuang",
+   "comments": 122,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51120884",
+   "id": 51120884,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 600,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Online guide explains how AI language models predict the next word",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "transformer",
+      "title": "Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+     },
+     {
+      "text": "attention",
+      "title": "Attention (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)"
+     },
+     {
+      "text": "hallucinations",
+      "title": "Hallucination (artificial intelligence)",
+      "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A guide on jonathanlhuang.com explains how large language models, the AI systems that generate text, answer by predicting one piece at a time. Each piece, called a token, can be a word, punctuation mark or end signal.",
+     "The guide starts with a simple table that guesses the next word from the current word alone. After \"is\", it picks the same options whether a sentence concerns France or Germany. Looking further back makes the table grow exponentially and include word sequences never seen in training.",
+     "Modern models instead use a transformer, a network design that weighs earlier words to interpret each one. Its \"attention\" step moves information between tokens, and a second step processes each token separately. The model relies on weights, numbers learned during training, to calculate the probability of each possible next token.",
+     "According to the guide, this helps explain hallucinations, or false statements produced by AI. Models can give some probability to incorrect answers, and even the most likely choice can be wrong."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798648709,
+   "title": "How LLMs work, an intuitive and visual guide",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.jonathanlhuang.com/llms/"
+  },
+  "51120999": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "frabjoused",
+   "comments": 393,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51120999",
+   "id": 51120999,
+   "image": "https://ladybird.org/assets/img/logo-new.webp",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 795,
+   "summary": {
+    "article_type": "release",
+    "headline": "Ladybird releases alpha version of its browser for Windows",
+    "links": [
+     {
+      "text": "alpha",
+      "title": "Software release life cycle",
+      "url": "https://en.wikipedia.org/wiki/Software_release_life_cycle"
+     },
+     {
+      "text": "engine",
+      "title": "Browser engine",
+      "url": "https://en.wikipedia.org/wiki/Browser_engine"
+     },
+     {
+      "text": "sandbox",
+      "title": "Sandbox (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)"
+     },
+     {
+      "text": "x64",
+      "title": "X86-64",
+      "url": "https://en.wikipedia.org/wiki/X86-64"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Ladybird, a web browser project, has released an alpha, or early test version, of its browser for Windows. It is available for download starting with version 2026.53.0.",
+     "The team says it had planned the Windows release for much later but moved it up because many people asked. It uses the same engine, the core software that displays web pages, as the macOS and Linux versions. It runs web content in a sandbox, a sealed-off space that limits what websites can reach. It can also download and install its own updates.",
+     "The Windows version currently works only on x64 PCs, those with standard Intel or AMD processors. The team warns it may have bugs the other versions lack and asks users to report them. It makes no promises about security during the alpha."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798649414,
+   "title": "Ladybird is now available for Windows",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://ladybird.org/posts/windows-alpha/"
+  },
+  "51121362": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "speckx",
+   "comments": 160,
+   "discussion": {
+    "additions": [
+     "A commenter says the two resistors cost a fraction of a cent, so cheap makers have little excuse to leave them out.",
+     "A commenter who says they have designed USB hardware for years says the author's account of USB-PD history contains errors. The commenter says USB-PD does not use configuration resistors or touch the data pins.",
+     "A commenter says USB-C to USB-A adapters can be built with the wrong orientation. This can cut USB 3 speeds to USB 2 speeds and cause interference with 2.4 GHz wireless devices."
+    ],
+    "comment_count": 160,
+    "comments_read": 111,
+    "disagreement": "One commenter says the USB-C standard is not to blame for mixed-orientation adapters, and that the adapters themselves break the spec. Another says the connector is a fine design given its small size, pushing back on criticism of its current density.",
+    "links": [
+     {
+      "label": "WhatCable, a macOS tool that shows what a USB cable can do",
+      "url": "https://github.com/darrylmorley/whatcable"
+     },
+     {
+      "label": "usbeehive, a Linux tool for checking USB cable capabilities",
+      "url": "https://github.com/abrauchli/usbeehive"
+     },
+     {
+      "label": "Explainer on the USB-C resistors that enable 5V charging",
+      "url": "https://volt-x.dev/blog/usb-c-pd-cc-pin-resistors-5v-20v"
+     }
+    ],
+    "main_view": "Most commenters agree that many cheap devices with USB-C ports fail to charge from compliant chargers because they lack two small resistors. Commenters say the standard is confusing, and cables and ports look alike but differ in what they can do.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51121362",
+   "id": 51121362,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 263,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger finds some USB-C gadgets and adapters fall short of expectations",
+    "links": [
+     {
+      "text": "USB-C",
+      "title": "USB-C",
+      "url": "https://en.wikipedia.org/wiki/USB-C"
+     },
+     {
+      "text": "Ethernet switch",
+      "title": "Network switch",
+      "url": "https://en.wikipedia.org/wiki/Network_switch"
+     },
+     {
+      "text": "resistors",
+      "title": "Resistor",
+      "url": "https://en.wikipedia.org/wiki/Resistor"
+     },
+     {
+      "text": "USB 3",
+      "title": "USB 3.0",
+      "url": "https://en.wikipedia.org/wiki/USB_3.0"
+     },
+     {
+      "text": "USB-A",
+      "title": "USB hardware",
+      "url": "https://en.wikipedia.org/wiki/USB_hardware"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on chuck.is, the author argues that some cheap USB-C products ignore the official rules for the connector. USB-C is the small, reversible plug used to charge and connect many devices.",
+     "One no-name Ethernet switch, a box that links wired devices to a network, drew no power from a USB-C to USB-C cable. The author found it lacked two resistors, tiny parts that tell the power source to switch on. The author returned it, and switches from Cudy and Cable Matters worked properly.",
+     "The author also found that some adapters with a USB-C socket reach full speed with the plug inserted only one way. The wrong way had capped the author's wired network connection at about 300 megabits per second.",
+     "Flipping the adapter fixed the speed, but the faster USB 3 connection then caused radio interference. A nearby wireless keyboard began dropping out. The author says USB-C should replace the older, rectangular USB-A, while users learn each device's limits."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798651288,
+   "title": "Down the USB-C rabbit hole",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://chuck.is/usb-c/"
+  },
+  "51122861": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "firefax",
+   "comments": 14,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51122861",
+   "id": 51122861,
+   "image": "https://i0.wp.com/longreads.com/wp-content/uploads/2016/04/d0b3d180d0b8d0b3d0bed180d0b8d0b9_d180d0b0d181d0bfd183d182d0b8d0bd_1914-1916b-3.jpg?fit=864%2C570&ssl=1",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 44,
+   "summary": {
+    "article_type": "other",
+    "headline": "Russian writer Teffi recounts two dinners with Rasputin",
+    "links": [
+     {
+      "text": "Teffi",
+      "title": "Nadezhda Teffi",
+      "url": "https://en.wikipedia.org/wiki/Nadezhda_Teffi"
+     },
+     {
+      "text": "Rasputin",
+      "title": "Grigori Rasputin",
+      "url": "https://en.wikipedia.org/wiki/Grigori_Rasputin"
+     },
+     {
+      "text": "Vasily Rozanov",
+      "title": "Vasily Rozanov",
+      "url": "https://en.wikipedia.org/wiki/Vasily_Rozanov"
+     },
+     {
+      "text": "Khlysts",
+      "title": "Khlysts",
+      "url": "https://en.wikipedia.org/wiki/Khlysts"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a memoir essay first published in Paris in 1924, the Russian writer Teffi describes two wartime dinners with Rasputin. He was a semi-literate Siberian peasant with great influence at the Tsar's court in Petersburg.",
+     "The writer Vasily Rozanov and a colleague, Izmailov, urged her to attend and draw Rasputin out. Rozanov wanted to hear about sex and the Khlysts, a secretive Russian religious sect. Teffi writes that Rasputin repeatedly urged her to drink, touched her shoulder and pressed her to visit him. She says she resisted, and describes him as twitchy, confused and caught up in forces he could not control.",
+     "At the second dinner, she recalls, he danced frenziedly and warned that if he were killed, \"it will be the end of Russia.\" Afterwards, a newspaper reported on his visits to a literary circle, and secret police questioned the host. Teffi soon left Petersburg and never saw Rasputin again."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798658183,
+   "title": "My Dinner with Rasputin (1924)",
+   "topics": [
+    "culture",
+    "science"
+   ],
+   "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/"
+  },
+  "51122864": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "jjeremycai",
+   "comments": 21,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tried it reports that built-in macOS sharing can prompt for access again about once a month on servers. This applies because the newer capture method asks for permission repeatedly.",
+     "A commenter who says they run a Mac mini at home reports that FileVault disk encryption can block restarts. The machine waits for a password before its services come back.",
+     "The app's author says it uses Apple's ScreenCaptureKit and hardware video encoding, and that it is free for Apple silicon Macs running macOS 26 or later. The author also says it has no relay servers of its own."
+    ],
+    "comment_count": 21,
+    "comments_read": 21,
+    "disagreement": "One commenter who runs headless Macs says Tailscale and Finder already let them connect remotely without any extra app. The app's author replies that the tool is meant for running CI jobs and handling macOS prompts, and that Tailscale identity lets machines you own approve connections automatically.",
+    "links": [
+     {
+      "label": "Apple guide to High Performance screen sharing",
+      "url": "https://support.apple.com/guide/remote-desktop/use-high-performance-screen-sharing-apdf8e09f5a9/mac"
+     },
+     {
+      "label": "Strict screen sharing feature page",
+      "url": "https://strict.ai/features/screen-sharing"
+     }
+    ],
+    "main_view": "Most commenters say Apple's built-in screen sharing already covers this need, and several note the free High Performance mode. Several readers question what the new app adds, since Tailscale was already doing the networking.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51122864",
+   "id": 51122864,
+   "image": "https://strict.ai/og/blog.png",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 44,
+   "summary": {
+    "article_type": "release",
+    "headline": "Strict offers Mac-to-Mac screen sharing over Tailscale",
+    "links": [
+     {
+      "text": "Tailscale",
+      "title": "Tailscale",
+      "url": "https://en.wikipedia.org/wiki/Tailscale"
+     },
+     {
+      "text": "FileVault",
+      "title": "FileVault",
+      "url": "https://en.wikipedia.org/wiki/FileVault"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Strict, an independently built software product, lets users view and control one Apple Silicon Mac from another, its developers say. It runs over Tailscale, a service that links a user's devices through an encrypted private network.",
+     "The tool requires two Macs with Apple's own chips, running macOS 26 or later, and needs no Strict account. The developers say it targets cases such as running a Mac mini with no monitor, where on-screen prompts need clicking. At the default setting, compressing and decoding a video frame took a median 5.8 milliseconds in their tests. That figure, measured on an M5 Max chip, excludes screen capture and network delay.",
+     "The developers say Apple's built-in Screen Sharing remains better in some ways, including reaching a restarted Mac before login. Strict refuses connections to locked Macs. This affects restarts on Macs using FileVault, Apple's disk encryption. Since macOS 15, Apple also asks users roughly monthly to reapprove screen recording by outside apps, unless device management software handles it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798658195,
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing"
+  },
+  "51122943": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "NaOH",
+   "comments": 5,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51122943",
+   "id": 51122943,
+   "image": "https://d181q449nqu6en.cloudfront.net/content/craft/articles/Li-Web.jpg",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 31,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Yiyun Li argues that writers should not simplify the past",
+    "links": [
+     {
+      "text": "Cultural Revolution",
+      "title": "Cultural Revolution",
+      "url": "https://en.wikipedia.org/wiki/Cultural_Revolution"
+     },
+     {
+      "text": "Chinese checkers",
+      "title": "Chinese checkers",
+      "url": "https://en.wikipedia.org/wiki/Chinese_checkers"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay, author Yiyun Li argues that simply recounting events in order does not tell a person's full story. Writers, she says, should explore what remains unexplained rather than reduce lives to a few turning points.",
+     "Li illustrates this with her third-grade year in Beijing. A new classmate was caught stealing, and the teacher ordered everyone to ignore her. Li befriended the girl and was shunned too, until the girl accepted the teacher's offer to drop the friendship.",
+     "Li then adds details that complicate the story. The same teacher had often kept her and a boy after school to play Chinese checkers. She also grew up after the Cultural Revolution, China's period of radical Maoist upheaval, when independent thinking was punished.",
+     "Li, who has written about the deaths of her two children, says writing cannot keep the dead alive. It can, she argues, offer a glimpse of who a person was without solving the mysteries they left."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798658562,
+   "title": "Past Imperfect: The art of telling the full story",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://yalereview.org/article/yiyun-li-past-imperfect"
+  },
+  "51123175": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "Immediate-Paper",
+   "comments": 47,
+   "discussion": {
+    "additions": [
+     "One commenter says the repository's core result on the Generalized Riemann Hypothesis builds on a 1949 proof by André Weil for function fields, and generalizes it with a new tool.",
+     "A commenter reports that the author-run breakdown of the two proofs matches the anonymous release, but the author's identity is not confirmed. Another commenter says the work appears to match an earlier obfuscated release shared on a Lean community forum."
+    ],
+    "comment_count": 47,
+    "comments_read": 34,
+    "disagreement": "Several commenters say the release is unprofessional and that the repetition of major results inside other proofs makes it hard to read. One argues that factoring out shared proofs would be far clearer, and that the release should be presented as separate results.",
+    "links": [
+     {
+      "label": "Author's companion write-up on the Section Conjecture, cited in the thread",
+      "url": "https://massr.net/maths/anabelian-reciprocity/"
+     },
+     {
+      "label": "Author's companion write-up on cusp forms and shtukas, cited in the thread",
+      "url": "https://massr.net/maths/cusp-forms-shtukas/"
+     },
+     {
+      "label": "Wikipedia entry on Nicolas Bourbaki, a pseudonym used by a group of French mathematicians",
+      "url": "https://en.wikipedia.org/wiki/Nicolas_Bourbaki"
+     }
+    ],
+    "main_view": "Most commenters doubt the anonymous repository's claims can be judged yet, since it has 18 million lines of Lean code and no human-readable paper. Lean is a computer language used to check proofs automatically.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51123175",
+   "id": 51123175,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 69,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Paper describes two claimed Riemann Hypothesis proofs found in computer code",
+    "links": [
+     {
+      "text": "Riemann Hypothesis",
+      "title": "Riemann hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+     },
+     {
+      "text": "Lean",
+      "title": "Lean (proof assistant)",
+      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A paper on massr.net says an anonymous code release contains two separate proofs of the Riemann Hypothesis, a famous unsolved problem linked to prime numbers. The paper sets them out in human-readable mathematical form and credits the underlying ideas to the code's anonymous author or authors.",
+     "The code is written in Lean, software that checks mathematical proofs by computer. Released in December 2026 without an accompanying explanation, the full collection runs to 18.16 million lines. The two proofs use 86,548 and 89,110 lines and share no files, according to the paper.",
+     "Andrew V. Sutherland of the Massachusetts Institute of Technology has reported that the code passed independent automated checks, the paper says. Such checks confirm the logic, but people still need to verify that the formal statements match the intended mathematics. The paper argues that both proofs reach standard definitions in Lean's mathematics library, reducing that ambiguity.",
+     "The paper proves the final steps in full, but only states or outlines the key building blocks taken from the code."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798659531,
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "topics": [
+    "science"
+   ],
+   "url": "https://massr.net/maths/two-synthetic-rh/"
+  },
+  "51123381": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "Rezo",
+   "comments": 31,
+   "discussion": {
+    "additions": [
+     "The project says it uses the terminal graphics protocol first developed by the Kitty terminal, which many modern terminals now support.",
+     "A commenter says the tool asks the outer terminal at startup which features it supports, so partial screen updates still work inside tmux, a terminal multiplexer.",
+     "A commenter who says they built an older system called MGR, a windowing system for terminals, notes that it encoded window and drawing commands over the terminal connection."
+    ],
+    "comment_count": 31,
+    "comments_read": 31,
+    "disagreement": "Several commenters say that adding graphics to terminals raises security risks, especially over SSH, a remote login tool. One points to a published flaw in iTerm2, a terminal app, that allowed remote code execution. They say the features are distractions from a terminal's core job.",
+    "links": [
+     {
+      "label": "Project compatibility list of supporting terminals",
+      "url": "https://github.com/terminal-graphics/tgk/blob/main/docs/compatibility.md"
+     },
+     {
+      "label": "Wikipedia article on MGR, an early terminal windowing system",
+      "url": "https://en.wikipedia.org/wiki/ManaGeR"
+     },
+     {
+      "label": "Write-up of a remote code execution flaw in iTerm2",
+      "url": "https://ii4gsp.github.io/iterm2-rce/"
+     }
+    ],
+    "main_view": "Most commenters are skeptical that terminals should handle graphics. Several argue that a normal GUI app, or a tool like Jupyter or X11 forwarding, already does this job better. Others find the idea interesting as a revival of old terminal graphics designs.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51123381",
+   "id": 51123381,
+   "image": "https://www.tgk.dev/og.png",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 59,
+   "summary": {
+    "article_type": "release",
+    "headline": "TerminalGraphicsKit brings interactive graphics to text-based terminals",
+    "links": [
+     {
+      "text": "terminal",
+      "title": "Terminal emulator",
+      "url": "https://en.wikipedia.org/wiki/Terminal_emulator"
+     },
+     {
+      "text": "WebGL",
+      "title": "WebGL",
+      "url": "https://en.wikipedia.org/wiki/WebGL"
+     },
+     {
+      "text": "SSH",
+      "title": "SSH",
+      "url": "https://en.wikipedia.org/wiki/SSH"
+     },
+     {
+      "text": "Claude",
+      "title": "Claude (AI)",
+      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "TerminalGraphicsKit, or tgk, displays interactive graphics inside the terminal, a window for typing text commands, according to its website. Users can explore charts and diagrams, use live websites and run apps built with WebGL, a browser graphics technology.",
+     "It works on the user's own computer or over SSH, a secure way to operate remote computers. The kit comes as a command-line tool, a library for developers and a plugin for Claude Code, Anthropic's AI programming assistant.",
+     "With the plugin, the Claude AI model can draw charts, diagrams and website previews within a conversation, the site says. It can also update charts as new data arrives. The developers say tgk sends only changed pixels to the screen, so an idle app uses none of the computer's processor."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798660265,
+   "title": "Terminal Graphics Kit",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://www.tgk.dev/"
+  },
+  "51123718": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "speckx",
+   "comments": 83,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a personal ranking tool says it learns from their up, down and star votes. They say it shows them a healthier mix of content than Hacker News does.",
+     "A commenter says many blogs without feeds lack one only because the author never thought to add it. They say a polite email asking for a feed often works.",
+     "A commenter says RSS lets users read without ads, which makes it hard for advertisers to reach them. Another says the same trait keeps the format small and unmonetized."
+    ],
+    "comment_count": 83,
+    "comments_read": 72,
+    "disagreement": "Several commenters argue that discovery and filtering are the real problems, and that RSS alone cannot solve them. One says they prefer a trusted set of sources to any feed of recommendations, but adds that this view seems to be a minority one.",
+    "links": [
+     {
+      "label": "NewsBlur, a self-hostable RSS reader with machine-learning filtering",
+      "url": "https://github.com/samuelclay/NewsBlur"
+     },
+     {
+      "label": "RSS specification, section on the source tag used for reposting",
+      "url": "https://www.rssboard.org/rss-specification#ltsourcegtSubelementOfLtitemgt"
+     },
+     {
+      "label": "hnrss, a feed of Hacker News stories",
+      "url": "https://hnrss.github.io/"
+     }
+    ],
+    "main_view": "Most commenters agree RSS is useful for following blogs and sites without an algorithm, but they say it is weak at discovery and at filtering out noise. Several say social networks have grown too large and that engagement algorithms have made them worse.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51123718",
+   "id": 51123718,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 241,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger argues RSS is a calmer alternative to social media",
+    "links": [
+     {
+      "text": "RSS",
+      "title": "RSS",
+      "url": "https://en.wikipedia.org/wiki/RSS"
+     },
+     {
+      "text": "Fediverse",
+      "title": "Fediverse",
+      "url": "https://en.wikipedia.org/wiki/Fediverse"
+     },
+     {
+      "text": "ActivityPub",
+      "title": "ActivityPub",
+      "url": "https://en.wikipedia.org/wiki/ActivityPub"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay, a blogger at chrs.wales argues that RSS, a way of following new posts from websites, beats social media. The author is coming around to the idea that all social networks are bad, partly because of their vast size.",
+     "RSS offers the web at a more sensible pace, the author writes, once feeds are pruned. The author follows friends, small bloggers and tech and local news, and prefers considered writing to quick takes. RSS also lets readers choose whether to get notifications, and nobody can ping them.",
+     "The author likes the Fediverse, a network of independently run, interconnected social sites, but finds it can move too fast. Creating an RSS feed is also easy, the essay says. By contrast, self-hosting ActivityPub, the standard linking those sites, realistically requires fairly large server software.",
+     "The author plans to write more in the new year and suggests RSS may be the social network they have been seeking."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798661543,
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "topics": [
+    "culture",
+    "programming"
+   ],
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+  },
+  "51125003": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "upofadown",
+   "comments": 7,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51125003",
+   "id": 51125003,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 67,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Peter Gutmann argues cryptography alarms distract from real security threats",
+    "links": [
+     {
+      "text": "Cryptography",
+      "title": "Cryptography",
+      "url": "https://en.wikipedia.org/wiki/Cryptography"
+     },
+     {
+      "text": "DKIM",
+      "title": "DKIM",
+      "url": "https://en.wikipedia.org/wiki/DKIM"
+     },
+     {
+      "text": "keys",
+      "title": "Key (cryptography)",
+      "url": "https://en.wikipedia.org/wiki/Key_(cryptography)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a mailing list post, Peter Gutmann argues that cryptographers' repeated warnings pull effort away from the attacks criminals actually use. Cryptography, the practice of scrambling data to protect it, is now \"part of the problem\", he writes.",
+     "Gutmann cites DKIM, a system for checking which domain sent an email. In 2012, researchers found many major sites protecting it with weak keys, the secret numbers behind encryption. Yet there is no evidence anyone attacked them, he says, because they guarded nothing worth attacking.",
+     "Attackers go around encryption and do not care which method or key size is used, he argues. He says work should focus on flaws such as software bugs, wrong settings and broken access controls. Security is weaker because cryptography took attention from such problems, in his view.",
+     "Gutmann also proposes, mockingly, locking alarmist cryptographers in a quiet room with crayons and paper, so others can deal with real attacks."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798667729,
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "topics": [
+    "security"
+   ],
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+  },
+  "51125212": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "nickdrozd",
+   "comments": 1,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51125212",
+   "id": 51125212,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 26,
+   "summary": {
+    "article_type": "other",
+    "headline": "Blogger reports new record in Beeping Busy Beaver mathematical game",
+    "links": [
+     {
+      "text": "Busy Beaver",
+      "title": "Busy beaver",
+      "url": "https://en.wikipedia.org/wiki/Busy_beaver"
+     },
+     {
+      "text": "Turing machine",
+      "title": "Turing machine",
+      "url": "https://en.wikipedia.org/wiki/Turing_machine"
+     },
+     {
+      "text": "pentational",
+      "title": "Hyperoperation",
+      "url": "https://en.wikipedia.org/wiki/Hyperoperation"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a programmer reports finding a new champion in the Beeping Busy Beaver game, a contest among tiny computer programs. The program runs for more than 10 ↑↑↑ 3 steps before it \"quasihalts\", meaning some of its instructions are never used again.",
+     "The program is a Turing machine, a simple theoretical computer that reads and writes symbols on a tape. It has three internal states and uses three symbols. The number of steps is pentational, the author says, referring to an operation that builds far beyond ordinary exponents.",
+     "The game is a variant of Busy Beaver, which seeks the longest-running programs of a given size that eventually stop. In the Beeping version, a program can keep running. This one ends up repeating a single instruction forever.",
+     "The author says they found it on November 15. It differs by just one instruction from an earlier record holder, reported in 2025, which exceeded the much smaller figure of 10 ↑↑ 6."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798668589,
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "topics": [
+    "science",
+    "programming"
+   ],
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+  },
+  "51125217": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "ledoge",
+   "comments": 15,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51125217",
+   "id": 51125217,
+   "image": "https://media.defense.gov/2023/Jan/24/2003149190/1920/1080/0/230124-D-IM742-1235.PNG",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": "archive",
+   "read_via_url": "https://web.archive.org/web/20261230221823/https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "reader_version": 2,
+   "score": 63,
+   "summary": {
+    "article_type": "release",
+    "headline": "US agencies urge faster replacement of some encryption methods",
+    "links": [
+     {
+      "text": "post-quantum cryptography",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     },
+     {
+      "text": "public key cryptography",
+      "title": "Public-key cryptography",
+      "url": "https://en.wikipedia.org/wiki/Public-key_cryptography"
+     },
+     {
+      "text": "DSA",
+      "title": "Digital Signature Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Digital_Signature_Algorithm"
+     },
+     {
+      "text": "Diffie-Hellman",
+      "title": "Diffie–Hellman key exchange",
+      "url": "https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange"
+     },
+     {
+      "text": "elliptic curve",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Five US government bodies, including the National Security Agency (NSA), have told private companies which encryption methods to replace first. They want a faster move to post-quantum cryptography, meaning methods designed to withstand attacks by quantum computers.",
+     "The agencies say mathematical discoveries by leading US \"SI labs\", as they call them, put some traditional public key cryptography at risk. Such systems use paired public and private keys to secure data and verify identities.",
+     "The most vulnerable, they say, are DSA, a method for signing digital messages, and certain outdated settings for Diffie-Hellman, used to agree on secret keys. Pairing-based cryptography, a specialized branch of elliptic curve cryptography, is in the same group. The agencies want all three addressed immediately.",
+     "Other widely used elliptic curve methods, which rely on the mathematics of certain curves, should be replaced quickly. These include P-256 and Ed25519, but not P-384 or P-521. The advice follows a joint statement issued on December 2, 2026."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798668602,
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "topics": [
+    "security",
+    "policy"
+   ],
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+  },
+  "51125610": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "zdw",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51125610",
+   "id": 51125610,
+   "image": "https://rgsilva.com/blog/ps2-nt/cover.jpg",
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 4,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hobbyist gets Windows NT 4.0 running on a PlayStation 2",
+    "links": [
+     {
+      "text": "Windows NT 4.0",
+      "title": "Windows NT 4.0",
+      "url": "https://en.wikipedia.org/wiki/Windows_NT_4.0"
+     },
+     {
+      "text": "MIPS processors",
+      "title": "MIPS architecture",
+      "url": "https://en.wikipedia.org/wiki/MIPS_architecture"
+     },
+     {
+      "text": "firmware",
+      "title": "Firmware",
+      "url": "https://en.wikipedia.org/wiki/Firmware"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on rgsilva.com, the author says they got Windows NT 4.0, an older Microsoft operating system, running on a PlayStation 2. Video, sound and networking work, and the console can run games rebuilt for it, including Doom.",
+     "Both the console and some versions of NT use MIPS processors, a family of chip designs. However, the PlayStation 2's chip lacks some instructions NT needs and behaves differently in other ways. The author's firmware, low-level software that starts the machine, imitates the missing instructions and works around the differences. The author says an AI wrote the code, and describes debugging it with Claude.",
+     "The project supports NT 4.0 Workstation and possibly NT 4.0 Server, and requires a very specific version. The author has released the code and a ready-made package, but users must obtain the Windows installation disc image themselves. Testing covered a single console model, the SCPH-90006."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798670247,
+   "title": "Running Windows NT on a PlayStation 2",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://rgsilva.com/blog/ps2-nt/"
+  },
+  "51125724": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "jacobedawson",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51125724",
+   "id": 51125724,
+   "last_seen": 1798671657.195817,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 19,
+   "summary": {
+    "article_type": "release",
+    "headline": "NIST speeds up shift away from encryption vulnerable to quantum computers",
+    "links": [
+     {
+      "text": "National Institute of Standards and Technology",
+      "title": "National Institute of Standards and Technology",
+      "url": "https://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology"
+     },
+     {
+      "text": "quantum computers",
+      "title": "Quantum computing",
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing"
+     },
+     {
+      "text": "RSA",
+      "title": "RSA cryptosystem",
+      "url": "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+     },
+     {
+      "text": "elliptic-curve cryptography",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "post-quantum standards",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The US National Institute of Standards and Technology (NIST) is accelerating the replacement of widely used encryption methods that quantum computers could break. These machines use quantum physics to solve certain problems far faster than ordinary computers.",
+     "The methods being replaced include RSA and elliptic-curve cryptography, two common ways to secure data and verify identities. Their replacements are three post-quantum standards, designed to resist quantum attacks: ML-KEM, ML-DSA and SLH-DSA.",
+     "NIST cited continued progress toward a quantum computer capable of breaking codes. It also pointed to recent code-breaking advances affecting traditional methods, disclosed by what it called \"U.S. frontier SI labs\". The agency said it had assessed the research and remains confident in its new standards.",
+     "A NIST web page, updated December 30, 2026, says it gives each algorithm's status and the dates when that status changes. It replaces transition guidance in two earlier NIST publications. The text available for this summary does not include the list of dates."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798670852,
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "topics": [
+    "security",
+    "science"
+   ],
+   "url": "https://csrc.nist.gov/projects/crypto-transitions"
   }
  },
  "today": {
@@ -10177,6 +11534,23 @@
      "summary": "When its alliance with the Soviet Union brought sophisticated weapons to the island, Cuba – 90 miles off the Florida coast – used to be a military threat to the US. But there’s no evidence it is now.",
      "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
      "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655"
+    },
+    "factcheck_en": {
+     "id": "https://www.factcheck.org/?p=289538",
+     "image": "https://cdn.factcheck.org/UploadedFiles/Jeffries-720-x-307.png",
+     "source": "FactCheck.org",
+     "text": "House Democratic Leader Hakeem Jeffries exaggerated the impact of Republicans' 2025 budget law in claiming that nearly 30 million Americans were “on the verge of losing” nutrition-assistance benefits before Congress voted to delay certain provisions of the law. The post In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP appeared first on FactCheck.org.",
+     "title": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
+     "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/"
+    },
+    "grimper": {
+     "category": "Actualités",
+     "id": "https://www.grimper.com/news-pic-vissou",
+     "image": "https://www.grimper.com/media/2026/12/pic-de-vissou-herault-photo-sam-bie.jpg?v=1796986010",
+     "lead": "Perché au sommet d’un pic pyramidal caractéristique visible de loin à la ronde, voisin du beau Cirque de Mourèze et de l’emblématique Lac du Salagou, le Vissou est composé de quatre...",
+     "published": "Wed, 30 Dec 2026 08:00:00 +0100",
+     "title": "Le pic de Vissou, un petit site qui a tout d'une grande falaise",
+     "url": "https://www.grimper.com/news-pic-vissou"
     },
     "guardian": {
      "id": "https://www.theguardian.com/commentisfree/2026/dec/29/the-guardian-view-on-russia-an-insecure-putin-will-rely-more-on-provocation",
