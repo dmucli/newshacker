@@ -353,7 +353,6 @@ Decided on 23 December 2026: eleven more daily finds, all from free public sourc
 |---|---|---|
 | xkcd | `xkcd.com/info.0.json` | when a new comic is out (three a week) |
 | Odd place | Atlas Obscura's feed, newest place, picture from the page | daily |
-| Songs, podcasts | Apple's charts feed (`rss.marketingtools.apple.com`), France or US | daily, with moves since the day before |
 | Book | Open Library's trending list | daily, not the same book twice in 7 days |
 | Assemblée nationale vote | open data (`data.assemblee-nationale.fr`), the main vote of the latest sitting day: a censure motion, then a solemn vote, then a whole text | when there is a new sitting day |
 | European Parliament vote | HowTheyVote.eu, a main vote of the past 7 days, preferring one with a press release, then the most divided | once a week |
@@ -363,7 +362,7 @@ Decided on 23 December 2026: eleven more daily finds, all from free public sourc
 | Guardian editorial | `theguardian.com/profile/editorial/rss`, text read from the article page | when a new one is out |
 | Fact-check | Le Monde's Les Décodeurs (French); FactCheck.org, then PolitiFact (English) | when a new one is out |
 
-Charts, searches, The Conversation and the fact-check are stored once per edition (`songs_fr`, `songs_en`...) and never translated. Cards for music and podcasts link to Apple Music or Apple Podcasts, which open the app on Apple devices, and to a Spotify search for the title, which opens the Spotify app on phones (there is no free Spotify chart feed).
+Charts, searches, The Conversation and the fact-check are stored once per edition (`trends_fr`, `trends_en`...) and never translated. Cards for music and podcasts link to Apple Music or Apple Podcasts, which open the app on Apple devices, and to a Spotify search for the title, which opens the Spotify app on phones (there is no free Spotify chart feed).
 
 A fetcher that has nothing new raises `NothingNew`: the run logs "nothing new today" and looks again next time. Each fetcher sees the ids it already showed in the 7 days kept, so a recurring item appears once.
 
@@ -408,6 +407,10 @@ Decided on 28 December 2026.
 5. Sync across devices. The site has no server, so saved stories sync through a secret GitHub gist in the reader's own account ("newshacker saved stories", file `newshacker-saved.json`). On the Saved page the reader pastes a fine-grained GitHub token with only the Gists permission (read and write), once per device; the first device creates the gist, the others find it. The token stays in localStorage and goes only to api.github.com. Each page load, each save or removal and each return to the tab pulls the gist, merges, and writes back only if something changed. Merging is by time: the newest save or removal of a story wins, and removals are remembered 60 days, so two devices never undo each other.
 3. Story cards. The title as posted on Hacker News comes first, in bold, and our plain-English headline follows in a smaller grey line. When the two are the same, only one is shown.
 4. The points count is gone from story cards.
+
+## 21. No more music and podcast charts (v0.16)
+
+Decided on 30 December 2026. The Apple Music and Apple Podcasts cards are removed, with their source, strings and styles. Entries already stored stay in the data until they age out and are no longer shown.
 
 ## Appendix: sample output
 

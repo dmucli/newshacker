@@ -2,8 +2,6 @@
 
     xkcd          xkcd, the newest comic (three a week)
     atlas         Atlas Obscura, the newest place added
-    songs_*       Apple Music, most-played songs (France for the French edition, the US for the English one)
-    podcasts_*    Apple Podcasts, top shows (same countries)
     books         Open Library, the book most looked up today
     vote_an       Assemblée nationale, the main vote of the latest sitting day (open data)
     vote_eu       European Parliament, a main vote of the past week: one with a press release, the most divided (HowTheyVote.eu)
@@ -15,7 +13,7 @@
     grimper       Grimper, the French climbing magazine: its newest article (RSS feed)
     grimper_video Grimper: its newest video
 
-Names ending in _* exist once per edition: songs_fr and songs_en, and so on. They are
+Names ending in _* exist once per edition: trends_fr and trends_en, and so on. They are
 shown as they come, in their own language, and are never translated.
 
 Each fetcher takes (http, day, ctx) and returns a plain dict, or raises. ctx holds
@@ -34,7 +32,6 @@ import xml.etree.ElementTree as ET
 import zipfile
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import quote
 
 import httpx
 
@@ -42,7 +39,7 @@ from . import config
 from .extract import page_image
 from .today import ATOM, _get, first_paragraphs, strip_html
 
-PER_EDITION = ("songs", "podcasts", "trends", "conversation", "factcheck")
+PER_EDITION = ("trends", "conversation", "factcheck")
 MEDIA = "{http://search.yahoo.com/mrss/}"
 
 
@@ -112,35 +109,6 @@ def atlas(http: httpx.Client, day: str, ctx: dict) -> dict:
     raise NothingNew("no new place in the feed")
 
 
-# --- Apple charts -------------------------------------------------------------------
-
-def spotify_search(*words: str) -> str:
-    return "https://open.spotify.com/search/" + quote(" ".join(w for w in words if w))
-
-
-def apple_chart(http: httpx.Client, ctx: dict, lang: str, kind: str) -> dict:
-    country = "fr" if lang == "fr" else "us"
-    path = "music/most-played/10/songs" if kind == "songs" else "podcasts/top/10/podcasts"
-    feed = _get(http, f"https://rss.marketingtools.apple.com/api/v2/{country}/{path}.json").json()["feed"]
-    before = {e["id"]: e["rank"] for e in (ctx.get("previous") or {}).get("items", [])}
-    items = []
-    for rank, entry in enumerate(feed["results"], start=1):
-        items.append({"rank": rank, "id": entry["id"], "name": entry["name"], "artist": entry.get("artistName", ""),
-                      "url": entry["url"], "image": entry.get("artworkUrl100", "").replace("100x100bb", "300x300bb"),
-                      "spotify": spotify_search(entry["name"], entry.get("artistName", "") if kind == "songs" else ""),
-                      "move": "new" if before and entry["id"] not in before
-                              else (before[entry["id"]] - rank if entry["id"] in before else None)})
-    if not items:
-        raise ValueError("empty chart")
-    return {"country": country.upper(), "items": items, "url": items[0]["url"]}
-
-
-def songs(http, day, ctx, lang):
-    return apple_chart(http, ctx, lang, "songs")
-
-
-def podcasts(http, day, ctx, lang):
-    return apple_chart(http, ctx, lang, "podcasts")
 
 
 # --- Open Library -------------------------------------------------------------------
@@ -473,12 +441,12 @@ def grimper_video(http: httpx.Client, day: str, ctx: dict) -> dict:
 
 
 # The order daily finds take in the feed, old and new mixed so that pictures, lists and votes alternate.
-ORDER = ("space", "xkcd", "vote_an", "chart", "songs", "atlas", "polymarket", "nature", "books",
-         "guardian", "art", "conversation", "vote_eu", "podcasts", "factcheck", "grimper_video", "word", "grimper")
+ORDER = ("space", "xkcd", "vote_an", "chart", "atlas", "polymarket", "nature", "books",
+         "guardian", "art", "conversation", "vote_eu", "factcheck", "grimper_video", "word", "grimper")
 
 
 def stored_name(name: str, lang: str) -> str:
-    """The key a section is stored under: songs_fr, songs_en... for per-edition sections, else the name."""
+    """The key a section is stored under: trends_fr, trends_en... for per-edition sections, else the name."""
     return f"{name}_{lang}" if name in PER_EDITION else name
 
 
@@ -504,5 +472,4 @@ def context(days: dict, day: str, stored: str) -> dict:
 
 SHARED = {"xkcd": xkcd, "atlas": atlas, "books": books, "vote_an": vote_an, "vote_eu": vote_eu,
           "polymarket": polymarket, "guardian": guardian, "grimper": grimper, "grimper_video": grimper_video}
-EDITION = {"songs": songs, "podcasts": podcasts, "trends": trends, "conversation": conversation,
-           "factcheck": factcheck}
+EDITION = {"trends": trends, "conversation": conversation, "factcheck": factcheck}

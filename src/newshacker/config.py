@@ -55,7 +55,6 @@ MAX_WIKI_LINKS = 5
 
 # Wikipedia most-read (see SPEC.md section 9)
 TRENDS_TOP_N = 5                # Google searches a day, each summarized as its own card
-SONGS_SHOWN = 3                 # songs listed on the card; all 10 are kept to show moves
 WIKI_REPEAT_DAYS = 30           # an article explained once is skipped for this many days
 WIKI_TOP_N = 5                  # articles summarized per day (was 10 until 26 December 2026)
 WIKI_CANDIDATES = 40            # how far down the raw list to look for 10 good ones

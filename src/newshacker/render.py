@@ -288,18 +288,6 @@ def new_item(item: dict, name: str, s: dict, note: dict, t: dict, tr, lang: str)
         item["meta"] = [x for x in (s["title"] if note.get("headline") else "", tr("atlas.place", s.get("place", ""))) if x]
         item["paragraphs"] = noted or [first_words(s["text"])]
         item["alt"] = s["title"]
-    elif name in ("songs", "podcasts"):
-        item["title"] = s["items"][0]["name"] + (f" · {s['items'][0]['artist']}" if name == "songs" else "")
-        item["chart"] = [{**e, "move_label": t["chart_new"] if e.get("move") == "new"
-                          else t["chart_up"].format(n=e["move"]) if isinstance(e.get("move"), int) and e["move"] > 0
-                          else t["chart_down"].format(n=-e["move"]) if isinstance(e.get("move"), int) and e["move"] < 0
-                          else "",
-                          "move_class": "new" if e.get("move") == "new" else
-                          "up" if isinstance(e.get("move"), int) and e["move"] > 0 else "down"}
-                         for e in s["items"][:config.SONGS_SHOWN if name == "songs" else None]]
-        item["apple_label"] = t["open_apple_music" if name == "songs" else "open_apple_podcasts"]
-        item["spotify_label"] = t["open_spotify"]
-        item["image"] = None
     elif name == "books":
         item["title"] = tr("books.headline", note.get("headline")) or s["title"]
         byline = s["title"] + (f", {t['by'].format(author=s['author'])}" if s.get("author") else "")

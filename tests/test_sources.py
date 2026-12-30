@@ -33,13 +33,6 @@ threw herself off this rock with a general in 1593. {LONG}&lt;/p&gt;</descriptio
 ATLAS_PAGE = '<html><head><meta property="og:image" content="https://img.atlasobscura.com/big.jpg"></head></html>'
 
 
-def chart(country, kind):
-    names = {"songs": ["Dedans", "Mood", "Encore"], "podcasts": ["Les Grosses Têtes", "Affaires sensibles", "Hondelatte"]}
-    return {"feed": {"results": [
-        {"id": str(i), "name": n, "artistName": f"Artist {i}", "url": f"https://music.apple.com/{country}/x/{i}",
-         "artworkUrl100": f"https://is1-ssl.mzstatic.com/{i}/100x100bb.jpg"} for i, n in enumerate(names[kind])]}}
-
-
 BOOKS = {"works": [{"key": "/works/OL1W", "title": "Atomic Habits", "author_name": ["James Clear"], "cover_i": 1,
                     "first_publish_year": 2016},
                    {"key": "/works/OL2W", "title": "Dune", "author_name": ["Frank Herbert"], "cover_i": 2},
@@ -196,9 +189,6 @@ def web(broken: set[str] = frozenset()):
             return routes[host]()
         if host == "www.atlasobscura.com":
             return httpx.Response(200, text=ATLAS if "/feeds/" in url else ATLAS_PAGE)
-        if host == "rss.marketingtools.apple.com":
-            country = request.url.path.split("/")[3]
-            return httpx.Response(200, json=chart(country, "songs" if "/songs" in url else "podcasts"))
         if host == "howtheyvote.eu":
             if url.endswith("/api/votes/1"):
                 return httpx.Response(200, json=htv_vote("1", 400, 100))
@@ -238,18 +228,6 @@ def test_atlas_takes_the_newest_place_with_its_big_picture():
     assert "courtesan" in place["text"] and "<img" not in place["text"]
     with pytest.raises(sources.NothingNew):
         sources.atlas(web(), DAY, ctx(seen={place["id"]}))
-
-
-def test_charts_use_the_edition_country_and_mark_movers():
-    previous = {"items": [{"id": "0", "rank": 2}, {"id": "1", "rank": 1}]}
-    songs = sources.songs(web(), DAY, ctx(previous=previous), "fr")
-    assert songs["country"] == "FR" and songs["items"][0]["url"].startswith("https://music.apple.com/fr/")
-    assert [e["move"] for e in songs["items"]] == [1, -1, "new"]
-    assert songs["items"][0]["spotify"] == "https://open.spotify.com/search/Dedans%20Artist%200"
-    assert songs["items"][0]["image"].endswith("300x300bb.jpg")
-    podcasts = sources.podcasts(web(), DAY, ctx(), "en")
-    assert podcasts["country"] == "US" and podcasts["items"][0]["move"] is None
-    assert podcasts["items"][0]["spotify"].endswith("Les%20Grosses%20T%C3%AAtes")   # no artist in a show search
 
 
 def test_books_skips_recent_ones_and_cleans_the_description():
@@ -351,8 +329,8 @@ def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     http = web(broken={"factcheck.org", "politifact"})
     assert app.run_today(http, Summarizer(claude, Budget(data["spend_usd"])), data, now=NOW) is False
     record = data["today"][DAY]["sections"]
-    for name in ("xkcd", "atlas", "books", "vote_an", "vote_eu", "polymarket", "guardian", "songs_fr", "songs_en",
-                 "podcasts_fr", "trends_en", "conversation_fr", "factcheck_fr"):
+    for name in ("xkcd", "atlas", "books", "vote_an", "vote_eu", "polymarket", "guardian", "trends_en", "trends_fr",
+                 "conversation_fr", "factcheck_fr"):
         assert name in record, name
     assert "factcheck_en" not in record
     assert record["atlas"]["note"]["headline"] == "A plain headline for atlas"
@@ -366,18 +344,16 @@ def test_run_fetches_new_sections_writes_notes_and_renders_cards():
     app.run_today(http, Summarizer(FakeClaude([{"items": []}]), Budget(data["spend_usd"])), data, now=NOW)
     assert all("factcheck.org" in c or "politifact" in c for c in http.calls[calls_before:])
 
-    # Each edition shows its own charts, searches and articles.
+    # Each edition shows its own searches and articles.
     record_only_new = {"day": DAY, "sections": {k: v for k, v in record.items() if k not in today.SECTIONS}}
     en = {i["kind"]: i for i in render.today_view(record_only_new, "en")}
     fr = {i["kind"]: i for i in render.today_view(record_only_new, "fr")}
-    assert en["songs"]["kicker"] == "Most played songs in the US"
-    assert en["songs"]["chart"][0]["url"].startswith("https://music.apple.com/us/")
-    assert fr["songs"]["chart"][0]["url"].startswith("https://music.apple.com/fr/")
     assert fr["conversation"]["title"].startswith("Pourquoi") and en["conversation"]["title"].startswith("Why")
     assert "factcheck" in fr and "factcheck" not in en
     assert en["vote_an"]["vote"]["result"] == "Rejected" and fr["vote_an"]["vote"]["result"] == "Rejeté"
     assert fr["polymarket"]["odds"][0]["label"] == "Oui" and fr["xkcd"]["untranslated"]
-    assert list(fr)[:3] == ["xkcd", "vote_an", "songs"]
+    assert list(fr)[:3] == ["xkcd", "vote_an", "atlas"]
+    assert not {"songs", "podcasts"} & (set(en) | set(fr))
 
 
 @pytest.mark.usefixtures("both_editions")
@@ -392,7 +368,7 @@ def test_cards_render_in_the_feed(tmp_path):
     record["sections"]["vote_an"]["note"] = {"found": True, "headline": "French MPs rejected a censure motion",
                                              "text": NOTE_TEXT, "unchecked": False}
     items = render.today_view(record, "en")
-    assert {i["kind"] for i in items} >= {"xkcd", "atlas", "songs", "podcasts", "books", "vote_an", "vote_eu",
+    assert {i["kind"] for i in items} >= {"xkcd", "atlas", "books", "vote_an", "vote_eu",
                                           "polymarket", "conversation", "guardian"}
     assert "trends" not in {i["kind"] for i in items}   # each search is a card of its own (render.trend_views)
     assert [g["query"] for g in render.trend_views(record, "en")][:1] == ["big search"]
@@ -400,12 +376,12 @@ def test_cards_render_in_the_feed(tmp_path):
     render.write_site({"stories": {}, "front_page": [], "today": {DAY: record}}, now=NOW, site_dir=site,
                       archive_dir=tmp_path / "archive")
     page = (site / "index.html").read_text()
-    for text in ("Landing Rockets", "open.spotify.com/search/", "French MPs rejected a censure motion",
+    for text in ("Landing Rockets", "French MPs rejected a censure motion",
                  "class=\"tally\"", "Trump out as President", "big search", "Why foie gras divides",
                  "The Guardian", "Odds come from money bet on Polymarket"):
         assert text in page, text
     french = (site / "fr" / "index.html").read_text()
-    assert "Les Décodeurs" in french and "music.apple.com/fr/" in french and "Pourquoi le foie gras" in french
+    assert "Les Décodeurs" in french and "Pourquoi le foie gras" in french
 
 
 def test_note_lint_covers_the_new_sections():
@@ -418,13 +394,6 @@ def test_only_english_sources_when_the_french_edition_is_off():
     names = [name for name, _ in sources.fetch_list()]
     assert "factcheck_en" in names and "xkcd" in names
     assert not [name for name, lang in sources.fetch_list() if lang == "fr"]
-
-
-def test_songs_card_lists_the_top_three():
-    songs = sources.songs(web(), DAY, ctx(), "en")
-    songs["items"] = [dict(e, rank=i + 1) for i, e in enumerate(songs["items"] * 4)]   # ten or so, as on Apple
-    card = render.today_view({"day": DAY, "sections": {"songs_en": songs}}, "en")[0]
-    assert len(card["chart"]) == 3 and len(songs["items"]) > 3
 
 
 def search_record():

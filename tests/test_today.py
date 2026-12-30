@@ -13,7 +13,7 @@ from newshacker.summarize import Summarizer
 
 from conftest import FakeClaude
 
-NEW_SOURCE_HOSTS = {"xkcd.com", "www.atlasobscura.com", "rss.marketingtools.apple.com", "openlibrary.org",
+NEW_SOURCE_HOSTS = {"xkcd.com", "www.atlasobscura.com", "openlibrary.org",
                     "data.assemblee-nationale.fr", "howtheyvote.eu", "gamma-api.polymarket.com", "trends.google.com",
                     "theconversation.com", "www.theguardian.com", "www.lemonde.fr", "www.factcheck.org",
                     "www.politifact.com", "www.grimper.com"}
