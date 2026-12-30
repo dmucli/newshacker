@@ -28,14 +28,6 @@
     <ul>{% for g in item.vote.groups %}<li><abbr title="{{ g.name }}">{{ g.short }}</abbr> <span class="{{ g.class }}">{{ g.position }}</span></li>{% endfor %}</ul>
   </details>
   {% endif %}
-  {% if item.chart %}
-  <ol class="chart-list">{% for e in item.chart %}
-    <li>{% if e.image %}<img src="{{ e.image }}" alt="" width="44" height="44" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">{% endif %}
-      <span class="what"><a href="{{ e.url }}">{{ e.name }}</a>{% if e.artist %} <span class="who">{{ e.artist }}</span>{% endif %}
-      {% if e.move_label %}<span class="move {{ e.move_class }}">{{ e.move_label }}</span>{% endif %}</span>
-      <span class="open"><a href="{{ e.url }}">{{ item.apple_label }}</a> · <a href="{{ e.spotify }}">{{ item.spotify_label }}</a></span></li>
-  {% endfor %}</ol>
-  {% endif %}
   {% if item.odds %}
   <ul class="odds">{% for o in item.odds %}
     <li><span class="bar" style="width: {{ o.percent }}%"></span><span class="label">{{ o.label }}</span>
