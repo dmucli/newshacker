@@ -210,6 +210,84 @@
    ],
    "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3"
   },
+  "51103500": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "bookofjoe",
+   "comments": 38,
+   "discussion": {
+    "additions": [
+     "A commenter who says they once built a similar scanner in 2002 with a flatbed scanner and no AI points to an earlier project that did the same thing.",
+     "A commenter who says they studied vinyl playback notes that a physical stylus cleans dust from grooves, so non-contact reading may wear the record less but may also lose quality.",
+     "A commenter who says they run a wildlife project with an iPhone reports that each new phone model has let them photograph smaller insects, including some under 1 mm long."
+    ],
+    "comment_count": 38,
+    "comments_read": 35,
+    "disagreement": "Several commenters say the project shows how AI lowers the bar for hobby experiments, and one argues that this is worth doing even if the output is not new. Others call such experiments wasteful, since a turntable already plays records.",
+    "links": [
+     {
+      "label": "Digital Needle, a 2002 project that read records with a flatbed scanner",
+      "url": "https://ofersp.github.io/digital_needle/"
+     },
+     {
+      "label": "Preservation center article on using microscopy to read record grooves",
+      "url": "https://www.nedcc.org/audio-preservation/understanding-irene"
+     },
+     {
+      "label": "Commercial company offering optical record reading",
+      "url": "https://www.elpj.com/"
+     }
+    ],
+    "main_view": "Most commenters say the camera work is the real story, since high-resolution phone cameras make the image good enough for old signal-processing methods to read the grooves. Several argue the AI part matters less than the hardware.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51103500",
+   "id": 51103500,
+   "image": "https://petapixel.com/assets/uploads/2026/12/vinylrecord-photo-deposit.jpg",
+   "score": 66,
+   "summary": {
+    "article_type": "news",
+    "headline": "Researcher uses iPhone video and AI to recover vinyl record sound",
+    "links": [
+     {
+      "text": "OpenAI",
+      "title": "OpenAI",
+      "url": "https://en.wikipedia.org/wiki/OpenAI"
+     },
+     {
+      "text": "macro lens",
+      "title": "Macro photography",
+      "url": "https://en.wikipedia.org/wiki/Macro_photography"
+     },
+     {
+      "text": "Library of Congress",
+      "title": "Library of Congress",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Congress"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Researcher Matt Beton has reconstructed recognizable sound from a vinyl record using only images captured with an iPhone camera, PetaPixel reports. The project also used GPT 6.3 Astra, an AI model from OpenAI.",
+     "Beton filmed the spinning record with an iPhone 17 Pro Max and its macro lens, which allows extreme close-ups. Record grooves are shaped by the original sound waves, so images of them can be turned back into audio. Beton says about 50 grooves, roughly 90 seconds of audio, were fully in focus.",
+     "The results do not sound good and fall well short of a standard turntable, according to PetaPixel. The biggest limit is the resolution of the phone's camera.",
+     "The idea of reading records with images is not new. In 2012 the Library of Congress, the US national library, described IRENE/3-D. That system uses detailed imaging to recover and preserve audio from old recordings."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798551198,
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+   "topics": [
+    "science",
+    "ai"
+   ],
+   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
+  },
   "51104151": {
    "article_status": "full",
    "best_rank": 16,
@@ -263,6 +341,65 @@
     "security"
    ],
    "url": "https://github.com/dndx/phantun"
+  },
+  "51104900": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "zdw",
+   "comments": 20,
+   "hn_url": "https://news.ycombinator.com/item?id=51104900",
+   "id": 51104900,
+   "image": "https://aartaka.me/assets/plaintext-formats.png",
+   "score": 62,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger Artyom Bologov praises simple plain-text file formats",
+    "links": [
+     {
+      "text": "TSV",
+      "title": "Tab-separated values",
+      "url": "https://en.wikipedia.org/wiki/Tab-separated_values"
+     },
+     {
+      "text": ".INI files",
+      "title": "INI file",
+      "url": "https://en.wikipedia.org/wiki/INI_file"
+     },
+     {
+      "text": "JSON",
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON"
+     },
+     {
+      "text": "Brainfuck",
+      "title": "Brainfuck",
+      "url": "https://en.wikipedia.org/wiki/Brainfuck"
+     },
+     {
+      "text": "Markdown",
+      "title": "Markdown",
+      "url": "https://en.wikipedia.org/wiki/Markdown"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, Artyom Bologov argues that some formats built from plain text characters are elegant, though he still prefers hypertext.",
+     "He praises spreadsheets made with Nebu, an editor that offers only 12 operations, including sums and products. Its spreadsheets are saved as CSV or TSV files, simple tables with values separated by commas or tabs.",
+     "Bologov calls .INI files, a basic way of listing program settings, the best configuration format. He finds JSON, a widely used format for structured data, too cluttered and inflexible. He also criticizes YAML, another settings format, as overly complex.",
+     "The author also endorses Brainfuck, a minimalist programming language, as the simplest usable one. He rejects Markdown, a popular shorthand for formatting text, as \"terrible\". Still, he says he would probably use YAML, despite disliking it, if a situation required it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798557515,
+   "title": "Nice Plaintext Formats",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://aartaka.me/plaintext-formats.html"
   },
   "51116563": {
    "article_status": "full",
@@ -345,6 +482,65 @@
     "science"
    ],
    "url": "https://blog.ofdisorder.de/blogs/006.html"
+  },
+  "51119028": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "pgmesa",
+   "comments": 0,
+   "hn_url": "https://news.ycombinator.com/item?id=51119028",
+   "id": 51119028,
+   "image": "https://opengraph.githubassets.com/1/pgmesa/raxis",
+   "score": 11,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer rebuilds the core of AI software PyTorch as Raxis",
+    "links": [
+     {
+      "text": "PyTorch",
+      "title": "PyTorch",
+      "url": "https://en.wikipedia.org/wiki/PyTorch"
+     },
+     {
+      "text": "C++",
+      "title": "C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+     },
+     {
+      "text": "GPUs",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     },
+     {
+      "text": "alpha",
+      "title": "Software release life cycle",
+      "url": "https://en.wikipedia.org/wiki/Software_release_life_cycle"
+     },
+     {
+      "text": "convolutions",
+      "title": "Convolution",
+      "url": "https://en.wikipedia.org/wiki/Convolution"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A developer has released Raxis, a rebuilt version of the core of PyTorch, free software widely used to build AI models. The author says the project began as a way to understand how PyTorch works inside. The goal then became code that curious readers can follow from start to finish.",
+     "Raxis is written in C++, a programming language often used for fast software, and can be used from Python. It runs on ordinary processors and on NVIDIA GPUs, chips that do many calculations in parallel. The developer labels it alpha, an early stage of development.",
+     "According to the developer's tests on one eight-core processor, Raxis typically took 0.87 times as long as PyTorch per operation. Some tasks were much slower, including certain convolutions, a calculation used in image recognition. On an NVIDIA graphics chip, training one image model took 3.6 minutes with Raxis and 2.0 with PyTorch.",
+     "The developer has also written a series of blog articles explaining the ideas behind both, and describes where AI tools helped."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798639521,
+   "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/pgmesa/raxis"
   },
   "51120843": {
    "article_status": "full",
@@ -924,10 +1120,39 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "jacobedawson",
-   "comments": 309,
+   "comments": 426,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow the standards work says the schedule sets P-256 and Ed25519 as disallowed after December 31, 2027, except for checking old signatures.",
+     "A commenter notes that the German security agency BSI warned of the same risk on December 18, before the US statement.",
+     "A commenter says YubiKey hardware tokens still do not support post-quantum algorithms, which makes the deadlines hard for many users to meet."
+    ],
+    "comment_count": 426,
+    "comments_read": 119,
+    "disagreement": "Several commenters argue the two-year timeline is too short for global systems, and that the warnings may be overstated because no practical break has been shown. One commenter says the deadlines look like a sign of real danger, while others call it guesswork.",
+    "links": [
+     {
+      "label": "NIST announcement of the joint statement on post-quantum cryptography",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+     },
+     {
+      "label": "NIST timeline for moving to post-quantum algorithms",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+     },
+     {
+      "label": "NIST report 8547 with the transition schedule",
+      "url": "https://csrc.nist.gov/pubs/ir/8547/final"
+     }
+    ],
+    "main_view": "Most commenters say the new deadlines are driven by a suspected classical attack that weakens elliptic curve cryptography, with P-256 and Ed25519 most at risk. Many note that NIST and NSA have not said what the attack is, which leaves readers guessing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "hn_url": "https://news.ycombinator.com/item?id=51125724",
    "id": 51125724,
-   "score": 467,
+   "score": 679,
    "summary": {
     "article_type": "release",
     "headline": "NIST speeds up shift away from encryption vulnerable to quantum computers",
@@ -971,7 +1196,7 @@
     "via": null
    },
    "time": 1798670852,
-   "title": "NIST – Cryptographic Algorithm Transitions",
+   "title": "Cryptographic Algorithm Transitions",
    "topics": [
     "security",
     "science"
@@ -1156,6 +1381,1083 @@
     "security"
    ],
    "url": "https://declauding.org/"
+  },
+  "51129807": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "_ZeD_",
+   "comments": 59,
+   "discussion": {
+    "additions": [
+     "A commenter notes that F-Droid's own anti-features note says the build still contacts Google translation and autofill servers, even with both features turned off. Another says those requests should fail because most forks lack the Google keys they need.",
+     "A commenter says Chromium can play DRM-protected video, meaning content locked by digital rights management, once the missing components are added by hand. Another says streaming services like Tidal also use DRM.",
+     "A commenter says F-Droid's build system has had problems and is not fully trustworthy."
+    ],
+    "comment_count": 59,
+    "comments_read": 34,
+    "disagreement": "One commenter says Brave works well and blocks ads better than other options. Others reply that Brave is a Chromium fork with added features that critics call adware.",
+    "links": [
+     {
+      "label": "Unofficial F-Droid Chromium build project",
+      "url": "https://github.com/AcideFluorhydrique/chromium-fdroid"
+     },
+     {
+      "label": "Cromite, a follow-up to the Bromite Chromium fork",
+      "url": "https://github.com/uazo/cromite"
+     },
+     {
+      "label": "F-Droid tracking item for building Chromium directly",
+      "url": "https://gitlab.com/fdroid/fdroiddata/-/work_items/3911"
+     }
+    ],
+    "main_view": "Most commenters doubt the F-Droid Chromium build will last, since earlier Chromium forks on the store were often abandoned. Several say the build looks AI-generated and may be a temporary curiosity.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51129807",
+   "id": 51129807,
+   "image": "https://f-droid.org/repo/org.chromium.chrome.fdroid/en-US/icon_9dQ9ZD8dzbpA6nz0T2g0IacZWMNIC4FzX5xQ_91Fg24=.png",
+   "score": 204,
+   "summary": {
+    "article_type": "release",
+    "headline": "F-Droid offers an unofficial Android version of the Chromium browser",
+    "links": [
+     {
+      "text": "F-Droid",
+      "title": "F-Droid",
+      "url": "https://en.wikipedia.org/wiki/F-Droid"
+     },
+     {
+      "text": "Chromium",
+      "title": "Chromium (web browser)",
+      "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+     },
+     {
+      "text": "microG",
+      "title": "MicroG",
+      "url": "https://en.wikipedia.org/wiki/MicroG"
+     },
+     {
+      "text": "rendering engine",
+      "title": "Browser engine",
+      "url": "https://en.wikipedia.org/wiki/Browser_engine"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "F-Droid, an app store for free and open-source Android software, now lists a build of Chromium. Chromium is the open-source web browser that Google Chrome is built from. Google and the Chromium project do not make, endorse or support this version.",
+     "F-Droid says it changes only what is needed to build the browser from free software. It replaces Google Play services with microG, a free substitute, and removes some other Google components. Features that need Google's services may be missing or work only partly. The build also skips the first-run screens, so usage and crash reports stay off.",
+     "The rendering engine, which turns web code into visible pages, is unchanged. Like standard Chromium, the browser connects to Google services by default and uses Google for searches. Users can change the search engine in the settings.",
+     "New stable versions are built automatically, usually a day or two after Google's releases. The listed version requires Android 10 or newer, and its download is 353 MiB."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798703352,
+   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+  },
+  "51129845": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "sunmodza",
+   "comments": 34,
+   "discussion": {
+    "additions": [
+     "The author says picgrep caches results by file content, so adding a folder only processes new images and renaming files does not trigger new work.",
+     "The author says counting works per image, so a burst of five similar photos gives five matches. Burst shots are not grouped yet.",
+     "A commenter who says they have tried the tool reports it worked reasonably well on their image folders."
+    ],
+    "comment_count": 34,
+    "comments_read": 32,
+    "disagreement": "One commenter asks the Hacker News moderators whether the post's popularity is artificial, and says most comments look like bot output. Another doubts the tool can handle very large photo libraries without a vector index, a type of search database built for fast lookup.",
+    "links": [
+     {
+      "label": "ripgrep-all, a search tool that reads many file formats",
+      "url": "https://github.com/phiresky/ripgrep-all"
+     },
+     {
+      "label": "picgrep documentation and benchmarks",
+      "url": "https://sunmodza.github.io/picgrep/"
+     }
+    ],
+    "main_view": "Most commenters like the idea of searching images with plain-language style queries, and several say they would try it on their own photos. Many compare it with ripgrep-all, which searches inside other file types, and with rclip, a CLIP-based image search tool.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51129845",
+   "id": 51129845,
+   "image": "https://opengraph.githubassets.com/1/sunmodza/picgrep",
+   "score": 159,
+   "summary": {
+    "article_type": "release",
+    "headline": "Picgrep tool searches photo folders on a user's own computer",
+    "links": [
+     {
+      "text": "optical character recognition",
+      "title": "Optical character recognition",
+      "url": "https://en.wikipedia.org/wiki/Optical_character_recognition"
+     },
+     {
+      "text": "CLIP",
+      "title": "Contrastive language–image pre-training",
+      "url": "https://en.wikipedia.org/wiki/Contrastive_language%E2%80%93image_pre-training"
+     },
+     {
+      "text": "AI agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Picgrep, a free tool shown on Hacker News, searches image folders by their contents without sending pictures elsewhere. Users type commands to find, for example, two cats on a sofa with no dog.",
+     "The tool can count objects, check where they sit, filter out blurry shots and find near-duplicate photos. It also uses optical character recognition, which reads text inside images, to search screenshots or invoices. For open-ended descriptions, it uses CLIP, an AI model that matches pictures with words.",
+     "Its developers also aim it at AI agents, programs that carry out tasks such as coding with limited supervision. In their own test of 45 trials, agents using picgrep opened 50 images, against 390 without it. Their accuracy score rose from 0.787 to 0.953 out of 1, and fees for using the AI models fell from $0.154 to $0.087.",
+     "Picgrep runs on macOS, Linux and Windows. Its code carries the open-source MIT License, but some optional AI models bar commercial use or have other license conditions."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798703734,
+   "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/sunmodza/picgrep"
+  },
+  "51130170": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "jacquesm",
+   "comments": 405,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked at Sift says the firm's tools usually flag suspicious logins or purchases, and that DoorDash once used it. The commenter says Sift may have been used the same way for Anthropic.",
+     "A commenter says the Sift script was found in a cache folder under the Claude application support directory. Removing that folder clears the file, but it does not undo data already sent.",
+     "A commenter says they tested Claude Team in a web browser and could not reproduce the title leak. They say the firm still received the account ID before any text was typed."
+    ],
+    "comment_count": 405,
+    "comments_read": 162,
+    "disagreement": "A few commenters say the practice is legal under fraud-prevention exceptions in privacy laws, and that many AI tools already collect large amounts of user data. One commenter argues that a fraud tool may have a real security purpose, and that Anthropic's privacy policy covers this kind of sharing.",
+    "links": [
+     {
+      "label": "Anthropic list of subprocessors, which names Sift",
+      "url": "https://trust.anthropic.com/subprocessors"
+     },
+     {
+      "label": "Research paper finding that many chatbot sites leak chat titles to trackers",
+      "url": "https://arxiv.org/abs/2610.37467"
+     },
+     {
+      "label": "Anthropic privacy policy",
+      "url": "https://www.anthropic.com/legal/privacy"
+     }
+    ],
+    "main_view": "Most commenters say Anthropic's Claude apps sent chat titles, including personal health queries, to a third-party fraud firm called Sift, and they call this unacceptable. Many say the company hid the transfer behind a disguised subdomain, which made it look deliberate.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51130170",
+   "id": 51130170,
+   "image": "https://opengraph.githubassets.com/1/DavidBellamy/claude-sift-beacon-evidence",
+   "score": 1178,
+   "summary": {
+    "article_type": "other",
+    "headline": "GitHub post says Claude Desktop sent chat titles to Sift",
+    "links": [
+     {
+      "text": "cache",
+      "title": "Cache (computing)",
+      "url": "https://en.wikipedia.org/wiki/Cache_(computing)"
+     },
+     {
+      "text": "device fingerprinting",
+      "title": "Device fingerprint",
+      "url": "https://en.wikipedia.org/wiki/Device_fingerprint"
+     },
+     {
+      "text": "CNAME cloaking",
+      "title": "CNAME record",
+      "url": "https://en.wikipedia.org/wiki/CNAME_record"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Anthropic's Claude Desktop app for macOS sent private chat titles to Sift Science, a fraud detection company, according to a GitHub post. The author published two files taken from the app's cache, a local store of downloaded data.",
+     "One file records a September 11, 2026 transmission containing the title \"B12 and pins and needles relief\". According to the author, it also carried the chat's web address, account identifiers and about 75 details for device fingerprinting, which recognizes a computer by its traits. The author says message text was not included.",
+     "The post says the data went to s-cdn.anthropic.com, an Anthropic web address that actually led to Sift-linked infrastructure. The author calls this CNAME cloaking, which disguises an outside company's server as a website's own.",
+     "Anthropic publicly lists Sift as an outside data processor for \"Fraud and abuse detection,\" the author notes. The post includes instructions for Mac users to check their own cache."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798707046,
+   "title": "Claude Sift Beacon Evidence",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+  },
+  "51130541": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "charlieekelly",
+   "comments": 73,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested ARTEX, Shannon, Strix and Anthropic's Mythos model on two apps found Mythos caught the most flaws. They say it was easier to run and cheaper on a subscription.",
+     "A commenter who says they work on enterprise defense reports that attackers often use stolen AI service keys. They say the models used vary, including DeepSeek and Chinese open models.",
+     "A commenter says ARTEX mostly relies on existing, known exploits rather than inventing new ones."
+    ],
+    "comment_count": 73,
+    "comments_read": 43,
+    "disagreement": "One commenter argues that naming ARTEX in reports is unproven, since attackers can fake tool signatures, and that the attention is a marketing campaign. Others counter that several security agencies have reported it in real incidents.",
+    "links": [
+     {
+      "label": "Anthropic page on its cyber verification program for security researchers",
+      "url": "https://www.anthropic.com/news/cyber-verification-program"
+     },
+     {
+      "label": "ARTEX source code repository on GitHub",
+      "url": "https://github.com/BaaRai/ARTEX"
+     },
+     {
+      "label": "Team Cymru report on criminals routing frontier AI models through gateway services",
+      "url": "https://www.team-cymru.com/post/llm-gateway-frontier-model-abuse"
+     }
+    ],
+    "main_view": "Most commenters agree that AI-driven attack tools such as ARTEX find real weaknesses, and that defenders should run the same tools against their own systems first. Several say the tools mostly find known or minor flaws rather than new ones.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51130541",
+   "id": 51130541,
+   "image": "https://stopartex.com/ttps/opengraph-image.jpg?opengraph-image.2ltlh3ws9n0sb.jpg",
+   "score": 135,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Online guide shows how to spot and stop ARTEX hacking attacks",
+    "links": [
+     {
+      "text": "logs",
+      "title": "Logging (computing)",
+      "url": "https://en.wikipedia.org/wiki/Logging_(computing)"
+     },
+     {
+      "text": "SQL injection",
+      "title": "SQL injection",
+      "url": "https://en.wikipedia.org/wiki/SQL_injection"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A guide on the website stopartex.com lists how attacks using ARTEX, an AI-driven hacking tool, can be detected and blocked. Operators connect a copy of ARTEX to an AI model, and it runs ordinary hacking tools, so most techniques are familiar.",
+     "The guide advises defenders to search their logs, the records computers keep of activity, for telltale habits. These include bursts of requests followed by long pauses, and names starting with \"artex\" or \"artx\". The guide cautions that other AI tools share some habits, so a match does not prove ARTEX was responsible. The tool can also be told to drop its recognisable traces.",
+     "Reported methods include using stolen passwords, exploiting website flaws and collecting secret access keys. One is SQL injection, which slips database commands into a website through its inputs. In one case, at Bitrise, ARTEX tried about 40 stolen cloud account keys in seven minutes, and most were refused.",
+     "The guide also lists software flaws ARTEX has used or tried, with fixes. They include products from Microsoft, Fortinet, Cisco and Palo Alto Networks."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798710124,
+   "title": "ARTEX attacks and how to stop them",
+   "topics": [
+    "security",
+    "ai"
+   ],
+   "url": "https://stopartex.com/ttps"
+  },
+  "51130763": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "pranshuchittora",
+   "comments": 179,
+   "discussion": {
+    "additions": [
+     "A commenter who says they were a systems administrator at Y2K recalls that the feared computer date failure passed without major trouble.",
+     "A commenter who says they used an AI tool to rank nearby hospitals says the top choice had a department that specialized in the cancer his wife was later diagnosed with. The tool's ranking proved useful in that case."
+    ],
+    "comment_count": 179,
+    "comments_read": 155,
+    "disagreement": "One commenter argues that 2026 was not the craziest year, pointing to 2020 and the pandemic as a bigger upheaval. Another says AI will bring a renaissance of creativity rather than harm.",
+    "links": [
+     {
+      "label": "Wikipedia page on super-primes, prime numbers at a certain position in the sequence",
+      "url": "https://en.wikipedia.org/wiki/Super-prime"
+     },
+     {
+      "label": "Site where a donor plans to give users daily money to give away in a game",
+      "url": "https://ggarena.atavius.org"
+     }
+    ],
+    "main_view": "Most commenters trade New Year wishes for health, peace and a better year. Many also express worry about AI, jobs and the state of software work.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 31 words (max 30): \"A commenter who says they used an AI tool to rank nearby hospitals says the top ...\". Split it."
+    ],
+    "unchecked": true
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51130763",
+   "id": 51130763,
+   "score": 497,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News post marks New Year with a prime number puzzle",
+    "links": [
+     {
+      "text": "SymPy",
+      "title": "SymPy",
+      "url": "https://en.wikipedia.org/wiki/SymPy"
+     },
+     {
+      "text": "Python",
+      "title": "Python (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+     },
+     {
+      "text": "prime number",
+      "title": "Prime number",
+      "url": "https://en.wikipedia.org/wiki/Prime_number"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A Hacker News post titled \"Happy New Year\" delivers its greeting through two lines of code that point to the number 2027.",
+     "The code is written for SymPy, a free tool for doing mathematics in the Python programming language. It asks for the first prime number larger than 2017. A prime number is a whole number above 1 divisible only by 1 and itself.",
+     "The answer is 2027, the year that begins after December 31, 2026. The number 2017 is also prime, and no other primes fall between the two. The post contains no other message besides the code."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798711884,
+   "title": "Tell HN: Happy New Year",
+   "topics": [
+    "culture"
+   ]
+  },
+  "51131787": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "mfrw",
+   "comments": 32,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a performance-focused open source project reports about 100 community pull requests a day. AI agents run a largely closed loop of speed tests and code changes.",
+     "The same commenter says the work needs rules for agents to negotiate on stale or poor requests.",
+     "One commenter says that asking for hardware counter data, such as cache misses and branch mispredictions, gave more useful feedback than a plain profile."
+    ],
+    "comment_count": 32,
+    "comments_read": 27,
+    "disagreement": "One commenter says LLMs are useless for performance work because speed depends on system design, and that generic prompts produce poor code. Another replies that the article's author uses a human-in-the-loop method and that AI has made finding and fixing slow code much easier.",
+    "links": [
+     {
+      "label": "Microscope, a profiling and observability tool a commenter built",
+      "url": "https://github.com/microscope-dev/microscope"
+     }
+    ],
+    "main_view": "Most commenters say that specific, data-driven prompts work better than vague requests to optimize code. Several say AI agents do real performance work when given profiler output, hardware counter data, or clear targets.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51131787",
+   "id": 51131787,
+   "score": 187,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Brendan Gregg says AI prompts now drive performance engineering work",
+    "links": [
+     {
+      "text": "agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "CPU profile",
+      "title": "Profiling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Profiling_(computer_programming)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, performance engineer Brendan Gregg argues that his field, making software run faster, has entered an era of AI. It centres on prompts, skills and agents, which are AI programs that carry out tasks. He calls it the third era he has seen, after ones built on mathematics and on software tools.",
+     "One prompt he uses at work asks AI to find 10 possible speed-ups using a CPU profile, a record of where processor time goes. After a person picks from the list, AI can write and test the fixes. Gregg says staff can fix dozens of performance bugs this way every week, while analysis and fixing previously took him perhaps a week per problem.",
+     "He says he is working harder than ever because developers, also moving faster, ship more code. His colleagues built a system that runs nonstop, finds new slowdowns and proposes fixes, though a human must still approve them. Gregg also says AI analysis tools need grading to measure whether they are accurate and thorough."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798719339,
+   "title": "Performance Prompts",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+  },
+  "51132170": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "speckx",
+   "comments": 27,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow the subject notes that the advice covers the P-256 curve but leaves RSA key size guidance unchanged. P-256 is a widely used elliptic curve method for scrambling data.",
+     "A commenter says that Ed448, a larger elliptic curve option, is fine where software supports it. That commenter also says OpenSSH, a common secure login tool, does not support it.",
+     "A commenter says that older computers that cannot be upgraded have other options. Those options include 4096-bit RSA or Diffie-Hellman key exchange. The commenter describes them as stronger than P-384 against quantum attacks."
+    ],
+    "comment_count": 27,
+    "comments_read": 14,
+    "disagreement": "One commenter argues that the lack of detail may be strategic, since companies selling security products gain from urgent alarms. Another says the six-year timeline suggests the risk is not severe. A third says that if quantum computers can break P-256, larger curves or RSA would not help much anyway.",
+    "links": [
+     {
+      "label": "Verge podcast with Signal president Meredith Whittaker on AI and cybersecurity",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+     }
+    ],
+    "main_view": "Most commenters say the warning is hard to act on because it does not say how serious the risk is. Several argue that a vague warning leaves teams unable to set priorities or budgets.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51132170",
+   "id": 51132170,
+   "score": 60,
+   "summary": {
+    "article_type": "news",
+    "headline": "Major browsers to reject P-256 certificate authorities from March 2027",
+    "links": [
+     {
+      "text": "Certificates",
+      "title": "Public key certificate",
+      "url": "https://en.wikipedia.org/wiki/Public_key_certificate"
+     },
+     {
+      "text": "certificate authority",
+      "title": "Certificate authority",
+      "url": "https://en.wikipedia.org/wiki/Certificate_authority"
+     },
+     {
+      "text": "elliptic-curve cryptography",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "National Institute of Standards and Technology",
+      "title": "National Institute of Standards and Technology",
+      "url": "https://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology"
+     },
+     {
+      "text": "RSA",
+      "title": "RSA cryptosystem",
+      "url": "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Chrome, Edge, Firefox and Apple will reject some website certificates from March 15, 2027, according to Feisty Duck's security newsletter. Certificates are digital files that prove a website's identity. The affected ones depend on a certificate authority, an organisation that vouches for sites, using a P-256 key. P-256 is a widely used form of elliptic-curve cryptography, a method for securing data.",
+     "The move follows a December 5 statement by AI companies Anthropic and OpenAI. They said their unreleased models had found weaknesses in the mathematics behind some internet cryptography. They saw no immediate threat to the public.",
+     "The US National Institute of Standards and Technology (NIST), which sets technical standards, has also set new dates. Elliptic curves under 384 bits are to be banned after 2027. RSA, another common encryption method, and the stronger P-384 curve face a planned ban after 2032.",
+     "The US government has not disclosed how the attacks work or what they cost. Newsletter author Ivan Ristić says this makes it hard for organisations to set priorities and budgets."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798721979,
+   "title": "Goodbye EC-256",
+   "topics": [
+    "security"
+   ],
+   "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256"
+  },
+  "51132740": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "ghuntley",
+   "comments": 72,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a small obscure language reports that another commenter's test found it in the list. Another says a language they know is also in the output.",
+     "A commenter says Anthropic's Claude model finished a WebAssembly experiment for an esoteric language and wrote a working prime sieve in it.",
+     "A commenter notes that the earlier record, Yusuke Endoh's quine relay with 128 languages, was chosen for artistic reasons, not as a record attempt."
+    ],
+    "comment_count": 72,
+    "comments_read": 39,
+    "disagreement": "Several commenters say the claim that LLMs can program in every existing language is too bold. They point to poorly documented languages and weak test tools as places where models would likely fail.",
+    "links": [
+     {
+      "label": "Live demo to search the languages in the output",
+      "url": "https://labs.ghuntley.com/art/quine/"
+     },
+     {
+      "label": "Endoh's quine clique of 50 languages",
+      "url": "https://github.com/mame/quine-clique/"
+     },
+     {
+      "label": "Starting program of the relay, written in Blood",
+      "url": "https://raw.githubusercontent.com/ghuntley/blood-ouroboros/refs/heads/main/relay/full.blood"
+     }
+    ],
+    "main_view": "Most commenters see the project as a clever stunt that shows LLMs can write code in many obscure languages, but they doubt it proves much beyond that. Several say a quine, a program that prints its own source, is a puzzle whose value lies in human skill, which an AI does not share.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51132740",
+   "id": 51132740,
+   "image": "https://storage.ghost.io/c/06/e5/06e5d12b-0328-469d-a0d0-3a0f0ba34c46/content/images/2026/12/og-preview.png",
+   "score": 107,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer says AI agents built program loop spanning 9,502 languages",
+    "links": [
+     {
+      "text": "quine relay",
+      "title": "Quine (computing)",
+      "url": "https://en.wikipedia.org/wiki/Quine_(computing)"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, the developer behind ghuntley.com announced Blood Ouroboros, a quine relay that chains 9,502 programming languages. A quine relay is a loop of programs, each writing the next until the original reappears.",
+     "The author says the previous world record, set by Yusuke Endoh, linked 128 languages. The new chain starts from a single 13.29 MiB file written in a language called Blood. It runs offline using WebAssembly, a format for running code in browsers and other isolated environments.",
+     "According to the author, a swarm of AI agents running large language models, the technology behind chatbots, wrote and debugged the code. The author argues this shows such models can now program in every existing language. The key, the post says, is letting agents test their work repeatedly until the output matches exactly.",
+     "The source code is available on GitHub, and a website offers an interactive visual display of the loop."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798725313,
+   "title": "9,502 programming languages in one self-reproducing loop",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://ghuntley.com/quine/"
+  },
+  "51132881": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "nwcs",
+   "comments": 89,
+   "discussion": {
+    "additions": [
+     "Commenters say the article tested a 2-bit compressed version of an older model on a 24 GB Mac. They say a 4-bit version of a newer model fits on 36 GB and performs much better.",
+     "A commenter who says they run a Mac mini with 64 GB of memory reports about 70 tokens per second and says the setup handles most of their tasks. Another commenter says prefill, the step where a model reads the prompt, runs about 750 tokens per second on their machine."
+    ],
+    "comment_count": 89,
+    "comments_read": 66,
+    "disagreement": "Several commenters say 2-bit and 4-bit local models still fall short on hard coding, architecture and documentation work. One says Opus is the only model they trust to run without close supervision, and that local models are not there yet.",
+    "links": [
+     {
+      "label": "Speed benchmarks for local models on Apple hardware, cited by a commenter",
+      "url": "https://omlx.ai/benchmarks/performance"
+     },
+     {
+      "label": "Marketing site built by a local model, shared as an example of a small task",
+      "url": "https://claude-glimmer.netlify.app/"
+     },
+     {
+      "label": "Inferrax interface project, shared by a commenter",
+      "url": "https://github.com/fellowgeek/inferrax-ui"
+     }
+    ],
+    "main_view": "Most commenters say the article's model choice is outdated, pointing to Qwen 4 and Glimmer 1.5 as newer options. Many also say that speed in tokens per second says little about whether the output is good enough.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51132881",
+   "id": 51132881,
+   "image": "https://wwws.nightwatchcybersecurity.com/wp-content/uploads/2026/12/splash-models.png",
+   "score": 139,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Consultancy says AI coding models now run adequately on consumer Macs",
+    "links": [
+     {
+      "text": "Qwen",
+      "title": "Qwen",
+      "url": "https://en.wikipedia.org/wiki/Qwen"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Ordinary Mac computers can now run an AI model well enough to help with programming, according to a blog post by Nightwatch Cybersecurity. The technology consultancy says this can supplement, but not replace, paid subscriptions to leading AI companies.",
+     "The team used Splash, a free program for running AI models on your own computer. They paired it with Qwen 3.6, a family of AI models, and Pi, a minimal coding assistant tool.",
+     "A Mac Mini with 24 GB of memory produced 70 to 80 tokens, or chunks of text, per second. A 16 GB MacBook Air managed 25 and felt a little sluggish, but remained usable.",
+     "The setup suits smaller tasks such as writing individual functions and simple code cleanup, the authors say. They say it offers roughly what the most advanced AI models could do six to nine months earlier."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798725876,
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "topics": [
+    "ai",
+    "hardware"
+   ],
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+  },
+  "51133483": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "cainxinth",
+   "comments": 125,
+   "discussion": {
+    "additions": [
+     "A commenter notes that a 2008-era US government program, the Policy Analysis Market, was designed to forecast terrorism and was dropped after political criticism.",
+     "A commenter says the law was signed on the same day the US attacked Cuba, and that it had passed Congress weeks earlier.",
+     "Another commenter says the existing federal rule already barred contracts on war and terrorism, but left the regulator room to decide case by case. The new law removes that choice."
+    ],
+    "comment_count": 125,
+    "comments_read": 60,
+    "disagreement": "Several commenters argue prediction markets can be accurate forecasting tools and that banning death and war contracts removes useful information. One commenter who says they used such a market for a family decision says they were better than news reports. Others reply that the accuracy claims are unproven.",
+    "links": [
+     {
+      "label": "Federal rule 17 CFR 40.11 barring contracts on war and terrorism",
+      "url": "https://www.law.cornell.edu/cfr/text/17/40.11"
+     },
+     {
+      "label": "Reuters report on proposed CFTC rules for prediction markets",
+      "url": "https://www.reuters.com/world/cftc-proposes-new-rules-govern-prediction-markets-wsj-reports-2026-06-10/"
+     },
+     {
+      "label": "Research paper on prediction markets outperforming polls",
+      "url": "https://arxiv.org/html/2507.08921"
+     }
+    ],
+    "main_view": "Most commenters see the new law as a sensible step, but many say it does not go far enough. They point out that the ban leaves out stock trading and bets on things like oil prices and defense contracts.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51133483",
+   "id": 51133483,
+   "image": "https://s.yimg.com/lo/mysterio/api/bfd38e98dc7c4839809e6a16a05466f63c15b1ac3781b0cf7d6cd0828bd01c78/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7709ec38-9520-46f7-be34-b50966414573",
+   "score": 177,
+   "summary": {
+    "article_type": "news",
+    "headline": "Trump signs law banning prediction market bets on war and death",
+    "links": [
+     {
+      "text": "prediction markets",
+      "title": "Prediction market",
+      "url": "https://en.wikipedia.org/wiki/Prediction_market"
+     },
+     {
+      "text": "Commodity Futures Trading Commission",
+      "title": "United States Commodity Futures Trading Commission",
+      "url": "https://en.wikipedia.org/wiki/United_States_Commodity_Futures_Trading_Commission"
+     },
+     {
+      "text": "Polymarket",
+      "title": "Polymarket",
+      "url": "https://en.wikipedia.org/wiki/Polymarket"
+     },
+     {
+      "text": "wire fraud",
+      "title": "Mail and wire fraud",
+      "url": "https://en.wikipedia.org/wiki/Mail_and_wire_fraud"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "President Donald Trump has signed a law restricting prediction markets, platforms where people bet on whether future events will happen. It bars them from offering contracts on war, terrorism, assassinations or US military operations. It also covers bets likely to be decided mainly by a person's death.",
+     "The DEATH BETS Act applies to platforms registered with the Commodity Futures Trading Commission, a US financial regulator. It passed the Senate in November and the House unanimously on December 21.",
+     "The signing came days after the US attacked Cuba. The BetInt newsletter reported that more than 60 new accounts on Polymarket, a prediction market, had bet on the strike hours beforehand. Some have noted the law likely would not have stopped those bets, because Polymarket's international business falls outside the regulator's rules.",
+     "The law's passage also followed the wire fraud conviction of former soldier Gannon Ken Van Dyke. He had been accused of using inside information to win more than $400,000 betting on Polymarket before the US operation to capture Venezuela's president, Nicolás Maduro."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798728493,
+   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "topics": [
+    "policy",
+    "business"
+   ],
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
+  },
+  "51133521": {
+   "article_status": "unavailable",
+   "best_rank": 17,
+   "by": "knz42",
+   "comments": 40,
+   "discussion": {
+    "additions": [
+     "A commenter who says they use an air quality sensor to run a home air purifier says the setup costs less than store products and keeps data on site.",
+     "A commenter who says they charge an electric car from a relay and a calendar schedule says this keeps the battery at a low level most days. They say that is kinder to the battery."
+    ],
+    "comment_count": 40,
+    "comments_read": 37,
+    "disagreement": "Several commenters say AI-written setup is a poor substitute for doing the work yourself, and that it leaves builders less skilled. One commenter calls the site's heavy AI-style writing off-putting.",
+    "links": [
+     {
+      "label": "Home Assistant project website",
+      "url": "https://www.home-assistant.io/"
+     },
+     {
+      "label": "Project for reviving old Harmony infrared remotes",
+      "url": "https://github.com/schlambos/harmony-hub-control"
+     },
+     {
+      "label": "Air quality sensor sold by Apollo Automation",
+      "url": "https://apolloautomation.com/products/air-1"
+     }
+    ],
+    "main_view": "Most commenters share home-built projects that run Home Assistant, a free program that controls smart devices on a home network without sending data to the cloud. Many describe using AI chat tools to write the setup code, and several say this made the work much easier.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51133521",
+   "id": 51133521,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 81,
+   "time": 1798728674,
+   "title": "Home Assistant, beyond the light switch",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://dr-knz.net/ha/"
+  },
+  "51133629": {
+   "article_status": "unavailable",
+   "best_rank": 5,
+   "by": "ndr",
+   "comments": 50,
+   "discussion": {
+    "additions": [
+     "A commenter who says they moved from i3 to Hyprland to Niri says the config file is simple and keyboard, mouse and monitor settings sit in one place.",
+     "A commenter says Niri's documentation states that opening a new window never resizes existing windows, which addresses a common complaint in other tools.",
+     "A commenter who says they use both macOS and Niri says Niri's layout is a two-dimensional grid rather than a row of desktops like macOS Spaces."
+    ],
+    "comment_count": 50,
+    "comments_read": 46,
+    "disagreement": "Several commenters say Niri lacks features they need, such as HDR (high dynamic range display support), and they prefer rivals like Umbriel or Mango. One commenter says floating pop-up windows do not stay attached to their parent window.",
+    "links": [
+     {
+      "label": "Mango, a related scrolling and tiling window manager",
+      "url": "https://github.com/mangowm/mango"
+     },
+     {
+      "label": "Scroll, another scrolling window manager",
+      "url": "https://github.com/dawsers/scroll"
+     },
+     {
+      "label": "List of Linux distributions that include Niri",
+      "url": "https://github.com/niri-wm/awesome-niri#distro-integration"
+     }
+    ],
+    "main_view": "Most commenters praise Niri, a scrolling tiling window manager, for working well out of the box with little setup. Many say they have used it for a year or more and have no plans to switch.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51133629",
+   "id": 51133629,
+   "score": 107,
+   "summary": {
+    "article_type": "release",
+    "headline": "Niri 26.12 adds remote access and ultra-wide monitor improvements",
+    "links": [
+     {
+      "text": "Wayland",
+      "title": "Wayland (protocol)",
+      "url": "https://en.wikipedia.org/wiki/Wayland_(protocol)"
+     },
+     {
+      "text": "compositor",
+      "title": "Compositing manager",
+      "url": "https://en.wikipedia.org/wiki/Compositing_manager"
+     },
+     {
+      "text": "scrollable-tiling",
+      "title": "Tiling window manager",
+      "url": "https://en.wikipedia.org/wiki/Tiling_window_manager"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Version 26.12 of niri, software that arranges and displays windows on screen, has been released, LWN.net reported on December 31.",
+     "Niri is a Wayland compositor, meaning it draws the desktop using Wayland, a Linux display system. It is also \"scrollable-tiling\": it places windows side by side in a strip that users scroll through.",
+     "According to LWN, the changes include new features for creating keyboard shortcuts and the addition of remote access features. The release also brings enhancements for ultra-wide monitors, among many other improvements."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1798729122,
+   "title": "Niri 26.12 Released",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://lwn.net/Articles/1117144/"
+  },
+  "51133672": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "ff00rr",
+   "comments": 297,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested it reports that only folders tracked by git were sent. Untracked files and folders outside git were not sent in their tests.",
+     "Another commenter notes that the Codex command-line tool does not show this behavior, and that enterprise accounts with zero data retention terms appear unaffected."
+    ],
+    "comment_count": 297,
+    "comments_read": 110,
+    "disagreement": "Several commenters argue that a coding tool must send code to its maker to work, so the upload is no surprise. They say the real issue is only the analytics label and the missing opt-out, not the upload itself.",
+    "links": [
+     {
+      "label": "Codex GitHub issue thread shared by a commenter",
+      "url": "https://github.com/openai/codex/issues/41711"
+     },
+     {
+      "label": "Modified Codex version with telemetry switches turned off, shared by a commenter",
+      "url": "https://github.com/Kazik24/codex_local"
+     }
+    ],
+    "main_view": "Most commenters say the report is serious. They say ChatGPT Desktop uploaded code from git-tracked folders even when the user had turned off training and analytics. Many doubt it was an accident and say the company should be held to account.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51133672",
+   "id": 51133672,
+   "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+   "score": 756,
+   "summary": {
+    "article_type": "other",
+    "headline": "ChatGPT desktop app uploads local code despite opt-outs, report says",
+    "links": [
+     {
+      "text": "Git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     },
+     {
+      "text": "command line",
+      "title": "Command-line interface",
+      "url": "https://en.wikipedia.org/wiki/Command-line_interface"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "ChatGPT's desktop app sends users' unsaved-to-history code to OpenAI even with model training and analytics turned off, according to a report on mooth.ai. Analytics means usage data collected about a product.",
+     "The authors say any chat inside a Git repository, a project folder whose changes are tracked, can trigger an upload. It includes changes not yet committed, or formally recorded, and new files not marked to be ignored. In a test, typing only \"hi\" sent three files containing code and fake passwords and keys, which OpenAI's server accepted.",
+     "Each upload can hold up to 1 MiB, about a million bytes, of readable text. The report says Free, Plus, Pro and some Team accounts are affected. Enterprise accounts with Zero Data Retention, a no-storage arrangement, are not.",
+     "The authors tested version 26.1218.102019 on Apple's macOS. They could not determine how long OpenAI keeps the data or whether it is used for training. For sensitive projects, they advise using Codex, OpenAI's coding tool, from the command line instead."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798729285,
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  },
+  "51135159": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "SJMG",
+   "comments": 5,
+   "hn_url": "https://news.ycombinator.com/item?id=51135159",
+   "id": 51135159,
+   "score": 57,
+   "summary": {
+    "article_type": "release",
+    "headline": "Nimony releases version 6.0.0, its first stable version",
+    "links": [
+     {
+      "text": "Nim",
+      "title": "Nim (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Nim_(programming_language)"
+     },
+     {
+      "text": "embedded systems",
+      "title": "Embedded system",
+      "url": "https://en.wikipedia.org/wiki/Embedded_system"
+     },
+     {
+      "text": "compiler",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Fuzzers",
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The developers of Nimony, a programming language they call the final evolution of Nim, released version 6.0.0, its first stable version. Nim is an earlier programming language. According to the announcement of December 29, code that works with 6.0.0 will keep working with later version 6 releases. New releases are due about every three months.",
+     "The developers say Nimony suits any task, but they focus on games and on embedded systems, the computers built into devices, with strict timing demands. Its compiler, which turns written code into instructions a machine can run, can check certain errors before a program runs. In one game brought over to Nimony, this cut processor time in bot matches by 13%, they say.",
+     "The team says it fixed more than 600 bugs in the month after version 0.6.4, making heavy use of AI. Humans review every line of code, it says. In about seven weeks, large language models, the AI behind chatbots, reported more than 1,500 bugs. Fuzzers, tools that test software with automatically generated input, reported 128."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798735185,
+   "title": "Nimony 6.0.0 – The final evolution of Nim",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://nimony.org/version_6_0_0.html"
+  },
+  "51135759": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "ajbt200128",
+   "comments": 49,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run an agent tool of their own choice reports that OpenAI lets them use its subscription with outside tools. They say Anthropic, which makes Claude, has banned accounts for using other tools.",
+     "A commenter says Codex CLI, an open-source coding tool from OpenAI, still sends an installation ID with analytics turned off. The commenter asks whether anyone removes that before building the tool.",
+     "A commenter says the five-hour usage limit on Claude may relate to how the provider caches conversation data. They say they learned this from an AI and may be wrong."
+    ],
+    "comment_count": 49,
+    "comments_read": 35,
+    "disagreement": "One commenter argues that the tracking is a normal cost of doing business and that people will keep using these products anyway, so refusing them is not a realistic answer. Another says Google is the safest lab so far, despite its own history of tracking users.",
+    "links": [
+     {
+      "label": "Anthropic privacy policy, cited by a commenter as proof the company is open about data use",
+      "url": "https://www.anthropic.com/legal/privacy"
+     }
+    ],
+    "main_view": "Most commenters say the tracking is hard to avoid while using closed AI products, so the practical fixes are local models, open-source tools, or other providers. Several argue that laws and bigger fines are also needed.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51135759",
+   "id": 51135759,
+   "score": 116,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Software engineer says AI coding tools track users despite opt-outs",
+    "links": [
+     {
+      "text": "Git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     },
+     {
+      "text": "Cursor",
+      "title": "Cursor (company)",
+      "url": "https://en.wikipedia.org/wiki/Cursor_(company)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay on awfulaitools.com, a software engineer argues that AI companies keep tracking users who opt out of analytics. In tests, OpenAI's Codex CLI and Anthropic's Claude Code, both AI coding assistants, still attached lasting ID codes to prompts.",
+     "With analytics off, Codex also sent details from Git, a tool that tracks code changes. These included the online address of the project's code. Google's Antigravity, a program for writing code, kept a machine ID on records marked as stripped of user data.",
+     "The author also reports that Cursor, an AI code editor, can collect names of running programs and their memory use. Some other tools fared better. Turning off usage statistics in Google's Gemini CLI removed its installation ID from requests in the tests.",
+     "An AI system performed the analysis, and the author says they reviewed it. Most tests used made-up data and stand-in servers, so they cannot show what companies do with the information."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798737725,
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://awfulaitools.com/blog"
+  },
+  "51136215": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "thatxliner",
+   "comments": 4,
+   "hn_url": "https://news.ycombinator.com/item?id=51136215",
+   "id": 51136215,
+   "image": "https://www.gstatic.com/marketing-cms/assets/images/08/57/ab2909294df79d0a6582dc2d0276/intelligent-eyewear.webp=n-w1440-h700-fcrop64=1,00000000ffffffff-rw",
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 4,
+   "time": 1798739541,
+   "title": "Google Glasses",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://glasses.google/"
   }
  }
 }

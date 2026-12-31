@@ -1,27 +1,27 @@
 {
  "front_page": [
-  51128612,
+  51133672,
+  51135759,
+  51130170,
+  51135159,
+  51133629,
+  51132881,
+  51103500,
+  51131787,
+  51130763,
+  51132740,
+  51133483,
+  51129807,
+  51136215,
+  51119028,
+  51132170,
+  51104900,
+  51133521,
   51125724,
-  51128534,
-  51120999,
-  51127216,
-  51120890,
-  51120884,
-  51127182,
-  51121362,
-  51120843,
-  51125212,
-  51116563,
-  51125610,
-  51122603,
-  51123718,
-  51104151,
-  51081645,
-  51076195,
-  51095175,
-  51091612
+  51129845,
+  51130541
  ],
- "last_update": 1798697285.966239,
+ "last_update": 1798740435.1159506,
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
@@ -43,466 +43,9 @@
   "2026-12-28": 1.209744,
   "2026-12-29": 0.980986,
   "2026-12-30": 1.182657,
-  "2026-12-31": 0.545721
+  "2026-12-31": 0.864518
  },
  "stories": {
-  "51024641": {
-   "article_status": "full",
-   "best_rank": 18,
-   "by": "phaser",
-   "comments": 0,
-   "embed_url": "https://bureau.tubatuba.net/",
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51024641",
-   "id": 51024641,
-   "image": "https://bureau.tubatuba.net/pictures/hero.png",
-   "last_seen": 1798452831.2375205,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 5,
-   "summary": {
-    "article_type": "release",
-    "headline": "Bureau lets developers build C++ game interfaces with React",
-    "links": [
-     {
-      "text": "C++",
-      "title": "C++",
-      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
-     },
-     {
-      "text": "React",
-      "title": "React (software)",
-      "url": "https://en.wikipedia.org/wiki/React_(software)"
-     },
-     {
-      "text": "renderer",
-      "title": "Rendering (computer graphics)",
-      "url": "https://en.wikipedia.org/wiki/Rendering_(computer_graphics)"
-     },
-     {
-      "text": "HTML or CSS",
-      "title": "HTML",
-      "url": "https://en.wikipedia.org/wiki/HTML"
-     },
-     {
-      "text": "JavaScript",
-      "title": "JavaScript",
-      "url": "https://en.wikipedia.org/wiki/JavaScript"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "Bureau, a new tool, lets developers of games written in C++, a widely used programming language, build interfaces with React. React is a popular library for building user interfaces, mostly on websites. According to Bureau's website, it needs no web browser and lets changes appear while the game is running.",
-     "The game's own renderer, the part that draws graphics, also draws the interface. Ready-made support covers the Metal, Vulkan, Direct3D and OpenGL graphics systems. The tool includes 104 components, such as windows, buttons and charts, that work with keyboard, mouse, touch and game controllers. Developers can change their look.",
-     "The website says Bureau is not a browser, so it does not support HTML or CSS, the standard web page languages. It also requires adding software that runs JavaScript, another programming language, to the game. The site says this is only worthwhile for interfaces that players will spend time using."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798040821,
-   "title": "Show HN: Bureau – Write your C++ game UI with React",
-   "topics": [
-    "programming"
-   ],
-   "url": "https://bureau.tubatuba.net/"
-  },
-  "51027024": {
-   "article_status": "full",
-   "best_rank": 8,
-   "by": "jethronethro",
-   "comments": 3,
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51027024",
-   "id": 51027024,
-   "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d69d9bf0437a800a950c15c967156823",
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 39,
-   "summary": {
-    "article_type": "news",
-    "headline": "Scientists find ancient African continental core can crack apart",
-    "links": [
-     {
-      "text": "craton",
-      "title": "Craton",
-      "url": "https://en.wikipedia.org/wiki/Craton"
-     },
-     {
-      "text": "electrical resistivity",
-      "title": "Electrical resistivity and conductivity",
-      "url": "https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity"
-     },
-     {
-      "text": "fault",
-      "title": "Fault (geology)",
-      "url": "https://en.wikipedia.org/wiki/Fault_(geology)"
-     },
-     {
-      "text": "Continental rifts",
-      "title": "Rift",
-      "url": "https://en.wikipedia.org/wiki/Rift"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "An ancient fault has reawakened inside the Kalahari craton, a 3.7-billion-year-old continental core, according to researchers. Their findings show that such cores, long considered too rigid to tear apart, sometimes have weak spots.",
-     "A magnitude 6.5 earthquake shook the craton in eastern Botswana in April 2017. Scientists from Columbia University and the Botswana International University of Science and Technology then gathered rock samples near the site. They also used electrical resistivity measurements, which track how strongly rock resists electric current, to image the ground below. They found that a fault, or fracture in the rock, last active 180 million years ago was moving again.",
-     "Continental rifts, where land pulls apart, usually follow weaker rock around the edges of cratons. Only a handful are known to have broken across one, including the rift that opened the Labrador Sea between Canada and Greenland.",
-     "The research was published in the journal Tectonics. Any breakup of the Kalahari craton would take many millions of years."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798051111,
-   "title": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
-   "topics": [
-    "science"
-   ],
-   "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
-  },
-  "51036649": {
-   "article_status": "unavailable",
-   "best_rank": 6,
-   "by": "droidjj",
-   "comments": 44,
-   "discussion": {
-    "additions": [
-     "A commenter points to a 2020s-era government report saying Japan recorded the shock wave from this same blast at seven monitoring stations, with arrival times published.",
-     "A commenter notes that the Vela incident, a 1979 suspected nuclear test flash picked up by a US satellite, is a related case worth reading about.",
-     "A commenter who says they once worked in journalism describes readers demanding coverage of stories the paper had already run."
-    ],
-    "comment_count": 44,
-    "comments_read": 40,
-    "disagreement": "One commenter argues that the flash was visible to the naked eye and asks why no NASA staff noticed it at the time. Others reply that 1968 image analysis was far slower and that nobody was searching the photos for this.",
-    "links": [
-     {
-      "label": "Wikipedia article on the Vela incident, a similar suspected nuclear flash",
-      "url": "https://en.wikipedia.org/wiki/Vela_incident"
-     },
-     {
-      "label": "NASA photo archive page for the Apollo 8 image",
-      "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=2650&mission=AS08&roll=16"
-     },
-     {
-      "label": "Wikipedia section on Hasselblad cameras used in the Apollo program",
-      "url": "https://en.wikipedia.org/wiki/Hasselblad#Apollo_program"
-     }
-    ],
-    "main_view": "Most commenters treat the story as a real find but doubt it was truly unknown. Several say the flash was likely already known to governments and only now made public.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 2,
-   "hn_url": "https://news.ycombinator.com/item?id=51036649",
-   "id": 51036649,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "no_summary_reason": "Article not accessible (paywall or access blocked)",
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 100,
-   "time": 1798115031,
-   "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-   "topics": [
-    "ai",
-    "science"
-   ],
-   "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
-  },
-  "51038736": {
-   "article_status": "full",
-   "best_rank": 9,
-   "by": "FabianCarbonara",
-   "comments": 9,
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51038736",
-   "id": 51038736,
-   "image": "https://fabian-kuebler.com/posts/polished-christmas-present/social-card.jpg",
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 26,
-   "summary": {
-    "article_type": "other",
-    "headline": "Blogger turns old Kindle into picture frame as Christmas gift",
-    "links": [
-     {
-      "text": "jailbroken",
-      "title": "Privilege escalation",
-      "url": "https://en.wikipedia.org/wiki/Privilege_escalation"
-     },
-     {
-      "text": "Telegram",
-      "title": "Telegram (software)",
-      "url": "https://en.wikipedia.org/wiki/Telegram_(software)"
-     },
-     {
-      "text": "Claude",
-      "title": "Claude (AI)",
-      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
-     },
-     {
-      "text": "OpenSCAD",
-      "title": "OpenSCAD",
-      "url": "https://en.wikipedia.org/wiki/OpenSCAD"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a blog post on fabian-kuebler.com, the author describes turning an old Kindle Paperwhite 2 into a picture frame for a close friend. The Christmas present shows Calvin and Hobbes comic strips, with a 3D-printed frame and its own gift box.",
-     "The Kindle is jailbroken, meaning altered to get around the maker's restrictions, and Amazon's interface is stopped at startup. Photos and messages from chosen chats on Telegram, a messaging app, appear over the comic until dismissed. If something breaks, the friend can switch on remote access so the author can fix it from home.",
-     "The author used Claude, an AI system made by Anthropic, to help design the frame. Claude wrote the design as a file for OpenSCAD, software that builds 3D models from written instructions. Claude Code, the company's programming tool, could also tap through the frame's screens and check the results.",
-     "The Kindle's battery is poor, so the frame stays plugged in for now. Amazon's tree picture still appears for a few seconds during startup. The author has published the code and 3D files on GitHub."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798125707,
-   "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-   "topics": [
-    "hardware",
-    "culture"
-   ],
-   "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/"
-  },
-  "51050531": {
-   "article_status": "full",
-   "best_rank": 19,
-   "by": "zdw",
-   "comments": 1,
-   "fetch_attempts": 2,
-   "hn_url": "https://news.ycombinator.com/item?id=51050531",
-   "id": 51050531,
-   "image": "https://theintercept.com/wp-content/uploads/2026/12/Picture2-e1797536313560.jpg?fit=1466%2C733&w=1200&h=800",
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "no_summary_reason": "No summary (The model declined to summarize this)",
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 9,
-   "time": 1798212872,
-   "title": "Got a New Phone? Here's How to Melt Your Old One with Thermite",
-   "topics": [
-    "hardware",
-    "security"
-   ],
-   "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/"
-  },
-  "51054311": {
-   "article_status": "full",
-   "best_rank": 18,
-   "by": "rickcarlino",
-   "comments": 37,
-   "discussion": {
-    "additions": [
-     "A commenter says the project's own comparison page lists differences from croc and magic-wormhole. The main stated advantage is faster sending.",
-     "A commenter says the short codes are a weakness, because the server that issues them could in principle alter the connection. Another replies that the transfer goes directly between machines and can add a passphrase.",
-     "Several commenters say the project's code history suggests much of it was written by an AI coding assistant, and one calls it slop."
-    ],
-    "comment_count": 37,
-    "comments_read": 29,
-    "disagreement": "One commenter says the tool's post-quantum encryption, which protects against future quantum computers, is a real difference from magic-wormhole. Another says direct transfers without a relay are useful when sending to a phone on another network.",
-    "links": [
-     {
-      "label": "LocalSend, a similar file-sharing app",
-      "url": "https://localsend.org/"
-     },
-     {
-      "label": "croc, an existing file transfer tool",
-      "url": "https://github.com/schollz/croc"
-     },
-     {
-      "label": "Project's comparison with other tools",
-      "url": "https://github.com/polius/fsend/blob/main/docs/comparison.md"
-     }
-    ],
-    "main_view": "Most commenters say the tool is not new, since many similar programs already exist, such as croc, magic-wormhole and LocalSend. Several question whether it adds enough to justify another one.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51054311",
-   "id": 51054311,
-   "image": "https://opengraph.githubassets.com/1/polius/fsend",
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 63,
-   "summary": {
-    "article_type": "release",
-    "headline": "Fsend tool sends encrypted files directly between two computers",
-    "links": [
-     {
-      "text": "end-to-end encrypted",
-      "title": "End-to-end encryption",
-      "url": "https://en.wikipedia.org/wiki/End-to-end_encryption"
-     },
-     {
-      "text": "post-quantum",
-      "title": "Post-quantum cryptography",
-      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
-     },
-     {
-      "text": "MIT license",
-      "title": "MIT License",
-      "url": "https://en.wikipedia.org/wiki/MIT_License"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "Fsend, a free tool for sending files between two computers, transfers data directly from sender to receiver, according to its GitHub page. It needs no account. The sender runs one command and gets a short code, which the recipient enters on the other computer.",
-     "The developers say transfers are end-to-end encrypted, meaning only the two computers can read the contents. They say it also uses post-quantum methods, designed to resist attacks by future quantum computers. If no direct path exists, a server relays the encrypted data without being able to read it.",
-     "Interrupted transfers resume where they stopped. The tool runs on Linux, macOS, FreeBSD and Windows, and is released under the MIT license.",
-     "In the developers' test on a simulated internet connection, fsend moved 10,939 small files in 5.3 seconds. Croc, a rival tool, took 15.1 seconds through its own relay server. A single 256 MiB file took about the same time with both, at 24.4 and 24.7 seconds."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798235220,
-   "title": "Fsend – Computer-to-computer file transfer",
-   "topics": [
-    "security",
-    "programming"
-   ],
-   "url": "https://github.com/polius/fsend"
-  },
-  "51055323": {
-   "article_status": "full",
-   "best_rank": 13,
-   "by": "Kerrick",
-   "comments": 2,
-   "embed_url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51055323",
-   "id": 51055323,
-   "image": "https://dotnet.social/system/accounts/avatars/114/034/543/859/976/340/original/92621d6fe6fa3006.jpeg",
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 21,
-   "summary": {
-    "article_type": "release",
-    "headline": "Developer releases Outfit to ship Ruby apps to any user",
-    "links": [
-     {
-      "text": "Ruby",
-      "title": "Ruby (programming language)",
-      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)"
-     },
-     {
-      "text": "gems",
-      "title": "RubyGems",
-      "url": "https://en.wikipedia.org/wiki/RubyGems"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "A developer writing on the blog kerrick.blog has announced Outfit, which lets programmers package Ruby, a programming language, with their apps. Users then don't have to install Ruby themselves, on computers or smartphones.",
-     "The author says Outfit offers the full language, unlike some other projects with similar aims. It also supports gems, which are add-on code packages, that work with Ruby 4.1.0.",
-     "Version 1.0.0 covers GNU/Linux and Windows on ARM64 and x86_64 chips, and macOS on Apple Silicon. It also works on iPhone, iPad and Android devices. There are two builds, one of which carries extra licence obligations in exchange for benefits such as faster large-number math.",
-     "The developer added a few AI-assisted patches and says releases must first pass ruby/spec, a set of tests for Ruby's behaviour. According to the author, an AI agent built Outfit's code with little or no human review by the author. Outfit is the first of 12 projects the author plans to announce through January 5."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798242899,
-   "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
-   "topics": [
-    "programming"
-   ],
-   "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/"
-  },
-  "51063422": {
-   "article_status": "full",
-   "best_rank": 20,
-   "by": "msephton",
-   "comments": 5,
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51063422",
-   "id": 51063422,
-   "image": "https://share.pc98-adventures.pages.dev/img/city-card.png",
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": "x",
-   "read_via_url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-   "reader_version": 2,
-   "score": 36,
-   "summary": {
-    "article_type": "release",
-    "headline": "Demo makes Sega's Mega Drive console show five-minute audiovisual piece",
-    "links": [
-     {
-      "text": "demo",
-      "title": "Demoscene",
-      "url": "https://en.wikipedia.org/wiki/Demoscene"
-     },
-     {
-      "text": "Mega Drive",
-      "title": "Sega Genesis",
-      "url": "https://en.wikipedia.org/wiki/Sega_Genesis"
-     },
-     {
-      "text": "ROM",
-      "title": "ROM image",
-      "url": "https://en.wikipedia.org/wiki/ROM_image"
-     },
-     {
-      "text": "68000",
-      "title": "Motorola 68000",
-      "url": "https://en.wikipedia.org/wiki/Motorola_68000"
-     },
-     {
-      "text": "Z80",
-      "title": "Zilog Z80",
-      "url": "https://en.wikipedia.org/wiki/Zilog_Z80"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "A post on X by the user gandamu links to Night City, a five-minute demo for Sega's Mega Drive, the video game console also called Genesis. A demo is a program made to show off graphics and sound. The linked page offers it as a 512 KB ROM, a file copy of a game cartridge.",
-     "The piece depicts one night in 1980s Hong Kong, including neon signs in rain, a wood by moonlight, a disco and rooftops before sunrise. According to the page, the graphics are drawn by the console's 68000, its main processor, running at 7.67 MHz. Effects include falling raindrops on water, a burning curtain and a mirror ball with 720 mirrors.",
-     "All the music comes from a software synthesizer on the Z80, a second, smaller processor, the page says. It produces three voices in the style of the sound chip in the Commodore 64 computer. The console's usual music-making channels play no notes."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798304075,
-   "title": "Neural nets, fluids and splats on a 1988 console [video]",
-   "topics": [
-    "hardware",
-    "culture"
-   ],
-   "url": "https://twitter.com/gandamu_ml/status/2136341459129565560"
-  },
   "51063549": {
    "article_status": "full",
    "best_rank": 11,
@@ -725,228 +268,6 @@
    ],
    "url": "https://yespress.io/netbsd"
   },
-  "51072633": {
-   "article_status": "full",
-   "best_rank": 15,
-   "by": "quantumauditlab",
-   "comments": 184,
-   "discussion": {
-    "additions": [
-     "A commenter who says they read the paper reports it is rigorous, and the authors say AI agents mainly helped with code, not the core ideas.",
-     "Commenters note that SHA-512 has 80 steps, and that the attack gets much harder at step 39, where the cost jumps by a very large factor.",
-     "A commenter says Git has supported SHA-256 for several years, and GitHub now lets users pick SHA-256 for new repositories."
-    ],
-    "comment_count": 179,
-    "comments_read": 86,
-    "disagreement": "Some commenters argue that attacks on hash functions keep improving over time, so users should move to larger security margins now. One commenter says AI is speeding up this progress, while others say claims that AI can break sound math are overstated.",
-    "links": [
-     {
-      "label": "arXiv paper describing the new collision attacks",
-      "url": "https://arxiv.org/abs/2612.11613"
-     },
-     {
-      "label": "Site where commenters say the result was checked",
-      "url": "https://collisions.zksecurity.xyz/"
-     },
-     {
-      "label": "Essay on how long hash functions stay in use",
-      "url": "https://valerieaurora.org/hash.html"
-     }
-    ],
-    "main_view": "Most commenters say the paper breaks only a weakened form of SHA-512, with 38 of 80 steps, so standard SHA-512 remains safe. Many see the result as real progress in attacks that is still far from a practical threat.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51072633",
-   "id": 51072633,
-   "image": "https://eprint.iacr.org/img/iacrlogo.png",
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 618,
-   "summary": {
-    "article_type": "paper",
-    "headline": "Researchers report first practical collisions for 37-step and 38-step SHA-512",
-    "links": [
-     {
-      "text": "SHA-512",
-      "title": "SHA-2",
-      "url": "https://en.wikipedia.org/wiki/SHA-2"
-     },
-     {
-      "text": "collision",
-      "title": "Hash collision",
-      "url": "https://en.wikipedia.org/wiki/Hash_collision"
-     },
-     {
-      "text": "compressions",
-      "title": "One-way compression function",
-      "url": "https://en.wikipedia.org/wiki/One-way_compression_function"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "Sitong Yuan and Hongbo Yu have produced the first practical collisions for 37-step and 38-step versions of SHA-512, according to their paper. SHA-512 is a standard function that computes a digital fingerprint of data. A collision means two different messages with the same fingerprint. The results apply to shortened versions of the function, which run only some of its steps.",
-     "The authors measure effort in compressions, or runs of the function's core scrambling operation. The 37-step attack takes about 2^52.39 compressions and 99.29 MiB of memory. The 38-step attack takes 2^53.58 compressions and 7.06 GiB. The researchers confirmed both with actual pairs of colliding messages. The previous practical record, under the standard starting settings, was 36 steps.",
-     "The paper also lowers the estimated cost of attacking 39 steps from about 2^101 to 2^93.01 compressions. That attack remains theoretical. To check their method, the authors produced a related collision that starts from a chosen internal state instead of the standard one. The paper is a preprint."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798369856,
-   "title": "New Collision Attacks on SHA-512",
-   "topics": [
-    "security"
-   ],
-   "url": "https://eprint.iacr.org/2026/3595"
-  },
-  "51073734": {
-   "article_status": "unavailable",
-   "best_rank": 20,
-   "by": "_mpn_",
-   "comments": 79,
-   "discussion": {
-    "additions": [
-     "A commenter who says they ran a Windows 95 shareware newsletter in 1996 and 1997 says most apps then were under 2MB because of slow modems.",
-     "A commenter says the 1.44MB figure is slightly off. A high-density floppy holds about 1.47 million bytes, which is about 1.41 MiB, and FAT12 formatting leaves about 1.39 MiB free.",
-     "A commenter says that 3.5-inch disks could be formatted to hold about 1.8MB with special tools, though this needed good-quality disks."
-    ],
-    "comment_count": 79,
-    "comments_read": 63,
-    "disagreement": "One commenter argues that the catalog lists old versions, and many programs have grown far larger since. Another says the site's size limit excludes most modern GUI frameworks, so few current apps could qualify.",
-    "links": [
-     {
-      "label": "Online version of about 200 catalog apps running in a Windows emulator",
-      "url": "https://tiny.greg.technology/"
-     },
-     {
-      "label": "Portable freeware site that lists the size of each app",
-      "url": "https://portablefreeware.com"
-     },
-     {
-      "label": "Related site on floppy-disk-sized software",
-      "url": "https://floppynet.org"
-     }
-    ],
-    "main_view": "Most commenters enjoy the catalog as a nostalgic look at the floppy-disk era. Many say they used these small programs years ago, and several say the site shows how bloated modern software has become.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 0,
-   "hn_url": "https://news.ycombinator.com/item?id=51073734",
-   "id": 51073734,
-   "last_seen": 1798447214.4019508,
-   "media_checked": true,
-   "no_summary_reason": "Article not accessible (too little text on the page)",
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 375,
-   "time": 1798379112,
-   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-   "topics": [
-    "programming"
-   ],
-   "url": "https://tinyapps.org/"
-  },
-  "51074546": {
-   "article_status": "full",
-   "best_rank": 3,
-   "by": "joshstrange",
-   "comments": 628,
-   "discussion": {
-    "additions": [
-     "A commenter who says they work with these systems says that training large models needs very fast links between many machines. So crowd-sourced training over the internet is far too slow. Other commenters say sharing already-trained open models across many machines is practical.",
-     "A commenter notes that a major AI lab was accused of hiding a block from its own model, and says this fits a pattern of secrecy at that company.",
-     "One commenter points out that the open-source tools behind early AI research were freely available, so the labs did not pull up a ladder they themselves built on."
-    ],
-    "comment_count": 609,
-    "comments_read": 160,
-    "disagreement": "Several commenters argue that safety concerns are real and that labs should not be dismissed. They ask who else could decide what is acceptable if not the labs or the government, and some say open access to powerful models carries serious risks.",
-    "links": [
-     {
-      "label": "TechCrunch report on Anthropic delaying a model and calling for laws to slow frontier AI",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-     },
-     {
-      "label": "Dwarkesh Patel essay proposing to close the gap between internal and external AI models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
-     },
-     {
-      "label": "Wikipedia article on the Australia Card, a rejected national ID proposal",
-      "url": "https://en.wikipedia.org/wiki/Australia_Card"
-     }
-    ],
-    "main_view": "Most commenters think the article overstates the risk of frontier AI labs locking out open models. Many doubt that lawmakers or other countries would let a few companies control the technology, and several note that open models are already close to the frontier.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51074546",
-   "id": 51074546,
-   "image": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg",
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 1504,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Blogger warns AI companies are limiting what users can build",
-    "links": [
-     {
-      "text": "Anthropic",
-      "title": "Anthropic",
-      "url": "https://en.wikipedia.org/wiki/Anthropic"
-     },
-     {
-      "text": "OpenAI",
-      "title": "OpenAI",
-      "url": "https://en.wikipedia.org/wiki/OpenAI"
-     },
-     {
-      "text": "large language models",
-      "title": "Large language model",
-      "url": "https://en.wikipedia.org/wiki/Large_language_model"
-     },
-     {
-      "text": "open-weight",
-      "title": "Open-source artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In an essay on joshstrange.com, the author argues that AI companies Anthropic and OpenAI are \"pulling up the ladder\" against would-be competitors. The author says new announcements show the firms will not let people use their models to create rival ones.",
-     "The author objects to private companies or governments deciding what people may do with large language models, AI systems that process and write text. The essay calls the restriction on model training anti-competitive. It also says safeguards can stop users from finding or fixing bugs in their own code.",
-     "The author fears that only leading AI labs, their wealthy partners or the military will get the strongest models. The essay warns that governments could use such control to hide uncomfortable truths or detect dissidents.",
-     "If the labs continue, the author writes, the only way out is open models, including open-weight ones, whose inner numerical settings are published. The author says these are also under threat."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798383758,
-   "title": "Pulling up the ladder, locking down the future",
-   "topics": [
-    "ai",
-    "business"
-   ],
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
-  },
   "51074882": {
    "article_status": "unavailable",
    "best_rank": 19,
@@ -968,95 +289,6 @@
     "security"
    ],
    "url": "https://altchan.org/hh/71"
-  },
-  "51075712": {
-   "article_status": "full",
-   "best_rank": 11,
-   "by": "matthewmatthew",
-   "comments": 103,
-   "discussion": {
-    "additions": [
-     "A commenter who says they run a database project reports GPU JSON parsing backends for several chips, with throughput far above a single CPU core on their own benchmark.",
-     "Commenters point to earlier work: a 2018 article by Raph Levien on GPU JSON parsing, and a cuJSON paper and code from AutomataLab that appear to cover similar ground.",
-     "A commenter says a GTA Online loading-time problem came from a slow JSON parser, and that repeated string-length calls were the cause, not the GPU."
-    ],
-    "comment_count": 100,
-    "comments_read": 83,
-    "disagreement": "One commenter argues the GPU could still win for large files or when data already sits in GPU memory, and that shared-memory chips reduce the transfer cost. Others reply that the threshold is rarely reached in real use.",
-    "links": [
-     {
-      "label": "2018 article by Raph Levien on GPU JSON parsing",
-      "url": "https://raphlinus.github.io/personal/2018/05/10/toward-gpu-json-parsing.html"
-     },
-     {
-      "label": "cuJSON code from AutomataLab",
-      "url": "https://github.com/AutomataLab/cuJSON"
-     }
-    ],
-    "main_view": "Most commenters like the pun name but doubt a GPU is worth it for typical JSON. Moving data to and from the graphics card costs more time than the parsing saves. Several say the method is an old idea, previously published by others.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51075712",
-   "id": 51075712,
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 580,
-   "summary": {
-    "article_type": "tutorial",
-    "headline": "Blog post shows how graphics chips can start reading JSON files",
-    "links": [
-     {
-      "text": "parsing",
-      "title": "Parsing",
-      "url": "https://en.wikipedia.org/wiki/Parsing"
-     },
-     {
-      "text": "JSON",
-      "title": "JSON",
-      "url": "https://en.wikipedia.org/wiki/JSON"
-     },
-     {
-      "text": "GPUs",
-      "title": "Graphics processing unit",
-      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
-     },
-     {
-      "text": "finite state machine",
-      "title": "Finite-state machine",
-      "url": "https://en.wikipedia.org/wiki/Finite-state_machine"
-     },
-     {
-      "text": "Rust",
-      "title": "Rust (programming language)",
-      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a blog post on chunkofcoal.com, the author outlines a method for parsing JSON, or working out its structure, entirely on GPUs. JSON is a common text format for data, and GPUs are chips that run thousands of tasks simultaneously.",
-     "The difficulty is that reading text seems to require going in order. For example, a comma may separate two values or simply be part of a quoted phrase. Knowing which depends on what came before.",
-     "The author's solution uses a finite state machine, a model that switches between set conditions as it reads. Here there are three: outside quoted text, inside it, or just after a backslash, which changes how the next character is read. The chip works out the result of all three possibilities for each character at once, then combines those results in parallel.",
-     "This first installment covers only finding quoted text, the first of six steps. It uses pleasant, a library the author is building for Rust, a programming language."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798390260,
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "topics": [
-    "programming",
-    "hardware"
-   ],
-   "url": "http://chunkofcoal.com/posts/gpu-json/"
   },
   "51076195": {
    "article_status": "full",
@@ -1145,843 +377,6 @@
    ],
    "url": "https://fractalfir.github.io/generated_html/jazelle.html"
   },
-  "51079804": {
-   "article_status": "full",
-   "best_rank": 10,
-   "by": "andsoitis",
-   "comments": 83,
-   "discussion": {
-    "additions": [
-     "A commenter who says they have a background in computing notes that editing specific parts of a model has only been done on very small networks, not large AI systems.",
-     "A commenter says the Great Depression was different because the US was far less urban then, so more people could grow their own food and housing was cheaper.",
-     "A commenter points out that the article's tax idea resembles a value added tax, which many European countries already use at rates of 20 to 25 percent."
-    ],
-    "comment_count": 66,
-    "comments_read": 51,
-    "disagreement": "Several commenters argue that the article's proposals, such as taxing AI agents, would not offset job losses, since AI companies earn far less than the wages they displace. One commenter says a far more likely outcome is a violent conflict driven by economic upheaval.",
-    "links": [
-     {
-      "label": "Wikipedia article on the Copernican principle, which one commenter cites against human-centered views of the future",
-      "url": "https://en.wikipedia.org/wiki/Copernican_principle"
-     },
-     {
-      "label": "US Bureau of Labor Statistics page on software developer jobs and pay",
-      "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
-     },
-     {
-      "label": "Wikipedia article on the Gartner hype cycle, a model of how new technologies gain and lose attention",
-      "url": "https://en.wikipedia.org/wiki/Gartner_hype_cycle"
-     }
-    ],
-    "main_view": "Most commenters doubt the article's upbeat future, where AI brings abundance and stays under human control. Many expect economic power to concentrate among a few owners, and several say the article glosses over the hard parts.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51079804",
-   "id": 51079804,
-   "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 139,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Essay imagines AI made safer through passports, insurance and energy taxes",
-    "links": [
-     {
-      "text": "Royal Society",
-      "title": "Royal Society",
-      "url": "https://en.wikipedia.org/wiki/Royal_Society"
-     },
-     {
-      "text": "AI agent",
-      "title": "AI agent",
-      "url": "https://en.wikipedia.org/wiki/AI_agent"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a fictional essay on the website of the Royal Society, Britain's science academy, a narrator in 2050 describes AI benefiting society. The narrator, an 82-year-old scientist who helped build AI, argues that taking the worries of the 2020s seriously helped things turn out well.",
-     "In this account, every AI agent, software that pursues goals by itself, carries a revocable digital passport. Companies using agents must insure them, and verified safer agents cost less to cover. Unsafe agents that cause accidents or cross red lines lose their passports.",
-     "Governments also tax agents according to the energy they use. The money helps narrow the gap between rich and poor and supports countries through unemployment. The tax also slows events enough to give people more time to react, and pushes the industry to save energy.",
-     "The narrator writes that AI changed lives deeply, especially childhood. It also came to grasp cause and effect, letting doctors tell which treatment will help a particular patient."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798417176,
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "topics": [
-    "ai",
-    "policy"
-   ],
-   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
-  },
-  "51079811": {
-   "article_status": "full",
-   "best_rank": 17,
-   "by": "maplet",
-   "comments": 22,
-   "discussion": {
-    "additions": [
-     "One commenter says they are building a benchmark that uses code-execution glitches in games to test AI models on exploit writing. They say this framing gets past safety filters more easily than other tasks.",
-     "A commenter who says they work on game-playing AI reports training a neural network to play a soccer game using a common learning method. They say the work is ongoing.",
-     "A commenter notes that Super Mario Bros. has been studied by fans for over 40 years, and that they expect humans would have found this technique eventually without AI."
-    ],
-    "comment_count": 22,
-    "comments_read": 12,
-    "disagreement": "One commenter argues the hobby can still be fun, pointing to chess, sudoku and speed cubing, where machines already beat people but humans keep playing. Another says tool-assisted speedruns were always faster than humans, so AI changes little there.",
-    "links": [
-     {
-      "label": "GitHub repositories for the benchmark suite described by a commenter",
-      "url": "https://github.com/orgs/BaseOfACEBench/repositories"
-     },
-     {
-      "label": "YouTube channel posting videos of the benchmark's game exploit results",
-      "url": "https://www.youtube.com/@BaseOfACEBench"
-     }
-    ],
-    "main_view": "Most commenters treat the Super Mario Bros. code-execution result as a notable feat that AI helped make possible. Many say the speedrunning community is upset because a fun human hobby now has machine competition.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51079811",
-   "id": 51079811,
-   "last_seen": 1798447214.4019508,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 80,
-   "summary": {
-    "article_type": "other",
-    "headline": "Neural network runs inside Super Mario Bros. using only controller inputs",
-    "links": [
-     {
-      "text": "neural network",
-      "title": "Neural network (machine learning)",
-      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
-     },
-     {
-      "text": "arbitrary code execution",
-      "title": "Arbitrary code execution",
-      "url": "https://en.wikipedia.org/wiki/Arbitrary_code_execution"
-     },
-     {
-      "text": "tool-assisted speedrun",
-      "title": "Tool-assisted speedrun",
-      "url": "https://en.wikipedia.org/wiki/Tool-assisted_speedrun"
-     },
-     {
-      "text": "emulator",
-      "title": "Emulator",
-      "url": "https://en.wikipedia.org/wiki/Emulator"
-     },
-     {
-      "text": "Transformer",
-      "title": "Transformer (deep learning)",
-      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a blog post on echo.ls, the author reports running a neural network, software that learns patterns, inside 1985's Super Mario Bros. Controller inputs inserted it into the game's memory, and it then beat World 1-1 on its own. The author used Gemini 4 Neon to construct the inputs.",
-     "The work builds on a memory bug in World 1-2 that Mikola Lysenko exploited. It allows arbitrary code execution, meaning players can make the game run their own instructions. On Christmas Day, Lysenko posted a record tool-assisted speedrun, a software-aided playthrough, lasting 0:56.839.",
-     "Lysenko found the bug with ratnes, an emulator, or program imitating the Nintendo console, while studying the fastest possible completion time.",
-     "Neon also built a small version of a Transformer, the design behind GPT-style chatbots, inside the game. The upload uses 1,797 of the console's 2,048 bytes of main memory. According to the post, others have used the bug to run Pong, Minesweeper and a calculator."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798417273,
-   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-   "topics": [
-    "ai",
-    "culture"
-   ],
-   "url": "https://echo.ls/smb1-ace/"
-  },
-  "51079983": {
-   "article_status": "unavailable",
-   "best_rank": 6,
-   "by": "geerlingguy",
-   "comments": 64,
-   "discussion": {
-    "additions": [
-     "A commenter who says they led the Galaxy team at Red Hat until 2024 says holiday outages were normally covered by an on-call engineer, though they cannot confirm current policy.",
-     "A commenter who says they consult for infrastructure companies reports a sharp rise in attacks over recent months, leaving teams less time to respond.",
-     "Commenters point out that Ansible Automation Hub can mirror collections internally, so teams can keep working during an outage of the public site."
-    ],
-    "comment_count": 53,
-    "comments_read": 41,
-    "disagreement": "One commenter argues that taking a widely used automation platform offline is the right call when problems are suspected. That commenter also says the lack of updates may reflect staff not being allowed to speak publicly.",
-    "links": [
-     {
-      "label": "alai, a tool one commenter suggests for downloading dependencies during the outage",
-      "url": "https://docs.alai.sh"
-     },
-     {
-      "label": "Ansible forum thread on the Galaxy outage",
-      "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
-     },
-     {
-      "label": "Zig project post on handling traffic from CI systems",
-      "url": "https://ziglang.org/news/migrate-to-self-hosting/"
-     }
-    ],
-    "main_view": "Most commenters say the Ansible Galaxy outage is unusual in its length and in IBM's silence, with no updates or estimated recovery time. Several link it to a wider wave of security attacks on Linux systems.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 2,
-   "hn_url": "https://news.ycombinator.com/item?id=51079983",
-   "id": 51079983,
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "no_summary_reason": "Article not accessible (too little text on the page)",
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 157,
-   "time": 1798418803,
-   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-   "topics": [
-    "programming"
-   ],
-   "url": "https://status.ansible.community"
-  },
-  "51080048": {
-   "article_status": "full",
-   "best_rank": 2,
-   "by": "cwaffles",
-   "comments": 343,
-   "discussion": {
-    "additions": [
-     "A commenter who says they tested on a Linux laptop reports longer battery life than on macOS, though they had not run formal tests yet.",
-     "One commenter explains that a window manager blur bug made scrolling redraw each frame nine times, and fixing it saved about 1 watt.",
-     "Another commenter who says they reported real-use figures on an M5 Air during train travel found about 3 watts median draw, and a 15-hour charge on one battery."
-    ],
-    "comment_count": 245,
-    "comments_read": 101,
-    "disagreement": "Several commenters argue the power savings are real but smaller at normal screen brightness. One calculation suggests the video gain drops to about 1.7× once a typical backlight draw is included, and the idle gain to about 1.15×.",
-    "links": [
-     {
-      "label": "Aurora device page for the M1 Max 14-inch",
-      "url": "https://aurorasilicon.org/devices/?device=j314c"
-     },
-     {
-      "label": "Linux phone project on seL4 by a commenter",
-      "url": "https://github.com/kvuj/Librem5-seL4"
-     },
-     {
-      "label": "A commenter's own power draw measurements",
-      "url": "https://tg.st/u/m1vsm5powerdraw.html"
-     }
-    ],
-    "main_view": "Most commenters doubt the headline battery figures. Many say the 2.8× gain is measured against an older Linux setup, and that the idle tests ran only 12 seconds and were extrapolated to hours.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51080048",
-   "id": 51080048,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 709,
-   "summary": {
-    "article_type": "other",
-    "headline": "Linux display changes cut power use on Apple's M4 Max",
-    "links": [
-     {
-      "text": "Linux",
-      "title": "Linux",
-      "url": "https://en.wikipedia.org/wiki/Linux"
-     },
-     {
-      "text": "GPU",
-      "title": "Graphics processing unit",
-      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
-     },
-     {
-      "text": "HDMI",
-      "title": "HDMI",
-      "url": "https://en.wikipedia.org/wiki/HDMI"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "Changes to how Linux, the free operating system, drives the M4 Max chip's display cut power use, according to a technical write-up. The display hardware now handles still pictures and video itself, letting the GPU, the chip's graphics processor, stay asleep.",
-     "For video playing in a window, GPU wake-ups fell from 242 a second to 0.6, the write-up says. Extra power drawn by the GPU and the chip's larger processor cores dropped from 1.93 watts to 0.07 watts. Previously, the GPU redrew every video frame.",
-     "When nothing on screen moves, the display now repeats the last picture on its own, 24 times a second. Small screen updates no longer trigger a full round of adjustments to the mini-LEDs, the tiny lights behind the screen.",
-     "An optional setting also switches off power to an empty HDMI port, saving 150.5 milliwatts. The port still detects when something is plugged in."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798419404,
-   "title": "M4 Max on Linux: up to 2.8× the battery life",
-   "topics": [
-    "hardware",
-    "programming"
-   ],
-   "url": "https://axxzywastaken.github.io/aurora-feed/"
-  },
-  "51080118": {
-   "article_status": "full",
-   "best_rank": 16,
-   "by": "Curiositry",
-   "comments": 71,
-   "discussion": {
-    "additions": [
-     "A commenter who says they have used RSS for about 30 years reads news and blogs daily, then deletes unread items after a week.",
-     "A commenter who says they worked on a feed reader describes using a local AI model to rank feed items by the user's interests.",
-     "A commenter says Reddit ended its RSS feeds, and that this cut off a source of deal alerts and news for many long-time users."
-    ],
-    "comment_count": 60,
-    "comments_read": 59,
-    "disagreement": "A few commenters argue that algorithmic feeds are a good thing, since nobody can read the whole internet and curated picks save time. One says an open, transparent algorithm would be better than none at all.",
-    "links": [
-     {
-      "label": "Hacker News RSS feeds, including front-page-only versions",
-      "url": "https://hnrss.github.io/"
-     },
-     {
-      "label": "Lighthouse Feed Finder, a tool for finding hidden RSS feeds on websites",
-      "url": "https://lighthouseapp.io/tools/feed-finder"
-     },
-     {
-      "label": "JSON Feed, a JSON-based alternative to RSS",
-      "url": "https://www.jsonfeed.org/"
-     }
-    ],
-    "main_view": "Most commenters say RSS readers pile up too many unread posts, so people give up or never start. Several say the real barrier is that most people do not know RSS exists or do not want to curate feeds themselves.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51080118",
-   "id": 51080118,
-   "image": "https://dynomight.net/img/feed-readers/morgen-p%C3%A5-promenade.jpg",
-   "last_seen": 1798449928.6234193,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 161,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Blogger argues feed readers are unpopular because using them feels bad",
-    "links": [
-     {
-      "text": "feed reader",
-      "title": "News aggregator",
-      "url": "https://en.wikipedia.org/wiki/News_aggregator"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In an essay, the writer of the blog Dynomight argues that most people avoid feed readers because the experience is not good enough. A feed reader, a program that gathers new posts from subscribed blogs, lets people choose what they follow. The author likes them but says most people who try one give up.",
-     "One problem, the author writes, is unread counts, which make reading feel like a growing list of chores. Another is a single list of all new posts, where frequent publishers crowd out others. The author says readers should show what is new and interesting while keeping everything easy to find. Meeting all those goals at once appears impossible, so designers must make trade-offs.",
-     "Suggested designs include grouping blogs by how often the user reads them, or showing a few recent posts under each blog. The author also proposes simple filtering rules or algorithms that learn from ratings or reading habits, with the user in control. Podcast apps, which dropped unread counts, offer some ideas."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798420081,
-   "title": "Why people don't use RSS readers",
-   "topics": [
-    "culture"
-   ],
-   "url": "https://dynomight.net/feed-readers/"
-  },
-  "51080177": {
-   "article_status": "unavailable",
-   "best_rank": 9,
-   "by": "cookiengineer",
-   "comments": 353,
-   "discussion": {
-    "additions": [
-     "A commenter who says they have worked on a Wikipedia-based game app reports that one player collected 32 cards while visiting Tokyo.",
-     "A commenter who says they run a large email service says their delivery rates come from lessons learned running a customer support platform's mail system for several years.",
-     "A commenter who says they tried an AI model on a systems programming language project says the model lost track of how many specification layers interacted. When challenged, it gave up its suggestions."
-    ],
-    "comment_count": 270,
-    "comments_read": 134,
-    "disagreement": "One commenter argues that a flood of quickly built software is itself a problem, calling much of it junk that nobody needs. Another replies that personal software has value even when others would not use it.",
-    "links": [
-     {
-      "label": "Mathri, a fast mathematical library",
-      "url": "https://github.com/lifthrasiir/mathri"
-     },
-     {
-      "label": "M-Lab speed test, cited as a more reliable alternative to Ookla",
-      "url": "https://speed.measurementlab.net/"
-     },
-     {
-      "label": "bb, an IDE that builds itself, mentioned in a reply",
-      "url": "https://getbb.app/"
-     }
-    ],
-    "main_view": "Most commenters describe personal tools they built for their own use, such as budgeting systems, games, and utilities. Many say AI coding assistants made these projects possible in spare time.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 2,
-   "hn_url": "https://news.ycombinator.com/item?id=51080177",
-   "id": 51080177,
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "no_summary_reason": "Article not accessible (too little text on the page)",
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 131,
-   "time": 1798420496,
-   "title": "Ask HN: What are you building in your Christmas holidays?",
-   "topics": [
-    "programming"
-   ],
-   "url": null
-  },
-  "51080492": {
-   "article_status": "full",
-   "best_rank": 14,
-   "by": "kakedadaba",
-   "comments": 48,
-   "discussion": {
-    "additions": [
-     "A commenter who says they used to work in the Lean and math field says the benchmark scores are impressive, but the formal proofs are still messy.",
-     "A commenter who says they are rebuilding the proof in their own logic language reports that the work is taking days, not weeks, using a Claude model.",
-     "Another commenter notes the authors are university researchers, not a company, and says the team broke the proof into smaller problems with checkable answers before running reinforcement learning."
-    ],
-    "comment_count": 44,
-    "comments_read": 30,
-    "disagreement": "One commenter doubts the result says much about the new math itself. They argue that fine-tuning on any research-level proofs would give similar gains, and that the Riemann Hypothesis proof is no different.",
-    "links": [
-     {
-      "label": "arXiv paper cited as an example of human-written mathematics",
-      "url": "https://arxiv.org/html/1811.12230v3"
-     }
-    ],
-    "main_view": "Most commenters focus on the training method, not the math. Many argue that checking synthetic data with Lean, a proof-checking program, keeps quality high and avoids model collapse. Several also debate whether the release helps China's image or the rest of the field.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51080492",
-   "id": 51080492,
-   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-   "last_seen": 1798452831.2375205,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 118,
-   "summary": {
-    "article_type": "paper",
-    "headline": "Researchers use Riemann hypothesis proof to train AI in mathematics",
-    "links": [
-     {
-      "text": "Riemann hypothesis",
-      "title": "Riemann hypothesis",
-      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
-     },
-     {
-      "text": "Lean",
-      "title": "Lean (proof assistant)",
-      "url": "https://en.wikipedia.org/wiki/Lean_(proof_assistant)"
-     },
-     {
-      "text": "open-weight models",
-      "title": "Open-source artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "Researchers have turned a computer-checked proof of the Riemann hypothesis into training material that improved AI models' mathematical proving, their paper says. The Riemann hypothesis is a long-standing conjecture about how prime numbers are distributed.",
-     "According to the paper, Levent Alpöge released the proof in November 2026, developed with the AI model Claude. Its library has more than 17 million lines of Lean, a language for writing proofs that computers can check.",
-     "The researchers made practice problems from intermediate steps and unfinished proofs. Four \"teacher\" AI models proposed solutions, which were checked in Lean. The resulting dataset, Riemann-8K, has 8,058 worked examples drawn from 4,139 theorems.",
-     "The team used it to further train three open-weight models, which are AI systems that are publicly downloadable. In all 12 test comparisons, one attempt after training succeeded more often than four attempts before. For one model, Qwen3.8-27B, success within four attempts rose from 39.34% to 70.49% on miniF2F, a public test. On another, ProofNet, it rose from 8.60% to 22.04%."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798422556,
-   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-   "topics": [
-    "ai",
-    "science"
-   ],
-   "url": "https://arxiv.org/abs/2612.32252"
-  },
-  "51080837": {
-   "article_status": "full",
-   "best_rank": 5,
-   "by": "stefan_",
-   "comments": 442,
-   "discussion": {
-    "additions": [
-     "A commenter who says they analyzed the file reports that it was a 255 KB encrypted binary with no local key. The key arrived only when Anthropic enabled the test server-side, and the code then sent an encrypted report back.",
-     "Anthropic said in a post that the test was aimed at finding account farms and people reselling access to Claude, and that it did not read users' chats. The company said it had turned the test off.",
-     "A commenter notes that Claude Code's auto-update has long downloaded code that users cannot read, so the trust issue is not new."
-    ],
-    "comment_count": 337,
-    "comments_read": 138,
-    "disagreement": "Several commenters argue the collected signals look like ordinary device fingerprinting used to catch account resellers, and that calling it a trojan is hyperbole. One says the data resembles what standard online shops collect.",
-    "links": [
-     {
-      "label": "English write-up of the analysis of the encrypted binary",
-      "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"
-     },
-     {
-      "label": "Repository with the raw binaries for inspection",
-      "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
-     }
-    ],
-    "main_view": "Most commenters say Anthropic shipped an encrypted program inside Claude Desktop that collects data from users' computers, and that users could not inspect it. Many call this a trojan, while some compare it to standard anti-fraud or anti-cheat tools.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51080837",
-   "id": 51080837,
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": "x",
-   "read_via_url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "reader_version": 2,
-   "score": 1540,
-   "summary": {
-    "article_type": "other",
-    "headline": "Addy Osmani says Claude Desktop test targeted account resellers",
-    "links": [
-     {
-      "text": "Claude",
-      "title": "Claude (AI)",
-      "url": "https://en.wikipedia.org/wiki/Claude_(AI)"
-     },
-     {
-      "text": "trojan",
-      "title": "Trojan horse (computing)",
-      "url": "https://en.wikipedia.org/wiki/Trojan_horse_(computing)"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "A test run on some Claude Desktop accounts aimed to catch account farms and access resellers, Addy Osmani said on December 27, 2026. Account farms are operations that control large numbers of accounts.",
-     "In a post on X, Osmani wrote that reselling access to Claude, an AI system, is against \"our policy\". He said the test did not read users' chats and has been turned off.",
-     "Osmani said more would be shared about how it works under a condition that is cut off in the available text. The excerpt does not describe what the test did on users' computers. It also does not use the word \"trojan\", which appears in the Hacker News title and refers to software with hidden functions."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798425135,
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "topics": [
-    "ai",
-    "security"
-   ],
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657"
-  },
-  "51080911": {
-   "article_status": "full",
-   "best_rank": 18,
-   "by": "jacobobryant",
-   "comments": 36,
-   "discussion": {
-    "additions": [
-     "A commenter who says they run a similar stack on one home machine reports it works well. Another says they use one-node Kubernetes at home for running containers.",
-     "One commenter says that for personal apps, they find coding agents unnecessary and enjoy writing code themselves.",
-     "A commenter who says they built a similar system for the last two months says it struggles with frontend work. They say they now test designs with simulated users who return screenshots."
-    ],
-    "comment_count": 30,
-    "comments_read": 24,
-    "disagreement": "Several commenters argue that the setup described is just a local development environment, with no parts for unattended work running in parallel. They say the term software factory is being misused.",
-    "links": [
-     {
-      "label": "Infrastructure setup published by a commenter as an example of a mature GitOps setup",
-      "url": "https://git.shivering-isles.com/shivering-isles/infrastructure-gitops/"
-     }
-    ],
-    "main_view": "Most commenters treat the post as a personal home-server setup rather than a true software factory. Many say the self-hosted tools, such as K3s and ArgoCD, are useful for their own sake.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51080911",
-   "id": 51080911,
-   "image": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 90,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Developer describes home setup where AI agents build web apps",
-    "links": [
-     {
-      "text": "vibe coding",
-      "title": "Vibe coding",
-      "url": "https://en.wikipedia.org/wiki/Vibe_coding"
-     },
-     {
-      "text": "Kubernetes",
-      "title": "Kubernetes",
-      "url": "https://en.wikipedia.org/wiki/Kubernetes"
-     },
-     {
-      "text": "Forgejo",
-      "title": "Forgejo",
-      "url": "https://en.wikipedia.org/wiki/Forgejo"
-     },
-     {
-      "text": "Tailscale",
-      "title": "Tailscale",
-      "url": "https://en.wikipedia.org/wiki/Tailscale"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a blog post, a developer describes a home server setup for vibe coding, or building software by prompting AI. AI agents can propose code changes, but they cannot merge them and so cannot put them live. Creating a new app still only requires prompting an agent and approving some of its proposals, the author writes.",
-     "The server runs k3s, a version of Kubernetes, software that manages and runs applications. It also hosts Forgejo, a tool that stores code and handles proposed changes. The author keeps it all off the public internet using Tailscale, a service that links devices in a private network. The agents are mostly directed from an Android tablet.",
-     "The author has moved all their apps to the system and finds it very convenient. For 2027, they plan to return to Yakread, one of those apps. Other projects, including this setup, will get blog posts instead of published code, because meeting other people's needs is still hard."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798425720,
-   "title": "My Little Software Factory",
-   "topics": [
-    "ai",
-    "programming"
-   ],
-   "url": "https://obryant.dev/p/little-software-factory/"
-  },
-  "51081074": {
-   "article_status": "unavailable",
-   "best_rank": 1,
-   "by": "pavel_lishin",
-   "comments": 171,
-   "discussion": {
-    "additions": [
-     "A commenter who says they teach and write for a living says that preparing to explain something makes scattered ideas fall into place.",
-     "A commenter who says they have ADHD says AI tools help them start big tasks by suggesting one small first step.",
-     "A commenter quotes physicist Richard Feynman saying his notebooks were not a record of his thinking but the thinking itself."
-    ],
-    "comment_count": 80,
-    "comments_read": 64,
-    "disagreement": "Several commenters say they think by talking, or by reviewing their own words, and that writing is not needed for that. One says the same process can also reinforce existing biases and create a false sense of understanding.",
-    "links": [
-     {
-      "label": "A commenter's blog post arguing against outsourcing writing to AI",
-      "url": "https://lambdaland.org/posts/2026-08-07-ai-writing-stupid/"
-     },
-     {
-      "label": "Essay by Paul Graham on writing and thinking",
-      "url": "https://paulgraham.com/writes.html"
-     },
-     {
-      "label": "Wikipedia article on animal language, shared as a related point",
-      "url": "https://en.wikipedia.org/wiki/Animal_language"
-     }
-    ],
-    "main_view": "Most commenters agree that writing helps people think. Several say the act of putting ideas on paper exposes gaps and errors that stay hidden in the head.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51081074",
-   "id": 51081074,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 712,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Historian Lynn Hunt argues that writing produces new thoughts",
-    "links": [
-     {
-      "text": "American Historical Association",
-      "title": "American Historical Association",
-      "url": "https://en.wikipedia.org/wiki/American_Historical_Association"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In an essay published in February 2010, historian Lynn Hunt argues that writing creates thoughts rather than simply recording ones already in the writer's mind. The piece appeared in Perspectives, a publication of the American Historical Association.",
-     "Hunt, of the University of California, Los Angeles, says putting words down gives shape to half-formed ideas and leads to new ones. She guesses that the physical act of writing stirs up the brain.",
-     "Her first rule for facing a blank page is not to look at notes, because rereading and reorganizing them produces no pages. Her second is to build momentum, adding pages steadily while revising earlier ones.",
-     "Hunt calls revision the most important part of writing. She argues that anxiety about being judged leads authors to hide behind jargon and unclear prose. She also says graduate history programs should pay more attention to teaching writing."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": "web"
-   },
-   "time": 1798426746,
-   "title": "Writing Leads to Thinking",
-   "topics": [
-    "culture"
-   ],
-   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/"
-  },
-  "51081476": {
-   "article_status": "full",
-   "best_rank": 4,
-   "by": "ircompute",
-   "comments": 8,
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51081476",
-   "id": 51081476,
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 104,
-   "summary": {
-    "article_type": "release",
-    "headline": "University of Arizona systems remain down after cybersecurity incident",
-    "links": [
-     {
-      "text": "Brightspace",
-      "title": "D2L",
-      "url": "https://en.wikipedia.org/wiki/D2L"
-     },
-     {
-      "text": "Duo",
-      "title": "Cisco",
-      "url": "https://en.wikipedia.org/wiki/Cisco"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "The University of Arizona's systems remain unavailable following a cybersecurity incident on December 24, the university said in a December 27 update. Its campus wireless network, email and Zoom are among the services affected.",
-     "Systems requiring a NetID, the university's login account, are down. These include Brightspace, an online platform for coursework, and Microsoft 365 applications such as Outlook and Teams. The university said it had removed access to such systems as a precaution.",
-     "Winter session classes will be briefly delayed. The university said its teams are working with outside vendors and cyber experts to restore access, but it could not give a definitive timeline. An investigation is in its early stages.",
-     "The university asked people to report suspicious email activity or unexpected prompts from Duo, a tool that confirms logins with a second step."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798429535,
-   "title": "University of Arizona Systems Down After Cybersecurity Incident",
-   "topics": [
-    "security"
-   ],
-   "url": "https://it.arizona.edu/incident"
-  },
-  "51081568": {
-   "article_status": "full",
-   "best_rank": 13,
-   "by": "kevinburke",
-   "comments": 34,
-   "discussion": {
-    "additions": [
-     "A commenter who says they have lived in Nova Scotia says Halifax is building far more homes than San Francisco, relative to population, with permissive permitting for rural homes.",
-     "One commenter notes that Proposition 19, passed in California, has weakened the Proposition 13 rule that keeps property taxes low for long-term owners."
-    ],
-    "comment_count": 34,
-    "comments_read": 31,
-    "disagreement": "A few commenters argue that housing should not be sold to the highest bidder, and suggest a lottery or need-based allocation instead. Others reply that such systems ignore how owners can sell homes and how supply gets built.",
-    "links": [
-     {
-      "label": "Reddit discussion on San Francisco's population decline compared with New York",
-      "url": "https://www.reddit.com/r/SameGrassButGreener/comments/1ke984w/san_franciscos_population_drops_again_as_city/"
-     }
-    ],
-    "main_view": "Most commenters treat the tower idea as a joke or a sign of Silicon Valley's detachment, and they focus on housing rules rather than the building itself. Several argue that zoning limits and the way homes are treated as investments cause the Bay Area's housing shortage.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51081568",
-   "id": 51081568,
-   "last_seen": 1798449928.6234193,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 52,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Blogger urges Anthropic to build a large housing complex in San Francisco",
-    "links": [
-     {
-      "text": "IPO",
-      "title": "Initial public offering",
-      "url": "https://en.wikipedia.org/wiki/Initial_public_offering"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In an essay, Kevin Burke argues that Anthropic, an artificial intelligence company, should build a massive apartment or condo complex in San Francisco. He says it should build on its IPO, or first sale of shares to the public, and its product success.",
-     "Burke argues that employees with valuable company stock could outbid others for existing homes, so new housing would avoid pushing residents out. The city completed only 530 homes this year and faces a $300 million budget deficit, he writes. He suggests it should add at least 4,400 homes a year.",
-     "The project would also teach Anthropic about obstacles to building, including costly building codes and slow gains in construction productivity, Burke argues. He also points to a California rule making condo builders liable for damage for 10 years.",
-     "Burke urges the company to directly fund as much housing work as it can. He argues that many California nonprofits spend money poorly or work against more housing."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798430264,
-   "title": "Time for Anthropic to Build the Tower",
-   "topics": [
-    "business"
-   ],
-   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/"
-  },
   "51081645": {
    "article_status": "full",
    "best_rank": 17,
@@ -2034,388 +429,6 @@
     "programming"
    ],
    "url": "https://priyavr.at/blog/vlc-santa-hat/"
-  },
-  "51081936": {
-   "article_status": "full",
-   "best_rank": 12,
-   "by": "mindracer",
-   "comments": 6,
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51081936",
-   "id": 51081936,
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 98,
-   "summary": {
-    "article_type": "other",
-    "headline": "Developer builds FM radio cartridge for the Game Boy",
-    "links": [
-     {
-      "text": "Game Boy",
-      "title": "Game Boy",
-      "url": "https://en.wikipedia.org/wiki/Game_Boy"
-     },
-     {
-      "text": "microcontroller",
-      "title": "Microcontroller",
-      "url": "https://en.wikipedia.org/wiki/Microcontroller"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "A developer has built Orange FM, a cartridge that turns Nintendo's Game Boy handheld console into an FM radio. The Game Boy fully controls it and can play the sound through its own speaker. The developer says this sets it apart from existing FM tuner accessories and relies on a rarely used cartridge feature.",
-     "The circuit board holds a microcontroller, a small computer on a single chip, along with memory, logic chips and a radio chip. It can receive signals through a built-in antenna or an external one, including attached headphones. Headphones plugged into the cartridge can play stereo sound.",
-     "The developer spent nearly two years on the project and went through seven versions of the circuit board. They describe it as their most complicated project so far, citing the crowded board and the demands of good FM reception.",
-     "InsideGadgets, a small Australian company that makes Game Boy cartridges and modifications, sells the device worldwide."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798432766,
-   "title": "FM Radio Cartridge for Game Boy",
-   "topics": [
-    "hardware",
-    "culture"
-   ],
-   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html"
-  },
-  "51083345": {
-   "article_status": "full",
-   "best_rank": 1,
-   "by": "eayurt",
-   "comments": 253,
-   "discussion": {
-    "additions": [
-     "A commenter who says they work on a team that builds agent software says AI now helps them work faster. They keep their phone free of AI apps to switch off.",
-     "A commenter who says they build products for a living says AI tools now finish tasks in minutes, so they constantly switch between jobs, which they find draining.",
-     "Several commenters say they now read less and skim more, and that the enjoyment of solving problems has faded."
-    ],
-    "comment_count": 253,
-    "comments_read": 120,
-    "disagreement": "Several commenters argue the feeling is a personal habit, not a result of AI. They say stepping away from screens, hobbies and time with people fixes it, and that the urge to keep up is largely self-made.",
-    "links": [
-     {
-      "label": "solve.it.com, a learning tool from the fast.ai team based on George Polya's book How To Solve It",
-      "url": "https://solve.it.com"
-     },
-     {
-      "label": "Wall Street Journal article on multitasking and burnout",
-      "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8?st=7gkew8&reflink=desktopwebshare_permalink"
-     },
-     {
-      "label": "Humin, a donation-based meditation app",
-      "url": "https://www.humin.org/wellbeing-tools/app"
-     }
-    ],
-    "main_view": "Most commenters say the tiredness comes less from AI itself than from a constant pull to build, ship and keep up. Several say they now struggle to rest because new tools make every idea feel possible.",
-    "model": "claude-haiku-5-5",
-    "passes": 2,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51083345",
-   "id": 51083345,
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 583,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Software worker says the rush around AI has left them exhausted",
-    "links": [
-     {
-      "text": "dopamine",
-      "title": "Dopamine",
-      "url": "https://en.wikipedia.org/wiki/Dopamine"
-     },
-     {
-      "text": "Goodreads",
-      "title": "Goodreads",
-      "url": "https://en.wikipedia.org/wiki/Goodreads"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a personal essay posted on Hacker News, a 15-year software worker describes being exhausted as AI rapidly changes work and daily life. The author says the change is happening blindly, without rules or order.",
-     "People now ask AI about a baby's night fever, recipes and problems with friends, the author writes. At work, problems once puzzled over for hours with a coworker are now solved in seconds. The author calls this perfect but unnatural, and believes it ends relationships, adding to the loneliness of remote work.",
-     "The author also argues that the speed releases dopamine, a brain chemical tied to reward, leading people to work more. Ideas for new apps now intrude during films, meals and workouts. One idea is a competitor to Goodreads, a website where readers rate books.",
-     "Although they first point to AI, the author concludes that people are the cause. The author blames human hunger and a herd-like rush to accept everything new."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798443527,
-   "title": "I'm Exhausted",
-   "topics": [
-    "ai",
-    "business"
-   ],
-   "url": null
-  },
-  "51083908": {
-   "article_status": "full",
-   "best_rank": 6,
-   "by": "NigelTufnel",
-   "comments": 22,
-   "discussion": {
-    "additions": [
-     "The author says he supplied the current board position, written in a standard notation called FEN, before every move. He says the models still struggled.",
-     "The author says he mostly got good positions with white and acceptable ones with black, but the AI played strongly after the opening.",
-     "One commenter notes that the models perform much worse when playing Chess960, a variant where the starting piece positions are shuffled."
-    ],
-    "comment_count": 22,
-    "comments_read": 22,
-    "disagreement": "Several commenters doubt that leaderboard ratings near 2000 mean the models are strong against human players. They argue that the ratings come from tests that do not measure human-style play, and that humans could exploit the models' weaknesses.",
-    "links": [
-     {
-      "label": "Game one commenter played against ChatGPT",
-      "url": "https://lichess.org/game/f6XY4dkQ"
-     },
-     {
-      "label": "Chess960 benchmark for language models",
-      "url": "https://glimmerindex.com/bench/chess?variant=chess960"
-     },
-     {
-      "label": "Leaderboard ranking language models at chess",
-      "url": "https://dubesor.de/chess/chess-leaderboard"
-     }
-    ],
-    "main_view": "Most commenters say the chess-playing AI models have improved a lot but still play badly against people. One commenter who played a game against ChatGPT says it made illegal moves and wrote odd comments.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51083908",
-   "id": 51083908,
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 63,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Software engineer beats two AI models at chess in ten games",
-    "links": [
-     {
-      "text": "large language models",
-      "title": "Large language model",
-      "url": "https://en.wikipedia.org/wiki/Large_language_model"
-     },
-     {
-      "text": "Elo",
-      "title": "Elo rating system",
-      "url": "https://en.wikipedia.org/wiki/Elo_rating_system"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a blog post, a software engineer says he beat the AI model Astra 6.2 by three games to two. He also beat another, Fable 5.2, five games to none. Both are large language models, AI systems that learn from vast amounts of text.",
-     "The author rates himself at 2100 in Elo, a score of chess playing strength, but says he was very rusty. He estimates Astra plays at about 1900 and Fable below 1000. Astra played one game he described as almost perfect, but made one illegal move in another. In every game, Fable broke either chess rules or the required move format at least once.",
-     "The author says both models played openings very well but gave him chances later. Their analysis of the games often missed key moments, including immediate checkmates, while sounding confident. He also criticizes litellm, free code for connecting programs to AI services, which he used in the experiment."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798446680,
-   "title": "Playing Chess with Astra and Fable",
-   "topics": [
-    "ai",
-    "programming"
-   ],
-   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/"
-  },
-  "51084032": {
-   "article_status": "full",
-   "best_rank": 3,
-   "by": "gwgundersen",
-   "comments": 56,
-   "discussion": {
-    "additions": [
-     "A commenter says the US government, not the labs alone, is pressing closed-model providers to limit cyber capabilities, based on press reports.",
-     "A commenter says the name Thinking Machines was already used by a 1980s and 1990s supercomputer maker, so the new company's name is confusing.",
-     "A commenter says the company has already released a small open-weights model, which other commenters had not mentioned."
-    ],
-    "comment_count": 56,
-    "comments_read": 49,
-    "disagreement": "One commenter argues that the big labs' cyber limits were pushed by the US government, not chosen freely, and that the same pressure would hit any US lab. Another argues that open models give bad actors an advantage over defenders, so limits are needed.",
-    "links": [
-     {
-      "label": "Wikipedia article on the Connection Machine supercomputer line",
-      "url": "https://en.wikipedia.org/wiki/Connection_Machine"
-     },
-     {
-      "label": "Wikipedia article on the original Thinking Machines Corporation",
-      "url": "https://en.wikipedia.org/wiki/Thinking_Machines_Corporation"
-     }
-    ],
-    "main_view": "Most commenters are skeptical of the company's pitch for AI that serves users rather than model makers. Many doubt that open models can be kept from being misused, and several say the company will eventually follow the profit path of its rivals.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51084032",
-   "id": 51084032,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 159,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "New Thinking Machines hire argues AI should strengthen people, not replace them",
-    "links": [
-     {
-      "text": "Thinking Machines",
-      "title": "Thinking Machines Lab",
-      "url": "https://en.wikipedia.org/wiki/Thinking_Machines_Lab"
-     },
-     {
-      "text": "alignment",
-      "title": "AI alignment",
-      "url": "https://en.wikipedia.org/wiki/AI_alignment"
-     },
-     {
-      "text": "Anthropic",
-      "title": "Anthropic",
-      "url": "https://en.wikipedia.org/wiki/Anthropic"
-     },
-     {
-      "text": "open-weight models",
-      "title": "Open-source artificial intelligence",
-      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a personal blog post, a new employee of the AI company Thinking Machines argues that AI should strengthen people and organizations rather than replace them. The author has joined its safety team to work on safety and alignment, meaning making AI act according to intended values.",
-     "The author says the prevailing vision in the San Francisco Bay Area is a \"machine god\" that beats humans at nearly every task. This would concentrate wealth and power in a few companies, the post argues. It prefers that each person and organization have an AI serving their own interests.",
-     "The author says leading AI developers increasingly compete with their own customers. The post cites Anthropic, maker of the Claude AI models, which restricts using Claude to build rival products.",
-     "Two challenges remain, according to the post: preventing catastrophic misuse and learning how to tailor AI to particular users. Misuse is harder to control with open-weight models, whose inner settings are released for anyone to run and modify."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798447368,
-   "title": "Joining Thinking Machines",
-   "topics": [
-    "ai",
-    "business"
-   ],
-   "url": "https://www.andyrdt.com/posts/joining-thinking-machines"
-  },
-  "51084326": {
-   "article_status": "unavailable",
-   "best_rank": 6,
-   "by": "illidan1000",
-   "comments": 867,
-   "discussion": {
-    "additions": [
-     "A commenter who says they are Cuban describes long repression and says most Cubans who could leave have done so. Other commenters say this account is from someone living in the U.S., not Cuba.",
-     "A commenter who says they have a colleague with family in Cuba says the island faced severe power outages after oil supplies from Venezuela stopped."
-    ],
-    "comment_count": 867,
-    "comments_read": 227,
-    "disagreement": "Some commenters argue that a hostile Cuban weapons program would justify strikes on dictatorships. One commenter says democratic nations should destroy weapons that could be used against them, whatever the government type.",
-    "links": [
-     {
-      "label": "New York Times live coverage of the Cuba strikes",
-      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
-     },
-     {
-      "label": "Guardian live updates on the strike",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
-     },
-     {
-      "label": "2026 U.S. National Defense Strategy document, which one commenter says does not mention Cuba",
-      "url": "https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-national-defense-strategy.pdf"
-     }
-    ],
-    "main_view": "Most commenters condemn the U.S. strike on Cuba as illegal and a distraction from the Epstein files. Many link it to the Iran war and to a long U.S. embargo that they say has hurt ordinary Cubans.",
-    "model": "claude-haiku-5-5",
-    "passes": 2,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51084326",
-   "id": 51084326,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 816,
-   "summary": {
-    "article_type": "news",
-    "headline": "US strikes military drone sites in Havana",
-    "links": [
-     {
-      "text": "Truth Social",
-      "title": "Truth Social",
-      "url": "https://en.wikipedia.org/wiki/Truth_Social"
-     },
-     {
-      "text": "F-35s",
-      "title": "Lockheed Martin F-35 Lightning II",
-      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
-     },
-     {
-      "text": "Bay of Pigs invasion",
-      "title": "Bay of Pigs Invasion",
-      "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "The United States attacked military targets in Havana early Monday, saying it aimed to destroy Cuba's attack drones, US media reported.",
-     "President Donald Trump said on Truth Social, his social media platform, that a military facility and naval shipyard at Havana's port were destroyed. He said Cuba had been building and testing drones there that could threaten the United States. He warned of a much more severe attack if Cuba made any offensive moves.",
-     "Defense Secretary Pete Hegseth said F-35s, stealth fighter jets, led the strikes. According to CBS News, the operation began at 2 am Eastern time and hit four warehouses. Officials told the network no further strikes were planned.",
-     "Cuba's government condemned the attack as a violation of international law, NBC News reported. The network called it the most direct military confrontation between the two countries since the 1961 Bay of Pigs invasion, a failed US-backed landing."
-    ],
-    "problems": [],
-    "sources": [
-     {
-      "label": "CBS News",
-      "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
-     },
-     {
-      "label": "NBC News",
-      "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
-     },
-     {
-      "label": "The Washington Post",
-      "url": "https://www.washingtonpost.com/world/2026/12/28/us-strikes-cuban-drone-missile-sites-trump-says/"
-     }
-    ],
-    "unchecked": false,
-    "via": "coverage"
-   },
-   "time": 1798448945,
-   "title": "U.S. has launched military strike on Cuba",
-   "topics": [
-    "policy"
-   ],
-   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
   },
   "51084377": {
    "article_status": "full",
@@ -2470,176 +483,6 @@
    ],
    "url": "https://xorvoid.com/milk_and_cookies.html"
   },
-  "51084462": {
-   "article_status": "full",
-   "best_rank": 14,
-   "by": "paraiuspau",
-   "comments": 53,
-   "discussion": {
-    "additions": [
-     "A commenter says the game had no official releases between version 3.4.3 and 3.6.0, though some point releases appeared in the gap, according to other commenters.",
-     "A commenter who says they have played for decades notes that the fastest human win on record takes about 49 minutes, according to a commenter's figure.",
-     "A commenter who says they built a bot for the 5.0 version says it outperforms an older bot called AutoAscend on average depth and experience level."
-    ],
-    "comment_count": 53,
-    "comments_read": 47,
-    "disagreement": "One commenter says the game changed too much in later versions and still plays the 2004 version, 3.4.3. Another says the addition of Orcish Town, a ruined version of the Minetown level, made the game worse.",
-    "links": [
-     {
-      "label": "Changelog for version 5.0.1",
-      "url": "https://github.com/NetHack/NetHack/blob/NetHack-5.0/doc/fixes5-0-1.txt"
-     },
-     {
-      "label": "NetHack Learning Environment, a research tool for training game-playing AI",
-      "url": "https://github.com/facebookresearch/nle"
-     },
-     {
-      "label": "November NetHack Tournament, a community competition",
-      "url": "https://tnnt.org/"
-     }
-    ],
-    "main_view": "Most commenters are fans of NetHack and say it remains a favorite after decades. Several talk about the old version history, the long gap between releases, and the fixes listed in the 5.0.1 changelog.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 2,
-   "hn_url": "https://news.ycombinator.com/item?id=51084462",
-   "id": 51084462,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "no_summary_reason": "No summary (Page had no usable article text)",
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 169,
-   "time": 1798449691,
-   "title": "NetHack 5.0.1",
-   "topics": [
-    "culture",
-    "programming"
-   ],
-   "url": "https://www.nethack.org/common/index.html"
-  },
-  "51085372": {
-   "article_status": "full",
-   "best_rank": 10,
-   "by": "Fraterkes",
-   "comments": 0,
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51085372",
-   "id": 51085372,
-   "image": "https://ivysly.com/theme/images/card.png",
-   "last_seen": 1798455822.3501909,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 4,
-   "summary": {
-    "article_type": "opinion",
-    "headline": "Blogger says AI has driven them to quit making games",
-    "links": [
-     {
-      "text": "agentic AI",
-      "title": "AI agent",
-      "url": "https://en.wikipedia.org/wiki/AI_agent"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "In a blog post on ivysly.com, the author says they are giving up making video games, at least for now, because of artificial intelligence.",
-     "The writer blames agentic AI, meaning tools that carry out tasks such as programming on their own. Fixing software bugs by hand now feels pointless, they argue, when paying $20 lets a computer do it. Relying on AI for code is also a trap, they write. They add that game design is hard to separate from programming, so using AI feels like hiring someone who misunderstands what they want.",
-     "The author also objects to hostility toward people who use AI, and says an online community ejected them for voicing optimism about it. They say they hate the AI companies but do not judge people merely for using the technology. They plan to return to making music and other projects, and leave open a return to games."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798454997,
-   "title": "I Give Up on Games",
-   "topics": [
-    "ai",
-    "culture"
-   ],
-   "url": "https://ivysly.com/blog/i-give-up-on-games"
-  },
-  "51085572": {
-   "article_status": "full",
-   "best_rank": 17,
-   "by": "agos",
-   "comments": 88,
-   "discussion": {
-    "additions": [
-     "Sterols are fat-like compounds that bees cannot make themselves and need from pollen. A commenter says the research identified which ones matter.",
-     "A commenter who says they follow patent work says the patent covers broad ideas as well as the specific yeast method, and that this could block competitors.",
-     "A commenter notes that the honeybee is a livestock animal in North America and is not native there. Another says invasive European bees dominate their yard and native bees are scarce."
-    ],
-    "comment_count": 88,
-    "comments_read": 38,
-    "disagreement": "One commenter says wild bees probably cannot be fed effectively, and that restoring native habitat and cutting pesticide use is the better route. Another says the chemicals could be supplied by planting specific flowers instead of adding them to feed.",
-    "links": [
-     {
-      "label": "Article about the bee feed research",
-      "url": "https://www.grilled.media/feed-a-bee/"
-     },
-     {
-      "label": "Video on an alternative beekeeping method",
-      "url": "https://youtu.be/QZOmXbiV9RY?is=yER6j22Ra-U0gQuR"
-     }
-    ],
-    "main_view": "Most commenters treat the finding as useful for honeybee keepers, since bees on managed farms are fed artificial diets that lack some nutrients. Several say it does not address the bigger problem of lost habitat and pesticide harm.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51085572",
-   "id": 51085572,
-   "image": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 298,
-   "summary": {
-    "article_type": "news",
-    "headline": "Nutrient supplement helped honeybee colonies raise up to 15 times more young",
-    "links": [
-     {
-      "text": "pupal stage",
-      "title": "Pupa",
-      "url": "https://en.wikipedia.org/wiki/Pupa"
-     },
-     {
-      "text": "sterols",
-      "title": "Sterol",
-      "url": "https://en.wikipedia.org/wiki/Sterol"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "Researchers led by the University of Oxford found that adding nutrients missing from artificial bee feed sharply increased the rearing of young. Colonies raised up to 15 times as many larvae to the pupal stage, when they transform into adults. The study appeared in the journal Nature in August 2025.",
-     "The nutrients are sterols, fatty compounds bees need for development and normally get from pollen. The team altered a yeast to produce six of them, then fed it to colonies in enclosed greenhouses for three months.",
-     "A separate study of a related feed, led by Washington State University, appeared in February 2026. It found that 85% of colonies given the feed survived winter, against about 71% on conventional feeds. Two of its co-authors are directors and shareholders of APIX Biosciences, a Belgian company involved in the research.",
-     "APIX announced plans to sell that feed in the United States from June 2026, and US suppliers now list it. It is not publicly confirmed whether it contains the Oxford team's yeast."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798456177,
-   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-   "topics": [
-    "science"
-   ],
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
-  },
   "51086379": {
    "article_status": "full",
    "best_rank": 19,
@@ -2687,511 +530,6 @@
     "programming"
    ],
    "url": "https://dotat.at/@/2026-12-02-approx-count.html"
-  },
-  "51086611": {
-   "article_status": "full",
-   "best_rank": 5,
-   "by": "helsinkiandrew",
-   "comments": 331,
-   "discussion": {
-    "additions": [
-     "A commenter who says they work with bio research labs says AI tools have become close to necessary for grant competitiveness, so cutting them off is hard for scientists.",
-     "A commenter notes that Anthropic's Claude Conjectures grant terms include a clause that lets the company keep similar ideas, which some say explains the emails.",
-     "A commenter says Anthropic has said it reads some chats to find unintended use, which they say was discussed on Hacker News earlier."
-    ],
-    "comment_count": 331,
-    "comments_read": 176,
-    "disagreement": "Several commenters argue the researcher's account is weak. Independent researchers often reach the same ideas, and the researcher may have been contacted for a legitimate collaboration. A tweet is not solid evidence.",
-    "links": [
-     {
-      "label": "Original news report, likely the source of the emailed-ideas claim",
-      "url": "https://www.yna.co.kr/view/AKR20261224165100017"
-     },
-     {
-      "label": "Site where users can upload AI reasoning traces for open model training",
-      "url": "https://commontraces.org/"
-     }
-    ],
-    "main_view": "Most commenters treat the story as credible enough to act on, and many say they are cancelling Anthropic subscriptions and moving to open-weight models or other providers. Several others say the claims rest on one unverified social media post and need proof.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 2,
-   "hn_url": "https://news.ycombinator.com/item?id=51086611",
-   "id": 51086611,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "no_summary_reason": "No summary (Page had no usable article text)",
-   "read_via": "x",
-   "read_via_url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "reader_version": 2,
-   "score": 1075,
-   "time": 1798461377,
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "topics": [
-    "ai",
-    "business"
-   ],
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211"
-  },
-  "51086663": {
-   "article_status": "full",
-   "best_rank": 19,
-   "by": "djbonka",
-   "comments": 152,
-   "discussion": {
-    "additions": [
-     "A commenter who says they worked for ChaCha, a paid text-message search service, in college says the job was answering searches by SMS.",
-     "The site's developer replied in the thread that answering time limits and a 30-second extension button exist, and that new features were being built in response to feedback.",
-     "Commenters note the site gives credits for answering and charges credits for asking, which they say may have shaped the lack of questions."
-    ],
-    "comment_count": 152,
-    "comments_read": 126,
-    "disagreement": "Several commenters say the answers are not useful. One says most questions got idiotic replies, and another says they would want longer, five to ten minute answers rather than sixty seconds. A few doubt the site can tell human answers from AI-written ones.",
-    "links": [
-     {
-      "label": "Wikipedia page on ChaCha, a text-message search service",
-      "url": "https://en.wikipedia.org/wiki/ChaCha_%28search_engine%29"
-     },
-     {
-      "label": "Satirical site where people answer AI-style questions with human replies",
-      "url": "https://youraislopbores.me/"
-     },
-     {
-      "label": "Amazon Mechanical Turk, a paid human task marketplace",
-      "url": "https://www.mturk.com/how-it-works"
-     }
-    ],
-    "main_view": "Most commenters enjoy the idea of asking questions and getting answers from real people instead of AI. Many compare it to older sites such as Yahoo Answers, Aardvark and ChaCha, and to the satirical site youraislopbores.me.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51086663",
-   "id": 51086663,
-   "image": "https://somebodygpt.com/og.png?v=2",
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 319,
-   "summary": {
-    "article_type": "release",
-    "headline": "Somebody website lets strangers answer questions in place of AI",
-    "links": [
-     {
-      "text": "ChatGPT",
-      "title": "ChatGPT",
-      "url": "https://en.wikipedia.org/wiki/ChatGPT"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "A website called Somebody lets users put questions to a stranger who answers in the role of an artificial intelligence. The site invites people to ask as they would ask ChatGPT, a chatbot that writes answers to users' prompts.",
-     "The person on shift receives the question and has 120 seconds to reply with text or a drawing. Users can also take shifts themselves. Asking costs credits, answering earns them, and each user starts with 25.",
-     "The site calls itself a fake AI and jokes that it is \"slower, moodier and wrong more often.\" It is free and requires no sign-up or email address. Users get a random name and a code for moving to another device.",
-     "The rules bar names, contact details, arranging to meet, and hateful or sexual content."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798461581,
-   "title": "SomebodyGPT – Humans Replace AI",
-   "topics": [
-    "ai",
-    "culture"
-   ],
-   "url": "https://somebodygpt.com/"
-  },
-  "51086720": {
-   "article_status": "full",
-   "best_rank": 10,
-   "by": "tiangolo",
-   "comments": 32,
-   "discussion": {
-    "additions": [
-     "A commenter says they tested this and an HTTP endpoint returned fewer fields than the same function exposed as an MCP tool.",
-     "A commenter who says they build agent tools at their company describes routing MCP calls through the normal API server so existing auth rules still apply.",
-     "Another commenter says the new integration only bundles the existing FastMCP library, so users who already install it see no change."
-    ],
-    "comment_count": 32,
-    "comments_read": 22,
-    "disagreement": "Some commenters argue MCP adds real value beyond a plain REST API, such as standard ways to handle auth, tool discovery, and forms. Others say it is just a thin wrapper that a REST endpoint or OpenAPI document could already provide.",
-    "links": [],
-    "main_view": "Most commenters focus on security. They say FastAPI's route-level login checks do not carry over to MCP tools, so an agent may reach data a normal endpoint would hide.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51086720",
-   "id": 51086720,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 117,
-   "summary": {
-    "article_type": "tutorial",
-    "headline": "FastAPI adds a built-in way to offer tools to AI assistants",
-    "links": [
-     {
-      "text": "FastAPI",
-      "title": "FastAPI",
-      "url": "https://en.wikipedia.org/wiki/FastAPI"
-     },
-     {
-      "text": "Model Context Protocol",
-      "title": "Model Context Protocol",
-      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol"
-     },
-     {
-      "text": "Python",
-      "title": "Python (programming language)",
-      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
-     },
-     {
-      "text": "authentication",
-      "title": "Authentication",
-      "url": "https://en.wikipedia.org/wiki/Authentication"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "FastAPI, a tool for building web services, now lets developers add an MCP server to their applications, according to its documentation. The Model Context Protocol (MCP), a standard connecting AI applications to outside tools, lets assistants such as Claude or ChatGPT use them.",
-     "The feature relies on FastMCP, an add-on software package. Developers can mark a function in Python, a widely used programming language, as a tool. In the documentation's example, an assistant can check whether an online store has an item in stock. Simple functions can serve both as AI tools and as ordinary web addresses in the same application.",
-     "The documentation warns that, by default, anyone who can reach the MCP server can use its tools. Login checks set up through FastAPI's usual system do not apply to them. To protect the server, developers must set up authentication, or identity checks, through FastMCP."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798461806,
-   "title": "FastAPI now supports MCP (powered by FastMCP)",
-   "topics": [
-    "ai",
-    "programming"
-   ],
-   "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
-  },
-  "51086990": {
-   "article_status": "full",
-   "best_rank": 4,
-   "by": "ersinesen",
-   "comments": 21,
-   "discussion": {
-    "additions": [
-     "A commenter says the talk at about the 34-minute mark reports that SpaceX fixed the file-transfer daemon, a small network service, on the same calendar day the report was filed.",
-     "Another commenter says the vendors they have dealt with usually answer within a month, extend the timeline after six months, and patch after about a year.",
-     "One commenter finds it odd that SpaceX spent so much on security yet did not update the Linux kernel, the core of the operating system."
-    ],
-    "comment_count": 21,
-    "comments_read": 9,
-    "disagreement": "One commenter says it is wrong for safety-critical systems to be updated on the fly, and notes that some regulators treat such over-the-air changes as safety-relevant modifications.",
-    "links": [
-     {
-      "label": "Video recording of the 40C3 conference talk on the Starlink terminal hack",
-      "url": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal"
-     }
-    ],
-    "main_view": "Most commenters praise SpaceX for patching the flaw the same day the researchers reported it. Several say that speed is rare among hardware and router makers, who often take months to reply.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51086990",
-   "id": 51086990,
-   "image": "https://usercontent.events.ccc.de/congress/2026/hub/usercontent/e/fd1d61b9a6b3/e/fd1d61b9a6b3/41cbd86aae841975.webp",
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 159,
-   "summary": {
-    "article_type": "other",
-    "headline": "Researchers say they hacked Starlink's user terminal over local networks",
-    "links": [
-     {
-      "text": "firmware",
-      "title": "Firmware",
-      "url": "https://en.wikipedia.org/wiki/Firmware"
-     },
-     {
-      "text": "remote code execution",
-      "title": "Arbitrary code execution",
-      "url": "https://en.wikipedia.org/wiki/Arbitrary_code_execution"
-     },
-     {
-      "text": "sandbox",
-      "title": "Sandbox (computer security)",
-      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)"
-     },
-     {
-      "text": "kernel",
-      "title": "Kernel (operating system)",
-      "url": "https://en.wikipedia.org/wiki/Kernel_(operating_system)"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "Security researchers say they took full control of the Starlink User Terminal, or Dish, with access only to its local network. The terminal connects users to SpaceX's satellite internet service.",
-     "In a description of their conference talk, they call it, to their knowledge, the first such remote attack covering every step. Earlier research at the Belgian university KU Leuven required physically tampering with the device.",
-     "The team first took a terminal apart and copied its firmware, the built-in software that runs the device. They then found a flaw allowing remote code execution, meaning they could run their own programs on it. Finally, they escaped its sandbox, a barrier limiting what a program can reach. They did this by adapting an existing flaw in the kernel, the core of the operating system.",
-     "The researchers say they disclosed their findings to SpaceX, which has deployed fixes. According to the description, Starlink's growing use in military conflicts has made it an attractive target for sophisticated attackers."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798463220,
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "topics": [
-    "security",
-    "hardware"
-   ],
-   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
-  },
-  "51087429": {
-   "article_status": "partial",
-   "best_rank": 2,
-   "by": "hellcow",
-   "comments": 82,
-   "discussion": {
-    "additions": [
-     "OpenSSH developer Damien Miller has said the project needs more public information about the reasons for moving away from 256-bit elliptic curve cryptography before adding more options based on it.",
-     "A commenter who says they tracked the release notes notes that most of the listed bugs are logic errors rather than memory safety problems. The commenter says the fixes are routine rather than urgent.",
-     "One commenter says OpenSSH on Linux relies on OpenSSL, which uses hedged nonces for signatures, so private keys are safe if the client has a sound random number source."
-    ],
-    "comment_count": 82,
-    "comments_read": 56,
-    "disagreement": "Several commenters ask for public evidence before ECC is dropped, arguing that the 256-bit curve still looks strong and that the reason for the change has not been explained. One commenter says the stated threat to 256-bit curves is only a rumor.",
-    "links": [
-     {
-      "label": "Damien Miller's mailing list message on the move away from 256-bit ECC",
-      "url": "https://lists.mindrot.org/pipermail/openssh-unix-dev/2026-December/042959.html"
-     },
-     {
-      "label": "Ubuntu post-quantum cryptography package preview",
-      "url": "https://discourse.ubuntu.com/t/early-preview-post-quantum-cryptography-ppa-for-ubuntu-24-04-lts-noble/93084"
-     },
-     {
-      "label": "Package archive with a post-quantum OpenSSH build",
-      "url": "https://launchpad.net/%7Enovid/+archive/ubuntu/openssh-pq"
-     }
-    ],
-    "main_view": "Most commenters focus on the new post-quantum and ECDSA changes, with many treating the move away from Ed25519 as a debated shift. Others praise the large number of bug fixes but note most are minor.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51087429",
-   "id": 51087429,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 348,
-   "summary": {
-    "article_type": "release",
-    "headline": "OpenSSH 10.7 fixes many bugs and shifts toward quantum-resistant encryption",
-    "links": [
-     {
-      "text": "OpenSSH",
-      "title": "OpenSSH",
-      "url": "https://en.wikipedia.org/wiki/OpenSSH"
-     },
-     {
-      "text": "open-source software",
-      "title": "Open-source software",
-      "url": "https://en.wikipedia.org/wiki/Open-source_software"
-     },
-     {
-      "text": "post-quantum cryptography",
-      "title": "Post-quantum cryptography",
-      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
-     },
-     {
-      "text": "quantum computers",
-      "title": "Quantum computing",
-      "url": "https://en.wikipedia.org/wiki/Quantum_computing"
-     },
-     {
-      "text": "ECDSA",
-      "title": "Elliptic Curve Digital Signature Algorithm",
-      "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "The OpenSSH project released version 10.7 of its software for secure remote logins and file transfers on December 28, 2026. It fixes an unusually large number of bugs, including some security flaws.",
-     "The team says it made more changes in the 2.5 months since version 10.6 than in all of 2025. It credits reports from many community members and from Anthropic's scanner for open-source software, whose code is public. The team says most of the listed security bugs have limited impact or are hard to exploit. The exceptions are the first three, including one that lets a hostile server attack a user's computer under a non-default setting.",
-     "The release also begins the project's response to growing uncertainty about some current encryption methods. It aims to move quickly to post-quantum cryptography, meaning methods designed to resist attacks by quantum computers. New user keys will now use a stronger type by default, called ECDSA P-384."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798465303,
-   "title": "OpenSSH 10.7",
-   "topics": [
-    "security",
-    "programming"
-   ],
-   "url": "https://www.openssh.org/releasenotes.html"
-  },
-  "51089265": {
-   "article_status": "unavailable",
-   "best_rank": 8,
-   "by": "mysterydip",
-   "comments": 26,
-   "discussion": {
-    "additions": [
-     "A commenter who says they built a QBasic emulator reports that this version lacks some features, including PRINT USING and certain DIM declarations. They say it also adds virtual hardware such as a modem.",
-     "One commenter reports that opening the SNAKE.BAS sample file gave an internal error.",
-     "A commenter who says they learned on a 1980s-era computer says the text-based early versions of QBasic were a strong start, and that reading the built-in help was key."
-    ],
-    "comment_count": 26,
-    "comments_read": 25,
-    "disagreement": "Several commenters question whether the site was vibe-coded, meaning mostly generated by AI, and one says the answer does not matter if the tool works well. One commenter who built a similar emulator says this one has bugs, such as a music playback pitch that is an octave too low.",
-    "links": [
-     {
-      "label": "QBasically emulator project mentioned by a commenter who built a similar tool",
-      "url": "https://qbasic-core.specr.net"
-     },
-     {
-      "label": "Blue, a browser-based code editor inspired by Turbo C and Turbo Pascal",
-      "url": "https://codazoda.github.io/blue/"
-     },
-     {
-      "label": "Related browser project shared as a further read",
-      "url": "https://danbri.github.io/isle_of_glitch/magpie/zlash/"
-     }
-    ],
-    "main_view": "Most commenters enjoy the nostalgia for QBasic, the blue-screen programming tool from 1991, and many say it was their first step into coding. Several note the browser version, QBasically, is a fun way to revisit it.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 0,
-   "hn_url": "https://news.ycombinator.com/item?id=51089265",
-   "id": 51089265,
-   "image": "https://www.qbasically.com/og.png",
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "no_summary_reason": "Article not accessible (too little text on the page)",
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 76,
-   "time": 1798472459,
-   "title": "QBasically",
-   "topics": [
-    "culture"
-   ],
-   "url": "https://www.qbasically.com/"
-  },
-  "51089303": {
-   "article_status": "full",
-   "best_rank": 7,
-   "by": "hackthemack",
-   "comments": 66,
-   "discussion": {
-    "additions": [
-     "A commenter says Magic Online is no longer run by Wizards, having been handed to Daybreak Games in 2021. Most players use the Arena app instead.",
-     "A commenter says the company later sent private investigators to harass a YouTuber after a card mix-up, citing a Polygon report.",
-     "A commenter who says they know labor research describes quitting as a tool for change mainly when jobs are plentiful."
-    ],
-    "comment_count": 66,
-    "comments_read": 29,
-    "disagreement": "Several commenters argue that unions can slow a company's ability to change and can contribute to decline over time. One commenter says unionized firms often go bankrupt, though others dispute that unions cause this.",
-    "links": [
-     {
-      "label": "Daybreak Games status page for Magic Online",
-      "url": "https://www.daybreakgames.com/status"
-     },
-     {
-      "label": "Polygon report on the Pinkerton raid over leaked cards",
-      "url": "https://www.polygon.com/23695923/mtg-aftermath-pinkerton-raid-leaked-cards/"
-     }
-    ],
-    "main_view": "Most commenters welcome the union and hope it will push Wizards of the Coast to treat creative staff better. Several say the company has made poor product choices for years.",
-    "model": "claude-haiku-5-5",
-    "passes": 1,
-    "problems": [],
-    "unchecked": false
-   },
-   "fetch_attempts": 1,
-   "hn_url": "https://news.ycombinator.com/item?id=51089303",
-   "id": 51089303,
-   "image": "https://www.wargamer.com/wp-content/sites/wargamer/2026/06/mtg-union-workers-union-vote.jpg",
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 182,
-   "summary": {
-    "article_type": "news",
-    "headline": "Magic and D&D makers vote to unionize by wide margins",
-    "links": [
-     {
-      "text": "Magic: The Gathering",
-      "title": "Magic: The Gathering",
-      "url": "https://en.wikipedia.org/wiki/Magic:_The_Gathering"
-     },
-     {
-      "text": "Dungeons & Dragons",
-      "title": "Dungeons & Dragons",
-      "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons"
-     },
-     {
-      "text": "Wizards of the Coast",
-      "title": "Wizards of the Coast",
-      "url": "https://en.wikipedia.org/wiki/Wizards_of_the_Coast"
-     },
-     {
-      "text": "National Labor Relations Board",
-      "title": "National Labor Relations Board",
-      "url": "https://en.wikipedia.org/wiki/National_Labor_Relations_Board"
-     }
-    ],
-    "model": "claude-sonnet-5-6",
-    "paragraphs": [
-     "Staff who make the card game Magic: The Gathering and the role-playing game Dungeons & Dragons have voted to unionize. They work at Wizards of the Coast, the company behind both games, and announced the win on December 4.",
-     "Results published by the National Labor Relations Board, the US agency that oversees union elections, show wide margins. In Studio X, the team behind Magic and Cardfight Vanguard, 131 of 158 votes, or 83%, backed the union. The Dungeons & Dragons team voted 50 to 4 in favor, or 93%. The yes votes amounted to 58% and 68% of eligible staff, respectively.",
-     "The company had refused in October to recognize the union voluntarily and asked for a secret-ballot election. It said it could best build games and a good workplace by dealing directly with employees, but would respect the result. Before the results were known, it began recruiting a director of labor relations."
-    ],
-    "problems": [],
-    "sources": [],
-    "unchecked": false,
-    "via": null
-   },
-   "time": 1798472605,
-   "title": "Magic the Gathering and D&D staff have unionized",
-   "topics": [
-    "business",
-    "culture"
-   ],
-   "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
   },
   "51090336": {
    "article_status": "full",
@@ -3352,29 +690,6 @@
     "programming"
    ],
    "url": "https://lava.security/blog/ansible-galaxy-compromise"
-  },
-  "51090817": {
-   "article_status": "unavailable",
-   "best_rank": 16,
-   "by": "ck2",
-   "comments": 10,
-   "fetch_attempts": 0,
-   "hn_url": "https://news.ycombinator.com/item?id=51090817",
-   "id": 51090817,
-   "last_seen": 1798480977.6279714,
-   "media_checked": true,
-   "no_summary_reason": "Article not accessible (paywall or access blocked)",
-   "read_via": null,
-   "read_via_url": null,
-   "reader_version": 2,
-   "score": 30,
-   "time": 1798478638,
-   "title": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
-   "topics": [
-    "security",
-    "policy"
-   ],
-   "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w"
   },
   "51091612": {
    "article_status": "full",
@@ -4961,6 +2276,90 @@
    ],
    "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027"
   },
+  "51103500": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "bookofjoe",
+   "comments": 38,
+   "discussion": {
+    "additions": [
+     "A commenter who says they once built a similar scanner in 2002 with a flatbed scanner and no AI points to an earlier project that did the same thing.",
+     "A commenter who says they studied vinyl playback notes that a physical stylus cleans dust from grooves, so non-contact reading may wear the record less but may also lose quality.",
+     "A commenter who says they run a wildlife project with an iPhone reports that each new phone model has let them photograph smaller insects, including some under 1 mm long."
+    ],
+    "comment_count": 38,
+    "comments_read": 35,
+    "disagreement": "Several commenters say the project shows how AI lowers the bar for hobby experiments, and one argues that this is worth doing even if the output is not new. Others call such experiments wasteful, since a turntable already plays records.",
+    "links": [
+     {
+      "label": "Digital Needle, a 2002 project that read records with a flatbed scanner",
+      "url": "https://ofersp.github.io/digital_needle/"
+     },
+     {
+      "label": "Preservation center article on using microscopy to read record grooves",
+      "url": "https://www.nedcc.org/audio-preservation/understanding-irene"
+     },
+     {
+      "label": "Commercial company offering optical record reading",
+      "url": "https://www.elpj.com/"
+     }
+    ],
+    "main_view": "Most commenters say the camera work is the real story, since high-resolution phone cameras make the image good enough for old signal-processing methods to read the grooves. Several argue the AI part matters less than the hardware.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51103500",
+   "id": 51103500,
+   "image": "https://petapixel.com/assets/uploads/2026/12/vinylrecord-photo-deposit.jpg",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 66,
+   "summary": {
+    "article_type": "news",
+    "headline": "Researcher uses iPhone video and AI to recover vinyl record sound",
+    "links": [
+     {
+      "text": "OpenAI",
+      "title": "OpenAI",
+      "url": "https://en.wikipedia.org/wiki/OpenAI"
+     },
+     {
+      "text": "macro lens",
+      "title": "Macro photography",
+      "url": "https://en.wikipedia.org/wiki/Macro_photography"
+     },
+     {
+      "text": "Library of Congress",
+      "title": "Library of Congress",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Congress"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Researcher Matt Beton has reconstructed recognizable sound from a vinyl record using only images captured with an iPhone camera, PetaPixel reports. The project also used GPT 6.3 Astra, an AI model from OpenAI.",
+     "Beton filmed the spinning record with an iPhone 17 Pro Max and its macro lens, which allows extreme close-ups. Record grooves are shaped by the original sound waves, so images of them can be turned back into audio. Beton says about 50 grooves, roughly 90 seconds of audio, were fully in focus.",
+     "The results do not sound good and fall well short of a standard turntable, according to PetaPixel. The biggest limit is the resolution of the phone's camera.",
+     "The idea of reading records with images is not new. In 2012 the Library of Congress, the US national library, described IRENE/3-D. That system uses detailed imaging to recover and preserve audio from old recordings."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798551198,
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+   "topics": [
+    "science",
+    "ai"
+   ],
+   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"
+  },
   "51104011": {
    "article_status": "full",
    "best_rank": 1,
@@ -5351,6 +2750,71 @@
     "hardware"
    ],
    "url": "https://john-leitch.github.io/win31.html"
+  },
+  "51104900": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "zdw",
+   "comments": 20,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51104900",
+   "id": 51104900,
+   "image": "https://aartaka.me/assets/plaintext-formats.png",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 62,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger Artyom Bologov praises simple plain-text file formats",
+    "links": [
+     {
+      "text": "TSV",
+      "title": "Tab-separated values",
+      "url": "https://en.wikipedia.org/wiki/Tab-separated_values"
+     },
+     {
+      "text": ".INI files",
+      "title": "INI file",
+      "url": "https://en.wikipedia.org/wiki/INI_file"
+     },
+     {
+      "text": "JSON",
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON"
+     },
+     {
+      "text": "Brainfuck",
+      "title": "Brainfuck",
+      "url": "https://en.wikipedia.org/wiki/Brainfuck"
+     },
+     {
+      "text": "Markdown",
+      "title": "Markdown",
+      "url": "https://en.wikipedia.org/wiki/Markdown"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, Artyom Bologov argues that some formats built from plain text characters are elegant, though he still prefers hypertext.",
+     "He praises spreadsheets made with Nebu, an editor that offers only 12 operations, including sums and products. Its spreadsheets are saved as CSV or TSV files, simple tables with values separated by commas or tabs.",
+     "Bologov calls .INI files, a basic way of listing program settings, the best configuration format. He finds JSON, a widely used format for structured data, too cluttered and inflexible. He also criticizes YAML, another settings format, as overly complex.",
+     "The author also endorses Brainfuck, a minimalist programming language, as the simplest usable one. He rejects Markdown, a popular shorthand for formatting text, as \"terrible\". Still, he says he would probably use YAML, despite disliking it, if a situation required it."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798557515,
+   "title": "Nice Plaintext Formats",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://aartaka.me/plaintext-formats.html"
   },
   "51104907": {
    "article_status": "unavailable",
@@ -6873,6 +4337,71 @@
    ],
    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
   },
+  "51119028": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "pgmesa",
+   "comments": 0,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51119028",
+   "id": 51119028,
+   "image": "https://opengraph.githubassets.com/1/pgmesa/raxis",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 11,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer rebuilds the core of AI software PyTorch as Raxis",
+    "links": [
+     {
+      "text": "PyTorch",
+      "title": "PyTorch",
+      "url": "https://en.wikipedia.org/wiki/PyTorch"
+     },
+     {
+      "text": "C++",
+      "title": "C++",
+      "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+     },
+     {
+      "text": "GPUs",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     },
+     {
+      "text": "alpha",
+      "title": "Software release life cycle",
+      "url": "https://en.wikipedia.org/wiki/Software_release_life_cycle"
+     },
+     {
+      "text": "convolutions",
+      "title": "Convolution",
+      "url": "https://en.wikipedia.org/wiki/Convolution"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A developer has released Raxis, a rebuilt version of the core of PyTorch, free software widely used to build AI models. The author says the project began as a way to understand how PyTorch works inside. The goal then became code that curious readers can follow from start to finish.",
+     "Raxis is written in C++, a programming language often used for fast software, and can be used from Python. It runs on ordinary processors and on NVIDIA GPUs, chips that do many calculations in parallel. The developer labels it alpha, an early stage of development.",
+     "According to the developer's tests on one eight-core processor, Raxis typically took 0.87 times as long as PyTorch per operation. Some tasks were much slower, including certain convolutions, a calculation used in image recognition. On an NVIDIA graphics chip, training one image model took 3.6 minutes with Raxis and 2.0 with PyTorch.",
+     "The developer has also written a series of blog articles explaining the ideas behind both, and describes where AI tools helped."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798639521,
+   "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/pgmesa/raxis"
+  },
   "51119282": {
    "article_status": "full",
    "best_rank": 18,
@@ -8029,16 +5558,45 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "jacobedawson",
-   "comments": 309,
+   "comments": 426,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow the standards work says the schedule sets P-256 and Ed25519 as disallowed after December 31, 2027, except for checking old signatures.",
+     "A commenter notes that the German security agency BSI warned of the same risk on December 18, before the US statement.",
+     "A commenter says YubiKey hardware tokens still do not support post-quantum algorithms, which makes the deadlines hard for many users to meet."
+    ],
+    "comment_count": 426,
+    "comments_read": 119,
+    "disagreement": "Several commenters argue the two-year timeline is too short for global systems, and that the warnings may be overstated because no practical break has been shown. One commenter says the deadlines look like a sign of real danger, while others call it guesswork.",
+    "links": [
+     {
+      "label": "NIST announcement of the joint statement on post-quantum cryptography",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+     },
+     {
+      "label": "NIST timeline for moving to post-quantum algorithms",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+     },
+     {
+      "label": "NIST report 8547 with the transition schedule",
+      "url": "https://csrc.nist.gov/pubs/ir/8547/final"
+     }
+    ],
+    "main_view": "Most commenters say the new deadlines are driven by a suspected classical attack that weakens elliptic curve cryptography, with P-256 and Ed25519 most at risk. Many note that NIST and NSA have not said what the attack is, which leaves readers guessing.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51125724",
    "id": 51125724,
-   "last_seen": 1798696929.1362183,
+   "last_seen": 1798740233.5001361,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 467,
+   "score": 679,
    "summary": {
     "article_type": "release",
     "headline": "NIST speeds up shift away from encryption vulnerable to quantum computers",
@@ -8082,7 +5640,7 @@
     "via": null
    },
    "time": 1798670852,
-   "title": "NIST – Cryptographic Algorithm Transitions",
+   "title": "Cryptographic Algorithm Transitions",
    "topics": [
     "security",
     "science"
@@ -8291,6 +5849,1180 @@
     "security"
    ],
    "url": "https://declauding.org/"
+  },
+  "51129807": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "_ZeD_",
+   "comments": 59,
+   "discussion": {
+    "additions": [
+     "A commenter notes that F-Droid's own anti-features note says the build still contacts Google translation and autofill servers, even with both features turned off. Another says those requests should fail because most forks lack the Google keys they need.",
+     "A commenter says Chromium can play DRM-protected video, meaning content locked by digital rights management, once the missing components are added by hand. Another says streaming services like Tidal also use DRM.",
+     "A commenter says F-Droid's build system has had problems and is not fully trustworthy."
+    ],
+    "comment_count": 59,
+    "comments_read": 34,
+    "disagreement": "One commenter says Brave works well and blocks ads better than other options. Others reply that Brave is a Chromium fork with added features that critics call adware.",
+    "links": [
+     {
+      "label": "Unofficial F-Droid Chromium build project",
+      "url": "https://github.com/AcideFluorhydrique/chromium-fdroid"
+     },
+     {
+      "label": "Cromite, a follow-up to the Bromite Chromium fork",
+      "url": "https://github.com/uazo/cromite"
+     },
+     {
+      "label": "F-Droid tracking item for building Chromium directly",
+      "url": "https://gitlab.com/fdroid/fdroiddata/-/work_items/3911"
+     }
+    ],
+    "main_view": "Most commenters doubt the F-Droid Chromium build will last, since earlier Chromium forks on the store were often abandoned. Several say the build looks AI-generated and may be a temporary curiosity.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51129807",
+   "id": 51129807,
+   "image": "https://f-droid.org/repo/org.chromium.chrome.fdroid/en-US/icon_9dQ9ZD8dzbpA6nz0T2g0IacZWMNIC4FzX5xQ_91Fg24=.png",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 204,
+   "summary": {
+    "article_type": "release",
+    "headline": "F-Droid offers an unofficial Android version of the Chromium browser",
+    "links": [
+     {
+      "text": "F-Droid",
+      "title": "F-Droid",
+      "url": "https://en.wikipedia.org/wiki/F-Droid"
+     },
+     {
+      "text": "Chromium",
+      "title": "Chromium (web browser)",
+      "url": "https://en.wikipedia.org/wiki/Chromium_(web_browser)"
+     },
+     {
+      "text": "microG",
+      "title": "MicroG",
+      "url": "https://en.wikipedia.org/wiki/MicroG"
+     },
+     {
+      "text": "rendering engine",
+      "title": "Browser engine",
+      "url": "https://en.wikipedia.org/wiki/Browser_engine"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "F-Droid, an app store for free and open-source Android software, now lists a build of Chromium. Chromium is the open-source web browser that Google Chrome is built from. Google and the Chromium project do not make, endorse or support this version.",
+     "F-Droid says it changes only what is needed to build the browser from free software. It replaces Google Play services with microG, a free substitute, and removes some other Google components. Features that need Google's services may be missing or work only partly. The build also skips the first-run screens, so usage and crash reports stay off.",
+     "The rendering engine, which turns web code into visible pages, is unchanged. Like standard Chromium, the browser connects to Google services by default and uses Google for searches. Users can change the search engine in the settings.",
+     "New stable versions are built automatically, usually a day or two after Google's releases. The listed version requires Android 10 or newer, and its download is 353 MiB."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798703352,
+   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/"
+  },
+  "51129845": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "sunmodza",
+   "comments": 34,
+   "discussion": {
+    "additions": [
+     "The author says picgrep caches results by file content, so adding a folder only processes new images and renaming files does not trigger new work.",
+     "The author says counting works per image, so a burst of five similar photos gives five matches. Burst shots are not grouped yet.",
+     "A commenter who says they have tried the tool reports it worked reasonably well on their image folders."
+    ],
+    "comment_count": 34,
+    "comments_read": 32,
+    "disagreement": "One commenter asks the Hacker News moderators whether the post's popularity is artificial, and says most comments look like bot output. Another doubts the tool can handle very large photo libraries without a vector index, a type of search database built for fast lookup.",
+    "links": [
+     {
+      "label": "ripgrep-all, a search tool that reads many file formats",
+      "url": "https://github.com/phiresky/ripgrep-all"
+     },
+     {
+      "label": "picgrep documentation and benchmarks",
+      "url": "https://sunmodza.github.io/picgrep/"
+     }
+    ],
+    "main_view": "Most commenters like the idea of searching images with plain-language style queries, and several say they would try it on their own photos. Many compare it with ripgrep-all, which searches inside other file types, and with rclip, a CLIP-based image search tool.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51129845",
+   "id": 51129845,
+   "image": "https://opengraph.githubassets.com/1/sunmodza/picgrep",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 159,
+   "summary": {
+    "article_type": "release",
+    "headline": "Picgrep tool searches photo folders on a user's own computer",
+    "links": [
+     {
+      "text": "optical character recognition",
+      "title": "Optical character recognition",
+      "url": "https://en.wikipedia.org/wiki/Optical_character_recognition"
+     },
+     {
+      "text": "CLIP",
+      "title": "Contrastive language–image pre-training",
+      "url": "https://en.wikipedia.org/wiki/Contrastive_language%E2%80%93image_pre-training"
+     },
+     {
+      "text": "AI agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "MIT License",
+      "title": "MIT License",
+      "url": "https://en.wikipedia.org/wiki/MIT_License"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Picgrep, a free tool shown on Hacker News, searches image folders by their contents without sending pictures elsewhere. Users type commands to find, for example, two cats on a sofa with no dog.",
+     "The tool can count objects, check where they sit, filter out blurry shots and find near-duplicate photos. It also uses optical character recognition, which reads text inside images, to search screenshots or invoices. For open-ended descriptions, it uses CLIP, an AI model that matches pictures with words.",
+     "Its developers also aim it at AI agents, programs that carry out tasks such as coding with limited supervision. In their own test of 45 trials, agents using picgrep opened 50 images, against 390 without it. Their accuracy score rose from 0.787 to 0.953 out of 1, and fees for using the AI models fell from $0.154 to $0.087.",
+     "Picgrep runs on macOS, Linux and Windows. Its code carries the open-source MIT License, but some optional AI models bar commercial use or have other license conditions."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798703734,
+   "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://github.com/sunmodza/picgrep"
+  },
+  "51130170": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "jacquesm",
+   "comments": 405,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked at Sift says the firm's tools usually flag suspicious logins or purchases, and that DoorDash once used it. The commenter says Sift may have been used the same way for Anthropic.",
+     "A commenter says the Sift script was found in a cache folder under the Claude application support directory. Removing that folder clears the file, but it does not undo data already sent.",
+     "A commenter says they tested Claude Team in a web browser and could not reproduce the title leak. They say the firm still received the account ID before any text was typed."
+    ],
+    "comment_count": 405,
+    "comments_read": 162,
+    "disagreement": "A few commenters say the practice is legal under fraud-prevention exceptions in privacy laws, and that many AI tools already collect large amounts of user data. One commenter argues that a fraud tool may have a real security purpose, and that Anthropic's privacy policy covers this kind of sharing.",
+    "links": [
+     {
+      "label": "Anthropic list of subprocessors, which names Sift",
+      "url": "https://trust.anthropic.com/subprocessors"
+     },
+     {
+      "label": "Research paper finding that many chatbot sites leak chat titles to trackers",
+      "url": "https://arxiv.org/abs/2610.37467"
+     },
+     {
+      "label": "Anthropic privacy policy",
+      "url": "https://www.anthropic.com/legal/privacy"
+     }
+    ],
+    "main_view": "Most commenters say Anthropic's Claude apps sent chat titles, including personal health queries, to a third-party fraud firm called Sift, and they call this unacceptable. Many say the company hid the transfer behind a disguised subdomain, which made it look deliberate.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51130170",
+   "id": 51130170,
+   "image": "https://opengraph.githubassets.com/1/DavidBellamy/claude-sift-beacon-evidence",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 1178,
+   "summary": {
+    "article_type": "other",
+    "headline": "GitHub post says Claude Desktop sent chat titles to Sift",
+    "links": [
+     {
+      "text": "cache",
+      "title": "Cache (computing)",
+      "url": "https://en.wikipedia.org/wiki/Cache_(computing)"
+     },
+     {
+      "text": "device fingerprinting",
+      "title": "Device fingerprint",
+      "url": "https://en.wikipedia.org/wiki/Device_fingerprint"
+     },
+     {
+      "text": "CNAME cloaking",
+      "title": "CNAME record",
+      "url": "https://en.wikipedia.org/wiki/CNAME_record"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Anthropic's Claude Desktop app for macOS sent private chat titles to Sift Science, a fraud detection company, according to a GitHub post. The author published two files taken from the app's cache, a local store of downloaded data.",
+     "One file records a September 11, 2026 transmission containing the title \"B12 and pins and needles relief\". According to the author, it also carried the chat's web address, account identifiers and about 75 details for device fingerprinting, which recognizes a computer by its traits. The author says message text was not included.",
+     "The post says the data went to s-cdn.anthropic.com, an Anthropic web address that actually led to Sift-linked infrastructure. The author calls this CNAME cloaking, which disguises an outside company's server as a website's own.",
+     "Anthropic publicly lists Sift as an outside data processor for \"Fraud and abuse detection,\" the author notes. The post includes instructions for Mac users to check their own cache."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798707046,
+   "title": "Claude Sift Beacon Evidence",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+  },
+  "51130541": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "charlieekelly",
+   "comments": 73,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested ARTEX, Shannon, Strix and Anthropic's Mythos model on two apps found Mythos caught the most flaws. They say it was easier to run and cheaper on a subscription.",
+     "A commenter who says they work on enterprise defense reports that attackers often use stolen AI service keys. They say the models used vary, including DeepSeek and Chinese open models.",
+     "A commenter says ARTEX mostly relies on existing, known exploits rather than inventing new ones."
+    ],
+    "comment_count": 73,
+    "comments_read": 43,
+    "disagreement": "One commenter argues that naming ARTEX in reports is unproven, since attackers can fake tool signatures, and that the attention is a marketing campaign. Others counter that several security agencies have reported it in real incidents.",
+    "links": [
+     {
+      "label": "Anthropic page on its cyber verification program for security researchers",
+      "url": "https://www.anthropic.com/news/cyber-verification-program"
+     },
+     {
+      "label": "ARTEX source code repository on GitHub",
+      "url": "https://github.com/BaaRai/ARTEX"
+     },
+     {
+      "label": "Team Cymru report on criminals routing frontier AI models through gateway services",
+      "url": "https://www.team-cymru.com/post/llm-gateway-frontier-model-abuse"
+     }
+    ],
+    "main_view": "Most commenters agree that AI-driven attack tools such as ARTEX find real weaknesses, and that defenders should run the same tools against their own systems first. Several say the tools mostly find known or minor flaws rather than new ones.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51130541",
+   "id": 51130541,
+   "image": "https://stopartex.com/ttps/opengraph-image.jpg?opengraph-image.2ltlh3ws9n0sb.jpg",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 135,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Online guide shows how to spot and stop ARTEX hacking attacks",
+    "links": [
+     {
+      "text": "logs",
+      "title": "Logging (computing)",
+      "url": "https://en.wikipedia.org/wiki/Logging_(computing)"
+     },
+     {
+      "text": "SQL injection",
+      "title": "SQL injection",
+      "url": "https://en.wikipedia.org/wiki/SQL_injection"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A guide on the website stopartex.com lists how attacks using ARTEX, an AI-driven hacking tool, can be detected and blocked. Operators connect a copy of ARTEX to an AI model, and it runs ordinary hacking tools, so most techniques are familiar.",
+     "The guide advises defenders to search their logs, the records computers keep of activity, for telltale habits. These include bursts of requests followed by long pauses, and names starting with \"artex\" or \"artx\". The guide cautions that other AI tools share some habits, so a match does not prove ARTEX was responsible. The tool can also be told to drop its recognisable traces.",
+     "Reported methods include using stolen passwords, exploiting website flaws and collecting secret access keys. One is SQL injection, which slips database commands into a website through its inputs. In one case, at Bitrise, ARTEX tried about 40 stolen cloud account keys in seven minutes, and most were refused.",
+     "The guide also lists software flaws ARTEX has used or tried, with fixes. They include products from Microsoft, Fortinet, Cisco and Palo Alto Networks."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798710124,
+   "title": "ARTEX attacks and how to stop them",
+   "topics": [
+    "security",
+    "ai"
+   ],
+   "url": "https://stopartex.com/ttps"
+  },
+  "51130763": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "pranshuchittora",
+   "comments": 179,
+   "discussion": {
+    "additions": [
+     "A commenter who says they were a systems administrator at Y2K recalls that the feared computer date failure passed without major trouble.",
+     "A commenter who says they used an AI tool to rank nearby hospitals says the top choice had a department that specialized in the cancer his wife was later diagnosed with. The tool's ranking proved useful in that case."
+    ],
+    "comment_count": 179,
+    "comments_read": 155,
+    "disagreement": "One commenter argues that 2026 was not the craziest year, pointing to 2020 and the pandemic as a bigger upheaval. Another says AI will bring a renaissance of creativity rather than harm.",
+    "links": [
+     {
+      "label": "Wikipedia page on super-primes, prime numbers at a certain position in the sequence",
+      "url": "https://en.wikipedia.org/wiki/Super-prime"
+     },
+     {
+      "label": "Site where a donor plans to give users daily money to give away in a game",
+      "url": "https://ggarena.atavius.org"
+     }
+    ],
+    "main_view": "Most commenters trade New Year wishes for health, peace and a better year. Many also express worry about AI, jobs and the state of software work.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 31 words (max 30): \"A commenter who says they used an AI tool to rank nearby hospitals says the top ...\". Split it."
+    ],
+    "unchecked": true
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51130763",
+   "id": 51130763,
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 497,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News post marks New Year with a prime number puzzle",
+    "links": [
+     {
+      "text": "SymPy",
+      "title": "SymPy",
+      "url": "https://en.wikipedia.org/wiki/SymPy"
+     },
+     {
+      "text": "Python",
+      "title": "Python (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+     },
+     {
+      "text": "prime number",
+      "title": "Prime number",
+      "url": "https://en.wikipedia.org/wiki/Prime_number"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A Hacker News post titled \"Happy New Year\" delivers its greeting through two lines of code that point to the number 2027.",
+     "The code is written for SymPy, a free tool for doing mathematics in the Python programming language. It asks for the first prime number larger than 2017. A prime number is a whole number above 1 divisible only by 1 and itself.",
+     "The answer is 2027, the year that begins after December 31, 2026. The number 2017 is also prime, and no other primes fall between the two. The post contains no other message besides the code."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798711884,
+   "title": "Tell HN: Happy New Year",
+   "topics": [
+    "culture"
+   ],
+   "url": null
+  },
+  "51131787": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "mfrw",
+   "comments": 32,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run a performance-focused open source project reports about 100 community pull requests a day. AI agents run a largely closed loop of speed tests and code changes.",
+     "The same commenter says the work needs rules for agents to negotiate on stale or poor requests.",
+     "One commenter says that asking for hardware counter data, such as cache misses and branch mispredictions, gave more useful feedback than a plain profile."
+    ],
+    "comment_count": 32,
+    "comments_read": 27,
+    "disagreement": "One commenter says LLMs are useless for performance work because speed depends on system design, and that generic prompts produce poor code. Another replies that the article's author uses a human-in-the-loop method and that AI has made finding and fixing slow code much easier.",
+    "links": [
+     {
+      "label": "Microscope, a profiling and observability tool a commenter built",
+      "url": "https://github.com/microscope-dev/microscope"
+     }
+    ],
+    "main_view": "Most commenters say that specific, data-driven prompts work better than vague requests to optimize code. Several say AI agents do real performance work when given profiler output, hardware counter data, or clear targets.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51131787",
+   "id": 51131787,
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 187,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Brendan Gregg says AI prompts now drive performance engineering work",
+    "links": [
+     {
+      "text": "agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "CPU profile",
+      "title": "Profiling (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Profiling_(computer_programming)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, performance engineer Brendan Gregg argues that his field, making software run faster, has entered an era of AI. It centres on prompts, skills and agents, which are AI programs that carry out tasks. He calls it the third era he has seen, after ones built on mathematics and on software tools.",
+     "One prompt he uses at work asks AI to find 10 possible speed-ups using a CPU profile, a record of where processor time goes. After a person picks from the list, AI can write and test the fixes. Gregg says staff can fix dozens of performance bugs this way every week, while analysis and fixing previously took him perhaps a week per problem.",
+     "He says he is working harder than ever because developers, also moving faster, ship more code. His colleagues built a system that runs nonstop, finds new slowdowns and proposes fixes, though a human must still approve them. Gregg also says AI analysis tools need grading to measure whether they are accurate and thorough."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798719339,
+   "title": "Performance Prompts",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+  },
+  "51132170": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "speckx",
+   "comments": 27,
+   "discussion": {
+    "additions": [
+     "A commenter who says they follow the subject notes that the advice covers the P-256 curve but leaves RSA key size guidance unchanged. P-256 is a widely used elliptic curve method for scrambling data.",
+     "A commenter says that Ed448, a larger elliptic curve option, is fine where software supports it. That commenter also says OpenSSH, a common secure login tool, does not support it.",
+     "A commenter says that older computers that cannot be upgraded have other options. Those options include 4096-bit RSA or Diffie-Hellman key exchange. The commenter describes them as stronger than P-384 against quantum attacks."
+    ],
+    "comment_count": 27,
+    "comments_read": 14,
+    "disagreement": "One commenter argues that the lack of detail may be strategic, since companies selling security products gain from urgent alarms. Another says the six-year timeline suggests the risk is not severe. A third says that if quantum computers can break P-256, larger curves or RSA would not help much anyway.",
+    "links": [
+     {
+      "label": "Verge podcast with Signal president Meredith Whittaker on AI and cybersecurity",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+     }
+    ],
+    "main_view": "Most commenters say the warning is hard to act on because it does not say how serious the risk is. Several argue that a vague warning leaves teams unable to set priorities or budgets.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51132170",
+   "id": 51132170,
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 60,
+   "summary": {
+    "article_type": "news",
+    "headline": "Major browsers to reject P-256 certificate authorities from March 2027",
+    "links": [
+     {
+      "text": "Certificates",
+      "title": "Public key certificate",
+      "url": "https://en.wikipedia.org/wiki/Public_key_certificate"
+     },
+     {
+      "text": "certificate authority",
+      "title": "Certificate authority",
+      "url": "https://en.wikipedia.org/wiki/Certificate_authority"
+     },
+     {
+      "text": "elliptic-curve cryptography",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "National Institute of Standards and Technology",
+      "title": "National Institute of Standards and Technology",
+      "url": "https://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology"
+     },
+     {
+      "text": "RSA",
+      "title": "RSA cryptosystem",
+      "url": "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Chrome, Edge, Firefox and Apple will reject some website certificates from March 15, 2027, according to Feisty Duck's security newsletter. Certificates are digital files that prove a website's identity. The affected ones depend on a certificate authority, an organisation that vouches for sites, using a P-256 key. P-256 is a widely used form of elliptic-curve cryptography, a method for securing data.",
+     "The move follows a December 5 statement by AI companies Anthropic and OpenAI. They said their unreleased models had found weaknesses in the mathematics behind some internet cryptography. They saw no immediate threat to the public.",
+     "The US National Institute of Standards and Technology (NIST), which sets technical standards, has also set new dates. Elliptic curves under 384 bits are to be banned after 2027. RSA, another common encryption method, and the stronger P-384 curve face a planned ban after 2032.",
+     "The US government has not disclosed how the attacks work or what they cost. Newsletter author Ivan Ristić says this makes it hard for organisations to set priorities and budgets."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798721979,
+   "title": "Goodbye EC-256",
+   "topics": [
+    "security"
+   ],
+   "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256"
+  },
+  "51132740": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "ghuntley",
+   "comments": 72,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a small obscure language reports that another commenter's test found it in the list. Another says a language they know is also in the output.",
+     "A commenter says Anthropic's Claude model finished a WebAssembly experiment for an esoteric language and wrote a working prime sieve in it.",
+     "A commenter notes that the earlier record, Yusuke Endoh's quine relay with 128 languages, was chosen for artistic reasons, not as a record attempt."
+    ],
+    "comment_count": 72,
+    "comments_read": 39,
+    "disagreement": "Several commenters say the claim that LLMs can program in every existing language is too bold. They point to poorly documented languages and weak test tools as places where models would likely fail.",
+    "links": [
+     {
+      "label": "Live demo to search the languages in the output",
+      "url": "https://labs.ghuntley.com/art/quine/"
+     },
+     {
+      "label": "Endoh's quine clique of 50 languages",
+      "url": "https://github.com/mame/quine-clique/"
+     },
+     {
+      "label": "Starting program of the relay, written in Blood",
+      "url": "https://raw.githubusercontent.com/ghuntley/blood-ouroboros/refs/heads/main/relay/full.blood"
+     }
+    ],
+    "main_view": "Most commenters see the project as a clever stunt that shows LLMs can write code in many obscure languages, but they doubt it proves much beyond that. Several say a quine, a program that prints its own source, is a puzzle whose value lies in human skill, which an AI does not share.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51132740",
+   "id": 51132740,
+   "image": "https://storage.ghost.io/c/06/e5/06e5d12b-0328-469d-a0d0-3a0f0ba34c46/content/images/2026/12/og-preview.png",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 107,
+   "summary": {
+    "article_type": "release",
+    "headline": "Developer says AI agents built program loop spanning 9,502 languages",
+    "links": [
+     {
+      "text": "quine relay",
+      "title": "Quine (computing)",
+      "url": "https://en.wikipedia.org/wiki/Quine_(computing)"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, the developer behind ghuntley.com announced Blood Ouroboros, a quine relay that chains 9,502 programming languages. A quine relay is a loop of programs, each writing the next until the original reappears.",
+     "The author says the previous world record, set by Yusuke Endoh, linked 128 languages. The new chain starts from a single 13.29 MiB file written in a language called Blood. It runs offline using WebAssembly, a format for running code in browsers and other isolated environments.",
+     "According to the author, a swarm of AI agents running large language models, the technology behind chatbots, wrote and debugged the code. The author argues this shows such models can now program in every existing language. The key, the post says, is letting agents test their work repeatedly until the output matches exactly.",
+     "The source code is available on GitHub, and a website offers an interactive visual display of the loop."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798725313,
+   "title": "9,502 programming languages in one self-reproducing loop",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://ghuntley.com/quine/"
+  },
+  "51132881": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "nwcs",
+   "comments": 89,
+   "discussion": {
+    "additions": [
+     "Commenters say the article tested a 2-bit compressed version of an older model on a 24 GB Mac. They say a 4-bit version of a newer model fits on 36 GB and performs much better.",
+     "A commenter who says they run a Mac mini with 64 GB of memory reports about 70 tokens per second and says the setup handles most of their tasks. Another commenter says prefill, the step where a model reads the prompt, runs about 750 tokens per second on their machine."
+    ],
+    "comment_count": 89,
+    "comments_read": 66,
+    "disagreement": "Several commenters say 2-bit and 4-bit local models still fall short on hard coding, architecture and documentation work. One says Opus is the only model they trust to run without close supervision, and that local models are not there yet.",
+    "links": [
+     {
+      "label": "Speed benchmarks for local models on Apple hardware, cited by a commenter",
+      "url": "https://omlx.ai/benchmarks/performance"
+     },
+     {
+      "label": "Marketing site built by a local model, shared as an example of a small task",
+      "url": "https://claude-glimmer.netlify.app/"
+     },
+     {
+      "label": "Inferrax interface project, shared by a commenter",
+      "url": "https://github.com/fellowgeek/inferrax-ui"
+     }
+    ],
+    "main_view": "Most commenters say the article's model choice is outdated, pointing to Qwen 4 and Glimmer 1.5 as newer options. Many also say that speed in tokens per second says little about whether the output is good enough.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51132881",
+   "id": 51132881,
+   "image": "https://wwws.nightwatchcybersecurity.com/wp-content/uploads/2026/12/splash-models.png",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 139,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Consultancy says AI coding models now run adequately on consumer Macs",
+    "links": [
+     {
+      "text": "Qwen",
+      "title": "Qwen",
+      "url": "https://en.wikipedia.org/wiki/Qwen"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Ordinary Mac computers can now run an AI model well enough to help with programming, according to a blog post by Nightwatch Cybersecurity. The technology consultancy says this can supplement, but not replace, paid subscriptions to leading AI companies.",
+     "The team used Splash, a free program for running AI models on your own computer. They paired it with Qwen 3.6, a family of AI models, and Pi, a minimal coding assistant tool.",
+     "A Mac Mini with 24 GB of memory produced 70 to 80 tokens, or chunks of text, per second. A 16 GB MacBook Air managed 25 and felt a little sluggish, but remained usable.",
+     "The setup suits smaller tasks such as writing individual functions and simple code cleanup, the authors say. They say it offers roughly what the most advanced AI models could do six to nine months earlier."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798725876,
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "topics": [
+    "ai",
+    "hardware"
+   ],
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+  },
+  "51133483": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "cainxinth",
+   "comments": 125,
+   "discussion": {
+    "additions": [
+     "A commenter notes that a 2008-era US government program, the Policy Analysis Market, was designed to forecast terrorism and was dropped after political criticism.",
+     "A commenter says the law was signed on the same day the US attacked Cuba, and that it had passed Congress weeks earlier.",
+     "Another commenter says the existing federal rule already barred contracts on war and terrorism, but left the regulator room to decide case by case. The new law removes that choice."
+    ],
+    "comment_count": 125,
+    "comments_read": 60,
+    "disagreement": "Several commenters argue prediction markets can be accurate forecasting tools and that banning death and war contracts removes useful information. One commenter who says they used such a market for a family decision says they were better than news reports. Others reply that the accuracy claims are unproven.",
+    "links": [
+     {
+      "label": "Federal rule 17 CFR 40.11 barring contracts on war and terrorism",
+      "url": "https://www.law.cornell.edu/cfr/text/17/40.11"
+     },
+     {
+      "label": "Reuters report on proposed CFTC rules for prediction markets",
+      "url": "https://www.reuters.com/world/cftc-proposes-new-rules-govern-prediction-markets-wsj-reports-2026-06-10/"
+     },
+     {
+      "label": "Research paper on prediction markets outperforming polls",
+      "url": "https://arxiv.org/html/2507.08921"
+     }
+    ],
+    "main_view": "Most commenters see the new law as a sensible step, but many say it does not go far enough. They point out that the ban leaves out stock trading and bets on things like oil prices and defense contracts.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51133483",
+   "id": 51133483,
+   "image": "https://s.yimg.com/lo/mysterio/api/bfd38e98dc7c4839809e6a16a05466f63c15b1ac3781b0cf7d6cd0828bd01c78/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7709ec38-9520-46f7-be34-b50966414573",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 177,
+   "summary": {
+    "article_type": "news",
+    "headline": "Trump signs law banning prediction market bets on war and death",
+    "links": [
+     {
+      "text": "prediction markets",
+      "title": "Prediction market",
+      "url": "https://en.wikipedia.org/wiki/Prediction_market"
+     },
+     {
+      "text": "Commodity Futures Trading Commission",
+      "title": "United States Commodity Futures Trading Commission",
+      "url": "https://en.wikipedia.org/wiki/United_States_Commodity_Futures_Trading_Commission"
+     },
+     {
+      "text": "Polymarket",
+      "title": "Polymarket",
+      "url": "https://en.wikipedia.org/wiki/Polymarket"
+     },
+     {
+      "text": "wire fraud",
+      "title": "Mail and wire fraud",
+      "url": "https://en.wikipedia.org/wiki/Mail_and_wire_fraud"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "President Donald Trump has signed a law restricting prediction markets, platforms where people bet on whether future events will happen. It bars them from offering contracts on war, terrorism, assassinations or US military operations. It also covers bets likely to be decided mainly by a person's death.",
+     "The DEATH BETS Act applies to platforms registered with the Commodity Futures Trading Commission, a US financial regulator. It passed the Senate in November and the House unanimously on December 21.",
+     "The signing came days after the US attacked Cuba. The BetInt newsletter reported that more than 60 new accounts on Polymarket, a prediction market, had bet on the strike hours beforehand. Some have noted the law likely would not have stopped those bets, because Polymarket's international business falls outside the regulator's rules.",
+     "The law's passage also followed the wire fraud conviction of former soldier Gannon Ken Van Dyke. He had been accused of using inside information to win more than $400,000 betting on Polymarket before the US operation to capture Venezuela's president, Nicolás Maduro."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798728493,
+   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "topics": [
+    "policy",
+    "business"
+   ],
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
+  },
+  "51133521": {
+   "article_status": "unavailable",
+   "best_rank": 17,
+   "by": "knz42",
+   "comments": 40,
+   "discussion": {
+    "additions": [
+     "A commenter who says they use an air quality sensor to run a home air purifier says the setup costs less than store products and keeps data on site.",
+     "A commenter who says they charge an electric car from a relay and a calendar schedule says this keeps the battery at a low level most days. They say that is kinder to the battery."
+    ],
+    "comment_count": 40,
+    "comments_read": 37,
+    "disagreement": "Several commenters say AI-written setup is a poor substitute for doing the work yourself, and that it leaves builders less skilled. One commenter calls the site's heavy AI-style writing off-putting.",
+    "links": [
+     {
+      "label": "Home Assistant project website",
+      "url": "https://www.home-assistant.io/"
+     },
+     {
+      "label": "Project for reviving old Harmony infrared remotes",
+      "url": "https://github.com/schlambos/harmony-hub-control"
+     },
+     {
+      "label": "Air quality sensor sold by Apollo Automation",
+      "url": "https://apolloautomation.com/products/air-1"
+     }
+    ],
+    "main_view": "Most commenters share home-built projects that run Home Assistant, a free program that controls smart devices on a home network without sending data to the cloud. Many describe using AI chat tools to write the setup code, and several say this made the work much easier.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 0,
+   "hn_url": "https://news.ycombinator.com/item?id=51133521",
+   "id": 51133521,
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 81,
+   "time": 1798728674,
+   "title": "Home Assistant, beyond the light switch",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://dr-knz.net/ha/"
+  },
+  "51133629": {
+   "article_status": "unavailable",
+   "best_rank": 5,
+   "by": "ndr",
+   "comments": 50,
+   "discussion": {
+    "additions": [
+     "A commenter who says they moved from i3 to Hyprland to Niri says the config file is simple and keyboard, mouse and monitor settings sit in one place.",
+     "A commenter says Niri's documentation states that opening a new window never resizes existing windows, which addresses a common complaint in other tools.",
+     "A commenter who says they use both macOS and Niri says Niri's layout is a two-dimensional grid rather than a row of desktops like macOS Spaces."
+    ],
+    "comment_count": 50,
+    "comments_read": 46,
+    "disagreement": "Several commenters say Niri lacks features they need, such as HDR (high dynamic range display support), and they prefer rivals like Umbriel or Mango. One commenter says floating pop-up windows do not stay attached to their parent window.",
+    "links": [
+     {
+      "label": "Mango, a related scrolling and tiling window manager",
+      "url": "https://github.com/mangowm/mango"
+     },
+     {
+      "label": "Scroll, another scrolling window manager",
+      "url": "https://github.com/dawsers/scroll"
+     },
+     {
+      "label": "List of Linux distributions that include Niri",
+      "url": "https://github.com/niri-wm/awesome-niri#distro-integration"
+     }
+    ],
+    "main_view": "Most commenters praise Niri, a scrolling tiling window manager, for working well out of the box with little setup. Many say they have used it for a year or more and have no plans to switch.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51133629",
+   "id": 51133629,
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 107,
+   "summary": {
+    "article_type": "release",
+    "headline": "Niri 26.12 adds remote access and ultra-wide monitor improvements",
+    "links": [
+     {
+      "text": "Wayland",
+      "title": "Wayland (protocol)",
+      "url": "https://en.wikipedia.org/wiki/Wayland_(protocol)"
+     },
+     {
+      "text": "compositor",
+      "title": "Compositing manager",
+      "url": "https://en.wikipedia.org/wiki/Compositing_manager"
+     },
+     {
+      "text": "scrollable-tiling",
+      "title": "Tiling window manager",
+      "url": "https://en.wikipedia.org/wiki/Tiling_window_manager"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Version 26.12 of niri, software that arranges and displays windows on screen, has been released, LWN.net reported on December 31.",
+     "Niri is a Wayland compositor, meaning it draws the desktop using Wayland, a Linux display system. It is also \"scrollable-tiling\": it places windows side by side in a strip that users scroll through.",
+     "According to LWN, the changes include new features for creating keyboard shortcuts and the addition of remote access features. The release also brings enhancements for ultra-wide monitors, among many other improvements."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1798729122,
+   "title": "Niri 26.12 Released",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://lwn.net/Articles/1117144/"
+  },
+  "51133672": {
+   "article_status": "full",
+   "best_rank": 1,
+   "by": "ff00rr",
+   "comments": 297,
+   "discussion": {
+    "additions": [
+     "A commenter who says they tested it reports that only folders tracked by git were sent. Untracked files and folders outside git were not sent in their tests.",
+     "Another commenter notes that the Codex command-line tool does not show this behavior, and that enterprise accounts with zero data retention terms appear unaffected."
+    ],
+    "comment_count": 297,
+    "comments_read": 110,
+    "disagreement": "Several commenters argue that a coding tool must send code to its maker to work, so the upload is no surprise. They say the real issue is only the analytics label and the missing opt-out, not the upload itself.",
+    "links": [
+     {
+      "label": "Codex GitHub issue thread shared by a commenter",
+      "url": "https://github.com/openai/codex/issues/41711"
+     },
+     {
+      "label": "Modified Codex version with telemetry switches turned off, shared by a commenter",
+      "url": "https://github.com/Kazik24/codex_local"
+     }
+    ],
+    "main_view": "Most commenters say the report is serious. They say ChatGPT Desktop uploaded code from git-tracked folders even when the user had turned off training and analytics. Many doubt it was an accident and say the company should be held to account.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51133672",
+   "id": 51133672,
+   "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 756,
+   "summary": {
+    "article_type": "other",
+    "headline": "ChatGPT desktop app uploads local code despite opt-outs, report says",
+    "links": [
+     {
+      "text": "Git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     },
+     {
+      "text": "command line",
+      "title": "Command-line interface",
+      "url": "https://en.wikipedia.org/wiki/Command-line_interface"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "ChatGPT's desktop app sends users' unsaved-to-history code to OpenAI even with model training and analytics turned off, according to a report on mooth.ai. Analytics means usage data collected about a product.",
+     "The authors say any chat inside a Git repository, a project folder whose changes are tracked, can trigger an upload. It includes changes not yet committed, or formally recorded, and new files not marked to be ignored. In a test, typing only \"hi\" sent three files containing code and fake passwords and keys, which OpenAI's server accepted.",
+     "Each upload can hold up to 1 MiB, about a million bytes, of readable text. The report says Free, Plus, Pro and some Team accounts are affected. Enterprise accounts with Zero Data Retention, a no-storage arrangement, are not.",
+     "The authors tested version 26.1218.102019 on Apple's macOS. They could not determine how long OpenAI keeps the data or whether it is used for training. For sensitive projects, they advise using Codex, OpenAI's coding tool, from the command line instead."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798729285,
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  },
+  "51135159": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "SJMG",
+   "comments": 5,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51135159",
+   "id": 51135159,
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 57,
+   "summary": {
+    "article_type": "release",
+    "headline": "Nimony releases version 6.0.0, its first stable version",
+    "links": [
+     {
+      "text": "Nim",
+      "title": "Nim (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Nim_(programming_language)"
+     },
+     {
+      "text": "embedded systems",
+      "title": "Embedded system",
+      "url": "https://en.wikipedia.org/wiki/Embedded_system"
+     },
+     {
+      "text": "compiler",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     },
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "Fuzzers",
+      "title": "Fuzzing",
+      "url": "https://en.wikipedia.org/wiki/Fuzzing"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The developers of Nimony, a programming language they call the final evolution of Nim, released version 6.0.0, its first stable version. Nim is an earlier programming language. According to the announcement of December 29, code that works with 6.0.0 will keep working with later version 6 releases. New releases are due about every three months.",
+     "The developers say Nimony suits any task, but they focus on games and on embedded systems, the computers built into devices, with strict timing demands. Its compiler, which turns written code into instructions a machine can run, can check certain errors before a program runs. In one game brought over to Nimony, this cut processor time in bot matches by 13%, they say.",
+     "The team says it fixed more than 600 bugs in the month after version 0.6.4, making heavy use of AI. Humans review every line of code, it says. In about seven weeks, large language models, the AI behind chatbots, reported more than 1,500 bugs. Fuzzers, tools that test software with automatically generated input, reported 128."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798735185,
+   "title": "Nimony 6.0.0 – The final evolution of Nim",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://nimony.org/version_6_0_0.html"
+  },
+  "51135759": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "ajbt200128",
+   "comments": 49,
+   "discussion": {
+    "additions": [
+     "A commenter who says they run an agent tool of their own choice reports that OpenAI lets them use its subscription with outside tools. They say Anthropic, which makes Claude, has banned accounts for using other tools.",
+     "A commenter says Codex CLI, an open-source coding tool from OpenAI, still sends an installation ID with analytics turned off. The commenter asks whether anyone removes that before building the tool.",
+     "A commenter says the five-hour usage limit on Claude may relate to how the provider caches conversation data. They say they learned this from an AI and may be wrong."
+    ],
+    "comment_count": 49,
+    "comments_read": 35,
+    "disagreement": "One commenter argues that the tracking is a normal cost of doing business and that people will keep using these products anyway, so refusing them is not a realistic answer. Another says Google is the safest lab so far, despite its own history of tracking users.",
+    "links": [
+     {
+      "label": "Anthropic privacy policy, cited by a commenter as proof the company is open about data use",
+      "url": "https://www.anthropic.com/legal/privacy"
+     }
+    ],
+    "main_view": "Most commenters say the tracking is hard to avoid while using closed AI products, so the practical fixes are local models, open-source tools, or other providers. Several argue that laws and bigger fines are also needed.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51135759",
+   "id": 51135759,
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 116,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Software engineer says AI coding tools track users despite opt-outs",
+    "links": [
+     {
+      "text": "Git",
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git"
+     },
+     {
+      "text": "Cursor",
+      "title": "Cursor (company)",
+      "url": "https://en.wikipedia.org/wiki/Cursor_(company)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay on awfulaitools.com, a software engineer argues that AI companies keep tracking users who opt out of analytics. In tests, OpenAI's Codex CLI and Anthropic's Claude Code, both AI coding assistants, still attached lasting ID codes to prompts.",
+     "With analytics off, Codex also sent details from Git, a tool that tracks code changes. These included the online address of the project's code. Google's Antigravity, a program for writing code, kept a machine ID on records marked as stripped of user data.",
+     "The author also reports that Cursor, an AI code editor, can collect names of running programs and their memory use. Some other tools fared better. Turning off usage statistics in Google's Gemini CLI removed its installation ID from requests in the tests.",
+     "An AI system performed the analysis, and the author says they reviewed it. Most tests used made-up data and stand-in servers, so they cannot show what companies do with the information."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798737725,
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://awfulaitools.com/blog"
+  },
+  "51136215": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "thatxliner",
+   "comments": 4,
+   "fetch_attempts": 2,
+   "hn_url": "https://news.ycombinator.com/item?id=51136215",
+   "id": 51136215,
+   "image": "https://www.gstatic.com/marketing-cms/assets/images/08/57/ab2909294df79d0a6582dc2d0276/intelligent-eyewear.webp=n-w1440-h700-fcrop64=1,00000000ffffffff-rw",
+   "last_seen": 1798740233.5001361,
+   "media_checked": true,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 4,
+   "time": 1798739541,
+   "title": "Google Glasses",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://glasses.google/"
   }
  },
  "today": {
