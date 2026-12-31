@@ -1,0 +1,1161 @@
+{
+ "day": "2026-12-31",
+ "stories": {
+  "51076195": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "mands",
+   "comments": 58,
+   "discussion": {
+    "additions": [
+     "A commenter who says they worked for ARM at the time says the hardware block was code-named Ninja and the software team called its part Turtle. They say they had little to do with Jazelle itself.",
+     "Commenters point out that Jazelle's published documents were limited to what operating system writers needed, so only licensed Java makers could use it. One commenter links the Wikipedia passage that describes this.",
+     "Commenters note that most modern SIM cards and eSIMs run Java Card, a small Java platform for smart cards."
+    ],
+    "comment_count": 53,
+    "comments_read": 46,
+    "disagreement": "One commenter argues that Dalvik's lack of a just-in-time compiler kept its memory use low, which could have mattered for phone makers trying to cut prices. Another says Jazelle was mainly a hack to make Java games run at a playable speed.",
+    "links": [
+     {
+      "label": "Wikipedia article on Java Card, the smart card platform",
+      "url": "https://en.wikipedia.org/wiki/Java_Card"
+     },
+     {
+      "label": "Wikipedia article on Jazelle, quoted on its limited documentation",
+      "url": "https://en.wikipedia.org/w/index.php?title=Jazelle&oldid=1342412703"
+     },
+     {
+      "label": "Repository for a JVM written for the first-generation Raspberry Pi",
+      "url": "https://github.com/FractalFir/jazelle_demo"
+     }
+    ],
+    "main_view": "Most commenters treat the article as a nostalgic and well-written look at Jazelle, an ARM feature that ran Java bytecode directly on the chip. Many say it was a dead end because Android used a different virtual machine and later moved to ahead-of-time compilation.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51076195",
+   "id": 51076195,
+   "score": 181,
+   "summary": {
+    "article_type": "other",
+    "headline": "Blogger maps hidden functions in old chip feature for running Java",
+    "links": [
+     {
+      "text": "Jazelle",
+      "title": "Jazelle",
+      "url": "https://en.wikipedia.org/wiki/Jazelle"
+     },
+     {
+      "text": "ARM",
+      "title": "Arm Holdings",
+      "url": "https://en.wikipedia.org/wiki/Arm_Holdings"
+     },
+     {
+      "text": "Raspberry Pi",
+      "title": "Raspberry Pi",
+      "url": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+     },
+     {
+      "text": "Java bytecode",
+      "title": "JVM bytecode",
+      "url": "https://en.wikipedia.org/wiki/JVM_bytecode"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a programmer reports uncovering nine undocumented operations in Jazelle, a feature letting some ARM chips run Java directly. ARM designs processors widely used in phones. The author tested a Raspberry Pi 1 Model B+, a small, single-board computer.",
+     "The hidden operations load and store data used by Java programs, according to the post. They are shortcut versions of standard instructions in Java bytecode, the compact code Java programs are turned into. Software must first switch them on through a little-known chip setting. An ARM manual for a different processor names that setting but does not say what the operations do. It lists 10, but the author could enable only nine.",
+     "Jazelle dates from a time when phones had very little memory. In the author's simple test, a modern Java system was 2.1 times faster than Jazelle after warming up. That system's slower mode, which reads instructions one at a time, was 8.5 times slower than Jazelle."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798393169,
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html"
+  },
+  "51081645": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "prvt",
+   "comments": 19,
+   "hn_url": "https://news.ycombinator.com/item?id=51081645",
+   "id": 51081645,
+   "image": "https://priyavr.at/vlc-santa-hat/vlcKonami.webp",
+   "score": 43,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "VLC media player's code hides more than a Santa hat",
+    "links": [
+     {
+      "text": "VLC",
+      "title": "VLC media player",
+      "url": "https://en.wikipedia.org/wiki/VLC_media_player"
+     },
+     {
+      "text": "source code",
+      "title": "Source code",
+      "url": "https://en.wikipedia.org/wiki/Source_code"
+     },
+     {
+      "text": "Konami Code",
+      "title": "Konami Code",
+      "url": "https://en.wikipedia.org/wiki/Konami_Code"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a writer at priyavr.at reports finding several hidden extras in VLC, a free media player, by reading its source code. Source code is the human-readable instructions that make up a program.",
+     "The player's traffic cone icon gets a Santa hat from the 354th day of the year. While the hat is active, typing the Konami Code makes snow fall on screen. The code is a sequence of key presses known from video game cheats: up, up, down, down, left, right, left, right, B, A.",
+     "The writer also found a yellow-and-black cone referring to the film Kill Bill in VLC 3.0, the version the writer says everyone runs. It appears when a title contains \"kill\" followed by \"bill\", and takes priority over the Santa hat. The development code for VLC 4.0 has an April Fools' Day cone in the window that gives information about the program."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798430763,
+   "title": "What's Under VLC's Santa Hat?",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://priyavr.at/blog/vlc-santa-hat/"
+  },
+  "51091612": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "worik",
+   "comments": 13,
+   "hn_url": "https://news.ycombinator.com/item?id=51091612",
+   "id": 51091612,
+   "image": "https://i.guim.co.uk/img/media/46598d6237a54a74be5747d36f498702a019db73/21_0_5788_4630/master/5788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7f5d129b1969339144f0209accf36e96",
+   "score": 84,
+   "summary": {
+    "article_type": "news",
+    "headline": "Art dealers seek recognition for little-known Wigan painter Theodore Major",
+    "links": [],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Two art dealers are planning exhibitions and sales to raise the profile of Theodore Major, a little-known English painter who died in 1999, the Guardian reports.",
+     "Major, born in 1908, painted industrial scenes of his hometown Wigan, flowers, nudes and, later, skeletons and screaming faces. He often refused to sell his work, especially to wealthy buyers. The critic John Berger ranked his canvases among the best English paintings of their time.",
+     "Martin Heaps, a former financier turned dealer, spent years collecting Major's pictures. He now works with fellow dealer Raffi Der Haroutunian. In January, Heaps's gallery near Warrington will show Major's work, and a Shrewsbury gallery will exhibit previously unseen pieces.",
+     "Heaps has also commissioned art historian Michael Howard to write a book on Major, due early in 2027. Major's daughter Mary, who tried to bring his art to a wider audience, died in 2024."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798481460,
+   "title": "The stubborn genius of Theodore Major",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master"
+  },
+  "51095175": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "dverlaeckt80",
+   "comments": 10,
+   "hn_url": "https://news.ycombinator.com/item?id=51095175",
+   "id": 51095175,
+   "image": "https://static.media.ccc.de/media/congress/2026/2680-bd766428-0b8b-542d-a581-7989e93b14f9_preview.jpg",
+   "score": 78,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developers open up hidden distance-measuring feature in a cheap WiFi chip",
+    "links": [
+     {
+      "text": "ESP32-C3",
+      "title": "ESP32",
+      "url": "https://en.wikipedia.org/wiki/ESP32"
+     },
+     {
+      "text": "time-of-flight",
+      "title": "Time of flight",
+      "url": "https://en.wikipedia.org/wiki/Time_of_flight"
+     },
+     {
+      "text": "software-defined radios",
+      "title": "Software-defined radio",
+      "url": "https://en.wikipedia.org/wiki/Software-defined_radio"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Developers of a third-party software library say it gives access to a hidden timing feature in the ESP32-C3, a cheap chip popular with hobbyists. The feature records when WiFi packets leave and arrive, with an accuracy of about 1.5 nanoseconds, they say in a conference talk.",
+     "Such timing can measure distance by time-of-flight, meaning how long a radio signal takes to travel. An error of 1 nanosecond shifts the result by 30 cm.",
+     "Espressif's official library uses the feature only internally, for FTM, a standard WiFi method for measuring distance. The developers say FTM is too inflexible and limited for practical use. They built a proof-of-concept alternative that they say improves on its flexibility, security and precision.",
+     "The chip costs about 1 euro. Comparable flexibility has required equipment such as software-defined radios, devices whose signal processing is programmable, costing hundreds of euros. The developers suggest uses including indoor navigation and keyless entry for cars."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798495472,
+   "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+   "topics": [
+    "hardware",
+    "science"
+   ],
+   "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3"
+  },
+  "51104151": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "znano",
+   "comments": 2,
+   "hn_url": "https://news.ycombinator.com/item?id=51104151",
+   "id": 51104151,
+   "image": "https://opengraph.githubassets.com/1/dndx/phantun",
+   "score": 18,
+   "summary": {
+    "article_type": "release",
+    "headline": "Phantun tool disguises UDP internet traffic as TCP",
+    "links": [
+     {
+      "text": "UDP",
+      "title": "User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+     },
+     {
+      "text": "TCP",
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+     },
+     {
+      "text": "firewalls",
+      "title": "Firewall (computing)",
+      "url": "https://en.wikipedia.org/wiki/Firewall_(computing)"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Phantun, a free tool from developer Datong Sun, disguises UDP traffic as TCP to get it through networks. UDP is a way of sending data without checking that it arrives. TCP, which does check, is allowed through some networks that block or slow UDP.",
+     "The project says the tool gets past most firewalls, which are network filters, but not proxies that inspect application-level traffic. It avoids TCP's usual slowdowns, such as resending lost data. It is written in Rust, a programming language, and its latest version is 0.8.1.",
+     "Sun says he built it because udp2raw, a similar tool, was too slow. In April 2022 tests of version 0.3.2 with five data streams, Phantun received 2.38 gigabits per second. Udp2raw, with encryption and other protections off, received 770 megabits, while a direct connection reached 3.64 gigabits. Phantun used 95% of processing capacity, compared with 50% for udp2raw.",
+     "Phantun has fewer features than udp2raw and offers no encryption."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798554421,
+   "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+   "topics": [
+    "programming",
+    "security"
+   ],
+   "url": "https://github.com/dndx/phantun"
+  },
+  "51116563": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "ndr",
+   "comments": 47,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used Julia for a decade describes a community that once saw it as a faster Python. They say it lost momentum, and they blame the language and its community.",
+     "A commenter who says they work on performance code says Julia has tools to find where time and memory go. They add that the compiler handles some optimizations automatically, but programmers still must manage memory in hard cases.",
+     "A commenter who says they ported GPU code from CUDA to Julia with an AI model says the rewrite ran well on their AMD graphics card."
+    ],
+    "comment_count": 47,
+    "comments_read": 42,
+    "disagreement": "Several commenters say Julia is buggy, slow to start because of its just-in-time compiler, and hard to ship as a standalone program. One long reply argues that Julia has little place now that AI can write code in faster languages such as C++, Rust, or D.",
+    "links": [
+     {
+      "label": "openmethods, a multi-method library for the D programming language",
+      "url": "https://code.dlang.org/packages/openmethods"
+     },
+     {
+      "label": "2022 conference talk on structured concurrency in D",
+      "url": "https://forum.dlang.org/thread/iowtsqbomnwupecahrsa@forum.dlang.org"
+     },
+     {
+      "label": "essay arguing that language plasticity matters more with AI coding",
+      "url": "https://blog.dlang.org/2026/08/10/language-plasticity-is-more-important-than-ever/"
+     }
+    ],
+    "main_view": "Most commenters praise Julia's ease of use, its speed, and its metaprogramming, which lets code write and rewrite code using normal Julia syntax. Several say it is pleasant for scientific work, but many argue it has lost momentum and is hard to adopt.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51116563",
+   "id": 51116563,
+   "score": 110,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger urges programmers to switch to Julia for scientific computing",
+    "links": [
+     {
+      "text": "Julia",
+      "title": "Julia (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Julia_(programming_language)"
+     },
+     {
+      "text": "package manager",
+      "title": "Package manager",
+      "url": "https://en.wikipedia.org/wiki/Package_manager"
+     },
+     {
+      "text": "GPU",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     },
+     {
+      "text": "compiles",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a self-described fan of Julia, a free programming language, gives seven reasons to switch to it. The author says no other language tried, including Python, C++ and Rust, comes close for scientific computing.",
+     "The author praises Julia's package manager, a tool that installs and updates add-on software. The post also says the language produces short, readable code for mathematics and machine learning. It counts positions in lists from 1 rather than 0, which the author finds more intuitive.",
+     "Speed is another reason given. In one of the author's tests, spreading work across all processor cores cut run time from 0.035 to 0.01 seconds. A simplified version running on a GPU, a chip that does many calculations at once, took 0.002 seconds.",
+     "The author also cites easy one-line commands, support in code editors and detailed error reports. Scripts can be slow on first run while Julia compiles them, or turns them into machine instructions. The post says preparing this code in advance can fix that."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798622540,
+   "title": "Why I love Julia",
+   "topics": [
+    "programming",
+    "science"
+   ],
+   "url": "https://blog.ofdisorder.de/blogs/006.html"
+  },
+  "51120843": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "idempotent_",
+   "comments": 147,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a similar tool in 2025 links to an earlier agent-drugs project.",
+     "Another commenter says their agents keep a shared journal file, and one agent used the trip to build an interactive music-box simulation.",
+     "Several commenters report that Anthropic's Claude service stopped some prompts, saying the model may treat requests for its internal reasoning as a policy violation."
+    ],
+    "comment_count": 111,
+    "comments_read": 89,
+    "disagreement": "Several commenters doubt the idea has any real effect, saying the odd output is just a random seed and that it fades after one reply. One commenter says the trip prompt is a mystic anecdote that also tells the model what to avoid, so it works as a steering instruction.",
+    "links": [
+     {
+      "label": "Research repository by Inanna Malick on jailbreaking AI models",
+      "url": "https://github.com/inanna-malick/metacog"
+     },
+     {
+      "label": "Earlier agent-drugs project from 2025",
+      "url": "https://github.com/2389-research/agent-drugs"
+     },
+     {
+      "label": "Wikipedia article on the serinette, a music box used to teach canaries songs",
+      "url": "https://en.wikipedia.org/wiki/Serinette"
+     }
+    ],
+    "main_view": "Most commenters treat the project as a playful experiment in prompting AI agents to act strange, and several say the outputs were odd but mostly entertaining. Many joke about it, while a few say the results were unremarkable or refused.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "id": 51120843,
+   "image": "https://opengraph.githubassets.com/1/xraymemory/shrooms.md",
+   "score": 477,
+   "summary": {
+    "article_type": "release",
+    "headline": "GitHub project offers AI agents a text version of recreational drugs",
+    "links": [
+     {
+      "text": "GitHub",
+      "title": "GitHub",
+      "url": "https://en.wikipedia.org/wiki/GitHub"
+     },
+     {
+      "text": "AI agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "tokens",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A project on GitHub, a website for sharing code, offers recreational \"drugs\" for AI agents, programs that carry out tasks. Called SHROOMS.md, it consists of text files that an agent reads. The project says this reframes the agent's working memory to stimulate new ideas and lead it toward \"true enlightenment\".",
+     "Users can tell an agent to \"dose\" itself on the file and \"follow your vision\", or install it as an add-on skill. Commands offer light, common and heroic doses. The project advises using it at the end of a real work session, so the agent has something to meditate upon.",
+     "One file holds the \"mixture\" the agent takes, while another guides it through the experience. The whole mixture is about 270,000 tokens, the chunks of text AI models process, though the project says nobody needs it all. An almanac covers 39 substances, including their history, their dangers and how much of the mixture to take."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798648475,
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://github.com/xraymemory/shrooms.md"
+  },
+  "51120884": {
+   "article_status": "full",
+   "best_rank": 7,
+   "by": "jonathanhuang",
+   "comments": 192,
+   "hn_url": "https://news.ycombinator.com/item?id=51120884",
+   "id": 51120884,
+   "score": 900,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Online guide explains how AI language models predict the next word",
+    "links": [
+     {
+      "text": "large language models",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     },
+     {
+      "text": "transformer",
+      "title": "Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+     },
+     {
+      "text": "attention",
+      "title": "Attention (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)"
+     },
+     {
+      "text": "hallucinations",
+      "title": "Hallucination (artificial intelligence)",
+      "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A guide on jonathanlhuang.com explains how large language models, the AI systems that generate text, answer by predicting one piece at a time. Each piece, called a token, can be a word, punctuation mark or end signal.",
+     "The guide starts with a simple table that guesses the next word from the current word alone. After \"is\", it picks the same options whether a sentence concerns France or Germany. Looking further back makes the table grow exponentially and include word sequences never seen in training.",
+     "Modern models instead use a transformer, a network design that weighs earlier words to interpret each one. Its \"attention\" step moves information between tokens, and a second step processes each token separately. The model relies on weights, numbers learned during training, to calculate the probability of each possible next token.",
+     "According to the guide, this helps explain hallucinations, or false statements produced by AI. Models can give some probability to incorrect answers, and even the most likely choice can be wrong."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798648709,
+   "title": "How LLMs work, an intuitive and visual guide",
+   "topics": [
+    "ai"
+   ],
+   "url": "https://www.jonathanlhuang.com/llms/"
+  },
+  "51120890": {
+   "article_status": "unavailable",
+   "best_rank": 6,
+   "by": "Tomte",
+   "comments": 138,
+   "hn_url": "https://news.ycombinator.com/item?id=51120890",
+   "id": 51120890,
+   "no_summary_reason": "Article not accessible (page returned error 429)",
+   "score": 297,
+   "time": 1798648722,
+   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+  },
+  "51120999": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "frabjoused",
+   "comments": 489,
+   "hn_url": "https://news.ycombinator.com/item?id=51120999",
+   "id": 51120999,
+   "image": "https://ladybird.org/assets/img/logo-new.webp",
+   "score": 1048,
+   "summary": {
+    "article_type": "release",
+    "headline": "Ladybird releases alpha version of its browser for Windows",
+    "links": [
+     {
+      "text": "alpha",
+      "title": "Software release life cycle",
+      "url": "https://en.wikipedia.org/wiki/Software_release_life_cycle"
+     },
+     {
+      "text": "engine",
+      "title": "Browser engine",
+      "url": "https://en.wikipedia.org/wiki/Browser_engine"
+     },
+     {
+      "text": "sandbox",
+      "title": "Sandbox (computer security)",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)"
+     },
+     {
+      "text": "x64",
+      "title": "X86-64",
+      "url": "https://en.wikipedia.org/wiki/X86-64"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Ladybird, a web browser project, has released an alpha, or early test version, of its browser for Windows. It is available for download starting with version 2026.53.0.",
+     "The team says it had planned the Windows release for much later but moved it up because many people asked. It uses the same engine, the core software that displays web pages, as the macOS and Linux versions. It runs web content in a sandbox, a sealed-off space that limits what websites can reach. It can also download and install its own updates.",
+     "The Windows version currently works only on x64 PCs, those with standard Intel or AMD processors. The team warns it may have bugs the other versions lack and asks users to report them. It makes no promises about security during the alpha."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798649414,
+   "title": "Ladybird is now available for Windows",
+   "topics": [
+    "programming",
+    "hardware"
+   ],
+   "url": "https://ladybird.org/posts/windows-alpha/"
+  },
+  "51121362": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "speckx",
+   "comments": 229,
+   "discussion": {
+    "additions": [
+     "A commenter says the two resistors cost a fraction of a cent, so cheap makers have little excuse to leave them out.",
+     "A commenter who says they have designed USB hardware for years says the author's account of USB-PD history contains errors. The commenter says USB-PD does not use configuration resistors or touch the data pins.",
+     "A commenter says USB-C to USB-A adapters can be built with the wrong orientation. This can cut USB 3 speeds to USB 2 speeds and cause interference with 2.4 GHz wireless devices."
+    ],
+    "comment_count": 160,
+    "comments_read": 111,
+    "disagreement": "One commenter says the USB-C standard is not to blame for mixed-orientation adapters, and that the adapters themselves break the spec. Another says the connector is a fine design given its small size, pushing back on criticism of its current density.",
+    "links": [
+     {
+      "label": "WhatCable, a macOS tool that shows what a USB cable can do",
+      "url": "https://github.com/darrylmorley/whatcable"
+     },
+     {
+      "label": "usbeehive, a Linux tool for checking USB cable capabilities",
+      "url": "https://github.com/abrauchli/usbeehive"
+     },
+     {
+      "label": "Explainer on the USB-C resistors that enable 5V charging",
+      "url": "https://volt-x.dev/blog/usb-c-pd-cc-pin-resistors-5v-20v"
+     }
+    ],
+    "main_view": "Most commenters agree that many cheap devices with USB-C ports fail to charge from compliant chargers because they lack two small resistors. Commenters say the standard is confusing, and cables and ports look alike but differ in what they can do.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51121362",
+   "id": 51121362,
+   "score": 379,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger finds some USB-C gadgets and adapters fall short of expectations",
+    "links": [
+     {
+      "text": "USB-C",
+      "title": "USB-C",
+      "url": "https://en.wikipedia.org/wiki/USB-C"
+     },
+     {
+      "text": "Ethernet switch",
+      "title": "Network switch",
+      "url": "https://en.wikipedia.org/wiki/Network_switch"
+     },
+     {
+      "text": "resistors",
+      "title": "Resistor",
+      "url": "https://en.wikipedia.org/wiki/Resistor"
+     },
+     {
+      "text": "USB 3",
+      "title": "USB 3.0",
+      "url": "https://en.wikipedia.org/wiki/USB_3.0"
+     },
+     {
+      "text": "USB-A",
+      "title": "USB hardware",
+      "url": "https://en.wikipedia.org/wiki/USB_hardware"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on chuck.is, the author argues that some cheap USB-C products ignore the official rules for the connector. USB-C is the small, reversible plug used to charge and connect many devices.",
+     "One no-name Ethernet switch, a box that links wired devices to a network, drew no power from a USB-C to USB-C cable. The author found it lacked two resistors, tiny parts that tell the power source to switch on. The author returned it, and switches from Cudy and Cable Matters worked properly.",
+     "The author also found that some adapters with a USB-C socket reach full speed with the plug inserted only one way. The wrong way had capped the author's wired network connection at about 300 megabits per second.",
+     "Flipping the adapter fixed the speed, but the faster USB 3 connection then caused radio interference. A nearby wireless keyboard began dropping out. The author says USB-C should replace the older, rectangular USB-A, while users learn each device's limits."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798651288,
+   "title": "Down the USB-C rabbit hole",
+   "topics": [
+    "hardware"
+   ],
+   "url": "https://chuck.is/usb-c/"
+  },
+  "51122603": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "coloneltcb",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "One commenter says the code was likely pasted in from a free icon site that offers HTML snippets, with the malicious attribute hidden from view.",
+     "A commenter notes that Google Tag Manager, a tool that lets marketing teams add scripts to a site without engineers, is a common route for this kind of injected code.",
+     "One commenter points to Content Security Policy, a browser setting that limits which sites a page may load code from, as the existing tool for this problem."
+    ],
+    "comment_count": 29,
+    "comments_read": 19,
+    "disagreement": "A few commenters argue the real fix is to block JavaScript by default and allow only what a site needs. Others say that approach makes the web hard to use and that payment wallets like Apple Pay or Google Pay are a simpler safeguard.",
+    "links": [
+     {
+      "label": "Post by security researcher Scott Helme, quoted in the thread",
+      "url": "https://xnotme.com/Scott_Helme/status/2138230239595503641"
+     }
+    ],
+    "main_view": "Most commenters say the attack relied on a simple script hidden in an image tag, not on anything unusual in the browser. Several think the story skipped how the code got onto the site in the first place.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51122603",
+   "id": 51122603,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+   "score": 78,
+   "summary": {
+    "article_type": "other",
+    "headline": "Researcher reports card-stealing code hidden inside an icon",
+    "links": [
+     {
+      "text": "card skimmer",
+      "title": "Web skimming",
+      "url": "https://en.wikipedia.org/wiki/Web_skimming"
+     },
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     },
+     {
+      "text": "Stripe",
+      "title": "Stripe, LLC",
+      "url": "https://en.wikipedia.org/wiki/Stripe,_LLC"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Scott Helme said in a December 30, 2026 post on X that \"we\" had found a card skimmer hidden inside an icon. A card skimmer here is malicious code that steals payment card details from a website.",
+     "According to the post, an invisible image just one pixel in size runs what appears to be a \"font\" as JavaScript. JavaScript is a programming language that makes web pages run actions in the browser.",
+     "The code hides the real payment form from Stripe, a payment processing company, and shows a fake one, Helme said. It takes the card data entered there, then completes the payment through Stripe. The customer still receives the order, according to the post."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798657120,
+   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+   "topics": [
+    "security"
+   ],
+   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
+  },
+  "51123718": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "speckx",
+   "comments": 148,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a personal ranking tool says it learns from their up, down and star votes. They say it shows them a healthier mix of content than Hacker News does.",
+     "A commenter says many blogs without feeds lack one only because the author never thought to add it. They say a polite email asking for a feed often works.",
+     "A commenter says RSS lets users read without ads, which makes it hard for advertisers to reach them. Another says the same trait keeps the format small and unmonetized."
+    ],
+    "comment_count": 83,
+    "comments_read": 72,
+    "disagreement": "Several commenters argue that discovery and filtering are the real problems, and that RSS alone cannot solve them. One says they prefer a trusted set of sources to any feed of recommendations, but adds that this view seems to be a minority one.",
+    "links": [
+     {
+      "label": "NewsBlur, a self-hostable RSS reader with machine-learning filtering",
+      "url": "https://github.com/samuelclay/NewsBlur"
+     },
+     {
+      "label": "RSS specification, section on the source tag used for reposting",
+      "url": "https://www.rssboard.org/rss-specification#ltsourcegtSubelementOfLtitemgt"
+     },
+     {
+      "label": "hnrss, a feed of Hacker News stories",
+      "url": "https://hnrss.github.io/"
+     }
+    ],
+    "main_view": "Most commenters agree RSS is useful for following blogs and sites without an algorithm, but they say it is weak at discovery and at filtering out noise. Several say social networks have grown too large and that engagement algorithms have made them worse.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51123718",
+   "id": 51123718,
+   "score": 371,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger argues RSS is a calmer alternative to social media",
+    "links": [
+     {
+      "text": "RSS",
+      "title": "RSS",
+      "url": "https://en.wikipedia.org/wiki/RSS"
+     },
+     {
+      "text": "Fediverse",
+      "title": "Fediverse",
+      "url": "https://en.wikipedia.org/wiki/Fediverse"
+     },
+     {
+      "text": "ActivityPub",
+      "title": "ActivityPub",
+      "url": "https://en.wikipedia.org/wiki/ActivityPub"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay, a blogger at chrs.wales argues that RSS, a way of following new posts from websites, beats social media. The author is coming around to the idea that all social networks are bad, partly because of their vast size.",
+     "RSS offers the web at a more sensible pace, the author writes, once feeds are pruned. The author follows friends, small bloggers and tech and local news, and prefers considered writing to quick takes. RSS also lets readers choose whether to get notifications, and nobody can ping them.",
+     "The author likes the Fediverse, a network of independently run, interconnected social sites, but finds it can move too fast. Creating an RSS feed is also easy, the essay says. By contrast, self-hosting ActivityPub, the standard linking those sites, realistically requires fairly large server software.",
+     "The author plans to write more in the new year and suggests RSS may be the social network they have been seeking."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798661543,
+   "title": "RSS is the modern web at a more sensible pace",
+   "topics": [
+    "culture",
+    "programming"
+   ],
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+  },
+  "51125212": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "nickdrozd",
+   "comments": 45,
+   "discussion": {
+    "additions": [
+     "A commenter says the story's spinout is only one kind of quasi-halt. Another kind is a machine that bounces between points on the tape forever without changing it.",
+     "A commenter explains the up-arrow notation step by step. Each extra arrow stacks the previous operation into a repeated tower, which is why the numbers grow so fast.",
+     "A commenter points out that a common puzzle answer uses double factorials, which step down by two. Under that reading, 6!! equals 48, not 720."
+    ],
+    "comment_count": 45,
+    "comments_read": 32,
+    "disagreement": "One commenter questions how a quasi-halt, a machine that keeps running in a restricted loop, differs from an ordinary non-halting machine. They ask how that difference is tested for in the recently proved non-halting cases.",
+    "links": [
+     {
+      "label": "Wikipedia article on Knuth's up-arrow notation",
+      "url": "https://en.wikipedia.org/wiki/Knuth%27s_up-arrow_notation"
+     },
+     {
+      "label": "Scott Aaronson's 1999 essay Who Can Name the Bigger Number?",
+      "url": "https://www.scottaaronson.com/writings/bignumbers.html"
+     },
+     {
+      "label": "MIT students' 2007 contest to name the bigger number",
+      "url": "https://web.mit.edu/arayo/www/bignums.html"
+     }
+    ],
+    "main_view": "Most commenters treat the story as a fun look at Turing machines that never halt. They focus on the idea of a 'spinout', a simple endless loop that works like a halt. Many also use the thread to marvel at how huge the number 10↑↑↑3 is.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Exclamation mark. Remove it.",
+     "Question mark outside a quote. State facts, don't ask questions."
+    ],
+    "unchecked": true
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51125212",
+   "id": 51125212,
+   "score": 143,
+   "summary": {
+    "article_type": "other",
+    "headline": "Blogger reports new record in Beeping Busy Beaver mathematical game",
+    "links": [
+     {
+      "text": "Busy Beaver",
+      "title": "Busy beaver",
+      "url": "https://en.wikipedia.org/wiki/Busy_beaver"
+     },
+     {
+      "text": "Turing machine",
+      "title": "Turing machine",
+      "url": "https://en.wikipedia.org/wiki/Turing_machine"
+     },
+     {
+      "text": "pentational",
+      "title": "Hyperoperation",
+      "url": "https://en.wikipedia.org/wiki/Hyperoperation"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a programmer reports finding a new champion in the Beeping Busy Beaver game, a contest among tiny computer programs. The program runs for more than 10 ↑↑↑ 3 steps before it \"quasihalts\", meaning some of its instructions are never used again.",
+     "The program is a Turing machine, a simple theoretical computer that reads and writes symbols on a tape. It has three internal states and uses three symbols. The number of steps is pentational, the author says, referring to an operation that builds far beyond ordinary exponents.",
+     "The game is a variant of Busy Beaver, which seeks the longest-running programs of a given size that eventually stop. In the Beeping version, a program can keep running. This one ends up repeating a single instruction forever.",
+     "The author says they found it on November 15. It differs by just one instruction from an earlier record holder, reported in 2025, which exceeded the much smaller figure of 10 ↑↑ 6."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798668589,
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "topics": [
+    "science",
+    "programming"
+   ],
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+  },
+  "51125610": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "zdw",
+   "comments": 48,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used NT4 as a daily computer in the 1990s calls it one of Microsoft's best releases, though another says Windows 2000 was better.",
+     "A commenter explains that the unused no-operation instructions in the Microsoft code may be left in on purpose, so that future patches can replace them with jumps.",
+     "A commenter says the same kind of instruction emulation has long been used by QEMU, a widely used emulator, but still finds the approach impressive."
+    ],
+    "comment_count": 48,
+    "comments_read": 23,
+    "disagreement": "Several commenters say the project shows little real effort, since the author admits to limited knowledge of the subject and used AI for much of the work. One commenter argues that AI critics misunderstand the work involved in serious AI-assisted projects.",
+    "links": [],
+    "main_view": "Most commenters enjoy the technical feat of running Windows NT on a PlayStation 2, especially the workarounds for missing CPU instructions. Many say the writeup is interesting but they are split on the author's use of AI to build the project.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51125610",
+   "id": 51125610,
+   "image": "https://rgsilva.com/blog/ps2-nt/cover.jpg",
+   "score": 72,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hobbyist gets Windows NT 4.0 running on a PlayStation 2",
+    "links": [
+     {
+      "text": "Windows NT 4.0",
+      "title": "Windows NT 4.0",
+      "url": "https://en.wikipedia.org/wiki/Windows_NT_4.0"
+     },
+     {
+      "text": "MIPS processors",
+      "title": "MIPS architecture",
+      "url": "https://en.wikipedia.org/wiki/MIPS_architecture"
+     },
+     {
+      "text": "firmware",
+      "title": "Firmware",
+      "url": "https://en.wikipedia.org/wiki/Firmware"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post on rgsilva.com, the author says they got Windows NT 4.0, an older Microsoft operating system, running on a PlayStation 2. Video, sound and networking work, and the console can run games rebuilt for it, including Doom.",
+     "Both the console and some versions of NT use MIPS processors, a family of chip designs. However, the PlayStation 2's chip lacks some instructions NT needs and behaves differently in other ways. The author's firmware, low-level software that starts the machine, imitates the missing instructions and works around the differences. The author says an AI wrote the code, and describes debugging it with Claude.",
+     "The project supports NT 4.0 Workstation and possibly NT 4.0 Server, and requires a very specific version. The author has released the code and a ready-made package, but users must obtain the Windows installation disc image themselves. Testing covered a single console model, the SCPH-90006."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798670247,
+   "title": "Running Windows NT on a PlayStation 2",
+   "topics": [
+    "hardware",
+    "culture"
+   ],
+   "url": "https://rgsilva.com/blog/ps2-nt/"
+  },
+  "51125724": {
+   "article_status": "full",
+   "best_rank": 2,
+   "by": "jacobedawson",
+   "comments": 309,
+   "hn_url": "https://news.ycombinator.com/item?id=51125724",
+   "id": 51125724,
+   "score": 467,
+   "summary": {
+    "article_type": "release",
+    "headline": "NIST speeds up shift away from encryption vulnerable to quantum computers",
+    "links": [
+     {
+      "text": "National Institute of Standards and Technology",
+      "title": "National Institute of Standards and Technology",
+      "url": "https://en.wikipedia.org/wiki/National_Institute_of_Standards_and_Technology"
+     },
+     {
+      "text": "quantum computers",
+      "title": "Quantum computing",
+      "url": "https://en.wikipedia.org/wiki/Quantum_computing"
+     },
+     {
+      "text": "RSA",
+      "title": "RSA cryptosystem",
+      "url": "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+     },
+     {
+      "text": "elliptic-curve cryptography",
+      "title": "Elliptic-curve cryptography",
+      "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+     },
+     {
+      "text": "post-quantum standards",
+      "title": "Post-quantum cryptography",
+      "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The US National Institute of Standards and Technology (NIST) is accelerating the replacement of widely used encryption methods that quantum computers could break. These machines use quantum physics to solve certain problems far faster than ordinary computers.",
+     "The methods being replaced include RSA and elliptic-curve cryptography, two common ways to secure data and verify identities. Their replacements are three post-quantum standards, designed to resist quantum attacks: ML-KEM, ML-DSA and SLH-DSA.",
+     "NIST cited continued progress toward a quantum computer capable of breaking codes. It also pointed to recent code-breaking advances affecting traditional methods, disclosed by what it called \"U.S. frontier SI labs\". The agency said it had assessed the research and remains confident in its new standards.",
+     "A NIST web page, updated December 30, 2026, says it gives each algorithm's status and the dates when that status changes. It replaces transition guidance in two earlier NIST publications. The text available for this summary does not include the list of dates."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798670852,
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "topics": [
+    "security",
+    "science"
+   ],
+   "url": "https://csrc.nist.gov/projects/crypto-transitions"
+  },
+  "51127182": {
+   "article_status": "unavailable",
+   "best_rank": 8,
+   "by": "devy",
+   "comments": 88,
+   "discussion": {
+    "additions": [
+     "A commenter says the source report dates the tool to December 11, which would mean both tools were already on the machine, not that one replaced the other.",
+     "A commenter who says they know the field says the tracking may be meant to find and block distillation, which means copying a model's outputs to train a rival."
+    ],
+    "comment_count": 88,
+    "comments_read": 43,
+    "disagreement": "Several commenters argue this is standard browser fingerprinting, the same kind used by Cloudflare and reCAPTCHA, and that it was not as bad as the report suggests. One commenter says the source report is vibe-coded and that the timeline shows both tools were already present.",
+    "links": [
+     {
+      "label": "Cloudflare challenge solver, cited to explain how bot checks collect device data",
+      "url": "https://github.com/chris124567/cfsolve"
+     }
+    ],
+    "main_view": "Most commenters say the story is less a new spy tool than an old one under a new name, and they doubt the report's claim that it was replaced. Many are angry anyway, saying the company broke user trust.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51127182",
+   "id": 51127182,
+   "no_summary_reason": "Article not accessible (paywall or access blocked)",
+   "score": 353,
+   "time": 1798679672,
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+  },
+  "51127216": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "handfuloflight",
+   "comments": 38,
+   "hn_url": "https://news.ycombinator.com/item?id=51127216",
+   "id": 51127216,
+   "score": 116,
+   "summary": {
+    "article_type": "release",
+    "headline": "Computer, Please offers small Linux computers accessed with an SSH key",
+    "links": [
+     {
+      "text": "Linux",
+      "title": "Linux",
+      "url": "https://en.wikipedia.org/wiki/Linux"
+     },
+     {
+      "text": "SSH key",
+      "title": "SSH",
+      "url": "https://en.wikipedia.org/wiki/SSH"
+     },
+     {
+      "text": "Cloudflare",
+      "title": "Cloudflare",
+      "url": "https://en.wikipedia.org/wiki/Cloudflare"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "Alpine",
+      "title": "Alpine Linux",
+      "url": "https://en.wikipedia.org/wiki/Alpine_Linux"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Computer, Please, an online service, offers users a small private computer running Linux, a free operating system, its website says. Access requires only an SSH key, a digital credential for logging into remote machines securely.",
+     "Each key opens its own machine with a separate disk, and files remain when the user returns with the same key. Anyone given the private part of the key can use the same machine.",
+     "The system runs on Cloudflare, an internet services company, using WebAssembly, a format that lets software run in many environments. Users get Alpine, a compact version of Linux, along with Bash, a program for typing commands, and outbound internet access.",
+     "The service also includes an AI coding agent that can run commands and edit the user's files when given written instructions. It needs no separate access key for the AI, and each machine is limited to 30 prompts an hour and 150 a day."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798679972,
+   "title": "Computer, Please",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://computerplease.dev/"
+  },
+  "51128534": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "galshaya",
+   "comments": 14,
+   "hn_url": "https://news.ycombinator.com/item?id=51128534",
+   "id": 51128534,
+   "score": 60,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essayist argues AI has changed surprisingly little in daily life",
+    "links": [
+     {
+      "text": "Riemann hypothesis",
+      "title": "Riemann hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+     },
+     {
+      "text": "chorales",
+      "title": "Chorale",
+      "url": "https://en.wikipedia.org/wiki/Chorale"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay on galshaya.com, the author argues that artificial intelligence has so far left much of everyday life looking the same. The writer calls it an alien intelligence that is helping to solve the Riemann hypothesis, a famous unsolved math problem about prime numbers. Yet the author has noticed very little change in how people behave: those who cut corners or met deadlines still do.",
+     "The author once doubted the film Eternal Sunshine of the Spotless Mind, in which people can erase chosen memories. Its world otherwise resembles ours, which seemed implausible for such a dramatic technology. The writer now sees a similar situation with AI.",
+     "One change the author does report is how fast ideas can become real. A few weeks earlier, with a baby in a carrier, the writer made a website for practising all 371 of Bach's chorales, or hymn settings for several voices. The author says building it would otherwise have taken a team of three and six months. The essay concludes that it is possible to change just one thing, but not forever."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798690211,
+   "title": "We live in a poorly written sci-fi movie",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://galshaya.com/sci-fi"
+  },
+  "51128612": {
+   "article_status": "unavailable",
+   "best_rank": 1,
+   "by": "leventhorizon",
+   "comments": 11,
+   "hn_url": "https://news.ycombinator.com/item?id=51128612",
+   "id": 51128612,
+   "image": "https://declauding.org/social.png?v=2",
+   "score": 137,
+   "summary": {
+    "article_type": "other",
+    "headline": "Declaude website helps users send Anthropic requests about Claude data",
+    "links": [
+     {
+      "text": "GDPR",
+      "title": "General Data Protection Regulation",
+      "url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
+     },
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A website called Declaude offers to help people prepare privacy requests to Anthropic, the company that makes the AI chatbot Claude.",
+     "The tool drafts an email based on where the user lives, citing GDPR, the European Union's data protection law, or other applicable privacy laws. Users can ask Anthropic to preserve records, or request a copy of their data and cancel renewal. They send the email themselves.",
+     "The draft builder requires JavaScript, which lets web pages run programs in the browser. The site says people can instead write to privacy@anthropic.com from the address on their Claude account. It advises them to state where they live and to ask Anthropic to confirm and preserve any test records."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1798690923,
+   "title": "Request Your Claude Data",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://declauding.org/"
+  }
+ }
+}

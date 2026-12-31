@@ -1,27 +1,27 @@
 {
  "front_page": [
-  51120999,
+  51128612,
   51125724,
-  51125003,
+  51128534,
+  51120999,
+  51127216,
+  51120890,
   51120884,
-  51123718,
+  51127182,
   51121362,
-  51125212,
   51120843,
-  51125217,
-  51123175,
-  51123381,
-  51122861,
-  51122943,
-  51117176,
-  51102497,
-  51122864,
+  51125212,
+  51116563,
+  51125610,
+  51122603,
+  51123718,
+  51104151,
+  51081645,
   51076195,
-  51119282,
-  51115743,
-  51125610
+  51095175,
+  51091612
  ],
- "last_update": 1798671929.6058478,
+ "last_update": 1798697285.966239,
  "spend_usd": {
   "2026-12-08": 1.963853,
   "2026-12-09": 7.834678,
@@ -42,7 +42,8 @@
   "2026-12-24": 5.894692,
   "2026-12-28": 1.209744,
   "2026-12-29": 0.980986,
-  "2026-12-30": 1.182657
+  "2026-12-30": 1.182657,
+  "2026-12-31": 0.545721
  },
  "stories": {
   "51024641": {
@@ -1061,7 +1062,7 @@
    "article_status": "full",
    "best_rank": 17,
    "by": "mands",
-   "comments": 53,
+   "comments": 58,
    "discussion": {
     "additions": [
      "A commenter who says they worked for ARM at the time says the hardware block was code-named Ninja and the software team called its part Turtle. They say they had little to do with Jazelle itself.",
@@ -1094,12 +1095,12 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51076195",
    "id": 51076195,
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 152,
+   "score": 181,
    "summary": {
     "article_type": "other",
     "headline": "Blogger maps hidden functions in old chip feature for running Java",
@@ -1980,6 +1981,59 @@
     "business"
    ],
    "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/"
+  },
+  "51081645": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "prvt",
+   "comments": 19,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51081645",
+   "id": 51081645,
+   "image": "https://priyavr.at/vlc-santa-hat/vlcKonami.webp",
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 43,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "VLC media player's code hides more than a Santa hat",
+    "links": [
+     {
+      "text": "VLC",
+      "title": "VLC media player",
+      "url": "https://en.wikipedia.org/wiki/VLC_media_player"
+     },
+     {
+      "text": "source code",
+      "title": "Source code",
+      "url": "https://en.wikipedia.org/wiki/Source_code"
+     },
+     {
+      "text": "Konami Code",
+      "title": "Konami Code",
+      "url": "https://en.wikipedia.org/wiki/Konami_Code"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a writer at priyavr.at reports finding several hidden extras in VLC, a free media player, by reading its source code. Source code is the human-readable instructions that make up a program.",
+     "The player's traffic cone icon gets a Santa hat from the 354th day of the year. While the hat is active, typing the Konami Code makes snow fall on screen. The code is a sequence of key presses known from video game cheats: up, up, down, down, left, right, left, right, B, A.",
+     "The writer also found a yellow-and-black cone referring to the film Kill Bill in VLC 3.0, the version the writer says everyone runs. It appears when a title contains \"kill\" followed by \"bill\", and takes priority over the Santa hat. The development code for VLC 4.0 has an April Fools' Day cone in the window that gives information about the program."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798430763,
+   "title": "What's Under VLC's Santa Hat?",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://priyavr.at/blog/vlc-santa-hat/"
   },
   "51081936": {
    "article_status": "full",
@@ -3322,6 +3376,44 @@
    ],
    "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w"
   },
+  "51091612": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "worik",
+   "comments": 13,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51091612",
+   "id": 51091612,
+   "image": "https://i.guim.co.uk/img/media/46598d6237a54a74be5747d36f498702a019db73/21_0_5788_4630/master/5788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7f5d129b1969339144f0209accf36e96",
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 84,
+   "summary": {
+    "article_type": "news",
+    "headline": "Art dealers seek recognition for little-known Wigan painter Theodore Major",
+    "links": [],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Two art dealers are planning exhibitions and sales to raise the profile of Theodore Major, a little-known English painter who died in 1999, the Guardian reports.",
+     "Major, born in 1908, painted industrial scenes of his hometown Wigan, flowers, nudes and, later, skeletons and screaming faces. He often refused to sell his work, especially to wealthy buyers. The critic John Berger ranked his canvases among the best English paintings of their time.",
+     "Martin Heaps, a former financier turned dealer, spent years collecting Major's pictures. He now works with fellow dealer Raffi Der Haroutunian. In January, Heaps's gallery near Warrington will show Major's work, and a Shrewsbury gallery will exhibit previously unseen pieces.",
+     "Heaps has also commissioned art historian Michael Howard to write a book on Major, due early in 2027. Major's daughter Mary, who tried to bring his art to a wider audience, died in 2024."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798481460,
+   "title": "The stubborn genius of Theodore Major",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master"
+  },
   "51092939": {
    "article_status": "full",
    "best_rank": 17,
@@ -3796,6 +3888,61 @@
     "ai"
    ],
    "url": "https://github.com/LayoutXML/Umber-Finch-check"
+  },
+  "51095175": {
+   "article_status": "full",
+   "best_rank": 19,
+   "by": "dverlaeckt80",
+   "comments": 10,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51095175",
+   "id": 51095175,
+   "image": "https://static.media.ccc.de/media/congress/2026/2680-bd766428-0b8b-542d-a581-7989e93b14f9_preview.jpg",
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 78,
+   "summary": {
+    "article_type": "other",
+    "headline": "Developers open up hidden distance-measuring feature in a cheap WiFi chip",
+    "links": [
+     {
+      "text": "ESP32-C3",
+      "title": "ESP32",
+      "url": "https://en.wikipedia.org/wiki/ESP32"
+     },
+     {
+      "text": "time-of-flight",
+      "title": "Time of flight",
+      "url": "https://en.wikipedia.org/wiki/Time_of_flight"
+     },
+     {
+      "text": "software-defined radios",
+      "title": "Software-defined radio",
+      "url": "https://en.wikipedia.org/wiki/Software-defined_radio"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Developers of a third-party software library say it gives access to a hidden timing feature in the ESP32-C3, a cheap chip popular with hobbyists. The feature records when WiFi packets leave and arrive, with an accuracy of about 1.5 nanoseconds, they say in a conference talk.",
+     "Such timing can measure distance by time-of-flight, meaning how long a radio signal takes to travel. An error of 1 nanosecond shifts the result by 30 cm.",
+     "Espressif's official library uses the feature only internally, for FTM, a standard WiFi method for measuring distance. The developers say FTM is too inflexible and limited for practical use. They built a proof-of-concept alternative that they say improves on its flexibility, security and precision.",
+     "The chip costs about 1 euro. Comparable flexibility has required equipment such as software-defined radios, devices whose signal processing is programmable, costing hundreds of euros. The developers suggest uses including indoor navigation and keyless entry for cars."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798495472,
+   "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+   "topics": [
+    "hardware",
+    "science"
+   ],
+   "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3"
   },
   "51095312": {
    "article_status": "full",
@@ -4938,6 +5085,66 @@
     "ai"
    ],
    "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+  },
+  "51104151": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "znano",
+   "comments": 2,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51104151",
+   "id": 51104151,
+   "image": "https://opengraph.githubassets.com/1/dndx/phantun",
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 18,
+   "summary": {
+    "article_type": "release",
+    "headline": "Phantun tool disguises UDP internet traffic as TCP",
+    "links": [
+     {
+      "text": "UDP",
+      "title": "User Datagram Protocol",
+      "url": "https://en.wikipedia.org/wiki/User_Datagram_Protocol"
+     },
+     {
+      "text": "TCP",
+      "title": "Transmission Control Protocol",
+      "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+     },
+     {
+      "text": "firewalls",
+      "title": "Firewall (computing)",
+      "url": "https://en.wikipedia.org/wiki/Firewall_(computing)"
+     },
+     {
+      "text": "Rust",
+      "title": "Rust (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Rust_(programming_language)"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Phantun, a free tool from developer Datong Sun, disguises UDP traffic as TCP to get it through networks. UDP is a way of sending data without checking that it arrives. TCP, which does check, is allowed through some networks that block or slow UDP.",
+     "The project says the tool gets past most firewalls, which are network filters, but not proxies that inspect application-level traffic. It avoids TCP's usual slowdowns, such as resending lost data. It is written in Rust, a programming language, and its latest version is 0.8.1.",
+     "Sun says he built it because udp2raw, a similar tool, was too slow. In April 2022 tests of version 0.3.2 with five data streams, Phantun received 2.38 gigabits per second. Udp2raw, with encryption and other protections off, received 770 megabits, while a direct connection reached 3.64 gigabits. Phantun used 95% of processing capacity, compared with 50% for udp2raw.",
+     "Phantun has fewer features than udp2raw and offers no encryption."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798554421,
+   "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+   "topics": [
+    "programming",
+    "security"
+   ],
+   "url": "https://github.com/dndx/phantun"
   },
   "51104263": {
    "article_status": "full",
@@ -6500,6 +6707,94 @@
    ],
    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south"
   },
+  "51116563": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "ndr",
+   "comments": 47,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used Julia for a decade describes a community that once saw it as a faster Python. They say it lost momentum, and they blame the language and its community.",
+     "A commenter who says they work on performance code says Julia has tools to find where time and memory go. They add that the compiler handles some optimizations automatically, but programmers still must manage memory in hard cases.",
+     "A commenter who says they ported GPU code from CUDA to Julia with an AI model says the rewrite ran well on their AMD graphics card."
+    ],
+    "comment_count": 47,
+    "comments_read": 42,
+    "disagreement": "Several commenters say Julia is buggy, slow to start because of its just-in-time compiler, and hard to ship as a standalone program. One long reply argues that Julia has little place now that AI can write code in faster languages such as C++, Rust, or D.",
+    "links": [
+     {
+      "label": "openmethods, a multi-method library for the D programming language",
+      "url": "https://code.dlang.org/packages/openmethods"
+     },
+     {
+      "label": "2022 conference talk on structured concurrency in D",
+      "url": "https://forum.dlang.org/thread/iowtsqbomnwupecahrsa@forum.dlang.org"
+     },
+     {
+      "label": "essay arguing that language plasticity matters more with AI coding",
+      "url": "https://blog.dlang.org/2026/08/10/language-plasticity-is-more-important-than-ever/"
+     }
+    ],
+    "main_view": "Most commenters praise Julia's ease of use, its speed, and its metaprogramming, which lets code write and rewrite code using normal Julia syntax. Several say it is pleasant for scientific work, but many argue it has lost momentum and is hard to adopt.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51116563",
+   "id": 51116563,
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 110,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blogger urges programmers to switch to Julia for scientific computing",
+    "links": [
+     {
+      "text": "Julia",
+      "title": "Julia (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Julia_(programming_language)"
+     },
+     {
+      "text": "package manager",
+      "title": "Package manager",
+      "url": "https://en.wikipedia.org/wiki/Package_manager"
+     },
+     {
+      "text": "GPU",
+      "title": "Graphics processing unit",
+      "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+     },
+     {
+      "text": "compiles",
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a blog post, a self-described fan of Julia, a free programming language, gives seven reasons to switch to it. The author says no other language tried, including Python, C++ and Rust, comes close for scientific computing.",
+     "The author praises Julia's package manager, a tool that installs and updates add-on software. The post also says the language produces short, readable code for mathematics and machine learning. It counts positions in lists from 1 rather than 0, which the author finds more intuitive.",
+     "Speed is another reason given. In one of the author's tests, spreading work across all processor cores cut run time from 0.035 to 0.01 seconds. A simplified version running on a GPU, a chip that does many calculations at once, took 0.002 seconds.",
+     "The author also cites easy one-line commands, support in code editors and detailed error reports. Scripts can be slow on first run while Julia compiles them, or turns them into machine instructions. The post says preparing this code in advance can fix that."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798622540,
+   "title": "Why I love Julia",
+   "topics": [
+    "programming",
+    "science"
+   ],
+   "url": "https://blog.ofdisorder.de/blogs/006.html"
+  },
   "51117176": {
    "article_status": "full",
    "best_rank": 14,
@@ -6645,7 +6940,7 @@
    "article_status": "full",
    "best_rank": 8,
    "by": "idempotent_",
-   "comments": 111,
+   "comments": 147,
    "discussion": {
     "additions": [
      "A commenter who says they built a similar tool in 2025 links to an earlier agent-drugs project.",
@@ -6679,12 +6974,12 @@
    "hn_url": "https://news.ycombinator.com/item?id=51120843",
    "id": 51120843,
    "image": "https://opengraph.githubassets.com/1/xraymemory/shrooms.md",
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 326,
+   "score": 477,
    "summary": {
     "article_type": "release",
     "headline": "GitHub project offers AI agents a text version of recreational drugs",
@@ -6728,16 +7023,16 @@
    "article_status": "full",
    "best_rank": 4,
    "by": "jonathanhuang",
-   "comments": 122,
+   "comments": 192,
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51120884",
    "id": 51120884,
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 600,
+   "score": 900,
    "summary": {
     "article_type": "tutorial",
     "headline": "Online guide explains how AI language models predict the next word",
@@ -6782,21 +7077,43 @@
    ],
    "url": "https://www.jonathanlhuang.com/llms/"
   },
+  "51120890": {
+   "article_status": "unavailable",
+   "best_rank": 6,
+   "by": "Tomte",
+   "comments": 138,
+   "fetch_attempts": 0,
+   "hn_url": "https://news.ycombinator.com/item?id=51120890",
+   "id": 51120890,
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (page returned error 429)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 297,
+   "time": 1798648722,
+   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "topics": [
+    "science"
+   ],
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+  },
   "51120999": {
    "article_status": "full",
    "best_rank": 1,
    "by": "frabjoused",
-   "comments": 393,
+   "comments": 489,
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51120999",
    "id": 51120999,
    "image": "https://ladybird.org/assets/img/logo-new.webp",
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 795,
+   "score": 1048,
    "summary": {
     "article_type": "release",
     "headline": "Ladybird releases alpha version of its browser for Windows",
@@ -6845,7 +7162,7 @@
    "article_status": "full",
    "best_rank": 6,
    "by": "speckx",
-   "comments": 160,
+   "comments": 229,
    "discussion": {
     "additions": [
      "A commenter says the two resistors cost a fraction of a cent, so cheap makers have little excuse to leave them out.",
@@ -6878,12 +7195,12 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51121362",
    "id": 51121362,
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 263,
+   "score": 379,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger finds some USB-C gadgets and adapters fall short of expectations",
@@ -6932,6 +7249,79 @@
     "hardware"
    ],
    "url": "https://chuck.is/usb-c/"
+  },
+  "51122603": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "coloneltcb",
+   "comments": 29,
+   "discussion": {
+    "additions": [
+     "One commenter says the code was likely pasted in from a free icon site that offers HTML snippets, with the malicious attribute hidden from view.",
+     "A commenter notes that Google Tag Manager, a tool that lets marketing teams add scripts to a site without engineers, is a common route for this kind of injected code.",
+     "One commenter points to Content Security Policy, a browser setting that limits which sites a page may load code from, as the existing tool for this problem."
+    ],
+    "comment_count": 29,
+    "comments_read": 19,
+    "disagreement": "A few commenters argue the real fix is to block JavaScript by default and allow only what a site needs. Others say that approach makes the web hard to use and that payment wallets like Apple Pay or Google Pay are a simpler safeguard.",
+    "links": [
+     {
+      "label": "Post by security researcher Scott Helme, quoted in the thread",
+      "url": "https://xnotme.com/Scott_Helme/status/2138230239595503641"
+     }
+    ],
+    "main_view": "Most commenters say the attack relied on a simple script hidden in an image tag, not on anything unusual in the browser. Several think the story skipped how the code got onto the site in the first place.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51122603",
+   "id": 51122603,
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": "x",
+   "read_via_url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+   "reader_version": 2,
+   "score": 78,
+   "summary": {
+    "article_type": "other",
+    "headline": "Researcher reports card-stealing code hidden inside an icon",
+    "links": [
+     {
+      "text": "card skimmer",
+      "title": "Web skimming",
+      "url": "https://en.wikipedia.org/wiki/Web_skimming"
+     },
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     },
+     {
+      "text": "Stripe",
+      "title": "Stripe, LLC",
+      "url": "https://en.wikipedia.org/wiki/Stripe,_LLC"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Scott Helme said in a December 30, 2026 post on X that \"we\" had found a card skimmer hidden inside an icon. A card skimmer here is malicious code that steals payment card details from a website.",
+     "According to the post, an invisible image just one pixel in size runs what appears to be a \"font\" as JavaScript. JavaScript is a programming language that makes web pages run actions in the browser.",
+     "The code hides the real payment form from Stripe, a payment processing company, and shows a fake one, Helme said. It takes the card data entered there, then completes the payment through Stripe. The customer still receives the order, according to the post."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798657120,
+   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+   "topics": [
+    "security"
+   ],
+   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
   },
   "51122861": {
    "article_status": "full",
@@ -7282,7 +7672,7 @@
    "article_status": "full",
    "best_rank": 5,
    "by": "speckx",
-   "comments": 83,
+   "comments": 148,
    "discussion": {
     "additions": [
      "A commenter who says they built a personal ranking tool says it learns from their up, down and star votes. They say it shows them a healthier mix of content than Hacker News does.",
@@ -7315,12 +7705,12 @@
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51123718",
    "id": 51123718,
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 241,
+   "score": 371,
    "summary": {
     "article_type": "opinion",
     "headline": "Blogger argues RSS is a calmer alternative to social media",
@@ -7354,7 +7744,7 @@
     "via": null
    },
    "time": 1798661543,
-   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "title": "RSS is the modern web at a more sensible pace",
    "topics": [
     "culture",
     "programming"
@@ -7418,16 +7808,48 @@
    "article_status": "full",
    "best_rank": 7,
    "by": "nickdrozd",
-   "comments": 1,
+   "comments": 45,
+   "discussion": {
+    "additions": [
+     "A commenter says the story's spinout is only one kind of quasi-halt. Another kind is a machine that bounces between points on the tape forever without changing it.",
+     "A commenter explains the up-arrow notation step by step. Each extra arrow stacks the previous operation into a repeated tower, which is why the numbers grow so fast.",
+     "A commenter points out that a common puzzle answer uses double factorials, which step down by two. Under that reading, 6!! equals 48, not 720."
+    ],
+    "comment_count": 45,
+    "comments_read": 32,
+    "disagreement": "One commenter questions how a quasi-halt, a machine that keeps running in a restricted loop, differs from an ordinary non-halting machine. They ask how that difference is tested for in the recently proved non-halting cases.",
+    "links": [
+     {
+      "label": "Wikipedia article on Knuth's up-arrow notation",
+      "url": "https://en.wikipedia.org/wiki/Knuth%27s_up-arrow_notation"
+     },
+     {
+      "label": "Scott Aaronson's 1999 essay Who Can Name the Bigger Number?",
+      "url": "https://www.scottaaronson.com/writings/bignumbers.html"
+     },
+     {
+      "label": "MIT students' 2007 contest to name the bigger number",
+      "url": "https://web.mit.edu/arayo/www/bignums.html"
+     }
+    ],
+    "main_view": "Most commenters treat the story as a fun look at Turing machines that never halt. They focus on the idea of a 'spinout', a simple endless loop that works like a halt. Many also use the thread to marvel at how huge the number 10↑↑↑3 is.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Exclamation mark. Remove it.",
+     "Question mark outside a quote. State facts, don't ask questions."
+    ],
+    "unchecked": true
+   },
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51125212",
    "id": 51125212,
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 26,
+   "score": 143,
    "summary": {
     "article_type": "other",
     "headline": "Blogger reports new record in Beeping Busy Beaver mathematical game",
@@ -7535,19 +7957,35 @@
   },
   "51125610": {
    "article_status": "full",
-   "best_rank": 20,
+   "best_rank": 13,
    "by": "zdw",
-   "comments": 0,
+   "comments": 48,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used NT4 as a daily computer in the 1990s calls it one of Microsoft's best releases, though another says Windows 2000 was better.",
+     "A commenter explains that the unused no-operation instructions in the Microsoft code may be left in on purpose, so that future patches can replace them with jumps.",
+     "A commenter says the same kind of instruction emulation has long been used by QEMU, a widely used emulator, but still finds the approach impressive."
+    ],
+    "comment_count": 48,
+    "comments_read": 23,
+    "disagreement": "Several commenters say the project shows little real effort, since the author admits to limited knowledge of the subject and used AI for much of the work. One commenter argues that AI critics misunderstand the work involved in serious AI-assisted projects.",
+    "links": [],
+    "main_view": "Most commenters enjoy the technical feat of running Windows NT on a PlayStation 2, especially the workarounds for missing CPU instructions. Many say the writeup is interesting but they are split on the author's use of AI to build the project.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51125610",
    "id": 51125610,
    "image": "https://rgsilva.com/blog/ps2-nt/cover.jpg",
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 4,
+   "score": 72,
    "summary": {
     "article_type": "other",
     "headline": "Hobbyist gets Windows NT 4.0 running on a PlayStation 2",
@@ -7591,16 +8029,16 @@
    "article_status": "full",
    "best_rank": 2,
    "by": "jacobedawson",
-   "comments": 0,
+   "comments": 309,
    "fetch_attempts": 1,
    "hn_url": "https://news.ycombinator.com/item?id=51125724",
    "id": 51125724,
-   "last_seen": 1798671657.195817,
+   "last_seen": 1798696929.1362183,
    "media_checked": true,
    "read_via": null,
    "read_via_url": null,
    "reader_version": 2,
-   "score": 19,
+   "score": 467,
    "summary": {
     "article_type": "release",
     "headline": "NIST speeds up shift away from encryption vulnerable to quantum computers",
@@ -7650,204 +8088,212 @@
     "science"
    ],
    "url": "https://csrc.nist.gov/projects/crypto-transitions"
+  },
+  "51127182": {
+   "article_status": "unavailable",
+   "best_rank": 8,
+   "by": "devy",
+   "comments": 88,
+   "discussion": {
+    "additions": [
+     "A commenter says the source report dates the tool to December 11, which would mean both tools were already on the machine, not that one replaced the other.",
+     "A commenter who says they know the field says the tracking may be meant to find and block distillation, which means copying a model's outputs to train a rival."
+    ],
+    "comment_count": 88,
+    "comments_read": 43,
+    "disagreement": "Several commenters argue this is standard browser fingerprinting, the same kind used by Cloudflare and reCAPTCHA, and that it was not as bad as the report suggests. One commenter says the source report is vibe-coded and that the timeline shows both tools were already present.",
+    "links": [
+     {
+      "label": "Cloudflare challenge solver, cited to explain how bot checks collect device data",
+      "url": "https://github.com/chris124567/cfsolve"
+     }
+    ],
+    "main_view": "Most commenters say the story is less a new spy tool than an old one under a new name, and they doubt the report's claim that it was replaced. Many are angry anyway, saying the company broke user trust.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "fetch_attempts": 0,
+   "hn_url": "https://news.ycombinator.com/item?id=51127182",
+   "id": 51127182,
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "no_summary_reason": "Article not accessible (paywall or access blocked)",
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 353,
+   "time": 1798679672,
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+  },
+  "51127216": {
+   "article_status": "full",
+   "best_rank": 5,
+   "by": "handfuloflight",
+   "comments": 38,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51127216",
+   "id": 51127216,
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 116,
+   "summary": {
+    "article_type": "release",
+    "headline": "Computer, Please offers small Linux computers accessed with an SSH key",
+    "links": [
+     {
+      "text": "Linux",
+      "title": "Linux",
+      "url": "https://en.wikipedia.org/wiki/Linux"
+     },
+     {
+      "text": "SSH key",
+      "title": "SSH",
+      "url": "https://en.wikipedia.org/wiki/SSH"
+     },
+     {
+      "text": "Cloudflare",
+      "title": "Cloudflare",
+      "url": "https://en.wikipedia.org/wiki/Cloudflare"
+     },
+     {
+      "text": "WebAssembly",
+      "title": "WebAssembly",
+      "url": "https://en.wikipedia.org/wiki/WebAssembly"
+     },
+     {
+      "text": "Alpine",
+      "title": "Alpine Linux",
+      "url": "https://en.wikipedia.org/wiki/Alpine_Linux"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Computer, Please, an online service, offers users a small private computer running Linux, a free operating system, its website says. Access requires only an SSH key, a digital credential for logging into remote machines securely.",
+     "Each key opens its own machine with a separate disk, and files remain when the user returns with the same key. Anyone given the private part of the key can use the same machine.",
+     "The system runs on Cloudflare, an internet services company, using WebAssembly, a format that lets software run in many environments. Users get Alpine, a compact version of Linux, along with Bash, a program for typing commands, and outbound internet access.",
+     "The service also includes an AI coding agent that can run commands and edit the user's files when given written instructions. It needs no separate access key for the AI, and each machine is limited to 30 prompts an hour and 150 a day."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798679972,
+   "title": "Computer, Please",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://computerplease.dev/"
+  },
+  "51128534": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "galshaya",
+   "comments": 14,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51128534",
+   "id": 51128534,
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 60,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essayist argues AI has changed surprisingly little in daily life",
+    "links": [
+     {
+      "text": "Riemann hypothesis",
+      "title": "Riemann hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+     },
+     {
+      "text": "chorales",
+      "title": "Chorale",
+      "url": "https://en.wikipedia.org/wiki/Chorale"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In an essay on galshaya.com, the author argues that artificial intelligence has so far left much of everyday life looking the same. The writer calls it an alien intelligence that is helping to solve the Riemann hypothesis, a famous unsolved math problem about prime numbers. Yet the author has noticed very little change in how people behave: those who cut corners or met deadlines still do.",
+     "The author once doubted the film Eternal Sunshine of the Spotless Mind, in which people can erase chosen memories. Its world otherwise resembles ours, which seemed implausible for such a dramatic technology. The writer now sees a similar situation with AI.",
+     "One change the author does report is how fast ideas can become real. A few weeks earlier, with a baby in a carrier, the writer made a website for practising all 371 of Bach's chorales, or hymn settings for several voices. The author says building it would otherwise have taken a team of three and six months. The essay concludes that it is possible to change just one thing, but not forever."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798690211,
+   "title": "We live in a poorly written sci-fi movie",
+   "topics": [
+    "ai",
+    "culture"
+   ],
+   "url": "https://galshaya.com/sci-fi"
+  },
+  "51128612": {
+   "article_status": "unavailable",
+   "best_rank": 1,
+   "by": "leventhorizon",
+   "comments": 11,
+   "fetch_attempts": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51128612",
+   "id": 51128612,
+   "image": "https://declauding.org/social.png?v=2",
+   "last_seen": 1798696929.1362183,
+   "media_checked": true,
+   "read_via": null,
+   "read_via_url": null,
+   "reader_version": 2,
+   "score": 137,
+   "summary": {
+    "article_type": "other",
+    "headline": "Declaude website helps users send Anthropic requests about Claude data",
+    "links": [
+     {
+      "text": "GDPR",
+      "title": "General Data Protection Regulation",
+      "url": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
+     },
+     {
+      "text": "JavaScript",
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A website called Declaude offers to help people prepare privacy requests to Anthropic, the company that makes the AI chatbot Claude.",
+     "The tool drafts an email based on where the user lives, citing GDPR, the European Union's data protection law, or other applicable privacy laws. Users can ask Anthropic to preserve records, or request a copy of their data and cancel renewal. They send the email themselves.",
+     "The draft builder requires JavaScript, which lets web pages run programs in the browser. The site says people can instead write to privacy@anthropic.com from the address on their Claude account. It advises them to state where they live and to ask Anthropic to confirm and preserve any test records."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": "web"
+   },
+   "time": 1798690923,
+   "title": "Request Your Claude Data",
+   "topics": [
+    "ai",
+    "security"
+   ],
+   "url": "https://declauding.org/"
   }
  },
  "today": {
-  "2026-12-21": {
-   "day": "2026-12-21",
-   "fr": {
-    "art.headline": {
-     "en": "A Korean Buddhist scroll painted in the early 14th century",
-     "fr": "Un rouleau bouddhique coréen peint au début du XIVe siècle"
-    },
-    "art.text": {
-     "en": "A youthful Buddhist monk in simple robes stands holding a staff and a jewel. He is Ksitigarbha, the Bodhisattva of Salvation, a figure who delays his own enlightenment to help others. The hanging scroll was painted in Korea between 1300 and 1350, during the Goryeo dynasty, in ink, colour and gold on silk. The staff announces his presence, and the jewel stands for his vow to relieve suffering. The museum notes he was believed to descend into the underworld to free trapped souls.",
-     "fr": "Un jeune moine bouddhiste en robe simple se tient debout, un bâton et un joyau à la main. Il s'agit de Ksitigarbha, le bodhisattva du salut, une figure qui retarde sa propre illumination pour aider les autres. Ce rouleau vertical a été peint en Corée entre 1300 et 1350, sous la dynastie Goryeo, à l'encre, en couleurs et à l'or sur soie. Le bâton annonce sa présence. Le joyau symbolise son vœu de soulager la souffrance. Le musée précise qu'on le croyait capable de descendre aux enfers pour libérer les âmes prisonnières."
-    },
-    "art.title": {
-     "en": "Standing Ksitigarbha",
-     "fr": "Ksitigarbha debout"
-    },
-    "chart.text.0": {
-     "en": "The World Bank defines extreme poverty as living on less than $3 per day. A couple of years ago, my colleague Max Roser wrote an article arguing that the world needs a second, higher international poverty line. He proposed $30 per day, based on the poverty lines that high-income countries set for themselves.",
-     "fr": "La Banque mondiale définit l'extrême pauvreté comme le fait de vivre avec moins de 3 dollars par jour. Il y a quelques années, mon collègue Max Roser a publié un article sur ce sujet. Il y soutenait que le monde a besoin d'un second seuil international de pauvreté, plus élevé. Il proposait 30 dollars par jour, en s'appuyant sur les seuils de pauvreté que les pays à revenu élevé se fixent eux-mêmes."
-    },
-    "chart.text.1": {
-     "en": "Under this line, the share of the world living in poverty fell from 87% in 1990 to 80% in 2026.",
-     "fr": "Avec ce seuil, la part de la population mondiale vivant dans la pauvreté est passée de 87 % en 1990 à 80 % en 2026."
-    },
-    "chart.title": {
-     "en": "What does global poverty look like if we rely on the poverty line used in rich countries?",
-     "fr": "À quoi ressemble la pauvreté mondiale avec le seuil de pauvreté des pays riches"
-    },
-    "history.headline": {
-     "en": "Stolen Rose diamond was found hidden inside an apple in Paris",
-     "fr": "Le diamant Rose volé retrouvé caché dans une pomme à Paris"
-    },
-    "history.text": {
-     "en": "The Montgomery Advertiser reported that the Rose diamond, stolen two months earlier from the Chantilly chateau of the Duc d'Aumale, had been recovered in Paris. A hotel chambermaid bit into an apple left in a guest's open valise and struck a hard pinkish stone. Police identified it as the diamond. Detectives arrested the guest, Leon Kauffer, a 29-year-old Alsatian, who confessed he had stolen it with Emile Souter. Souter and two receivers of stolen goods were also arrested.",
-     "fr": "Le Montgomery Advertiser rapporte que le diamant Rose a été retrouvé à Paris. Il avait été volé deux mois plus tôt au château de Chantilly, propriété du duc d'Aumale. Une femme de chambre d'hôtel a croqué une pomme laissée dans la valise ouverte d'un client et a heurté une pierre dure et rosée. La police l'a identifiée comme le diamant. Les enquêteurs ont arrêté le client, Léon Kauffer, un Alsacien de 29 ans. Il a avoué l'avoir volé avec Émile Souter. Souter et deux receleurs ont également été arrêtés."
-    },
-    "nature.headline": {
-     "en": "Wellington green gecko",
-     "fr": "Naultinus punctatus"
-    },
-    "nature.text": {
-     "en": "The Wellington green gecko, Naultinus punctatus, is a species of gecko, a small lizard. It lives only in the southern half of New Zealand's North Island and is found nowhere else. Scientists once treated it as a subspecies of the Auckland green gecko. The two were grouped together under a single name, the common green gecko, before being recognised as separate species.",
-     "fr": "Le gecko vert de Wellington, Naultinus punctatus, est une espèce de gecko, un petit lézard. Il vit uniquement dans la moitié sud de l'île du Nord, en Nouvelle-Zélande, et nulle part ailleurs. Les scientifiques l'ont longtemps considéré comme une sous-espèce du gecko vert d'Auckland. Les deux étaient regroupés sous un même nom, le gecko vert commun, avant d'être reconnus comme des espèces distinctes."
-    },
-    "space.headline": {
-     "en": "Four astronauts posed for a holiday portrait aboard the space station",
-     "fr": "Quatre astronautes posent pour un portrait de fêtes à bord de la station spatiale"
-    },
-    "space.text": {
-     "en": "Four flight engineers from Expedition 75 posed together for a festive holiday portrait. The picture was taken inside the Unity module of the International Space Station, the crewed laboratory that circles Earth. An expedition is the name NASA gives to each long-duration crew living on the station. The four crew members gathered in the module to mark the holiday season while in orbit.",
-     "fr": "Quatre ingénieurs de vol de l'Expédition 75 ont posé ensemble pour un portrait de fêtes. La photo a été prise dans le module Unity de la Station spatiale internationale, le laboratoire habité qui tourne autour de la Terre. La NASA appelle « expédition » chaque équipage de longue durée qui vit à bord de la station. Les quatre membres d'équipage se sont réunis dans le module pour célébrer les fêtes de fin d'année en orbite."
-    },
-    "space.title": {
-     "en": "Space Station Festivities",
-     "fr": "Fêtes à bord de la station spatiale"
-    },
-    "word.0.0": {
-     "en": "Not ceasing or ending; without pause or stop, especially to the point of annoyance; ceaseless, unceasing.",
-     "fr": "Qui ne cesse pas, ne s'arrête pas ; sans pause ni interruption, au point souvent d'en devenir agaçant ; continuel, incessant."
-    },
-    "word.0.1": {
-     "en": "Lasting indefinitely; endless, everlasting, unending.",
-     "fr": "Qui dure indéfiniment ; sans fin, éternel, interminable."
-    },
-    "word.1.0": {
-     "en": "Synonym of incessantly (“in an incessant (adjective sense 1) manner; without pause or stop, especially to the point of annoyance; ceaselessly, unceasingly”).",
-     "fr": "Synonyme de incessantly (« de manière incessante, au sens 1 de l'adjectif ; sans pause ni interruption, au point souvent d'en devenir agaçant ; continuellement, sans cesse »)."
-    }
-   },
-   "note_tries": {
-    "art": 1,
-    "history": 1,
-    "nature": 1,
-    "space": 1
-   },
-   "sections": {
-    "art": {
-     "about": "This fourteenth-century hanging scroll depicts Kṣitigarbha (지장보살), the Bodhisattva of Salvation in the guise of a youthful Buddhist monk. Clad in simple monastic robes, he holds a staff to announce his presence and a wish-fulfilling jewel symbolizing his vow to relieve suffering. Kṣitigarbha is believed to descend into the underworld to guide and liberate tormented souls trapped in purgatory. His compassionate mission made him a key figure in both East Asian visual and ritual tradition.",
-     "alt": "Standing Ksitigarbha",
-     "artist": "Korea, Goryeo dynasty (918–1392)",
-     "date": "1300–1350",
-     "id": 688675,
-     "image": "https://openaccess-cdn.clevelandart.org/2025.141/2025.141_web.jpg",
-     "medium": "Hanging scroll; ink, color, and gold on silk",
-     "museum": "cleveland",
-     "note": {
-      "found": true,
-      "headline": "A Korean Buddhist scroll painted in the early 14th century",
-      "text": "A youthful Buddhist monk in simple robes stands holding a staff and a jewel. He is Ksitigarbha, the Bodhisattva of Salvation, a figure who delays his own enlightenment to help others. The hanging scroll was painted in Korea between 1300 and 1350, during the Goryeo dynasty, in ink, colour and gold on silk. The staff announces his presence, and the jewel stands for his vow to relieve suffering. The museum notes he was believed to descend into the underworld to free trapped souls.",
-      "unchecked": false
-     },
-     "place": "",
-     "title": "Standing Ksitigarbha",
-     "url": "https://clevelandart.org/art/2025.141"
-    },
-    "chart": {
-     "alt": "Line chart of the share of the world population living on less than $30 a day, where the share has fallen from 87% in 1990 to 80% today. Source: World Bank Poverty and Inequality Platform (2026). License: CC BY to Our World in Data.",
-     "authors": [
-      "Esteban Ortiz-Ospina"
-     ],
-     "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/6a746024-34e7-402e-83dd-34acbd7f6100/w=1350",
-     "published": "2026-12-19",
-     "text": [
-      "The World Bank defines extreme poverty as living on less than $3 per day. A couple of years ago, my colleague Max Roser wrote an article arguing that the world needs a second, higher international poverty line. He proposed $30 per day, based on the poverty lines that high-income countries set for themselves.",
-      "Under this line, the share of the world living in poverty fell from 87% in 1990 to 80% in 2026."
-     ],
-     "title": "What does global poverty look like if we rely on the poverty line used in rich countries?",
-     "url": "https://ourworldindata.org/data-insights/what-does-global-poverty-look-like-if-we-rely-on-the-poverty-line-used-in-rich-countries"
-    },
-    "chess": {
-     "fen": "8/1Qp2p1k/3p2pp/8/3P1PNb/2P3nP/PP3KP1/4r3 b - - 1 1",
-     "id": "aRsBu",
-     "last_move": "g1f2",
-     "rating": 1665,
-     "solution": [
-      "g3e4",
-      "f2f3",
-      "e4d2"
-     ],
-     "themes": [
-      "short",
-      "discoveredCheck",
-      "cornerMate",
-      "doubleCheck",
-      "endgame",
-      "mateIn2"
-     ],
-     "url": "https://lichess.org/training/aRsBu"
-    },
-    "history": {
-     "date": "1926-12-21",
-     "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_ikenberry_ver01:data:sn84020645:00517018168:1926122101:0842/full/pct:25/0/default.jpg",
-     "note": {
-      "found": true,
-      "headline": "Stolen Rose diamond was found hidden inside an apple in Paris",
-      "text": "The Montgomery Advertiser reported that the Rose diamond, stolen two months earlier from the Chantilly chateau of the Duc d'Aumale, had been recovered in Paris. A hotel chambermaid bit into an apple left in a guest's open valise and struck a hard pinkish stone. Police identified it as the diamond. Detectives arrested the guest, Leon Kauffer, a 29-year-old Alsatian, who confessed he had stolen it with Emile Souter. Souter and two receivers of stolen goods were also arrested.",
-      "unchecked": false
-     },
-     "paper": "The Montgomery advertiser (Montgomery, Ala.)",
-     "text": "Constructive Fearless Independent The MJMÆMÆY Rdm Jerij mit Constructive Fearless Independent J VOLUME XCVIII—NO. 355 Fill! Itay and Night 8*r?lo» •f The Aaioctalfd Preee MONTGOMERY, ALA.. TUESDAY MORNING, DECEMBER 21, 1926 12 PA0E9 Price 8 Cent* INTO APPLE LEADS Famous Rose Diamond is Lo cated in Paris Hotel When Maid Takes Nibble on Bit of Tempting Fruit GREAT JEWEL ROBBERY IS SOLVED BY ARRESTS Precious Stones Cause Crating on Teeth; Police Called and Capture Effected PARIS, Dec. 20.—(AP)—A modern Eve biting into an apple that did not belong to her has brought about the recovery of the famous Rose diamond, stolen two months ago from the gem tower of the Chantilly chateau of the Due D’Aumale. Thl» modern Eve—a hotel chamber maid—yielded to th* tempting piece of fruit yesterday morning and tonight all France was reading of how this led to the arrest of the men respon sible for one of the greatest jewel rob beries of recent times and to the re covery of a good part of their loot. At first the police announced mere ly that the diamond, known as the “grand conde,\" had been recovered, leaving the public to deduce that their detective force had done a great piece of professional work. The story as It became known to night was that Leon Kauffer, one of those arrested for the robbery, left his hotel room In Paris Saturday In great disorder, saying he would be gone for twenty-four hours. Sunday morn ing the chambermaid whose name has not yet been given by the police, de cided to clean the room. She noticed In a valise which Kaufer had left opened, an apple. She yielded, but at the first bite her teeth grated against something so hard that she screamed. Investigat ing, she found Imbedded In the apple a pinkish stone and called a police man. He took It to headquarters where It was Immediately recognized as the celebrated Rose diamond. Returning to the hotel, detectives found Kauffer. a 29-year-old Alsatian. He was rummaging In his room and the detectives Inquired: \"What are you looking for?\" \"For a clean shirt,\" was the reply. \"You are sure It Is not an apple?\" the detectives suggested. The young man turned pale; he shuddered and then said: \"Since you know everything. It is, useless to deny It: Tas, I toMcttfg for an apple In which I hid the Rose diamond which Souter and I stole from Chantilly.\" Emile Souter and two fences were quickly sought and arrested. DELAYS DECISION ON MILL REMOVAL Gloom Lifts Among Textile Workers as Prospect Brightens WARE, MASS., Dec. 20.—(AP>— Gloom which had begun to settle over thla mill town was somewhat dis pelled today when the news reached here that the stockholders of the Otis ''company at a meeting In Boston had postponed decision on the question of removal of Its textile mills, tlje indus trial mainstay of the town, ‘to the south. Of the town's 8,500 souls, 1,500 are employed In the Otis mills. The Christmas outlook brightened also for the little town of Greenville, t N. H., where the Otis company also has mills. Greenville has a population of 1,850. A special committee told the stock holders “meetlhg” that It was possible to continue operations in all the New England mills of the company. While this Is not assured as yet, the special committee and the board of directors are to meet this week to formulate a definite plan to perpetuate a New England Industry which is nearly a century old. The management of the company recently said that In view of increas ing southern competition. It advocated closing the Ware' mills and the. Co lumbian mills in Greenville. TO MANUFACTURE PLANES Hew Company to Begin Operations at Little Rock Immediately LITTLE ROCK, ARK., Deo. 20.—(AP) —The Arkansas Airplane company will begin the manufacture of planes Immediately and expects to turn out the first completed Jobs about March 1, J. Carroll Cone, president of the company announced today. The plane, to be known as the “Humming Bird\" will* be a light three passenger bi plane, motored with either a 80 horse power Curtiss eight cylinder eight or a Wright *0 horsepower engine. THE WEATHER r ■f'r Alabama and Georgia« Rain Tuesday and Tuesday night t Wodnaaday partly cloudy, slightly colder In north portion. WUTH1I BULLETIN V. R. Department of Agriculture, Weather Bureau. Observatloae taken at t p. m. 7Sth merl tlau time. December >0, ltlt. to H P Vi y a a” Vi Atlanta It B’ham 64 Buffalo ft Char last on M Chicago tt C. Chrlsti Denver it D. Molnea tt F. Worth tt Galveston tt Jacks villa 64 K. City 44 Memphis It Meridian tt Miami 7t to tt 36 .02 60 44 74 .01 tt 46 tt .06 70 70 4t It .64 70 74 Mobile Montff N Orleans New York Okla City Pittsburgh S L City S Antonio Frisco Savannah. Shreveport St. Louts Tampa Toledo Vicksburg 64 70 64 70 70 76 64 34 .46 66 .68 46 46 60 84 68 70 .06 »4 64 68 68 66 72 .28 '44 48 tt 76 28 41 68 74 .80 Hourly temperatures at Montgomery, Ala. (Wth meridian time.) 7:00 a .m.40 2:00 p. m. 8:00 a. m. ..48 9:00 a. m. ......48 10:00 a. m. ......66 11:00 a. m. •••...63 18:00 neon ......66 1:00 p. at. ••••..OS Slgheet TR 3:00 p. m. 4:00 p. m. 6:00 p. m. 6.00 p. m. 7:00 p, m. ...70 ...68 ...67 ...86 ...68 ...64 Lowest 46 P. H. SMYTH. HEFLIN CITES TESTIMONY IN BOYLES i CASE AS PROOF JESSE SMITH VICTIM OF FOUL PLAY; SCOFFS SUICIDE THEORY Senator Declares Friend of Harry Dougherty Sent Out to Get Funds _ Claims Brewers and Bootleggers Expected to Contribute $2,000,000 WASHINGTON, Dec. 20.—(API—On llmberlng another attack on the Hard ing administration, Senator Heflin, democrat, Alabama, told the senate to day that Attorney General Daugher ty’s friend, Jesse Smith, was murdered \"because he knew too much” and that It would \"open the eyes of the nation\" If the Inside story of the recent Fall Doheny oil conspiracy acquittal here ever were told. Secretary Mellon was pictured by the Alabamian as receiving funds col lected by Smith from \"brewers and bootleggers\" In payment of advances I to the Harding campaign fund. In all, I he said, the treasury secretary ad I vanced 16,000,000 to the republican na tlonal committee and Smith was dele gated to get back $2,000,000 of It from the bootleg trade and through the agency of United States district at torneys. To support this statement, the sena tor produced excerpts from testimony given by Former District Attorney Boyles, of southern Alabama, in a court proceeding at Mobile. The court record, he said, showed that Boyles Disappearance of Mrs. Gladys W. Houck Puzzles Police; Husband Unable,to Re late Clear Account WASHINGTON, Dec. 20.—(AP)—A Fruitless search was conducted by po lice and relatives today for the body or hiding place of Mrs. Gladys W. Houck, wife of a staff physician at St. Elizabeth's hospital here who dropped j out of Bight last Wednesday. The husband. Dr. Knute Houck, 30, i who also disappeared Wednesday was brought back today from Hornell, N. j Y., where he was picked up apparent ly suffering from a mental break down. Houck, held under guard at Gal linger hospital, gave police no clew as to the whereabouts of his wife. Still in a highly nervous condition, he told a disconnected story, of how she had .\"left* hint and how he himself had vSwishtfcf' frftm HWhorne\" the same night. ar Weeping bitterly, Houck admitted j that he and his wife had had \"trouble\" and that the night before she disap peared he had beat her. \"I was dirty and contemptible,” he said. “Then I awoke from a good j dream to see her slipping out of the door.\" The physician dismissed suggestions that his wife might have committed suicide. Expressing confidence that once he got home again he would find his wife waiting for him, Houck said she prob ably was with friends somewhere. Although baffled in their attempts to get some line on Mrs. Houck’s movements after her disappearance, police generally were of the opinion that she was murdered. Relatives of the missing woman also were insistent in their belief that she is dead. They scouted the theory that she might have ended her life or had run away from home. She would not ha",
-     "url": "https://www.loc.gov/resource/sn84020645/1926-12-21/ed-1/?sp=1"
-    },
-    "nature": {
-     "common": "Barking gecko",
-     "credit": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
-     "group": "Reptilia",
-     "id": 411874502,
-     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/757768709/large.jpg",
-     "name": "Naultinus punctatus",
-     "note": {
-      "found": true,
-      "headline": "Wellington green gecko",
-      "text": "The Wellington green gecko, Naultinus punctatus, is a species of gecko, a small lizard. It lives only in the southern half of New Zealand's North Island and is found nowhere else. Scientists once treated it as a subspecies of the Auckland green gecko. The two were grouped together under a single name, the common green gecko, before being recognised as separate species.",
-      "unchecked": false
-     },
-     "observed": "2026-10-31",
-     "place": "Wellington, NZ",
-     "url": "https://www.inaturalist.org/observations/411874502",
-     "wiki_extract": "The Wellington green gecko is a species of gecko found only in the southern half of the North Island of New Zealand. It was previously considered a subspecies of the Auckland green gecko, and together called the common green gecko.",
-     "wikipedia": "http://en.wikipedia.org/wiki/Wellington_green_gecko"
-    },
-    "space": {
-     "credit": "NASA",
-     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-     "note": {
-      "found": true,
-      "headline": "Four astronauts posed for a holiday portrait aboard the space station",
-      "text": "Four flight engineers from Expedition 75 posed together for a festive holiday portrait. The picture was taken inside the Unity module of the International Space Station, the crewed laboratory that circles Earth. An expedition is the name NASA gives to each long-duration crew living on the station. The four crew members gathered in the module to mark the holiday season while in orbit.",
-      "unchecked": false
-     },
-     "source": "iotd",
-     "text": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.",
-     "title": "Space Station Festivities",
-     "url": "https://www.nasa.gov/image-detail/iss075e0311075/"
-    },
-    "word": {
-     "senses": [
-      {
-       "definitions": [
-        "Not ceasing or ending; without pause or stop, especially to the point of annoyance; ceaseless, unceasing.",
-        "Lasting indefinitely; endless, everlasting, unending."
-       ],
-       "pos": "adjective"
-      },
-      {
-       "definitions": [
-        "Synonym of incessantly (“in an incessant (adjective sense 1) manner; without pause or stop, especially to the point of annoyance; ceaselessly, unceasingly”)."
-       ],
-       "pos": "adverb"
-      }
-     ],
-     "url": "https://en.wiktionary.org/wiki/incessant#English",
-     "word": "incessant"
-    }
-   }
-  },
   "2026-12-22": {
    "day": "2026-12-22",
    "fr": {
@@ -12135,618 +12581,512 @@
      "word": "Macca's"
     }
    }
+  },
+  "2026-12-31": {
+   "day": "2026-12-31",
+   "fr": {},
+   "note_tries": {
+    "art": 1,
+    "atlas": 1,
+    "books": 1,
+    "guardian": 1,
+    "nature": 1,
+    "space": 1
+   },
+   "sections": {
+    "art": {
+     "about": "This print belongs to a series of color etchings created by Mary Cassatt between 1890 and 1891. Each was influenced by the artist's study of Japanese woodblock prints, especially in their use of flat planes of color and domestic subject matter. In the scene depicted here, a middle-class woman accompanies her nursemaid and child on errands throughout Paris. The group rides in an omnibus, a form of public transportation where different genders and classes could intermingle. While the nanny's attention stays focused on her young charge, the female subject appears distracted, gazing toward the world beyond.",
+     "alt": "In the Omnibus",
+     "artist": "Mary Cassatt",
+     "date": "1890–91",
+     "id": 121035,
+     "image": "https://openaccess-cdn.clevelandart.org/1941.71/1941.71_web.jpg",
+     "medium": "Color drypoint and aquatint",
+     "museum": "cleveland",
+     "note": {
+      "found": true,
+      "headline": "Mary Cassatt printed a Paris bus ride around 1890",
+      "text": "A middle-class woman rides an omnibus, an early form of public bus, with a nursemaid and child. The nanny watches the child while the woman gazes away. Cassatt made the color print in 1890–91, using drypoint and aquatint, two printmaking techniques. The museum points to the influence of Japanese woodblock prints, seen in the flat areas of color and the domestic subject.",
+      "unchecked": false
+     },
+     "place": "",
+     "title": "In the Omnibus",
+     "url": "https://clevelandart.org/art/1941.71"
+    },
+    "atlas": {
+     "id": "https://www.atlasobscura.com/places/kinder-downfall",
+     "image": "https://img.atlasobscura.com/rLeGHJSbALQTx8uMYiBn_1PM0tUOXOHo8l2o6s3gKmk/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iOTkw/OWNhNS04NzkyLTRm/YTItOGVhYi1iMjQ0/OTU1NTE4YzY4NDg0/MzA0MWFlNWM5OWFl/NmJfMDAwMy5qcGc.jpg",
+     "note": {
+      "found": true,
+      "headline": "An English waterfall that strong winds can blow uphill",
+      "text": "Kinder Downfall drops over a 30-metre rock step in England's Peak District, on a popular walking route up the Kinder Scout plateau. It is usually a tiny flow. In wet weather, strong westerly winds can blow the water back up onto the plateau, creating spray visible for miles. Local legend says a mermaid lives in the pool below.",
+      "unchecked": false
+     },
+     "place": "High Peak, England",
+     "text": "The Kinder Downfall path, which leads to the highest point in Derbyshire, England, passes by (in dry weather sometimes directly up) a 30 m rock step which is, in terms of water volume, usually a tiny waterfall. In wet weather it not only becomes an impressive flow, but if the wind blows strongly from the W or SW, which it normally does, the water is also blown uphill to be deposited back on the plateau above. The cloud of spray can be seen from miles around. It is the highest above-ground waterfall in the Peak District National Park. The stream just below the fall discharges into a pool which is reputed to be the home of a mermaid. The waterfall freezes to some extent every year but the freeze is rarely very intense or long-lasting.\n\nThe Peak District National Park has neither the altitude nor the latitude to reliably provide a playground for those who love ice climbing. People from Manchester and Sheffield who want to go ice climbing in the winter months would normally need to travel to the Lake District, Snowdonia or Scotland. Very occasionally the Peak District, which has a maximum altitude of only 2087 ft, gets a sufficiently intense winter to freeze the waterfall sufficiently hard to provide reliable ice for the local ice climbers to be able to practise their chosen sport in a place that is on their doorsteps.\n\nThe Kinder Downfall path from Hayfield is probably the second most popular route to the summit of the Kinder Scout plateau, the highest point in Derbyshire. The route up Grindsbrook Clough, from Edale, is probably the most popular and there is another route from Edale which takes you to the summit; it is called the Jacob's Ladder path and it reaches the plateau almost directly above Kinder Downfall. Both Grindsbrook Clough and Jacob's Ladder are routes which can form the start of the Pennine Way long-distance path (268 miles), with Jacob's Ladder being the route recommended for bad weather.\n\nThere are a couple of versions of the mermaid pool story. In one, the mermaid can only be seen if you look in the pool at sunrise on Easter Sunday. In the other version the mermaid is a nymph which lives on the Kinder Scout plateau but bathes in the pool daily. Anyone who sees her on the Saturday before Easter is said to achieve immortality. The mermaid story seems about as likely as another local myth about the pool in that its water is slightly salty because it is connected to the Atlantic.",
+     "title": "Kinder Downfall",
+     "url": "https://www.atlasobscura.com/places/kinder-downfall"
+    },
+    "books": {
+     "also": [
+      {
+       "author": "Suzanne Collins",
+       "title": "The Hunger Games",
+       "url": "https://openlibrary.org/works/OL5735363W"
+      },
+      {
+       "author": "Dale Carnegie",
+       "title": "How to Win Friends and Influence People",
+       "url": "https://openlibrary.org/works/OL1063267W"
+      },
+      {
+       "author": "Frank Herbert",
+       "title": "Dune",
+       "url": "https://openlibrary.org/works/OL893414W"
+      },
+      {
+       "author": "H. D. Carlton",
+       "title": "Haunting Adeline",
+       "url": "https://openlibrary.org/works/OL27310398W"
+      }
+     ],
+     "author": "Morgan Housel",
+     "description": "Timeless lessons on wealth, greed, and happiness doing well with money isn’t necessarily about what you know. It’s about how you behave. And behavior is hard to teach, even to really smart people. How to manage money, invest it, and make business decisions are typically considered to involve a lot of mathematical calculations, where data and formulae tell us exactly what to do. But in the real world, people don’t make financial decisions on a spreadsheet. They make them at the dinner table, or in a meeting room, where personal history, your unique view of the world, ego, pride, marketing, and odd incentives are scrambled together. In the psychology of money, the author shares 19 short stories exploring the strange ways people think about money and teaches you how to make better sense of one of life’s most important matters.",
+     "id": "/works/OL21640039W",
+     "image": "https://covers.openlibrary.org/b/id/10389354-M.jpg",
+     "note": {
+      "found": true,
+      "headline": "A book on how behavior shapes the way people handle money",
+      "text": "The Psychology of Money by Morgan Housel, first published in 2020, argues that doing well with money depends more on behavior than on knowledge. It says people make financial decisions amid personal history, ego, pride and odd incentives, rather than purely by calculation. Through 19 short stories, Housel explores how people think about money and how to make better sense of it.",
+      "unchecked": false
+     },
+     "subjects": [
+      "Money",
+      "Consumption (Economics)",
+      "Quality of life",
+      "Attitude change",
+      "Accounting",
+      "Ethics",
+      "Self-help techniques",
+      "Psychology"
+     ],
+     "title": "No, original English-language work",
+     "url": "https://openlibrary.org/works/OL21640039W",
+     "year": 2020
+    },
+    "chart": {
+     "alt": "Line chart of US GDP per capita, adjusted for inflation, from 1870 to 2025 on a logarithmic axis, where growth follows a steady trend of about 1.7% per year, from $6,999 to $90,027. The Great Depression caused a sharp drop, but incomes then caught up to the trend line. Source: Bolt and van Zanden (2024), Woltjer (2015), and the World Bank. License: CC BY to Our World in Data.",
+     "authors": [
+      "Max Roser"
+     ],
+     "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/a6bf34b0-151b-4a57-83e6-b729dc636400/w=1350",
+     "published": "2026-12-12",
+     "text": [
+      "This chart documents one of the most surprising things I know about history: average incomes in the United States — a country at the technological frontier for the last 150 years — have grown at a remarkably steady rate.",
+      "I have plotted incomes on a logarithmic axis, on which a constant growth rate appears as a straight line. As you can see, US GDP per capita has rarely been far from it."
+     ],
+     "title": "Economic growth in the United States has been surprisingly steady for 150 years",
+     "url": "https://ourworldindata.org/data-insights/economic-growth-in-the-united-states-has-been-surprisingly-steady-for-150-years"
+    },
+    "conversation_en": {
+     "author": "Andrew Gawthorpe, Lecturer in History and International Studies, Leiden University",
+     "edition": "global",
+     "excerpt": [
+      "The US has launched military strikes on Cuba, targeting what it says are drone and missile facilities in the capital, Havana. President Donald Trump said Cuba had been using these facilities to develop weapons that could threaten the US, and that the threat had to be removed.",
+      "But many analysts suspect this may be only the beginning of US military action. Over the past few weeks, the US has built up a formidable arsenal of military forces around Cuba. This has focused on the types of capabilities that could be used to support special forces raids on the island."
+     ],
+     "id": "tag:theconversation.com,2011:article/299638",
+     "image": "https://counter.theconversation.com/content/299638/count.gif",
+     "summary": "The US has launched a ‘precision strike’ on Cuba, after months of heightened tensions.",
+     "title": "Why has the US attacked Cuba and what could happen next?",
+     "url": "https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638"
+    },
+    "factcheck_en": {
+     "id": "https://www.factcheck.org/?p=289515",
+     "image": "https://cdn.factcheck.org/UploadedFiles/Lutnick-720-x-307.png",
+     "source": "FactCheck.org",
+     "text": "Asked to justify why the Commerce Department had not acted sooner to add Megaspeed — an Nvidia customer suspected of smuggling advanced computer chips into China — to a list of companies barred from receiving exports of sensitive technology, embattled Commerce Secretary Howard Lutnick repeatedly told senators that Nvidia had added Megaspeed to an internal no-sell list in 2025, saying that it was “effectively the same.” The post Lutnick Misleads...",
+     "title": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
+     "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/"
+    },
+    "guardian": {
+     "id": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril",
+     "image": "https://i.guim.co.uk/img/media/e1b5b738bd051ca8e4fbf5cb092f9127fa4dda1b/370_0_3696_2957/master/3696.jpg?width=700&quality=85&auto=format&fit=max&s=e747fc1617b3d41f977f2b49e2cad7ef",
+     "note": {
+      "found": true,
+      "headline": "The Guardian says ministers must tackle loneliness among young people",
+      "text": "The paper argues that growing isolation among the young makes action urgent, citing research that one in 20 people aged 16 to 21 report having no close friends. It points to the pandemic, social media feeds and cuts to youth services. It calls for more play at school, more help for the poorest households, continued social media regulation and alternatives to scrolling.",
+      "unchecked": false
+     },
+     "standfirst": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at growing concerns about young people who lack friends\nWhen Zadie Smith published Swing Time a decade ago, it confirmed friendship’s place in the literary zeitgeist. Like Elena Ferrante’s Neapolitan quartet, this was far from an idealised portrait: rivalry and betrayal loomed large. But both authors took the bonds between children seriously and recognised their formative place in growing up. It seems ironic, looking back, that 2016 was also the year that young people’s friendships in Engl",
+     "text": "When Zadie Smith published Swing Time a decade ago, it confirmed friendship’s place in the literary zeitgeist. Like Elena Ferrante’s Neapolitan quartet, this was far from an idealised portrait: rivalry and betrayal loomed large. But both authors took the bonds between children seriously and recognised their formative place in growing up. It seems ironic, looking back, that 2016 was also the year that young people’s friendships in England “fell off a cliff” – in the words of Ellie Harris of the Institute for Public Policy Research (IPPR).\n\nA slew of reports in recent months has pushed disengaged and socially isolated young people to the top of the political agenda, where they are likely to stay in 2027. Research by the IPPR showed that while loneliness among adults is relatively stable, among young people it has soared. One in 20 of those aged 16 to 21 said that they had no close friends at all. The UK reviews of mental health and economic inactivity led by Peter Fonagy and Alan Milburn respectively also highlighted serious concerns around wellbeing, and conditions including anxiety and depression. Speaking about his report on young people who are not in education, employment or training, Mr Milburn referred often to young people alone in their rooms, doomscrolling. In extreme cases, social isolation has been linked to radicalisation.\n\nWhat the government can or should do about loneliness is not obvious. While it can be viewed as part of a broader agenda around public health and relationships, and is likely to feature in the UK government’s mental health strategy when it is published next year, loneliness is a feeling, not a disorder. Treating it as a problem in need of a policy solution is relatively novel and gained traction in the first place in the context of local services decimated by austerity, as well as the efforts of the Labour MP Jo Cox, who co-founded a loneliness commission before she was murdered. Arguably the most tangible development in loneliness policy over the past decade has been increased awareness and measurement.\n\nAt an intuitive level, everyone knows that friendship is important. When a child goes to school, or an adult starts a new job, those who care for them want to know: did you make friends? While there are cultural differences in the way that bonds of family and friendship are regarded, an ability to get on with other people was known to be an advantage long before social scientists recognised such links as a form of social capital.\n\nSimilarly, loneliness is generally accepted to be painful – although people vary in their capacity to tolerate it, and there have always been some who opt for a solitary existence. In older people, it has been linked to the risk of an earlier death as well as mental health problems. But with growing evidence of adverse effects on younger people as well, the need for intervention has become urgent. Eamon McCrory, a professor of neuroscience at University College London, believes that the reduction of in-person contacts between adolescents, which he calls “social thinning”, is a key driver of pronounced rises in anxiety, depression and self-harm in this age group.\n\nThe finger of blame for this situation can be pointed in several directions. The effect of the pandemic on young people is the subject of the next report from the Covid-19 public inquiry, expected in the next few months. It will reflect on the impact of school closures, which arguably enabled tech companies to make deeper inroads into youth culture than they would have otherwise. While the contribution of social media to rising mental health problems in young people is disputed, there is no doubting the atomising nature of algorithmic feeds designed around one person’s preferences. While young people tell researchers that they value in-person contact, one study found that the proportion of teenagers aged between 13 and 15 going to parties at least once a month has halved in 10 years.\n\nAusterity did serious harm to the youth sector, where weak statutory protections left services particularly vulnerable to local cuts. In the 2010s, spending on youth services in England and Wales fell by 70%, with particularly harsh consequences for disadvantaged young people. These cuts can be seen as part of a wider pattern whereby younger people’s interests have been deprioritised relative to those of older age groups – two more examples are housing policies that benefit property owners, and welfare changes protecting pensioners more than others.\n\nWarm relationships are an intrinsic good. It shouldn’t take warnings about economic inactivity, welfare bills or pressure on NHS mental health services to convince ministers to value them. But the idea of strengthening the ties between people chimes with Andy Burnham’s commitment to a devolution-driven revival of civic life. And while loneliness is not the only frame through which to view the problems of young people, an updated strategy could be used to win backing for a redistribution of resources towards them.\n\nFor a start, schools must be funded and staffed to promote play as well as learning; the trend towards shorter breaktimes needs to be reversed. Changes to the school curriculum aimed at boosting engagement will also help, if they are done right. The scrapping of the two-child limit is expected to lift 450,000 children out of poverty, but further measures are needed to boost the incomes of the poorest households. Socioeconomic deprivation is closely correlated with disconnection from education and work. Robust regulation of social media should continue. But if the ban on social media accounts for under-16s is to bring results, ministers must focus too on alternatives to scrolling. One survey found that almost half of 16- to 24-year-olds used AI instead of speaking to a person about their mental health, despite the technology often responding inappropriately. Human interactions with AI plainly need some oversight.\n\nThe government’s new ",
+     "title": "The Guardian view on loneliness: we ignore the need for social connection at our peril",
+     "topic": "Loneliness: we ignore the need for social connection at our peril",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-guardian-view-on-loneliness-we-ignore-the-need-for-social-connection-at-our-peril"
+    },
+    "nature": {
+     "common": "Crested Giant Gecko",
+     "credit": "(c) Carole BERNARD, some rights reserved (CC BY-NC)",
+     "group": "Reptilia",
+     "id": 412231215,
+     "image": "https://inaturalist-open-data.s3.amazonaws.com/photos/758294815/large.jpg",
+     "name": "Correlophus ciliatus",
+     "note": {
+      "found": true,
+      "headline": "Crested giant gecko",
+      "text": "The crested gecko, also called the eyelash gecko, is a lizard native to southern New Caledonia, a French territory in the South Pacific. French zoologist Alphonse Guichenot described it in 1866. The species was later thought to be extinct, until an expedition led by German reptile specialist Robert Seipp rediscovered it in 1994.",
+      "unchecked": false
+     },
+     "observed": "2026-11-01",
+     "place": "Sud, NC",
+     "url": "https://www.inaturalist.org/observations/412231215",
+     "wiki_extract": "The crested gecko, also known commonly as the eyelash gecko, is a species of lizard in the family Diplodactylidae. The species is native to southern New Caledonia. Originally described in 1866 by French zoologist Alphonse Guichenot, the species was thought to be extinct until it was rediscovered in 1994 during an expedition led by German herpetologist Robert Seipp. Along with several other New Caledonian gecko species, it is being considered for protected status by the Convention on the International Trade in Endangered Species of Wild Flora and Fauna.",
+     "wikipedia": "http://en.wikipedia.org/wiki/Crested_gecko"
+    },
+    "polymarket": {
+     "ends": "2028-01-01",
+     "id": "1525658",
+     "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963-FEQHrNm5Q53X.jpg",
+     "move": 0.25,
+     "outcomes": [
+      {
+       "chance": 0.89,
+       "change": 0,
+       "label": "January 1, 2027"
+      },
+      {
+       "chance": 0.79,
+       "change": 0,
+       "label": "January 2, 2027"
+      },
+      {
+       "chance": 0.775,
+       "change": 0,
+       "label": "January 3, 2027"
+      },
+      {
+       "chance": 0.775,
+       "change": 0,
+       "label": "January 4, 2027"
+      }
+     ],
+     "title": "Israel x Iran ceasefire continues through...?",
+     "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+     "volume24h": 587023
+    },
+    "space": {
+     "credit": "NASA",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+     "note": {
+      "found": true,
+      "headline": "Snow surrounds Chicago in a photograph taken from orbit",
+      "text": "The picture shows a wintry Chicago, Illinois, and its surroundings on the southern shore of Lake Michigan. It was photographed from the International Space Station, a crewed laboratory circling Earth, as it orbited 259 miles (about 417 km) above the planet.",
+      "unchecked": false
+     },
+     "source": "iotd",
+     "text": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this photograph taken from the International Space Station as it orbited 259 miles above Earth.",
+     "title": "Snowy Chicago",
+     "url": "https://www.nasa.gov/image-detail/iss075e0327335/"
+    },
+    "trends_en": {
+     "geo": "US",
+     "items": [
+      {
+       "attempts": 1,
+       "headline": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+       "image": "https://s.yimg.com/lo/mysterio/api/acbdfc6dab8b9e8feeed31c9ca8652b94ecb050acfb2c2ddb4f62b1c6e4f05aa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe18c5594-f2af-412f-8acb-95ae4575f0cd",
+       "news": [
+        {
+         "source": "ESPN",
+         "title": "Warriors expect Anthony Davis to practice Friday, make debut Saturday vs. Nets",
+         "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"
+        },
+        {
+         "source": "The Mercury News",
+         "title": "With Anthony Davis watching, Warriors beat Rockets as Podziemski exits with injury",
+         "url": "https://www.mercurynews.com/2026/12/30/with-anthony-davis-watching-warriors-beat-rockets-as-podziemski-exits-with-injury/"
+        },
+        {
+         "source": "Yahoo Sports",
+         "title": "Anthony Davis trade: Winners and losers of the Warriors-Wizards blockbuster",
+         "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html"
+        }
+       ],
+       "news_source": "ESPN",
+       "news_url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets",
+       "query": "warriors",
+       "read": {
+        "source": "Yahoo Sports",
+        "title": "Anthony Davis trade: Winners and losers of the Warriors-Wizards blockbuster",
+        "url": "https://sports.yahoo.com/nba/article/anthony-davis-trade-winners-and-losers-of-the-warriors-wizards-blockbuster-025938579.html"
+       },
+       "summary": {
+        "headline": "Warriors acquire Anthony Davis, sending Draymond Green to Washington",
+        "links": [
+         {
+          "text": "first-round draft pick",
+          "title": "NBA draft",
+          "url": "https://en.wikipedia.org/wiki/NBA_draft"
+         },
+         {
+          "text": "All-Star",
+          "title": "NBA All-Star Game",
+          "url": "https://en.wikipedia.org/wiki/NBA_All-Star_Game"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "The Golden State Warriors agreed on Tuesday, December 29, to acquire star big man Anthony Davis from the Washington Wizards. Washington receives Draymond Green, Kristaps Porziņģis, Moses Moody and Golden State's 2032 first-round draft pick. The pick is unprotected, meaning the Warriors give it up however high it falls.",
+         "The deal pairs Davis, a 10-time All-Star, with Stephen Curry. It also ends Green's run of more than 14 seasons with the Warriors, where he and Curry won championships together.",
+         "Golden State had lost seven of its last nine games and stood at 16-17 before the trade. Davis, 33, has averaged 24.2 points and 11.3 rebounds this season. He has a history of injuries but has played 27 of 33 games.",
+         "Yahoo Sports says the trade gives the Warriors a better chance to compete while Curry still plays at a high level. It is unclear whether Green will stay in Washington, be traded again or be released."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 10000,
+       "traffic_label": "10000+"
+      },
+      {
+       "attempts": 1,
+       "headline": "The San Jose Sea Lions Have Taken the PWHL by Storm",
+       "image": "https://s.yimg.com/lo/mysterio/api/b4aa82eca677fd43761a793cbd3a36846eb1188c323c43baa0815f9d93605f13/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_lead_articles_184%2Fe4e8ff583dff8d1dc900cb368cde81a3.jpg",
+       "news": [
+        {
+         "source": "Yahoo Sports",
+         "title": "The San Jose Sea Lions Have Taken the PWHL by Storm",
+         "url": "https://sports.yahoo.com/womens-college-basketball/articles/san-jose-sea-lions-taken-200934378.html"
+        },
+        {
+         "source": "New Castle News",
+         "title": "Mlýnková, Guilday and Edwards score goals for Sea Lions in 3-1 win over Sirens",
+         "url": "https://www.ncnewsonline.com/sports/national_sports/ml-nkov-guilday-and-edwards-score-goals-for-sea-lions-in-3-1-win-over/article_7af358e1-309c-5965-8371-64ac017a6710.html"
+        },
+        {
+         "source": "East Bay Times",
+         "title": "​Photos: With first-ever home win, Sea Lions make franchise history again",
+         "url": "https://www.eastbaytimes.com/2026/12/28/photos-sea-lions-win-first-game-in-san-jose/"
+        }
+       ],
+       "news_source": "Yahoo Sports",
+       "news_url": "https://sports.yahoo.com/womens-college-basketball/articles/san-jose-sea-lions-taken-200934378.html",
+       "query": "tia chan",
+       "read": {
+        "source": "Yahoo Sports",
+        "title": "The San Jose Sea Lions Have Taken the PWHL by Storm",
+        "url": "https://sports.yahoo.com/womens-college-basketball/articles/san-jose-sea-lions-taken-200934378.html"
+       },
+       "summary": {
+        "headline": "Tia Chan is a goaltender for new San Jose Sea Lions team",
+        "links": [
+         {
+          "text": "Professional Women's Hockey League",
+          "title": "Professional Women's Hockey League",
+          "url": "https://en.wikipedia.org/wiki/Professional_Women's_Hockey_League"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "Tia Chan is a goaltender for the San Jose Sea Lions, a new team drawing large crowds in women's hockey. A Yahoo Sports article names her among the team's long-term building blocks. It does not report any particular event involving her that would explain the searches for her name.",
+         "The Sea Lions play in the Professional Women's Hockey League (PWHL), a top-level North American competition. The team has 8 points from its first seven games. It won at home for the first time on Sunday, beating the New York Sirens 3-1.",
+         "Through three home games, the team has averaged just over 11,600 spectators, third-highest in the league. It also drew the season's largest crowd so far, 17,435. Fans have adopted an \"arf, arf, arf\" chant, imitating sea lions, and players and the organization have backed it.",
+         "The other players the article names are Olympic gold medalist Laila Edwards, captain Kristin O'Neill and forward Maddie Wheeler."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 500,
+       "traffic_label": "500+"
+      },
+      {
+       "attempts": 1,
+       "headline": "白天晴朗跨年夜轉濕冷 元旦清晨北部低溫下探13℃",
+       "image": "https://news-data.pts.org.tw/media/306546/conversions/FVOFyyC0ilQCqDq449LdsBTUFYh0HBpFhUL03Wm9-og_jpg.jpg",
+       "news": [
+        {
+         "source": "公視新聞",
+         "title": "白天晴朗跨年夜轉濕冷 元旦清晨北部低溫下探13℃",
+         "url": "https://news.pts.org.tw/article/842484"
+        },
+        {
+         "source": "鏡新聞",
+         "title": "跨年夜冷氣團強襲 北、宜變天降雨機率高",
+         "url": "https://www.mnews.tw/story/20261231sot1049001"
+        },
+        {
+         "source": "鏡週刊Mirror Media",
+         "title": "冷氣團接力恐跌破12度 專家：第二波更強",
+         "url": "https://www.mirrormedia.mg/external/setn_1964375"
+        }
+       ],
+       "news_source": "公視新聞",
+       "news_url": "https://news.pts.org.tw/article/842484",
+       "query": "跨年夜",
+       "read": {
+        "source": "公視新聞",
+        "title": "白天晴朗跨年夜轉濕冷 元旦清晨北部低溫下探13℃",
+        "url": "https://news.pts.org.tw/article/842484"
+       },
+       "summary": {
+        "headline": "Taiwan faces cold, wet turn on New Year's Eve",
+        "links": [
+         {
+          "text": "northeast monsoon",
+          "title": "East Asian monsoon",
+          "url": "https://en.wikipedia.org/wiki/East_Asian_monsoon"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "A cold air mass will move south across Taiwan on New Year's Eve, December 31, bringing colder, wetter weather to the north and east. Lows in the north will be about 13C early on January 1, public broadcaster PTS reported. Parts of the north coast may see about 10C.",
+         "The northeast monsoon, a seasonal wind, will also strengthen during the three-day holiday. The weather agency said clouds could make seeing the first sunrise of the year a matter of luck in the north and east.",
+         "Shops are preparing for New Year's Eve crowds, known in Chinese as \"kuanianye\", or the night that crosses into the new year. One convenience store in Taipei's Xinyi district added 10 times more staff and removed doors, including refrigerator doors, to speed up sales. Heat packs are among the key items stocked.",
+         "Highway authorities expect heavy traffic from the evening of December 31. They advise southbound drivers on January 1 and 2 to leave before 6 a.m. or after noon."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 500,
+       "traffic_label": "500+"
+      },
+      {
+       "attempts": 1,
+       "headline": "LAK AT NEW YEAR’S: IS THE SEARCH FOR A NO.1 CENTER OVER?",
+       "news": [
+        {
+         "source": "The Fourth Period",
+         "title": "LAK AT NEW YEAR’S: IS THE SEARCH FOR A NO.1 CENTER OVER?",
+         "url": "https://www.thefourthperiod.com/bernstein/lak-at-new-years-is-the-search-for-a-no1-center-over"
+        },
+        {
+         "source": "Inside The Rink",
+         "title": "Kings Trade Rumors: Center Hunt Over, or Just a Hot Streak?",
+         "url": "https://insidetherink.com/kings-trade-rumors-center-hunt-over-or-just-a-hot-streak/"
+        },
+        {
+         "source": "Yahoo Sports",
+         "title": "NHL rumors: Why Kings may be backing off their search for a No. 1 center",
+         "url": "https://sports.yahoo.com/nhl/articles/nhl-rumors-why-kings-may-191238273.html"
+        }
+       ],
+       "news_source": "The Fourth Period",
+       "news_url": "https://www.thefourthperiod.com/bernstein/lak-at-new-years-is-the-search-for-a-no1-center-over",
+       "query": "alex laferriere",
+       "read": {
+        "source": "The Fourth Period",
+        "title": "LAK AT NEW YEAR’S: IS THE SEARCH FOR A NO.1 CENTER OVER?",
+        "url": "https://www.thefourthperiod.com/bernstein/lak-at-new-years-is-the-search-for-a-no1-center-over"
+       },
+       "summary": {
+        "headline": "Alex Laferriere's rise may solve Kings' top center problem, columnist argues",
+        "links": [
+         {
+          "text": "center",
+          "title": "Centre (ice hockey)",
+          "url": "https://en.wikipedia.org/wiki/Centre_(ice_hockey)"
+         },
+         {
+          "text": "point",
+          "title": "Point (ice hockey)",
+          "url": "https://en.wikipedia.org/wiki/Point_(ice_hockey)"
+         },
+         {
+          "text": "draft picks",
+          "title": "NHL entry draft",
+          "url": "https://en.wikipedia.org/wiki/NHL_entry_draft"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "In a column for The Fourth Period, Dennis Bernstein argues that Alex Laferriere may give the Los Angeles Kings a first-line center. A center is the hockey forward who usually plays in the middle. The team had been expected to need an outside replacement for retired player Anze Kopitar.",
+         "Laferriere, 25, now plays between forwards Artemi Panarin and Adrian Kempe. Through 36 games, he is averaging a point, meaning a goal or assist, per game. Bernstein says that is double his rate over the previous two seasons. He recorded four points in a 9-3 win over Minnesota before the holiday break.",
+         "Bernstein argues the Kings no longer urgently need to trade valuable players and draft picks, or rights to sign new talent, for a star center. He says Laferriere still has to prove he can keep up this level. The column, published December 28, does not identify any specific event behind the current Google searches."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 200,
+       "traffic_label": "200+"
+      },
+      {
+       "attempts": 1,
+       "headline": "SoFlo native, country singer Ry Rivers to headline Fort Lauderdale Downtown Countdown on New Year’s Eve",
+       "image": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/122926-downtown-countdown-fort-lauderdale-ry-rivers.png",
+       "news": [
+        {
+         "source": "WSVN",
+         "title": "SoFlo native, country singer Ry Rivers to headline Fort Lauderdale Downtown Countdown on New Year’s Eve",
+         "url": "https://wsvn.com/entertainment/deco-drive/soflo-native-country-singer-ry-rivers-to-headline-fort-lauderdale-downtown-countdown-on-new-years-eve/"
+        },
+        {
+         "source": "Hoodline",
+         "title": "Ry Rivers Headlines Fort Lauderdale Downtown Countdown NYE",
+         "url": "https://hoodline.com/2026/12/ry-rivers-to-perform-before-fort-lauderdale-s-2027-anchor-drop/"
+        },
+        {
+         "source": "Patch",
+         "title": "Free Rides, All-Night Trains Coming To LA For New Year's Eve",
+         "url": "https://patch.com/california/los-angeles/free-rides-all-night-trains-coming-la-new-years-eve"
+        }
+       ],
+       "news_source": "WSVN",
+       "news_url": "https://wsvn.com/entertainment/deco-drive/soflo-native-country-singer-ry-rivers-to-headline-fort-lauderdale-downtown-countdown-on-new-years-eve/",
+       "query": "countdown nye",
+       "read": {
+        "source": "WSVN",
+        "title": "SoFlo native, country singer Ry Rivers to headline Fort Lauderdale Downtown Countdown on New Year’s Eve",
+        "url": "https://wsvn.com/entertainment/deco-drive/soflo-native-country-singer-ry-rivers-to-headline-fort-lauderdale-downtown-countdown-on-new-years-eve/"
+       },
+       "summary": {
+        "headline": "Country singer Ry Rivers to headline Fort Lauderdale's New Year's countdown",
+        "links": [
+         {
+          "text": "EP",
+          "title": "Extended play",
+          "url": "https://en.wikipedia.org/wiki/Extended_play"
+         }
+        ],
+        "model": "claude-sonnet-5-6",
+        "paragraphs": [
+         "Country singer Ry Rivers will headline Fort Lauderdale's Downtown Countdown, a free New Year's Eve celebration, on Thursday, December 31, WSVN reports. The event is one of the celebrations welcoming 2027.",
+         "Rivers says he will play from 11 p.m. until about 11:45 p.m. The anchor drop, a Fort Lauderdale New Year's tradition, follows. He plans to perform country classics and possibly some country versions of other styles.",
+         "The celebration runs from 4:30 p.m. Thursday to 1 a.m. Friday in downtown Fort Lauderdale, between Southwest Second Street and Southwest Fifth Avenue.",
+         "Rivers was born and raised in South Florida and now lives in Nashville. He says he plans to release several singles in 2027, then end the year with his first EP, a short collection of songs."
+        ],
+        "problems": [],
+        "unchecked": false
+       },
+       "traffic": 200,
+       "traffic_label": "200+"
+      }
+     ],
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    "word": {
+     "senses": [
+      {
+       "definitions": [
+        "Done at or to the very end; final.",
+        "Done in desperation as a last resort, to avoid bad consequences."
+       ],
+       "pos": "adjective"
+      }
+     ],
+     "url": "https://en.wiktionary.org/wiki/last-ditch#English",
+     "word": "last-ditch"
+    },
+    "xkcd": {
+     "alt": "Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.",
+     "date": "2026-12-30",
+     "id": 3344,
+     "image": "https://imgs.xkcd.com/comics/full_control.png",
+     "title": "Full Control",
+     "url": "https://xkcd.com/3344/"
+    }
+   }
   }
  },
  "wikipedia": {
-  "2026-12-20": {
-   "articles": [
-    {
-     "description": "2026 Marvel Studios film",
-     "desktop_share": 0.13501301512643618,
-     "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Victor von Doom / Doctor Doom. After Doom triggers the collapse of the multiverse, members of the Avengers, Fantastic Four, and X-Men unite in an attempt to save their three respective universes.",
-     "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "key": "Avengers:_Doomsday",
-     "raw_rank": 2,
-     "summary": {
-      "about": "Avengers: Doomsday is an American superhero film from Marvel Studios, directed by Anthony and Joe Russo. It follows Avengers: Endgame (2019) and is the 39th film in the Marvel Cinematic Universe, a shared series of films based on Marvel Comics. Robert Downey Jr. plays the villain Doctor Doom, whose actions cause the multiverse to collapse. The Avengers, Fantastic Four and X-Men join forces to save their universes.",
-      "confidence": "clear",
-      "headline": "Marvel superhero film opens in cinemas with record weekend",
-      "links": [
-       {
-        "text": "Marvel Cinematic Universe",
-        "title": "Marvel Cinematic Universe",
-        "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
-       },
-       {
-        "text": "Doctor Doom",
-        "title": "Doctor Doom",
-        "url": "https://en.wikipedia.org/wiki/Doctor_Doom"
-       },
-       {
-        "text": "multiverse",
-        "title": "Multiverse (Marvel Comics)",
-        "url": "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Comics)"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "The Source",
-        "url": "https://thesource.com/2026/12/21/avengers-doomsday-975-million-opening-weekend/"
-       }
-      ],
-      "unchecked": false,
-      "why": "Avengers: Doomsday opened in cinemas on the weekend of December 18 to 20, 2026. The Source reported that it earned $975 million worldwide in its opening weekend. It took $365 million from 4,020 North American theaters, a record for North America. Avengers: Endgame still holds the worldwide record with a $1.22 billion debut, the outlet said."
-     },
-     "title": "Avengers: Doomsday",
-     "trend": [
-      85396,
-      105352,
-      102535,
-      112083,
-      116995,
-      115046,
-      134678,
-      193043,
-      595017,
-      1499071,
-      1370914,
-      1372452,
-      1142950,
-      1010747
-     ],
-     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-     "views": 1010747
-    },
-    {
-     "description": "Season of television series",
-     "desktop_share": 0.13603318446573878,
-     "extract": "Bigg Boss 20, also known as Bigg Boss: Tathas-two, was the twentieth season of the Indian Hindi-language reality television series Bigg Boss. It premiered on 6 September 2026 on Colors TV and streams digitally on JioHotstar. Salman Khan is hosted the show for the seventeenth consecutive season. The grand finale aired on 20 December 2026 where Yung DSA won the season while Qazi Touqeer finished as the runner-up.",
-     "folded": true,
-     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/2a/Bigg_Boss_Hindi_Season_20.1_logo.jpg/330px-Bigg_Boss_Hindi_Season_20.1_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Bigg_Boss_(Hindi_TV_series)_season_20",
-     "raw_rank": 4,
-     "title": "Bigg Boss (Hindi TV series) season 20",
-     "trend": [
-      43850,
-      34482,
-      29039,
-      29737,
-      45997,
-      55618,
-      45577,
-      45680,
-      46386,
-      37306,
-      44870,
-      44797,
-      66249,
-      622701
-     ],
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
-     "views": 622701
-    },
-    {
-     "description": "2026 film by Denis Villeneuve",
-     "desktop_share": 0.1533938972123521,
-     "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Ida Brooke, Nakoa-Wolf Momoa, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem appear in supporting roles.",
-     "image": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "key": "Dune:_Part_Three",
-     "raw_rank": 6,
-     "summary": {
-      "about": "Dune: Part Three is an American space opera film directed by Denis Villeneuve, who wrote the screenplay with Brian K. Vaughan. It is based on Frank Herbert's Dune novels. It is the last film in a trilogy from Legendary Pictures and follows Dune: Part Two (2024). Timothée Chalamet plays Paul Atreides, now emperor of the Known Universe, who faces an insurgency. Zendaya, Florence Pugh and Robert Pattinson are among the supporting cast.",
-      "confidence": "clear",
-      "headline": "Film opens in cinemas on its first weekend",
-      "links": [
-       {
-        "text": "space opera",
-        "title": "Space opera",
-        "url": "https://en.wikipedia.org/wiki/Space_opera"
-       },
-       {
-        "text": "Frank Herbert",
-        "title": "Frank Herbert",
-        "url": "https://en.wikipedia.org/wiki/Frank_Herbert"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "The Numbers",
-        "url": "https://www.the-numbers.com/movie/Dune-Part-Three-(2026)"
-       }
-      ],
-      "unchecked": false,
-      "why": "Dune: Part Three opened in cinemas on December 18, 2026, and December 20 was the Sunday of its first weekend. The box-office tracking site The Numbers lists a domestic opening weekend of $78.0 million from 3,602 theaters."
-     },
-     "title": "Dune: Part Three",
-     "trend": [
-      36631,
-      34851,
-      44331,
-      89322,
-      60564,
-      54146,
-      57366,
-      67225,
-      106709,
-      188172,
-      199139,
-      294002,
-      329988,
-      327588
-     ],
-     "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-     "views": 327588
-    },
-    {
-     "description": "Upcoming Marvel Studios film",
-     "desktop_share": 0.16025685049103772,
-     "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be the sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, and Samuel L. Jackson.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Avengers:_Secret_Wars",
-     "raw_rank": 7,
-     "summary": {
-      "about": "Avengers: Secret Wars is an upcoming American superhero film from Marvel Studios. It is planned as the 40th film in the Marvel Cinematic Universe, the shared series of Marvel films. Anthony and Joe Russo are directing it. The cast includes Robert Downey Jr., Chris Evans and Pedro Pascal.",
-      "confidence": "likely",
-      "headline": "Avengers Doomsday opens in cinemas, setting up Secret Wars",
-      "links": [
-       {
-        "text": "Marvel Cinematic Universe",
-        "title": "Marvel Cinematic Universe",
-        "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
-       },
-       {
-        "text": "Avengers: Doomsday",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Deadline",
-        "url": "https://deadline.com/lists/avengers-secret-wars-news-updates-everything-we-know/"
-       }
-      ],
-      "unchecked": false,
-      "why": "Avengers: Doomsday, the film that Secret Wars follows, opened in cinemas on December 18, 2026. That weekend, Deadline published a spoiler guide on what the new film means for Secret Wars. The release of Doomsday was moved from May 1, 2026, to December 18, 2026, Deadline reported. As a result, Secret Wars was rescheduled too. No source directly ties the page views to the opening weekend. The timing fits."
-     },
-     "title": "Avengers: Secret Wars",
-     "trend": [
-      18017,
-      19521,
-      18490,
-      18472,
-      18651,
-      19143,
-      21790,
-      28360,
-      53871,
-      163040,
-      231356,
-      262411,
-      215420,
-      174732
-     ],
-     "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-     "views": 174732
-    },
-    {
-     "description": "1996 unsolved murder in Boulder, Colorado, US",
-     "desktop_share": 0.06762258914606016,
-     "extract": "Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 in (220 mm) fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide.",
-     "image": "https://upload.wikimedia.org/wikipedia/en/8/88/Jonbenet-ramsey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "key": "Killing_of_JonBenét_Ramsey",
-     "raw_rank": 8,
-     "summary": {
-      "about": "JonBenét Ramsey was a six-year-old girl murdered in her family's home in Boulder, Colorado, on the night of December 25 or 26, 1996. Her body was found in the basement hours after she was reported missing. The autopsy found she died of strangulation together with a skull fracture. The case has never been solved.",
-      "confidence": "likely",
-      "headline": "Netflix drama series about the 1996 killing draws new viewers",
-      "links": [
-       {
-        "text": "true crime",
-        "title": "True crime",
-        "url": "https://en.wikipedia.org/wiki/True_crime"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Deadline",
-        "url": "https://deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008/"
-       },
-       {
-        "label": "ABC News",
-        "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660"
-       }
-      ],
-      "unchecked": false,
-      "why": "In December 2026 Netflix released a true crime series, \"The Murder of JonBenét Ramsey\". Melissa McCarthy and Clive Owen play the girl's parents, Deadline reported on December 12. The Ramsey family said they had not been involved and called for justice rather than \"another made-for-TV movie.\" The 30th anniversary of the killing falls on December 26. The family spoke to ABC News on December 21 about their hope that the case will be solved."
-     },
-     "title": "Killing of JonBenét Ramsey",
-     "trend": [
-      11219,
-      16001,
-      19543,
-      139972,
-      226294,
-      262032,
-      305916,
-      275118,
-      238596,
-      210496,
-      199747,
-      182134,
-      172326,
-      164309
-     ],
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
-     "views": 164309
-    },
-    {
-     "description": "Finnish ice hockey player (1983–2026)",
-     "desktop_share": 0.1304467940829294,
-     "extract": "Antti Niemi was a Finnish professional ice hockey player who played as a goaltender. During the 2009–10 season as a member of the Chicago Blackhawks, he became the first Finnish goaltender to win the Stanley Cup, and also played for the San Jose Sharks, Dallas Stars, Pittsburgh Penguins, Florida Panthers, and Montreal Canadiens.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Anti_Niemi_4_2017-10-04.jpg/330px-Anti_Niemi_4_2017-10-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Antti_Niemi_(ice_hockey)",
-     "raw_rank": 9,
-     "summary": {
-      "about": "Antti Niemi was a Finnish professional ice hockey goaltender. In the 2009–10 season he won the Stanley Cup, the National Hockey League championship trophy, with the Chicago Blackhawks. He was the first Finnish goaltender to win it. He later played for the San Jose Sharks, Dallas Stars, Pittsburgh Penguins, Florida Panthers and Montreal Canadiens.",
-      "confidence": "clear",
-      "headline": "Stanley Cup-winning goaltender Antti Niemi dies at 43",
-      "links": [
-       {
-        "text": "Stanley Cup",
-        "title": "Stanley Cup",
-        "url": "https://en.wikipedia.org/wiki/Stanley_Cup"
-       },
-       {
-        "text": "goaltender",
-        "title": "Goaltender",
-        "url": "https://en.wikipedia.org/wiki/Goaltender"
-       },
-       {
-        "text": "Zamboni",
-        "title": "Ice resurfacer",
-        "url": "https://en.wikipedia.org/wiki/Ice_resurfacer"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/nhl/articles/antti-niemi-dies-43-know-210052990.html"
-       }
-      ],
-      "unchecked": false,
-      "why": "Former NHL goaltender Antti Niemi has died at the age of 43, Yahoo Sports reported. His family confirmed the death on Sunday, and the Chicago Blackhawks also announced it. Niemi was undrafted and had once driven a Zamboni. He started every game of Chicago's run to the 2010 Stanley Cup."
-     },
-     "title": "Antti Niemi (ice hockey)",
-     "trend": [
-      43,
-      42,
-      34,
-      27,
-      40,
-      42,
-      23,
-      32,
-      33,
-      44,
-      38,
-      29,
-      36,
-      159268
-     ],
-     "url": "https://en.wikipedia.org/wiki/Antti_Niemi_(ice_hockey)",
-     "views": 159268
-    },
-    {
-     "description": "Internet top-level domain",
-     "desktop_share": 0.01651462824531277,
-     "extract": ".xxx is a sponsored top-level domain (sTLD) intended as a voluntary option for pornographic websites on the Internet. This option enables website operators to establish a web address like example.xxx instead of example.com. The sponsoring organization for .xxx is the International Foundation for Online Responsibility (IFFOR). The domain name registry for .xxx was initially operated by ICM Registry. The board of the Internet Corporation for Assigned Names and Numbers (ICANN), the nonprofit that manages several technical aspects of the Internet including the list of top-level domains, approved the .xxx registry agreement with ICM Registry in March 2011. The first .xxx websites went into operation in April 2011.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dotxxx.png/330px-Dotxxx.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": ".xxx",
-     "raw_rank": 10,
-     "summary": {
-      "about": ".xxx is a sponsored top-level domain, the last part of a web address. Pornographic websites can choose to use it, for example example.xxx instead of example.com. The International Foundation for Online Responsibility sponsors the domain, and ICM Registry first ran its registry. ICANN, the nonprofit that manages the list of top-level domains, approved it in March 2011, and the first .xxx sites went live in April 2011.",
-      "confidence": "unclear",
-      "headline": "No clear news event behind interest in .xxx domain",
-      "links": [
-       {
-        "text": "sponsored top-level domain",
-        "title": "Sponsored top-level domain",
-        "url": "https://en.wikipedia.org/wiki/Sponsored_top-level_domain"
-       },
-       {
-        "text": "ICANN",
-        "title": "ICANN",
-        "url": "https://en.wikipedia.org/wiki/ICANN"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [],
-      "unchecked": false,
-      "why": "No single news event explains the interest in this article on 20 December 2026. A search found no reports from around that date about the .xxx domain, its registry or ICANN that would account for the spike. The traffic may have come from automated views or from links on social media, but no source confirms either."
-     },
-     "title": ".xxx",
-     "trend": [
-      135078,
-      174320,
-      169217,
-      148961,
-      139573,
-      150672,
-      155161,
-      164874,
-      175968,
-      221697,
-      261224,
-      314966,
-      172127,
-      156649
-     ],
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "views": 156649
-    },
-    {
-     "description": "Season of television series",
-     "desktop_share": 0.06255491126339835,
-     "extract": "Bigg Boss 10, also known as Bigg Boss: Carnivizha is the tenth season of the Indian Tamil-language reality television series Bigg Boss, produced by Banijay. Vijay Sethupathi is returning as a host for the third consecutive year. Ramya Krishnan as special host in week 7 for the second time after season 5.",
-     "folded": true,
-     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e8/BiggBoss10Tamil.jpg/330px-BiggBoss10Tamil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Bigg_Boss_(Tamil_TV_series)_season_10",
-     "raw_rank": 11,
-     "title": "Bigg Boss (Tamil TV series) season 10",
-     "trend": [
-      19224,
-      15507,
-      26693,
-      20916,
-      18915,
-      34712,
-      24391,
-      20935,
-      17891,
-      15407,
-      14657,
-      20180,
-      91555,
-      136584
-     ],
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10",
-     "views": 136584
-    },
-    {
-     "description": "2026 All Elite Wrestling pay-per-view event",
-     "desktop_share": 0.21466753634271235,
-     "extract": "The 2026 Worlds End was a professional wrestling pay-per-view (PPV) event produced by All Elite Wrestling (AEW). It was the fourth annual Worlds End and took place on December 19, 2026, at the Target Center in Minneapolis, Minnesota.",
-     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f9/AEW_Worlds_End_2026_Poster.jpeg/330px-AEW_Worlds_End_2026_Poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Worlds_End_(2026)",
-     "raw_rank": 12,
-     "summary": {
-      "about": "Worlds End is a yearly pay-per-view event run by All Elite Wrestling (AEW), a US professional wrestling company. The 2026 show was the fourth Worlds End. Pay-per-view events are shows that viewers pay for one at a time. Promotions often decide major storylines and championships at them.",
-      "confidence": "clear",
-      "headline": "AEW holds Worlds End pay-per-view in Minneapolis",
-      "links": [
-       {
-        "text": "All Elite Wrestling",
-        "title": "All Elite Wrestling",
-        "url": "https://en.wikipedia.org/wiki/All_Elite_Wrestling"
-       },
-       {
-        "text": "pay-per-view",
-        "title": "Pay-per-view",
-        "url": "https://en.wikipedia.org/wiki/Pay-per-view"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Fightful",
-        "url": "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more/"
-       }
-      ],
-      "unchecked": false,
-      "why": "All Elite Wrestling staged Worlds End live on pay-per-view on December 19, 2026, from the Target Center in Minneapolis, Fightful reported. The card included a ladder match between Kyle Fletcher and MJF. Mercedes Moné kept the AEW Women's World Championship by beating Starlight Kid. The Young Bucks kept the tag team titles against the Motor City Machine Guns. Fans looked up the results the next day."
-     },
-     "title": "Worlds End (2026)",
-     "trend": [
-      3406,
-      2826,
-      2946,
-      7698,
-      3753,
-      4232,
-      9392,
-      5459,
-      4806,
-      5198,
-      22049,
-      9391,
-      21540,
-      133383
-     ],
-     "url": "https://en.wikipedia.org/wiki/Worlds_End_(2026)",
-     "views": 133383
-    },
-    {
-     "description": "Australian brand of beer",
-     "desktop_share": 0.014534699099066404,
-     "extract": "XXXX is a brand of Australian beer brewed in Milton, Brisbane, by Queensland brewers Castlemaine Perkins, now a division of the Japanese company Kirin. It enjoys wide popularity in the Australian state of Queensland, where it is commonly found on-tap in pubs and bars.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/XXXX_Brewery_Milton.jpg/330px-XXXX_Brewery_Milton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "XXXX_(beer)",
-     "raw_rank": 14,
-     "summary": {
-      "about": "XXXX is an Australian beer brand. Castlemaine Perkins brews it in Milton, a suburb of Brisbane, and the brewer is now a division of the Japanese company Kirin. The beer is widely drunk in Queensland, where many pubs and bars serve it on tap. The brand's products include XXXX Gold, a mid-strength lager.",
-      "confidence": "unclear",
-      "headline": "No clear news event behind interest in Queensland beer brand",
-      "links": [
-       {
-        "text": "Castlemaine Perkins",
-        "title": "Castlemaine Perkins",
-        "url": "https://en.wikipedia.org/wiki/Castlemaine_Perkins"
-       },
-       {
-        "text": "Kirin",
-        "title": "Kirin Company",
-        "url": "https://en.wikipedia.org/wiki/Kirin_Company"
-       },
-       {
-        "text": "mid-strength lager",
-        "title": "XXXX Gold",
-        "url": "https://en.wikipedia.org/wiki/XXXX_Gold"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Campaign Brief",
-        "url": "https://campaignbrief.com/xxxx-takes-on-qlds-biggest-threat-to-cold-beer-in-new-social-series-via-thinkerbell-we-are-social/"
-       }
-      ],
-      "unchecked": false,
-      "why": "No single news event explains the interest on 20 December 2026. Searches turned up no report about the brand from that day. The closest item was a new XXXX social media advertising series about keeping beer cold in Queensland, which Campaign Brief reported on 14 December. No source links that campaign to the rise in readers."
-     },
-     "title": "XXXX (beer)",
-     "trend": [
-      28405,
-      24994,
-      19739,
-      11150,
-      15829,
-      22652,
-      29105,
-      30874,
-      30474,
-      49917,
-      78458,
-      102865,
-      109111,
-      110219
-     ],
-     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
-     "views": 110219
-    },
-    {
-     "description": "American comedian (born 1980)",
-     "desktop_share": 0.061686887881888613,
-     "extract": "Nicholas Scott Cannon is an American comedian, actor, and rapper. He began his career on Nickelodeon's All That before going on to host Wild 'n Out, America's Got Talent, Lip Sync Battle Shorties, and The Masked Singer.",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg/330px-Nick_Cannon_and_Courtney_Bee_at_Essence_Fest_2025_%283%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "key": "Nick_Cannon",
-     "raw_rank": 15,
-     "summary": {
-      "about": "Nick Cannon is an American comedian, actor and rapper born in 1980. He began his career on Nickelodeon's sketch comedy show All That. He went on to host Wild 'n Out, America's Got Talent and The Masked Singer. Biography.com says he has 12 children with six women.",
-      "confidence": "clear",
-      "headline": "Netflix docuseries Raising the Cannons draws attention to Nick Cannon",
-      "links": [
-       {
-        "text": "lupus",
-        "title": "Lupus",
-        "url": "https://en.wikipedia.org/wiki/Lupus"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "TheGrio",
-        "url": "https://thegrio.com/2026/12/19/nick-cannon-lupus-flare-up-netflix-series/"
-       },
-       {
-        "label": "Biography.com",
-        "url": "https://www.biography.com/actors/a74745398/nick-cannon-biography"
-       }
-      ],
-      "unchecked": false,
-      "why": "Cannon's new Netflix reality series, Raising the Cannons, premiered in December 2026, according to Biography.com. TheGrio reported on December 19 that the docuseries shows a severe lupus flare-up that put him in hospital for a week during a 2025 family vacation. Viewers were still reacting to the series online."
-     },
-     "title": "Nick Cannon",
-     "trend": [
-      10516,
-      11186,
-      9868,
-      18101,
-      19902,
-      18719,
-      16080,
-      10902,
-      9383,
-      10589,
-      7703,
-      38067,
-      93551,
-      109456
-     ],
-     "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
-     "views": 109456
-    },
-    {
-     "description": "American football player (1961–1986)",
-     "desktop_share": 0.11053249988250223,
-     "extract": "John Davis Tuggle was an American professional football player who was a running back in the National Football League (NFL) for one season with the New York Giants. He played college football for the California Golden Bears and was selected by the Giants as the final pick of the 1983 NFL draft. Tuggle's professional career was cut short by a cancer diagnosis after his rookie season; he died two years later. He is often credited for popularizing the term Mr. Irrelevant in the NFL due to making the roster despite being last in the draft and having success in the league despite his brief career.",
-     "image": "https://upload.wikimedia.org/wikipedia/en/5/5f/John_Tuggle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "key": "John_Tuggle",
-     "raw_rank": 16,
-     "summary": {
-      "about": "John Tuggle was a running back from California who played one season for the New York Giants. He was the last player chosen in the 1983 NFL draft, the league's yearly selection of new players. He made the team anyway. Cancer was found after his first season and he died two years later. He is often credited with popularizing \"Mr. Irrelevant,\" the nickname for the last pick in the draft.",
-      "confidence": "likely",
-      "headline": "Biopic about Giants running back nears Christmas Day release",
-      "links": [
-       {
-        "text": "1983 NFL draft",
-        "title": "1983 NFL draft",
-        "url": "https://en.wikipedia.org/wiki/1983_NFL_draft"
-       },
-       {
-        "text": "Mr. Irrelevant",
-        "title": "Mr. Irrelevant",
-        "url": "https://en.wikipedia.org/wiki/Mr._Irrelevant"
-       }
-      ],
-      "model": "claude-opus-5-5",
-      "problems": [],
-      "sources": [
-       {
-        "label": "Awful Announcing via Yahoo",
-        "url": "https://www.yahoo.com/entertainment/movies/articles/mr-irrelevant-trailer-showcases-iconic-200009198.html"
-       }
-      ],
-      "unchecked": false,
-      "why": "Interest came days before the release of \"Mr. Irrelevant\", a feature film about Tuggle's life, according to Awful Announcing. The film is due in theaters on December 25, 2026. David Corenswet plays Tuggle and Michael Shannon plays coach Bill Parcells. No source we found names a specific event on December 20 itself."
-     },
-     "title": "John Tuggle",
-     "trend": [
-      18160,
-      32906,
-      19713,
-      18575,
-      16177,
-      19372,
-      30144,
-      19313,
-      24731,
-      16355,
-      21091,
-      17857,
-      21846,
-      106385
-     ],
-     "url": "https://en.wikipedia.org/wiki/John_Tuggle",
-     "views": 106385
-    }
-   ],
-   "day": "2026-12-20"
-  },
   "2026-12-21": {
    "articles": [
     {
@@ -15629,6 +15969,412 @@
     }
    ],
    "day": "2026-12-29"
+  },
+  "2026-12-30": {
+   "articles": [
+    {
+     "description": "Indian film by Siddharth Anand",
+     "desktop_share": 0.08083958620077254,
+     "extract": "King is a 2026 Indian Hindi-language action thriller film co-written and directed by Siddharth Anand. Produced by Gauri Khan and Mamta Anand under Red Chillies Entertainment and Marflix Pictures, the film stars Shah Rukh Khan in the titular role alongside Suhana Khan, Abhishek Bachchan, Jaideep Ahlawat, Raghav Juyal, Jackie Shroff, Arshad Warsi, Abhay Verma and Akshay Oberoi with Deepika Padukone, Anil Kapoor, and Rani Mukerji in special appearances. The film follows a ruthless assassin who trains a young woman seeking revenge for her parents' deaths. As they pursue those responsible, they become entangled in the criminal underworld, where shifting alliances force him to confront his violent past and personal losses.",
+     "folded": true,
+     "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "King_(2026_film)",
+     "raw_rank": 6,
+     "title": "King (2026 film)",
+     "trend": [
+      39348,
+      38642,
+      36297,
+      41201,
+      40420,
+      45834,
+      62161,
+      536651,
+      617898,
+      539928,
+      461954,
+      372736,
+      310490,
+      270276
+     ],
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+     "views": 270276
+    },
+    {
+     "description": "Brazilian footballer (2001–2026)",
+     "desktop_share": 0.13642371420362034,
+     "extract": "Diógenes Vinicius da Silva, better known mononymously as Diógenes, was a Brazilian footballer who played as a goalkeeper.",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Diogenes_Santos_2023_-_4.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Diógenes_(footballer,_born_2001)",
+     "raw_rank": 9,
+     "summary": {
+      "about": "Diógenes Vinicius da Silva, known simply as Diógenes, was a Brazilian goalkeeper. He played for Santos, a football club based in the Brazilian city of the same name.",
+      "confidence": "clear",
+      "headline": "Santos goalkeeper Diógenes dies at 25 after boating accident",
+      "links": [
+       {
+        "text": "Santos",
+        "title": "Santos FC",
+        "url": "https://en.wikipedia.org/wiki/Santos_FC"
+       },
+       {
+        "text": "Búzios",
+        "title": "Armação dos Búzios",
+        "url": "https://en.wikipedia.org/wiki/Arma%C3%A7%C3%A3o_dos_B%C3%BAzios"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil"
+       },
+       {
+        "label": "CBS Sports",
+        "url": "https://www.cbssports.com/soccer/news/santos-goalkeeper-diogenes-dies-at-age-25-following-boating-accident-in-brazil/"
+       },
+       {
+        "label": "ESPN Brasil",
+        "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17687220/quem-diogenes-vinicius-goleiro-santos-morreu-acidente-lancha-buzios-ferias"
+       }
+      ],
+      "unchecked": false,
+      "why": "Santos announced on Wednesday, December 30, that Diógenes had died after a boating accident off Búzios, in Rio de Janeiro state, the previous day. He was 25, and had first been reported missing, Sky Sports reported. The club said his 11-month-old son, his mother and the child's nanny also died."
+     },
+     "title": "Diógenes (footballer, born 2001)",
+     "trend": [
+      21,
+      18,
+      11,
+      10,
+      11,
+      22,
+      20,
+      10,
+      12,
+      11,
+      23,
+      11,
+      3929,
+      156615
+     ],
+     "url": "https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)",
+     "views": 156615
+    },
+    {
+     "description": "2026 Indian film",
+     "desktop_share": 0.11084987631100117,
+     "extract": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's challenges.",
+     "folded": true,
+     "image": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Irandu_Vaanam",
+     "raw_rank": 11,
+     "title": "Irandu Vaanam",
+     "trend": [
+      0,
+      0,
+      0,
+      452,
+      2391,
+      2822,
+      3014,
+      5197,
+      57667,
+      116525,
+      140748,
+      150517,
+      157633,
+      146739
+     ],
+     "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+     "views": 146739
+    },
+    {
+     "description": "American entrepreneur (born 1997)",
+     "desktop_share": 0.3134959885701725,
+     "extract": "Alexandr Wang is an American entrepreneur, technology executive, and artificial intelligence engineer. He has been the chief AI officer of Meta Platforms since 2025 and leads its Superintelligence Labs. He is a co-founder and former CEO of Scale AI, an AI company that provides data labeling and large language model evaluation services. In 2021, Wang became the world's youngest \"self-made billionaire\" at age 24. Forbes estimated his net worth at US$3.2 billion as of December 2026.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Alexandr_Wang%2C_Chief_A.I._Officer%2C_Meta.jpg/330px-Alexandr_Wang%2C_Chief_A.I._Officer%2C_Meta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Alexandr_Wang",
+     "raw_rank": 16,
+     "summary": {
+      "about": "Wang, born in 1997, has been chief AI officer at Meta since 2025 and leads its Superintelligence Labs. He co-founded and formerly headed Scale AI, which provides data labeling (tagging data used to train AI) and tests AI language models.",
+      "confidence": "clear",
+      "headline": "Meta AI chief apologizes for leaked remarks calling humans stupid",
+      "links": [
+       {
+        "text": "Superintelligence Labs",
+        "title": "Meta Superintelligence Labs",
+        "url": "https://en.wikipedia.org/wiki/Meta_Superintelligence_Labs"
+       },
+       {
+        "text": "Scale AI",
+        "title": "Scale AI",
+        "url": "https://en.wikipedia.org/wiki/Scale_AI"
+       },
+       {
+        "text": "data labeling",
+        "title": "Labeled data",
+        "url": "https://en.wikipedia.org/wiki/Labeled_data"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "CNN",
+        "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk"
+       },
+       {
+        "label": "Fortune",
+        "url": "https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/"
+       },
+       {
+        "label": "Benzinga",
+        "url": "https://www.benzinga.com/markets/tech/26/12/64522186/ro-khanna-meta-alexandr-wang"
+       }
+      ],
+      "unchecked": false,
+      "why": "Wang apologized after The New York Times reported on audio of private remarks to startup founders, in which he called humans \"stupid\" and used a slur, CNN reported. He called his language \"totally dumb and wrong\" and, according to Fortune, said the remarks were taken out of context. By Dec. 30, U.S. Representative Ro Khanna was urging Meta to remove him, Benzinga reported."
+     },
+     "title": "Alexandr Wang",
+     "trend": [
+      2502,
+      1931,
+      1682,
+      1418,
+      1697,
+      2034,
+      2279,
+      1864,
+      1522,
+      1575,
+      2040,
+      2366,
+      16598,
+      109188
+     ],
+     "url": "https://en.wikipedia.org/wiki/Alexandr_Wang",
+     "views": 109188
+    },
+    {
+     "description": "2026 Indian film by Pavan Sadineni",
+     "desktop_share": 0.10508635122037184,
+     "extract": "Aakasamlo Oka Tara is a 2026 Indian Telugu-language drama film directed by Pavan Sadineni, who wrote the film with Gunnam Gangaraju and Vasanth Jurru. It was produced by Sandeep Gunnam and Ramya Gunnam, under Lightbox Media, while Swapna Cinema and Geetha Arts presented the film. The film stars Dulquer Salmaan, Satvika Veeravalli ,Ruhani Sharma and Shruti Haasan. The plot follows Kalpana (Veeravalli), a young village girl who dreams to be an astronaut, but, Kalpana's abusive father discourages her studies and forcibly gets her married off to Krishna (Salmaan), a mechanic from the neighbouring village of Kotipalli. After marriage, Krishna learns from Kalpana that she is forced to quit her studies and being a school topper and to become an astronaut. Then he decides to protect, support and fulfills her dream.",
+     "folded": true,
+     "image": "https://upload.wikimedia.org/wikipedia/en/d/d2/Aakasamlo_Oka_Tara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Aakasamlo_Oka_Tara",
+     "raw_rank": 19,
+     "title": "Aakasamlo Oka Tara",
+     "trend": [
+      6225,
+      12640,
+      9811,
+      7047,
+      5226,
+      5263,
+      4423,
+      8884,
+      86197,
+      139537,
+      160797,
+      138456,
+      118864,
+      90792
+     ],
+     "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+     "views": 90792
+    },
+    {
+     "description": "American photographer and environmentalist (1902–1984)",
+     "desktop_share": 0.1522408522880518,
+     "extract": "Ansel Easton Adams was an American landscape photographer and environmentalist who was known for his black-and-white photographs of the American West. He helped found Group f/64, an association of photographers advocating \"pure\" photography which favored sharp focus and the use of the full tonal range of a photograph. He and Fred Archer developed a system of image-making called the Zone System, a method of achieving a desired final print through a technical understanding of how the tonal range of an image is the result of choices made in exposure, negative development, and printing.",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ansel_Adams_and_camera.jpg/330px-Ansel_Adams_and_camera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "key": "Ansel_Adams",
+     "raw_rank": 20,
+     "summary": {
+      "about": "Ansel Adams (1902–1984) was an American photographer and environmentalist known for black-and-white landscapes of the American West. He helped found Group f/64, which favored sharply focused \"pure\" photography. With Fred Archer, he developed the Zone System, a method for planning a print's range of tones through exposure, developing and printing.",
+      "confidence": "unclear",
+      "headline": "No clear trigger found for interest in Ansel Adams",
+      "links": [
+       {
+        "text": "Group f/64",
+        "title": "Group f/64",
+        "url": "https://en.wikipedia.org/wiki/Group_f%2F64"
+       },
+       {
+        "text": "Zone System",
+        "title": "Zone System",
+        "url": "https://en.wikipedia.org/wiki/Zone_System"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Visit Pittsburgh",
+        "url": "https://www.visitpittsburgh.com/events/ansel-adams-majestic-lands/"
+       }
+      ],
+      "unchecked": false,
+      "why": "No single news event explains the interest on December 30, 2026. Searches turned up an Adams exhibition listed to open that day at the Westmoreland Museum of American Art in Pennsylvania, but nothing shows it drove the traffic."
+     },
+     "title": "Ansel Adams",
+     "trend": [
+      71607,
+      79359,
+      106699,
+      98645,
+      80250,
+      83289,
+      87800,
+      79055,
+      46001,
+      95834,
+      95509,
+      87747,
+      88396,
+      88984
+     ],
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+     "views": 88984
+    },
+    {
+     "description": "2026 Marvel Studios film",
+     "desktop_share": 0.16537836147592244,
+     "extract": "Spider-Man: Brand New Day is a 2026 American superhero film based on the Marvel Comics character Spider-Man. Produced by Columbia Pictures, Marvel Studios, and Pascal Pictures, and distributed by Sony Pictures Releasing, it is the 38th film in the Marvel Cinematic Universe (MCU) and the fourth film in the MCU Spider-Man film series following Spider-Man: No Way Home (2021). The film was directed by Destin Daniel Cretton, written by Chris McKenna and Erik Sommers, and stars Tom Holland as Peter Parker / Spider-Man alongside Zendaya, Sadie Sink, Jacob Batalon, Jon Bernthal, Florence Pugh, Tramell Tillman, Marisa Tomei, and Mark Ruffalo. In the film, Parker is on his own and dedicated to protecting New York City as the hero Spider-Man. His personal struggles and overworking cause his superpowers to evolve while he faces a new telepathic threat.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/9/9a/Spider-Man_Brand_New_Day_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Spider-Man:_Brand_New_Day",
+     "raw_rank": 22,
+     "summary": {
+      "about": "Spider-Man: Brand New Day is a 2026 superhero film starring Tom Holland as Peter Parker. It is the fourth Spider-Man film in the Marvel Cinematic Universe, the shared series of Marvel Studios films. In it, Parker is on his own, protecting New York as his powers change and he faces a telepathic threat.",
+      "confidence": "clear",
+      "headline": "Extended version of the film begins streaming on Netflix in US",
+      "links": [
+       {
+        "text": "Marvel Cinematic Universe",
+        "title": "Marvel Cinematic Universe",
+        "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe"
+       },
+       {
+        "text": "Netflix",
+        "title": "Netflix",
+        "url": "https://en.wikipedia.org/wiki/Netflix"
+       },
+       {
+        "text": "Tom Holland",
+        "title": "Tom Holland",
+        "url": "https://en.wikipedia.org/wiki/Tom_Holland"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "What's on Netflix",
+        "url": "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-us-release-date-december-2026/"
+       },
+       {
+        "label": "Collider",
+        "url": "https://collider.com/spider-man-brand-new-day-netflix-release-date-december-29-2026/"
+       },
+       {
+        "label": "Netflix Life",
+        "url": "https://netflixlife.com/netflix-announces-when-spider-man-brand-new-day-begins-streaming-december"
+       }
+      ],
+      "unchecked": false,
+      "why": "An extended version of the film arrived on Netflix in the United States on Tuesday, December 29, the day before the views counted here. What's on Netflix reported that Netflix had confirmed this version, and that it is set to stay for 18 months."
+     },
+     "title": "Spider-Man: Brand New Day",
+     "trend": [
+      41740,
+      44970,
+      49827,
+      56433,
+      50967,
+      44670,
+      43296,
+      39666,
+      38258,
+      39680,
+      43286,
+      39532,
+      52512,
+      79950
+     ],
+     "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Brand_New_Day",
+     "views": 79950
+    },
+    {
+     "description": "2026 film by Jake Kasdan",
+     "desktop_share": 0.17080778418514067,
+     "extract": "Jumanji: Open World is a 2026 American action-adventure film co-produced and directed by Jake Kasdan, who co-wrote it with Jeff Pinkner and Scott Rosenberg. It is the fifth and final installment in the Jumanji film series and the sequel to Jumanji: The Next Level (2019). Dwayne Johnson, Jack Black, Kevin Hart, Karen Gillan, Alex Wolff, Morgan Turner, Ser'Darius Blain, Madison Iseman, Marin Hinkle, Rhys Darby, Lamorne Morris, Bebe Neuwirth, Nick Jonas, and Danny DeVito reprise their roles from the previous films.",
+     "image": "https://upload.wikimedia.org/wikipedia/en/1/1d/Jumanji_Open_World_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "key": "Jumanji:_Open_World",
+     "raw_rank": 25,
+     "summary": {
+      "about": "Jumanji: Open World is an action-adventure film directed by Jake Kasdan, with Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan. It is the fifth and final film in the Jumanji series and follows 2019's Jumanji: The Next Level. In it, the video game at the center of the story spills into the real world.",
+      "confidence": "likely",
+      "headline": "New Jumanji film draws audiences after record Christmas Day opening",
+      "links": [
+       {
+        "text": "Jumanji series",
+        "title": "Jumanji",
+        "url": "https://en.wikipedia.org/wiki/Jumanji"
+       },
+       {
+        "text": "Jumanji: The Next Level",
+        "title": "Jumanji: The Next Level",
+        "url": "https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
+       },
+       {
+        "text": "Jake Kasdan",
+        "title": "Jake Kasdan",
+        "url": "https://en.wikipedia.org/wiki/Jake_Kasdan"
+       }
+      ],
+      "model": "claude-sonnet-5-6",
+      "problems": [],
+      "sources": [
+       {
+        "label": "Variety",
+        "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/"
+       },
+       {
+        "label": "Deadline",
+        "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/"
+       },
+       {
+        "label": "Yahoo Entertainment",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/jumanji-open-world-final-shot-103613780.html"
+       }
+      ],
+      "unchecked": false,
+      "why": "The film reached US cinemas on December 25, taking $25.85 million that day, a Christmas Day opening record, Variety and Yahoo reported. Deadline put its worldwide debut at $114 million. By December 29, some fans also suspected the final shot used generative AI, which Sony had not confirmed or denied."
+     },
+     "title": "Jumanji: Open World",
+     "trend": [
+      17498,
+      19524,
+      18420,
+      22084,
+      21434,
+      32736,
+      43203,
+      55064,
+      87079,
+      102155,
+      106093,
+      83088,
+      72490,
+      65723
+     ],
+     "url": "https://en.wikipedia.org/wiki/Jumanji%3A_Open_World",
+     "views": 65723
+    }
+   ],
+   "day": "2026-12-30"
   }
  },
  "wikipedia_fr": {
@@ -19596,13 +20342,18 @@
  "wikipedia_shown": {
   "2026_United_States_attack_on_Cuba": "2026-12-28",
   "2027_PDC_World_Darts_Championship": "2026-12-29",
+  "Alexandr_Wang": "2026-12-30",
+  "Ansel_Adams": "2026-12-30",
   "Cuba": "2026-12-28",
+  "Diógenes_(footballer,_born_2001)": "2026-12-30",
   "Eve_Brenner": "2026-12-29",
   "Fidel_Castro": "2026-12-29",
   "Jarman_Impey": "2026-12-28",
+  "Jumanji:_Open_World": "2026-12-30",
   "Miguel_Díaz-Canel": "2026-12-28",
   "National_Payments_Corporation_of_India": "2026-12-29",
   "Raúl_Castro": "2026-12-29",
+  "Spider-Man:_Brand_New_Day": "2026-12-30",
   "The_Further_Mis-Adventures_of_Cliff_Booth": "2026-12-28"
  }
 }
