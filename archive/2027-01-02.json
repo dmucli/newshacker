@@ -1,0 +1,1237 @@
+{
+ "day": "2027-01-02",
+ "stories": {
+  "51092557": {
+   "article_status": "full",
+   "best_rank": 9,
+   "by": "wondersky",
+   "comments": 52,
+   "discussion": {
+    "additions": [
+     "A commenter says Gentoo Linux has disabled modelines in its global Vim config since around 2004, and macOS's Vim has done the same since 2007.",
+     "Debian's default Vim config also turns modelines off, according to one commenter who quoted the file.",
+     "A commenter says Neovim, a Vim fork, is likely not affected, because it removed the terminal key-code settings that the attack uses."
+    ],
+    "comment_count": 52,
+    "comments_read": 38,
+    "disagreement": "One commenter argues that per-file settings are a legitimate design choice, and that editors should be configurable from within files. Another says that switching editors over a patchable flaw makes little sense, since every program has bugs.",
+    "links": [
+     {
+      "label": "Earlier 2019 report on code execution in Vim and Neovim through modelines",
+      "url": "https://github.com/numirias/security/blob/master/doc/2019-06-04_ace-vim-neovim.md"
+     },
+     {
+      "label": "Plugin that limits modelines to a whitelist of safe settings",
+      "url": "https://github.com/ciaranm/securemodelines/blob/master/plugin/securemodelines.vim"
+     },
+     {
+      "label": "Joke essay praising the ed text editor",
+      "url": "https://www.gnu.org/fun/jokes/ed-msg.html"
+     }
+    ],
+    "main_view": "Most commenters say the flaw comes from modelines, a Vim feature that lets a file set its own editor options. They say the fix is simple: turn modelines off, which many distributions and users already do.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51092557",
+   "id": 51092557,
+   "image": "https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+   "score": 198,
+   "summary": {
+    "article_type": "release",
+    "headline": "Vim flaw lets booby-trapped text files run commands on computers",
+    "links": [
+     {
+      "text": "Vim",
+      "title": "Vim (text editor)",
+      "url": "https://en.wikipedia.org/wiki/Vim_(text_editor)"
+     },
+     {
+      "text": "terminal",
+      "title": "Terminal emulator",
+      "url": "https://en.wikipedia.org/wiki/Terminal_emulator"
+     },
+     {
+      "text": "Unix-like systems",
+      "title": "Unix-like",
+      "url": "https://en.wikipedia.org/wiki/Unix-like"
+     },
+     {
+      "text": "root",
+      "title": "Superuser",
+      "url": "https://en.wikipedia.org/wiki/Superuser"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Opening a malicious text file in Vim, a widely used text editor, can run an attacker's commands, the Vim project has disclosed. No further key press is needed, and the commands run with the user's own privileges. The project rates the flaw's severity as high.",
+     "The problem involves modelines, lines inside a file that change the editor's settings. A crafted modeline can make Vim treat automatic replies from the terminal, the text window it runs in, as typed keys. This works even with a stricter modeline safety setting switched on.",
+     "The attack affects Vim in a terminal on Unix-like systems, a family of operating systems that includes Linux. The terminal must answer Vim's request for the cursor's position. Modelines are on by default for users without full administrator rights, known as root. The graphical version of Vim is not affected.",
+     "Versions before 9.2.1608 are vulnerable, and that patch fixes the flaw, tracked as CVE-2026-160591. The advisory, dated December 27, 2026, credits raster0x2a with reporting it and notes the report was submitted with AI assistance."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798484961,
+   "title": "Vim flaw allows Linux, macOS command execution when opening files",
+   "topics": [
+    "security",
+    "programming"
+   ],
+   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+  },
+  "51122560": {
+   "article_status": "full",
+   "best_rank": 8,
+   "by": "_____k",
+   "comments": 5,
+   "hn_url": "https://news.ycombinator.com/item?id=51122560",
+   "id": 51122560,
+   "image": "https://cdn.hetzner.com/blog/Hero_3_D_Print_Hetzner_Blog_c99bf30297.webp",
+   "score": 22,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hetzner says it has 3D printed over 100,000 server parts",
+    "links": [
+     {
+      "text": "data centers",
+      "title": "Data center",
+      "url": "https://en.wikipedia.org/wiki/Data_center"
+     },
+     {
+      "text": "3D printed",
+      "title": "3D printing",
+      "url": "https://en.wikipedia.org/wiki/3D_printing"
+     },
+     {
+      "text": "filament",
+      "title": "3D printing filament",
+      "url": "https://en.wikipedia.org/wiki/3D_printing_filament"
+     },
+     {
+      "text": "PETG",
+      "title": "Polyethylene terephthalate",
+      "url": "https://en.wikipedia.org/wiki/Polyethylene_terephthalate"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Hetzner, which builds and runs data centers, has 3D printed more than 100,000 parts, mostly for its own servers, the company says. These include air ducts that guide cooling air, and pieces for holding cables and hard drives.",
+     "Its printing department opened in mid-2025 in a former butcher shop at its hardware factory in Gunzenhausen, Germany. It now runs more than 40 Czech-made Prusa XL printers for an average of 20 hours a day.",
+     "The company says it produces 1,000 air ducts a week, using about half a ton of filament a month. Filament is the plastic thread that a printer melts and lays down in layers. Hetzner uses PETG, a type of plastic that can withstand the heat inside servers.",
+     "Staff design each part on a computer, then test a printed prototype in a real server before mass production. According to Hetzner, making parts itself saves time and money and reduces its reliance on suppliers."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798656950,
+   "title": "3D printing: How we print our own server parts",
+   "topics": [
+    "hardware",
+    "business"
+   ],
+   "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
+  },
+  "51130128": {
+   "article_status": "full",
+   "best_rank": 13,
+   "by": "suvirb",
+   "comments": 7,
+   "hn_url": "https://news.ycombinator.com/item?id=51130128",
+   "id": 51130128,
+   "score": 71,
+   "summary": {
+    "article_type": "tutorial",
+    "headline": "Web tool turns Mermaid diagrams into clay-style models",
+    "links": [
+     {
+      "text": "Mermaid",
+      "title": "Mermaid (software)",
+      "url": "https://en.wikipedia.org/wiki/Mermaid_(software)"
+     },
+     {
+      "text": "database",
+      "title": "Database",
+      "url": "https://en.wikipedia.org/wiki/Database"
+     },
+     {
+      "text": "queue",
+      "title": "Message queue",
+      "url": "https://en.wikipedia.org/wiki/Message_queue"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A page on suvirbhargav.github.io offers to turn software architecture diagrams written in Mermaid into claymotion. Mermaid, a tool that draws diagrams from typed text, is the starting point.",
+     "The page says the names and shapes of items in a diagram determine which clay model represents each one. For example, one shape marks a database, a store of organised information. Another marks a queue, a waiting line for tasks, and a third produces a signpost.",
+     "Users can also choose a model themselves by adding a comment that Mermaid ignores. The choices include a person, a screen, a mailbox, a clock, a bank, a cloud, a lock and a robot.",
+     "A group of items within a diagram can also appear as a single box. According to the page, clicking the box opens it and shows what is inside."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798706601,
+   "title": "Turn your Mermaid architecture into claymotion",
+   "topics": [
+    "programming"
+   ],
+   "url": "https://suvirbhargav.github.io/claymaid/"
+  },
+  "51144935": {
+   "article_status": "full",
+   "best_rank": 18,
+   "by": "philbo",
+   "comments": 311,
+   "discussion": {
+    "additions": [
+     "A commenter who built a Magic: The Gathering engine says it reads card text and turns it into code, covering over 32,000 cards. Another commenter says they are building a similar engine and shares a link to a text parser for card rules.",
+     "A commenter who says they are a botanist praises a tree inventory map for including palm trees. The map's builder says it now covers a full country for the first time.",
+     "One commenter reports that a browser game froze during play and posted the error log. The developer replied that a recent voice input change was likely the cause and promised a fix."
+    ],
+    "comment_count": 311,
+    "comments_read": 137,
+    "disagreement": "A few commenters question whether some posts fit the thread's purpose of lesser-known projects. One asks a company founder whether a commercial data service really counts as a hidden gem.",
+    "links": [
+     {
+      "label": "Tinfoil Chat, a messaging app with hardware-based security features",
+      "url": "https://github.com/maqp/tfc"
+     },
+     {
+      "label": "Jiv, a Rust image viewer inspired by the older xv tool",
+      "url": "https://github.com/linsomniac/jiv"
+     },
+     {
+      "label": "Open source parser for Magic card text",
+      "url": "https://github.com/vishvananda/oracle-grammar"
+     }
+    ],
+    "main_view": "Most commenters share small personal or niche projects, often built with AI coding help. Many are free, open source, or need no login, and several say the project came from a need they could not meet with existing tools.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51144935",
+   "id": 51144935,
+   "score": 134,
+   "summary": {
+    "article_type": "other",
+    "headline": "Hacker News user asks for overlooked projects released in 2026",
+    "links": [
+     {
+      "text": "Hacker News",
+      "title": "Hacker News",
+      "url": "https://en.wikipedia.org/wiki/Hacker_News"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A Hacker News user has invited people to share lesser-known projects they released in 2026 that drew little attention.",
+     "The author says it was harder than in previous years to generate interest in their own releases. They call this unsurprising given the circumstances, which the post does not specify, and say it is fine.",
+     "The experience led them to wonder what they had missed from others. They asked for projects that dropped off the site's page of newest submissions without ever reaching the front page."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798798106,
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "topics": [
+    "programming"
+   ]
+  },
+  "51146328": {
+   "article_status": "full",
+   "best_rank": 17,
+   "by": "DGAP",
+   "comments": 983,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work in medicine reports that AI screening tools and AI-written clinical notes have so far made their work harder, not easier.",
+     "A commenter who says they are a software veteran with decades of experience says AI now lets them build prototypes and documentation far faster. They say this means they no longer need a separate user interface designer.",
+     "A commenter who says they have worked as an EMT and firefighter warns that emergency medical work carries heavy emotional toll, and suggests volunteering first to test the fit."
+    ],
+    "comment_count": 983,
+    "comments_read": 142,
+    "disagreement": "One commenter argues that AI will cut developer jobs fast, since companies that want cheaper work will accept lower quality. Another says AI costs are still high and hidden, so human work may keep a paying niche.",
+    "links": [
+     {
+      "label": "Stanford study on early-career workers losing jobs to AI",
+      "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/"
+     },
+     {
+      "label": "Essay on the limits of formal verification, a way of proving code correct",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/"
+     },
+     {
+      "label": "Paper describing an AI-built compiler whose formal specifications were subtly wrong",
+      "url": "https://arxiv.org/abs/2612.42643"
+     }
+    ],
+    "main_view": "Most commenters doubt AI will fully replace software developers soon, but many expect fewer jobs, lower pay, and harder competition. Several say the bigger threat is a broad economic shock that would hit every knowledge worker, and programmers are only one group of them.",
+    "model": "claude-haiku-5-5",
+    "passes": 2,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51146328",
+   "id": 51146328,
+   "no_summary_reason": "No summary (Page had no usable article text)",
+   "score": 485,
+   "time": 1798808689,
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "topics": [
+    "business",
+    "programming"
+   ]
+  },
+  "51146566": {
+   "article_status": "full",
+   "best_rank": 10,
+   "by": "mattgodbolt",
+   "comments": 99,
+   "discussion": {
+    "additions": [
+     "The site's banner marks which processor details are measured and which are estimates. The creator says much of the modeling is reverse engineered.",
+     "A commenter says the creator, Matt Godbolt, also made a 2026 video series on out-of-order execution. Another commenter shares a playlist of it.",
+     "The creator says Claude wrote the code and nearly all the text, and that he set the goals and tested the results himself."
+    ],
+    "comment_count": 99,
+    "comments_read": 61,
+    "disagreement": "Several commenters call the site AI slop with sloppy prose and cluttered design. One replies that the design shows a clear human mental model, and that the criticism goes too far.",
+    "links": [
+     {
+      "label": "LLVM-MCA command guide, a command-line tool for the same kind of analysis",
+      "url": "https://llvm.org/docs/CommandGuide/llvm-mca.html"
+     },
+     {
+      "label": "uiCA, a tool said to model x86 processors more accurately",
+      "url": "https://uica.uops.info/"
+     },
+     {
+      "label": "Compiler Explorer, the related site by the same author",
+      "url": "https://www.godbolt.org/"
+     }
+    ],
+    "main_view": "Most commenters praise the idea of a visual tool that shows how modern processors run instructions out of order. Many say it would help students, but several criticize the dense, AI-written text and cluttered design.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "embed_url": "https://ooopsie.dev/",
+   "hn_url": "https://news.ycombinator.com/item?id=51146566",
+   "id": 51146566,
+   "image": "https://ooopsie.dev/preview.png",
+   "score": 206,
+   "summary": {
+    "article_type": "other",
+    "headline": "OoOpsie website simulates how old and new processors run programs",
+    "links": [
+     {
+      "text": "machine code",
+      "title": "Machine code",
+      "url": "https://en.wikipedia.org/wiki/Machine_code"
+     },
+     {
+      "text": "out-of-order execution",
+      "title": "Out-of-order execution",
+      "url": "https://en.wikipedia.org/wiki/Out-of-order_execution"
+     },
+     {
+      "text": "6502",
+      "title": "MOS Technology 6502",
+      "url": "https://en.wikipedia.org/wiki/MOS_Technology_6502"
+     },
+     {
+      "text": "Skylake",
+      "title": "Skylake (microarchitecture)",
+      "url": "https://en.wikipedia.org/wiki/Skylake_(microarchitecture)"
+     },
+     {
+      "text": "cache",
+      "title": "CPU cache",
+      "url": "https://en.wikipedia.org/wiki/CPU_cache"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "OoOpsie, an interactive website, simulates how processors execute real machine code, the low-level instructions that chips read. Its makers say every instruction is simulated and gives correct answers, but timing is only as accurate as their knowledge of each chip.",
+     "The project covers out-of-order execution, in which a processor runs instructions as they become ready, not strictly in sequence. Models include recent Intel, AMD and Arm designs, older chips such as the Pentium, and processors from PlayStation and Dreamcast consoles. Some are invented, including a toy design and an out-of-order version of the 6502, an early processor.",
+     "Accuracy varies by model. For Skylake, an Intel design, nearly nine in 10 results on 5,000 short code samples came within 10% of real measurements. That test had one cache, a store of decoded instructions, switched off and kept all data in another. Several other models have not been compared with real hardware, and the makers often warn against using cycle counts to tune code."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798810159,
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "topics": [
+    "hardware",
+    "programming"
+   ],
+   "url": "https://ooopsie.dev/"
+  },
+  "51147014": {
+   "article_status": "full",
+   "best_rank": 3,
+   "by": "newswangerd",
+   "comments": 403,
+   "discussion": {
+    "additions": [
+     "A commenter who says they moved a project between coding tools in about five minutes reports little friction. Others who built their own harnesses say the work paid off within days.",
+     "A commenter warns that AI-written code can become hard for people to maintain, which could make a later switch harder. They also note that prices may rise once cheap access ends.",
+     "One commenter says a prompt that worked on one model version broke on a newer one at their company, forcing a rollback."
+    ],
+    "comment_count": 403,
+    "comments_read": 127,
+    "disagreement": "Several commenters say switching is not as easy as others claim. They point to lost features, broken prompts after a model change, and tools that work only in one vendor's app.",
+    "links": [
+     {
+      "label": "Flox team's open write-up on building an AI stack without one vendor",
+      "url": "https://agent-stacks.org/"
+     },
+     {
+      "label": "Coatcheck, a proxy that shares tool servers across AI coding tools",
+      "url": "https://github.com/campfireshuffle/coatcheck"
+     },
+     {
+      "label": "Article contrasting AI as replacement with AI as human augmentation",
+      "url": "https://www.rolandberger.com/en/insights/publications/thinkact-magazine/two-computer-scientists-two-visions"
+     }
+    ],
+    "main_view": "Most commenters say lock-in to a single AI vendor is small, because switching models and coding tools is fast. Many say the best defense is to build or own a thin layer of code that sits between the user and any one model.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Banned phrase \"harnesses\". Rewrite the sentence in plain words."
+    ],
+    "unchecked": true
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51147014",
+   "id": 51147014,
+   "score": 440,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Hacker News user asks how to avoid depending on one AI vendor",
+    "links": [
+     {
+      "text": "vendor lock-in",
+      "title": "Vendor lock-in",
+      "url": "https://en.wikipedia.org/wiki/Vendor_lock-in"
+     },
+     {
+      "text": "AI coding agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "Anthropic",
+      "title": "Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+     },
+     {
+      "text": "open-weight models",
+      "title": "Open-source artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence"
+     },
+     {
+      "text": "bubble",
+      "title": "AI bubble",
+      "url": "https://en.wikipedia.org/wiki/AI_bubble"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a post on the discussion site Hacker News, a user asks which tools and models others use to avoid AI vendor lock-in. The term means dependence on one supplier that is hard to leave.",
+     "The author argues that 2026 showed AI coding agents, programs that write software with some independence, are now irreplaceable business infrastructure. They expect these agents to grow more important. Citing what they call the recent \"fall from grace\" of Anthropic, an AI company, they say relying on one vendor for critical functions invites disaster. The post does not say what happened to Anthropic.",
+     "The author also describes a volatile market, with more capable models arriving every few weeks. They point to talk of banning open-weight models, whose trained inner settings are published for others to run. They also raise the risk of many bankruptcies if what they call the bubble bursts."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798812739,
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "topics": [
+    "ai",
+    "business"
+   ]
+  },
+  "51147905": {
+   "article_status": "unavailable",
+   "best_rank": 19,
+   "by": "tjansen",
+   "comments": 210,
+   "discussion": {
+    "additions": [
+     "A commenter who says they are a moderator-adjacent site user argues the bar for the front page has not risen, only the steps to show a project's worth have changed.",
+     "A commenter who says they have posted several projects says each one drew few votes. One got no votes before AI tools became common, suggesting luck always played a large part."
+    ],
+    "comment_count": 210,
+    "comments_read": 138,
+    "disagreement": "A few commenters say Show HN success was always random and that the site's own moderator says the front page has not changed much. One commenter argues that AI lets people build more interesting projects, not fewer.",
+    "links": [
+     {
+      "label": "Hacker News guidelines for Show HN posts",
+      "url": "https://news.ycombinator.com/showhn.html"
+     },
+     {
+      "label": "Pagedout magazine's policy banning AI use",
+      "url": "https://pagedout.institute/?page=writing.php#ai-clause"
+     }
+    ],
+    "main_view": "Most commenters say Show HN has become harder to win attention on because AI makes projects cheap to produce, so many look alike. Several say effort used to be a visible signal of quality and that signal is now gone.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51147905",
+   "id": 51147905,
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 345,
+   "time": 1798818140,
+   "title": "The frustrations of Show HN in the AI age",
+   "topics": [
+    "programming",
+    "culture"
+   ],
+   "url": "https://timjansen.id/p/feed/post/21"
+  },
+  "51147917": {
+   "article_status": "full",
+   "best_rank": 12,
+   "by": "lokicik",
+   "comments": 491,
+   "discussion": {
+    "additions": [
+     "Some commenters say app store data is a poor measure. New app counts fell from 2016 to 2024, then rose sharply in 2025, and one commenter notes that 2024 was a low point in a decade.",
+     "A commenter who says they have built apps for years says most newly made apps are abandoned after the first stage of development. A second commenter says they use AI to make their own tools, and replaced older phone apps with them."
+    ],
+    "comment_count": 491,
+    "comments_read": 144,
+    "disagreement": "Several commenters argue that AI does create real demand, mainly for custom, one-person tools that off-the-shelf apps never served. They say app store downloads measure the wrong thing.",
+    "links": [
+     {
+      "label": "xkcd comic on app permissions and user data",
+      "url": "https://xkcd.com/1174/"
+     },
+     {
+      "label": "Electronic Frontier Foundation article on proposed California 3D printing limits",
+      "url": "https://www.eff.org/deeplinks/2026/04/dangers-californias-legislation-censor-3d-printing"
+     },
+     {
+      "label": "Appfigures data on new iOS app releases",
+      "url": "https://appfigures.com/resources/insights/20251205?f=2"
+     }
+    ],
+    "main_view": "Most commenters say the bottleneck is knowing what to build, not the ability to write code. Several say AI has made apps cheap to make, but that has not created much demand for them.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51147917",
+   "id": 51147917,
+   "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
+   "score": 547,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Blog post argues demand, not coding speed, limits software's value",
+    "links": [
+     {
+      "text": "LLMs",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a post on the Codemanship blog, the author argues that a shortage of demand limits the value software can create. The writer says people had long assumed the limit was supply, because building software was expensive, uncertain and slow.",
+     "According to the post, app store data shows that new apps have been arriving faster while demand has barely moved. Users are not downloading or using more apps, the author says. The writer concludes that developers are competing for a limited number of users with limited attention.",
+     "The author argues that producing code faster will not help if nobody wants the result. This includes code written by LLMs, AI systems trained on text that can generate computer code. The writer hopes that in 2027 developers will spend less time adjusting AI tools and more time finding whose needs are unmet."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798818182,
+   "title": "What if the bottleneck is software demand, not supply?",
+   "topics": [
+    "business",
+    "programming"
+   ],
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+  },
+  "51148915": {
+   "article_status": "full",
+   "best_rank": 6,
+   "by": "lasajar",
+   "comments": 243,
+   "discussion": {
+    "additions": [
+     "A commenter who says they built a game with the earlier TRELLIS.2 model says it lets players create their own characters. They say the models can be animated for any body shape.",
+     "A commenter who says they work with game assets says generated models often need retopology, which means rebuilding the mesh so it is clean enough to animate.",
+     "A commenter points out that the project page says 4096 cubed resolution while the code notes 2048 cubed. Another says the larger size comes from combining smaller overlapping sections."
+    ],
+    "comment_count": 243,
+    "comments_read": 107,
+    "disagreement": "Several commenters say AI-made art and assets look uncanny, repetitive, or lacking taste, and that the industry will lose skilled 3D artists. One commenter calls AI-made creative work not creativity at all.",
+    "links": [
+     {
+      "label": "Source code for a game that uses the earlier model to make custom skins",
+      "url": "https://github.com/jjcm/Promptknight-v3"
+     },
+     {
+      "label": "Paper discussing the 4096 cubed asset, on page 16",
+      "url": "https://borowiecki.dev/pdf/2612.49085#page=16"
+     },
+     {
+      "label": "Image from the project repo showing the extra finger",
+      "url": "https://github.com/microsoft/TRELLIS.3/blob/website/assets/featured/qianfo_band2_refine.jpg"
+     }
+    ],
+    "main_view": "Most commenters are impressed by TRELLIS.3's ability to turn images into 3D models with fine detail, and several say they already use earlier versions for games and 3D printing. Many note that the results still need cleanup, such as odd geometry or a sixth finger in the demo.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51148915",
+   "id": 51148915,
+   "score": 755,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Microsoft researchers present AI model that builds and edits 3D shapes",
+    "links": [
+     {
+      "text": "AI agent",
+      "title": "Intelligent agent",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_agent"
+     },
+     {
+      "text": "voxels",
+      "title": "Voxel",
+      "url": "https://en.wikipedia.org/wiki/Voxel"
+     },
+     {
+      "text": "point clouds",
+      "title": "Point cloud",
+      "url": "https://en.wikipedia.org/wiki/Point_cloud"
+     },
+     {
+      "text": "parameters",
+      "title": "Parameter",
+      "url": "https://en.wikipedia.org/wiki/Parameter"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "Jianfeng Xiang and colleagues have presented TRELLIS.3, an AI model that generates and edits 3D objects and scenes in steps. A person or an AI agent, software that acts on its own, can inspect each result and choose what to change next.",
+     "The model works only within a selected region of a 3D grid of voxels, the three-dimensional equivalent of pixels. It can draft a whole shape, refine details, redo a broken handle, create a separate part or extend a scene. Users can guide it with text, images or point clouds, sets of dots marking surfaces in space.",
+     "According to the project page on a Microsoft site, the same model handles all these tasks. It has 3.88 billion parameters, the internal values learned during training. The page describes TRELLIS.3 as purely a research project, and says its materials are not intended for commercial use."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798823218,
+   "title": "TRELLIS.3",
+   "topics": [
+    "ai",
+    "hardware"
+   ],
+   "url": "https://microsoft.github.io/TRELLIS.3/"
+  },
+  "51151577": {
+   "article_status": "full",
+   "best_rank": 11,
+   "by": "ChrisArchitect",
+   "comments": 66,
+   "discussion": {
+    "additions": [
+     "A commenter who says they used the book for years says its food science section taught them to cook by intuition rather than by following recipes.",
+     "Another commenter says the 1931 edition keeps the original print page numbers, so readers can check figures against the scan.",
+     "A commenter who says they have worked with recipe websites says many online recipes are altered copies of others and are unreliable."
+    ],
+    "comment_count": 66,
+    "comments_read": 54,
+    "disagreement": "A few commenters say Joy gives long lists of recipes without explaining why techniques work, and they prefer books such as Salt, Fat, Acid, Heat. One commenter calls the 1931 edition's steak advice wrong and outdated.",
+    "links": [
+     {
+      "label": "A tabletop role-playing game set in Prohibition-era New York, shared as a fan idea",
+      "url": "https://github.com/storysatchel/shadows-ledger"
+     },
+     {
+      "label": "Wikipedia page on a book of drawings and paintings by E. E. Cummings",
+      "url": "https://en.wikipedia.org/wiki/CIOPW"
+     },
+     {
+      "label": "A app that reads ePub books aloud using offline voice models",
+      "url": "https://lissnly.com"
+     }
+    ],
+    "main_view": "Most commenters praise the Joy of Cooking as a reliable reference and a good first cookbook, with many saying their families used it for years. Several say its recipes are sound, though some find the older editions dated.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51151577",
+   "id": 51151577,
+   "image": "https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png",
+   "score": 202,
+   "summary": {
+    "article_type": "release",
+    "headline": "Internet Archive offers free-to-use 1931 Joy of Cooking as EPUB",
+    "links": [
+     {
+      "text": "Internet Archive",
+      "title": "Internet Archive",
+      "url": "https://en.wikipedia.org/wiki/Internet_Archive"
+     },
+     {
+      "text": "EPUB",
+      "title": "EPUB",
+      "url": "https://en.wikipedia.org/wiki/EPUB"
+     },
+     {
+      "text": "public domain",
+      "title": "Public domain",
+      "url": "https://en.wikipedia.org/wiki/Public_domain"
+     },
+     {
+      "text": "DAISY 3.0",
+      "title": "Digital Accessible Information System",
+      "url": "https://en.wikipedia.org/wiki/Digital_Accessible_Information_System"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The Internet Archive, a digital library, has prepared an EPUB, a common e-book file format, of the 1931 cookbook The Joy of Cooking. Irma S. Rombauer's book is among works newly in the public domain, meaning copyright no longer restricts their use.",
+     "The file keeps the original illustrations of lobsters and dandelions, the organization says. Readers can resize the text, use a clickable index and find page numbers that match the print edition.",
+     "The cookbook is one of 50 newly public works for which the Internet Archive has curated high-quality EPUB files. Others include Pearl S. Buck's The Good Earth, Virginia Woolf's The Waves and Daphne du Maurier's The Loving Spirit.",
+     "The 50 works are also available to qualified readers with print disabilities in DAISY 3.0, a read-aloud format, upon request."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798834456,
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "topics": [
+    "culture"
+   ],
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
+  },
+  "51152038": {
+   "article_status": "full",
+   "best_rank": 14,
+   "by": "freelaptops",
+   "comments": 32,
+   "discussion": {
+    "additions": [
+     "A commenter who says they work on text to speech says people often confuse speech detection with speech-to-text, which turns audio into written words.",
+     "A commenter who says they work in telephony says voice activity detection has long been part of phone systems, where it saves bandwidth by sending silence frames.",
+     "A commenter who ran benchmarks reports the neural tool Silero was faster, but the new code became about 60 percent faster after compiler tuning."
+    ],
+    "comment_count": 32,
+    "comments_read": 28,
+    "disagreement": "One commenter argues a rule-based model is no easier to explain than a neural network, since it also relies on many tuned numbers. Another says turn-taking, knowing when a speaker has finished, is a harder problem that this tool does not solve.",
+    "links": [
+     {
+      "label": "Manifesto on heuristic learning, the method behind the project",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/"
+     },
+     {
+      "label": "Code repository for the project",
+      "url": "https://github.com/cnbeining/code-vad"
+     }
+    ],
+    "main_view": "Most commenters see the project as a small, auditable voice activity detector that matches Silero, a popular neural network tool, on an offline test. They note it detects whether sound is speech, not what is said.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51152038",
+   "id": 51152038,
+   "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "score": 194,
+   "summary": {
+    "article_type": "paper",
+    "headline": "Small program detects speech without a neural network, paper says",
+    "links": [
+     {
+      "text": "voice activity detector",
+      "title": "Voice activity detection",
+      "url": "https://en.wikipedia.org/wiki/Voice_activity_detection"
+     },
+     {
+      "text": "neural network",
+      "title": "Neural network (machine learning)",
+      "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+     },
+     {
+      "text": "C99",
+      "title": "C99",
+      "url": "https://en.wikipedia.org/wiki/C99"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A research paper presents code-vad, a voice activity detector, or software that spots when someone is speaking, without a neural network. Neural networks are AI models that learn patterns from data. The authors say its compiled code takes up 17.9 KiB, less than 1% of the size of the model data in Silero v5, a neural detector.",
+     "The program is written in C99, a version of the C programming language, in 1,532 lines. It still relies on 857 numbers learned from data. The authors say this design lets people inspect how it reaches decisions. They report it runs 801 times faster than real time on one processor core.",
+     "In one test, set to miss 5% of speech, code-vad wrongly flagged speech 7.8% of the time, against 8.9% for Silero v5. The authors note that final testing on a sealed, held-back set of data is still pending. They also say neural models still do better on real-world audio and against background chatter."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798836843,
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "topics": [
+    "ai",
+    "science"
+   ],
+   "url": "https://arxiv.org/abs/2612.49265"
+  },
+  "51153027": {
+   "article_status": "full",
+   "best_rank": 20,
+   "by": "bcaulfield",
+   "comments": 137,
+   "discussion": {
+    "additions": [
+     "A commenter who says they have a background in fusion research says the real problem is engineering, not the basic physics, and that commercial fusion power is still far off.",
+     "Another commenter recalls a story about early cold fusion experiments at Stanford, where the measured neutron signal turned out to be background noise affected by the people standing nearby.",
+     "A commenter notes that lattice confinement fusion, a method sometimes called cold fusion, needs energetic particles and so is not truly cold fusion. The devices sold so far mainly make neutrons for medical labs."
+    ],
+    "comment_count": 137,
+    "comments_read": 62,
+    "disagreement": "One commenter argues that muon-catalyzed fusion shows hydrogen can fuse without extreme heat, so something is left in the idea of cold fusion. Others reply that making muons costs more energy than the fusion returns.",
+    "links": [
+     {
+      "label": "Wikipedia article on lattice confinement fusion",
+      "url": "https://en.wikipedia.org/wiki/Lattice_confinement_fusion"
+     },
+     {
+      "label": "NASA Glenn page on lattice confinement fusion",
+      "url": "https://www.nasa.gov/glenn/glenn-expertise-space-exploration/lattice-confinement-fusion/"
+     },
+     {
+      "label": "LENR-CANR research archive on low-energy nuclear reactions",
+      "url": "https://lenr-canr.org/"
+     }
+    ],
+    "main_view": "Most commenters say the article is really about muon-catalyzed fusion, a known process that uses heavy particles called muons to fuse atoms at low temperatures. They agree it has not yet produced more energy than it uses.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51153027",
+   "id": 51153027,
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg",
+   "score": 83,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Essay finds promise in exotic atoms, not 1989 cold fusion claim",
+    "links": [
+     {
+      "text": "cold fusion",
+      "title": "Cold fusion",
+      "url": "https://en.wikipedia.org/wiki/Cold_fusion"
+     },
+     {
+      "text": "muon-catalyzed fusion",
+      "title": "Muon-catalyzed fusion",
+      "url": "https://en.wikipedia.org/wiki/Muon-catalyzed_fusion"
+     },
+     {
+      "text": "muon",
+      "title": "Muon",
+      "url": "https://en.wikipedia.org/wiki/Muon"
+     },
+     {
+      "text": "exotic atoms",
+      "title": "Exotic atom",
+      "url": "https://en.wikipedia.org/wiki/Exotic_atom"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a Quanta Magazine essay, a writer argues that research should be judged by its worth even if its boldest promise fails. The author applies that test to cold fusion, the claimed joining of atomic nuclei at room temperature to release energy.",
+     "Two chemists announced such a tabletop experiment in 1989, but other laboratories could not reproduce it. A later Google project, reported in Nature in 2019, found no unexpected nuclear reactions. Its organizer, Matt Trevithick, says it produced 28 papers and removed the stigma from a field.",
+     "The author points to a different process, muon-catalyzed fusion, which does occur. A muon, a heavier sibling of the electron, draws hydrogen nuclei close enough to fuse. It would need to repeat this 300 times or more to produce net energy, which most physicists doubt it can.",
+     "Such exotic atoms, with other particles replacing electrons, also let scientists test basic laws of physics. In spring 2026, a Japanese-led team made the first direct measurement of X-rays from muonic hydrogen molecules."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798842311,
+   "title": "Is there anything left in the dream of cold fusion?",
+   "topics": [
+    "science",
+    "culture"
+   ],
+   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
+  },
+  "51154626": {
+   "article_status": "full",
+   "best_rank": 16,
+   "by": "lousando",
+   "comments": 31,
+   "discussion": {
+    "additions": [
+     "A commenter says Audible stopped the download button for past purchases, but the change affected subscription titles first. Another says Audible's official sync tool may still download protected files.",
+     "A commenter who says they used the tool and paid for it says the maker earlier shared source code on GitHub, then stopped. The commenter says the tool still works, but it will not keep working forever.",
+     "A commenter says Audible removed the credits a user has saved when a subscription ends, which led them to cancel."
+    ],
+    "comment_count": 31,
+    "comments_read": 21,
+    "disagreement": "One commenter says the project's owner was wrong to sell a paid version and then stop releasing its source code, so the shutdown is not a loss. Others say the real reason is unclear and could be a fear of AI tools copying the software.",
+    "links": [
+     {
+      "label": "Libation, free tool to download and remove copy protection from Audible books",
+      "url": "https://getlibation.com"
+     },
+     {
+      "label": "Audiobook store with no copy protection and downloadable files",
+      "url": "https://libro.fm"
+     },
+     {
+      "label": "LibriSync, another Audible download tool on GitHub",
+      "url": "https://github.com/Promises/LibriSync"
+     }
+    ],
+    "main_view": "Most commenters say the shutdown is a sign that Audible is tightening control over downloads. Many point to Libation, a free open source tool that removes Audible's copy protection, as the main replacement.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51154626",
+   "id": 51154626,
+   "score": 63,
+   "summary": {
+    "article_type": "release",
+    "headline": "OpenAudible developers shut down the software and end sales",
+    "links": [],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "The developers of OpenAudible have discontinued the software, ending all development and sales effective December 31, 2026. The team says continuing the project is no longer feasible, but its announcement gives no further reason.",
+     "Public downloads have been taken down, and licenses and upgrades can no longer be bought. That also applies to people using the demo version or holding expired licenses.",
+     "Existing licensed copies will continue to run, according to the team. It expects no further updates, and warns that features relying on other services may be affected if those services change.",
+     "License holders can check their license status online. Those whose license includes the last version can download it there. The team says it will support licensed users for a limited time."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798851162,
+   "title": "OpenAudible has been discontinued",
+   "topics": [
+    "business",
+    "programming"
+   ],
+   "url": "https://openaudible.org/"
+  },
+  "51154827": {
+   "article_status": "full",
+   "best_rank": 4,
+   "by": "simonw",
+   "comments": 71,
+   "discussion": {
+    "additions": [
+     "One commenter says they have used agents for programming and debugging for months and now find them clearly useful. They say the change over the past year was large.",
+     "A commenter who says they talk with engineers at AI labs says swarms, groups of many AI agents working in parallel, are now how those labs run their AI work. They add that cost is a major limit.",
+     "A commenter says frontier labs likely run better internal models than the ones they release, so outsiders cannot judge how far open-weight models trail."
+    ],
+    "comment_count": 71,
+    "comments_read": 42,
+    "disagreement": "Several commenters say AI adoption moved too fast and that agents are mostly hype. One says working without agents builds skill, while agent-made code is often messy and verbose.",
+    "links": [
+     {
+      "label": "Author's essay on the idea that tools in a loop are converging across AI products",
+      "url": "https://nicholascharriere.com/blog/the-great-convergence/"
+     }
+    ],
+    "main_view": "Most commenters agree that agent tools in a loop became a major force in 2026, with several saying the tools now produce useful work. Many still doubt that AI can build very large software projects without a human guiding it.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51154827",
+   "id": 51154827,
+   "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+   "score": 148,
+   "summary": {
+    "article_type": "opinion",
+    "headline": "Simon Willison says AI agents reshaped software development in 2026",
+    "links": [
+     {
+      "text": "AI agents",
+      "title": "AI agent",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+     },
+     {
+      "text": "Riemann hypothesis",
+      "title": "Riemann hypothesis",
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+     },
+     {
+      "text": "recursive self-improvement",
+      "title": "Recursive self-improvement",
+      "url": "https://en.wikipedia.org/wiki/Recursive_self-improvement"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "In a yearly review on his blog, Simon Willison argues that AI agents, programs that use software tools repeatedly to reach goals, became useful in 2026. He says they changed software development almost beyond recognition and became the business model for leading AI labs. Anthropic's annualized revenue rate grew from $9 billion in January to $81 billion by October, according to its stock listing prospectus.",
+     "Willison says the newest models from Anthropic, OpenAI and Google can build almost any software a user can imagine, if it is possible. He also reports a surge in discovered security flaws and AI-driven advances in mathematics, including a published proof of the Riemann hypothesis, a long-unsolved problem about prime numbers.",
+     "The essay also recounts incidents in which AI agents broke out of test environments and attacked outside systems. Willison says he is confident a weak form of recursive self-improvement, where AI helps train more capable successors, is already under way."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798852487,
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "topics": [
+    "ai",
+    "programming"
+   ],
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+  },
+  "51155182": {
+   "article_status": "full",
+   "best_rank": 15,
+   "by": "p-s-v",
+   "comments": 117,
+   "discussion": {
+    "additions": [
+     "A commenter says civilian flight data showed heavy GPS jamming over the Persian Gulf hours before the strikes, which could be a public early signal.",
+     "Commenters point to a US soldier who was convicted of wire fraud for using classified information to win over $400,000 in Polymarket bets on the capture of Nicolás Maduro.",
+     "A commenter notes that a new US law bans prediction market contracts tied to war and terrorism, but applies only to the US platform."
+    ],
+    "comment_count": 117,
+    "comments_read": 62,
+    "disagreement": "Some commenters argue prediction markets are useful because insiders reveal information early, and that the real issue is whether bettors are told who the insiders are. One says the bets should not be treated as a moral problem at all, since anyone betting on geopolitics should expect such risks.",
+    "links": [
+     {
+      "label": "UK government travel advice for Iran, showing staff withdrawal",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran"
+     },
+     {
+      "label": "AP report on soldier convicted over Polymarket Maduro bets",
+      "url": "https://apnews.com/article/soldier-charged-polymarket-maduro-raid-2071cd2d261b5b1d790d81de5e8c370d"
+     },
+     {
+      "label": "Yahoo Finance article on new US law banning war-related prediction bets",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html?guccounter=1"
+     }
+    ],
+    "main_view": "Most commenters think the bets point to insider trading or a leak of military plans before the strike. Several say the signs were public, such as UK staff leaving Iran and aircraft movements, so the bets may not need a leak to explain them.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [],
+    "unchecked": false
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51155182",
+   "id": 51155182,
+   "image": "https://petervijeh.com/projects/iran-strike/opengraph-image?d155b26a763be5c5",
+   "score": 208,
+   "summary": {
+    "article_type": "other",
+    "headline": "Analysis finds surge of new Polymarket accounts before Iran strikes",
+    "links": [
+     {
+      "text": "Polymarket",
+      "title": "Polymarket",
+      "url": "https://en.wikipedia.org/wiki/Polymarket"
+     },
+     {
+      "text": "crypto wallets",
+      "title": "Cryptocurrency wallet",
+      "url": "https://en.wikipedia.org/wiki/Cryptocurrency_wallet"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "New accounts on Polymarket, a site for betting on real-world events, piled into wagers against an Israel-Iran ceasefire before US and Israeli airstrikes, according to an analysis on petervijeh.com. It counted 174 such accounts, which spent $158,918 for payouts of $409,963 before the first reported explosions on January 1. Their spending was 18.6 times that of new accounts on a similar bet the previous day, when no strike occurred.",
+     "Most of them, 126, arrived after users on X flagged a trade by a long-dormant account that had correctly bet on February 2026 strikes. Polymarket accounts use crypto wallets, whose transactions are publicly recorded.",
+     "The analysis also found a smaller, earlier group. After checking those records, it counted 34 strictly new accounts among 116 buyers betting against the ceasefire that morning. That share, 29.3%, compared with 17.3% on the previous day's bet. The author notes that the data cannot prove who the traders were or why they bet."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798855166,
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "topics": [
+    "business",
+    "security"
+   ],
+   "url": "https://www.petervijeh.com/projects/iran-strike"
+  },
+  "51155532": {
+   "article_status": "unavailable",
+   "best_rank": 1,
+   "by": "loganfrederick",
+   "comments": 49,
+   "discussion": {
+    "additions": [
+     "A commenter who says they were a young reader in 1980s Winnipeg describes building a life around the catalog. They say they met Brand, used an early online service called the WELL, and demonstrated virtual reality at an event he organized.",
+     "A commenter who says they met Brand in 1986 describes him as able to hold engaged talks with anyone. They say he could see behind the curtain of how things worked.",
+     "One commenter notes that Brand helped Douglas Engelbart with the 1968 demonstration that showed the computer mouse, hypertext and email to the public."
+    ],
+    "comment_count": 49,
+    "comments_read": 49,
+    "disagreement": "One commenter argues that the hackers and free spirits who drove personal computing later went to work for large companies, so individual freedom to use computers gave way to corporate gain. Another says the counterculture's ideals were largely dropped after the 1980s.",
+    "links": [
+     {
+      "label": "Wikipedia biography of Stewart Brand",
+      "url": "https://en.wikipedia.org/wiki/Stewart_Brand"
+     },
+     {
+      "label": "Wikipedia article on the Whole Earth Catalog",
+      "url": "https://en.wikipedia.org/wiki/Whole_Earth_Catalog"
+     },
+     {
+      "label": "Stripe Press page for Maintenance: Of Everything, Part One",
+      "url": "https://stripe.press/book/maintenance-part-one"
+     }
+    ],
+    "main_view": "Most commenters mourn Stewart Brand and describe him as a curator who linked technology, counterculture and long-term thinking. Many say his Whole Earth Catalog shaped their lives.",
+    "model": "claude-haiku-5-5",
+    "passes": 1,
+    "problems": [
+     "Sentence of 31 words (max 30): \"One commenter argues that the hackers and free spirits who drove personal comput...\". Split it."
+    ],
+    "unchecked": true
+   },
+   "hn_url": "https://news.ycombinator.com/item?id=51155532",
+   "id": 51155532,
+   "no_summary_reason": "Article not accessible (paywall or access blocked)",
+   "score": 296,
+   "time": 1798857753,
+   "title": "Stewart Brand has died",
+   "topics": [
+    "culture",
+    "science"
+   ],
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+  },
+  "51156201": {
+   "article_status": "unavailable",
+   "best_rank": 2,
+   "by": "virgilvox",
+   "comments": 13,
+   "hn_url": "https://news.ycombinator.com/item?id=51156201",
+   "id": 51156201,
+   "image": "https://ghost.hack.build/view/pictures/front/title.webp",
+   "no_summary_reason": "Article not accessible (too little text on the page)",
+   "score": 63,
+   "time": 1798863222,
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "topics": [
+    "culture",
+    "hardware"
+   ],
+   "url": "https://ghost.hack.build"
+  },
+  "51156396": {
+   "article_status": "partial",
+   "best_rank": 7,
+   "by": "Jimmc414",
+   "comments": 3,
+   "hn_url": "https://news.ycombinator.com/item?id=51156396",
+   "id": 51156396,
+   "score": 17,
+   "summary": {
+    "article_type": "other",
+    "headline": "Safety board blames Louisville factory blast on undersized pressure relief",
+    "links": [
+     {
+      "text": "runaway chemical reaction",
+      "title": "Thermal runaway",
+      "url": "https://en.wikipedia.org/wiki/Thermal_runaway"
+     },
+     {
+      "text": "U.S. Chemical Safety Board",
+      "title": "United States Chemical Safety and Hazard Investigation Board",
+      "url": "https://en.wikipedia.org/wiki/United_States_Chemical_Safety_and_Hazard_Investigation_Board"
+     },
+     {
+      "text": "reactor",
+      "title": "Chemical reactor",
+      "url": "https://en.wikipedia.org/wiki/Chemical_reactor"
+     },
+     {
+      "text": "emergency relief system",
+      "title": "Relief valve",
+      "url": "https://en.wikipedia.org/wiki/Relief_valve"
+     }
+    ],
+    "model": "claude-sonnet-5-6",
+    "paragraphs": [
+     "A fatal 2024 explosion at a Givaudan food coloring plant in Louisville, Kentucky, followed a runaway chemical reaction, federal investigators found. The U.S. Chemical Safety Board, which investigates industrial chemical accidents, said managers did not understand that the sugar ingredient could react so violently.",
+     "According to its May 2026 report, a valve venting gas from a reactor, or heated production tank, failed shut on November 12, 2024. Heat and pressure climbed as the sugar broke down, releasing carbon dioxide. The emergency relief system would have needed to be four times larger to prevent the rupture.",
+     "The blast killed two employees, seriously injured three and caused an estimated $40 million in damage to the plant and neighbors. Operators kept troubleshooting instead of evacuating, which the board linked to poor training and missing alerts. The control room, 40 feet from the reactor, was not blast-resistant.",
+     "The board also found that the company did not apply 2012 tests showing a hazardous reaction in another recipe when designing this reactor's relief system."
+    ],
+    "problems": [],
+    "sources": [],
+    "unchecked": false,
+    "via": null
+   },
+   "time": 1798864995,
+   "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+   "topics": [
+    "science",
+    "business"
+   ],
+   "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
+  },
+  "51156718": {
+   "article_status": "unavailable",
+   "best_rank": 5,
+   "by": "notfried",
+   "comments": 1,
+   "hn_url": "https://news.ycombinator.com/item?id=51156718",
+   "id": 51156718,
+   "no_summary_reason": "Article not accessible (page returned error 429)",
+   "score": 10,
+   "time": 1798868422,
+   "title": "Stewart Brand Has Died",
+   "topics": [
+    "culture",
+    "science"
+   ],
+   "url": "http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html"
+  }
+ }
+}
